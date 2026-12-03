@@ -6,3 +6,7 @@
 
 # built packages (python3 tools/build.py)
 /dist/
+
+# copies made by macOS/iCloud when a file is rewritten quickly ("icon 2.png")
+* [0-9].*
+* [0-9][0-9].*

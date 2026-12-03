@@ -13,6 +13,7 @@ Thunderbird's Debug Add-ons page.
 """
 
 import argparse
+import re
 import json
 import os
 import shutil
@@ -38,6 +39,10 @@ SKIP_FILES = {
 }
 
 
+# copies that macOS/iCloud makes when a file is rewritten quickly ("icon 2.png"): never packaged
+DUPLICATE = re.compile(r' \d+(\.[^.]+)?$')
+
+
 def files_of(target):
     out = []
     for entry in SHARED:
@@ -49,7 +54,7 @@ def files_of(target):
             dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith('.')]
             for name in names:
                 rel = os.path.relpath(os.path.join(folder, name), ROOT).replace(os.sep, '/')
-                if name in SKIP_NAMES or name.startswith('.') or rel in SKIP_FILES:
+                if name in SKIP_NAMES or name.startswith('.') or rel in SKIP_FILES or DUPLICATE.search(name):
                     continue
                 if rel.startswith('js/platform/') and not rel.startswith(f'js/platform/{target}'):
                     continue

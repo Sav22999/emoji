@@ -191,6 +191,7 @@ function releaseNotes(release) {
             release_notes_text += "<ul>";
             release_notes_text += "<li>New look, with light, dark or system theme</li>";
             release_notes_text += "<li>New emoji style, made for this add-on: <strong>SavEmojis Color</strong>, with every emoji of Emoji 18.0 (you can still choose Twemoji, Noto, OpenMoji or the system emojis in the settings)</li>";
+            release_notes_text += "<li>New icon, drawn in the SavEmojis Color style (the old Twemoji one is still among the icons in the settings)</li>";
             release_notes_text += "<li>All the emojis up to Emoji 17.0 {{emoji}}🫍 🪊 🪎 🫪{{/emoji}}, also in the Twemoji style, and Noto Color Emoji with Emoji 18.0</li>";
             release_notes_text += "<li>Better search: the best matches first, and many more keywords in every language</li>";
             release_notes_text += "<li>Names of the emojis in your language for Catalan, Croatian, Hebrew, Korean, Turkish, Vietnamese and more</li>";

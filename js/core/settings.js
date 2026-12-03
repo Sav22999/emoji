@@ -24,7 +24,7 @@ export const LIMITS = [
     {minColumns: 8, maxColumns: 11, maxRows: 7},
 ];
 export const MIN_ROWS = 4;
-export const ICONS = 13;
+export const ICONS = 14;     // 0 = the icon of the manifest (SavEmojis Color 😛), 13 = the Twemoji 😛 of Emoji 3.x
 export const MOST_USED_MAX = 120;      // a sync item holds 8 KB
 
 /** Yes/No settings are stored as 0 = yes, 1 = no. */

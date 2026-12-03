@@ -80,7 +80,7 @@ function buildTabs() {
         button.className = 'tab';
         button.setAttribute('role', 'tab');
         button.dataset.tab = tab.id;
-        button.textContent = tab.icon;
+        button.textContent = shown(tab.icon);
         button.title = tab.title;
         button.setAttribute('aria-label', tab.title);
         button.id = 'tab-' + tab.id;
@@ -146,7 +146,7 @@ function draw(items, title, empty) {
         button.className = 'emoji';
         const emoji = item.emoji || render(item.entry.template, item.entry.tones ? tone : '');
         const name = item.entry?.name || item.tooltip || '';
-        button.textContent = emoji;
+        button.textContent = shown(emoji);
         button.dataset.emoji = emoji;
         button.dataset.name = name;
         if (item.matched && item.matched !== name) button.dataset.matched = item.matched;
@@ -178,8 +178,14 @@ function showResults() {
 
 /* ---------------------------------------------------------------- status bar */
 
+/** How an emoji is shown: OpenMoji Black is a one-colour font, and U+FE0F would ask the browser for a colour emoji
+    instead of its glyph, so it is left out of what is drawn (never out of what is copied). */
+function shown(text) {
+    return state.v?.font === 'openmojiblack' ? String(text).replace(/\uFE0F/g, '') : text;
+}
+
 function setStatus(text, emoji = '') {
-    $('preview').textContent = emoji;
+    $('preview').textContent = shown(emoji);
     $('status-name').textContent = text ?? currentTitle();
 }
 
@@ -296,7 +302,7 @@ function showTones(button) {
         b.type = 'button';
         b.className = 'emoji';
         const emoji = render(template, tone);
-        b.textContent = emoji;
+        b.textContent = shown(emoji);
         b.dataset.emoji = emoji;
         b.dataset.name = button.dataset.name;
         b.title = t(['select-standard', 'select-light', 'select-medium-light', 'select-medium', 'select-medium-dark', 'select-dark'][i]);
@@ -584,7 +590,9 @@ async function buildSettings() {
         const b = document.createElement('button');
         b.type = 'button';
         b.dataset.value = i;
-        b.setAttribute('aria-label', `${t('label-extension-icon')} ${i + 1}`);
+        // the last one is the Twemoji face of Emoji 3.x, kept for who prefers it
+        b.setAttribute('aria-label', `${t('label-extension-icon')} ${i + 1}${i === ICONS - 1 ? ' (Twemoji)' : ''}`);
+        b.title = b.getAttribute('aria-label');
         const img = document.createElement('img');
         img.src = `img/extension-icons/extension-icon-${i + 1}.png`;
         img.alt = '';

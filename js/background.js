@@ -5,7 +5,7 @@
 
 const ext = globalThis.messenger ?? globalThis.browser ?? globalThis.chrome;
 const actions = [ext.action ?? ext.browserAction, ext.composeAction].filter(Boolean);
-const ICONS = 13;
+const ICONS = 14;
 
 async function applyIcon(settings) {
     if (settings === undefined) {

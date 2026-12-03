@@ -71,6 +71,8 @@ The version is set once, in `platform/firefox/manifest.json`.
 | `js/emoji-insert.js` | inserts the emoji into the focused field ("Also insert directly the emoji") |
 | `js/emojis.js`, `js/languages/` | emoji names and keywords (English is the source, the languages come from Crowdin) |
 | `tools/update-emojis.py` | adds new emojis and Unicode CLDR names and keywords to every language |
+| `tools/build-icons.py` | the icons (toolbar, store, the ones to choose in the settings, stickers) from the SavEmojis Color drawings in `img/source/` |
+| `tools/screenshots/shots.py` | screenshots (1280 × 800) and banners made from the real pop-up, into `dist/screenshots/` (copies in `banners/`) |
 | `tools/build-twemoji-font.py` | builds `font/twemoji.ttf` from the Twemoji SVG files (see `font/README.md`) |
 
 ## How to contribute

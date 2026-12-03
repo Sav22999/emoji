@@ -101,7 +101,7 @@
 .font-twemoji { --emoji: 'twemoji'; }
 .font-notocoloremoji { --emoji: 'notocoloremoji'; }
 .font-openmojicolor { --emoji: 'openmoji-color'; }
-.font-openmojiblack { --emoji: 'openmoji-black'; }
+.font-openmojiblack { --emoji: 'openmoji-black'; --emoji-variant: text; }
 .font-default { --emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', 'Twemoji Mozilla'; }
 
 .size-very-small { --cell: 34px; --emoji-size: 20px; }
@@ -144,7 +144,9 @@ button { cursor: pointer; }
 
 [hidden] { display: none !important; }
 
-.emoji-text { font-family: var(--emoji), sans-serif; font-style: normal; font-variant-emoji: emoji; }
+/* Browsers draw emoji characters with a colour font and skip one-colour fonts: OpenMoji Black asks for the text
+   presentation (--emoji-variant), so its own glyphs are used; the colour fonts keep the normal one. */
+.emoji-text { font-family: var(--emoji), sans-serif; font-style: normal; font-variant-emoji: var(--emoji-variant, normal); }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
@@ -256,9 +258,9 @@ button { cursor: pointer; }
     border-radius: 12px;
     background: none;
     font-family: var(--emoji), sans-serif;
+    font-variant-emoji: var(--emoji-variant, normal);
     font-size: var(--emoji-size);
     line-height: 1;
-    font-variant-emoji: emoji;
     transition: transform .12s cubic-bezier(.3, 1.6, .5, 1), background .12s;
 }
 .emoji:hover, .emoji:focus-visible { background: var(--hover); transform: scale(1.14); }
@@ -313,7 +315,7 @@ button { cursor: pointer; }
     border: 1px solid var(--line);
     box-shadow: var(--shadow);
 }
-.status .preview { flex: none; display: grid; place-items: center; width: 30px; height: 30px; font-size: 22px; line-height: 1; font-family: var(--emoji), sans-serif; }
+.status .preview { flex: none; display: grid; place-items: center; width: 30px; height: 30px; font-size: 22px; line-height: 1; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
 .status .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
 .status .hint { color: var(--ink-soft); font-weight: 600; }
 .status .copied-list { flex: none; max-width: 40%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--emoji), sans-serif; font-size: 18px; }
@@ -405,12 +407,12 @@ select {
 .switch input:focus-visible + span { outline: 2.5px solid var(--focus); outline-offset: 2px; }
 
 .tone-choice { display: flex; gap: 2px; }
-.tone-choice button { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 20px; font-family: var(--emoji), sans-serif; }
+.tone-choice button { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 20px; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
 /* emoji style: one preview per font (each button carries its .font-* class, so var(--emoji) is that font) */
 #row-font, #row-size { flex-wrap: wrap; }
 #row-font > .label, #row-size > .label { flex: 1 1 140px; }
 .font-choice { display: flex; flex: none; gap: 2px; margin-left: auto; }
-.font-choice button { width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 24px; line-height: 1; font-family: var(--emoji), sans-serif; font-variant-emoji: emoji; }
+.font-choice button { width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 24px; line-height: 1; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
 .font-choice button:hover { background: var(--hover); }
 .font-choice button[aria-pressed="true"],
 .tone-choice button[aria-pressed="true"] { background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow), 0 2px 8px rgb(242 176 30 / .22); }
