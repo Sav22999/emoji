@@ -15,10 +15,36 @@ from sets import _smileys_more, _smileys_hearts
 
 
 def party_hat():
-    return [path('M74 2L118 40Q104 50 84 48Z', '#7b55e0'), path('M80 14L108 38Q99 44 86 43Z', '#9a7cf0'),
-            circle(88, 28, 3, '#ffd84d'), circle(102, 38, 3, '#ffd84d'), circle(74, 2, 7, '#ff6f9a'),
-            rect(8, 92, 6, 14, 3, '#4fb3f0', rotate=(-30, 11, 99)), rect(112, 84, 6, 14, 3, '#ff6f9a', rotate=(25, 115, 91)),
-            circle(18, 34, 4, '#ff6f9a'), circle(116, 108, 4, '#7b55e0')]
+    """A short striped cone hat sitting on the top left of the head, well tilted, with a pom-pom."""
+    H = 36                                       # height of the cone (short, so it stays inside the picture)
+    def cone(t0, t1, half=20, height=H):
+        # the band of the cone between heights t0 and t1 (0 = brim, 1 = tip)
+        w0, w1 = half * (1 - t0), half * (1 - t1)
+        y0, y1 = -height * t0, -height * t1
+        return f'M{num(-w0)} {num(y0)}L{num(w0)} {num(y0)}L{num(w1)} {num(y1)}L{num(-w1)} {num(y1)}Z'
+    parts = [path(cone(0, 1), '#5a3bc4', transform='translate(2.5 2.5)'),           # shade
+             path(cone(0, 1), '#7b55e0'),
+             path(cone(.22, .4), '#ffd84d'), path(cone(.6, .76), '#ffd84d'),
+             ellipse(0, 0, 22, 5.5, '#e8527e'), ellipse(0, -1.5, 21, 4.2, '#ff6f9a'),   # brim
+             circle(1.5, -H + 1.5, 7, '#e8527e'), circle(0, -H, 6.5, '#ff6f9a'), circle(-2.2, -H - 2.5, 2.2, WHITE, .6),
+             ellipse(-7, -15, 2.4, 7, WHITE, .4, 22)]                                 # shine
+    return [f'<g transform="translate(40 36) rotate(-34) scale(.86)">' + ''.join(parts) + '</g>']
+
+
+def party_blower():
+    """The party horn in the mouth, unrolled to the right with a curl at its end."""
+    stripes = ''.join(rect(x, 81, 5, 12, 2, '#ffd84d') for x in (84, 96))
+    return [ellipse(64, 87, 7, 6, MOUTH),                                             # puckered lips
+            f'<g transform="rotate(14 66 87)">'
+            + rect(70, 82, 40, 13, 6.5, '#e8527e') + rect(68, 80, 40, 12, 6, '#ff6f9a') + stripes
+            + band(106, 96, 9, 7, 250, 520, '#ff6f9a') + rect(56, 82, 15, 10, 4, '#3f9ad8') + rect(55, 81, 14, 8, 4, '#4fb3f0')
+            + '</g>']
+
+
+def party_confetti():
+    return [rect(8, 88, 6, 14, 3, '#4fb3f0', rotate=(-30, 11, 95)), rect(108, 30, 6, 14, 3, '#5cb34a', rotate=(25, 111, 37)),
+            circle(14, 72, 4, '#ffd84d'), circle(118, 58, 4, '#ff6f9a'), circle(100, 14, 3.5, '#4fb3f0'),
+            rect(28, 112, 5, 12, 2.5, '#ff6f9a', rotate=(40, 30, 118))]
 
 
 # ---------------------------------------------------------------- props
@@ -332,7 +358,7 @@ FACES = {
     '1f621': lambda: face(ANGRY) + brows_angry() + eyes_open(58, 8) + mouth_frown(108, 22),
     '1f620': lambda: face() + brows_angry() + eyes_open(58, 8) + mouth_frown(108, 22),
     '1f92c': lambda: face(RED_FACE) + brows_angry(32) + eyes_open(52, 8) + symbol_bar(),
-    '1f973': lambda: face() + eyes_happy() + mouth_smile(72, 22) + blush() + party_hat(),
+    '1f973': lambda: face() + eyes_happy(56) + blush() + party_blower() + party_confetti() + party_hat(),
 }
 
 

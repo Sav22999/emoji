@@ -25,4 +25,9 @@ def drawings():
             continue
         for fname, draw in mod.DRAW.items():
             out[fname] = draw()
+    # the 26 regional indicator letters alone (🇦…🇿): not full emojis for Unicode, but lists of emojis (the add-on) show
+    # them and a font must not draw them empty; two of them together are a flag (sets/flags.py)
+    from sets._symbols_pen import word_tile, INDIGO
+    for i in range(26):
+        out[f'{0x1F1E6 + i:x}'] = word_tile(INDIGO, chr(ord('A') + i), 64, 13)
     return out

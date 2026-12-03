@@ -3,10 +3,11 @@
 import math
 
 from kit import *  # noqa: F401,F403
-from sets._hands_engine import (I, R, S, T, chain, fit, hand, mix, place, render, skin, dash, band_d, SHADE_OFF)
+from sets._hands_engine import (I, R, S, T, chain, fit, mix, render, skin, band_d, SHADE_OFF, Hand, blob, limb, seg,
+                                oval, mul)
 
 SH = f'translate({SHADE_OFF[0]} {SHADE_OFF[1]})'
-METAL = ('#b9c4d3', '#8896ab', '#dfe6ef')
+METAL = ('#b9c4d3', '#8896ab', '#dfe6ef', '#7a879c')
 METAL_DARK = ('#6f7d93', '#55617a')
 BRAIN = ('#f7a3b7', '#df7792')
 ORGAN = ('#e2475a', '#b32c42')
@@ -45,11 +46,39 @@ def se(cx, cy, rx, ry, colors, rot=0):
     return [ellipse(cx + SHADE_OFF[0], cy + SHADE_OFF[1], rx, ry, colors[1], rotate=rot), ellipse(cx, cy, rx, ry, colors[0], rotate=rot)]
 
 
+FIST_ROWS = ((-14, -22), (-3, -24.5), (8, -23), (18.5, -18.5))     # (y, left end) of index, middle, ring, little
+
+
+def side_fist(thumb='up'):
+    """A fist seen from the side: the curled fingers in four rows facing left, the wrist going down at the right.
+    thumb: 'up' (thumbs up), 'fold' (lying on the index, pointing left) or 'pinch' (index and thumb forward with a gap).
+    Same finger width as the hands (about 12)."""
+    h = Hand()
+    h.body += blob((-10, -15, 9), (14, -14, 10), (16, 14, 12), (-8, 18, 10))
+    rows = [(y, x + 10) for y, x in FIST_ROWS[1:]] if thumb == 'pinch' else FIST_ROWS
+    for y, x in rows:
+        h.body += limb((x, y, 5.9), (0, y, 5.9))
+    for (y1, x1), (y2, x2) in zip(rows, rows[1:]):
+        h.seams += seg((max(x1, x2) + 4, (y1 + y2) / 2), (-1, (y1 + y2) / 2))
+    h.body += limb((12, 18, 12), (13, 40, 11))                            # wrist
+    if thumb == 'up':
+        h.body += limb((-7, -17, 9), (-11, -33, 7.8), (-11, -50, 6.8))
+        h.nails += oval(-14.4, -47.5, 2.7, 4.8)
+    elif thumb == 'fold':
+        h.front.append((limb((-4, -18, 8), (-16, -22, 7), (-27, -19, 6.3)),
+                        limb((-13, -21.5, 8.4), (-27, -19, 7.7))))
+    else:
+        h.body += limb((-2, -15, 6.1), (-20, -26, 5.9), (-39, -25, 5.5))     # index, forward
+        h.front.append((limb((-6, -8, 8), (-22, -6, 7), (-38, -7, 6.3)),
+                        limb((-18, -6.5, 8.4), (-38, -7, 7.7))))
+    h.palm = (8, -2, 18)
+    return h
+
+
 def fist(colors, box):
-    """The fist of the hand engine (fingers towards the left), fitted in box."""
-    pieces = hand(f='ffff', thumb='across')
-    G = place(rot=-90)
-    return render(pieces, fit(pieces, G, box, 3), colors)
+    """The side fist (fingers towards the left), fitted in box."""
+    h = side_fist('fold')
+    return render(h, fit(h, I, box, 3), colors)
 
 
 # ---------------------------------------------------------------- arms and legs

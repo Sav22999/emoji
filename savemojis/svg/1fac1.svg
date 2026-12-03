@@ -9,8 +9,8 @@
   <rect x="59" y="43" width="31.26" height="10" rx="5" fill="#f7d9de" transform="rotate(138.81 64 48)"/>
   <rect x="62" y="46.5" width="31.26" height="10" rx="5" fill="#dfb2bc" transform="rotate(41.19 67 51.5)"/>
   <rect x="59" y="43" width="31.26" height="10" rx="5" fill="#f7d9de" transform="rotate(41.19 64 48)"/>
-  <path d="M39 76.41A18 18 0 0 1 48 92A2 2 0 0 1 44 92A14 14 0 0 0 37 79.88A2 2 0 0 1 39 76.41Z" fill="#d8647e"/>
-  <path d="M80 92A18 18 0 0 1 89 76.41A2 2 0 0 1 91 79.88A14 14 0 0 0 84 92A2 2 0 0 1 80 92Z" fill="#d8647e"/>
+  <path d="M39 76.4C44.6 79.6 48 85.6 48 92C48 93.1 47.1 94 46 94C44.9 94 44 93.1 44 92C44 87 41.3 82.4 37 79.9C36 79.3 35.7 78.1 36.3 77.1C36.8 76.2 38 75.9 39 76.4Z" fill="#d8647e"/>
+  <path d="M80 92C80 85.6 83.4 79.6 89 76.4C90 75.9 91.2 76.2 91.7 77.1C92.3 78.1 92 79.3 91 79.9C86.7 82.4 84 87 84 92C84 93.1 83.1 94 82 94C80.9 94 80 93.1 80 92Z" fill="#d8647e"/>
   <ellipse cx="30" cy="54" rx="6" ry="12" fill="#ffffff" fill-opacity="0.5" transform="rotate(25 30 54)"/>
   <ellipse cx="94" cy="54" rx="5" ry="10" fill="#ffffff" fill-opacity="0.4" transform="rotate(25 94 54)"/>
 </svg>
