@@ -2,6 +2,7 @@
 
 | File | What | Version | Licence |
 |---|---|---|---|
+| `savemojis-color.woff2` | **SavEmojis Color**, the default style of the add-on: an original emoji font made for it (COLRv0 + COLRv1 + OpenType-SVG), built in the [SavEmojis Color project](https://github.com/Sav22999/emoji/tree/savemojis-color/savemojis) | 1.0 (Emoji 18.0) | Font: [SIL Open Font License 1.1](https://openfontlicense.org) — see `OFL-savemojis-color.txt`; drawings: CC BY 4.0 |
 | `twemoji.ttf` | Twemoji, colour font (COLRv0) built from the SVG files of [jdecked/twemoji](https://github.com/jdecked/twemoji) by `tools/build-twemoji-font.py` | 17.0.3 (Emoji 17.0) | Graphics © Twitter, Inc. and other contributors, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE-twemoji-graphics.txt` |
 | `notocoloremoji.ttf` | [Noto Color Emoji](https://github.com/googlefonts/noto-emoji) (COLRv1 with an SVG fallback), from [google/fonts](https://github.com/google/fonts/tree/main/ofl/notocoloremoji) | 2.055 (Emoji 18.0) | [SIL Open Font License 1.1](https://openfontlicense.org) — see `OFL-noto-color-emoji.txt` |
 | `openmojicolor.ttf`, `openmojiblack.ttf` | [OpenMoji](https://openmoji.org) | 17.0 (Emoji 17.0) | [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |

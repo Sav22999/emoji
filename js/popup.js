@@ -7,7 +7,7 @@ import {ext, platform, store, storage, openPage, getShortcut, setShortcut, canIn
 import {loadEmojis, search, render, key, TONES} from './core/emoji-data.js';
 import {loadStrings, t, translatePage, LANGUAGES, languageName, matchLanguage} from './core/strings.js';
 import {loadAll, view, flag, withSize, normalise, defaults, addMostUsed, cleanMostUsed, saveSettings, LIMITS, MIN_ROWS,
-    ICONS, MOST_USED_MAX} from './core/settings.js';
+    ICONS, MOST_USED_MAX, FONTS} from './core/settings.js';
 
 const $ = (id) => document.getElementById(id);
 const uiLanguage = matchLanguage(ext.i18n?.getUILanguage?.() || navigator.language);
@@ -550,13 +550,16 @@ async function buildSettings() {
 
     // emoji style: the same emoji drawn with every font, like the skin tones
     const fontBox = $('set-font');
-    ['twemoji', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default'].forEach((font, i) => {
+    // SavEmojis Color first (the default); the others keep their saved number
+    ['savemojis', 'twemoji', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default'].forEach((font) => {
         const b = document.createElement('button');
         b.type = 'button';
-        b.dataset.value = i;
+        b.dataset.value = FONTS.indexOf(font);
         b.className = `font-${font}`;
         b.textContent = '😀';
-        const label = t(`select-${font}-emoji`);
+        // Twemoji was "(Recommended)" in 3.x: the translations still say so, SavEmojis Color is now the recommended one
+        let label = t(`select-${font}-emoji`);
+        if (font === 'twemoji') label = label.replace(/\s*[(（][^)）]*[)）]\s*$/, '');
         b.title = label;
         b.setAttribute('aria-label', label);
         fontBox.append(b);

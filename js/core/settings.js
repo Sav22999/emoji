@@ -12,7 +12,8 @@
 
 import {storage} from './platform.js';
 
-export const FONTS = ['twemoji', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default'];
+// the index is what is saved (3.x compatible): new fonts are added at the end
+export const FONTS = ['twemoji', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default', 'savemojis'];
 export const SIZES = ['very-small', 'small', 'normal', 'big', 'very-big'];
 /** per size: the columns and rows the window can hold (as in 3.x) */
 export const LIMITS = [
@@ -31,7 +32,7 @@ const yes = (value) => Number(value) === 0;
 
 export function defaults(uiLanguage) {
     return {
-        theme: 0, columns: 2, rows: 2, size: 2, font: 0, auto_close: 1, skin_tone: 0, multi_copy: 1, extension_icon: 0,
+        theme: 0, columns: 2, rows: 2, size: 2, font: 5, auto_close: 1, skin_tone: 0, multi_copy: 1, extension_icon: 0,
         language: uiLanguage, space_emoji: 0, insert_directly_emoji: 1, keyboard_shortcut: 'Ctrl+Alt+A',
     };
 }

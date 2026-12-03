@@ -7,6 +7,7 @@
 import {LANGUAGE_FOLDERS} from './emoji-data.js';
 
 const NEW = {
+    'select-savemojis-emoji': 'SavEmojis Color (Recommended)',
     'button-system': 'System',
     'button-clear-most-used': 'Clear the most used emojis',
     'label-skin-tone-hint': 'Right-click an emoji with the dot to choose its skin tone',
