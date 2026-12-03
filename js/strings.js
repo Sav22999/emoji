@@ -94,6 +94,19 @@ settings_strings[lang]["label-alt-shift-win"] = "Alt + Shift";
 settings_strings[lang]["label-alt-shift-mac"] = "Option ⌥ + Shift ⇧";
 settings_strings[lang]["label-alt-shift-linux"] = "Alt + Shift";
 
+settings_strings[lang]["button-system"] = "System";
+settings_strings[lang]["button-clear-most-used"] = "Clear the most used emojis";
+settings_strings[lang]["label-skin-tone-hint"] = "Right-click an emoji with the dot to choose its skin tone";
+settings_strings[lang]["label-release-notes"] = "What's new";
+settings_strings[lang]["label-insert-not-here"] = "Here the emoji is only copied: open the pop-up from a page (or from a message you are writing) to insert it";
+settings_strings[lang]["label-insert-failed"] = "Copied: no text field was selected in the page";
+settings_strings[lang]["label-data"] = "Your data";
+settings_strings[lang]["label-support"] = "Support Emoji";
+settings_strings[lang]["button-website"] = "Website";
+settings_strings[lang]["button-review"] = "Review";
+settings_strings[lang]["button-sure"] = "Are you sure?";
+settings_strings[lang]["label-shortcut-not-available"] = "Change it from the page of the extensions of your browser";
+
 other_strings[lang] = {};
 other_strings[lang]["label-no-most-used-emojis"] = "<span {{properties}}>😬</span> No most used emojis";
 other_strings[lang]["label-no-emojis-found"] = "<span {{properties}}>😟</span> No emojis found";

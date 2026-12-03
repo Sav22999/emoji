@@ -28,7 +28,12 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Glad Ansigt',
-        'Smiley Ansigt'
+        'Smiley Ansigt',
+        'ansigt',
+        'glad',
+        'grinende ansigt',
+        'smilende ansigt',
+        'smiley'
     ],
     '😃': [
         'Grinning ansigt med store øjne',
@@ -37,7 +42,15 @@ emojis_language[lang][2] = {
         '::D:',
         'Glad Ansigt',
         'Smiley Ansigt',
-        'Smilende ansigt med Open Mouth'
+        'Smilende ansigt med Open Mouth',
+        'åben mund',
+        'ansigt',
+        'glad',
+        'grin',
+        'grinende ansigt med store øjne',
+        'smiler',
+        'smiley',
+        'store øjne'
     ],
     '😄': [
         'Grinning Ansigt med Smilende Øjne',
@@ -46,13 +59,28 @@ emojis_language[lang][2] = {
         'Glad Ansigt',
         'Smiley Ansigt',
         'Grinning Ansigt Med Squinting Øjne',
-        'Smilende ansigt med Open Mouth og Smiling Øjne'
+        'Smilende ansigt med Open Mouth og Smiling Øjne',
+        'ansigt',
+        'glad',
+        'grinende ansigt med smilende øjne',
+        'smil',
+        'smileøjne',
+        'smiley'
     ],
     '😁': [
         'Lysende ansigt med Smilende øjne',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Ansigt med Smilende Øjne'
+        'Grinning Ansigt med Smilende Øjne',
+        'ansigt',
+        'glad',
+        'grin',
+        'grinende',
+        'smilende øjne',
+        'smiley',
+        'strålende',
+        'tænder',
+        'tandsmil'
     ],
     '😆': [
         'Grinning Squinting Ansigt',
@@ -63,7 +91,20 @@ emojis_language[lang][2] = {
         'Lukket-Øjne Smile',
         'Lating',
         'Grinning Ansigt Med Stærkt Lukkede Øjne',
-        'Smilende ansigt med åben Mouth og stramt lukkede øjne'
+        'Smilende ansigt med åben Mouth og stramt lukkede øjne',
+        'åben mund',
+        'ansigt',
+        'glad',
+        'grin',
+        'grinende',
+        'grineren',
+        'hahaha',
+        'lol',
+        'lukkede øjne',
+        'morsomt',
+        'sjovt',
+        'smil',
+        'stort smil'
     ],
     '😅': [
         'Grinning Ansigt med Sved',
@@ -71,12 +112,32 @@ emojis_language[lang][2] = {
         'Motion',
         'Glad Sved',
         'Grinning Ansigt med Squinting Øjne og Sweat Drop',
-        'Smilende ansigt med åben Mouth og kold sved'
+        'Smilende ansigt med åben Mouth og kold sved',
+        'åben mund',
+        'ansigt',
+        'grine',
+        'grinende ansigt med sveddråbe',
+        'lettet',
+        'smilende ansigt med åben mund og koldsved',
+        'stress',
+        'stresset',
+        'sved'
     ],
     '🤣': [
-        'ROFL',
+        'Ruller rundt på gulvet af grin',
         ':rofl:',
-        'Rullende på gulvet Lating'
+        'Rullende på gulvet Lating',
+        'ansigt',
+        'græder af grin',
+        'griner',
+        'gulv',
+        'hahaha',
+        'hylende morsomt',
+        'ler',
+        'lol',
+        'morsomt',
+        'ruller',
+        'sjovt'
     ],
     '😂': [
         'Ansigt med Tears af Glæde',
@@ -84,14 +145,29 @@ emojis_language[lang][2] = {
         'Lating',
         'Lating Græder',
         'Latende Tårer',
-        'LOL'
+        'LOL',
+        'ansigt',
+        'ansigt med glædestårer',
+        'glad',
+        'glæde',
+        'græder af grin',
+        'grineren',
+        'haha',
+        'hahaha',
+        'hylende morsomt',
+        'morsomt',
+        'sjov',
+        'tårer'
     ],
     '🙂': [
         'Lidt Smilende Ansigt',
         ':smile:',
         '::):',
         'Lidt Glad',
-        'Dette Er Fint'
+        'Dette Er Fint',
+        'ansigt',
+        'let smilende ansigt',
+        'smil'
     ],
     '🙃': [
         'Upside-Down Ansigt',
@@ -99,7 +175,10 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Nedad Ansigt'
+        'Upside Nedad Ansigt',
+        'ansigt',
+        'omvendt',
+        'på hovedet'
     ],
     '😉': [
         'Vinkende Ansigt',
@@ -107,7 +186,13 @@ emojis_language[lang][2] = {
         ':;):',
         'Vink',
         'Vink Ansigt',
-        'Blinke Ansigt'
+        'Blinke Ansigt',
+        'ansigt',
+        'ansigt der blinker',
+        'blink',
+        'blink med øjet',
+        'blinkende ansigt',
+        'flirt'
     ],
     '😊': [
         'Smilende ansigt med Smilende øjne',
@@ -115,19 +200,34 @@ emojis_language[lang][2] = {
         ':^^:',
         'Glad Ansigt',
         'Smil',
-        'Smiley Ansigt'
+        'Smiley Ansigt',
+        'ansigt',
+        'smil med smileøjne',
+        'smilende ansigt og øjne',
+        'smileøjne'
     ],
     '😇': [
         'Smilende ansigt med Halo',
         ':smiling_angel:',
         'Engel',
-        'Halo'
+        'Halo',
+        'glorie',
+        'smil',
+        'smilende ansigt med glorie',
+        'uskyldig'
     ],
     '🥰': [
         'Smilende ansigt med hjerter',
         ':smiling_hearts:',
         'I Kærlighed Ansigt',
-        'Smilende ansigt med Smilende øjne og tre hjerter'
+        'Smilende ansigt med Smilende øjne og tre hjerter',
+        'ansigt',
+        'elsker',
+        'forelsket',
+        'forgude',
+        'kærlighed',
+        'smilende ansigt med tre hjerter',
+        'være lun på'
     ],
     '😍': [
         'Smilende ansigt med hjerte - øjne',
@@ -137,7 +237,12 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Hjerte Øjne',
         'Hjerte Ansigt',
-        'Smilende ansigt med hjerteformet øjne'
+        'Smilende ansigt med hjerteformet øjne',
+        'ansigt',
+        'forelsket',
+        'hjerteøjne',
+        'hjerter',
+        'smilende ansigt med hjerteøjne'
     ],
     '🤩': [
         'Stjerne-Struck',
@@ -147,7 +252,13 @@ emojis_language[lang][2] = {
         'Stjerneklar Eyed',
         'Wow Ansigt',
         'Ansigt Med Starry Eyes',
-        'Grinning Ansigt med Star Eyes'
+        'Grinning Ansigt med Star Eyes',
+        'ansigt',
+        'benovet',
+        'fantastisk',
+        'leende',
+        'øjne',
+        'stjerne'
     ],
     '😘': [
         'Ansigt blæser et kys',
@@ -158,7 +269,10 @@ emojis_language[lang][2] = {
         'Blæse Et Kys',
         'Blæsende Kys',
         'Kysser',
-        'Ansigt Kaste et kys'
+        'Ansigt Kaste et kys',
+        'ansigt',
+        'kyssende ansigt',
+        'sender kys'
     ],
     '😗': [
         'Kysser Ansigt',
@@ -168,7 +282,10 @@ emojis_language[lang][2] = {
         '::-*:',
         'Ænder Ansigt',
         'Kissy Face',
-        'Fløjtning'
+        'Fløjtning',
+        'ansigt',
+        'kysseansigt',
+        'kysser'
     ],
     '☺️': [
         'Smilende Ansigt',
@@ -176,13 +293,20 @@ emojis_language[lang][2] = {
         'Glad Ansigt',
         'Smiley Ansigt',
         'Smilende',
-        'Hvid Smilende Ansigt'
+        'Hvid Smilende Ansigt',
+        'afslappet',
+        'smil',
+        'tilpas'
     ],
     '😚': [
         'Kys ansigt med lukkede øjne',
         ':kissing_face:',
         'Kys Ansigt',
-        'Kissy Face'
+        'Kissy Face',
+        'ansigt',
+        'kys',
+        'kysseansigt med lukkede øjne',
+        'lukkede øjne'
     ],
     '😙': [
         'Kys ansigt med Smilende Øjne',
@@ -190,7 +314,11 @@ emojis_language[lang][2] = {
         'Kys Ansigt',
         'Kissy',
         'Fløjt',
-        'Fløjtning'
+        'Fløjtning',
+        'ansigt',
+        'kys',
+        'kysseansigt med smilende øjne',
+        'smilende øjne'
     ],
     '😋': [
         'Ansigt Besparelse Mad',
@@ -199,7 +327,13 @@ emojis_language[lang][2] = {
         'Sulten',
         'Smilende Ansigt Licking Læber',
         'Ansigt At Gemme Lækker Mad',
-        'Yum Yum'
+        'Yum Yum',
+        'ansigt',
+        'god mad',
+        'lækkert',
+        'mæt',
+        'nydende ansigt',
+        'smil'
     ],
     '😛': [
         'Ansigt med tunge',
@@ -208,7 +342,10 @@ emojis_language[lang][2] = {
         'Cheeky',
         'Tunge Ansigt',
         'Tongue-Out',
-        'Ansigt med Stuck-Out tunge'
+        'Ansigt med Stuck-Out tunge',
+        'ansigt',
+        'ansigt med tungen ude',
+        'række tunge'
     ],
     '😜': [
         'Blinke ansigt med tunge',
@@ -217,16 +354,27 @@ emojis_language[lang][2] = {
         'Skøre',
         'Skøre Ansigt',
         'Bølger Ansigt Med Stuck-Out Tunge',
-        'Ansigt med Stuck-Out tunge og Winking Øje'
+        'Ansigt med Stuck-Out tunge og Winking Øje',
+        'ansigt med tungen ude og blinkende øje',
+        'blink',
+        'blinke',
+        'drille',
+        'række tunge'
     ],
     '🤪': [
-        'Zany Face',
+        'Skørt ansigt',
         ':crazy_face:',
         'Skøre Øjne',
         'Ophævet',
         'Vilde',
         'Goofy Face',
-        'Grinning ansigt med en stor og en lille øje'
+        'Grinning ansigt med en stor og en lille øje',
+        'ansigt',
+        'fjoget',
+        'fjollet',
+        'lille',
+        'øje',
+        'stort'
     ],
     '😝': [
         'Kæmpende ansigt med tunge',
@@ -234,7 +382,10 @@ emojis_language[lang][2] = {
         ':xP:',
         'Tunge Ud',
         'Ansigt med Stuck Out tunge og stramt lukket øjne',
-        'Ansigt med Stuck-Out tunge og Stærkt lukket øjne'
+        'Ansigt med Stuck-Out tunge og Stærkt lukket øjne',
+        'ansigt',
+        'ansigt med tungen ude og sammenknebne øjne',
+        'rækker tunge'
     ],
     '🤑': [
         'Money-Mouth Ansigt',
@@ -243,7 +394,11 @@ emojis_language[lang][2] = {
         '::$:',
         'Dollar Sign Eyes',
         'Penge Ansigt',
-        'Rig'
+        'Rig',
+        'ansigt',
+        'ansigt med dollartegn',
+        'mund',
+        'penge'
     ],
     '🤗': [
         'Graver Ansigt',
@@ -251,16 +406,27 @@ emojis_language[lang][2] = {
         'Kniv',
         'Gravning',
         'Bugserbåde',
-        'Glad Ansigt Med Hugging Hænder'
+        'Glad Ansigt Med Hugging Hænder',
+        'ansigt',
+        'knus',
+        'knuser',
+        'kram',
+        'kramme',
+        'krammende ansigt'
     ],
     '🤭': [
         'Ups',
         ':oops:',
         'Ansigt med hånd over Mouth',
-        'Smilende ansigt med Smilende øjne og hånd dækker Mouth'
+        'Smilende ansigt med Smilende øjne og hånd dækker Mouth',
+        'ansigt',
+        'ansigt med hånd over munden',
+        'fnis',
+        'hihi',
+        'overrasket'
     ],
     '🤫': [
-        'Shh',
+        'Tyssende ansigt',
         ':shushing_face:',
         'Skub',
         'Lukker Ansigt',
@@ -268,7 +434,10 @@ emojis_language[lang][2] = {
         'Stille',
         'Tavshed',
         'Lydløs',
-        'Ansigt med Finger dækker lukkede læber'
+        'Ansigt med Finger dækker lukkede læber',
+        'ansigt',
+        'shh',
+        'tysse'
     ],
     '🤔': [
         'Hvad',
@@ -278,7 +447,11 @@ emojis_language[lang][2] = {
         'Tænker Ansigt',
         'Chin Tommelfinger',
         'Tænker',
-        'Kaste Skygge'
+        'Kaste Skygge',
+        'ansigt',
+        'spekulerer',
+        'tænkende',
+        'tanker'
     ],
     '🤐': [
         'Postnummer',
@@ -289,29 +462,62 @@ emojis_language[lang][2] = {
         'Læber Forseglet',
         'Forseglede Læber',
         'Zip Det',
-        'Ansigt med en lynlås Mouth'
+        'Ansigt med en lynlås Mouth',
+        'ansigt',
+        'ansigt med lynlåsmund',
+        'hemmelighed',
+        'lynlås',
+        'mund',
+        'mund lukket',
+        'siger intet',
+        'stille',
+        'tavs'
     ],
     '🤨': [
         'Ansigt med hævet øjenbryn',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'Klippen',
-        'Ansigt Med Hævet Øjenbryn',
-        'Ansigt med Én Øjenbryg Hævet'
+        'Ansigt med Én Øjenbryg Hævet',
+        'ansigt',
+        'elevatorblik',
+        'hævet øjenbryn',
+        'hmm',
+        'løftede øjenbryn',
+        'mistro',
+        'overrasket',
+        'skepsis',
+        'skeptisk'
     ],
     '😐': [
         'Neutral Ansigt',
         ':neutral_face:',
         ':|',
         'Ansigt Med Lige Mundhed',
-        'Lige Ansigt'
+        'Lige Ansigt',
+        'ansigt',
+        'ikke sjovt',
+        'ingen kommentar',
+        'neutralt ansigt',
+        'pokeransigt',
+        'udtryksløst',
+        'uimponeret'
     ],
     '😑': [
         'Udtryksfri Ansigt',
         ':expressionless_face:',
         '-_-',
         'Ansigt Med Lige Mundhed',
-        'Lige Ansigt'
+        'Lige Ansigt',
+        'ansigt',
+        'ikke glad',
+        'ingen kommentar',
+        'nej',
+        'pokeransigt',
+        'udtryksløst ansigt',
+        'uimponeret',
+        'whatever',
+        'wtf'
     ],
     '😶': [
         'Ansigt Uden Mundhed',
@@ -319,7 +525,12 @@ emojis_language[lang][2] = {
         'Tom Ansigt',
         'Mundløs',
         'Tavshed',
-        'Lydløs'
+        'Lydløs',
+        'ansigt',
+        'ansigt uden mund',
+        'mund',
+        'stille',
+        'tavs'
     ],
     '😏': [
         'Smirkende Ansigt',
@@ -327,7 +538,10 @@ emojis_language[lang][2] = {
         'Flirtende',
         'Seksuel Ansigt',
         'Smug Ansigt',
-        'Foreslået Smil'
+        'Foreslået Smil',
+        'ansigt',
+        'ansigt med smørret grin',
+        'smørret'
     ],
     '😒': [
         'Unamused Ansigt',
@@ -335,13 +549,22 @@ emojis_language[lang][2] = {
         'Utilfreds',
         'Meh',
         'Side-Øje',
-        'Uimponeret'
+        'Uimponeret',
+        'ansigt',
+        'ikke glad',
+        'sur',
+        'whatever'
     ],
     '🙄': [
         'Ansigt med rullende øjne',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'ansigt',
+        'det hvide ud af øjnene',
+        'øjne',
+        'okay så',
+        'rullende'
     ],
     '😬': [
         'Grimacing Ansigt',
@@ -350,20 +573,31 @@ emojis_language[lang][2] = {
         'Eek',
         'Fod I Bjerget',
         'Nervesystemet',
-        'Snapchat Mutual #1 Bedste Ven'
+        'Snapchat Mutual #1 Bedste Ven',
+        'ansigt',
+        'lave grimasse',
+        'sammenbidt ansigt'
     ],
     '🤥': [
         'Liggende Ansigt',
         ':lying_face:',
         'Liar',
         'Lang Næse',
-        'Pinocchio'
+        'Pinocchio',
+        'ansigt',
+        'løgn',
+        'løgneransigt',
+        'lyver'
     ],
     '😌': [
-        'Relieved Face',
+        'Lettet ansigt',
         ':relieved_face:',
         'Indhold',
-        'Forpagtet'
+        'Forpagtet',
+        'ansigt',
+        'fred',
+        'lettelse',
+        'ro'
     ],
     '😔': [
         'Beklager',
@@ -373,33 +607,64 @@ emojis_language[lang][2] = {
         'Trist',
         'Sadface',
         'Sorg',
-        'Trist Pensiv Ansigt'
+        'Trist Pensiv Ansigt',
+        'ansigt',
+        'eftertænksom',
+        'eftertænksomt ansigt',
+        'nedslået'
     ],
     '😪': [
         'Søvnfuld Ansigt',
         ':sleepy_face:',
         'Side-Riv',
-        'Snot Boble'
+        'Snot Boble',
+        'ansigt',
+        'dyb søvn',
+        'græder',
+        'ked af det',
+        'søvnigt ansigt',
+        'træt'
     ],
     '🤤': [
-        'Saliva',
+        'Savlende ansigt',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'ansigt',
+        'savl',
+        'savler'
     ],
     '😴': [
         'Søvn Ansigt',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
-        'Søvn Ansigt',
         'Snorken',
-        'Zzz Ansigt'
+        'Zzz Ansigt',
+        'ansigt',
+        'godnat',
+        'sengetid',
+        'sove',
+        'sovende ansigt',
+        'søvn',
+        'søvnig',
+        'træt'
     ],
     '🥱': [
         'Gaben Ansigt',
         'træt',
-        ':yawning_face:'
+        ':yawning_face:',
+        'ansigt',
+        'gab',
+        'gabende ansigt',
+        'godnat',
+        'i seng',
+        'kedeligt',
+        'søvnig',
+        'uinteresseret',
+        'zz',
+        'zzz',
+        'zzzz'
     ],
     '😷': [
         'Ansigt med medicinsk maske',
@@ -410,7 +675,13 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Maske Ansigt',
         'Kirurgisk Maske',
-        'ill'
+        'ill',
+        'ansigt med mundbind',
+        'doktor',
+        'forkølet',
+        'læge',
+        'maske',
+        'mundbind'
     ],
     '🤒': [
         'Ansigt med termometer',
@@ -418,7 +689,9 @@ emojis_language[lang][2] = {
         ':sick:',
         ':ill:',
         'Ill',
-        'Syg'
+        'Syg',
+        'ansigt',
+        'termometer'
     ],
     '🤕': [
         'Ansigt med head-bandage',
@@ -429,7 +702,12 @@ emojis_language[lang][2] = {
         'Båndet Hoved',
         'Klumse',
         'Tilfældet',
-        'ill'
+        'ill',
+        'ansigt',
+        'ansigt med bandage',
+        'bandage',
+        'skade',
+        'smerte'
     ],
     '🤢': [
         'Kvalme Ansigt',
@@ -439,7 +717,11 @@ emojis_language[lang][2] = {
         'Grøn Ansigt',
         'Opkast',
         ':green:',
-        'ill'
+        'ill',
+        'ansigt med kvalme',
+        'bræk',
+        'kaste op',
+        'kvalme'
     ],
     '🤮': [
         'Ansigt Opkastning',
@@ -451,24 +733,44 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Øv',
-        'Spew',
         'Kaster Op',
         'Opkast',
         'Ansigt med åben Mouth Opkastning',
-        'ill'
+        'ill',
+        'ad',
+        'ansigt, der kaster op',
+        'bræk',
+        'brække sig',
+        'kaste op',
+        'knække sig',
+        'ulækkert'
     ],
     '🤧': [
         'Nysen Ansigt',
         'syg',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'forkølet',
+        'lommetørklæde',
+        'nys',
+        'nysende ansigt',
+        'nyser',
+        'prosit',
+        'pudser næse',
+        'sygdom'
     ],
     '🥵': [
         'Varmt Ansigt',
         ':hot_face:',
         'Overophedet Ansigt',
-        ':red:'
+        ':red:',
+        'feber',
+        'hedeslag',
+        'rød i hovedet',
+        'svede',
+        'svedende ansigt',
+        'varm'
     ],
     '🥶': [
         'Koldt Ansigt',
@@ -476,55 +778,108 @@ emojis_language[lang][2] = {
         'Kølig',
         'Kuldegysning',
         'Frysende Ansigt',
-        ':blue:'
+        ':blue:',
+        'blåfrossen',
+        'forfrysning',
+        'fryse',
+        'istap',
+        'kold'
     ],
     '🥴': [
         'Woozy Ansigt',
         ':woozy_face:',
         'Drik Ansigt',
-        'Ansigt med Une Øjne og Wavy Mouth'
+        'Ansigt med Une Øjne og Wavy Mouth',
+        'beruset',
+        'bølget mund',
+        'fuld',
+        'ørt ansigt',
+        'småfuld',
+        'svimmel',
+        'uens øjne'
     ],
     '😵': [
-        'Dizzy Face',
+        'Svimmelt ansigt',
         ':dizzy_face:',
         'Kryds Øjne Ansigt',
-        'Spiral Øjne Ansigt'
+        'Spiral Øjne Ansigt',
+        'ansigt',
+        'ør',
+        'svimmel'
     ],
     '🤯': [
         'Eksploderende Hoved',
         'boom',
         ':exploding_head:',
         'Sind Blown',
-        'Chokket ansigt med eksploderende hoved'
+        'Chokket ansigt med eksploderende hoved',
+        'chokeret',
+        'eksploderer',
+        'hoved',
+        'no way',
+        'overrasket',
+        'what'
     ],
     '🤠': [
         'Cowboy Hat Ansigt',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Ansigt',
-        'Ansigt med Cowboy Hat'
+        'Ansigt med Cowboy Hat',
+        'ansigt',
+        'ansigt med cowboyhat',
+        'cowboyhat',
+        'cowgirl',
+        'hat'
     ],
     '🥳': [
         'Fest Ansigt',
         ':partying_face:',
-        'Fest Ansigt',
-        'Ansigt med Party Horn og Party Hat'
+        'Ansigt med Party Horn og Party Hat',
+        'fejring',
+        'fest',
+        'festansigt',
+        'fødselsdag',
+        'hat',
+        'højt humør',
+        'hurra',
+        'nytår',
+        'tillykke',
+        'truthorn'
     ],
     '😎': [
         'Smilende ansigt med solbriller',
         ':smiling_face_with_sunglasses:',
         'Kølig',
         'Gensidig Bedste Venner (Snapchat)',
-        'Solbriller'
+        'Solbriller',
+        'cool',
+        'sej',
+        'smil med solbriller'
     ],
     '🤓': [
         'Nerd Ansigt',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'ansigt',
+        'briller',
+        'ekspert',
+        'fjollet',
+        'intelligent',
+        'klog',
+        'nørd',
+        'nørdansigt',
+        'smiley',
+        'talentfuld'
     ],
     '🧐': [
         'Ansigt med Monocle',
-        ':face_with_monocle:'
+        ':face_with_monocle:',
+        'ansigt med monokel',
+        'gammeldags',
+        'monokel',
+        'rig',
+        'skeptisk'
     ],
     '😕': [
         'Forvirret Ansigt',
@@ -532,43 +887,71 @@ emojis_language[lang][2] = {
         '::/:',
         '::S:',
         'Ikke-plukket',
-        'Puslespil'
+        'Puslespil',
+        'ansigt',
+        'ikke sikker',
+        'undskyld',
+        'utilfreds'
     ],
     '😟': [
         'Bekymret Ansigt',
         ':worried_face:',
         '::(:',
         'Trist',
-        'Sadface'
+        'Sadface',
+        'ansigt',
+        'bekymret',
+        'bekymring'
     ],
     '🙁': [
         'Lidt Svende Ansigt',
         ':slightly_frowning_face:',
         '::(:',
-        'Lidt Trist'
+        'Lidt Trist',
+        'ansigt',
+        'ked af det',
+        'lidt trist ansigt',
+        'trist'
     ],
     '☹️': [
         'Svimmelhed Ansigt',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'Hvid Krævende Ansigt'
+        'Hvid Krævende Ansigt',
+        'ansigt',
+        'ked af det',
+        'sur',
+        'trist'
     ],
     '😮': [
-        'Wow',
+        'Ansigt med åben mund',
         ':wow:',
         '::O:',
         'Åh mig!',
         'Ansigt med Open Mouth',
         'Åbn Mundhed',
-        'Overrasket Ansigt Med Open Mouth'
+        'Overrasket Ansigt Med Open Mouth',
+        'åben mund',
+        'ansigt',
+        'chokeret',
+        'måbe',
+        'overrasket',
+        'ubegribeligt',
+        'utroligt',
+        'wow'
     ],
     '😯': [
         'Neddæmpet Ansigt',
         ':husked_face:',
         '::O:',
         'Overraskelse',
-        'Overrasket Ansigt'
+        'Overrasket Ansigt',
+        'ansigt',
+        'forbavset',
+        'overrasket',
+        'stille ansigt',
+        'tavst ansigt'
     ],
     '😲': [
         'Chokket Ansigt',
@@ -577,7 +960,11 @@ emojis_language[lang][2] = {
         'Wow',
         'Fortryllet Ansigt',
         'Drik Ansigt',
-        'Gasping Ansigt'
+        'Gasping Ansigt',
+        'åh nej',
+        'chokeret',
+        'omg',
+        'overrasket ansigt'
     ],
     '😳': [
         'Skyllet Ansigt',
@@ -586,7 +973,29 @@ emojis_language[lang][2] = {
         'Blushing Ansigt',
         'Embarrasse',
         'Skam',
-        'Ansigt Med Bredt Åbne Øjne'
+        'Ansigt Med Bredt Åbne Øjne',
+        'omtumlet',
+        'ør',
+        'røde kinder',
+        'rødme',
+        'rødmende ansigt'
+    ],
+    '🫪': [
+        'Forvrænget ansigt',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'ængstelig',
+        'angst',
+        'chokeret',
+        'oppustet',
+        'overrasket',
+        'panik',
+        'sårbar'
     ],
     '🥺': [
         'Pleading Ansigt',
@@ -595,27 +1004,46 @@ emojis_language[lang][2] = {
         'Begynder',
         'Glansfulde Øjne',
         'Simp',
-        'Ansigt med Pleading Eyes'
+        'Ansigt med Pleading Eyes',
+        'ansigt',
+        'barmhjertighed',
+        'bede',
+        'bønfaldende ansigt',
+        'hundeøjne',
+        'trygle'
     ],
     '😦': [
         'Bekæmpelse af ansigt med åben Mouth',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Gaben'
+        'Gaben',
+        'åben mund',
+        'ansigt',
+        'måbende ansigt med åben mund',
+        'overrasket'
     ],
     '😧': [
-        'Anguished Face',
+        'Forpint ansigt',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'ansigt',
+        'lider',
+        'overrasket',
+        'smerte',
+        'utilfreds'
     ],
     '😨': [
-        'Scared',
+        'Bange ansigt',
         ':scared:',
         ':D::',
         'Fearful Ansigt',
-        'Overrasket'
+        'Overrasket',
+        'åh nej',
+        'ansigt',
+        'bekymret',
+        'frygt'
     ],
     '😰': [
         'Angst ansigt med sved',
@@ -623,21 +1051,37 @@ emojis_language[lang][2] = {
         'Blå Ansigt',
         'Bekymret Ansigt',
         'Nervøsitet Ansigt',
-        'Ansigt med Open Mouth og Kold Sweat'
+        'Ansigt med Open Mouth og Kold Sweat',
+        'åben mund',
+        'ansigt med åben mund og koldsved',
+        'blå i ansigtet',
+        'koldsved'
     ],
     '😥': [
         'Trist, men levet ansigt',
         ':sad_but_relieved_face:',
         '::(:',
         'Øjenbrynet Sved',
-        'Skuffet men levet ansigt'
+        'Skuffet men levet ansigt',
+        'ansigt',
+        'ked',
+        'lettet',
+        'nervøs',
+        'puha',
+        'skuffet',
+        'skuffet men lettet',
+        'tæt på'
     ],
     '😢': [
         'Græder Ansigt',
         ':crying_face:',
         '::(:',
         'Råber',
-        'Riv'
+        'Riv',
+        'ansigt',
+        'grædende ansigt',
+        'ked af det',
+        'tårer'
     ],
     '😭': [
         'Kraftigt Grædende Ansigt',
@@ -645,53 +1089,91 @@ emojis_language[lang][2] = {
         'Bawling',
         'Råber',
         'Trist Tårer',
-        'Sobbing'
+        'Sobbing',
+        'græde',
+        'hulke',
+        'stortude',
+        'stortudende ansigt',
+        'ulykkelig'
     ],
     '😱': [
         'Ansigt Screaming i frygt',
         ':face_screaming_in_fear:',
         'Hjem Alene',
         'Skrue',
-        'Screaming Ansigt'
+        'Screaming Ansigt',
+        'angst',
+        'skrigende ansigt',
+        'skriget'
     ],
     '😖': [
         'Konfunderet Ansigt',
         ':confounded_face:',
         'Bedragende Mundhed',
-        'Skrab Ansigt'
+        'Skrab Ansigt',
+        'ansigt',
+        'forbandet',
+        'forbistret ansigt',
+        'forvirret',
+        'frustreret',
+        'ked af det',
+        'vred'
     ],
     '😣': [
         'Vedvarende Ansigt',
         ':persevering_face:',
         'Hjælpless Ansigt',
-        'Skrab Øjne'
+        'Skrab Øjne',
+        'ansigt',
+        'hovedpine',
+        'koncentration',
+        'stædigt ansigt',
+        'udholdenhed'
     ],
     '😞': [
         'Skuffet Ansigt',
         ':disappointed_face:',
         '::(:',
         'Trist',
-        'Sadface'
+        'Sadface',
+        'ansigt',
+        'ked af det'
     ],
     '😓': [
         'Downcast Ansigt med Sved',
         ':downcast_face_with_sweat:',
         'Hårdt Arbejde',
         'Trist Svedtendens Ansigt',
-        'Ansigt med kold sved'
+        'Ansigt med kold sved',
+        'ansigt',
+        'ansigt med koldsved',
+        'bange',
+        'ked',
+        'nervøs'
     ],
     '😩': [
         'Weary Ansigt',
         ':weary_face:',
         'Horisontal Ansigt',
-        'Wailing'
+        'Wailing',
+        'ansigt',
+        'græde',
+        'nej',
+        'trist',
+        'udkørt',
+        'udmattet',
+        'ulykkelig'
     ],
     '😫': [
         'Træt Ansigt',
         ':tired_face:',
         'Udmattet',
         'Fed Op',
-        'Horisontal Ansigt'
+        'Horisontal Ansigt',
+        'ansigt',
+        'fortvivlet',
+        'gabe',
+        'nyse'
     ],
     '😤': [
         'Ansigt med Steam fra næse',
@@ -700,7 +1182,13 @@ emojis_language[lang][2] = {
         'Frustreret',
         'Gal Ansigt',
         'Dæmpning',
-        'Huffing Med Vrede Ansigt'
+        'Huffing Med Vrede Ansigt',
+        'fnysende ansigt',
+        'hånligt ansigt',
+        'jeg vandt',
+        'rasende',
+        'sur',
+        'vred'
     ],
     '😡': [
         'Kør Ansigt',
@@ -710,13 +1198,20 @@ emojis_language[lang][2] = {
         'Grumpy Ansigt',
         'Gal Ansigt',
         'Rød Ansigt',
-        ':red:'
+        ':red:',
+        'rasende',
+        'rød',
+        'surt ansigt',
+        'vred',
+        'vredt ansigt'
     ],
     '😠': [
         'Vred Ansigt',
         ':angry_face:',
         'Vred',
-        'Grumpy Ansigt'
+        'Grumpy Ansigt',
+        'ansigt',
+        'vredt ansigt'
     ],
     '🤬': [
         'Kløende',
@@ -729,21 +1224,53 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Ansigt Med Symboler Over Mouth',
         'Seriøs ansigt med symboler dækker Mouth',
-        ':red:'
+        ':red:',
+        'ansigt',
+        'ansigt med symboler på munden',
+        'bande',
+        'bandeord',
+        'svovle'
     ],
     '🥲': [
         'Smilende ansigt med rive',
-        ':smiling_face_with_tear:'
+        ':smiling_face_with_tear:',
+        'glad',
+        'lettet',
+        'rørt',
+        'smilende',
+        'smilende ansigt med tåre',
+        'smiley',
+        'stolt',
+        'taknemmelig',
+        'tåre'
     ],
     '😮‍💨': [
         'Ansigtsudånding',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'ånde ud',
+        'ansigt',
+        'ekshalerende',
+        'fløjt',
+        'hvisken',
+        'lettelse',
+        'pift',
+        'pyha',
+        'smiley',
+        'udåndende ansigt',
+        'udånding',
+        'udmattet'
     ],
     '😵‍💫': [
         'Ansigt med Spiral Eyes',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'ansigt med spiraløjne',
+        'hypnose',
+        'hypnotiseret',
+        'problemer',
+        'spiral',
+        'svimmel'
     ],
     '😶‍🌫️': [
         'Ansigt i skyer',
@@ -751,23 +1278,78 @@ emojis_language[lang][2] = {
         ':face_in_clouds:',
         'Brain Fog',
         'Glædelig',
-        'Tåge'
+        'Tåge',
+        'ansigt i sky',
+        'fraværende',
+        'hovedet i skyerne',
+        'tåget',
+        'ukoncentreret'
     ],
     '🥸': [
         'Forklædt Ansigt',
-        ':disguised_face:'
+        ':disguised_face:',
+        'ansigt',
+        'briller',
+        'maske',
+        'maskeret',
+        'moustache',
+        'næse',
+        'øjenbryn',
+        'overskæg',
+        'spion',
+        'udklædning'
     ],
     '🫠': [
         'Smeltning Ansigt',
-        ':melting_face:'
+        ':melting_face:',
+        'flov',
+        'flydende',
+        'forsvinde',
+        'haha',
+        'lol',
+        'opløse',
+        'pinlig',
+        'pinlig berørt',
+        'pinligt',
+        'sarkasme',
+        'sarkastisk',
+        'smelte',
+        'smeltende ansigt',
+        'smelter',
+        'varm',
+        'varme'
     ],
     '🫢': [
         'Ansigt med Open Eyes og Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'ærefrygt',
+        'bange',
+        'chok',
+        'forbavset',
+        'forbløffet',
+        'gisp',
+        'omg',
+        'overraskelse',
+        'pinlig',
+        'stille',
+        'utroligt'
     ],
     '🫣': [
         'Ansigt med Peeking Eye',
-        ':face_with_peeking_eye:'
+        ':face_with_peeking_eye:',
+        'angst',
+        'ansigt',
+        'bange',
+        'fascineret',
+        'flov',
+        'gemme',
+        'genert',
+        'kigge frem',
+        'kigge ud',
+        'pinlig',
+        'skjule',
+        'smugkigger',
+        'stirre'
     ],
     '🫡': [
         'Hilsen Ansigt',
@@ -775,32 +1357,119 @@ emojis_language[lang][2] = {
         'Militær',
         'Hær',
         'RAF',
-        'Flåden'
+        'Flåden',
+        'ansigt',
+        'ansigt, der gør honnør',
+        'der gør honnør',
+        'gøre honnør',
+        'held og lykke',
+        'hilsen',
+        'honnør',
+        'ja',
+        'ja frøken',
+        'ja frue',
+        'ja hr',
+        'javel frøken',
+        'javel frue',
+        'javel hr',
+        'ok',
+        'respekt',
+        'solskin'
     ],
     '🫥': [
         'Påsat Linje Ansigt',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'deprimeret',
+        'forsvinde',
+        'gemme',
+        'introvert',
+        'lige meget',
+        'ligeglad',
+        'skjule',
+        'skjult',
+        'stiplet linje ansigt',
+        'tja',
+        'usynlig',
+        'whatever'
     ],
     '🫤': [
         'Ansigt med Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        ':face_with_diagonal_mouth:',
+        'forvirret',
+        'frustreret',
+        'ligeglad',
+        'nåh',
+        'skeptisk',
+        'skrå',
+        'skuffet',
+        'tja',
+        'tvivl',
+        'uimponeret',
+        'usikker'
     ],
     '🥹': [
         'Ansigt Holding Tilbage Tører',
-        ':face_holding_back_tears:'
+        ':face_holding_back_tears:',
+        'beundre',
+        'flov',
+        'følelser',
+        'glædestårer',
+        'græde',
+        'modstå',
+        'nårh',
+        'pinligt',
+        'stolt',
+        'taknemmelig',
+        'tårer',
+        'trist'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Rystende ansigt',
+        ':shaking_face:',
+        'ansigt',
+        'chok',
+        'jordskælv',
+        'omg',
+        'overraskelse',
+        'panik',
+        'ryster',
+        'skør',
+        'vibrer',
+        'vibrerer',
+        'wow'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Ryster på hovedet vandret',
+        ':head_shaking_horizontally:',
+        'hovedrysten',
+        'nej'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Ryster på hovedet lodret',
+        ':head_shaking_vertically:',
+        'ja',
+        'nikke'
+    ],
+    '🫩': [
+        'Ansigt med poser under øjnene',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'ansigt',
+        'øjne',
+        'poser',
+        'søvnig',
+        'træt',
+        'udmattet'
     ],
     '😈': [
         'Smilende ansigt med horn',
@@ -810,7 +1479,12 @@ emojis_language[lang][2] = {
         'Glad Djævelen',
         'Lilla Djævel',
         'Rød Djævel',
-        ':purple:'
+        ':purple:',
+        'fantasi',
+        'glad lilla djævel',
+        'griner',
+        'smil',
+        'smilende djævel'
     ],
     '👿': [
         'Vred ansigt med horn',
@@ -821,44 +1495,74 @@ emojis_language[lang][2] = {
         'Lilla Goblin',
         'Trist Djævel',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'dæmon',
+        'horn',
+        'sur',
+        'sur lilla djævel'
     ],
     '🤡': [
         'Klovt Ansigt',
         ':clown_face:',
         'Uhyggelig Klovn',
         'Evil Clown',
-        'Scary Klovn'
+        'Scary Klovn',
+        'ansigt',
+        'klovn',
+        'klovneansigt'
     ],
     '👽': [
         'Udlænding',
         ':alien:',
-        'ET'
+        'ET',
+        'alien',
+        'rumvæsen',
+        'ufo'
     ],
     '👾': [
-        'Alien Monster',
+        'Alien-monster',
         ':alien_monster:',
         'Mellemrum Invader',
-        'Video Spil Monster'
+        'Video Spil Monster',
+        'alien',
+        'monster',
+        'rummet',
+        'rumvæsen',
+        'ufo'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Robot Ansigt'
+        'Robot Ansigt',
+        'ansigt',
+        'monster',
+        'robotansigt'
     ],
     '👹': [
-        'Ogre',
+        'Uhyre',
         ':ogre:',
         'Maske Ansigt',
         'Oni',
         'Rødt Monster',
         'Japansk Ogre',
-        ':red:'
+        ':red:',
+        'djævel',
+        'maske',
+        'monster',
+        'trold'
     ],
     '👻': [
         'Spøgelse',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'ansigt',
+        'eventyr',
+        'fantasi',
+        'farlig',
+        'fjollet',
+        'gespenst',
+        'monster',
+        'væsen'
     ],
     '🗣️': [
         'Højttaler Hoved',
@@ -867,7 +1571,12 @@ emojis_language[lang][2] = {
         'Replik',
         'Områb',
         'Taler hoved i Silhouette',
-        ':blue:'
+        ':blue:',
+        'ansigt',
+        'hoved',
+        'silhuet',
+        'tale',
+        'talende'
     ],
     '👤': [
         'Buste i Silhouette',
@@ -876,12 +1585,23 @@ emojis_language[lang][2] = {
         'Silhouette',
         'Bruger',
         'Personens silhuet',
-        ':blue:'
+        ':blue:',
+        'buste',
+        'buste i silhuet'
     ],
     '🫂': [
         'Folk Hugging',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'farvel',
+        'goddag',
+        'hej',
+        'knus',
+        'kram',
+        'omfavne',
+        'tak',
+        'trøste',
+        'venskab'
     ],
     '👥': [
         'Buster i Silhouette',
@@ -890,7 +1610,9 @@ emojis_language[lang][2] = {
         'Silhouettes',
         'Brugere',
         'Silhouette af to mennesker',
-        ':blue:'
+        ':blue:',
+        'buster',
+        'buster i silhuet'
     ]
 };
 /*people*/
@@ -899,32 +1621,59 @@ emojis_language[lang][3] = {
         'Baby',
         ':baby:',
         'Barn',
-        'Toddler'
+        'Toddler',
+        'dreng',
+        'menneske',
+        'nyfødt'
     ],
     '🧒{{skin_tone}}': [
         'Barn',
         ':child:',
-        'Køn Neutral Barn'
+        'Køn Neutral Barn',
+        'ungt menneske'
     ],
     '👧{{skin_tone}}': [
         'Pige',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'menneske',
+        'person',
+        'ung'
+    ],
+    '👦{{skin_tone}}': [
+        'Dreng',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'barn',
+        'menneske',
+        'person',
+        'ung'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Voksen',
         ':person:',
         'Køn Neutral Voksen',
-        'Voksen',
-        ':person:'
+        'person'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Person med skæg',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'fuldskæg',
+        'mand',
+        'mand med skæg',
+        'person',
+        'skæg'
     ],
     '🧑{{skin_tone}}‍🦰': [
         'Person: Rød Hår',
@@ -932,38 +1681,56 @@ emojis_language[lang][3] = {
         'Ingefær Person',
         'Person Rødhåret',
         'Person Med Rød Hår',
-        ':person:'
+        ':person:',
+        'person',
+        'rødt hår',
+        'voksen'
     ],
     '🧑{{skin_tone}}‍🦱': [
         'Person: Krøllet Hår',
         ':person_curly_hair:',
         'Person Med Krøllet Hår',
-        ':person:'
+        ':person:',
+        'krøllet hår',
+        'person',
+        'voksen'
     ],
     '🧑{{skin_tone}}‍🦳': [
         'Person: Hvide Hår',
         ':person_white_hair:',
         'Person Med Grå Hår',
-        ':person:'
+        ':person:',
+        'hvidt hår',
+        'person',
+        'voksen'
     ],
     '🧑{{skin_tone}}‍🦲': [
         'Person: Skald',
         ':person_bald:',
         'Person, Uden Hår',
-        ':person:'
+        ':person:',
+        'person',
+        'skaldet',
+        'voksen'
     ],
     '👱{{skin_tone}}': [
         'Person: Blond Hår',
         ':person_blond_hair:',
         'Person Med Blonde Hår',
-        ':person:'
+        ':person:',
+        'ansigt',
+        'blond',
+        'hår',
+        'lyshåret',
+        'menneske',
+        'person'
     ],
     '👨{{skin_tone}}': [
         'Mand',
         ':man:',
-        'Mand',
         'Moustache Mand',
-        ':man:'
+        'menneske',
+        'person'
     ],
     '🧔{{skin_tone}}‍♂️': [
         'Mennesk: Skæg',
@@ -971,7 +1738,10 @@ emojis_language[lang][3] = {
         'Skæg',
         'Bjørnet Mand',
         'Medbragt Person',
-        ':man:'
+        ':man:',
+        'fuldskæg',
+        'mand',
+        'mand med skæg'
     ],
     '👨{{skin_tone}}‍🦰': [
         'Man: Rød Hår',
@@ -979,46 +1749,68 @@ emojis_language[lang][3] = {
         'Ingefær Mand',
         'Man Redhead',
         'Mand Med Røde Hår',
-        ':man:'
+        ':man:',
+        'mand',
+        'menneske',
+        'person',
+        'rødt hår'
     ],
     '👨{{skin_tone}}‍🦱': [
         'Mand: Krøllet Hår',
         ':man_curly_hair:',
         'Mand Med Krøllet Hår',
-        ':man:'
+        ':man:',
+        'krøllet hår',
+        'mand',
+        'menneske',
+        'person'
     ],
     '👨{{skin_tone}}‍🦳': [
         'Mand: Hvide Hår',
         ':man_white_hair:',
         'Mand Med Grå Hår',
-        ':man:'
+        ':man:',
+        'hvidt hår',
+        'mand',
+        'menneske',
+        'person'
     ],
     '👨{{skin_tone}}‍🦲': [
         'Mand: Skald',
         ':man_bald:',
         'Mand Med Ingen Hår',
-        ':man:'
+        ':man:',
+        'mand',
+        'menneske',
+        'person',
+        'skaldet'
     ],
     '👱{{skin_tone}}‍♂️': [
         'Man: Blond Hår',
         ':man_blond_hair:',
         'Mand Med Blonde Hår',
-        ':man:'
+        ':man:',
+        'blond',
+        'lyshåret',
+        'mand'
     ],
     '👩{{skin_tone}}': [
         'Kvinde',
         ':woman:',
-        'Kvinde',
         'Klar',
         'Gul Kvinde',
-        ':woman:'
+        'menneske',
+        'person'
     ],
     '🧔{{skin_tone}}‍♀️': [
         'Kvinde: Skæg',
         ':woman_beard:',
         'Skæg',
         'Bjørnet Kvinde',
-        ':woman:'
+        ':woman:',
+        'fuldskæg',
+        'kvinde',
+        'kvinde med skæg'
     ],
     '👩{{skin_tone}}‍🦰': [
         'Kvinde: Rød Hår',
@@ -1026,58 +1818,85 @@ emojis_language[lang][3] = {
         'Ingefær Kvinde',
         'Woman Redhead',
         'Kvinde Med Rød Hår',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'menneske',
+        'person',
+        'rødt hår'
     ],
     '👩{{skin_tone}}‍🦱': [
         'Kvinde: Krøllet Hår',
         ':woman_curly_hair:',
         'Kvinde Med Krøllet Hår',
-        ':woman:'
+        ':woman:',
+        'krøllet hår',
+        'kvinde',
+        'menneske',
+        'person'
     ],
     '👩{{skin_tone}}‍🦳': [
         'Kvinder: Hvidt Hår',
         ':woman_white_hair:',
         'Kvinde Med Grå Hår',
-        ':woman:'
+        ':woman:',
+        'hvidt hår',
+        'kvinde',
+        'menneske',
+        'person'
     ],
     '👩{{skin_tone}}‍🦲': [
         'Kvinde: Sikket',
         ':woman_bald:',
         'Kvinde Med Ingen Hår',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'menneske',
+        'person',
+        'skaldet'
     ],
     '👱{{skin_tone}}‍♀️': [
         'Kvinde: Blond Hår',
         ':woman_blond_hair:',
         'Kvinde Med Blonde Hår',
-        ':woman:'
+        ':woman:',
+        'blond kvinde',
+        'blondine',
+        'kvinde',
+        'lyshåret'
     ],
     '👴{{skin_tone}}': [
         'Ældre Mand',
         ':older_man:',
         ':older:',
-        'Ældre Mand',
         'Grandpa',
         'Gammel Mand',
-        ':man:'
+        ':man:',
+        'mand',
+        'menneske'
     ],
     '👵{{skin_tone}}': [
         'Ældre Kvinde',
         ':older_woman:',
         ':older:',
-        'Ældre Kvinde',
         'Bedstemor',
         'Nanna',
         'Gammel Dame',
         'Gammel Kvinde',
-        ':woman:'
+        ':woman:',
+        'farmor',
+        'kvinde',
+        'menneske',
+        'mormor'
     ],
     '🧓{{skin_tone}}': [
         'Ældre Person',
         ':older_person:',
         ':older:',
         'Køn Neutral Ældre Voksne',
-        ':person:'
+        ':person:',
+        'ældre menneske',
+        'gammel person',
+        'voksen'
     ],
     '👼{{skin_tone}}': [
         'Baby Engel',
@@ -1085,32 +1904,55 @@ emojis_language[lang][3] = {
         'Engel',
         'Cherub',
         'Amor',
-        'Putto'
+        'Putto',
+        'baby',
+        'babyengel'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Julemand',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'eventyr',
+        'fantasi',
+        'jul',
+        'nisse',
+        'nissehue'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Julemandens kone',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'dame',
+        'fru julemand',
+        'jul',
+        'julekvinde',
+        'kvinde'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Julenisse',
         ':mx_clause:',
         'Person Jul',
-        ':person:'
+        ':person:',
+        'glædelig jul',
+        'god jul',
+        'jul',
+        'julemand',
+        'nisse',
+        'nissehue',
+        'person'
     ],
     '🤴{{skin_tone}}': [
         'Prins',
         ':price:',
-        ':man:'
+        ':man:',
+        'kongelig',
+        'kongesøn',
+        'krone',
+        'royal'
     ],
     '👸{{skin_tone}}': [
         'Prinsesse',
@@ -1118,12 +1960,23 @@ emojis_language[lang][3] = {
         'Blonde Pige',
         'Pige Med Krone',
         'Pige Med Tiara',
-        ':woman:'
+        ':woman:',
+        'dronning',
+        'eventyr',
+        'krone',
+        'menneske'
     ],
     '🫅{{skin_tone}}': [
         'Person med krone',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'adelig',
+        'dronning',
+        'konge',
+        'kongelig',
+        'krone',
+        'monark',
+        'royal'
     ],
     '👳{{skin_tone}}‍♂️': [
         'Mand Iført Turban',
@@ -1133,7 +1986,9 @@ emojis_language[lang][3] = {
         'Muslimsk',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'mand',
+        'mand med turban'
     ],
     '👳{{skin_tone}}‍♀️': [
         'Kvinde Iført Turban',
@@ -1143,7 +1998,9 @@ emojis_language[lang][3] = {
         'Muslimsk',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvinde med turban'
     ],
     '👳{{skin_tone}}': [
         'Person, Iført Turban',
@@ -1153,7 +2010,9 @@ emojis_language[lang][3] = {
         'Muslimsk',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'person',
+        'person med turban'
     ],
     '👲{{skin_tone}}': [
         'Person Med Skullcap',
@@ -1161,32 +2020,41 @@ emojis_language[lang][3] = {
         'Asiatisk Mand',
         'Mand Med Kinesisk Hætte',
         'Mand med Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'mand med kinesisk hat',
+        'menneske'
     ],
     '🧕{{skin_tone}}': [
         'Kvinde med tørklæde',
         ':woman_with_headscarf:',
         'Hijab',
         'Person med tørklæde',
-        ':woman:'
+        ':woman:',
+        'tørklæde'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Mand i Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Mand I Jakkesæt',
-        'Bryllup',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
         'Kvinde i Tuxedo',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Kvinde I Jakkesæt',
         'Bryllup',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvinde i smoking',
+        'smoking'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Mand i Tuxedo',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Mand I Jakkesæt',
+        'Bryllup',
+        ':man:',
+        'mand',
+        'mand i smoking',
+        'smoking'
     ],
     '🤵{{skin_tone}}': [
         'Person i Tuxedo',
@@ -1195,7 +2063,14 @@ emojis_language[lang][3] = {
         'Groom',
         'Person I Suit',
         'Bryllup',
-        ':person:'
+        ':person:',
+        'brudgom',
+        'festdeltager',
+        'festtøj',
+        'gom',
+        'person',
+        'person i smoking',
+        'smoking'
     ],
     '👰{{skin_tone}}‍♂️': [
         'Mand med slør',
@@ -1204,7 +2079,13 @@ emojis_language[lang][3] = {
         'Bryllup',
         'Brudegroom',
         'Ægteskab',
-        ':man:'
+        ':man:',
+        'brud',
+        'brudeslør',
+        'brudgom',
+        'mand',
+        'mand med brudeslør',
+        'mandlig brud'
     ],
     '👰{{skin_tone}}‍♀️': [
         'Kvinde med slør',
@@ -1214,7 +2095,11 @@ emojis_language[lang][3] = {
         'Brud',
         'Brud med slør',
         'Ægteskab',
-        ':woman:'
+        ':woman:',
+        'brudeslør',
+        'kvinde',
+        'kvinde med brudeslør',
+        'slør'
     ],
     '👰{{skin_tone}}': [
         'Person, Med Slør',
@@ -1222,36 +2107,85 @@ emojis_language[lang][3] = {
         ':veil:',
         'Bryllup',
         'Ægteskab',
-        ':person:'
+        ':person:',
+        'brud',
+        'brud med slør',
+        'brudeslør',
+        'person',
+        'person med brudeslør',
+        'slør'
     ],
     '👨{{skin_tone}}‍🍼': [
         'Mand Fodring Baby',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'amme',
+        'baby',
+        'der mader baby',
+        'far',
+        'made',
+        'mand',
+        'mand, der mader baby',
+        'nyfødt',
+        'person'
     ],
     '👩{{skin_tone}}‍🍼': [
         'Kvinde Feeding Baby',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'amme',
+        'baby',
+        'der mader baby',
+        'kvinde',
+        'kvinde, der mader baby',
+        'made',
+        'nyfødt',
+        'person',
+        'sutteflaske'
     ],
     '🧑{{skin_tone}}‍🍼': [
         'Person Fodring Baby',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'amme',
+        'baby',
+        'der mader baby',
+        'made',
+        'nyfødt',
+        'person',
+        'person, der mader baby',
+        'sutteflaske'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'hemmelig',
+        'krig',
+        'kriger',
+        'liste',
+        'maske',
+        'ninjakriger',
+        'person',
+        'skjult',
+        'soldat',
+        'stealth'
     ],
     '🫃{{skin_tone}}': [
         'Gravid Mand',
         ':pregnant_man:',
         ':pregnant:',
         'Graviditet',
-        ':man:'
+        ':man:',
+        'gravid',
+        'mæt',
+        'mand',
+        'mave',
+        'oppustet',
+        'overspise',
+        'overspisning'
     ],
     '🤰{{skin_tone}}': [
         'Gravid Kvinde',
@@ -1259,56 +2193,107 @@ emojis_language[lang][3] = {
         ':pregnant:',
         'Graviditet',
         'Gravid Lady',
-        ':woman:'
+        ':woman:',
+        'gravid',
+        'kvinde',
+        'mave',
+        'mor',
+        'vordende mor'
     ],
     '🫄{{skin_tone}}': [
         'Gravid Person',
         ':pregnant_person:',
         ':pregnant:',
         'Graviditet',
-        ':person:'
+        ':person:',
+        'gravid',
+        'mæt',
+        'mave',
+        'oppustet',
+        'overspise',
+        'overspisning'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Kvinde, der ammer',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'amme',
+        'amning',
+        'baby',
+        'bryst',
+        'der ammer',
+        'kvinde'
     ],
     '🦸{{skin_tone}}‍♂️': [
         'Mand Superhero',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'god',
+        'helt',
+        'mand',
+        'mandlig superhelt',
+        'superkraft'
     ],
     '🦸{{skin_tone}}‍♀️': [
         'Kvinde Superhero',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'god',
+        'helt',
+        'heltinde',
+        'kvinde',
+        'kvindelig superhelt',
+        'superkraft'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Superhelt',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'god',
+        'helt',
+        'heltinde',
+        'superheltinde',
+        'superkræfter',
+        'superkraft'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Mandlig superskurk',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'kriminel',
+        'mand',
+        'ond',
+        'skurk',
+        'superkraft'
     ],
     '🦹{{skin_tone}}‍♀️': [
         'Kvinde Supervillain',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'kriminel',
+        'kvinde',
+        'kvindelig superskurk',
+        'ond',
+        'skurk',
+        'superkraft'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Superskurk',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'kriminel',
+        'ond',
+        'person',
+        'skurk',
+        'superkræfter',
+        'superkraft'
     ],
     '🧙{{skin_tone}}‍♂️': [
         'Mand Mage',
@@ -1316,7 +2301,10 @@ emojis_language[lang][3] = {
         ':mage:',
         'Sorcerer',
         'Guide',
-        ':man:'
+        ':man:',
+        'magi',
+        'mand',
+        'mandlig magiker'
     ],
     '🧙{{skin_tone}}‍♀️': [
         'Kvinde Mage',
@@ -1325,107 +2313,194 @@ emojis_language[lang][3] = {
         'Heks',
         'Troldkarse',
         'Guide',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig magiker',
+        'magi',
+        'troldkvinde'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Magiker',
         ':person_mage:',
         ':mage:',
         'Guide',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'fantasi',
+        'fortrylle',
+        'fortryllelse',
+        'heks',
+        'hidkalde',
+        'magi',
+        'mand',
+        'rollespil',
+        'troldmand'
     ],
     '🧚{{skin_tone}}‍♂️': [
         'Mand Fe',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'magi',
+        'mand',
+        'mandlig fe'
     ],
     '🧚{{skin_tone}}‍♀️': [
         'Kvinde Fe',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig fe',
+        'magi'
     ],
     '🧚{{skin_tone}}': [
         'Person Fe',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'eventyr',
+        'fantasi',
+        'fe',
+        'magi',
+        'myte',
+        'sagn',
+        'Titania',
+        'vinger'
     ],
     '🧛{{skin_tone}}‍♂️': [
         'Man Vampyr',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'levende død',
+        'mandlig vampyr'
     ],
     '🧛{{skin_tone}}‍♀️': [
         'Kvinde Vampyr',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'kvindelig vampyr',
+        'levende død',
+        'vampyr'
     ],
     '🧛{{skin_tone}}': [
         'Person Vampyr',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'blod',
+        'Dracula',
+        'farlig',
+        'halloween',
+        'hugtænder',
+        'kostume',
+        'levende død',
+        'overnaturlig',
+        'tænder',
+        'udød',
+        'uhyggelig',
+        'vampyr'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Havmand',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'hav',
+        'mand',
+        'Triton'
     ],
     '🧜{{skin_tone}}‍♀️': [
         'Havfrue',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'hav',
+        'kvinde'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Havvæsen',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'eventyr',
+        'hav',
+        'havfolk',
+        'havfrue',
+        'havmand',
+        'havvæsener',
+        'sagn',
+        'sirene',
+        'trefork',
+        'under havet'
     ],
     '🧝{{skin_tone}}‍♂️': [
         'Mand Elf',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'elvermand',
+        'magi',
+        'mand'
     ],
     '🧝{{skin_tone}}‍♀️': [
         'Kvinde Elf',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'elverkvinde',
+        'kvinde',
+        'magi'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Elver',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'alf',
+        'fortryllende',
+        'fortryllet',
+        'legende',
+        'magi',
+        'myte',
+        'mytisk',
+        'sagn'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Mandlig magisk ånd',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'lampeånd',
+        'magi',
+        'mand'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Kvindelig magisk ånd',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'lampeånd',
+        'magi'
     ],
     '🧞': [
-        'Person Genie',
+        'Magisk ånd',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'ånden i lampen',
+        'fantasi',
+        'gnid på lampen',
+        'lampe',
+        'lampens ånd',
+        'magi',
+        'myte',
+        'mytisk',
+        'ønsker'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
+    '🕵{{skin_tone}}‍♂️': [
         'Mand Detektiv',
         ':man_detective:',
         ':detective:',
@@ -1436,9 +2511,14 @@ emojis_language[lang][3] = {
         'Sleuth eller Spy',
         '007',
         'Inspektør',
-        ':man:'
+        ':man:',
+        'detektiv',
+        'mand',
+        'mandlig detektiv',
+        'opdager',
+        'spion'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
+    '🕵{{skin_tone}}‍♀️': [
         'Kvinde Detektiv',
         ':woman_detective:',
         ':detective:',
@@ -1449,7 +2529,12 @@ emojis_language[lang][3] = {
         'Sleuth eller Spy',
         '007',
         'Inspektør',
-        ':woman:'
+        ':woman:',
+        'detektiv',
+        'kvinde',
+        'kvindelig detektiv',
+        'opdager',
+        'spion'
     ],
     '🕵{{skin_tone}}': [
         'Person Detektiv',
@@ -1462,7 +2547,9 @@ emojis_language[lang][3] = {
         'Sleuth eller Spy',
         '007',
         'Inspektør',
-        ':person:'
+        ':person:',
+        'detektiv',
+        'spion'
     ],
     '💂{{skin_tone}}‍♂️': [
         'Mand: Vagt',
@@ -1470,7 +2557,13 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britisk Guardsman',
         'Fod Guard',
-        ':man:'
+        ':man:',
+        'bevogtning',
+        'livgarde',
+        'mand',
+        'mandlig garder',
+        'sikkerhed',
+        'vagt'
     ],
     '💂{{skin_tone}}‍♀️': [
         'Kvinde: Vagt',
@@ -1478,7 +2571,13 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britisk Guardsman',
         'Fod Guard',
-        ':woman:'
+        ':woman:',
+        'bevogtning',
+        'kvinde',
+        'kvindelig garder',
+        'livgarde',
+        'sikkerhed',
+        'vagt'
     ],
     '💂{{skin_tone}}': [
         'Person: Vagt',
@@ -1486,7 +2585,11 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britisk Guardsman',
         'Fod Guard',
-        ':person:'
+        ':person:',
+        'garder',
+        'garderofficer',
+        'gardist',
+        'livgarde'
     ],
     '👮{{skin_tone}}‍♂️': [
         'Politibetjent',
@@ -1495,7 +2598,11 @@ emojis_language[lang][3] = {
         'Kop',
         'Politi',
         'Politikan',
-        ':man:'
+        ':man:',
+        'betjent',
+        'mand',
+        'mandlig politibetjent',
+        'politimand'
     ],
     '👮{{skin_tone}}‍♀️': [
         'Kvinde Politiofficer',
@@ -1504,7 +2611,17 @@ emojis_language[lang][3] = {
         'Kop',
         'Politi',
         'Politikvinden',
-        ':woman:'
+        ':woman:',
+        'arrestere',
+        'betjent',
+        'bøde',
+        'kvinde',
+        'kvindelig politibetjent',
+        'lov',
+        'lovgivning',
+        'politibetjent',
+        'stoppet af politiet',
+        'undercover'
     ],
     '👮{{skin_tone}}': [
         'Politibetjent',
@@ -1512,62 +2629,117 @@ emojis_language[lang][3] = {
         ':police_officer:',
         'Kop',
         'Politi',
-        ':person:'
+        ':person:',
+        'arrestere',
+        'betjent',
+        'bøde',
+        'lov',
+        'loven',
+        'lovgivning',
+        'stoppet af politiet',
+        'undercover'
     ],
     '👨{{skin_tone}}‍🚒': [
         'Mand Brandmand',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'brand',
+        'brandbil',
+        'brandmand',
+        'hjelm',
+        'mand'
     ],
     '👩{{skin_tone}}‍🚒': [
         'Kvinde Brandmand',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'brand',
+        'brandbil',
+        'hjelm',
+        'kvinde',
+        'kvindelig brandmand'
     ],
     '🧑{{skin_tone}}‍🚒': [
         'Person Brandmand',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'brandbil',
+        'brandfolk',
+        'brandmand'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Mandlig pilot',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'fly',
+        'mand',
+        'pilot'
     ],
     '👩{{skin_tone}}‍✈️': [
         'Kvinde Pilot',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'fly',
+        'kvinde',
+        'kvindelig pilot',
+        'pilot'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Pilot',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'fly',
+        'flyvemaskine',
+        'luftkaptajn'
     ],
     '👨{{skin_tone}}‍💻': [
         'Mand Teknolog',
         ':man_technologist:',
         ':technologist:',
-        'Mand Teknolog',
-        ':man:'
+        ':man:',
+        'computer',
+        'it',
+        'mand',
+        'mandlig IT-medarbejder',
+        'pc',
+        'programmør',
+        'skærm',
+        'software',
+        'teknologi',
+        'udvikler'
     ],
     '👩{{skin_tone}}‍💻': [
         'Kvinde Teknolog',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'computer',
+        'it',
+        'kvinde',
+        'kvindelig IT-medarbejder',
+        'pc',
+        'programmør',
+        'skærm',
+        'software',
+        'udvikler'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'It-medarbejder',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'koder',
+        'opfinder',
+        'programmør',
+        'software',
+        'teknolog',
+        'udvikler'
     ],
     '👨{{skin_tone}}‍🎤': [
         'Mand Singer',
@@ -1575,94 +2747,195 @@ emojis_language[lang][3] = {
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'entertainer',
+        'karaoke',
+        'mand',
+        'mandlig sanger',
+        'rock',
+        'sang',
+        'sanger',
+        'skuespiller',
+        'stjerne',
+        'synge'
     ],
     '👩{{skin_tone}}‍🎤': [
         'Kvinde Singer',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'entertainer',
+        'karaoke',
+        'kvinde',
+        'rock',
+        'sang',
+        'sangerinde',
+        'skuespiller',
+        'stjerne',
+        'synge'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Sanger',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'entertainer',
+        'popsanger',
+        'rock',
+        'rocksanger',
+        'sangsolist',
+        'skuespiller',
+        'stjerne'
     ],
     '👨{{skin_tone}}‍🎨': [
         'Mand Kunstner',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'billedkunstner',
+        'kreativ',
+        'kunstmaler',
+        'mandlig kunstner',
+        'palet',
+        'pensler'
     ],
     '👩{{skin_tone}}‍🎨': [
         'Kvinde Kunstner',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'billedkunstner',
+        'kunstmaler',
+        'kvinde',
+        'kvindelig kunstner',
+        'palet',
+        'pensler'
     ],
     '🧑{{skin_tone}}‍🎨': [
         'Personens Kunstner',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'kunstmaler',
+        'kunstner',
+        'maler',
+        'palet'
     ],
     '👷{{skin_tone}}‍♂️': [
         'Mand Construction Worker',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'arbejder',
+        'byggearbejder',
+        'byggeri',
+        'hammer',
+        'mand',
+        'mandlig bygningsarbejder'
     ],
     '👷{{skin_tone}}‍♀️': [
         'Kvinde Konstruktionsarbejder',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'arbejder',
+        'byggeri',
+        'bygningsarbejder',
+        'hammer',
+        'hjelm',
+        'kvinde',
+        'kvindelig bygningsarbejder'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Bygningsarbejder',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'arbejde',
+        'arbejder',
+        'bygge',
+        'byggearbejde',
+        'byggeri',
+        'genopbygge',
+        'hjelm',
+        'ombygge',
+        'person',
+        'reparation',
+        'reparere',
+        'sikkerhedshjelm'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Mandlig astronaut',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'astronaut',
+        'mand',
+        'raket',
+        'rumdragt',
+        'rumfartøj',
+        'rummet',
+        'rumskib'
     ],
     '👩{{skin_tone}}‍🚀': [
         'Kvinde Astronaut',
         ':woman_astronaut:',
         ':astronaut:',
         'Kvinde Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig astronaut',
+        'raket',
+        'rumdragt',
+        'rumfartøj',
+        'rummet',
+        'rumskib'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Astronaut',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'raket',
+        'rummand'
     ],
     '👨{{skin_tone}}‍🔬': [
         'Mand Forsker',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'forsker',
+        'mandlig forsker',
+        'naturvidenskab',
+        'naturvidenskabsmand',
+        'videnskab',
+        'videnskabsmand'
     ],
     '👩{{skin_tone}}‍🔬': [
         'Kvinde Videnskabsmand',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig forsker',
+        'naturvidenskab',
+        'videnskab',
+        'videnskabsmand'
     ],
     '🧑{{skin_tone}}‍🔬': [
         'Person Forsker',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biolog',
+        'forsker',
+        'fysiker',
+        'ingeniør',
+        'kemiker',
+        'naturvidenskabsmand',
+        'videnskabsmand'
     ],
     '👨{{skin_tone}}‍💼': [
         'Mand Office Worker',
@@ -1670,7 +2943,13 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Direktør',
         'Forretningsmand',
-        ':man:'
+        ':man:',
+        'business',
+        'jakkesæt',
+        'kontor',
+        'kontormand',
+        'mandlig kontoransat',
+        'mappe'
     ],
     '👩{{skin_tone}}‍💼': [
         'Kvinde Kontorarbejder',
@@ -1678,7 +2957,12 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Forretningskvinde',
         'Direktør',
-        ':woman:'
+        ':woman:',
+        'business',
+        'kontor',
+        'kvinde',
+        'kvindelig kontoransat',
+        'mappe'
     ],
     '🧑{{skin_tone}}‍💼': [
         'Personligt Kontorarbejde',
@@ -1686,43 +2970,80 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Forretning',
         'Direktør',
-        ':person:'
+        ':person:',
+        'arkitekt',
+        'business',
+        'forretningsmand',
+        'funktionær',
+        'kontor',
+        'kontoransat',
+        'kontormedarbejder'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Mandlig fabriksarbejder',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'arbejder',
+        'fabrik',
+        'industri',
+        'mand'
     ],
     '👩{{skin_tone}}‍🏭': [
         'Kvinde Factory Worker',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'arbejder',
+        'fabrik',
+        'industri',
+        'kvinde',
+        'kvindelig fabriksarbejder'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Fabriksarbejder',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'arbejder',
+        'fabrik',
+        'industri',
+        'samlebånd'
     ],
     '👨{{skin_tone}}‍🔧': [
         'Mand Mekanisk',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'håndværker',
+        'mand',
+        'mandlig mekaniker',
+        'mekaniker',
+        'skruenøgle',
+        'værktøj'
     ],
     '👩{{skin_tone}}‍🔧': [
         'Mekanisk Kvinde',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'håndværker',
+        'kvinde',
+        'kvindelig mekaniker',
+        'mekaniker',
+        'skruenøgle',
+        'værktøj'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Mekaniker',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'elektriker',
+        'håndværker',
+        'skruenøgle',
+        'vvs-tekniker',
+        'vvs’er'
     ],
     '👨{{skin_tone}}‍🍳': [
         'Mand Kokken',
@@ -1730,7 +3051,12 @@ emojis_language[lang][3] = {
         ':cook:',
         'Mand Chef',
         'Mand Kok',
-        ':man:'
+        ':man:',
+        'kok',
+        'madlavning',
+        'mand',
+        'mandlig kok',
+        'stegepande'
     ],
     '👩{{skin_tone}}‍🍳': [
         'Kvinde Kokken',
@@ -1738,86 +3064,144 @@ emojis_language[lang][3] = {
         ':cook:',
         'Kvinde Chef',
         'Kvindelig Chef',
-        ':woman:'
+        ':woman:',
+        'kok',
+        'kvinde',
+        'kvindelig kok',
+        'madlavning',
+        'stegepande'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Kok',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'køkkenchef'
     ],
     '👨{{skin_tone}}‍🌾': [
         'Mand Landmand',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'bonde',
+        'bondemand',
+        'gartner',
+        'landmand',
+        'mand'
     ],
     '👩{{skin_tone}}‍🌾': [
         'Kvinde Landmand',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'bonde',
+        'gartner',
+        'kvinde',
+        'kvindelig landmand',
+        'landmand'
     ],
     '🧑{{skin_tone}}‍🌾': [
         'Person Landmand',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'bonde',
+        'bondemand',
+        'gårdejer',
+        'gartner',
+        'landmand'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Mandlig dommer',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'jura',
+        'lov',
+        'mand',
+        'retfærdighed'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Kvindelig dommer',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'jura',
+        'kvinde',
+        'lov',
+        'retfærdighed'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Dommer',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'domstol',
+        'retfærdighed'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Mandlig lærer',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'lærer',
+        'mand',
+        'professor',
+        'underviser'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Kvindelig lærer',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'lærerinde',
+        'professor',
+        'underviser'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Lærer',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instruktor',
+        'lektor',
+        'professor',
+        'skolelærer',
+        'underviser'
     ],
     '👨{{skin_tone}}‍🎓': [
         'Mand Elev',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'dimittend',
+        'eksamenshat',
+        'mand',
+        'mandlig studerende',
+        'studerende'
     ],
     '👩{{skin_tone}}‍🎓': [
         'Kvinde Elev',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'dimittend',
+        'eksamen',
+        'eksamenshat',
+        'kvinde',
+        'kvindelig studerende',
+        'studerende'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Studerende',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'dimittend',
+        'kandidat',
+        'student'
     ],
     '👨{{skin_tone}}‍⚕️': [
         'Mand Health Worker',
@@ -1825,7 +3209,12 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Mand Læge',
         'Mandlig Sygeplejerske',
-        ':man:'
+        ':man:',
+        'kittel',
+        'læge',
+        'mand',
+        'mandlig sundhedsperson',
+        'sygeplejerske'
     ],
     '👩{{skin_tone}}‍⚕️': [
         'Kvinde Health Worker',
@@ -1833,15 +3222,27 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Kvinde Læge',
         'Kvinde Sygeplejerske',
-        ':woman:'
+        ':woman:',
+        'kittel',
+        'kvinde',
+        'kvindelig sundhedsperson',
+        'læge',
+        'sygeplejerske'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Sundhedspersonale',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'doktor',
+        'læge',
+        'specialist',
+        'sundhed',
+        'sundhedsvæsenet',
+        'sygeplejerske',
+        'terapeut'
     ],
     '🤷{{skin_tone}}‍♂️': [
         'Mand Shrugging',
@@ -1849,7 +3250,18 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'idk mand',
         'dunno',
-        ':man:'
+        ':man:',
+        'anelse',
+        'ingen',
+        'ligeglad',
+        'ligegyldighed',
+        'mand',
+        'måske',
+        'muligvis',
+        'pas',
+        'skuldre',
+        'tvivl',
+        'uvidende'
     ],
     '🤷{{skin_tone}}‍♀️': [
         'Kvinde Shrugging',
@@ -1857,7 +3269,23 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'idk kvinde',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'aner det ikke',
+        'ingen anelse',
+        'jeg ved ikke',
+        'kvinde',
+        'kvinde trækker på skuldrene',
+        'lige meget',
+        'ligeglad',
+        'ligegyldighed',
+        'måske',
+        'muligvis',
+        'pas',
+        'skuldre',
+        'tvivl',
+        'uvidende',
+        'uvidenhed',
+        'ved ikke'
     ],
     '🤷{{skin_tone}}': [
         'Personlig Skrugning',
@@ -1865,439 +3293,961 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'anelse',
+        'ingen',
+        'ligeglad',
+        'ligegyldigt',
+        'måske',
+        'muligvis',
+        'pas',
+        'person',
+        'skuldre',
+        'tvivl',
+        'uvidende'
     ],
     '🤦{{skin_tone}}‍♂️': [
         'Mand Facepalming',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'åh nej',
+        'chok',
+        'facepalm',
+        'græmmes',
+        'håndflade',
+        'ikke igen',
+        'irritation',
+        'irriteret',
+        'mand',
+        'mand slår sig for panden',
+        'omg',
+        'skepsis',
+        'skuffelse'
     ],
     '🤦{{skin_tone}}‍♀️': [
         'Kvinde Facepalming',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'chok',
+        'facepalm',
+        'græmmes',
+        'håndflade',
+        'irriteret',
+        'kvinde',
+        'nej',
+        'omg',
+        'panden',
+        'skepsis',
+        'skuffelse'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Slå sig for panden',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'åh nej',
+        'ansigt',
+        'chok',
+        'dumt',
+        'facepalm',
+        'hånd',
+        'ikke igen',
+        'irritation',
+        'irriteret',
+        'omg',
+        'person',
+        'ryster på hovedet',
+        'skepsis',
+        'slår sig for panden'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Mand bukker dybt',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'buk',
+        'mand',
+        'undskyld',
+        'undskyldning'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Kvinde bukker dybt',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'buk',
+        'kvinde',
+        'meditation',
+        'undskyld',
+        'undskyldning'
     ],
     '🙇{{skin_tone}}': [
         'Person Bukning',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'bevægelse',
+        'bukkende person',
+        'bukker',
+        'fortrudt',
+        'fortryder',
+        'gestus',
+        'meditation',
+        'meditere',
+        'synd',
+        'synd for',
+        'tigger',
+        'tilgiv',
+        'tilgive',
+        'undskyld'
     ],
     '🧏{{skin_tone}}‍♂️': [
         'Død Mand',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'døv',
+        'mand'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Døv kvinde',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'døv',
+        'kvinde'
     ],
     '🧏{{skin_tone}}': [
         'Død Person',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'døv',
+        'døv person',
+        'handicap',
+        'høre',
+        'øre',
+        'tilgængelighed'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Mand med løftet hånd',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'gestus',
+        'hej',
+        'hilsen',
+        'løftet hånd',
+        'mand',
+        'person'
     ],
     '🙋{{skin_tone}}‍♀️': [
         'Kvinde Håb',
         ':woman_raising_hand:',
         'Glædelig Kvinde Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'gestus',
+        'hej',
+        'hilsen',
+        'kvinde',
+        'kvinde med løftet hånd',
+        'løftet hånd'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Person med løftet hånd',
         ':person_raising_hand:',
         'Glad Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'fingeren oppe',
+        'hånd',
+        'hej',
+        'hilsen',
+        'i vejret',
+        'kvinde',
+        'løftet hånd',
+        'mand',
+        'person',
+        'spørgsmål',
+        'svare',
+        'vælg mig'
     ],
     '💁{{skin_tone}}‍♂️': [
         'Mand Tipper Hånd',
         ':man_tipping_hand:',
         'Information Skrivebordsmand',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'flabet',
+        'hjælp',
+        'information',
+        'mand',
+        'mand vender håndfladen op'
     ],
     '💁{{skin_tone}}‍♀️': [
         'Kvinde Tipping Hånd',
         ':woman_tipping_hand:',
         'Information Skrivebord Kvinde',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'flabet',
+        'håndflade',
+        'hjælp',
+        'information',
+        'kvinde',
+        'kvinde vender håndfladen op'
     ],
     '💁{{skin_tone}}': [
         'Person Drikkepenge Hånd',
         ':person_tipping_hand:',
         'Information Skrivebordsperson',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'fræk',
+        'hjælp',
+        'info',
+        'information',
+        'kaster håret tilbage',
+        'kaster med håret',
+        'ligeglad',
+        'oplysninger',
+        'person vender håndfladen op',
+        'sarkasme',
+        'sarkastisk',
+        'seriøst',
+        'sladder',
+        'sladre'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Mand signalerer ok',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'gestus',
+        'i orden',
+        'mand',
+        'mand er ok',
+        'ok',
+        'okay',
+        'person signalerer ok',
+        'signalerer ok'
     ],
     '🙆{{skin_tone}}‍♀️': [
         'Kvinde Gesturing OK',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'alt i orden',
+        'gestus',
+        'i orden',
+        'kvinde',
+        'kvinde signalerer ok',
+        'ok',
+        'okay',
+        'person signalerer',
+        'signalerer ok',
+        'tilladt'
     ],
     '🙆{{skin_tone}}': [
         'Person Bevæger Ok',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'allright',
+        'ansigt',
+        'bevægelse',
+        'gestus',
+        'hånd',
+        'ok',
+        'okay',
+        'øvelse',
+        'person er ok',
+        'person signalerer ok',
+        'signalerer ok',
+        'træning'
     ],
     '🙅{{skin_tone}}‍♂️': [
         'Mand Bevægelse Nr.',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'forbudt',
+        'gestus',
+        'ikke i orden',
+        'mand',
+        'mand signalerer nej',
+        'nej'
     ],
     '🙅{{skin_tone}}‍♀️': [
         'Kvinde Bevægelse Nr.',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'forbudt',
+        'gestus',
+        'ikke i orden',
+        'kvinde',
+        'kvinde signalerer nej',
+        'nej'
     ],
     '🙅{{skin_tone}}': [
         'Person Bevægelsesnr.',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'aldrig i livet',
+        'bevægelse',
+        'ekskludere',
+        'forbudt',
+        'forbyde',
+        'hånd',
+        'nej',
+        'niks',
+        'signalerer nej',
+        'udelukke'
     ],
     '🙎{{skin_tone}}‍♂️': [
         'Mand Udflugt',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'mand',
+        'sur',
+        'surmule',
+        'surmulende mand',
+        'utilfreds'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Surmulende kvinde',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'sur',
+        'surmule',
+        'utilfreds'
     ],
     '🙎{{skin_tone}}': [
         'Person Udflugt',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'gestus',
+        'grimasse',
+        'klynke',
+        'nedtrykt',
+        'oprørt',
+        'rynke panden',
+        'skuffet',
+        'skule',
+        'surmule',
+        'surmulende person'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Utilfreds mand',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'alvorlig',
+        'mand',
+        'mand med alvorlig mine',
+        'panderynken',
+        'utilfreds'
     ],
     '🙍{{skin_tone}}‍♀️': [
         'Kvinde Frowning',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvinde med alvorlig mine',
+        'panderynken',
+        'utilfreds'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Utilfreds person',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'alvorlig',
+        'frustreret',
+        'gestus',
+        'irriteret',
+        'mut',
+        'oprørt',
+        'pande',
+        'rynke',
+        'skuffet',
+        'udtryk',
+        'utilfreds'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Mandlig zombie',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'levende død',
+        'mand'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Kvindelig zombie',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'levende død'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombie',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'apokalypsen',
+        'farlig',
+        'gys',
+        'halloween',
+        'horror',
+        'levende død',
+        'udød',
+        'uhyggelig',
+        'walking dead'
     ],
     '🚶{{skin_tone}}‍♂️': [
         'Mand Går',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'fodgænger',
+        'gå',
+        'gang',
+        'gåtur',
+        'hike',
+        'mand',
+        'vandre',
+        'vandretur',
+        'vandring'
     ],
     '🚶{{skin_tone}}‍♀️': [
         'Kvinde Gå',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'fodgænger',
+        'gå',
+        'gang',
+        'gåtur',
+        'hike',
+        'kvinde',
+        'kvinde går',
+        'vandre',
+        'vandretur',
+        'vandring'
     ],
     '🚶{{skin_tone}}': [
         'Person, Gåture',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'fodgænger',
+        'gå',
+        'gående',
+        'gående person',
+        'gang',
+        'gåtur',
+        'hike',
+        'skridt',
+        'slente',
+        'tempo',
+        'vandre',
+        'vandring'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Mand går: mod højre',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'fodgænger',
+        'gå',
+        'gang',
+        'gåtur',
+        'hike',
+        'højre',
+        'mand',
+        'mand går',
+        'mod',
+        'vandre',
+        'vandretur',
+        'vandring'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Kvinde går: mod højre',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'fodgænger',
+        'gå',
+        'gang',
+        'gåtur',
+        'hike',
+        'højre',
+        'kvinde',
+        'kvinde går',
+        'mod',
+        'vandre',
+        'vandretur',
+        'vandring'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Fodgænger: mod højre',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'fodgænger',
+        'gå',
+        'gående',
+        'gående person',
+        'gang',
+        'gåtur',
+        'hike',
+        'højre',
+        'mod',
+        'skridt',
+        'slente',
+        'tempo',
+        'vandre',
+        'vandring'
     ],
     '🧍{{skin_tone}}‍♂️': [
         'Mand Stående',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'mand',
+        'stående',
+        'står'
     ],
     '🧍{{skin_tone}}‍♀️': [
         'Kvinde Stående',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'stående',
+        'står'
     ],
     '🧍{{skin_tone}}': [
         'Person Stående',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'person',
+        'stå',
+        'stående',
+        'står'
     ],
     '🧎{{skin_tone}}‍♂️': [
         'Mand Kneeling',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'knælende mand',
+        'mand'
     ],
     '🧎{{skin_tone}}‍♀️': [
         'Kvinde Kneeling',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'knælende kvinde',
+        'kvinde'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Knælende person',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'knælende',
+        'på knæ'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Knælende mand: mod højre',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'højre',
+        'knælende mand',
+        'mand',
+        'mod'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Knælende kvinde: mod højre',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'højre',
+        'knælende kvinde',
+        'kvinde',
+        'mod'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Knælende person: mod højre',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'højre',
+        'knælende',
+        'knælende person',
+        'mod',
+        'på knæ'
     ],
     '👨{{skin_tone}}‍🦯': [
         'Mand med Hvid sukkerrør',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'blind',
+        'blindestok',
+        'handicap',
+        'mand',
+        'mand med blindestok',
+        'synshandicap',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦯': [
         'Kvinde med hvid sukkerrør',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'blind',
+        'blindestok',
+        'handicap',
+        'kvinde',
+        'kvinde med blindestok',
+        'synshandicap',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦯': [
         'Person med hvid sukkerrør',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'adgangsforhold',
+        'blind',
+        'handicap',
+        'person med blindestok',
+        'synshandicap'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Mand med blindestok: mod højre',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'blind',
+        'blindestok',
+        'handicap',
+        'højre',
+        'mand',
+        'mand med blindestok',
+        'mod',
+        'synshandicap',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Kvinde med blindestok: mod højre',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'blind',
+        'blindestok',
+        'handicap',
+        'højre',
+        'kvinde',
+        'kvinde med blindestok',
+        'mod',
+        'synshandicap',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Person med blindestok: mod højre',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'adgangsforhold',
+        'blind',
+        'handicap',
+        'højre',
+        'mod',
+        'person med blindestok',
+        'synshandicap'
     ],
     '👨{{skin_tone}}‍🦼': [
         'Mand i motoriseret kørestol',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'mand',
+        'mand i elektrisk kørestol',
+        'mand i elkørestol',
+        'rullestol',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦼': [
         'Kvinde i motoriseret kørestol',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'kvinde',
+        'kvinde i elektrisk kørestol',
+        'kvinde i elkørestol',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦼': [
         'Person i motoriseret kørestol',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'adgang',
+        'adgangsforhold',
+        'handicap',
+        'kørestol',
+        'person i elkørestol'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Mand i elektrisk kørestol: mod højre',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'højre',
+        'kørestol',
+        'mand',
+        'mand i elektrisk kørestol',
+        'mand i elkørestol',
+        'mod',
+        'rullestol',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Kvinde i elektrisk kørestol: mod højre',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'højre',
+        'kørestol',
+        'kvinde',
+        'kvinde i elektrisk kørestol',
+        'kvinde i elkørestol',
+        'mod',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Person i elkørestol: mod højre',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'adgang',
+        'adgangsforhold',
+        'handicap',
+        'højre',
+        'kørestol',
+        'mod',
+        'person i elkørestol'
     ],
     '👨{{skin_tone}}‍🦽': [
         'Mand i manuel kørestol',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'mand',
+        'rullestol',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦽': [
         'Kvinde i manuel kørestol',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'kvinde',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦽': [
         'Person i manuel kørestol',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'adgang',
+        'adgangsforhold',
+        'handicap',
+        'kørestol'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Mand i manuel kørestol: mod højre',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'højre',
+        'kørestol',
+        'mand',
+        'mand i manuel kørestol',
+        'mod',
+        'rullestol',
+        'tilgængelighed'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Kvinde i manuel kørestol: mod højre',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'adgangsforhold',
+        'handicap',
+        'handikap',
+        'højre',
+        'kørestol',
+        'kvinde',
+        'kvinde i manuel kørestol',
+        'mod',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Person i manuel kørestol: mod højre',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'adgang',
+        'adgangsforhold',
+        'handicap',
+        'højre',
+        'kørestol',
+        'mod',
+        'person i manuel kørestol'
     ],
-    '👯‍♂️': [
+    '👯{{skin_tone}}‍♂️': [
         'Mænd med Bunny Ører',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'dans',
+        'fest',
+        'kaninører',
+        'mænd',
+        'mænd med kaninører'
     ],
-    '👯‍♀️': [
+    '👯{{skin_tone}}‍♀️': [
         'Kvinder med Bunny Ears',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'fest',
+        'kaninører',
+        'kvinder',
+        'kvinder med kaninører'
     ],
-    '👯': [
+    '👯{{skin_tone}}': [
         'Folk med Bunny Ears',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'bff',
+        'danser',
+        'dobbelt',
+        'fest',
+        'identisk',
+        'kaninører',
+        'kvinder',
+        'ører',
+        'par',
+        'soulmate',
+        'tvillinger',
+        'ven',
+        'veninde'
     ],
-    '🕴️{{skin_tone}}': [
+    '🕴{{skin_tone}}': [
         'Person i Suit Levitating',
         ':person_in_suit_levitating:',
         'Vævende Mand',
         'Rude Dreng',
         'Walt Jabsco',
         'Mand i Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'forretning',
+        'forretningsmand',
+        'jakkesæt',
+        'mand',
+        'svævende forretningsmand'
     ],
     '🧖{{skin_tone}}‍♂️': [
         'Mand i Steamy Room',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Mand i Sauna',
-        ':man:'
+        ':man:',
+        'dampbad',
+        'mand',
+        'mand i dampbad',
+        'sauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
         'Kvinde i dampet værelse',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Kvinde i Sauna',
-        ':woman:'
+        ':woman:',
+        'dampbad',
+        'kvinde',
+        'kvinde i dampbad',
+        'sauna'
     ],
     '🧖{{skin_tone}}': [
         'Person i Steamy Room',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person i Sauna',
-        ':person:'
+        ':person:',
+        'afslappende',
+        'damp',
+        'dampbad',
+        'dampende',
+        'forkæle',
+        'forkælelse',
+        'luksuriøst',
+        'luksus',
+        'person i dampbad',
+        'sauna',
+        'slapper af',
+        'spa'
     ],
     '👫{{skin_tone}}': [
         'Kvinde og mand Holding hænder',
@@ -2306,7 +4256,13 @@ emojis_language[lang][3] = {
         'Heteroseksuel Par',
         'Lige Par',
         'Mand og Kvinde Holding hænder',
-        ':woman:'
+        ':woman:',
+        'flirt',
+        'holde hånd',
+        'kærlighed',
+        'mand og kvinde hånd i hånd',
+        'par',
+        'venner'
     ],
     '👬{{skin_tone}}': [
         'Mænd Holding Hænder',
@@ -2314,7 +4270,16 @@ emojis_language[lang][3] = {
         ':men_holding_hands:',
         'Gay-par',
         'To Mænd Holding Hænder',
-        ':man:'
+        ':man:',
+        'hånd i hånd',
+        'kærlighed',
+        'lgbt',
+        'mænd',
+        'par',
+        'stjernetegn',
+        'to mænd hånd i hånd',
+        'tvillingen',
+        'tvillinger'
     ],
     '👭{{skin_tone}}': [
         'Kvinder Holding Hænder',
@@ -2322,9 +4287,17 @@ emojis_language[lang][3] = {
         ':women_holding_hands:',
         'Lesbisk Par',
         'To Kvinder Holding Hænder',
-        ':woman:'
+        ':woman:',
+        'elsker',
+        'kærlighed',
+        'lesbisk',
+        'lgbt',
+        'par',
+        'søstre',
+        'to kvinder hånd i hånd',
+        'veninder'
     ],
-    '🧑‍🤝‍🧑': [
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
         'Folk Holding Hænder',
         ':holding_hands:',
         ':people_holding_hands:',
@@ -2332,172 +4305,426 @@ emojis_language[lang][3] = {
         'Kønsinklusivt Par',
         'Køn Neutralt Par',
         'Køn Ikke-overensstemmende Par',
-        ':person:'
+        ':person:',
+        'hånd',
+        'holde',
+        'holde i hånd',
+        'mennesker, der holder hånd',
+        'par',
+        'personer',
+        'personer hånd i hånd',
+        'to personer'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Familie: voksen, voksen, barn',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'barn',
+        'familie',
+        'forældre',
+        'menneske',
+        'voksen',
+        'voksne'
     ],
     '👨‍👩‍👦': [
         'Familie med mor, far og søn',
         ':family_with_mother_father_and_son:',
-        'Familie: Mand, Kvinde, Dreng'
+        'Familie: Mand, Kvinde, Dreng',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👩‍👧': [
         'Familie med mor, far og datter',
         ':family_with_mother_father_and_daughter:',
-        'Familie: Mand, Kvinde, Pige'
+        'Familie: Mand, Kvinde, Pige',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👨‍👨‍👦': [
         'Familie med to fædre og Søn',
         ':family_with_two_fathers_and_son:',
         'Familie: Mand, Mand, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👨‍👧': [
         'Familie med to fædre og Datter',
         ':family_with_two_fathers_and_daughter:',
         'Familie: Mand, Mand, Pige',
-        ':man:'
+        ':man:',
+        'barn',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👩‍👦': [
         'Familie med to mødre og søn',
         ':family_with_two_mothers_and_son:',
         'Familie: Kvinde, Kvinde, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👩‍👩‍👧': [
         'Familie med to mødre og Datter',
         ':family_with_two_mothers_and_daughter:',
         'Familie: Kvinde, Kvinde, Pige',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Familie: voksen, voksen, barn, barn',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'barn',
+        'børn',
+        'familie',
+        'forældre',
+        'menneske',
+        'to',
+        'voksen',
+        'voksne'
     ],
     '👨‍👩‍👧‍👦': [
         'Familie med mor, Fader, Søn og Datter',
         ':family_with_mother_father_son_and_daughter:',
-        'Familie: Mand, Kvinde, Pige, Dreng'
+        'Familie: Mand, Kvinde, Pige, Dreng',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👨‍👩‍👦‍👦': [
         'Familie med mor, far og to sønner',
         ':family_with_mother_father_and_two_sons:',
-        'Familie: Mand, Kvinde, Dreng, Dreng'
+        'Familie: Mand, Kvinde, Dreng, Dreng',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👩‍👧‍👧': [
         'Familie med mor, far og to døtre',
         ':family_with_mother_father_and_two_daughters:',
-        'Familie: Mand, Kvinde, Pige, Pige'
+        'Familie: Mand, Kvinde, Pige, Pige',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👨‍👨‍👧‍👦': [
         'Familie med to fædre, Søn og Datter',
         ':family_with_two_fathers_son_and_daughter:',
         'Familie: Mand, Mand, Girl, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👨‍👨‍👦‍👦': [
         'Familie med to Fædre og to Sønner',
         ':family_with_two_fathers_and_two_sons:',
         'Familie: Mand, Mand, Dreng, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👨‍👧‍👧': [
         'Familie med to fædre og to døtre',
         ':family_with_two_fathers_and_two_daughters:',
         'Familie: Mand, Mand, Pige, Pige',
-        ':man:'
+        ':man:',
+        'barn',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👩‍👧‍👦': [
         'Familie med to mødre, Søn og Datter',
         ':family_with_two_mothers_son_and_daughter:',
         'Familie: Kvinde, Kvinde, Pige, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👩‍👦‍👦': [
         'Familie med to mødre og to sønner',
         ':family_with_two_mothers_and_two_sons:',
         'Familie: Kvinde, Kvinde, Dreng, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👩‍👩‍👧‍👧': [
         'Familie med to mødre og to døtre',
         ':family_with_two_mothers_and_two_daughters:',
         'Familie: Kvinde, Kvinde, Pige, Pige',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Familie: voksen, barn',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'barn',
+        'familie',
+        'forælder',
+        'menneske',
+        'voksen'
     ],
     '👨‍👦': [
         'Familie med Fader og Søn',
         ':family_with_father_and_son:',
         'Familie: Mand, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👧': [
         'Familie med Fader og Datter',
         ':family_with_father_and_daughter:',
         'Familie: Mand, Pige',
-        ':man:'
+        ':man:',
+        'barn',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👧': [
         'Familie med mor og Datter',
         ':family_with_mother_and_daughter:',
         'Familie: Kvinde, Pige',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👨‍👧‍👧': [
         'Familie med Fader og to Datters',
         ':family_with_father_and_two_daughters:',
         'Familie: Mand, Pige, Pige',
-        ':man:'
+        ':man:',
+        'barn',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Familie: voksen, barn, barn',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'barn',
+        'børn',
+        'familie',
+        'forælder',
+        'menneske',
+        'voksen'
     ],
     '👨‍👦‍👦': [
         'Familie med Fader og to sønner',
         ':family_with_father_and_two_sons:',
         'Familie: Mand, Dreng, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👨‍👧‍👦': [
         'Familie med Fader, Søn og Datter',
         ':family_with_father_son_and_daughter:',
         'Familie: Mand, Pige, Dreng',
-        ':man:'
+        ':man:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'mand',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👦': [
         'Familie med mor og søn',
         ':family_with_mother_and_son:',
         'Familie: Kvinde, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👩‍👦‍👦': [
         'Familie med mor og to sønner',
         ':family_with_mother_and_two_sons:',
         'Familie: Kvinde, Dreng, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par'
     ],
     '👩‍👧‍👦': [
         'Familie med mor, søn og datter',
         ':family_with_mother_son_and_daughter:',
         'Familie: Kvinde, Pige, Dreng',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'dreng',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
     ],
     '👩‍👧‍👧': [
         'Familie med Moder og to Dattere',
         ':family_with_mother_and_two_daughters:',
         'Familie: Kvinde, Pige, Pige',
-        ':woman:'
+        ':woman:',
+        'barn',
+        'familie',
+        'far',
+        'kvinde',
+        'menneske',
+        'mor',
+        'par',
+        'pige'
+    ],
+    '👪': [
+        'Familie',
+        ':family:',
+        'Families',
+        'child',
+        'barn',
+        'far',
+        'menneske',
+        'mor',
+        'par'
     ],
     '💑{{skin_tone}}': [
         'Par Med Hjerte',
@@ -2505,92 +4732,188 @@ emojis_language[lang][3] = {
         'Par I Kærlighed',
         'Kærlig Par',
         'Køn Neutralt Par',
-        ':person:'
+        ':person:',
+        'kærlighed',
+        'romantik'
     ],
-    '👩‍❤️‍👨': [
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Mand og kvinde med hjerte',
         ':man_and_woman_with_heart:',
         'Par I Kærlighed',
         'Kærlig Par',
-        'Par Med Hjerte'
+        'Par Med Hjerte',
+        'kærlighed',
+        'kvinde',
+        'mand',
+        'romantik'
     ],
-    '👨‍❤️‍👨': [
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'To Mænd Med Hjerte',
         ':two_men_with_heart:',
         'Par med hjerte: Mand, Mand',
-        ':man:'
+        ':man:',
+        'kærlighed',
+        'mand',
+        'par med hjerte',
+        'romantik'
     ],
-    '👩‍❤️‍👩': [
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
         'To Kvinder Med Hjerte',
         ':two_women_with_heart:',
         'Par med hjerte: Kvinde, Kvinde',
-        ':woman:'
+        ':woman:',
+        'kærlighed',
+        'kvinde',
+        'par med hjerte',
+        'romantik'
     ],
     '💏{{skin_tone}}': [
         'Par Kissing',
         ':couple_kissing:',
         'Kys',
         'Køn Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'årsdag',
+        'kærlighed',
+        'par med hjerte',
+        'romantik'
     ],
-    '👩‍❤️‍💋‍👨': [
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Mand og kvinde kysse',
-        ':man_and_woman_kissing:'
+        ':man_and_woman_kissing:',
+        'årsdag',
+        'kærlighed',
+        'kvinde',
+        'kys',
+        'mand',
+        'par med hjerte',
+        'romantik'
     ],
-    '👨‍❤️‍💋‍👨': [
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'To Mænd Kysser',
         ':two_men_kissing:',
         'Mand og mand kysse',
-        ':man:'
+        ':man:',
+        'årsdag',
+        'kærlighed',
+        'kys',
+        'mand',
+        'par med hjerte',
+        'romantik'
     ],
-    '👩‍❤️‍💋‍👩': [
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
         'To Kvinder Kysser',
         ':two_women_kissing:',
         'Kvinde og kvinde kysse',
-        ':woman:'
+        ':woman:',
+        'årsdag',
+        'kærlighed',
+        'kvinde',
+        'kys',
+        'par med hjerte',
+        'romantik'
     ],
     '💆{{skin_tone}}‍♂️': [
         'Mand Henter Hovedmassage',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'ansigt',
+        'mand',
+        'mand får ansigtsmassage',
+        'massage'
     ],
     '💆{{skin_tone}}‍♀️': [
         'Kvinde Getting Head Massage',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'ansigt',
+        'kvinde',
+        'kvinde får ansigtsmassage',
+        'massage'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Ansigtsmassage',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'afslapning',
+        'afslappende',
+        'ansigt',
+        'behandling',
+        'hovedpine',
+        'lindre',
+        'massage',
+        'person får massage',
+        'salon',
+        'slapper af',
+        'spa',
+        'spændinger',
+        'terapi',
+        'wellness'
     ],
     '💇{{skin_tone}}‍♂️': [
         'Mand Henter Haircut',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'frisør',
+        'frisure',
+        'hår',
+        'klipning',
+        'klippe',
+        'mand',
+        'mand bliver klippet'
     ],
     '💇{{skin_tone}}‍♀️': [
         'Kvinde Getting Haircut',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'frisør',
+        'hår',
+        'klipning',
+        'klippe',
+        'kvinde',
+        'kvinde bliver klippet'
     ],
     '💇{{skin_tone}}': [
         'Person Henter Haircut',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'bliver klippet',
+        'frisør',
+        'frisure',
+        'hår',
+        'hårklipning',
+        'klipning',
+        'klippe hår',
+        'kosmetik',
+        'person bliver klippet',
+        'saks',
+        'salon',
+        'skønhed'
     ],
     '🛌{{skin_tone}}': [
         'Sovende Overnatning',
         'træt',
         ':sleeping_accommodation:',
         'Person, der er i seng',
-        'Person Søvn'
+        'Person Søvn',
+        'godnat',
+        'hotel',
+        'nat',
+        'person i seng',
+        'seng',
+        'sengetid',
+        'sove',
+        'sover',
+        'søvn',
+        'zz',
+        'zzz',
+        'zzzz'
     ],
     '🛀{{skin_tone}}': [
         'Person Under Bad',
@@ -2604,19 +4927,33 @@ emojis_language[lang][3] = {
         'Sæbe',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'badekar',
+        'karbad'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trold',
+        ':troll:',
+        'eventyr',
+        'fantasy',
+        'monster',
+        'provokation',
+        'provokere',
+        'troll',
+        'troller',
+        'trolling'
     ],
     '👺': [
-        'Goblin',
+        'Ånd',
         ':goblin:',
         'Lang Næseansigt',
         'Rød Maske',
         'Tengu',
-        'Japansk Goblin'
+        'Japansk Goblin',
+        'ansigt',
+        'maske',
+        'monster',
+        'vred'
     ]
 };
 /*animals*/
@@ -2629,7 +4966,8 @@ emojis_language[lang][4] = {
         'Glad Kat',
         'Smilende Kat',
         'Glad Kat Ansigt',
-        'Smilende kat ansigt med Open Mouth'
+        'Smilende kat ansigt med Open Mouth',
+        'dyr'
     ],
     '😸': [
         'Grinning kat med Smiling Øjne',
@@ -2637,14 +4975,20 @@ emojis_language[lang][4] = {
         '::D:',
         'Grinning Kat',
         'Glad Kat',
-        'Skynning Kat Ansigt'
+        'Skynning Kat Ansigt',
+        'dyr',
+        'grinende kat',
+        'kat'
     ],
     '😹': [
         'Kat med Tears af Glæde',
         ':laughing_cat:',
         '::):',
         'Glade Tårer Kat',
-        'Latende Kat'
+        'Latende Kat',
+        'græder af grin',
+        'kat',
+        'kat med glædestårer'
     ],
     '😻': [
         'Smilende kat med Heart-Eyes',
@@ -2652,21 +4996,30 @@ emojis_language[lang][4] = {
         ':*.*:',
         'Hjerte Øjne Kat',
         'Kærlig Kat',
-        'Smilende kat ansigt med hjerteformet øjne'
+        'Smilende kat ansigt med hjerteformet øjne',
+        'glad kat med hjerteøjne',
+        'kat smiler'
     ],
     '😼': [
         'Kat med Wry Smile',
         ':cat_with_wry_smile:',
         'Smirkende Kat',
         'Smirkende Kat Ansigt',
-        'Kat ansigt med Wry Smile'
+        'Kat ansigt med Wry Smile',
+        'dyr',
+        'ironisk kat',
+        'kat med ironisk smil'
     ],
     '😽': [
         'Kysse Kat',
         ':kissing_cat:',
         '::*:',
         'Kys Kat Ansigt',
-        'Kysse kat ansigt med lukkede øjne'
+        'Kysse kat ansigt med lukkede øjne',
+        'dyr',
+        'kat',
+        'kyssende kat',
+        'kysser'
     ],
     '🙀': [
         'Weary Kat',
@@ -2675,20 +5028,30 @@ emojis_language[lang][4] = {
         'Scared Kat',
         'Screaming Kat',
         'Kat ansigt Screaming i frygt',
-        'Weary Kat Ansigt'
+        'Weary Kat Ansigt',
+        'chokeret kat',
+        'dyr',
+        'kat',
+        'overrasket kat'
     ],
     '😿': [
         'Græder Kat',
         ':crying_cat:',
         '::(:',
         'Trist Kat',
-        'Græder Kat Ansigt'
+        'Græder Kat Ansigt',
+        'grædende kat',
+        'kat græder'
     ],
     '😾': [
         'Kassér Kat',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Kattens Kat Ansigt'
+        'Kattens Kat Ansigt',
+        'dyr',
+        'kattehoved',
+        'sur kat',
+        'surmulende kat'
     ],
     '🙈': [
         'See-No-Evil Abe',
@@ -2697,62 +5060,102 @@ emojis_language[lang][4] = {
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Abe Dækker Øjne'
+        'Abe Dækker Øjne',
+        'dyr',
+        'glemt',
+        'hemmelighed',
+        'ikke se',
+        'pinlig',
+        'skjule',
+        'tre vise aber'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Ikke høre',
         'Abe',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Abe Dækker Ører'
+        'Abe Dækker Ører',
+        'dyr',
+        'hemmelighed',
+        'lytter ikke',
+        'tre vise aber'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Ikke tale',
         'Abe',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Abe Dækker Mundhed',
-        'Ingen Tale'
+        'Ingen Tale',
+        'dyr',
+        'hemmelighed',
+        'tre vise aber'
     ],
     '🐵': [
         'Abe Ansigt',
         ':monkey_face:',
         'Abe',
-        'Abe Hoved'
+        'Abe Hoved',
+        'abehoved',
+        'dyr',
+        'hoved'
     ],
     '🐒': [
         'Abe',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'banan',
+        'dyr'
     ],
     '🦍': [
         'Gorilla',
-        ':gorilla:'
+        ':gorilla:',
+        'abe',
+        'dyr',
+        'hoved'
     ],
     '🐶': [
         'Hund Ansigt',
         ':dog_face:',
         'Hund',
-        'Hvalp'
+        'Hvalp',
+        'dyr',
+        'hoved',
+        'hundehoved',
+        'kæledyr'
     ],
     '🐕': [
         'Hund',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'dyr',
+        'kæledyr'
     ],
     '🦮': [
         'Se Øjenhund',
         ':seeing_eye_dog:',
-        'Guide Hund'
+        'Guide Hund',
+        'blind',
+        'dyr',
+        'førerhund',
+        'handikap',
+        'hund',
+        'tilgængelighed'
     ],
     '🐕‍🦺': [
         'Service Hund',
-        ':service_dog:'
+        ':service_dog:',
+        'dyr',
+        'førerhund',
+        'hjælp',
+        'hund',
+        'servicehund',
+        'tilgængelighed'
     ],
     '🐩': [
         'Pudle',
@@ -2760,474 +5163,712 @@ emojis_language[lang][4] = {
         'Hund',
         'Miniaturepudle',
         'Standard Pudle',
-        'Legetøjspudle'
+        'Legetøjspudle',
+        'dyr',
+        'puddel',
+        'puddelhund'
     ],
     '🐺': [
         'Ulv',
         ':wolf:',
         'Ulv Ansigt',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'dyr',
+        'ulvehoved'
     ],
     '🦊': [
         'Ræv',
         ':fox:',
         'Ræv Ansigt',
-        ':orange:'
+        ':orange:',
+        'dyr',
+        'rævehoved'
     ],
     '🦝': [
         'Rakao',
-        ':raccoon:'
+        ':raccoon:',
+        'nysgerrig',
+        'snu',
+        'vaskebjørn'
     ],
     '🐱': [
         'Kat Ansigt',
         ':cat_face:',
         ':3',
         'Killing',
-        'Kitty'
+        'Kitty',
+        'dyr',
+        'hoved',
+        'kat',
+        'kattehoved'
     ],
     '🐈': [
         'Kat',
         ':cat:',
         'Indenlandsk Kat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'dyr',
+        'kæledyr',
+        'killing'
     ],
     '🐈‍⬛': [
         'Sort Kat',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'dyr',
+        'fastelavn',
+        'kat',
+        'miav',
+        'mis',
+        'sort',
+        'sort uheld',
+        'uheldig',
+        'ulykke'
     ],
     '🦁': [
         'Løve',
         ':lion:',
-        'Løve Ansigt'
+        'Løve Ansigt',
+        'hoved',
+        'løvehoved',
+        'løven',
+        'stjernetegn'
     ],
     '🐯': [
         'Tiger Ansigt',
         ':tiger_face:',
-        'Sød Tiger'
+        'Sød Tiger',
+        'dyr',
+        'hoved',
+        'tiger',
+        'tigerhoved'
     ],
     '🐅': [
         'Tiger',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'dyr'
     ],
     '🐆': [
         'Leopard',
         ':leopard:',
         'Afrikansk Leopard',
-        'Jaguar'
+        'Jaguar',
+        'dyr'
     ],
     '🐴': [
         'Heste Ansigt',
         ':horse_face:',
-        'Heste Hoved'
+        'Heste Hoved',
+        'dyr',
+        'hest',
+        'hestehoved'
     ],
     '🐎': [
         'Heste',
         ':horse:',
         'Galopende Hest',
-        'Racehest'
+        'Racehest',
+        'dyr',
+        'hest',
+        'hestevæddeløb',
+        'væddeløbshest'
     ],
     '🦄': [
         'Enhjørning',
         ':unicorn:',
-        'Enhjørning Ansigt'
+        'Enhjørning Ansigt',
+        'dyr',
+        'enhjørningehoved',
+        'hoved',
+        'magi'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebra Ansigt',
         ':white:',
-        ':black:'
+        ':black:',
+        'dyr',
+        'striber'
     ],
     '🦌': [
         'Hjorte',
         ':deer:',
         'Fejl',
         'Rensdyr',
-        'Stag'
+        'Stag',
+        'dådyr',
+        'gevir',
+        'hjort',
+        'rådyr'
     ],
     '🐮': [
         'Ko Ansigt',
         ':cow_face:',
         'Ko',
-        'Glad Ko'
+        'Glad Ko',
+        'dyr',
+        'hoved',
+        'kohoved'
     ],
     '🐂': [
-        'Ox',
+        'Okse',
         ':ox:',
         'Tyr',
         'Bullock',
         'Oxen',
-        'Styr'
+        'Styr',
+        'dyr'
     ],
     '🐃': [
         'Vand Buffalo',
         ':water_buffalo:',
         'Buffalo',
-        'Indenlandsk Vandbuffalo'
+        'Indenlandsk Vandbuffalo',
+        'bøffel',
+        'dyr',
+        'vandbøffel'
     ],
     '🐄': [
         'Ko',
         ':cow:',
-        'Mejeriko'
+        'Mejeriko',
+        'dyr'
     ],
     '🐷': [
         'Pig Ansigt',
         ':pig_fase:',
         'Svin',
         'Pig Hoved',
-        ':pink:'
+        ':pink:',
+        'bacon',
+        'dyr',
+        'gris',
+        'grisehoved',
+        'hoved'
     ],
     '🐖': [
         'Svin',
         ':pig:',
         'Tåge',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'dyr',
+        'gris'
     ],
     '🐗': [
         'Vild',
         ':boar:',
         'Warthog',
         'Vildsvin',
-        'Vildtlevende Svin'
+        'Vildtlevende Svin',
+        'dyr'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Grisetryne',
+        ':pig_nose:',
+        'dyr',
+        'gris',
+        'hoved',
+        'tryne'
     ],
     '🐏': [
-        'Ram',
+        'Vædder',
         ':ram:',
-        'Får'
+        'Får',
+        'dyr',
+        'stjernetegn',
+        'vædderen'
     ],
     '🐑': [
-        'Ewe',
+        'Får',
         ':ewe:',
         'Lamb',
-        'Får'
+        'dyr',
+        'mæh',
+        'uld'
     ],
     '🐐': [
         'Geder',
-        ':goat:'
+        ':goat:',
+        'dyr',
+        'ged'
     ],
     '🐪': [
         'Kamel',
         ':camel:',
         'Arabisk Kamel',
         'Dromedary Kamel',
-        'En-Bump Kamel'
+        'En-Bump Kamel',
+        'dromedar',
+        'dyr',
+        'pukkel'
     ],
     '🐫': [
         'To-Hump Kamel',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asiatisk Kamel',
-        'Bactriansk Kamel'
+        'Bactriansk Kamel',
+        'dyr',
+        'kamel',
+        'to pukler'
     ],
     '🦙': [
-        'Llama',
+        'Lama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpaka',
+        'dyr',
+        'guanako',
+        'uld',
+        'vikunja'
     ],
     '🦒': [
-        'Giraffe',
+        'Giraf',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'dyr',
+        'pletter'
     ],
     '🐘': [
         'Elefant',
-        ':elephant:'
+        ':elephant:',
+        'dyr'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Næsehorn',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'dyr',
+        'horn'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Flodhest',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'dyr'
     ],
     '🐭': [
         'Mus Ansigt',
         ':mouse_face:',
-        'Mus'
+        'Mus',
+        'dyr',
+        'hoved',
+        'musehoved'
     ],
     '🐁': [
         'Mus',
         ':mouse:',
         'Dormus',
         'Gnavere',
-        'Mis'
+        'Mis',
+        'dyr'
     ],
     '🐀': [
         'Rotte',
         ':rat:',
-        'Gnavere'
+        'Gnavere',
+        'dyr'
     ],
     '🐹': [
-        'hamster',
+        'Hamsterhoved',
         ':hamster:',
-        'Hamster Ansigt'
+        'Hamster Ansigt',
+        'hamster',
+        'kæledyr'
     ],
     '🐰': [
         'Kanin Ansigt',
         ':rabbit_face:',
-        'Påske Kanin'
+        'Påske Kanin',
+        'dyr',
+        'hoved',
+        'kanin',
+        'kaninhoved'
     ],
     '🐇': [
         'Kanin',
         'Bunny',
         ':rabbit:',
-        'Kanin Kanin'
+        'Kanin Kanin',
+        'dyr'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Jordegern',
         ':chipmunk:',
-        'Egern'
+        'Egern',
+        'dyr'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Pindsvin',
+        ':hedgehog:',
+        'dyr',
+        'pigge'
     ],
     '🦇': [
         'Flagermus',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'dyr',
+        'nat',
+        'vampyr'
     ],
     '🐻': [
         'Bjørn',
         ':bear:',
         'Bjørne Ansigt',
         'Bamse Bjørn',
-        ':brown:'
+        ':brown:',
+        'bamse',
+        'bjørnehoved',
+        'dyr',
+        'honning'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Koala Ansigt'
+        'Koala Ansigt',
+        'australien',
+        'dyr',
+        'pungdyr'
     ],
     '🐼': [
-        'Panda',
+        'Pandahoved',
         ':panda:',
-        'Panda Ansigt'
+        'Panda Ansigt',
+        'dyr',
+        'panda'
     ],
     '🦘': [
         'Kænguru',
         ':kangaroo:',
-        'Ro'
+        'Ro',
+        'Australien',
+        'dyr',
+        'hop',
+        'pungdyr'
     ],
     '🦡': [
         'Grævling',
-        ':badger:'
+        ':badger:',
+        'dyr',
+        'honninggrævling',
+        'plage'
     ],
     '🦃': [
         'Tyrkiet',
         ':turkey:',
         'Thanksgiving Tyrkiet',
-        'Vilde Kalkuner'
+        'Vilde Kalkuner',
+        'dyr',
+        'fugl',
+        'kalkun'
     ],
     '🐔': [
         'Kyllinger',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'dyr',
+        'høne',
+        'kylling'
     ],
     '🐓': [
         'Hagl',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'dyr',
+        'hane'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Nyudklækket kylling',
         ':hatching_chick:',
         'Baby Kylling',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'dyr',
+        'kylling'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Æg',
+        ':egg:',
+        'mad'
     ],
     '🐤': [
-        'Baby Chick',
+        'Kylling',
         ':baby_chick:',
         'Gul Fugl',
-        ':yellow:'
+        ':yellow:',
+        'dyr',
+        'kyllingehoved'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Kylling forfra',
         ':front_baby_chick:',
         'Baby Chick',
         'Stående Chick',
-        ':yellow:'
+        ':yellow:',
+        'dyr',
+        'kylling set forfra'
     ],
     '🐦': [
         'Fugl',
-        ':bird:'
+        ':bird:',
+        'dyr',
+        'ornitologi'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pingvin',
+        ':penguin:',
+        'antarktis',
+        'dyr'
     ],
     '🕊️': [
         'Due',
         ':Dove:',
         'Fred due',
-        ':white:'
+        ':white:',
+        'dyr',
+        'flyve',
+        'fred',
+        'fugl'
     ],
     '🦅': [
         'Ørne',
         ':Eagle:',
-        'Bald Ørn'
+        'Bald Ørn',
+        'dyr',
+        'fugl',
+        'ørn'
     ],
     '🦆': [
         'Ænder',
-        ':Duck:'
+        ':Duck:',
+        'and',
+        'andrik',
+        'dyr',
+        'fugl',
+        'svømmefugl'
     ],
     '🦢': [
         'Svane',
         ':swan:',
-        ':white:'
+        ':white:',
+        'dyr',
+        'fugl',
+        'grim ælling',
+        'svaneunge'
     ],
     '🦉': [
         'Ugle',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'dyr',
+        'fugl',
+        'klog',
+        'klogskab',
+        'vis',
+        'visdom'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Påfugl',
+        ':peacock:',
+        'dyr',
+        'fugl',
+        'påfuglehøne',
+        'prangende',
+        'stolt'
     ],
     '🦜': [
         'Papegøje',
-        ':parrot:'
+        ':parrot:',
+        'dyr',
+        'fugl',
+        'pirat',
+        'sørøver',
+        'tale'
     ],
     '🐸': [
         'Frø',
         ':frog:',
         'Tudse',
         'Frø Ansigt',
-        ':green:'
+        ':green:',
+        'frøhoved'
     ],
     '🐊': [
         'Krokodille',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'dyr'
     ],
     '🐢': [
         'skildpadde',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'dyr',
+        'langsom'
     ],
     '🦎': [
-        'Lizard',
+        'Firben',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'dyr',
+        'krybdyr',
+        'reptil'
     ],
     '🐍': [
         'Slange',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'dyr'
     ],
     '🐲': [
         'Drage Ansigt',
         ':dragon_face:',
-        'Drage Hoved'
+        'Drage Hoved',
+        'drage',
+        'dragehoved',
+        'hoved'
     ],
     '🐉': [
         'Drage',
-        ':dragon:'
+        ':dragon:',
+        'eventyr',
+        'kinesisk drage'
     ],
     '🦕': [
         'Sauropod',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'dinosaurus',
+        'diplodocus'
     ],
     '🦖': [
         'T-Rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinosaur',
+        'dinosaurus'
     ],
     '🐳': [
         'Spouting Hvaler',
         ':spouting_whale:',
-        'Sød Hvale'
+        'Sød Hvale',
+        'blåhval',
+        'dyr',
+        'hav',
+        'hval',
+        'ocean',
+        'vandsprøjt'
     ],
     '🐋': [
         'Hvaler',
-        ':whale:'
+        ':whale:',
+        'dyr',
+        'hval'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Delfin',
+        ':dolphin:',
+        'dyr'
+    ],
+    '🫍': [
+        'Spækhugger',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'hav',
+        'hval'
     ],
     '🐟': [
         'Fisk',
         ':fish:',
-        'Ferskvand Fisk'
+        'Ferskvand Fisk',
+        'dyr'
     ],
     '🐠': [
         'Tropisk Fisk',
         ':tropical_fish:',
         'Fisk',
-        'Gulblå Fisk'
+        'Gulblå Fisk',
+        'dyr'
     ],
     '🐡': [
-        'Blowfish',
+        'Kuglefisk',
         ':blowfish:',
         'Fugu',
-        'Lundefisk'
+        'Lundefisk',
+        'dyr',
+        'fisk'
     ],
     '🦈': [
         'Haj',
         ':shark:',
-        'Stor Hvid Haj'
+        'Stor Hvid Haj',
+        'dyr',
+        'fisk'
     ],
     '🐙': [
         'Blæksprutte',
-        ':octopus:'
+        ':octopus:',
+        'dyr'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Konkylie',
         ':spiral_shell:',
         'Seashell',
-        'Skal'
+        'Skal',
+        'dyr',
+        'muslingeskal'
     ],
     '🐌': [
         'Snegle',
         ':snail:',
         'Snegl',
-        'Have Snegle'
+        'Have Snegle',
+        'dyr',
+        'langsom'
     ],
     '🦋': [
         'Sommerfugl',
-        ':butterfly:'
+        ':butterfly:',
+        'dyr',
+        'insekt',
+        'sommer',
+        'vinger'
     ],
     '🐛': [
         'Fejl',
         ':bug:',
         'Caterpillar',
-        'Insekt'
+        'Insekt',
+        'dyr',
+        'larve',
+        'orm',
+        'sommerfuglelarve',
+        'tusindben'
     ],
     '🐜': [
-        'Ant',
+        'Myre',
         ':ant:',
         'Fejl',
-        'Insekt'
+        'Insekt',
+        'dyr'
     ],
     '🐝': [
         'Honningbi',
@@ -3235,162 +5876,318 @@ emojis_language[lang][4] = {
         'Bi',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'dyr'
     ],
     '🐞': [
         'Lady Bille',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Fejl'
+        'Fejl',
+        'dyr',
+        'mariehøne'
     ],
     '🦗': [
-        'Cricket',
+        'Fårekylling',
         ':cricket:',
-        'Græshopper'
+        'Græshopper',
+        'græshoppe',
+        'insekt'
     ],
     '🕷️': [
         'Edderkop',
-        ':spider:'
+        ':spider:',
+        'dyr',
+        'insekt',
+        'spindler'
     ],
     '🦂': [
         'Skorpion',
-        ':scorpion:'
+        ':scorpion:',
+        'skorpionen',
+        'stjernetegn'
     ],
     '🦟': [
         'Myg',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'feber',
+        'insekt',
+        'malaria',
+        'sygdom',
+        'virus'
     ],
     '🦀': [
         'Krabbe',
         ':crab:',
-        ':red:'
+        ':red:',
+        'krebsen',
+        'stjernetegn'
     ],
     '🦞': [
         'Hummer',
-        ':lobster:'
+        ':lobster:',
+        'bisque',
+        'kløer',
+        'krebs',
+        'skaldyr'
     ],
     '🦐': [
         'Rejer',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'dyr',
+        'havdyr',
+        'mad',
+        'reje',
+        'skaldyr'
     ],
     '🦑': [
         'Blæksprutte',
-        ':squid:'
+        ':squid:',
+        'arme',
+        'blæk',
+        'bløddyr',
+        'flerarmet',
+        'havdyr',
+        'mad',
+        'multitasking',
+        'sprutte'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'Orangutang',
+        ':orangutan:',
+        'abe',
+        'dyr'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Dovendyr',
+        ':sloth:',
+        'doven',
+        'dyr',
+        'langsom'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Odder',
+        ':otter:',
+        'fisker',
+        'legesyg'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Stinkdyr',
+        ':skunk:',
+        'dyr',
+        'stank'
     ],
     '🦬': [
         'BisonName',
-        ':bison:'
+        ':bison:',
+        'bison',
+        'bøffel',
+        'dyr',
+        'flok'
     ],
     '🦣': [
         'Mammut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'dyr',
+        'stødtænder',
+        'stor',
+        'uddød',
+        'ulden'
     ],
     '🦫': [
         'Bæver',
-        ':beaver:'
+        ':beaver:',
+        'dæmning',
+        'dyr',
+        'gnaver',
+        'tænder'
     ],
     '🐻‍❄️': [
         'Isbjørn',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'Arktis',
+        'bjørn',
+        'hvid'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        'Dronte',
+        ':dodo:',
+        'dyr',
+        'kæmpefugl',
+        'Mauritius',
+        'uddød',
+        'udryddet'
     ],
     '🦭': [
         'Forsegl',
-        ':seal:'
+        ':seal:',
+        'dyr',
+        'hav',
+        'ocean',
+        'sæl',
+        'søløve'
     ],
     '🪲': [
         'Bille',
-        ':beetle:'
+        ':beetle:',
+        'dyr',
+        'insekt',
+        'kryb'
     ],
     '🪳': [
         'Kokerlak',
-        ':cockroach:'
+        ':cockroach:',
+        'dyr',
+        'insekt',
+        'kakerlak',
+        'skadedyr'
     ],
     '🪰': [
         'Flyv',
-        ':fly:'
+        ':fly:',
+        'dyr',
+        'flue',
+        'hestebremse',
+        'insekt',
+        'klæg',
+        'maddike',
+        'rådden',
+        'spyflue',
+        'stueflue',
+        'sygdom',
+        'tsetse'
     ],
     '🪱': [
         'Orm',
-        ':worm:'
+        ':worm:',
+        'dyr',
+        'ledorm',
+        'parasit',
+        'regnorm'
     ],
     '🦩': [
         'Flamingo',
-        ':flamingo:'
+        ':flamingo:',
+        'dyr',
+        'flamboyant',
+        'pink',
+        'tropisk'
     ],
     '🪹': [
         'Tom Nest',
         ':empty_nest:',
         'Fugle',
-        'Hjem'
+        'Hjem',
+        'rede',
+        'redebygning',
+        'tom rede'
     ],
     '🪺': [
         'Reden med æg',
         ':nest_with_eggs:',
         'Fugle',
-        'Hjem'
+        'Hjem',
+        'æg',
+        'fugl',
+        'rede',
+        'rede med æg',
+        'redebygning'
     ],
     '🫏': [
-        'Donkey',
+        'Æsel',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'dyr',
+        'mulæsel',
+        'muldyr',
+        'pakæsel',
+        'pattedyr',
+        'stædig'
     ],
     '🫎': [
-        'Moose',
+        'Elg',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'alces',
+        'dyr',
+        'elsdyr',
+        'gevir',
+        'pattedyr'
     ],
     '🪿': [
-        'Goose',
+        'Gås',
         ':goose:',
-        ':white:'
+        ':white:',
+        'ænder',
+        'and',
+        'dyr',
+        'fjerkræ',
+        'fjollet',
+        'fugl',
+        'gæs',
+        'skræp'
     ],
     '🪼': [
-        'Jellyfish',
+        'Gople',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'akvarium',
+        'av',
+        'brandmand',
+        'dyr',
+        'fangtråd',
+        'hav',
+        'havdyr',
+        'havet',
+        'hvirvelløs',
+        'plankton',
+        'svide',
+        'tentakler'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Sort fugl',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'dyr',
+        'fugl',
+        'krage',
+        'kragefugl',
+        'næb',
+        'råge',
+        'ravn',
+        'skræppe',
+        'sort'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Føniks',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'fantasi',
+        'forny',
+        'fornyelse',
+        'genfødsel',
+        'genskabe',
+        'genskabelse',
+        'ildfugl',
+        'opstige',
+        'opstigning',
+        'reinkarnation',
+        'reinkarnere',
+        'transformere',
+        'udødelig'
     ]
 };
 /*symbols*/
@@ -3400,7 +6197,11 @@ emojis_language[lang][5] = {
         ':heart_with_arrow:',
         'Amor Pil',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'amor',
+        'følelser',
+        'hjerte',
+        'kærlighed'
     ],
     '💝': [
         'Hjerte med bånd',
@@ -3408,22 +6209,34 @@ emojis_language[lang][5] = {
         'Chokolade Kasse',
         'Gavekasse',
         'Gave Hjerte',
-        ':red:'
+        ':red:',
+        'bånd',
+        'følelser',
+        'hjerte',
+        'kærlighed',
+        'romantik'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Hjerte med stjerner',
         ':sparkling_heart:',
         'Sparkle Hjerte',
         'Sparkly Hjerte',
         'Stjerner Hjerte',
-        ':pink:'
+        ':pink:',
+        'følelser',
+        'funkle',
+        'kærlighed'
     ],
     '💗': [
         'Voksende Hjerte',
         ':growing_heart:',
         'Multipel Hjerte',
         'Tredobbelt Hjerte',
-        ':pink:'
+        ':pink:',
+        'følelser',
+        'hjerte',
+        'kærlighed',
+        'nervøs'
     ],
     '💓': [
         'Svævende Hjerte',
@@ -3431,25 +6244,37 @@ emojis_language[lang][5] = {
         'Hjertealarm',
         'Heartbeat',
         'Wi-Fi Hjerte',
-        ':pink:'
+        ':pink:',
+        'bankende hjerte',
+        'hjerte',
+        'kærlighed',
+        'romantik'
     ],
     '💞': [
         'Revolverende Hjerter',
         ':revolving_hearts:',
         'To Hjerter',
-        ':pink:'
+        ':pink:',
+        'følelser',
+        'hjerter',
+        'kærlighed',
+        'roterende hjerter'
     ],
     '💕': [
         'To Hjerter',
         ':two_hearts:',
         'Små Hjerter',
         'To Lyserøde Hjerter',
-        ':pink:'
+        ':pink:',
+        'kærlighed',
+        'romantik'
     ],
     '💟': [
         'Hjertedekoration',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'hjerte',
+        'lilla hjerte'
     ],
     '❣️': [
         'Hjerte Præcisering',
@@ -3457,7 +6282,11 @@ emojis_language[lang][5] = {
         'Hjerte Over Dot',
         'Red Heart as an Exclamation Mark',
         'Kraftig Hjerte Erklæringsmærke Ornament',
-        ':red:'
+        ':red:',
+        'hjerte',
+        'hjerte som udråbstegn',
+        'tegnsætning',
+        'udråbstegn'
     ],
     '💔': [
         'Ødelagt Hjerte',
@@ -3465,7 +6294,13 @@ emojis_language[lang][5] = {
         'Brydende Hjerte',
         'Brokenhearted',
         'Hjertebrud',
-        ':red:'
+        ':red:',
+        'hjerte',
+        'itu',
+        'kærlighed',
+        'ked af det',
+        'knust',
+        'ulykkelig'
     ],
     '❤️‍🩹': [
         'Menderende Hjerte',
@@ -3473,12 +6308,25 @@ emojis_language[lang][5] = {
         'Båndet Hjerte',
         'Helbredende Hjerte',
         'Ubrudt Hjerte',
-        ':red:'
+        ':red:',
+        'bedring',
+        'helende hjerte',
+        'hjerte',
+        'plaster',
+        'plaster på hjerte',
+        'rask',
+        'sundere'
     ],
     '❤️‍🔥': [
         'Hjerte på brand',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'brændende hjerte',
+        'brændende kærlighed',
+        'hjerte med ild i',
+        'ild',
+        'kærlighed',
+        'passion'
     ],
     '❤️': [
         'Jeg Elsker Dig',
@@ -3486,14 +6334,18 @@ emojis_language[lang][5] = {
         'Rødt Hjerte',
         'Hjerte',
         'Kærlighed Hjerte',
-        'Rødt Hjerte',
-        ':red:'
+        ':red:',
+        'følelse',
+        'kærlighed'
     ],
     '🧡': [
         'Orange Hjerte',
         ':orange_heart:',
         'Jeg Elsker Dig',
-        ':orange:'
+        ':orange:',
+        'følelser',
+        'hjerte',
+        'orange'
     ],
     '💛': [
         'Gult Hjerte',
@@ -3501,66 +6353,113 @@ emojis_language[lang][5] = {
         '#1 BF Snapchat',
         'Guld Hjerte',
         'Jeg Elsker Dig',
-        ':yellow:'
+        ':yellow:',
+        'følelser',
+        'gul',
+        'hjerte'
     ],
     '💚': [
         'Grøn Hjerte',
         ':green_heart:',
         'Jealous Hjerte',
         'Jeg Elsker Dig',
-        ':green:'
+        ':green:',
+        'følelser',
+        'grøn',
+        'grønt hjerte',
+        'hjerte'
     ],
     '💙': [
         'Blåt Hjerte',
         ':blue_heart:',
         'Jeg Elsker Dig',
-        ':blue:'
+        ':blue:',
+        'blå',
+        'følelser',
+        'hjerte'
     ],
     '💜': [
         'Lilla Hjerte',
         ':purple_heart:',
         'Jeg Elsker Dig',
-        ':purple:'
+        ':purple:',
+        'følelser',
+        'hjerte',
+        'violet'
     ],
     '🖤': [
         'Sort Hjerte',
         ':black_heart:',
         'Mørkt Hjerte',
         'Jeg Elsker Dig',
-        ':black:'
+        ':black:',
+        'hjerte',
+        'ondskab',
+        'ondt',
+        'sort'
     ],
     '🤍': [
         'Hvidt Hjerte',
         ':white_heart:',
         'Jeg Elsker Dig',
-        ':white:'
+        ':white:',
+        'hjerte',
+        'hvid'
     ],
     '🤎': [
         'Brunt Hjerte',
         ':brown_heart:',
         'Jeg Elsker Dig',
-        ':brown:'
+        ':brown:',
+        'brun',
+        'hjerte'
     ],
     '🩷': [
-        'Pink Heart',
+        'Lyserødt hjerte',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'elsker',
+        'følelse',
+        'hjerte',
+        'kærlighed',
+        'lyserød',
+        'nuttet',
+        'pink',
+        'særligt',
+        'sødt',
+        'synes om'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Lyseblåt hjerte',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'cyan',
+        'elsker',
+        'følelse',
+        'grønblå',
+        'himmelblå',
+        'hjerte',
+        'lyseblå',
+        'nuttet',
+        'særligt'
     ],
     '🩶': [
-        'Grey Heart',
+        'Gråt hjerte',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'elsker',
+        'følelse',
+        'gråt',
+        'hjerte',
+        'særligt',
+        'skifer',
+        'sølv'
     ],
     '💯': [
         'Hundrede Point',
@@ -3569,76 +6468,114 @@ emojis_language[lang][5] = {
         '%',
         'Behold 100',
         'Perfekt Score',
-        'Hundrede Point Symbol'
+        'Hundrede Point Symbol',
+        'alle rigtige',
+        'hundrede',
+        'perfekt',
+        'point',
+        'rigtigt'
     ],
     '💬': [
         'Tale Ballon',
         ':speech_balloon:',
         'Chat Boble',
         'Tale Boble',
-        ':white:'
+        ':white:',
+        'tale',
+        'taleboble'
     ],
     '💭': [
         'Tænkede Ballon',
         ':thought_balloon:',
         'Tænker Boble',
         'Tænkte Boble',
-        ':white:'
+        ':white:',
+        'tanke',
+        'tankeboble'
     ],
     '💤': [
-        'Zzz',
+        'Søvnig',
         ':zzz:',
         'Sengetid',
         'Hjulkrone',
         'Sove',
         'Søvnskilt',
-        'Sovende Symbol'
+        'Sovende Symbol',
+        'følelse',
+        'godnat',
+        'kedeligt',
+        'snorke',
+        'søvn',
+        'træt',
+        'zzz'
     ],
-    '♠': [
+    '♠️': [
         'Spade Dragt',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'es',
+        'kort',
+        'spar',
+        'spil'
     ],
-    '♥': [
+    '♥️': [
         'Hjertedragt',
         ':heart_suit:',
         'Kort Med Hjerte',
         'Hjerter',
-        'Sort Hjertedragt'
+        'Sort Hjertedragt',
+        'hjerte',
+        'kort',
+        'spil'
     ],
-    '♦': [
+    '♦️': [
         'Diamant Jakkesæt',
         ':diamond_suit:',
         'Diamanter',
-        'Sort Diamant Dragt'
+        'Sort Diamant Dragt',
+        'kort',
+        'ruder',
+        'spil'
     ],
-    '♣': [
+    '♣️': [
         'Klub Jakkesæt',
         ':club_suit:',
         'Klubber',
-        'Sort Klub Jakke'
+        'Sort Klub Jakke',
+        'klør',
+        'kort',
+        'spil'
     ],
     '🏧': [
         'ATM Skilt',
         ':atm_sign:',
         'ATM',
         'Automatiseret Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'dankortautomat',
+        'hæve penge',
+        'hæveautomat'
     ],
     '🎧': [
         'Hovedtelefon',
         ':headphone:',
         'Øretelefon',
         'iPod',
-        'Hovedtelefoner'
+        'Hovedtelefoner',
+        'høretelefon',
+        'lyd',
+        'lytte',
+        'musik'
     ],
     '🎵': [
         'Musikalsk Note',
         ':musical_note:',
         'Beamed Par Af Ottende Noter',
         'Beamed Par Quavers',
-        'Musik Note'
+        'Musik Note',
+        'musik',
+        'node'
     ],
     '🎶': [
         'Musikalske Noter',
@@ -3646,7 +6583,9 @@ emojis_language[lang][5] = {
         'Musik',
         'Musik Noter',
         'Sang',
-        'Flere Musikalske Noter'
+        'Flere Musikalske Noter',
+        'node',
+        'noder'
     ],
     '🔔': [
         'Klokke',
@@ -3654,7 +6593,8 @@ emojis_language[lang][5] = {
         'Frihed Bell',
         'Ringer',
         'Bryllup Bell',
-        ':yellow:'
+        ':yellow:',
+        'kirke'
     ],
     '🔕': [
         'Bell med skråstreg',
@@ -3663,44 +6603,69 @@ emojis_language[lang][5] = {
         'Ringeren Er Deaktiveret',
         'Lydløs Klokke',
         'Bell med afbestillingsstop',
-        ':yellow:'
+        ':yellow:',
+        'ingen klokke',
+        'ingen lyd',
+        'klokke med streg over',
+        'lydløs'
     ],
     '🔈': [
         'Højttaler Lav Lydstyrke',
         ':speaker_low_volum:',
         'Lydstyrke',
-        'Højttaler'
+        'Højttaler',
+        'lav'
     ],
     '🔉': [
         'Højttaler Mellem Lydstyrke',
         ':speaker_medium_volume:',
         'Reducér Lydstyrke',
         'Højttaler Med Mellem Lydstyrke',
-        'Højttaler med én lydbølge'
+        'Højttaler med én lydbølge',
+        'højtaler med en lydbølge',
+        'højttaler medium volumen',
+        'lav volumen'
     ],
     '🔊': [
         'Højttaler Høj Lydstyrke',
         ':speaker_high_volume:',
         'Forøg Lydstyrke',
-        'Højttaler med tre lydbølger'
+        'Højttaler med tre lydbølger',
+        'høj volumen',
+        'højtaler med høj volumen',
+        'højttaler høj volumen'
     ],
     '🔇': [
         'Lydløs Højttaler',
         ':muted_speaker:',
         'Lydløs Lydstyrke',
-        'Højttaler med afbestillingsstop'
+        'Højttaler med afbestillingsstop',
+        'højttaler',
+        'højttaler fra',
+        'lyd fra',
+        'lydløs',
+        'stille'
     ],
     '📢': [
-        'Loudspeaker',
+        'Elektrisk megafon',
         ':loudspeaker:',
         'Meddelelse',
         'PA System',
-        'Offentlig Adresse Højttaler'
+        'Offentlig Adresse Højttaler',
+        'højttaler',
+        'megafon',
+        'offentlig tale',
+        'tale'
     ],
     '⛔': [
         'Ingen Indgang',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'adgang',
+        'forbudt',
+        'ingen adgang',
+        'skilt',
+        'trafik'
     ],
     '🚫': [
         'Forbudt',
@@ -3711,28 +6676,37 @@ emojis_language[lang][5] = {
         'Rød Cirkel Krydset',
         'Begrænset',
         'Ingen Indgangstegn',
-        ':red:'
+        ':red:',
+        'adgang forbudt',
+        'ingen adgang'
     ],
     '🚳': [
         'Ingen Cykler',
         ':no_bicycles:',
         'Ingen Cykler Log',
         ':red:',
-        ':black:'
+        ':black:',
+        'cykler forbudt'
     ],
     '🚭': [
         'Rygning Ikke',
         ':no_smoking:',
         'Rygesymbol Ikke',
         ':red:',
-        ':black:'
+        ':black:',
+        'rygning forbudt',
+        'rygning ikke tilladt'
     ],
     '🚯': [
         'Ingen Littering',
         ':no_littering:',
         'Ingen Littersymboler',
         ':red:',
-        ':black:'
+        ':black:',
+        'affald',
+        'forbudt',
+        'ikke tilladt',
+        'smid ikke affald'
     ],
     '🚱': [
         'Ikke-Poterbart Vand',
@@ -3742,7 +6716,11 @@ emojis_language[lang][5] = {
         'Intet Drikkevand',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'drik',
+        'forbudt',
+        'ikke drikkevand',
+        'vand'
     ],
     '🚷': [
         'Ingen Fodgængere',
@@ -3750,7 +6728,9 @@ emojis_language[lang][5] = {
         'Ingen Mennesker',
         'Ingen Gåture',
         ':red:',
-        ':black:'
+        ':black:',
+        'fodgænger',
+        'forbudt'
     ],
     '🔞': [
         'Ingen Under Atten',
@@ -3759,37 +6739,56 @@ emojis_language[lang][5] = {
         'Ingen Under Atten Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'aldersgrænse',
+        'forbudt for børn',
+        'forbudt for under 18',
+        'ingen under 18',
+        'mindst 18'
     ],
     '📵': [
         'Ingen Mobiltelefoner',
         ':no_mobile_phones:',
-        'Ingen Mobiltelefoner',
         'Ingen Telefoner',
         'Ingen Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'mobiltelefoner forbudt'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioaktiv',
         ':radioactive:',
         'Internationalt Strålingssymbol',
         'Nuklear',
         'Radioaktivt Skilt',
-        ':orange:'
+        ':orange:',
+        'advarsel',
+        'radioaktivitet',
+        'risiko',
+        'skilt'
     ],
     '☣️': [
-        'Biohazard',
+        'Biologisk fare',
         ':biohazard:',
         'Biohazard Log',
-        ':orange:'
+        ':orange:',
+        'advarsel',
+        'biologisk',
+        'fare',
+        'risiko',
+        'skilt'
     ],
     '⬆️': [
         'Pil Op',
         ':up_arrow_button:',
         'Pil Retter Op',
         'Opad Sort Pil',
-        ':blue:'
+        ':blue:',
+        'nord',
+        'opadvendt pil',
+        'pil',
+        'retning',
+        'verdenshjørne'
     ],
     '↗️': [
         'Pil Op Til Højre',
@@ -3797,14 +6796,23 @@ emojis_language[lang][5] = {
         ':up_right_arrow_button:',
         'Diagonal Op-Højre Pil',
         'Nordøstlig Pil',
-        ':blue:'
+        ':blue:',
+        'nordøst',
+        'opadvendt pil mod højre',
+        'pil',
+        'retning'
     ],
     '➡️': [
         'Knap Til Højre Pil',
         ':right_arrow_button:',
         'Pil Retter Højre',
         'Sort Højre Pil',
-        ':blue:'
+        ':blue:',
+        'øst',
+        'pil',
+        'pil mod højre',
+        'retning',
+        'verdenshjørne'
     ],
     '↘️': [
         'Knappen Ned-Højre Pil',
@@ -3812,14 +6820,24 @@ emojis_language[lang][5] = {
         ':down_right_arrow_button:',
         'Diagonal Ned-Højre Pil',
         'Sydøst Pil',
-        ':blue:'
+        ':blue:',
+        'nedadvendt pil mod højre',
+        'pil',
+        'retning',
+        'sydøst'
     ],
     '⬇️': [
         'Pil Knappen Ned',
         ':down_arrow_button:',
         'Pil Peger Ned',
         'Nedad Sort Pil',
-        ':blue:'
+        ':blue:',
+        'ned',
+        'nedadvendt pil',
+        'pil',
+        'retning',
+        'syd',
+        'verdenshjørne'
     ],
     '↙️': [
         'Knappen Down-Venstre',
@@ -3827,14 +6845,23 @@ emojis_language[lang][5] = {
         ':down_left_arrow_button:',
         'Diagonal Ned-Venstre Pil',
         'Sydvestpil',
-        ':blue:'
+        ':blue:',
+        'nedadvendt pil mod venstre',
+        'pil',
+        'retning',
+        'sydvest'
     ],
     '⬅️': [
         'Venstre Pil Knap',
         ':left_arrow_button:',
         'Pil Retter Til Venstre',
         'Venstre Sort Pil',
-        ':blue:'
+        ':blue:',
+        'pil',
+        'pil mod venstre',
+        'retning',
+        'verdenshjørne',
+        'vest'
     ],
     '↖️': [
         'Pil Op Til Venstre',
@@ -3842,7 +6869,11 @@ emojis_language[lang][5] = {
         ':up_left_arrow_button:',
         'Diagonal Op-Venstre Pil',
         'Nordvestpil',
-        ':blue:'
+        ':blue:',
+        'nordvest',
+        'opadvendt pil mod venstre',
+        'pil',
+        'retning'
     ],
     '↕️': [
         'Pil Opad',
@@ -3850,7 +6881,9 @@ emojis_language[lang][5] = {
         ':up_down_arrow_button:',
         'Lodrette Pile',
         'Pil Op Ned',
-        ':blue:'
+        ':blue:',
+        'op- og nedadvendt pil',
+        'pil'
     ],
     '↔️': [
         'Venstre-Højre Pil Knap',
@@ -3859,7 +6892,10 @@ emojis_language[lang][5] = {
         'Horisontale Pile',
         'Sidelænger Pile',
         'Venstre Højre Pil',
-        ':blue:'
+        ':blue:',
+        'dobbeltpil',
+        'pil',
+        'pil mod venstre og højre'
     ],
     '↩️': [
         'Højre Pil Buede Venstre Knap',
@@ -3867,7 +6903,9 @@ emojis_language[lang][5] = {
         'E-Mail Svar',
         'Venstre Buet Pil',
         'Pil til venstre med krog',
-        ':blue:'
+        ':blue:',
+        'pil',
+        'pil mod højre med sving til venstre'
     ],
     '↪️': [
         'Venstre Pil Buede Højre Knap',
@@ -3875,26 +6913,39 @@ emojis_language[lang][5] = {
         'Email Fremad',
         'Højre Buet Pil',
         'Højrepilen med krog',
-        ':blue:'
+        ':blue:',
+        'pil',
+        'pil mod venstre med sving til højre'
     ],
     '⤴️': [
         'Knap Op Til Højre Pil',
         ':right_arrow_curving_up_button:',
         'Pil Retter Højre Derefter Bue Opad',
-        ':blue:'
+        ':blue:',
+        'pil',
+        'pil mod højre med sving opad'
     ],
     '⤵️': [
         'Knap Til Højre Pil Bukning Nedad',
         ':right_arrow_curving_down_button:',
         'Buet Pil Ned',
         'Pil Retter Højre Derefter Bue Nedad',
-        ':blue:'
+        ':blue:',
+        'ned',
+        'pil',
+        'pil mod højre med sving nedad'
     ],
     '🔃': [
         'Med Uret Lodret Pile Knap',
         ':clockwise_vertical_button:',
         'Med uret Nedad og Opad Åbne Cirkel Pile',
-        ':blue:'
+        ':blue:',
+        'cirkulære pile',
+        'genindlæs',
+        'lodrette cirkulære pile med uret',
+        'lodrette pile',
+        'med uret',
+        'vertikale pile'
     ],
     '🔄': [
         'Mod Uret Pile Knap',
@@ -3904,141 +6955,234 @@ emojis_language[lang][5] = {
         'Skift',
         'Mod Uret Pile',
         'Antikret med uret Nedad og Opad Åbne Cirkel Pile',
-        ':blue:'
+        ':blue:',
+        'cirkulære pile',
+        'mod uret',
+        'vandrette cirkulære pile mod uret',
+        'vandrette pile'
     ],
     '🔙': [
         'Pil Tilbage',
         ':back_arrow:',
         'Tilbage',
         'Tilbage med venstre pil over',
-        ':black:'
+        ':black:',
+        'BACK-pil',
+        'pil',
+        'tilbage-pil',
+        'venstrepil'
     ],
     '🔚': [
         'Afslut Pil',
         ':end_arrow:',
         'Slut',
         'Slut med venstre pil over',
-        ':black:'
+        ':black:',
+        'END-pil',
+        'venstrepil'
     ],
     '🔛': [
         'Til! Pil',
         ':on_arrow:',
         'Til',
         'Til med fræsning Markér med venstre højre pil ovenfor',
-        ':black:'
+        ':black:',
+        'dobbeltpil',
+        'ON!',
+        'ON!-dobbeltpil',
+        'ON!-pil'
     ],
     '🔜': [
         'Snart Pil',
         ':soon_arrow:',
         'Snart',
         'Snart med højre pil over',
-        ':black:'
+        ':black:',
+        'snart med højrepil',
+        'snart-tegn',
+        'SOON-pil'
     ],
     '🔝': [
         'Pil Top',
         ':top_arrow:',
         'Øverst',
         'Top med pil opad over',
-        ':black:'
+        ':black:',
+        'pil peger op',
+        'TOP-pil',
+        'toppil'
     ],
     '🛐': [
         'Sted for tilbedelse',
         ':place_of_worship:',
         'Religiøs Bygning',
-        ':purple:'
+        ':purple:',
+        'bedested',
+        'bøn',
+        'religion'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Atomsymbol',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateist',
+        'atom'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindu',
+        'religion'
     ],
     '✡️': [
         'Davids stjerne',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'david',
+        'davidsstjerne',
+        'jøde',
+        'jødisk',
+        'religion',
+        'stjerne'
     ],
     '☸️': [
         'Hjul til Dharma',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'buddhist',
+        'dharma',
+        'dharma-hjul',
+        'hjul',
+        'religion'
     ],
     '☯️': [
-        'Yin Yang',
+        'Yin og yang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'religion',
+        'tao',
+        'taoist',
+        'yang',
+        'yin'
     ],
     '✝️': [
         'Latinsk Kryds',
         ':latin_cross:',
         'Kristen Kors',
-        ':purple:'
+        ':purple:',
+        'kors',
+        'kristen',
+        'latinsk kors',
+        'religion'
     ],
     '☦️': [
         'Ortodokse Kryds',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'kors',
+        'kristen',
+        'ortodokst kors',
+        'religion'
     ],
     '☪️': [
         'Stjerne og Halvmåne',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'islam',
+        'muslim',
+        'religion'
     ],
     '☮️': [
         'Fred Symbol',
         ':peace:',
         'Fred Skilt',
-        ':purple:'
+        ':purple:',
+        'fred',
+        'fredssymbol'
     ],
     '🕎': [
-        'Menorah',
+        'Syvarmet lysestage',
         ':menorah:',
         'Candelabrum',
         'Stearinlys',
         'Chanukiah',
         'Menorah',
         'Menorah med ni grene',
-        ':purple:'
+        ':purple:',
+        'hanukkah',
+        'jødisk',
+        'lysestage',
+        'niarmet lysestage',
+        'religion'
     ],
     '🔯': [
         'Punkteret Six-Spids Stjerne',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Seks spidse stjerne med Midterste Dot',
-        ':purple:'
+        ':purple:',
+        'davidsstjerne',
+        'horoskop',
+        'jødisk',
+        'sekstakket stjerne med prik',
+        'stjerne'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'Deg Tegh Fateh',
+        'khalsa',
+        'religion',
+        'sikh',
+        'sikhisme',
+        'tro'
+    ],
+    '⏸️': [
+        'Pauseknap',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'bjælke',
+        'dobbelt',
+        'lodret'
+    ],
+    '⏺️': [
+        'Optageknap',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'cirkel',
+        'optage'
     ],
     '♈': [
         'Vædder',
         ':aries:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'vædderen'
     ],
     '♉': [
-        'Taurus',
+        'Tyren',
         ':taurus:',
         ':zodiac:',
         'Stjernetegn',
         ':purple:'
     ],
     '♊': [
-        'Gemini',
+        'Tvillingen',
         ':gemini:',
         ':zodiac:',
         'Stjernetegn',
@@ -4049,10 +7193,11 @@ emojis_language[lang][5] = {
         ':cancer:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'krebsen'
     ],
     '♌': [
-        'Leo',
+        'Løven',
         ':leo:',
         ':zodiac:',
         'Stjernetegn',
@@ -4063,14 +7208,16 @@ emojis_language[lang][5] = {
         ':virgo:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'jomfruen'
     ],
     '♎': [
         'Bibliotek',
         ':libra:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'vægten'
     ],
     '♏': [
         'Skorpio',
@@ -4078,10 +7225,11 @@ emojis_language[lang][5] = {
         ':zodiac:',
         'Skorpius',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'skorpionen'
     ],
     '♐': [
-        'Sagittarius',
+        'Skytten',
         ':sagittarius:',
         ':zodiac:',
         'Stjernetegn',
@@ -4092,35 +7240,43 @@ emojis_language[lang][5] = {
         ':capricorn:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'stenbukken'
     ],
     '♒': [
         'Vandbærende',
         ':aquarius:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'vandmanden'
     ],
     '♓': [
-        'Pisces',
+        'Fisken',
         ':pisces:',
         ':zodiac:',
         'Stjernetegn',
         ':purple:'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Slangebæreren',
         ':ophiuchus:',
         ':zodiac:',
         'Stjernetegn',
-        ':purple:'
+        ':purple:',
+        'stjernebillede'
     ],
     '⏭️': [
         'Spring Fremad Symbol Over',
         'Sort højre-pegende dobbelt trekant med lodret bar',
         ':skip_forward_button:',
         'Næste Spor Knap',
-        ':blue:'
+        ':blue:',
+        'knap til næste nummer',
+        'næste nummer',
+        'næste scene',
+        'pil',
+        'trekant'
     ],
     '⏮️': [
         'Spring Tilbage Symbol Over',
@@ -4128,7 +7284,12 @@ emojis_language[lang][5] = {
         ':skip_backward_button:',
         'Seneste Spor Knap',
         'Forrige Spor',
-        ':blue:'
+        ':blue:',
+        'forrige nummer',
+        'forrige scene',
+        'knap til forrige nummer',
+        'pil',
+        'trekant'
     ],
     '⏯️': [
         'Afspil eller Pause knap',
@@ -4138,13 +7299,25 @@ emojis_language[lang][5] = {
         ':play_or_pause_button:',
         'Afspil Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'afspil',
+        'højre',
+        'knap til afspilning og pause',
+        'pause',
+        'pil',
+        'play',
+        'trekant'
     ],
     '🔀': [
         'Bland Spor Knap',
         ':shuffle_tracks_button:',
         'Swisted Højre Pile',
-        ':blue:'
+        ':blue:',
+        'bland sange',
+        'bland sange-knap',
+        'krydsende pile',
+        'mod højre',
+        'pile for bland'
     ],
     '🔁': [
         'Gentag Knap',
@@ -4152,7 +7325,11 @@ emojis_language[lang][5] = {
         'Loop Symbol',
         'Retweet',
         'Med uret Højre og venstre åbne cirkel pile',
-        ':blue:'
+        ':blue:',
+        'gentag',
+        'gentageknap',
+        'med uret',
+        'pil'
     ],
     '🔂': [
         'Gentag Enkelt Knap',
@@ -4161,7 +7338,11 @@ emojis_language[lang][5] = {
         'Loop Once Symbol',
         'Gentag Single Track Symbol',
         'Med uret Højre og Venstre åbne cirkel pile med cirkel One Overlay',
-        ':blue:'
+        ':blue:',
+        'én gang',
+        'knap til én gentagelse',
+        'med uret',
+        'pil'
     ],
     '▶️': [
         'Knappen Afspil',
@@ -4169,7 +7350,14 @@ emojis_language[lang][5] = {
         'Højre Trekant',
         'Højrepegende Trekant',
         'Sort Højrepegende Trekant',
-        ':blue:'
+        ':blue:',
+        'afspil',
+        'afspilning',
+        'afspilningsknap',
+        'højre',
+        'pil',
+        'play',
+        'trekant'
     ],
     '◀️': [
         'Omvendt Knap',
@@ -4177,7 +7365,12 @@ emojis_language[lang][5] = {
         'Venstre Trekant',
         'Venstrepegende Trekant',
         'Sort Venstrepegende Trekant',
-        ':blue:'
+        ':blue:',
+        'baglæns',
+        'knap til baglæns afspilning',
+        'pil',
+        'trekant',
+        'venstre'
     ],
     '🔼': [
         'Knap opad',
@@ -4185,7 +7378,11 @@ emojis_language[lang][5] = {
         'Trekant Op',
         'Up-Pointing Trekant',
         'Up-Pointing Lille Rød Trekant',
-        ':blue:'
+        ':blue:',
+        'knap',
+        'op-knap',
+        'opad',
+        'pil'
     ],
     '🔽': [
         'Knappen Nedad',
@@ -4193,7 +7390,12 @@ emojis_language[lang][5] = {
         'Ned Trekant',
         'Down-Pointing Trekant',
         'Down-Pointing Lille Rød Trekant',
-        ':blue:'
+        ':blue:',
+        'knap',
+        'ned',
+        'ned-knap',
+        'nedad',
+        'pil'
     ],
     '⏩': [
         'Knappen Hurtig-Fremad',
@@ -4202,29 +7404,41 @@ emojis_language[lang][5] = {
         'Hurtigt Fremad',
         'Symbol Hurtigt Fremad',
         'Sort Højrepegende Dobbelt Trekant',
-        ':blue:'
+        ':blue:',
+        'dobbelt højrepil',
+        'højre',
+        'spol frem-knap'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Spol tilbage-knap',
         ':fast_reverse_button:',
         'Rewind',
         'Genvinds Symbol',
         'Sort Venstrepegende Dobbelt Trekant',
-        ':blue:'
+        ':blue:',
+        'dobbelt venstrepil',
+        'pil',
+        'venstre'
     ],
     '⏫': [
         'Hurtig-Op Knap',
         ':fast_up_button:',
         'Up-Pointing Dobbelt Trekant',
         'Sort Up-Pointing Dobbelt Trekant',
-        ':blue:'
+        ':blue:',
+        'dobbeltpil op',
+        'hurtigt op-knap',
+        'op'
     ],
     '⏬': [
         'Hurtig Ned Knap',
         ':fast_down_button:',
         'Down-Pointing Dobbelt Trekant',
         'Sort Down-Pointing Dobbelt Trekant',
-        ':blue:'
+        ':blue:',
+        'dobbeltpil ned',
+        'hurtigt ned-knap',
+        'ned'
     ],
     '⏹️': [
         'Knappen Stop',
@@ -4232,23 +7446,31 @@ emojis_language[lang][5] = {
         'Stop',
         'Stop Symbol',
         'Sort firkant til Stop',
-        ':blue:'
+        ':blue:',
+        'kvadrat',
+        'stopknap'
     ],
     '⏏️': [
         'Skub Knap',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'eject',
+        'skub ud',
+        'udskubningsknap'
     ],
     '🎦': [
         'Biograf',
         ':cinema_button:',
         'Biograf Skærm',
         'Film',
-        'Film',
         'Cinema Symbol',
         'Optager',
-        ':blue:'
+        ':blue:',
+        'filme',
+        'filmkamera',
+        'teater',
+        'videokamera'
     ],
     '📶': [
         'Antenne Barer',
@@ -4258,7 +7480,10 @@ emojis_language[lang][5] = {
         'Stairs',
         'Symbol For Signalstyrke',
         'Antenne med barer',
-        ':blue:'
+        ':blue:',
+        'dækning',
+        'mobilsignal',
+        'signalstyrke'
     ],
     '✖️': [
         'Multiplikation',
@@ -4266,81 +7491,144 @@ emojis_language[lang][5] = {
         'Tidspunkter',
         'Multiplikationssymbol',
         'Kraftig Multiplikation X',
-        ':black:'
+        ':black:',
+        '×',
+        'annuller',
+        'gange',
+        'multiplikationstegn',
+        'tegn',
+        'x'
     ],
     '➕': [
         'Plus',
         ':plus:',
         'Plus Symbol',
         'Kraftig Plus-skilt',
-        ':black:'
+        ':black:',
+        '+',
+        'matematik',
+        'plustegn',
+        'tegn'
     ],
     '➖': [
         'Minus',
         ':minus:',
         'Minus Symbol',
         'Kraftig Minusskilt',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'matematik',
+        'minustegn',
+        'tegn'
     ],
     '➗': [
         'Divider',
         ':divide:',
         'Division Symbol',
         'Kraftig Division Skilt',
-        ':black:'
+        ':black:',
+        '÷',
+        'dividere',
+        'division',
+        'divisionstegn',
+        'matematik',
+        'tegn'
     ],
     '🟰': [
         'Svær Ligetegn',
         ':heavy_equals_sign:',
         'Lig',
         'Resultat',
-        ':black:'
+        ':black:',
+        'er lig med',
+        'fedt lighedstegn',
+        'lig med',
+        'lighed',
+        'lighedstegn',
+        'matematik',
+        'svar',
+        'svare'
     ],
     '♾️': [
         'Uendelighed',
         ':infinity:',
-        'Permanent Papirtegn'
+        'Permanent Papirtegn',
+        'ubegrænset',
+        'uendelig',
+        'uendelighedstegn',
+        'universel'
     ],
     '‼️': [
         'Dobbelt Eksklusionsmærke',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        '!',
+        '!!',
+        'dobbelt udråbstegn',
+        'tegnsætning',
+        'udråbstegn'
     ],
     '⁉️': [
         'Exclamation Spørgsmål Mark',
         ':exclamation_question_mark:',
         'Red Exclamation Mark og spørgsmål Mark',
-        ':red:'
+        ':red:',
+        'spørgsmål',
+        'spørgsmålstegn',
+        'tegn',
+        'tegnsætning',
+        'udråbstegn',
+        'udråbstegn og spørgsmålstegn'
     ],
     '❓': [
         'Markér Spørgsmål',
         ':question_mark:',
         'Rødt Spørgsmål Mark',
         'Sorte Spørgsmålstegn Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        'rødt spørgsmålstegn',
+        'spørgsmål',
+        'spørgsmålstegn',
+        'tegn',
+        'tegnsætning'
     ],
     '❔': [
         'Hvidt Spørgsmålstegn',
         ':white_question_mark:',
         ':question_mark:',
-        'Hvidt Spørgsmålstegn',
         'Hvide Spørgsmålstegn Ornament',
-        ':white:'
+        ':white:',
+        'omrids',
+        'spørgsmål',
+        'spørgsmålstegn',
+        'tegn',
+        'tegnsætning'
     ],
     '❗': [
         'Eksklusionsmærke',
         ':exclamation_mark:',
         'Rødt Eksklusionsmærke',
         'Kraftig Præcis Mærke Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'rødt udråbstegn',
+        'tegnsætning',
+        'udråbstegn'
     ],
     '❕': [
         'Hvid Eksklusionsmærke',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'Hvid Eksklusionsmærke Ornament',
-        ':white:'
+        ':white:',
+        'hvidt udråbstegn',
+        'omrids',
+        'tegnsætning',
+        'udråb',
+        'udråbstegn'
     ],
     '⭕': [
         'Hule Rød Cirkel',
@@ -4350,7 +7638,11 @@ emojis_language[lang][5] = {
         'Rød Cirkel',
         'Cirkel Markering',
         'Kraftig Stor Cirkel',
-        ':red:'
+        ':red:',
+        'bred',
+        'kraftig',
+        'o',
+        'stor rød cirkel'
     ],
     '☑️': [
         'Tjek boks med tjek',
@@ -4358,7 +7650,14 @@ emojis_language[lang][5] = {
         'V',
         'Afkrydsningsfelt',
         'Markér Markér I Boksen',
-        'Afstemningsboks med kontrol'
+        'Afstemningsboks med kontrol',
+        '✓',
+        'afkrydsning',
+        'afkrydsningsfelt med flueben',
+        'felt',
+        'flueben',
+        'godkendt',
+        'markering'
     ],
     '✔️': [
         'Markér Markér',
@@ -4368,14 +7667,23 @@ emojis_language[lang][5] = {
         'Afkryds',
         'Checkmark',
         'Kraftig Markering',
-        ':black:'
+        ':black:',
+        '✓',
+        'flueben',
+        'markering'
     ],
     '❌': [
         'Krydsmarkering',
         ':cross_mark:',
         'Kryds',
         'X',
-        ':red:'
+        ':red:',
+        '×',
+        'annuller',
+        'forkert',
+        'gange',
+        'markering',
+        'multiplikation'
     ],
     '✅': [
         'Markér Markeringsknap',
@@ -4385,7 +7693,11 @@ emojis_language[lang][5] = {
         'Grøn Tyk',
         'Markér Markér',
         'Hvidt Tung Tjek Markering',
-        ':green:'
+        ':green:',
+        'færdig',
+        'hvidt flueben',
+        'markering',
+        'udført'
     ],
     '❎': [
         'Knap For Krydsmarkering',
@@ -4394,7 +7706,11 @@ emojis_language[lang][5] = {
         'X',
         'X Markér',
         'Negativ Kvadreret Krydsmærke',
-        ':green:'
+        ':green:',
+        'gange',
+        'krydsknap',
+        'kvadrat',
+        'mærke'
     ],
     '#️⃣': [
         'Keycap Nummer Skilt',
@@ -4416,52 +7732,82 @@ emojis_language[lang][5] = {
     '0️⃣': [
         'Nummer 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'keycap',
+        'nul'
     ],
     '1️⃣': [
         'Nummer 1',
         ':number_1:',
-        'Keycap Digit En'
+        'Keycap Digit En',
+        '1',
+        'et',
+        'keycap'
     ],
     '2️⃣': [
         'Nummer 2',
         ':number_2:',
-        'Keycap Digit To'
+        'Keycap Digit To',
+        '2',
+        'keycap',
+        'to'
     ],
     '3️⃣': [
         'Nummer 3',
         ':number_3:',
-        'Keycap Digit Tre'
+        'Keycap Digit Tre',
+        '3',
+        'keycap',
+        'tre'
     ],
     '4️⃣': [
         'Nummer 4',
         ':number_4:',
-        'Keycap Digit Fire'
+        'Keycap Digit Fire',
+        '4',
+        'fire',
+        'keycap'
     ],
     '5️⃣': [
         'Nummer 5',
         ':number_5:',
-        'Keycap Digit Fem'
+        'Keycap Digit Fem',
+        '5',
+        'fem',
+        'keycap'
     ],
     '6️⃣': [
         'Nummer 6',
         ':number_6:',
-        'Keycap Digit Seks'
+        'Keycap Digit Seks',
+        '6',
+        'keycap',
+        'seks'
     ],
     '7️⃣': [
         'Nummer 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'keycap',
+        'syv'
     ],
     '8️⃣': [
         'Nummer 8',
         ':number_8:',
-        'Keycap Digit Otte'
+        'Keycap Digit Otte',
+        '8',
+        'keycap',
+        'otte'
     ],
     '9️⃣': [
         'Nummer 9',
         ':number_9:',
-        'Keycap Digit Ni'
+        'Keycap Digit Ni',
+        '9',
+        'keycap',
+        'ni'
     ],
     '🔟': [
         'Nummer 10',
@@ -4471,48 +7817,52 @@ emojis_language[lang][5] = {
         'Keycap Digit Ti'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Store bogstaver',
         ':input_latin_uppercase:',
         'ABCD',
         'Store',
         'Input symbol for store bogstaver',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'symbol for store bogstaver'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Små bogstaver',
         ':input_latin_lowercase:',
         'abcd',
         'Små',
         'Input symbol for små bogstaver',
         'Inputsymbol for små latinske bogstaver',
-        ':blue:'
+        ':blue:',
+        'symbol for små bogstaver'
     ],
     '🔢': [
-        'Input Numbers',
+        'Tal',
         ':input_numbers:',
         '1234',
-        'Tal',
         'Numeric Input',
         'Input symbol for tal',
-        ':blue:'
+        ':blue:',
+        'symbol for tal'
     ],
     '🔣': [
         'Input symbol for symboler',
         ':input_symbols:',
         'Symboler',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        'symbol for symboler'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Latinske alfabet',
         ':input_latin_letters:',
         'abc',
         'Alfabet',
         'Bogstaver',
         'Input symbol for bogstaver',
         'Input symbol for latinske bogstaver',
-        ':blue:'
+        ':blue:',
+        'symbol for latinske alfabet'
     ],
     '🅰️': [
         'En Knap (Blood Type)',
@@ -4520,7 +7870,11 @@ emojis_language[lang][5] = {
         'Blodtype A',
         'Brev A',
         'Negativ Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'A',
+        'blod',
+        'blodtype',
+        'type A'
     ],
     '🆎': [
         'AB Knap (Blood Type)',
@@ -4528,7 +7882,11 @@ emojis_language[lang][5] = {
         'Bogstaver AB',
         'Blood Type AB',
         'Negativ Kvadreret AB',
-        ':red:'
+        ':red:',
+        'AB',
+        'blod',
+        'blodtype',
+        'type AB'
     ],
     '🅱️': [
         'B Knap (Blood Type)',
@@ -4536,7 +7894,11 @@ emojis_language[lang][5] = {
         'Brev B',
         'Blod Type B',
         'Negativ Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'B',
+        'blod',
+        'blodtype',
+        'type B'
     ],
     '🆑': [
         'Knappen CL',
@@ -4546,7 +7908,12 @@ emojis_language[lang][5] = {
         'CL Log',
         'Kvadreret CL',
         'Bogstaver CL',
-        ':red:'
+        ':red:',
+        'CL',
+        'CL-knap',
+        'CL-tegn',
+        'knap',
+        'ryd-tegn'
     ],
     '🆒': [
         'Køl Knap',
@@ -4554,7 +7921,10 @@ emojis_language[lang][5] = {
         'Cool Firkant',
         'Cool Skilt',
         'Firkantede Køl',
-        ':blue:'
+        ':blue:',
+        'cool',
+        'COOL-knap',
+        'cool-tegn'
     ],
     '🆓': [
         'Fri Knap',
@@ -4562,7 +7932,10 @@ emojis_language[lang][5] = {
         'Gratis',
         'Gratis Skilt',
         'Firkantet Gratis',
-        ':blue:'
+        ':blue:',
+        'FREE-knap',
+        'gratis-tegn',
+        'knap'
     ],
     'ℹ️': [
         'Information',
@@ -4571,7 +7944,10 @@ emojis_language[lang][5] = {
         'Små Og Små I',
         'Turist Information',
         'Information Kilde',
-        ':blue:'
+        ':blue:',
+        'i',
+        'informationskilde',
+        'turistinformation'
     ],
     '🆔': [
         'Id Knap',
@@ -4580,7 +7956,10 @@ emojis_language[lang][5] = {
         'Identifikation',
         'Identifikationstegn',
         'Kvadreret ID',
-        ':purple:'
+        ':purple:',
+        'ID-knap',
+        'id-tegn',
+        'knap'
     ],
     '🆕': [
         'Ny Knap',
@@ -4588,7 +7967,11 @@ emojis_language[lang][5] = {
         'Ny',
         'Nyt Skilt',
         'Firkantet Ny',
-        ':blue:'
+        ':blue:',
+        'knap',
+        'NEW-knap',
+        'nyhed',
+        'nyt-tegn'
     ],
     '🅾️': [
         'O Knap (Blood Type)',
@@ -4597,7 +7980,11 @@ emojis_language[lang][5] = {
         '0',
         'Negativt Squared Latin Capital Letter',
         'Brev O',
-        ':red:'
+        ':red:',
+        'blod',
+        'blodtype',
+        'O',
+        'type O'
     ],
     '🆗': [
         'Knappen Ok',
@@ -4607,7 +7994,8 @@ emojis_language[lang][5] = {
         'Kvadrat',
         'Ok Skilt',
         'Kvadreret OK',
-        ':blue:'
+        ':blue:',
+        'OK-tegn'
     ],
     '🅿️': [
         'P Knap',
@@ -4616,7 +8004,10 @@ emojis_language[lang][5] = {
         'Parkering Skilt',
         'Negativt Squared Latin Capital Letter',
         'Brev P',
-        ':blue:'
+        ':blue:',
+        'P-skilt',
+        'parkering',
+        'parkeringsplads'
     ],
     '🆘': [
         'Knappen SOS',
@@ -4627,7 +8018,9 @@ emojis_language[lang][5] = {
         'SOS Signér',
         'Kvadrerede SOS',
         'Hjælp',
-        ':red:'
+        ':red:',
+        'SOS-signal',
+        'SOS-tegn'
     ],
     '🆙': [
         'Op! Knap',
@@ -4636,13 +8029,21 @@ emojis_language[lang][5] = {
         'Op',
         'Tilmeld Dig',
         'Kvadreret op med ekskreameringsmærke',
-        ':blue:'
+        ':blue:',
+        'OP!-tegn',
+        'UP!-knap',
+        'UP!-tegn'
     ],
     '🆚': [
         'Vs-knap',
         ':vs_button:',
         'Firkantede V\'er',
-        ':orange:'
+        ':orange:',
+        'knap',
+        'versus',
+        'versus-tegn',
+        'vs.',
+        'vs.-tegn'
     ],
     '🆖': [
         'Ng Knap',
@@ -4652,225 +8053,346 @@ emojis_language[lang][5] = {
         'Ingen God',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'ikke godt',
+        'ikke godt-tegn',
+        'NG',
+        'NG-knap',
+        'NG-tegn'
     ],
     '🔴': [
         'Rød Cirkel',
         ':red_circle:',
         'Stor Rød Cirkel',
-        ':red:'
+        ':red:',
+        'cirkel',
+        'geometrisk',
+        'rød'
     ],
     '🟠': [
         'Orange Cirkel',
         ':orange_circle:',
         'Stor Orange Cirkel',
-        ':orange:'
+        ':orange:',
+        'cirkel',
+        'orange'
     ],
     '🟡': [
         'Gul Cirkel',
         ':yellow_circle:',
         'Stor Gul Cirkel',
-        ':yellow:'
+        ':yellow:',
+        'cirkel',
+        'gul'
     ],
     '🟢': [
         'Grøn Cirkel',
         ':green_circle:',
         'Stor Grøn Cirkel',
-        ':green:'
+        ':green:',
+        'cirkel',
+        'grøn'
     ],
     '🔵': [
         'Blå Cirkel',
         ':blue_circle:',
         'Stor Blå Cirkel',
-        ':blue:'
+        ':blue:',
+        'blå',
+        'cirkel',
+        'geometrisk'
     ],
     '🟣': [
         'Lilla Cirkel',
         ':purple_circle:',
         'Stor Lilla Cirkel',
-        ':purple:'
+        ':purple:',
+        'cirkel',
+        'lilla'
     ],
     '🟤': [
         'Brun Cirkel',
         ':brown_circle:',
         'Stor Brun Cirkel',
-        ':brown:'
+        ':brown:',
+        'brun',
+        'cirkel'
     ],
     '⚫': [
         'Sort Cirkel',
         ':black_circle:',
         'Mellem Sort Cirkel',
-        ':black:'
+        ':black:',
+        'cirkel',
+        'geometrisk'
     ],
     '⚪': [
         'Hvid Cirkel',
         ':white_circle:',
         'Mellemstor Hvid Cirkel',
-        ':white:'
+        ':white:',
+        'cirkel',
+        'geometrisk'
     ],
     '🟥': [
         'Rød Kvadrat',
         ':red_square:',
         'Stor Rød Kvadrat',
-        ':red:'
+        ':red:',
+        'firkant',
+        'kvadrat',
+        'rød',
+        'rødt kvadrat'
     ],
     '🟧': [
         'Orange Firkant',
         ':orange_square:',
         'Stor Orange Firkant',
-        ':orange:'
+        ':orange:',
+        'firkant',
+        'kvadrat',
+        'orange'
     ],
     '🟨': [
         'Gul Kvadrat',
         ':yellow_square:',
         'Stor Gul Kvadrat',
-        ':yellow:'
+        ':yellow:',
+        'firkant',
+        'gul',
+        'gult',
+        'kvadrat'
     ],
     '🟩': [
         'Grøn Kvadrat',
         ':green_square:',
         'Stor Grøn Plads',
-        ':green:'
+        ':green:',
+        'firkant',
+        'grøn',
+        'grønt',
+        'kvadrat'
     ],
     '🟦': [
         'Blå Kvadrat',
         ':blue_square:',
         'Stor Blå Kvadrat',
-        ':blue:'
+        ':blue:',
+        'blå',
+        'blåt',
+        'firkant',
+        'kvadrat'
     ],
     '🟪': [
         'Lilla Kvadrat',
         ':purple_square:',
         'Stor Lilla Kvadrat',
-        ':purple:'
+        ':purple:',
+        'firkant',
+        'kvadrat',
+        'lilla'
     ],
     '🟫': [
         'Brun Kvadrat',
         ':brown_square:',
         'Stor Brun Kvadrat',
-        ':brown:'
+        ':brown:',
+        'brun',
+        'brunt',
+        'firkant',
+        'kvadrat'
     ],
     '⬛': [
         'Sort Stor Kvadrat',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'kvadrat',
+        'stort sort kvadrat'
     ],
     '⬜': [
         'Hvid Stor Kvadrat',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'geometrisk',
+        'kvadrat',
+        'stort hvidt kvadrat'
     ],
     '◼️': [
         'Sort Mellemstor Firkant',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'kvadrat',
+        'mellemstort sort kvadrat'
     ],
     '◻️': [
         'Hvid Mellemstor Firkant',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'geometrisk',
+        'kvadrat',
+        'mellemstort hvidt kvadrat'
     ],
     '◾': [
         'Sort Medium Lille Kvadrat',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'halvlille sort kvadrat',
+        'kvadrat'
     ],
     '◽': [
         'Hvid Mellemstor Lille Kvadrat',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'geometrisk',
+        'halvlille hvidt kvadrat',
+        'kvadrat'
     ],
     '▪️': [
         'Sort Lille Kvadrat',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'kvadrat',
+        'lille sort kvadrat'
     ],
     '▫️': [
         'Hvid Lille Kvadrat',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'geometrisk',
+        'kvadrat',
+        'lille hvidt kvadrat'
     ],
     '💠': [
         'Diamant form med en Dot Inde',
         ':diamond_shape_with_dot:',
         'Nysgerrighed',
         'Diamant Blomst',
-        'Kawaii'
+        'Kawaii',
+        'geometisk',
+        'ruder',
+        'ruder med prik'
     ],
     '🔶': [
         'Stor Orange Diamant',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometrisk',
+        'orange',
+        'ruder',
+        'stor orange ruder'
     ],
     '🔷': [
         'Stor Blå Diamant',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blå',
+        'geometrisk',
+        'ruder',
+        'stor blå ruder'
     ],
     '🔸': [
         'Lille Orange Diamant',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometrisk',
+        'lille orange ruder',
+        'orange',
+        'ruder'
     ],
     '🔹': [
         'Lille Blå Diamant',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blå',
+        'geometrisk',
+        'lille blå ruder',
+        'ruder'
     ],
     '🔺': [
         'Rød Trekant Spids Op',
         ':red_triangle_pointed_up:',
         'Up-Pointing Rød Trekant',
-        ':red:'
+        ':red:',
+        'op',
+        'op-trekant',
+        'rød trekant',
+        'trekant'
     ],
     '🔻': [
         'Rød Trekant Spids Ned',
         ':red_triangle_pointed_down:',
         'Down-Pointing Rød Trekant',
-        ':red:'
+        ':red:',
+        'ned',
+        'ned-trekant',
+        'rød trekant',
+        'trekant'
     ],
     '🔳': [
         'Hvid Knap Knap',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'hvid kvadratisk knap',
+        'knap',
+        'kvadrat',
+        'omrids'
     ],
     '🔲': [
         'Sort Knap',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'geometrisk',
+        'knap',
+        'kvadrat',
+        'sort kvadratisk knap'
     ],
     '©️': [
         'Ophavsret',
         ':copyright:',
         ':c:',
-        'Copyright Log'
+        'Copyright Log',
+        'copyright',
+        'copyright-tegn'
     ],
     '®️': [
         'Registreret',
         ':registered:',
         ':r:',
-        'Registreret Skilt'
+        'Registreret Skilt',
+        'registreret varemærke'
     ],
     '™️': [
         'Handelsmærke',
         ':trade_mark:',
         ':tm:',
         'Varemærke',
-        'Handel Mark Skilt'
+        'Handel Mark Skilt',
+        'TM'
     ],
     '🛅': [
         'Venstre Bagage',
         ':left_luggage:',
         'Kurv Med Nøgle',
         'Låst Kuffert',
-        ':blue:'
+        ':blue:',
+        'bagageopbevaring',
+        'locker',
+        'rejsegods'
     ],
     '🛄': [
         'Påstand Om Bagage',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'bagage',
+        'bagageudlevering',
+        'rejse'
     ],
     '🛃': [
         'Told',
@@ -4881,25 +8403,37 @@ emojis_language[lang][5] = {
         'Pas Kontrol',
         ':passport_control:',
         'Kant Kontrol',
-        ':blue:'
+        ':blue:',
+        'pas',
+        'paskontrol'
     ],
     '🛜': [
-        'Wireless',
+        'Trådløs',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'bredbånd',
+        'computer',
+        'forbindelse',
+        'hotspot',
+        'internet',
+        'netværk',
+        'router',
+        'smartphone'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Drikkevand',
         ':potable_water_symbol:',
         'Tørst',
-        'Tørst',
         'Vand Vandhane',
-        'Vand Vandflugt'
+        'Vand Vandflugt',
+        'drik',
+        'vand',
+        'vandhane'
     ],
     '🇦': [
         'Brev A',
@@ -5061,133 +8595,193 @@ emojis_language[lang][5] = {
         'Kærlighed Brev',
         ':love_letter:',
         'Hjerte Konvolut',
-        'Love Note'
+        'Love Note',
+        'brev med hjerte',
+        'kærestebrev',
+        'kærlighedsbrev'
     ],
     '🚮': [
         'Sæt kuld i sit stedsymbol',
         ':put_litter_in_bing_sign:',
         'Litter i Bin Log',
         'Sæt Litter I Papirkurv',
-        'Person, Med Affald'
+        'Person, Med Affald',
+        'affald',
+        'brug affaldsspanden',
+        'skraldespand'
     ],
     '♿': [
         'Kørestol Symbol',
         ':wheelchair_symbol:',
-        'Tilgængeligt Badeværelse'
+        'Tilgængeligt Badeværelse',
+        'handicap',
+        'kørestol',
+        'rullestol',
+        'symbol for kørestol',
+        'tilgængelighed'
     ],
     '🚹': [
         'Herre Symbol',
         ':mens_symbol:',
-        'Herre Symbol',
         'Herre Toilet',
         'Mand Restroom',
         'Mand WC',
-        ':blue:'
+        ':blue:',
+        'herrer',
+        'herretoilet',
+        'toilet',
+        'wc'
     ],
     '🚺': [
         'Dame Symbol',
         ':womens_symbol:',
-        'Dame Symbol',
         'Dame Toilet',
         'Kvinde Restroom',
         'Familie WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'damer',
+        'dametoilet',
+        'toilet',
+        'wc'
     ],
     '🚻': [
-        'Restroom',
+        'Toiletskilt',
         ':restroom:',
         'Badeværelse Skilt',
         'Signér Til Toilet',
         'WC Skilt',
-        ':blue:'
+        ':blue:',
+        'toilet',
+        'wc'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Babysymbol',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Skift Symbol',
         'Sygeplejerske',
-        ':orange:'
+        ':orange:',
+        'baby',
+        'babyskilt',
+        'bleskift',
+        'skifte'
     ],
     '🚾': [
         'Vand Lukning',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'toilet'
     ],
     '⚠️': [
         'Advarselstegn',
         ':warning_sign:',
         'Alarm Symbol',
-        ':yellow:'
+        ':yellow:',
+        'advarsel',
+        'advarselsskilt',
+        'advarselstrekant'
     ],
     '🚸': [
         'Overførsel Af Børn',
         ':children_crossing:',
         'Kids Krydsning',
         'Kørsel Af Skole',
-        ':yellow:'
+        ':yellow:',
+        'børn',
+        'børn krydser vej',
+        'pas på børn'
     ],
     '🔅': [
         'Symbol For Lav Lysstyrke',
         ':low_brightness_symbol:',
         'Knappen Dæmp',
-        'Formindsk Lysstyrke'
+        'Formindsk Lysstyrke',
+        'dæmpet lysstyrke',
+        'lav lysstyrke'
     ],
     '🔆': [
         'Høj Lysstyrke Symbol',
         ':high_brightness_symbol:',
         'Forøg Lysstyrke',
-        'Lyse Knap'
+        'Lyse Knap',
+        'høj lysstyrke',
+        'lysstyrke',
+        'sol'
     ],
     '📳': [
         'Vibrationstilstand',
         ':vibration_mode:',
         'Telefon Hjerte',
         'Lydløs Tilstand',
-        ':orange:'
+        ':orange:',
+        'mobil',
+        'orange',
+        'symbol',
+        'vibration'
     ],
     '📴': [
         'Mobiltelefon Fra',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'mobil',
+        'mobil slået fra',
+        'offline',
+        'slukket'
     ],
     '〰️': [
         'Bølge',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'bølgestreg',
+        'bølget',
+        'tegn',
+        'tegnsætning'
     ],
     '💱': [
         'Valutaveksling',
-        ':currency_exchange:'
+        ':currency_exchange:',
+        'bank',
+        'penge',
+        'valuta',
+        'veksling'
     ],
     '💲': [
         'Kraftige Dollartegn',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Skilt'
+        'Dollar Skilt',
+        'dollartegn'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Genbrug',
         ':recycling_symbol:',
         'Genbrug Symbol',
         'Genbrug Logo',
-        ':green:'
+        ':green:',
+        'genbrugssymbol'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Trefork',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'havgud',
+        'poseidon',
+        'trefork-symbol'
     ],
     '📛': [
         'Navn Badge',
         ':name_badge:',
         'Tofu På Ild',
         'Navn Tag',
-        'Brandmærke'
+        'Brandmærke',
+        'badge',
+        'navn',
+        'navneskilt',
+        'skilt'
     ],
     '🔰': [
         'Japansk symbol for begyndere',
@@ -5195,49 +8789,73 @@ emojis_language[lang][5] = {
         'Shoshinsha Mark',
         'Gult Grønt Skjold',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'grønt og gult',
+        'japansk begyndersymbol'
     ],
     '➰': [
         'Krøllet Løkke',
         ':curly_loop:',
         'Curling Loop',
-        'Løkke'
+        'Løkke',
+        'krølle',
+        'loop'
     ],
     '➿': [
         'Dobbelt Krøllet Løkke',
         ':double_curly_loop:',
         'Dobbelt Curling Loop',
-        'Telefonsvarer'
+        'Telefonsvarer',
+        'dobbelt',
+        'krølle',
+        'løkke',
+        'loop'
     ],
     '〽️': [
         'Del Alternationsmærke',
         ':part_alternation_mark:',
         'Læ',
-        'McDonalds'
+        'McDonalds',
+        'del',
+        'japansk',
+        'kommatering'
     ],
     '✳️': [
         'Otte Spoked Asterisk',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'asterisk',
+        'ottetakket spids stjerne',
+        'stjerne'
     ],
     '✴️': [
         'Otte Spids Sort Stjerne',
         ':eight_pointed_star:',
         'Orange Stjerne',
         'Otte Spids Stjerne',
-        ':orange:'
+        ':orange:',
+        '*',
+        'ottetakket stjerne',
+        'stjerne'
     ],
     '❇️': [
         'Gnister',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'funkle',
+        'glimte'
     ],
     'Ⓜ️': [
         'Cirklet M',
         'Kredsløb Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'cirkel',
+        'm',
+        'm i cirkel'
     ],
     '🈁': [
         'Japansk Word-tegn Betydning Her',
@@ -5245,13 +8863,22 @@ emojis_language[lang][5] = {
         ':japanese_here:',
         'Her',
         'Bestemmelse',
-        ':blue:'
+        ':blue:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈂️': [
         'Japansk tegn Betydning Service eller Service Charge',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'serviceafgift'
     ],
     '🈷️': [
         'Japansk Skilt Betydning Månedlig Beløb',
@@ -5259,7 +8886,13 @@ emojis_language[lang][5] = {
         ':japanese_monthly_amouny:',
         'Radikal 74',
         '月',
-        ':orange:'
+        ':orange:',
+        'beløb',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'månedligt'
     ],
     '🈶': [
         'Japansk tegn betyder ikke Gratis for Charge',
@@ -5267,7 +8900,13 @@ emojis_language[lang][5] = {
         ':japanese_own:',
         'Egen',
         '有',
-        ':orange:'
+        ':orange:',
+        'betaling',
+        'ideogram',
+        'ikke gratis',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈯': [
         'Japansk Skilt Betydning Reserveret',
@@ -5275,7 +8914,12 @@ emojis_language[lang][5] = {
         ':japanese_reserved:',
         'Fingerpunkt',
         '指',
-        ':green:'
+        ':green:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'reserveret'
     ],
     '🉐': [
         'Japansk Tegn Betydning Bargain',
@@ -5283,7 +8927,12 @@ emojis_language[lang][5] = {
         ':japanese_acquire:',
         'Erhverv',
         '得',
-        ':red:'
+        ':red:',
+        'cirkulært',
+        'ideogram',
+        'japansk',
+        'knap',
+        'tilbud'
     ],
     '🈹': [
         'Japansk Tegn Betydning Rabat',
@@ -5291,7 +8940,12 @@ emojis_language[lang][5] = {
         ':japanese_discount:',
         'Bargain Salg',
         '割',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'rabat'
     ],
     '🈚': [
         'Japansk tegn betyder fri for betaling',
@@ -5299,7 +8953,12 @@ emojis_language[lang][5] = {
         ':japanese_lacking:',
         'Mangler',
         '無',
-        ':orange:'
+        ':orange:',
+        'gratis',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈲': [
         'Japansk Tegn Betydning Forbudt',
@@ -5307,14 +8966,24 @@ emojis_language[lang][5] = {
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'forbud',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🉑': [
         'Japansk Tegn Betydning Acceptabel',
         'Circled Ideograph Accepter',
         ':japanese_accept:',
         'Accepter',
-        ':orange:'
+        ':orange:',
+        'acceptabel',
+        'cirkulært',
+        'ideogram',
+        'japansk',
+        'knap'
     ],
     '🈸': [
         'Japansk Skilt Betydning Program',
@@ -5324,7 +8993,12 @@ emojis_language[lang][5] = {
         'Abe',
         'Anmodning',
         '申',
-        ':orange:'
+        ':orange:',
+        'anvendelse',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈴': [
         'Japansk Skilt Betydning Passing (Grad)',
@@ -5332,7 +9006,12 @@ emojis_language[lang][5] = {
         ':japanese_agreement:',
         'Aftale',
         '合',
-        ':red:'
+        ':red:',
+        'bestået',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈳': [
         'Japansk Skilt Betydning Ledig',
@@ -5340,20 +9019,34 @@ emojis_language[lang][5] = {
         ':japanese_available:',
         'Tom og tilgængelig',
         '空',
-        ':blue:'
+        ':blue:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'ledig'
     ],
     '㊗️': [
         'Japansk Tegn Betydning Tillykke',
         'Cirklet Ideograf Tillykke',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'cirkulært ideogram for lykønskning',
+        'ideogram',
+        'kinesisk',
+        'lykønskning',
+        'tillykke'
     ],
     '㊙️': [
         'Cirklet Ideograph Hemmelighed',
         ':japanese_secret:',
         'Japansk Skilt Betydende Hemmelighed',
         'Hemmelighed',
-        ':red:'
+        ':red:',
+        'cirkulær',
+        'ideogram',
+        'japansk',
+        'knap'
     ],
     '🈺': [
         'Japansk tegn Betydning åben for erhvervslivet',
@@ -5361,7 +9054,12 @@ emojis_language[lang][5] = {
         ':japanese_open_for_business:',
         'Arbejde',
         '営',
-        ':orange:'
+        ':orange:',
+        'åben',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk'
     ],
     '🈵': [
         'Japansk Skilt Betydning Full; Ingen Ledighed',
@@ -5369,17 +9067,29 @@ emojis_language[lang][5] = {
         ':japanese_full:',
         'Fuld',
         '満',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japansk',
+        'knap',
+        'kvadratisk',
+        'optaget'
     ],
     '🔘': [
         'Radioknap',
-        ':radio_button:'
+        ':radio_button:',
+        'alternativknap',
+        'knap'
     ],
     '🛑': [
         'Stop Signering',
         ':stop_sign:',
         'ottekantet Log',
-        ':red:'
+        ':red:',
+        'ottekant',
+        'ottekantet',
+        'skilt',
+        'stop',
+        'stopskilt'
     ],
     '⚕️': [
         'Medicinsk Symbol',
@@ -5387,29 +9097,54 @@ emojis_language[lang][5] = {
         'Aesculapius',
         'Asklepios',
         'Rod af Asclepius',
-        'Personale i Aesculapius'
+        'Personale i Aesculapius',
+        'æskulap',
+        'æskulapstav',
+        'lægekunst',
+        'lægevidenskab',
+        'medicin',
+        'medicinsymbol',
+        'slange',
+        'stav'
     ],
     '🛗': [
         'Elevator',
         ':elevator:',
         ':lift:',
-        'Løft'
+        'Løft',
+        'adgangsforhold',
+        'handicapadgang',
+        'handicapvenligt',
+        'hejs',
+        'tilgængelighed'
     ],
     '⚧️': [
         'Transkøns Symbol',
-        ':transgender_sign:'
+        ':transgender_sign:',
+        'symbol for transkønnethed',
+        'transkønnet'
     ],
     '♂️': [
         'Mand Signér',
         ':male_sign:',
         'Mand Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'mand',
+        'mandesymbol',
+        'mandetegn',
+        'symbol',
+        'tegn'
     ],
     '♀️': [
         'Kvindelig Signering',
         ':female_sign:',
         'Kvinde Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'kvinde',
+        'kvindesymbol',
+        'kvindetegn',
+        'symbol',
+        'tegn'
     ]
 };
 /*food and drinks*/
@@ -5418,52 +9153,71 @@ emojis_language[lang][6] = {
         'Druer',
         ':grapes:',
         'Drue',
-        ':purple:'
+        ':purple:',
+        'frugt',
+        'vin',
+        'vindruer'
     ],
     '🍈': [
         'Melon',
         ':melon:',
         'Cantaloupe',
         'Honningdug',
-        'Muskmelon'
+        'Muskmelon',
+        'frugt'
     ],
     '🍉': [
         'Vandmelon',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'frugt',
+        'sommer'
     ],
     '🍊': [
-        'Tangerine',
+        'Appelsin',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'citrus',
+        'frugt'
     ],
     '🍋': [
         'Citron',
         ':lemon:',
         'Citronade',
-        ':yellow:'
+        ':yellow:',
+        'citrus',
+        'frugt',
+        'gul'
     ],
     '🍌': [
         'Banan',
         ':banana:',
         'Hisnit',
-        ':yellow:'
+        ':yellow:',
+        'frugt'
     ],
     '🍍': [
         'Ananas',
-        ':pineapple:'
+        ':pineapple:',
+        'frugt'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'frugt',
+        'tropisk'
     ],
     '🍎': [
         'Rød Æble',
         ':red_apple:',
         ':apple:',
         'Red Delicious Æble',
-        ':red:'
+        ':red:',
+        'æble',
+        'frugt',
+        'rød',
+        'rødt æble'
     ],
     '🍏': [
         'Grønt Æble',
@@ -5471,11 +9225,15 @@ emojis_language[lang][6] = {
         ':apple:',
         'Golden Delicious Æble',
         'Bedstemor Smith Æble',
-        ':green:'
+        ':green:',
+        'æble',
+        'frugt',
+        'grøn'
     ],
     '🍐': [
         'Pære',
-        ':pear:'
+        ':pear:',
+        'frugt'
     ],
     '🍑': [
         'Ferskner',
@@ -5483,84 +9241,110 @@ emojis_language[lang][6] = {
         'Bund',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'fersken',
+        'frugt'
     ],
     '🍒': [
         'Kirsebær',
         ':cherry:',
-        'Kirsebær',
         'Vild Kirsebær',
-        ':red:'
+        ':red:',
+        'frugt'
     ],
     '🍓': [
         'Jordbær',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'bær',
+        'frugt'
     ],
     '🥝': [
         'Kiwifrugter',
         ':kiwi:',
         'Kinesisk Stikkelsbær',
-        'Kiwifrugter',
-        'Kiwifrugter',
-        ':green:'
+        ':green:',
+        'frugt',
+        'kiwi',
+        'kiwifrugt',
+        'mad'
     ],
     '🍅': [
         'Tomat',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'grøntsag'
     ],
     '🥥': [
         'Kokosnødder',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'kokos',
+        'kokosnød',
+        'palme'
     ],
     '🥑': [
-        'Avocado',
+        'Avokado',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'avocado',
+        'frugt',
+        'mad'
     ],
     '🍆': [
         'Aubergine',
         ':eggplant:',
         ':aubergine:',
-        'Aubergine',
         'Phallisk',
         'Lilla Vegetabilske',
-        ':purple:'
+        ':purple:',
+        'grøntsag'
     ],
     '🥔': [
         'Kartoffel',
         ':potato:',
         'Bagt Kartoffel',
-        'Idaho Kartoffel'
+        'Idaho Kartoffel',
+        'grøntsag',
+        'mad',
+        'rodfrugt'
     ],
     '🥕': [
         'Gulerod',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'grøntsag',
+        'mad',
+        'rodfrugt'
     ],
     '🌽': [
         'Øre af majs',
         ':ear_of_corn:',
         'Majs',
         'Corn On The Cob',
-        'Majs',
-        'Øre af Majs'
+        'majskolbe'
     ],
     '🌶️': [
         'Hot Peber',
         ':hot_pepper:',
         'Chili Peber',
         'Krydderier',
-        ':red:'
+        ':red:',
+        'chili',
+        'grøntsag',
+        'mad',
+        'peber',
+        'plante',
+        'stærk'
     ],
     '🥒': [
         'Agurk',
         ':cucumber:',
         'Drueagurker',
         'Pickle',
-        ':green:'
+        ':green:',
+        'grøntsag',
+        'mad'
     ],
     '🥬': [
         'Bladtræ Grøn',
@@ -5570,85 +9354,164 @@ emojis_language[lang][6] = {
         'Cos Lettuce',
         'Romaine Salat',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'bladgrønt',
+        'grønkål',
+        'kål',
+        'pak choi',
+        'salat'
     ],
     '🥦': [
         'Broccoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'grøntsag',
+        'kål'
     ],
     '🍋‍🟩': [
         'Lime',
         ':lime:',
-        ':green:'
+        ':green:',
+        'citrus',
+        'citrusfrugt',
+        'cocktail',
+        'forfriskende',
+        'frugt',
+        'grøn',
+        'juice',
+        'margarita',
+        'mojito',
+        'pynt',
+        'salsa',
+        'sur',
+        'surhed',
+        'syrlig',
+        'tequila',
+        'troperne',
+        'tropisk'
+    ],
+    '🫜': [
+        'Rodfrugt',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'grøntsag',
+        'have',
+        'majroe',
+        'rod',
+        'roe'
     ],
     '🍄': [
         'Svamp',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'fluesvamp',
+        'plante'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Brun svamp',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'grøntsag',
+        'ingrediens på pizza',
+        'mad',
+        'natur',
+        'paddehat',
+        'pizzaingrediens',
+        'portobello',
+        'svamp',
+        'trøffel',
+        'vegetar',
+        'vegetarisk'
     ],
     '🥜': [
-        'Peanuts',
+        'Jordnødder',
         ':peanuts:',
         'Nødder',
-        ':brown:'
+        ':brown:',
+        'jordnød',
+        'nød',
+        'peanut',
+        'peanuts',
+        'snack'
     ],
     '🌰': [
         'Kastanje',
         ':chestnut:',
         'Acorn',
         'Møtrik',
-        ':brown:'
+        ':brown:',
+        'plante'
     ],
     '🍞': [
         'Brød',
         ':bread:',
         'Loaf Af Brød',
-        ':brown:'
+        ':brown:',
+        'bage',
+        'toastbrød'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'brød',
+        'fransk',
+        'mad',
+        'morgenbrød',
+        'morgenmad'
     ],
     '🥖': [
         'Baguette Brød',
         ':baguette_bread:',
         'Fransk Brød',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'brød',
+        'flute',
+        'franskbrød',
+        'mad'
     ],
     '🥨': [
-        'Pretzel',
+        'Kringle',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'bager',
+        'saltkringle'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'bagværk'
     ],
     '🥞': [
         'Pandekager',
         ':pancakes:',
         'Kløe per',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'crêpe',
+        'mad',
+        'pandekage'
     ],
     '🧀': [
         'Ost Kile',
         ':cheese_wedge:',
         'Ost',
-        ':yellow:'
+        ':yellow:',
+        'et stykke ost'
     ],
     '🍖': [
         'Kød på knogle',
@@ -5656,33 +9519,49 @@ emojis_language[lang][6] = {
         'BBQ',
         'Grill',
         'Manga Kød',
-        ':red:'
+        ':red:',
+        'kød',
+        'kødben'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Kyllingelår',
         ':poultry_leg:',
         'Trommeskind',
         'Tyrkiet Ben',
-        ':red:'
+        ':red:',
+        'fjerkræ',
+        'kalkun',
+        'kylling',
+        'mad'
     ],
     '🥩': [
         'Klip af kød',
         ':cut_of_meat:',
         'Kød',
         'Bøf',
-        ':red:'
+        ':red:',
+        'kødudskæring',
+        'kotelet',
+        'lammekotelet',
+        'rødt kød',
+        'svinekotelet'
     ],
     '🥓': [
         'Bacon',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'gris',
+        'kød',
+        'mad',
+        'svinekød'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Osteburger'
+        'Osteburger',
+        'mad'
     ],
     '🍟': [
         'Franske Frier',
@@ -5690,34 +9569,46 @@ emojis_language[lang][6] = {
         'Chips',
         'Frier',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'fastfood',
+        'pomfrit',
+        'pomfritter',
+        'pommes frites'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Skive af Pizza',
-        ':red:'
+        ':red:',
+        'mad',
+        'pizzastykke',
+        'stykke pizza'
     ],
     '🌭': [
         'Varm Hund',
         ':hot_dog:',
         'Hotdog',
         'Pølse',
-        ':red:'
+        ':red:',
+        'frankfurter'
     ],
     '🥪': [
         'Sandwich',
-        ':sandwich:'
+        ':sandwich:',
+        'brød'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'mexicansk'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Ombryd'
+        'Ombryd',
+        'mexicansk',
+        'wrap'
     ],
     '🥙': [
         'Fyldt Fladbrød',
@@ -5725,71 +9616,117 @@ emojis_language[lang][6] = {
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'falafel',
+        'fladbrød',
+        'fyld',
+        'fyldt pitabrød',
+        'gyros',
+        'kebab',
+        'mad',
+        'pita',
+        'pitabrød'
     ],
     '🍳': [
         'Madlavning',
         ':cooking:',
         'Morgenmad',
         'Stegt Æg',
-        'Fryser Pan'
+        'Fryser Pan',
+        'æg',
+        'spejlæg',
+        'stegepande',
+        'stegepande med æg'
     ],
     '🥘': [
         'Lavt fødevaregande',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan af mad'
+        'Pan af mad',
+        'mad',
+        'pande',
+        'pande med mad',
+        'pandestegt',
+        'steger'
     ],
     '🍲': [
         'Krukke med mad',
         ':pot_of_food:',
         'Skål Med Fødevarer',
         'Suppe',
-        'Gryde'
+        'Gryde',
+        'gryde med mad',
+        'gryderet'
     ],
     '🥣': [
         'Skål med ske',
         ':bowl_with_spoon:',
-        'Kornskål'
+        'Kornskål',
+        'havregrød',
+        'morgenmad',
+        'mysli',
+        'skål',
+        'ske i skål'
     ],
     '🥗': [
         'Grøn Salat',
         ':green_salad:',
         'Salat',
-        ':green:'
+        ':green:',
+        'grøn',
+        'mad'
     ],
     '🍿': [
         'Popcorn',
         ':popcorn:',
-        'Popping Majs'
+        'Popping Majs',
+        'biograf',
+        'film'
     ],
     '🧂': [
         'Salt',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'krydderi',
+        'saltbøsse'
     ],
     '🥫': [
         'Dåse Mad',
         ':canned_food:',
         'Dåse af mad',
         'Tin Dåse',
-        'Tinned Mad'
+        'Tinned Mad',
+        'dåse',
+        'dåsemad',
+        'konserves'
     ],
     '🍱': [
         'Bento Boks',
         ':bento_box:',
-        'Frokost Boks'
+        'Frokost Boks',
+        'bento',
+        'bentoboks',
+        'boks',
+        'sushi',
+        'sushiboks'
     ],
     '🍘': [
         'Ris Cracker',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'kiks',
+        'mad',
+        'riskiks'
     ],
     '🍙': [
         'Ris Kugle',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'japansk',
+        'mad',
+        'ris',
+        'riskugle'
     ],
     '🍚': [
         'Tilberedt Ris',
@@ -5797,160 +9734,233 @@ emojis_language[lang][6] = {
         'Kogt Ris',
         'Ris',
         'Skål Af Ris',
-        'Dampet Ris'
+        'Dampet Ris',
+        'restaurant',
+        'skål ris'
     ],
     '🍛': [
         'Karry Ris',
         ':curry_rice:',
         'Karry',
         'Indisk Mad',
-        'Karry og ris'
+        'Karry og ris',
+        'karryret',
+        'ris',
+        'ris og karry'
     ],
     '🍜': [
         'Steamingskål',
         ':steaming_bowl:',
         'Nudler',
         'Nudler Med Chopsticks',
-        'Ramen'
+        'Ramen',
+        'ramen-nudler',
+        'restaurant',
+        'skål nudler'
     ],
     '🍝': [
         'Spaghetti',
         ':spaghetti:',
-        'Pastaprodukter'
+        'Pastaprodukter',
+        'pasta',
+        'restaurant'
     ],
     '🍠': [
         'Brændt Sød Kartoffel',
         ':roasted_sweet_potato:',
         'Sød Kartoffel',
-        'Yams'
+        'Yams',
+        'kartoffel',
+        'sød',
+        'stegt'
     ],
     '🍢': [
         'Uden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'fisk',
+        'grillspyd',
+        'mad',
+        'mad på spyd',
+        'pind',
+        'skaldyr',
+        'spyd'
     ],
     '🍣': [
         'Sushi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'mad',
+        'nigiri',
+        'sushi-restaurant'
     ],
     '🍤': [
         'Stegt Rejer',
         ':fried_shrimp:',
         'Stegt Prawn',
-        'Rejer Tempura'
+        'Rejer Tempura',
+        'dybstegt reje',
+        'reje',
+        'skaldyr'
     ],
     '🍥': [
         'Fisk kage med hvirvel',
         ':fish_cake_with_swirl:',
         'Fiskekage',
-        'Pink Swirl'
+        'Pink Swirl',
+        'fiskekage med spiral'
     ],
     '🥮': [
         'Måne Kage',
         ':moon_cake:',
-        'Månekage'
+        'Månekage',
+        'efterår',
+        'festival',
+        'kage',
+        'yuèbǐng'
     ],
     '🍡': [
         'Dango',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'is',
+        'iskugler',
+        'japansk',
+        'spyd'
     ],
     '🥟': [
         'Dumpling',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'gyōza',
+        'jiaozi',
+        'potsticker'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Lykkekage',
+        ':fortune_cookie:',
+        'spådom'
     ],
     '🥡': [
         'Takeout Boks',
         ':takeout_box:',
         'Kinesisk Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'china box',
+        'kinaboks',
+        'kinesisk takeaway',
+        'takeaway'
     ],
     '🍦': [
         'Blød Is',
         ':soft_ice_cream:',
         'Whippy',
-        'Blød Server'
+        'Blød Server',
+        'is',
+        'softice'
     ],
     '🍧': [
         'Barberet Is',
         ':shaved_ice:',
-        'Sne Kone'
+        'Sne Kone',
+        'is',
+        'isdessert',
+        'slush ice',
+        'slushice',
+        'snow cone'
     ],
     '🍨': [
         'Is',
         ':ice_cream:',
         'Skål Af Is',
-        'Dessert'
+        'Dessert',
+        'isdessert'
     ],
     '🍩': [
         'Tørrede',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'dessert',
+        'kage'
     ],
     '🍪': [
-        'Cookie',
+        'Småkage',
         ':cookie:',
         'Kiks',
         'Chokolade Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'cookie',
+        'kage'
     ],
     '🎂': [
         'Fødselsdag Kage',
         ':birthday_cake:',
         'Fødselsdag',
         'Kage',
-        'Kage Med Stearinlys'
+        'Kage Med Stearinlys',
+        'dessert',
+        'fødselsdagskage',
+        'lagkage',
+        'til lykke',
+        'tillykke'
     ],
     '🍰': [
         'Genkage',
         ':shortcake:',
         'Kage',
         'Stykke Af Kage',
-        'Jordbær Shortcake'
+        'Jordbær Shortcake',
+        'et stykke kage',
+        'lagkage'
     ],
     '🧁': [
         'Cupcake',
         ':cupcake:',
-        'Fe Kage'
+        'Fe Kage',
+        'bagværk',
+        'dessert',
+        'kage',
+        'kager',
+        'muffin'
     ],
     '🥧': [
         'Tærte',
-        ':pie:'
+        ':pie:',
+        'dessert',
+        'fyld',
+        'kage',
+        'linse'
     ],
     '🍫': [
         'Chokolade Bar',
         ':chocolate_bar:',
         'Slik Bar',
         'Chokolade',
-        ':brown:'
+        ':brown:',
+        'et stykke chokolade'
     ],
     '🍬': [
         'Slik',
         ':candy:',
         'Lolly',
-        'Sød'
+        'Sød',
+        'bolsje'
     ],
     '🍭': [
-        'Lollipop',
+        'Slikkepind',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'slik'
     ],
     '🍮': [
-        'Custard',
+        'Dessert',
         ':custard:',
         'Creme Caramel',
-        'Dessert',
         'Man',
         'Budding'
     ],
@@ -5959,18 +9969,28 @@ emojis_language[lang][6] = {
         ':honey_pot:',
         'Honning',
         'Gryde',
-        ':yellow:'
+        ':yellow:',
+        'bjørn',
+        'honningkrukke',
+        'krukke honning',
+        'Peter Plys'
     ],
     '🍼': [
         'Baby Flaske',
         ':baby_bottle:',
-        'Flaskefoder'
+        'Flaskefoder',
+        'flaske',
+        'mælk',
+        'sutteflaske'
     ],
     '🥛': [
         'Glas af mælk',
         ':glass_of_milk:',
         'Mælk',
-        ':white:'
+        ':white:',
+        'drik',
+        'drikke',
+        'glas'
     ],
     '☕': [
         'Varmt Drikkevarer',
@@ -5978,7 +9998,12 @@ emojis_language[lang][6] = {
         'Kaffe',
         'Espresso',
         'Varmt Chokolade',
-        'Te'
+        'Te',
+        'dampende',
+        'drik',
+        'drikkevare',
+        'kakao',
+        'varm'
     ],
     '🍵': [
         'Teacup Uden Håndtag',
@@ -5986,60 +10011,97 @@ emojis_language[lang][6] = {
         'Grøn Te',
         'Matcha',
         'Matcha Grøn Te',
-        ':green:'
+        ':green:',
+        'kop',
+        'te',
+        'tekrus',
+        'varm te'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Flaske',
         'Ris Vin',
-        'Sake Flaske og Cup'
+        'Sake Flaske og Cup',
+        'flaske sake',
+        'sakeflaske',
+        'sakekop'
     ],
     '🍾': [
         'Flaske med popping Cork',
         ':champagne:',
         'Fejring',
         'Champagne',
-        'Mousserende Vin'
+        'Mousserende Vin',
+        'bar',
+        'bobler',
+        'cava',
+        'drik',
+        'flaske',
+        'flaske med flyvende prop',
+        'prop'
     ],
     '🍷': [
         'Vin Glas',
         ':wine_glass:',
         'Alkohol',
         'Rødvin',
-        'Vin'
+        'Vin',
+        'et glas vin',
+        'glas',
+        'hvidvin',
+        'vinglas'
     ],
     '🍸': [
         'Cocktail Glas',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'cocktailglas'
     ],
     '🍹': [
         'Tropisk Drik',
         ':tropical_drink:',
         'Frugt Punch',
-        'Tiki Drik'
+        'Tiki Drik',
+        'cocktail',
+        'tropisk drink'
     ],
     '🍺': [
         'Øl Krus',
         ':beer_mug:',
         'Øl',
         'Øl Stein',
-        ':yellow:'
+        ':yellow:',
+        'fadøl',
+        'krus',
+        'ølglas',
+        'ølkrus'
     ],
     '🍻': [
         'Knipper Øl Krus',
         ':clinking_beer_mugs:',
         'Øl',
-        'Hilsen'
+        'Hilsen',
+        'fadøl',
+        'krus',
+        'krus øl',
+        'ølglas',
+        'ølkrus',
+        'skål',
+        'skålende ølkrus'
     ],
     '🥂': [
         'Knipper Briller',
         ':clinking_glasses:',
         'Fejring',
         'Champagne Briller',
-        'Hilsen'
+        'Hilsen',
+        'champagne',
+        'drikke',
+        'glas',
+        'skål',
+        'skåle'
     ],
     '🥃': [
         'Tumbler Glas',
@@ -6048,7 +10110,12 @@ emojis_language[lang][6] = {
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'fladbundet glas',
+        'shotglas',
+        'shots',
+        'spiritus',
+        'sprut'
     ],
     '🥤': [
         'Kop med Straw',
@@ -6056,11 +10123,16 @@ emojis_language[lang][6] = {
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Blød Drik'
+        'Blød Drik',
+        'bæger',
+        'bæger med sugerør',
+        'glas med sugerør',
+        'sugerør'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'Spisepinde',
+        ':chopsticks:',
+        'asiatisk'
     ],
     '🍽️': [
         'Gaffel og kniv med plade',
@@ -6068,7 +10140,12 @@ emojis_language[lang][6] = {
         'Middag',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gaffel',
+        'kniv',
+        'kniv og gaffel med tallerken',
+        'madlavning',
+        'tallerken'
     ],
     '🍴': [
         'Gafler og kniv',
@@ -6077,99 +10154,177 @@ emojis_language[lang][6] = {
         'Kniv Og Gaffel',
         'Sølvvarer',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gaffel',
+        'kniv',
+        'mad',
+        'madlavning',
+        'menu',
+        'restaurant',
+        'spise',
+        'sulten'
     ],
     '🥄': [
         'Ske',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bestik'
     ],
     '🧄': [
         'Hvidløg',
-        ':garlic:'
+        ':garlic:',
+        'smag'
     ],
     '🧅': [
         'Løg',
-        ':onion:'
+        ':onion:',
+        'give smag',
+        'smag'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Vaffel',
+        ':waffle:',
+        'jern',
+        'ubeslutsom',
+        'vaffeljern'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'kikært',
+        'kødbolle'
     ],
     '🧈': [
         'Smør',
-        ':butter:'
+        ':butter:',
+        'mejeriprodukt'
     ],
     '🦪': [
         'Østers',
-        ':oyster:'
+        ':oyster:',
+        'dykke',
+        'gourmet',
+        'perle'
     ],
     '🧃': [
         'Drikkeboks',
         ':beverage_box:',
-        'Juice Boks'
+        'Juice Boks',
+        'brik',
+        'juice',
+        'juicebrik'
     ],
     '🧉': [
         'Mate Drik',
         ':mate_drink:',
         'Chimarraţo',
         'Cimarrón',
-        'Yerba- Mate'
+        'Yerba- Mate',
+        'Argentina',
+        'drik',
+        'mate'
     ],
     '🫒': [
         'Oliven',
         ':olive:',
-        ':green:'
+        ':green:',
+        'gren',
+        'mad',
+        'olie'
     ],
     '🫐': [
         'Blåbær',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'bær',
+        'blå',
+        'frugt',
+        'mad',
+        'solbær'
     ],
     '🫑': [
         'Klokke Peber',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'grøn peber',
+        'grøntsag',
+        'mad',
+        'paprika',
+        'peber',
+        'peberfrugt'
     ],
     '🫓': [
         'Fladbrød',
-        ':flatbread:'
+        ':flatbread:',
+        'arepas',
+        'lavash',
+        'mad',
+        'naan',
+        'nan',
+        'pita',
+        'pitabrød'
     ],
     '🫔': [
-        'Tamale',
+        'Tamales',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'mad',
+        'mexicansk',
+        'wraps'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'chokolade',
+        'gryde',
+        'ost',
+        'schweizisk',
+        'smeltet'
     ],
     '🧋': [
         'Boble Te',
         ':boba:',
-        'Boba'
+        'Boba',
+        'bobler',
+        'boblete',
+        'bubble tea',
+        'mad',
+        'mælk',
+        'perler',
+        'te'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Isterning',
+        ':ice_cube:',
+        'is',
+        'isbjerg',
+        'kold'
     ],
     '🫘': [
-        'Beans',
+        'Bønner',
         'Flatulence',
         ':beans:',
         'Kaffebønner',
-        'Spill the beans'
+        'Spill the beans',
+        'bælgfrugt',
+        'kidney',
+        'lille',
+        'mad',
+        'små'
     ],
     '🫗': [
         'Farvning Flydende',
         ':puring_liquid:',
         'Perledrik Drikke',
-        'Vand'
+        'Vand',
+        'drik',
+        'glas',
+        'hælde',
+        'spilde',
+        'tom',
+        'uheld',
+        'ups'
     ]
 };
 /*flags*/
@@ -6181,7 +10336,11 @@ emojis_language[lang][7] = {
         'Gitter Pige',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'flag',
+        'mål',
+        'motorsport',
+        'ternet'
     ],
     '🚩': [
         'Trekantet Flag',
@@ -6189,24 +10348,34 @@ emojis_language[lang][7] = {
         'Markér på pol',
         'Rød Flag',
         'Trekantet flag på indlæg',
-        ':red:'
+        ':red:',
+        'flag',
+        'golf',
+        'post'
     ],
     '🎌': [
         'Krydsede Flag',
         ':crossed_flags:',
-        'To Flag'
+        'To Flag',
+        'fejring',
+        'japanske flag',
+        'kryds',
+        'to krydsede flag'
     ],
     '🏴': [
         'Sort Flag',
         ':black_flag:',
         'Bølger Sort Flag',
-        ':black:'
+        ':black:',
+        'blafrende'
     ],
     '🏳️': [
         'Hvid Flag',
         ':white_flag:',
         'Bølger Hvid Flag',
-        ':white:'
+        ':white:',
+        'blafrende',
+        'hvidt flag'
     ],
     '🏳️‍🌈': [
         'Regnbue Flag',
@@ -6218,7 +10387,11 @@ emojis_language[lang][7] = {
         'Transkøn',
         'Lesbian',
         'Aseksuel',
-        'Queer'
+        'Queer',
+        'lgbtq',
+        'pride',
+        'regnbue',
+        'regnbueflag'
     ],
     '🏳️‍⚧️': [
         'Transkøns Flag',
@@ -6226,7 +10399,9 @@ emojis_language[lang][7] = {
         'Blå, Pink, og hvid flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'flag',
+        'transkønnet'
     ],
     '🏴‍☠️': [
         'Pirat Flag',
@@ -6235,7 +10410,13 @@ emojis_language[lang][7] = {
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'pirat',
+        'piratflag',
+        'plyndre',
+        'skat',
+        'sørøver',
+        'sørøverflag'
     ],
     '🇺🇳': [
         'De Forenede Nationers flag',
@@ -6540,8 +10721,7 @@ emojis_language[lang][7] = {
     '🇩🇪': [
         'Tysk flag',
         ':de:',
-        'Deutsch Flag',
-        'Tysk Flag'
+        'Deutsch Flag'
     ],
     '🇩🇬': [
         'Markering af Diego Garcia',
@@ -6997,8 +11177,7 @@ emojis_language[lang][7] = {
     ],
     '🇲🇪': [
         'Montenegros flag',
-        ':me:',
-        'Montenegros Flag'
+        ':me:'
     ],
     '🇲🇫': [
         'Saint Martins flag',
@@ -7311,6 +11490,12 @@ emojis_language[lang][7] = {
         'Slovakisk Flag',
         'Slovakian Flag'
     ],
+    '🇨🇶': [
+        'Flag of Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag'
+    ],
     '🇸🇱': [
         'Markering af Sierra Leone',
         ':sl:',
@@ -7528,8 +11713,7 @@ emojis_language[lang][7] = {
     ],
     '🇾🇪': [
         'Yemens flag',
-        ':ye:',
-        'Yemens Flag'
+        ':ye:'
     ],
     '🇾🇹': [
         'Markering af Mayotte',
@@ -7561,7 +11745,11 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Mand Rock Climber',
         'Mand Klimber',
-        ':man:'
+        ':man:',
+        'bjerg',
+        'klatring',
+        'mand',
+        'mandlig bjergbestiger'
     ],
     '🧗{{skin_tone}}‍♀️': [
         'Kvinde Klatring',
@@ -7569,7 +11757,11 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Kvindelig Rock Climber',
         'Kvinde Klimber',
-        ':woman:'
+        ':woman:',
+        'bjerg',
+        'klatring',
+        'kvinde',
+        'kvindelig bjergbestiger'
     ],
     '🧗{{skin_tone}}': [
         'Person Klatring',
@@ -7577,146 +11769,304 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'bestige',
+        'bjerg',
+        'bjergbestiger',
+        'klatre',
+        'klatre op',
+        'klatrer',
+        'klatring',
+        'person klatrer'
     ],
     '🏇{{skin_tone}}': [
         'Hest Racing',
         ':horse_racing:',
         'Race For Heste',
-        'Jockey'
+        'Jockey',
+        'galop',
+        'hest',
+        'hestesport',
+        'hestevæddeløb',
+        'væddeløbshest'
     ],
-    '⛷{{skin_tone}}‍️': [
+    '⛷️': [
         'Skiløber',
-        ':skier:'
+        ':skier:',
+        'ski',
+        'snow',
+        'sne'
     ],
     '🏂{{skin_tone}}': [
         'Snowboarder',
-        ':snowboarder:'
+        ':snowboarder:',
+        'snowboard',
+        'snowboarding',
+        'sport'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Mandlig golfspiller',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'golf',
+        'golfkølle',
+        'mand'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
+    '🏌{{skin_tone}}‍♀️': [
         'Kvinde Golfer',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'golf',
+        'golfkølle',
+        'kvinde',
+        'kvindelig golfspiller',
+        'sport'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Golfspiller',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'birdie',
+        'bold',
+        'caddie',
+        'driving range',
+        'golf',
+        'green',
+        'person med golfkølle',
+        'pga',
+        'putt',
+        'tee'
     ],
     '🏄{{skin_tone}}‍♂️': [
         'Mand Surfer',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'mand',
+        'mandlig surfer',
+        'surfer',
+        'surfing'
     ],
     '🏄{{skin_tone}}‍♀️': [
         'Kvinde Surfer',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig surfer',
+        'surfer',
+        'surfing'
+    ],
+    '🛶': [
+        'Kano',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'båd',
+        'ro',
+        'transportmiddel'
+    ],
+    '🛹': [
+        'Skateboard',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'bræt',
+        'hjul'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Surfer',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'bølger',
+        'hav',
+        'havet',
+        'person på surfbræt',
+        'sport',
+        'strand',
+        'surfe',
+        'surfing'
     ],
     '🚣{{skin_tone}}‍♂️': [
         'Mand Roning Båd',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'båd',
+        'mand',
+        'mand i robåd',
+        'roer',
+        'roning'
     ],
     '🚣{{skin_tone}}‍♀️': [
         'Kvinde Roning Båd',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'båd',
+        'kvinde',
+        'kvinde i robåd',
+        'roer',
+        'roning'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Roer',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'åre',
+        'båd',
+        'flåde',
+        'flod',
+        'kano',
+        'krydstogt',
+        'pagaj',
+        'person i en båd',
+        'ro',
+        'robåd',
+        'sø',
+        'tømmerflåde'
     ],
     '🏊{{skin_tone}}‍♂️': [
         'Mand Svømning',
         ':man_swimming:',
         ':swimming:',
         'Mand Svømmer',
-        ':man:'
+        ':man:',
+        'mand',
+        'mandlig svømmer',
+        'svømning'
     ],
     '🏊{{skin_tone}}‍♀️': [
         'Kvinde Svømning',
         ':woman_swimming:',
         ':swimming:',
         'Kvinde Svømmer',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig svømmer',
+        'svømmepige',
+        'svømning'
     ],
     '🏊{{skin_tone}}': [
         'Person Svømning',
         ':person_swimming:',
         ':swimming:',
         'Personlig Svømmer',
-        ':person:'
+        ':person:',
+        'freestyle',
+        'sport',
+        'svømme',
+        'svømmende person',
+        'svømmer',
+        'svømning',
+        'triatlon'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Mand, der dribler med en bold',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Spiller',
-        ':man:'
+        ':man:',
+        'basketball',
+        'bold',
+        'boldspil',
+        'boldspiller',
+        'drible',
+        'dribler med en bold',
+        'håndbold',
+        'mand'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
+    '⛹{{skin_tone}}‍♀️': [
         'Kvinde Bouncing Ball',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Kvinde Basketball Player',
-        ':woman:'
+        ':woman:',
+        'basket',
+        'bold',
+        'boldspil',
+        'boldspiller',
+        'der dribler med en bold',
+        'håndbold',
+        'kvinde',
+        'kvinde, der dribler med en bold'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Person, der dribler med en bold',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball- Spiller',
-        ':person:'
+        ':person:',
+        'atletik',
+        'basketball',
+        'basketballspiller',
+        'bold',
+        'drible',
+        'dribler',
+        'dribler med en bold',
+        'mesterskab',
+        'person'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
+    '🏋{{skin_tone}}‍♂️': [
         'Mand Løftning Vægter',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Mand Vægtløfter',
-        ':man:'
+        ':man:',
+        'løfte',
+        'mand',
+        'mandlig vægtløfter',
+        'vægte',
+        'vægtløftning'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
+    '🏋{{skin_tone}}‍♀️': [
         'Kvinde Løftevægte',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Kvinde Vægtløfter',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig vægtløfter',
+        'løfte',
+        'vægte',
+        'vægtløftning'
     ],
-    '🏋️{{skin_tone}}': [
+    '🏋{{skin_tone}}': [
         'Person Løftevægte',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Vægtløfter',
-        ':person:'
+        ':person:',
+        'bodybuilder',
+        'dødløft',
+        'løfter',
+        'styrkeløft',
+        'træning',
+        'vægt',
+        'vægtløfter',
+        'vægtløftning',
+        'vægtstang',
+        'vægttræning'
     ],
     '🚴{{skin_tone}}‍♂️': [
         'Mand Cykling',
         ':man_biking:',
         ':biking:',
         'Mand Cyclist',
-        'Mand Cyclist',
-        ':man:'
+        ':man:',
+        'cykelrytter',
+        'cykle',
+        'cyklist',
+        'mand',
+        'mandlig cyklist'
     ],
     '🚴{{skin_tone}}‍♀️': [
         'Kvinde Cykling',
@@ -7724,138 +12074,287 @@ emojis_language[lang][8] = {
         ':biking:',
         'Kvinde Cykelliste',
         'Kvinde Cyklist',
-        ':woman:'
+        ':woman:',
+        'cykelrytter',
+        'cykle',
+        'cyklist',
+        'kvinde',
+        'kvindelig cyklist'
     ],
     '🚴{{skin_tone}}': [
         'Person Cykling',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'cykel',
+        'cykelrytter',
+        'cyklende person',
+        'cykler',
+        'cyklist',
+        'person på cykel',
+        'sport'
     ],
     '🚵{{skin_tone}}‍♂️': [
         'Mand Mountain Biking',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Mand Mountain Biker',
-        ':man:'
+        ':man:',
+        'cykelrytter',
+        'mand',
+        'mand på mountainbike',
+        'mountainbike'
     ],
     '🚵{{skin_tone}}‍♀️': [
         'Kvinde Mountain Biking',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Kvinde Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'cykelrytter',
+        'kvinde',
+        'kvinde på mountainbike',
+        'mountainbike'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Mountainbikerytter',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'atletisk',
+        'bjerg',
+        'cykel',
+        'cykelrytter',
+        'cykle',
+        'cykler',
+        'cyklist',
+        'mountainbike',
+        'person på mountainbike',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♂️': [
         'Mand Kartwheeling',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Mand Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'aktiv',
+        'glad',
+        'gymnast',
+        'gymnastik',
+        'mand',
+        'mand slår vejrmøller',
+        'spændt',
+        'spring',
+        'vejrmølle'
     ],
     '🤸{{skin_tone}}‍♀️': [
         'Kvinde Kartwheeling',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Kvinde Doing Papirhjul',
-        ':woman:'
+        ':woman:',
+        'aktiv',
+        'glad',
+        'gymnast',
+        'gymnastik',
+        'kvinde',
+        'kvinde slår vejrmøller',
+        'spændt',
+        'spring',
+        'vejrmølle'
     ],
     '🤸{{skin_tone}}': [
         'Personens Kartaksel',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'aktiv',
+        'glad',
+        'gymnastik',
+        'menneske',
+        'person',
+        'person slår vejrmølle',
+        'spændt',
+        'sport',
+        'spring',
+        'vejrmølle'
     ],
-    '🤼‍♂️': [
+    '🤼{{skin_tone}}‍♂️': [
         'Mænd Brydning',
         ':men_wrestling:',
         ':wrestling:',
         'Brydning',
         'Brydere',
-        ':man:'
+        ':man:',
+        'brydeturnering',
+        'kamp',
+        'mænd',
+        'mandlige brydere',
+        'turnering',
+        'wrestle',
+        'wrestling'
     ],
-    '🤼‍♀️': [
+    '🤼{{skin_tone}}‍♀️': [
         'Kvinders Brydning',
         ':women_wrestling:',
         ':wrestling:',
         'Brydning',
         'Brydere',
-        ':woman:'
+        ':woman:',
+        'brydeturnering',
+        'kamp',
+        'konkurrence',
+        'kvindelige brydere',
+        'kvinder',
+        'turnering',
+        'wrestle',
+        'wrestling'
     ],
-    '🤼': [
+    '🤼{{skin_tone}}': [
         'Folk Bryder',
         ':people_wrestling:',
         ':wrestling:',
         'Brydning',
         'Brydere',
-        ':person:'
+        ':person:',
+        'bryder',
+        'brydeturnering',
+        'kamp',
+        'personer',
+        'sport',
+        'turnering',
+        'wrestle',
+        'wrestling'
     ],
     '🤽{{skin_tone}}‍♂️': [
         'Mand, Der Spiller Vand Polo',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'mand',
+        'mandlig vandpolospiller',
+        'sport',
+        'svømning',
+        'vandpolo',
+        'vandpolospiller',
+        'vandsport'
     ],
     '🤽{{skin_tone}}‍♀️': [
         'Kvinde Spille Vand Polo',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvindelig vandpolospiller',
+        'svømning',
+        'vandpolo',
+        'vandpolospiller',
+        'vandsport'
     ],
     '🤽{{skin_tone}}': [
         'Person, Der Spiller Vand Polo',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'person',
+        'polo',
+        'sport',
+        'svømmer',
+        'svømning',
+        'vand',
+        'vandpolo',
+        'vandpolospiller',
+        'vandsport'
     ],
     '🤾{{skin_tone}}‍♂️': [
         'Mand Afspiller Håndbold',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'håndbold',
+        'håndboldspiller',
+        'mand',
+        'mandlig håndboldspiller'
     ],
     '🤾{{skin_tone}}‍♀️': [
         'Kvinde Spiller Håndbold',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'atletik',
+        'bold',
+        'gribe',
+        'håndbold',
+        'håndboldspiller',
+        'kaste',
+        'kvinde',
+        'kvindelig håndboldspiller',
+        'smide',
+        'sport'
     ],
     '🤾{{skin_tone}}': [
         'Person, Der Spiller Håndbold',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'atletik',
+        'bold',
+        'gribe',
+        'håndbold',
+        'håndboldspiller',
+        'kaste',
+        'person',
+        'sport'
     ],
     '🤹{{skin_tone}}‍♂️': [
         'Mand Jonglering',
         ':man_juggling:',
         ':juggling:',
         'Mand Jongler',
-        ':man:'
+        ':man:',
+        'balancere',
+        'bolde',
+        'håndtere',
+        'jonglere',
+        'mand',
+        'mandlig jonglør',
+        'multitaske',
+        'multitasking'
     ],
     '🤹{{skin_tone}}‍♀️': [
         'Kvinde Juggling',
         ':woman_juggling:',
         ':juggling:',
         'Kvinde Jongler',
-        ':woman:'
+        ':woman:',
+        'bolde',
+        'jonglere',
+        'kvinde',
+        'kvindelig jonglør',
+        'multitaske',
+        'multitasking'
     ],
     '🤹{{skin_tone}}': [
         'Person Jonglering',
         ':person_juggling:',
         ':juggling:',
         'Person Jongler',
-        ':person:'
+        ':person:',
+        'balance',
+        'balancere',
+        'behændighed',
+        'dygtighed',
+        'håndtere',
+        'jonglere',
+        'jonglør',
+        'menneske',
+        'multitaske',
+        'multitasking',
+        'person'
     ],
     '🧘{{skin_tone}}‍♂️': [
         'Mand i Lotus Position',
@@ -7865,7 +12364,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Kryds legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'mand',
+        'mand i lotusstilling'
     ],
     '🧘{{skin_tone}}‍♀️': [
         'Kvinde i Lotus position',
@@ -7875,7 +12376,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Kryds legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvinde i lotusstilling'
     ],
     '🧘{{skin_tone}}': [
         'Personen i Lotus position',
@@ -7885,61 +12388,152 @@ emojis_language[lang][8] = {
         'Zen',
         'Kryds legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'afslappende',
+        'fred',
+        'lotusstilling',
+        'person i lotusstilling',
+        'ro',
+        'skrædderstilling',
+        'slapper af',
+        'yogi'
     ],
     '🏃{{skin_tone}}‍♂️': [
         'Mand Kører',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'løb',
+        'løbetræning',
+        'løbetur',
+        'mand',
+        'mand løber',
+        'maraton'
     ],
     '🏃{{skin_tone}}‍♀️': [
         'Kvinde Kører',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'kvinde',
+        'kvinde løber',
+        'løb',
+        'løbetræning',
+        'løbetur',
+        'maraton'
     ],
     '🏃{{skin_tone}}': [
         'Person Kører',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'bevægelse',
+        'bevæger',
+        'er på vej',
+        'hastighed',
+        'hurtig',
+        'hurtigt',
+        'kommer nu',
+        'løb',
+        'løbende person',
+        'løber',
+        'løbetræning',
+        'maraton',
+        'skynd dig',
+        'sport',
+        'tempo'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Mand løber: mod højre',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'højre',
+        'løb',
+        'løbetræning',
+        'løbetur',
+        'mand',
+        'mand løber',
+        'maraton',
+        'mod'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Balletdanser',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'danser'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Kvinde løber: mod højre',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'højre',
+        'kvinde',
+        'kvinde løber',
+        'løb',
+        'løbetræning',
+        'løbetur',
+        'maraton',
+        'mod'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Løber: mod højre',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'bevægelse',
+        'bevæger',
+        'er på vej',
+        'hastighed',
+        'højre',
+        'hurtig',
+        'hurtigt',
+        'kommer nu',
+        'løb',
+        'løbende person',
+        'løber',
+        'løbetræning',
+        'maraton',
+        'mod',
+        'skynd dig',
+        'sport',
+        'tempo'
     ],
     '🕺{{skin_tone}}': [
         'Mand Dansning',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'dans',
+        'dansende mand',
+        'danser',
+        'mand'
     ],
     '💃{{skin_tone}}': [
         'Kvinde Dans',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'danser',
+        'fest',
+        'flamenco',
+        'kvinde',
+        'salsa',
+        'tango'
     ],
     '🤺': [
         'Person Fægtning',
         ':person_fencing:',
         'Kræft',
-        ':fencing:'
+        ':fencing:',
+        'fægter',
+        'fægtning',
+        'person',
+        'sport',
+        'sværd'
     ],
     '🏆': [
         'Trofæ',
@@ -7947,14 +12541,21 @@ emojis_language[lang][8] = {
         'Mesterskab',
         'Vinder',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'pokal',
+        'præmie',
+        'pris'
     ],
     '🏅': [
         'Sports Medalje',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'guld',
+        'medalje',
+        'sportsmedalje',
+        'vinder'
     ],
     '🥇': [
         '1. Sted Medalje',
@@ -7963,7 +12564,13 @@ emojis_language[lang][8] = {
         'Første Sted Medalje',
         'Guld Medalje',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'førsteplads',
+        'førstepræmie',
+        'guld',
+        'guldmedalje',
+        'medalje',
+        'vinder'
     ],
     '🥈': [
         '2. Sted Medalje',
@@ -7973,7 +12580,13 @@ emojis_language[lang][8] = {
         'Sølv Medalje',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'andenplads',
+        'andenpræmie',
+        'medalje',
+        'sølv',
+        'sølvmedalje',
+        'vinder'
     ],
     '🥉': [
         '3. Sted Medalje',
@@ -7982,36 +12595,53 @@ emojis_language[lang][8] = {
         'Tredje Sted Medal',
         'Bronze Medalje',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronze',
+        'bronzemedalje',
+        'medalje',
+        'tredjeplads',
+        'tredjepræmie',
+        'vinder'
     ],
     '⚽': [
         'Fodbold',
         ':football:',
-        'Fodbold',
         ':white:',
-        ':black:'
+        ':black:',
+        'bold'
     ],
     '⚾': [
         'Baseball',
         ':baseball:',
         'Blød',
-        ':white:'
+        ':white:',
+        'bold',
+        'sport'
     ],
     '🥎': [
         'Blød',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'bold',
+        'handske',
+        'softball',
+        'sport'
     ],
     '🏀': [
         'Basketball',
         ':basketball:',
         ':orange:',
-        'Basketball og Hoop'
+        'Basketball og Hoop',
+        'bold',
+        'sport'
     ],
     '🏐': [
         'Volleyball',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'bold',
+        'spil',
+        'sport'
     ],
     '🏈': [
         'Amerikansk Fodbold',
@@ -8019,7 +12649,9 @@ emojis_language[lang][8] = {
         'Fodbold',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'football',
+        'sport'
     ],
     '🏉': [
         'Rugby Fodbold',
@@ -8027,7 +12659,10 @@ emojis_language[lang][8] = {
         'Fodbold',
         'Liga',
         'Rugby',
-        'Union'
+        'Union',
+        'bold',
+        'rugbybold',
+        'sport'
     ],
     '🎾': [
         'Tennis',
@@ -8036,63 +12671,104 @@ emojis_language[lang][8] = {
         'Kugle',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'bold',
+        'sport',
+        'tennisbold',
+        'tennisbold og ketsjer'
     ],
     '🥏': [
         'Flyvende Disk',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'ultimate'
     ],
     '🎳': [
         'Bowling',
         ':bowling:',
         'Stifter',
         'Skittles',
-        'Ti Pin Bowling'
+        'Ti Pin Bowling',
+        'bowlingkugle',
+        'spille'
     ],
     '🏏': [
         'Cricket',
         ':cricket:',
         'Flagermus',
-        'Kugle'
+        'Kugle',
+        'bat',
+        'bold',
+        'spil',
+        'sport'
     ],
     '🏑': [
         'Felt Hockey',
         ':field_hockey:',
         'Kugle',
-        'Hold'
+        'Hold',
+        'bold',
+        'hockey',
+        'spil',
+        'sport',
+        'stav'
     ],
     '🏒': [
         'Ishockey',
         ':ice_hockey:',
         'Kugle',
-        'Hold'
+        'Hold',
+        'hockey',
+        'is',
+        'ishockeystav og puck',
+        'puck',
+        'spil',
+        'sport',
+        'stav'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Kugle',
         'Hold',
-        ':red:'
+        ':red:',
+        'bold',
+        'mål',
+        'stav'
     ],
     '🏓': [
-        'Ping Pong',
+        'Bordtennis',
         ':ping_pong:',
         ':table_tennis:',
-        'Bordtennis',
         'Kugle',
-        'Paddle'
+        'Paddle',
+        'bat',
+        'bold',
+        'bord',
+        'pingpong',
+        'spil',
+        'sport',
+        'tennis'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'fjerbold',
+        'ketsjer',
+        'spil',
+        'sport'
     ],
     '🥊': [
         'Boxing Handske',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'bokse',
+        'boksehandske',
+        'boksning',
+        'handske',
+        'sport'
     ],
     '🥋': [
         'Uniform For Kampsport',
@@ -8102,60 +12778,90 @@ emojis_language[lang][8] = {
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'kampsport',
+        'karatedragt',
+        'sport',
+        'taekwondo',
+        'uniform'
     ],
     '⛳': [
         'Markér i hul',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'golf',
+        'golfhul med flag',
+        'sport'
     ],
     '⛸️': [
         'Is Skate',
         ':ice_skate:',
-        'Skøjteløb'
+        'Skøjteløb',
+        'is',
+        'skøjte'
     ],
     '🎣': [
         'Fiskeri',
         ':fishing:',
         'Stang',
         'Fisk',
-        'Fiskerestel'
+        'Fiskerestel',
+        'fiskestang',
+        'fiskestang med fisk',
+        'sport'
     ],
     '🎽': [
         'Kørende Skjorte',
         ':running_shirt:',
         'Singlet',
-        'Bånd'
+        'Bånd',
+        'atletik',
+        'løbe',
+        'løbetrøje',
+        'løbetrøje med bånd'
     ],
     '🎿': [
         'Ski',
         ':skis:',
         'Skiløb',
-        'Start'
+        'Start',
+        'skisport',
+        'sne',
+        'sport'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Kælk',
+        ':sled:',
+        'slæde'
     ],
     '🥌': [
         'Krøllende Sten',
-        ':curling_stone:'
+        ':curling_stone:',
+        'curling',
+        'curlingsten',
+        'spil',
+        'sport',
+        'sten'
     ],
     '🎯': [
         'Direkte Hit',
         ':direct_hit:',
         'Bueskydning',
         'Bullseye',
-        'Dart'
+        'Dart',
+        'mål',
+        'plet',
+        'pletskud'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Billard',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
-        'Billard',
-        ':black:'
+        ':black:',
+        'billardkugle',
+        'pool'
     ],
     '🎮': [
         'Videospil Controller',
@@ -8165,21 +12871,38 @@ emojis_language[lang][8] = {
         'Afspilningsstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'controller',
+        'håndcontroller',
+        'videospil'
     ],
     '♟️': [
         'Sort Skak Bonde',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'bonde',
+        'skak',
+        'skakbrik',
+        'undværlig'
     ],
     '🏹': [
         'Bue og pil',
         ':arch:',
-        'Arch'
+        'Arch',
+        'bue',
+        'bueskytte',
+        'pil',
+        'skytten',
+        'stjernetegn',
+        'våben'
     ],
     '🥅': [
         'Mål Netto',
-        ':goal_net:'
+        ':goal_net:',
+        'mål',
+        'målnet',
+        'net',
+        'sport'
     ],
     '🀄': [
         'Mahjong Rød Drage',
@@ -8187,7 +12910,10 @@ emojis_language[lang][8] = {
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Rød Drage'
+        'Mahjong Tile Rød Drage',
+        'drage',
+        'mahjong-brik',
+        'rød drage'
     ],
     '🎴': [
         'Blomster Afspilningskort',
@@ -8195,7 +12921,10 @@ emojis_language[lang][8] = {
         'Dæk Kort',
         'Hanafuda',
         'Hwatu',
-        'Afspiller Kort'
+        'Afspiller Kort',
+        'japansk',
+        'kortspil',
+        'spillekort med blomster'
     ]
 };
 /*travel and places*/
@@ -8204,379 +12933,665 @@ emojis_language[lang][9] = {
         'Steam Lokomotiv',
         ':steam_train:',
         'Steam Tog',
-        'Lokomotiv Til Jernbane'
+        'Lokomotiv Til Jernbane',
+        'damplokomotiv',
+        'lokomotiv',
+        'tog'
     ],
     '🚃': [
         'Jernbane Bil',
         ':railway_car:',
         'Jernbane',
-        'Jernbane Bil',
         'Jernbanetransport',
-        'Jernbanevogn'
+        'Jernbanevogn',
+        'sporvogn',
+        'tog',
+        'togvogn',
+        'vogn'
     ],
     '🚄': [
         'Højhastighedstog',
-        ':high_speed_train:'
+        ':high_speed_train:',
+        'jernbane',
+        'lyntog',
+        'tog'
     ],
     '🚅': [
         'Bullet Tog',
         ':bullet_train:',
         'Shinkansen',
-        'Højhastighedstog med kuglenæse'
+        'Højhastighedstog med kuglenæse',
+        'højhastighedstog',
+        'tog'
     ],
     '🚆': [
         'Tog',
-        ':train:'
+        ':train:',
+        'jernbane',
+        'køretøj'
     ],
     '🚇': [
         'Underjordisk',
         ':underground:',
         'Rør',
         'Metro',
-        'Undervej'
+        'Undervej',
+        'køretøj',
+        'undergrund',
+        'undergrundsbane'
     ],
     '🚈': [
         'Let Skinner',
         ':light_rail:',
-        'Tog'
+        'Tog',
+        'køretøj',
+        'letbane'
     ],
     '🚊': [
         'Sporvogn',
-        ':tram:'
+        ':tram:',
+        'køretøj',
+        'letbane',
+        'trolleybus'
     ],
     '🚝': [
         'Monorail',
         ':monorail:',
-        'Tog'
+        'Tog',
+        'køretøj'
     ],
     '🚞': [
         'Bjergbaner',
         ':mountain_railway:',
         'Funicular',
-        'Tog Og Bjerg'
+        'Tog Og Bjerg',
+        'bjerg',
+        'bjergbane',
+        'jernbane',
+        'svævebane',
+        'tog'
     ],
     '🚋': [
         'Sporvogn Bil',
-        ':tram_car:'
+        ':tram_car:',
+        'køretøj',
+        'sporvogn',
+        'trolleybus',
+        'vogn'
     ],
     '🚌': [
         'Bus',
         ':bus:',
-        'Træner'
+        'Træner',
+        'køretøj',
+        'skolebus'
     ],
     '🚍': [
         'Kommende Bus',
         ':front_of_bus:',
-        'Buskens Front'
+        'Buskens Front',
+        'bus',
+        'forfra',
+        'kørende',
+        'køretøj'
     ],
     '🚎': [
         'Trolleybus',
         ':trolleybus:',
-        'Elektrisk Bus'
+        'Elektrisk Bus',
+        'bus',
+        'køretøj',
+        'letbane',
+        'sporvogn',
+        'trolley'
     ],
     '🚐': [
         'Minibus',
         ':minibus:',
         'Minivan',
-        'Menneske-Mover'
+        'Menneske-Mover',
+        'bus',
+        'varevogn'
     ],
     '🚑': [
         'Ambulance',
-        ':ambulance:'
+        ':ambulance:',
+        'køretøj',
+        'nødsituation'
     ],
     '🚒': [
         'Brand Motor',
         ':fire_engine:',
         'Brand Afdeling',
-        'Brandbil'
+        'Brandbil',
+        'brand',
+        'køretøj'
     ],
     '🚓': [
         'Politi Bil',
         ':police_car:',
         'Cop Bil',
-        'Side Af Politi Bil'
+        'Side Af Politi Bil',
+        'politi',
+        'politibil'
     ],
     '🚔': [
         'Kommende Politibil',
         ':front_of_police_car:',
         'Front of Politi Car',
-        'Cop Bil'
+        'Cop Bil',
+        'kørende politibil',
+        'politi',
+        'politibil forfra'
     ],
     '🚕': [
         'Taxa',
         ':taxi:',
         'New York Taxi',
-        'Side Af Taxi'
+        'Side Af Taxi',
+        'bil',
+        'køretøj',
+        'taxi'
     ],
     '🚖': [
         'Taxa',
         ':front_of_taxi:',
         'Kommende Taxa',
-        'Front of Taxi'
+        'Front of Taxi',
+        'kørende taxa',
+        'taxa forfra',
+        'taxi'
     ],
     '🚗': [
         'Bil',
         ':car:',
         'Rød Bil',
         'Side Af Bil',
-        'Bil'
+        'køretøj'
     ],
     '🚘': [
         'Kommende Automobil',
         ':front_of_car:',
         'Rød Bil',
-        'Bil Front'
+        'Bil Front',
+        'bil',
+        'bil forfra',
+        'fartøj',
+        'kørende'
     ],
     '🚚': [
         'Levering Lastbil',
         ':lorry:',
-        'Lastbil'
+        'Lastbil',
+        'køretøj',
+        'levering',
+        'transport',
+        'truck',
+        'varevogn'
     ],
     '🚛': [
         'Leddelt Lastbil',
         ':articulated_lorry:',
-        'Grøn Lastbil'
+        'Grøn Lastbil',
+        'køretøj',
+        'lastbil',
+        'lastvogn',
+        'levering',
+        'transport',
+        'truck'
     ],
     '🚜': [
         'Traktor',
         ':tractor:',
-        'Gård'
+        'Gård',
+        'køretøj'
     ],
     '🛻': [
         'Afhentning Lastbil',
-        ':pickup_truck:'
+        ':pickup_truck:',
+        'åbent lad',
+        'bil',
+        'køretøj',
+        'ladvogn',
+        'lastbil',
+        'pickup',
+        'pickup truck',
+        'transport',
+        'varevogn'
     ],
     '🏎️': [
         'Racing Bil',
         ':racing_car:',
         'F1',
         'Formel 1',
-        'Race Bil'
+        'Race Bil',
+        'bil',
+        'racerbil',
+        'racerløb'
     ],
     '🏍️': [
         'Motorcykel',
         ':motorbike:',
-        'Motorcykel'
+        'racerløb'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Scooter',
         ':motor_scooter:',
         'Vespa',
         'Motor Cykel',
-        'Motor Cykel'
+        'knallert',
+        'transportmiddel'
     ],
     '🛺': [
         'Automatisk Rickshaw',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'motor-rickshaw',
+        'rickshaw'
     ],
     '🚲': [
         'Cykel',
         ':bike:',
-        'Cykel'
+        'drengecykel',
+        'herrecykel',
+        'tohjulet'
     ],
     '🛴': [
         'Spark Løbehjul',
-        ':kick_scooter:'
+        ':kick_scooter:',
+        'løbehjul',
+        'transportmiddel'
     ],
     '⛵': [
         'Sejlbåde',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'båd',
+        'sejlbåd',
+        'skib'
     ],
     '🚤': [
-        'Speedboat',
+        'Speedbåd',
         ':speedboat:',
         'Motorbåd',
-        'Kraftbåd'
+        'Kraftbåd',
+        'båd'
     ],
     '🛳️': [
         'Passagerskib',
-        ':passenger_ship:'
+        ':passenger_ship:',
+        'færge',
+        'fartøj',
+        'passager',
+        'skib'
     ],
     '⛴️': [
         'Færge',
-        ':ferry:'
+        ':ferry:',
+        'båd'
     ],
     '🛥️': [
         'Motor Båd',
-        ':motor_boat:'
+        ':motor_boat:',
+        'båd',
+        'fartøj',
+        'motorbåd'
     ],
     '🚢': [
         'Krydstogtskib',
-        ':cruise_ship:'
+        ':cruise_ship:',
+        'færge',
+        'fartøj',
+        'rejse',
+        'skib',
+        'titanic'
     ],
     '✈️': [
         'Fly',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'flyvemaskine',
+        'rejse'
+    ],
+    '🌁': [
+        'Tåget',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'tåge'
+    ],
+    '🌉': [
+        'Bro i mørke',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'bro',
+        'bro i natten',
+        'nat'
+    ],
+    '🚙': [
+        'Firehjulstrækker',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'bil',
+        'fritid',
+        'jeep',
+        'køretøj'
     ],
     '🛩️': [
         'Lille Fly',
         ':small_airplane:',
-        'Lille Fly'
+        'fly',
+        'flyvemaskine',
+        'flyver',
+        'lille flyvemaskine'
     ],
     '🚁': [
         'Helikopter',
-        ':helicopter:'
+        ':helicopter:',
+        'fartøj'
     ],
     '🚟': [
         'Suspension Af Jernbaner',
-        ':suspension_railway:'
+        ':suspension_railway:',
+        'fartøj',
+        'hængende',
+        'luftbane',
+        'svævebane',
+        'togbane'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Kabelbane',
+        ':mountain_cableway:',
+        'bjerg',
+        'fartøj',
+        'gondol',
+        'kabel',
+        'lift'
     ],
     '🚡': [
         'Antenne Tramway',
         ':aerial_tramway:',
         'Kabel Bil',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'fartøj',
+        'gondol',
+        'kabel',
+        'lift',
+        'svæve',
+        'svævebane'
     ],
     '🛰️': [
         'Satellit',
-        ':satellite:'
+        ':satellite:',
+        'fartøj',
+        'rummet'
     ],
     '🚀': [
         'Raket',
         ':rocket:',
-        'Mellemrum Shuttle'
+        'Mellemrum Shuttle',
+        'fartøj',
+        'rumfartøj',
+        'rummet',
+        'rumskib'
     ],
     '🛸': [
         'Flyvende Saucer',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'flyvende tallerken',
+        'marsmand',
+        'rummet',
+        'rumvæsen'
     ],
     '🚉': [
         'Togstation',
         ':train_station:',
-        'Platform Af Tog'
+        'Platform Af Tog',
+        'jernbane',
+        'station',
+        'tog'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Busstoppested',
+        ':bus_stop:',
+        'bus',
+        'stoppested'
     ],
     '🛣️': [
         'Motorvej',
         ':motorway:',
         'Vej',
-        'Motorvej',
         'Interstate'
     ],
     '🛤️': [
         'Jernbane Spor',
-        ':railway_track:'
+        ':railway_track:',
+        'jernbane',
+        'spor',
+        'tog',
+        'togspor'
     ],
     '🛫': [
         'Flyafgang',
         ':airplane_departure:',
-        'Aftagning'
+        'Aftagning',
+        'afgang',
+        'afrejse',
+        'fartøj',
+        'fly',
+        'indtjekning'
     ],
     '🛬': [
         'Fly Ankomst',
         ':airplane_arrival:',
         'Fly Ankommer',
-        'Landing'
+        'Landing',
+        'ankomme',
+        'ankomst',
+        'fartøj',
+        'fly',
+        'flyankomst'
     ],
     '🗾': [
         'Kort over Japan',
-        ':map_of_japan:'
+        ':map_of_japan:',
+        'Japan',
+        'kort',
+        'landkort'
     ],
     '⛰️': [
         'Bjerg',
         ':mountain:'
     ],
+    '🛘': [
+        'Jordskred',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'bjerg',
+        'fare',
+        'jordskælv',
+        'katastrofe',
+        'klipper',
+        'lavine',
+        'mudderskred',
+        'sten',
+        'ulykke'
+    ],
     '🏔️': [
         'Sne Cappet Mountain',
-        ':snow_capped_mountain:'
+        ':snow_capped_mountain:',
+        'bjerg',
+        'koldt',
+        'sne',
+        'sneklædt bjerg',
+        'tinde'
     ],
     '🌋': [
         'Vulkan',
-        ':volcano:'
+        ':volcano:',
+        'vulkanudbrud'
     ],
     '🗻': [
         'Montér Fuji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'bjerg',
+        'Fuji',
+        'Fuji-bjerget'
     ],
     '🏕️': [
         'Camping',
         ':camping:',
-        'Campingplads'
+        'Campingplads',
+        'telt'
     ],
     '🏖️': [
         'Strand Med Paraply',
-        ':beach_with_umbrella:'
+        ':beach_with_umbrella:',
+        'parasol',
+        'strand',
+        'strand med parasol'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Ørken',
+        ':desert:',
+        'kaktus',
+        'sol'
     ],
     '🏝️': [
         'Ørken Ø',
-        ':desert_island:'
+        ':desert_island:',
+        'ø',
+        'øde',
+        'palme'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Nationalpark',
+        ':national_park:',
+        'park'
     ],
     '🏟️': [
         'Stadion',
         ':stadium:',
         'Grandstand',
-        'Sport Stadion'
+        'Sport Stadion',
+        'sport'
     ],
     '🏛️': [
         'Klassisk Bygning',
         ':classical_building:',
         'Græsk',
-        'Rom'
+        'Rom',
+        'bygning',
+        'klassisk',
+        'søjler',
+        'tempel'
     ],
     '🏗️': [
         'Byggeri Konstruktion',
         ':building_construction:',
-        'Krane'
+        'Krane',
+        'byggeplads',
+        'byggeri',
+        'bygning',
+        'konstruktion',
+        'kran'
+    ],
+    '🧱': [
+        'Mursten',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'ler',
+        'mørtel',
+        'mur',
+        'væg'
     ],
     '🏘️': [
         'Huse Bygninger',
         ':houses_building:',
-        'Gruppe af huse'
+        'Gruppe af huse',
+        'by',
+        'bygning',
+        'hus',
+        'huse'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Faldefærdigt hus',
         ':old_house:',
         'Forladt Hus',
         'Det Gamle Hus',
-        'Hjemsøgt Hus'
+        'Hjemsøgt Hus',
+        'bygning',
+        'faldefærdig',
+        'hus'
     ],
     '🏠': [
         'Hjem',
         ':home:',
-        'Husets Bygning'
+        'Husets Bygning',
+        'bygning',
+        'hus',
+        'villa'
     ],
     '🏡': [
         'Hus Med Have',
         ':house_with_garden:',
-        'Hus Og Træ'
+        'Hus Og Træ',
+        'have',
+        'hjem',
+        'hus',
+        'villa'
     ],
     '🏢': [
         'Kontor Bygning',
         ':office_building:',
         'Byens Bygning',
-        'High-Rise Building'
+        'High-Rise Building',
+        'bygning',
+        'kontor',
+        'kontorbygning'
     ],
     '🏣': [
         'Japansk Indlægskontor',
         ':japanese_post_office:',
-        'Japansk Postmærke'
+        'Japansk Postmærke',
+        'japansk',
+        'posthus',
+        'postkontor'
     ],
     '🏤': [
         'Indlæg Kontor',
         ':european_post_office:',
-        'Det Europæiske Postkontor'
+        'Det Europæiske Postkontor',
+        'bygning',
+        'europæisk posthus',
+        'post',
+        'posthus',
+        'postkontor'
     ],
     '🏥': [
         'Hospital',
@@ -8586,7 +13601,12 @@ emojis_language[lang][9] = {
         'Nødlokalet',
         'Ulykke Og Nødsituation',
         'Røde Kors',
-        'Medicinsk'
+        'Medicinsk',
+        'bygning',
+        'doktor',
+        'læge',
+        'medicin',
+        'sygehus'
     ],
     '🏦': [
         'Bank',
@@ -8594,18 +13614,23 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'bygning',
+        'pengeinstitut'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Overnatning',
-        'H Bygning'
+        'H Bygning',
+        'bygning'
     ],
     '🏩': [
         'Kærlighed Hotel',
         ':love_hotel:',
-        'Kærlighed Heart Hotel'
+        'Kærlighed Heart Hotel',
+        'hotel',
+        'kærlighedshotel',
+        'romantik'
     ],
     '🏪': [
         'Bekvemmelighed Butik',
@@ -8613,19 +13638,27 @@ emojis_language[lang][9] = {
         '24-Timers Butik',
         '7-11',
         'Hjørne Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'døgnåben',
+        'døgnkiosk',
+        'kiosk',
+        'købmand'
     ],
     '🏫': [
         'Skole',
         ':school:',
         'Ur Tårn',
-        'Elementær Høj Middel'
+        'Elementær Høj Middel',
+        'bygning'
     ],
     '🏬': [
         'Afdeling Butik',
         ':department_store:',
         'Shopping Center',
-        'Butik'
+        'Butik',
+        'forretning',
+        'stormagasin',
+        'varehus'
     ],
     '🏭': [
         'Fabrik',
@@ -8633,117 +13666,190 @@ emojis_language[lang][9] = {
         'Industrien',
         'Industri',
         'Forurening',
-        'Smog'
+        'Smog',
+        'bygning'
     ],
     '🏯': [
         'Japansk Slot',
         ':japanese_castle:',
-        'Fort'
+        'Fort',
+        'bygning',
+        'slot'
     ],
     '🏰': [
         'Europæisk Slot',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'borg',
+        'bygning',
+        'Europa',
+        'europæisk',
+        'slot'
     ],
     '💒': [
         'Kirke Hjerte',
         ':church_heart:',
         'Bryllup Kirke',
-        'Ægteskab'
+        'Ægteskab',
+        'bryllup',
+        'kærlighed',
+        'kirke',
+        'romantik'
     ],
     '🗼': [
         'Tokyo Tower',
         ':tokyo_tower:',
         'Eiffeltårnet',
-        'Rødt Tårn'
+        'Rødt Tårn',
+        'Japan',
+        'tårn',
+        'Tokyo'
     ],
     '🗽': [
         'Statue af frihed',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'frihed',
+        'Frihedsgudinden',
+        'gudinde',
+        'Statue of Liberty'
     ],
     '⛪': [
         'Kirke Bygning',
         ':church_building:',
-        'Kryds'
+        'Kryds',
+        'bygning',
+        'kirke',
+        'kors',
+        'kristen',
+        'religion'
     ],
     '🕌': [
         'Moské',
         ':mosque:',
         'Domed Tag',
-        'Minaret'
+        'Minaret',
+        'islam',
+        'muslim',
+        'religion'
     ],
     '🛕': [
         'Hindu Tempel',
-        ':hindu_temple:'
+        ':hindu_temple:',
+        'hindu',
+        'hindutempel',
+        'tempel'
     ],
     '🕍': [
         'Synagoge',
         ':synagogue:',
         'Jødisk',
         'Synagog',
-        'Tempel'
+        'Tempel',
+        'jøde',
+        'religion'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Shinto-helligdom',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'alter',
+        'religion',
+        'shinto'
     ],
     '🕋': [
-        'Kaaba',
+        'Kabaen',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'islam',
+        'muslim',
+        'religion'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Bylandskab',
+        ':cityscape:',
+        'by',
+        'bygning',
+        'højhus',
+        'skyline',
+        'storby'
     ],
     '⛱️': [
         'Paraply på jorden',
         ':beach_umbrella:',
-        'Strand Paraply'
+        'Strand Paraply',
+        'paraply',
+        'parasol',
+        'regn',
+        'sol',
+        'vejr'
     ],
     '🌄': [
         'Solopgang Over Bjerge',
         ':sunrise_over_mountains:',
         'Morgen',
-        'Solopgang'
+        'Solopgang',
+        'bjerge',
+        'morgensol'
     ],
     '🌅': [
         'Solopgang',
         ':sunrise:',
         ':sunset:',
-        'Solnedgang'
+        'Solnedgang',
+        'morgensol'
     ],
     '🌆': [
         'Bybillede på Dusk',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk By'
+        'Dusk By',
+        'aften',
+        'by',
+        'by i solnedgang',
+        'højhuse',
+        'solnedgang'
     ],
     '🌇': [
         'Solnedgang Over Bygninger',
         ':sunset_over_buildings:',
-        'By Solnedgang'
+        'By Solnedgang',
+        'by',
+        'højhuse',
+        'skumring',
+        'skyline',
+        'solnedgang',
+        'solnedgang bag bygninger',
+        'storby'
     ],
     '🌃': [
         'Nat med stjerner',
         ':night_with_stars:',
         'By Om Natten',
-        'Stjerneklar Nat'
+        'Stjerneklar Nat',
+        'nat',
+        'skyline',
+        'stjernehimmel',
+        'stjerner',
+        'storby'
     ],
     '🗿': [
-        'Moai',
+        'Statue',
         ':moai:',
         'Påskeøens Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'Moai',
+        'Moai-statue',
+        'stenstatue'
     ],
     '🌠': [
         'Skydning Stjerne',
         ':shooting_star:',
         'Når Du Ønsker Efter En Stjerne',
-        'Meteoroid'
+        'Meteoroid',
+        'stjerne',
+        'stjerneskud'
     ],
     '🌌': [
         'Mælkevej',
@@ -8752,7 +13858,8 @@ emojis_language[lang][9] = {
         'Nat Himmel',
         'Mellemrum',
         'Stjerner',
-        'Univers'
+        'Univers',
+        'mælkevejen'
     ],
     '🎑': [
         'Måne Visning Ceremony',
@@ -8760,23 +13867,43 @@ emojis_language[lang][9] = {
         'Græs, Dumplings og Månen',
         'Høst Måne',
         'Midtefterårsfestival',
-        'Tsukimi'
+        'Tsukimi',
+        'ceremoni',
+        'fejring',
+        'måne',
+        'måneceremoni'
     ],
     '🛖': [
         'Høm',
-        ':hut:'
+        ':hut:',
+        'hus',
+        'hytte',
+        'jurte',
+        'rundhus'
     ],
     '🎢': [
         'Rulle Coaster',
         ':roller_coaster:',
         'Rollercoaster',
-        'Tema Park'
+        'Tema Park',
+        'forlystelse',
+        'forlystelsespark',
+        'rutsjebane',
+        'tivoli'
     ],
     '🛝': [
         'Legeplads Dias',
         ':playground_slide:',
         'Baby',
-        'Børn'
+        'Børn',
+        'forlystelsespark',
+        'glide',
+        'leg',
+        'lege',
+        'legeplads',
+        'legeplads-rutsjebane',
+        'rutsje',
+        'rutsjebane'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
@@ -8785,69 +13912,103 @@ emojis_language[lang][10] = {
         'Se',
         ':watch:',
         'Tidsstykke',
-        'Apple Watch'
+        'Apple Watch',
+        'armbåndsur',
+        'ur'
     ],
     '⏰': [
         'Alarm Ur',
-        ':alarm_clock:'
+        ':alarm_clock:',
+        'alarm',
+        'ur',
+        'vækkeur'
     ],
     '⏱️': [
         'Stopur',
-        ':stopwatch:'
+        ':stopwatch:',
+        'tid',
+        'ur'
     ],
     '⏲️': [
         'Timer Ur',
-        ':timer_clock:'
+        ':timer_clock:',
+        'æggeur',
+        'tidtager',
+        'ur'
     ],
     '🕰️': [
         'Mantelpiece Ur',
-        ':mantelpiece_clock:'
+        ':mantelpiece_clock:',
+        'pynteur',
+        'ur'
     ],
     '🧭': [
         'Kompas',
-        ':compass:'
+        ':compass:',
+        'magnetisk',
+        'navigation',
+        'orientering',
+        'verdenshjørne'
     ],
     '🕹️': [
         'Joystick',
-        ':joystick:'
+        ':joystick:',
+        'spil',
+        'videospil'
     ],
     '🎙️': [
         'Studio Mikrofon',
-        ':studio_microphone:'
+        ':studio_microphone:',
+        'mikrofon',
+        'musik',
+        'studie',
+        'studiemikrofon'
     ],
     '🎚️': [
         'Niveau Slider',
-        ':level_slider:'
+        ':level_slider:',
+        'lydstyrke',
+        'musik',
+        'volumenkontrol'
     ],
     '🎛️': [
         'Kontrolknapper',
-        ':control_knobs:'
+        ':control_knobs:',
+        'knapper',
+        'musik'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Digital Radio',
-        'Trådløs'
+        'Trådløs',
+        'æteren'
     ],
     '📱': [
         'Mobiltelefon',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
-        'Mobiltelefon',
-        'Device'
+        'Device',
+        'mobil'
     ],
     '📲': [
         'Mobiltelefon med højre pil på venstre side',
         ':phone_call:',
         'Telefon Opkald',
-        'Peger Til Telefon'
+        'Peger Til Telefon',
+        'indgående opkald',
+        'lav et opkald',
+        'mobil med pil',
+        'modtag et opkald'
     ],
     '☎️': [
         'Sort Telefon',
         ':rotary_phone:',
         'Roterende Telefon',
-        ':red:'
+        ':red:',
+        'fastnet',
+        'telefon'
     ],
     '📞': [
         'Telefon Modtager',
@@ -8855,32 +14016,45 @@ emojis_language[lang][10] = {
         'Handset',
         'Telefon',
         ':black:',
-        'Device'
+        'Device',
+        'kommunikation',
+        'telefonrør'
     ],
     '📟': [
         'Personsøger',
         ':pager:',
         'Bieper',
-        'Bleeper'
+        'Bleeper',
+        'bipper',
+        'kommunikation'
     ],
     '📠': [
         'Fax Maskine',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'faxmaskine',
+        'kommunikation',
+        'telefax'
     ],
     '🔋': [
         'Batteri',
         ':battery:',
         'AA Batteri',
-        'Telefon Batteri'
+        'Telefon Batteri',
+        'opladet',
+        'opladning'
     ],
     '🔌': [
         'Elektrisk Plug',
         ':power_cable:',
         'AC Adaptor',
         'Strømkabel',
-        'Strøm Plug'
+        'Strøm Plug',
+        'elektricitet',
+        'elektrisk',
+        'ledning',
+        'stik'
     ],
     '💻': [
         'Bærbar',
@@ -8891,77 +14065,116 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'bærbar computer',
+        'computer',
+        'laptop'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Stationær computer',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'computer',
+        'skærm',
+        'stationær'
     ],
     '🖨️': [
         'Printer',
         ':printer:',
-        'Device'
+        'Device',
+        'computer',
+        'stationær'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Tastatur',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'computer',
+        'keyboard'
     ],
     '🖱️': [
         'Computer Mus',
         ':computer_mouse:',
-        'Tre Knap Mus'
+        'Tre Knap Mus',
+        'computer',
+        'computermus',
+        'knap',
+        'mus'
     ],
     '🖲️': [
         'Trackball',
-        ':trackball:'
+        ':trackball:',
+        'computer'
     ],
     '💽': [
-        'Computer Disk',
+        'Cd-rom',
         ':blu_ray:',
         'Minidisc',
         'Cd',
         'Dvd',
         'Blu-ray',
-        'BD'
+        'BD',
+        'computer',
+        'disk',
+        'minidisk'
     ],
     '💾': [
         'Diskettedrev',
         ':floppy_disk:',
         '3.5′′ Disk',
-        'Disk'
+        'Disk',
+        'computer',
+        'diskette'
     ],
     '💿': [
         'Optisk Disk',
         ':cd:',
         'Cd',
         'Cd- ROM',
-        'Kompakt Disk'
+        'Kompakt Disk',
+        'blu-ray',
+        'computer',
+        'disk',
+        'dvd'
     ],
     '📀': [
         'Dvd',
         'DVD- ROM',
         ':dvd:',
-        'Dvd Video'
+        'Dvd Video',
+        'blu-ray',
+        'cd',
+        'computer',
+        'disk',
+        'optisk'
     ],
     '🎥': [
         'Film Kamera',
         ':movie_camera:',
-        'Film Kamera',
         'Hollywood',
-        'Film'
+        'Film',
+        'biograf',
+        'filme',
+        'filmkamera'
     ],
     '🎞️': [
         'Film Rammer',
-        ':film_frames:'
+        ':film_frames:',
+        'biograf',
+        'film',
+        'filmstrimmel',
+        'strimmel'
     ],
     '📽️': [
         'Filmprojektor',
-        ':film_projector:'
+        ':film_projector:',
+        'biograf',
+        'film',
+        'projektor',
+        'video'
     ],
     '📺': [
         'Fjernsyn',
@@ -8970,16 +14183,27 @@ emojis_language[lang][10] = {
     ],
     '📷': [
         'Digitalt Kamera',
-        ':digital_camera:'
+        ':digital_camera:',
+        'foto',
+        'instagram',
+        'kamera',
+        'selfie',
+        'snapshot',
+        'video'
     ],
     '📸': [
         'Kamera med Flash',
-        ':camera_flash:'
+        ':camera_flash:',
+        'blitz',
+        'kamera',
+        'kamera med blitz',
+        'video'
     ],
     '📹': [
         'Videokamera',
         ':video_camera:',
-        'Videokamera'
+        'kamera',
+        'video'
     ],
     '📼': [
         'Videokassette',
@@ -8987,7 +14211,10 @@ emojis_language[lang][10] = {
         'VHS',
         'VCR',
         'Video- Bånd',
-        'Videokassette'
+        'bånd',
+        'gammeldags',
+        'video',
+        'videobånd'
     ],
     '💳': [
         'Kreditkort',
@@ -8997,97 +14224,152 @@ emojis_language[lang][10] = {
         'Diners Club',
         'Amerikansk Express',
         'Mastercard',
-        'VISA-kort'
+        'VISA-kort',
+        'bank',
+        'kort',
+        'kredit',
+        'penge'
     ],
     '📧': [
-        'E-mail',
+        'Mail',
         ':email:',
-        'E-mail'
+        'E-mail',
+        'brev',
+        'kommunikation'
     ],
     '📨': [
         'Indgående Konvolut',
         ':incoming_envelope:',
         'Konvolut Med Linjer',
-        'Hurtig Konvolut'
+        'Hurtig Konvolut',
+        'brev',
+        'e-mail',
+        'indgående post',
+        'konvolut',
+        'modtag',
+        'modtaget post',
+        'post'
     ],
     '📩': [
         'Konvolut med nedadgående pil over',
         ':insert_in_envelope:',
         'Pil Konvolut Ned',
-        'Indsæt I Konvolut'
+        'Indsæt I Konvolut',
+        'brev',
+        'e-mail',
+        'konvolut',
+        'post',
+        'send',
+        'sendt post',
+        'udgående post'
     ],
     '📤': [
         'Udbakke',
-        ':outbox_tray:'
+        ':outbox_tray:',
+        'kommunikation',
+        'sendt'
     ],
     '📥': [
         'Indbakke',
-        ':inbox_tray:'
+        ':inbox_tray:',
+        'kommunikation',
+        'modtaget'
     ],
     '📮': [
         'Postkasse',
-        ':postbox:'
+        ':postbox:',
+        'post'
     ],
     '📁': [
         'Fil Mappe',
         ':file_folder:',
         'Mappe',
-        'Mappe',
-        'Lukket Filmappe'
+        'Lukket Filmappe',
+        'dokument',
+        'filer'
     ],
     '📂': [
         'Åbn Filmappe',
         ':open_file_folder:',
-        'Mappe'
+        'Mappe',
+        'åben mappe',
+        'dokument',
+        'filer'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Kartotekskort',
+        ':card_index_dividers:',
+        'kartotek',
+        'kort'
     ],
     '📅': [
         'Kalender',
         ':calendar:',
         '17. Juli',
-        'Verden Emoji-dag'
+        'Verden Emoji-dag',
+        'dato'
     ],
     '🗓️': [
         'Spiral Kalender Pad',
-        ':spiral_calendar_pad:'
+        ':spiral_calendar_pad:',
+        'blok',
+        'kalender',
+        'spiral',
+        'spiralkalender'
     ],
     '📆': [
         'Tear-Off Kalender',
         ':day_calendar:',
         'Dag Kalender',
-        'Skrivebordskalender'
+        'Skrivebordskalender',
+        'afrivningskalender',
+        'dato',
+        'kalender',
+        'kalenderblok'
     ],
     '📈': [
         'Forøgelse Af Diagram',
         ':increasing_chart:',
         'Positivt Diagram',
         'Retning Af Graf',
-        'Diagram med opadgående tendens'
+        'Diagram med opadgående tendens',
+        'diagram',
+        'graf',
+        'opadgående graf',
+        'tendens'
     ],
     '📉': [
         'Kortnedgang',
         ':decreasing_chart:',
         'Negativ Diagram',
         'Grafen For Punkter',
-        'Diagram med nedadgående tendens'
+        'Diagram med nedadgående tendens',
+        'diagram',
+        'graf',
+        'nedadgående graf',
+        'tendens'
     ],
     '📊': [
         'Bjælke Diagram',
         ':bar_chart:',
-        'Linje Graf'
+        'Linje Graf',
+        'diagram',
+        'graf',
+        'søjlediagram'
     ],
     '📌': [
-        'Pushpin',
+        'Tegnestift',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'stift'
     ],
     '📋': [
         'Udklipsholder',
-        ':clipboard:'
+        ':clipboard:',
+        'clipboard',
+        'noter',
+        'skriveunderlag'
     ],
     '📍': [
         'Rund Pushpin',
@@ -9096,198 +14378,315 @@ emojis_language[lang][10] = {
         'Kort Pin',
         'Fastgør',
         'Rød Stift',
-        ':red:'
+        ':red:',
+        'nål',
+        'rund tegnestift',
+        'stift',
+        'tegnestift'
     ],
     '📎': [
         'Papirclip',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'clips',
+        'papirclips'
     ],
     '📏': [
         'Lige Hersker',
-        ':straight_ruler:'
+        ':straight_ruler:',
+        'lige kant',
+        'lineal',
+        'matematik'
     ],
     '📐': [
         'Trekantet Hersker',
         ':triangular_ruler:',
-        'Trekantlineal'
+        'Trekantlineal',
+        'matematik',
+        'tegnetrekant',
+        'vinkel',
+        'vinkelmåler'
     ],
     '✂️': [
         'Saks',
         ':scissors:',
-        'Klip'
+        'Klip',
+        'klippe',
+        'papir',
+        'værktøj'
     ],
     '✏️': [
         'Blyant',
         ':pencil:',
-        'Lead Blyant'
+        'Lead Blyant',
+        'skrive'
     ],
     '✒️': [
         'Sort Nib',
         ':black_nib:',
         'Pen Nib',
-        'Springvand Pen'
+        'Springvand Pen',
+        'fyldepen',
+        'pen',
+        'sort fyldepen'
     ],
     '🖋️': [
         'Springvand Pen',
         ':fountain_pen:',
-        'Nederste Venstre Springvand Pen'
+        'Nederste Venstre Springvand Pen',
+        'fyldepen',
+        'pen'
     ],
     '🖊️': [
-        'Pen',
+        'Kuglepen',
         ':pen:',
         'Nederste Venstre Kuglepen',
-        'Kuglepen Pen'
+        'Kuglepen Pen',
+        'pen'
     ],
     '🖌️': [
         'Pensel',
         ':paintbrush:',
         'Børste',
-        'Nedre Venstre Pensel'
+        'Nedre Venstre Pensel',
+        'maleri',
+        'malerpensel',
+        'maling'
     ],
     '🖍️': [
-        'Crayon',
+        'Farvekridt',
         ':crayon:',
-        'Nedre Venstre Crayon'
+        'Nedre Venstre Crayon',
+        'farveblyant',
+        'fedtfarve'
     ],
     '📝': [
-        'Memo',
+        'Notat',
         ':memo:',
         'Memorandum',
         'Bemærkning',
-        'Blyant Og Papir'
+        'Blyant Og Papir',
+        'blyant',
+        'kommunikation',
+        'memo'
     ],
     '🗑️': [
         'Indkøbskurv',
         ':wastepaper_basket:',
         'Skrald Dåse',
         'Rubbish Bin',
-        'Papirkurven Dåse'
+        'Papirkurven Dåse',
+        'papirkurv',
+        'skraldespand'
     ],
     '📡': [
         'Satellit Antenne',
-        ':satellite_antenna:'
+        ':satellite_antenna:',
+        'aliens',
+        'antenne',
+        'parabol',
+        'parabolantenne',
+        'radioteleskop',
+        'rumvæsner',
+        'satellit'
     ],
     '🔭': [
         'Teleskop',
         ':telescope:',
-        'Stjernekigger'
+        'Stjernekigger',
+        'astronomi',
+        'redskab',
+        'stjernekikkert',
+        'værktøj',
+        'videnskab'
     ],
     '🔬': [
         'Mikroskop',
         ':microscope:',
         'Magnify',
-        'Videnskab'
+        'Videnskab',
+        'naturfag',
+        'redskab',
+        'værktøj'
     ],
     '📭': [
         'Åbn postkasse med sænket flag',
-        ':open_mailbox_lowered:'
+        ':open_mailbox_lowered:',
+        'åben postkasse',
+        'åben postkasse med sænket flag',
+        'brev',
+        'post',
+        'postkasse'
     ],
     '📬': [
         'Åbn postkasse med hævet flag',
         ':open_mailbox_raised:',
-        'Åbn Postkasse'
+        'Åbn Postkasse',
+        'åben postkasse med hævet flag',
+        'brev',
+        'post',
+        'postkasse',
+        'postkasse med brev'
     ],
     '📪': [
         'Lukket postkasse med sænket flag',
-        ':closed_mailbox_lowered:'
+        ':closed_mailbox_lowered:',
+        'brev',
+        'post',
+        'postkasse',
+        'postkasse med flag nede'
     ],
     '📫': [
         'Lukket postkasse med hævet flag',
-        ':closed_mailbox_raised:'
+        ':closed_mailbox_raised:',
+        'brev',
+        'post',
+        'postkasse',
+        'postkasse med flag op'
     ],
     '📰': [
         'Avis',
-        ':newspaper:'
+        ':newspaper:',
+        'nyheder'
     ],
     '🗞️': [
         'Rolled-Up Avis',
         ':rolled_up_newspaper:',
-        'Avis Levering'
+        'Avis Levering',
+        'avis',
+        'nyheder',
+        'sammenrullet'
     ],
     '📄': [
         'Side Vender Op',
         ':printed_page:',
-        'Trykt Side'
+        'Trykt Side',
+        'dokument',
+        'side'
     ],
     '📜': [
         'Rul',
         ':scroll:',
         'Grad',
-        'Parchment'
+        'Parchment',
+        'papir',
+        'skriftrulle'
     ],
     '📃': [
         'Side med Curl',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'ark',
+        'dokument',
+        'papir',
+        'side',
+        'side med fold'
     ],
     '📓': [
         'Notesbog',
         ':notebook:',
-        'Sort Og Hvid Bog'
+        'Sort Og Hvid Bog',
+        'noter'
     ],
     '📔': [
         'Notesbog med dekorativ omslag',
-        ':notebook_decorative_cover:'
+        ':notebook_decorative_cover:',
+        'notesbog',
+        'notesbog med udsmykning'
     ],
     '📕': [
         'Lukket Bog',
         ':closed_book:',
         'Rød Bog',
         'Rød Tekstbog',
-        ':red:'
+        ':red:',
+        'bog'
     ],
     '📖': [
         'Åbn Bog',
         ':open_book:',
         'Bog',
-        'Novel'
+        'Novel',
+        'åben bog',
+        'læse'
     ],
     '📗': [
         'Grøn Bog',
         ':green_book:',
         'Grønt Tekstbog',
-        ':green:'
+        ':green:',
+        'bog'
     ],
     '📘': [
         'Blå Bog',
         ':blue_book:',
         'Blå Tekstbog',
-        ':blue:'
+        ':blue:',
+        'bibliotek',
+        'bog',
+        'læse',
+        'læsning',
+        'skolebog',
+        'uddannelse'
     ],
     '📙': [
         'Orange Bog',
         ':orange_book:',
         'Orange Tekstbog',
-        ':orange:'
+        ':orange:',
+        'bog'
     ],
     '📚': [
         'Bøger',
         ':books:',
         'Bøger Pile',
-        'Stak Af Bøger'
+        'Stak Af Bøger',
+        'bibliotek',
+        'bog',
+        'læse',
+        'læsning',
+        'romaner',
+        'skole',
+        'studie',
+        'uddannelse'
     ],
     '🗳️': [
         'Ballot Box med Ballot',
         ':ballot_box:',
         'Stemmeboks',
-        'Afstemning'
+        'Afstemning',
+        'boks',
+        'kasse',
+        'stemme',
+        'urne',
+        'valgurne med stemmeseddel'
     ],
     '🗄️': [
         'Filkabinet',
         ':file_cabinet:',
-        'Indkapsling Kabinet'
+        'Indkapsling Kabinet',
+        'arkiv',
+        'arkivskab',
+        'skab'
     ],
     '🗃️': [
         'Kort Fil Boks',
-        ':card_file_box:'
+        ':card_file_box:',
+        'arkiv',
+        'arkivkasse',
+        'kasse',
+        'pap'
     ],
     '🖇️': [
         'Sammenkædede Paperclips',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'clips',
+        'papirclip',
+        'sammensat',
+        'sammensatte papirclips'
     ]
 };
 /*clothes and accessories*/
@@ -9296,107 +14695,157 @@ emojis_language[lang][11] = {
         'Fodspor',
         ':footprints:',
         'Fod',
-        'Fodtrin'
+        'Fodtrin',
+        'fødder'
     ],
     '👓': [
         'Briller',
         ':glasses:',
-        'Eveybriller'
+        'Eveybriller',
+        'beklædning',
+        'solbriller'
     ],
     '🕶️': [
         'Solbriller',
-        ':sunglasses:'
+        ':sunglasses:',
+        'briller',
+        'mørk',
+        'øje'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Sikkerhedsbriller',
+        ':goggles:',
+        'beskyttelsesbriller',
+        'dykkerbriller',
+        'øjenbeskyttelse',
+        'svejse',
+        'svømme'
     ],
     '🥼': [
         'Lab Frakke',
-        ':lab_coat:'
+        ':lab_coat:',
+        'eksperiment',
+        'forsker',
+        'kittel',
+        'laboratorie',
+        'læge',
+        'videnskabsmand'
     ],
     '👔': [
-        'Necktie',
+        'Slips',
         ':necktie:',
         'Forretningshirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'beklædning',
+        'skjorte'
     ],
     '👕': [
-        'T-Shirt',
+        'T-shirt',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'beklædning',
+        'bluse',
+        'trøje'
     ],
     '👖': [
-        'Jeans',
+        'Bukser',
         ':jeans:',
         'Denim',
-        'Bukser',
-        'Bukser'
+        'beklædning',
+        'jeans',
+        'tøj'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Halstørklæde',
+        ':scarf:',
+        'beklædning',
+        'hals',
+        'vinter'
     ],
     '🧤': [
         'Handsker',
-        ':gloves:'
+        ':gloves:',
+        'beklædning',
+        'hånd',
+        'vanter',
+        'vinter'
     ],
     '🧥': [
         'Frakke',
-        ':coat:'
+        ':coat:',
+        'beklædning',
+        'dynejakke',
+        'jakke',
+        'vinter'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Sokker',
+        ':socks:',
+        'beklædning',
+        'strømper'
     ],
     '👗': [
         'Kjole',
         ':dress:',
         'Nederdel',
-        'Ned'
+        'Ned',
+        'beklædning'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Dressing Gown',
-        'Japansk Kjole'
+        'Japansk Kjole',
+        'beklædning',
+        'kåbe'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'badende',
-        'Badedragt'
+        'Badedragt',
+        'badetøj',
+        'beklædning',
+        'pool',
+        'strand'
     ],
     '🩱': [
         'Ét Stykke Svømning',
         'one_piece_badedragt',
-        'Enstykke_badedragt'
+        'Enstykke_badedragt',
+        'badedragt',
+        'badetøj'
     ],
     '👚': [
         'Kvinde Tøj',
         ':womans_clothes:',
-        'Kvinde Tøj',
         'Blouse',
         'Lyserød Skjorte',
-        'Blouse'
+        'beklædning',
+        'bluse'
     ],
     '👛': [
         'Pung',
         ':purse:',
-        'Tegnebog'
+        'Tegnebog',
+        'pengepung'
     ],
     '👜': [
         'Håndtaske',
-        ':handbag:'
+        ':handbag:',
+        'taske'
     ],
     '👝': [
         'Koblingspose',
         ':clutch_bag:',
         'Kobling',
         'Lille Taske',
-        'Pouch'
+        'Pouch',
+        'clutch',
+        'pung',
+        'taske'
     ],
     '🎒': [
         'Rygsæk',
@@ -9404,10 +14853,12 @@ emojis_language[lang][11] = {
         'Pose',
         'Skoletaske',
         'Skole Satchel',
-        'Rucksack'
+        'Rucksack',
+        'skole',
+        'taske'
     ],
     '👞': [
-        'Mans Shoe',
+        'Herresko',
         ':mans_shoe:',
         'Mans Shoe',
         'Sko',
@@ -9421,38 +14872,60 @@ emojis_language[lang][11] = {
         'Sneaker',
         'Løber',
         'Træner',
-        'Tennis Sko'
+        'Tennis Sko',
+        'fritidssko',
+        'gummisko',
+        'løbesko',
+        'sko',
+        'sneakers',
+        'tennissko'
     ],
     '🥾': [
         'Vandretur Boot',
-        ':hiking_boot:'
+        ':hiking_boot:',
+        'backpacking',
+        'camping',
+        'friluft',
+        'støvle',
+        'vandre',
+        'vandrestøvle'
     ],
     '🥿': [
         'Flad Sko',
-        ':flat_shoe:'
+        ':flat_shoe:',
+        'ballerina',
+        'ballerinasko',
+        'damesko',
+        'slippers'
     ],
     '👠': [
         'High-Heeled Sko',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'Høje Hæle'
+        'Høje Hæle',
+        'højhælet sko',
+        'sko',
+        'stiletter'
     ],
     '👡': [
         'Kvinde Sandal',
         ':womans_sandal:',
-        'Kvinde Sandal',
         'Hæklet Sandal',
         'Sandaler',
-        'Sandal'
+        'Sandal',
+        'damesandal',
+        'sko'
     ],
     '👢': [
         'Kvinde Støvler',
         ':womans_boots_',
-        'Kvinde Støvler',
         'Cowgirl Støvler',
         'Høje Støvler I Knæ',
-        'Hælede Støvler'
+        'Hælede Støvler',
+        'damestøvle',
+        'sko',
+        'støvler'
     ],
     '👑': [
         'Krone',
@@ -9463,21 +14936,28 @@ emojis_language[lang][11] = {
         'Kongelig',
         'Prinsesse',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'diadem'
     ],
     '👒': [
         'Hat',
         ':hat:',
         'Kvinde Hat',
         'Hat Med Bue',
-        'Dame Hat'
+        'Dame Hat',
+        'beklædning',
+        'damehat',
+        'festhat'
     ],
     '🎩': [
-        'Top Hat',
+        'Høj hat',
         ':top_hat:',
         'Formelt Slid',
         'Groom',
-        ':black:'
+        ':black:',
+        'hat',
+        'sort hat',
+        'tryllekunstner'
     ],
     '🎓': [
         'Graduering Cap',
@@ -9487,12 +14967,18 @@ emojis_language[lang][11] = {
         'Mørtel Bræt',
         'Universitet',
         'Firkantet Akademisk Cap',
-        ':black:'
+        ':black:',
+        'eksamen',
+        'eksamenshat',
+        'hat'
     ],
     '🧢': [
         'Faktureret Hætte',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'baseballkasket',
+        'cap',
+        'kasket'
     ],
     '⛑️': [
         'Hjelm med hvid kors',
@@ -9502,12 +14988,19 @@ emojis_language[lang][11] = {
         ':rescue_workers_helmet:',
         'Redningsarbejdere Hjelm',
         ':red:',
-        ':white:'
+        ':white:',
+        'ansigt',
+        'hjelm',
+        'hjelm med hvidt kors',
+        'kors',
+        'nødhjælp'
     ],
     '💼': [
         'Kort',
         ':briefcase:',
-        'Kuffert'
+        'Kuffert',
+        'attachémappe',
+        'mappe'
     ],
     '🎖️': [
         'Militær Medalje',
@@ -9515,31 +15008,55 @@ emojis_language[lang][11] = {
         ':medal:',
         'Medalje',
         'Medaljon',
-        'Militær Dekoration'
+        'Militær Dekoration',
+        'dekoreret',
+        'fejring',
+        'militær',
+        'militærmedalje'
     ],
     '📿': [
         'Bøn Perler',
         ':prayer_beads:',
         'Dhikr Perler',
-        'Rosenkrans'
+        'Rosenkrans',
+        'bedekrans',
+        'bøn',
+        'halskæde',
+        'påklædning',
+        'perler',
+        'religion'
     ],
     '🎗️': [
         'Påmindelse Ribbo',
-        ':reminder_ribbo:'
+        ':reminder_ribbo:',
+        'bånd',
+        'fejring',
+        'minde',
+        'mindebånd'
     ],
     '🤿': [
         'Dykning Maske',
-        ':diving_mask:'
+        ':diving_mask:',
+        'dykke',
+        'dykkermaske',
+        'maske',
+        'snorkel'
     ],
     '🦺': [
         'Sikkerhed Vest',
-        ':safety_vest:'
+        ':safety_vest:',
+        'nødsituation',
+        'sikkerhed',
+        'sikkerhedsvest',
+        'vest'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'kjole',
+        'tøj'
     ],
     '🩲': [
         'Korte',
@@ -9548,35 +15065,72 @@ emojis_language[lang][11] = {
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'badebukser',
+        'badetøj',
+        'bikiniunderdel',
+        'undertøj'
     ],
     '🩳': [
         'Korte',
-        ':shorts:'
+        ':shorts:',
+        'badebukser',
+        'shorts',
+        'underbukser'
     ],
     '🛼': [
         'Rulle Skate',
         ':roller_skate:',
         'Inline Skate',
-        'Rulle Derby'
+        'Rulle Derby',
+        'rulle',
+        'rulleskøjte',
+        'skøjte',
+        'sport'
     ],
     '🩴': [
         'Vend Flop',
         ':flip_flop:',
-        'Trusse Sandal'
+        'Trusse Sandal',
+        'badesandaler',
+        'ferie',
+        'klipklapper',
+        'sandaler',
+        'strand',
+        'strandsandaler',
+        'zōri'
     ],
     '🪖': [
         'Militær Hjelm',
-        ':military_helmet:'
+        ':military_helmet:',
+        'hær',
+        'hjelm',
+        'krig',
+        'kriger',
+        'militær',
+        'militærhjelm',
+        'soldat'
     ],
     '🩰': [
         'Ballet Sko',
         ':ballet_shoes:',
-        'Pointe Sko'
+        'Pointe Sko',
+        'ballerina',
+        'ballet',
+        'balletsko',
+        'dans',
+        'danserinde'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Krykke',
+        ':crutch:',
+        'handicap',
+        'hjælp',
+        'hjælp til førlighed',
+        'hjælpe',
+        'invaliditet',
+        'skadet',
+        'stok'
     ]
 };
 /*hands and parts of body*/
@@ -9588,63 +15142,112 @@ emojis_language[lang][12] = {
         'Farvel',
         'Hånd Bølge',
         'Hej',
-        'Hi'
+        'Hi',
+        'hallo',
+        'hånd',
+        'hilsen',
+        'vi ses',
+        'vink',
+        'vinker'
     ],
-    '🖐️{{skin_tone}}': [
+    '🖐{{skin_tone}}': [
         'Hånd med Fingers Splayed',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Fem Hånd',
         'Splayed Hand',
-        'Raised Hand med Fingers Splayed'
+        'Raised Hand med Fingers Splayed',
+        'finger',
+        'hånd',
+        'hånd med spredte fingre',
+        'krop',
+        'spredte',
+        'stop'
     ],
     '🤚{{skin_tone}}': [
         'Startet bagside af hånd',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Baghånd'
+        'Baghånd',
+        'bagside af hånd',
+        'hånd',
+        'håndryg',
+        'løftet hånd',
+        'løftet håndryg'
     ],
     '✋{{skin_tone}}': [
         'Forhøjet Hånd',
         ':raised_hand:',
         ':hand:',
         'Høj Fem',
-        'Stop'
+        'Stop',
+        'hævet hånd',
+        'hånd',
+        'high five',
+        'krop',
+        'løftet hånd'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Vulcan-hilsen',
         ':vulcan_salute:',
         'Spock',
         'Stjerne Trek',
-        'Hævet hånd med del mellem midterste og Ring Fingers'
+        'Hævet hånd med del mellem midterste og Ring Fingers',
+        'finger',
+        'hånd',
+        'krop',
+        'vulcan'
     ],
     '👌{{skin_tone}}': [
         'OK Hånd Signér',
         ':ok_hand:',
         'Okay',
         'Perfekt',
-        'Ja'
+        'Ja',
+        'aftale',
+        'fino',
+        'forstået',
+        'godt',
+        'i orden',
+        'OK',
+        'OK-håndtegn',
+        'OK-tegn',
+        'super'
     ],
-    '✌️{{skin_tone}}': [
+    '✌{{skin_tone}}': [
         'Sejr Hånd',
         ':victory_hand:',
         'Luft Tilbud',
         'Fred Skilt',
-        'V Skilt'
+        'V Skilt',
+        'fred',
+        'sejr',
+        'v-tegn',
+        'yeah'
     ],
     '🤞{{skin_tone}}': [
         'Krydsede Fingre',
         ':crossed_fingers:',
         'Fingre Krydset',
         'Held Og Lykke',
-        'Hånd med indeks og mellemste Fingers krydsede'
+        'Hånd med indeks og mellemste Fingers krydsede',
+        'finger',
+        'håb',
+        'hånd',
+        'krop',
+        'krydser fingre'
     ],
     '🤟{{skin_tone}}': [
         'Kærlighed-You Bevægelse',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'Jeg Elsker Dig Håndskilt'
+        'Jeg Elsker Dig Håndskilt',
+        'elsker dig',
+        'elsker dig-gestus',
+        'hånd',
+        'håndtegn',
+        'tre fingre'
     ],
     '🤘{{skin_tone}}': [
         'Signering af hornene',
@@ -9653,76 +15256,151 @@ emojis_language[lang][12] = {
         ':metal:',
         'Devil Fingre',
         'Kraftig Metal',
-        'Rock Til'
+        'Rock Til',
+        'djævletegn',
+        'finger',
+        'fingre',
+        'hånd',
+        'heavy metal',
+        'horn',
+        'metal',
+        'rock'
     ],
     '🤙{{skin_tone}}': [
         'Ring Til Mig Hånd',
         ':call_me_hand:',
         ':call_me:',
         'Telefon Hånd',
-        'Shaka'
+        'Shaka',
+        'hånd',
+        'krop',
+        'opringning',
+        'ring til mig-hånd',
+        'ringer',
+        'telefonhånd'
     ],
     '🤏{{skin_tone}}': [
         'Knib Hånd',
-        ':pinching_hand:'
+        ':pinching_hand:',
+        'en smule',
+        'fingre',
+        'hånd',
+        'lidt',
+        'lille smule',
+        'mængde',
+        'nive',
+        'pegefinger',
+        'tommelfinger'
     ],
     '👈{{skin_tone}}': [
         'Bagside Indeks Retning Til Venstre',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'Hvidt Venstrepegende Baghåndsindeks'
+        'Hvidt Venstrepegende Baghåndsindeks',
+        'finger',
+        'finger peger til venstre',
+        'pegefinger',
+        'peger mod venstre',
+        'peger til venstre'
     ],
     '👉{{skin_tone}}': [
         'Bagside Indeks Retter Højre',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'Hvidt Højrepegende Baghåndindeks'
+        'Hvidt Højrepegende Baghåndindeks',
+        'finger',
+        'finger peger til højre',
+        'pegefinger',
+        'peger mod højre',
+        'peger til højre'
     ],
     '👆{{skin_tone}}': [
         'Bagside Indeks Retning Op',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Midterste Finger'
+        'Midterste Finger',
+        'finger',
+        'finger peger op',
+        'pegefinger',
+        'peger op',
+        'peger opad'
     ],
     '👇{{skin_tone}}': [
         'Bagside Indeks Retning Ned',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Retter Ned'
+        'Retter Ned',
+        'finger',
+        'finger peger ned',
+        'pegefinger',
+        'peger ned',
+        'peger nedad'
     ],
     '☝{{skin_tone}}': [
         'Indeks Fingerpegning Op',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Indeks',
-        'Hemmelighed'
+        'Hemmelighed',
+        'finger',
+        'hånd',
+        'krop',
+        'op',
+        'pege',
+        'pegefinger',
+        'rækker finger op'
     ],
     '🖕{{skin_tone}}': [
         'Midterste Finger',
         ':middle_finger:',
         'Vend Fuglen',
         'Rude Finger',
-        'Omvendt hånd med Midterfinger udvidet'
+        'Omvendt hånd med Midterfinger udvidet',
+        'finger',
+        'fuck',
+        'hånd',
+        'krop',
+        'langefinger'
     ],
     '👍{{skin_tone}}': [
         'Thumbs Up Tilmeld',
         ':thumbs_up_sign:',
         'Ligesom',
-        'Ja'
+        'Ja',
+        'forstået',
+        'godt',
+        'håndtegn',
+        'ok',
+        'okay',
+        'super',
+        'thumbs up',
+        'tommelfinger op',
+        'yes'
     ],
     '👎{{skin_tone}}': [
         'Tommelfinger Ned Skilt',
         ':thumbs_down_sign:',
         'Dårlig',
         'Dislike',
-        'Nej'
+        'Nej',
+        'dårligt',
+        'håndtegn',
+        'ikke okay',
+        'nedstemt',
+        'tommelfinger ned'
     ],
     '✊{{skin_tone}}': [
         'Hævet knytnæve',
         ':raised_fist:',
-        'Næppe Pumpe'
+        'Næppe Pumpe',
+        'hånd',
+        'knytnæve',
+        'knyttet',
+        'løftet knytnæve',
+        'slå',
+        'solidaritet'
     ],
     '👊{{skin_tone}}': [
         'Kommende Næse',
@@ -9732,21 +15410,44 @@ emojis_language[lang][12] = {
         'Næppe Hop',
         'Stanse',
         'Lukket Knæve',
-        'Fisted Håndskilt'
+        'Fisted Håndskilt',
+        'hånd',
+        'knytnæve',
+        'knyttet hånd'
     ],
     '🤛{{skin_tone}}': [
         'Venstre Nederst',
-        ':left_fist_bump:'
+        ':left_fist_bump:',
+        'hånd',
+        'hånd knyttet mod venstre',
+        'knytnæve',
+        'knyttet hånd',
+        'venstre',
+        'venstrevendt'
     ],
     '🤜{{skin_tone}}': [
         'Højre Fist Hop',
-        ':right_fist:bump:'
+        ':right_fist:bump:',
+        'hånd',
+        'hånd knyttet mod højre',
+        'højre',
+        'højrevendt',
+        'knytnæve',
+        'knyttet hånd'
     ],
     '🤌{{skin_tone}}': [
         'Sammensatte Fingre',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Fingerpung'
+        'Fingerpung',
+        'fingre',
+        'gestus',
+        'håndtegn',
+        'kom nu',
+        'samlede fingre',
+        'sammenknebne',
+        'sarkastisk',
+        'udspørge'
     ],
     '👏{{skin_tone}}': [
         'Clapping Hænder Signering',
@@ -9756,7 +15457,12 @@ emojis_language[lang][12] = {
         'Clap',
         'Klemme',
         'Golf Klap',
-        'Runde Bifald'
+        'Runde Bifald',
+        'applaus',
+        'klap',
+        'klappende hænder',
+        'klapper',
+        'klapsalve'
     ],
     '🙌{{skin_tone}}': [
         'Person Raising begge hænder i fejring',
@@ -9768,23 +15474,40 @@ emojis_language[lang][12] = {
         'Festivus Mirakel',
         'Hallelujah',
         'Hæv Hænder',
-        'To Hænder'
+        'To Hænder',
+        'begge hænder oppe',
+        'hænderne over hovedet',
+        'hurra',
+        'juhu',
+        'løftede hænder'
     ],
     '👐{{skin_tone}}': [
         'Åbn Hænder Signering',
         ':open_hands_sign:',
         'Kniv',
-        'Jazz Hænder'
+        'Jazz Hænder',
+        'åbne hænder',
+        'åbne hænder-tegn',
+        'håndtegn'
     ],
     '🤲{{skin_tone}}': [
         'Palmer Op Sammen',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'bede',
+        'bøn',
+        'håndflader samlet og løftet',
+        'ønske'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Håndtryk',
         ':handshake:',
-        'Rystende Hænder'
+        'Rystende Hænder',
+        'aftale',
+        'enighed',
+        'hænder',
+        'hilsen',
+        'mødes'
     ],
     '🙏{{skin_tone}}': [
         'Foldede Hænder',
@@ -9793,182 +15516,380 @@ emojis_language[lang][12] = {
         'Venligst',
         'Bøn',
         'Tak',
-        'Person med foldede hænder'
+        'Person med foldede hænder',
+        'bede',
+        'high five',
+        'namasté'
     ],
     '✍{{skin_tone}}': [
         'Brænder Hånd',
-        ':writing_hand:'
+        ':writing_hand:',
+        'hånd',
+        'skrive',
+        'skrivende hånd'
     ],
     '🫱{{skin_tone}}': [
         'Højre Hånd',
-        ':rightwards_hand:'
+        ':rightwards_hand:',
+        'give hånd',
+        'hånd',
+        'hånd til højre',
+        'håndtryk',
+        'højre',
+        'holde',
+        'nå',
+        'række ud',
+        'rækkevidde'
     ],
     '🫲{{skin_tone}}': [
         'Venstre Hånd',
-        ':leftwards_hand:'
+        ':leftwards_hand:',
+        'give hånd',
+        'hånd',
+        'hånd til venstre',
+        'håndtryk',
+        'holde',
+        'nå',
+        'række ud',
+        'rækkevidde',
+        'venstre'
     ],
     '🫳{{skin_tone}}': [
         'Palm Ned Hånd',
-        ':palm_down_hand:'
+        ':palm_down_hand:',
+        'afslå',
+        'afvise',
+        'genne væk',
+        'hånd',
+        'håndflade nedad',
+        'samle op',
+        'tabe',
+        'tabt',
+        'tag op',
+        'tage op'
     ],
     '🫴{{skin_tone}}': [
         'Palm Op Hånd',
-        ':palm_up_hand:'
+        ':palm_up_hand:',
+        'fortæl mig',
+        'hånd',
+        'håndflade opad',
+        'holde',
+        'kom',
+        'løfte',
+        'lokke',
+        'tilbud',
+        'tilbyde',
+        'ved ikke'
     ],
     '🫰{{skin_tone}}': [
         'Hånd med indeks Finger og tommelfinger krydsede',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '<3',
+        'dyrt',
+        'elsker',
+        'hånd',
+        'hjerte',
+        'kærlighed',
+        'knips',
+        'krydset pegefinger og tommelfinger',
+        'penge'
     ],
     '🫵{{skin_tone}}': [
         'Indeks peger på fremviseren',
-        ':index_pointing_at_the_viewer:'
+        ':index_pointing_at_the_viewer:',
+        'dig',
+        'finger',
+        'hånd',
+        'pege',
+        'pegefinger',
+        'peger',
+        'peger på seeren'
     ],
     '🫶{{skin_tone}}': [
         'Hjerte Hænder',
         ':heart_hands:',
-        'Kærlighed'
+        'Kærlighed',
+        '<3',
+        'elsker',
+        'elsker dig',
+        'elsker jer',
+        'hænder',
+        'hjerte',
+        'hjertehænder'
     ],
     '💪{{skin_tone}}': [
         'Bøjelige Biceps',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Stærk'
+        'Stærk',
+        'armmuskler',
+        'biceps',
+        'bodybuilder',
+        'bodybuilding',
+        'flex',
+        'muskel',
+        'vægtløfter'
     ],
     '🦵{{skin_tone}}': [
         'Ben',
-        ':leg:'
+        ':leg:',
+        'halte',
+        'humpe',
+        'knæ',
+        'sparke'
     ],
     '🦶{{skin_tone}}': [
         'Fod',
-        ':foot:'
+        ':foot:',
+        'ankel',
+        'sparke',
+        'trampe'
     ],
     '👂{{skin_tone}}': [
         'Øre',
         ':ear:',
         'Ører',
         'Høring',
-        'Lytter'
+        'Lytter',
+        'høre',
+        'krop',
+        'lyd',
+        'lytte'
     ],
     '👃{{skin_tone}}': [
         'Næse',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'ansigt',
+        'dufte',
+        'krop',
+        'lugte'
     ],
     '🦻{{skin_tone}}': [
         'Øre med høreapparat',
-        ':ear_with_hearing_aid:'
+        ':ear_with_hearing_aid:',
+        'høreapparat',
+        'tilgængelighed'
     ],
     '🧠': [
         'Hjerne',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'intelligent'
     ],
     '🦷': [
         'Tand',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'tandlæge'
     ],
     '👀': [
         'Øjne',
         ':eyes:',
         'Øjenbolde',
         'Shifty Øjne',
-        'Vise Øjne'
+        'Vise Øjne',
+        'ansigt',
+        'se'
     ],
     '👁️': [
         'Øjne',
         ':eye:',
-        'Enkelt Øje'
+        'Enkelt Øje',
+        'krop',
+        'øje'
     ],
     '👅': [
         'Tunge Ud',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'krop',
+        'slikke',
+        'smage',
+        'tunge'
     ],
     '👄': [
         'Mundhed',
         ':mouth:',
         'Kys Læber',
         'Læber',
-        ':red:'
+        ':red:',
+        'krop',
+        'kys',
+        'læbestift',
+        'mund'
     ],
     '🫦': [
         'Biting Læbe',
         ':biting_lip:',
         'Læber',
-        ':red:'
+        ':red:',
+        'angst',
+        'bange',
+        'bekymret',
+        'bekymring',
+        'bide',
+        'flirt',
+        'kys',
+        'læbe',
+        'læbestift',
+        'nervøs',
+        'sexet',
+        'utryg'
     ],
     '🫀': [
         'Anatomisk Hjerte',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomi',
+        'blodomløb',
+        'hjerte',
+        'hjerteklap',
+        'hjertekule',
+        'hjerteslag',
+        'organ',
+        'puls',
+        'rigtigt hjerte',
+        'rød'
     ],
     '🫁': [
         'Lunger',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'ånde',
+        'åndedræt',
+        'indånding',
+        'krop',
+        'organ',
+        'respiration',
+        'trække vejret',
+        'udånding',
+        'vejrtrækning'
     ],
     '🦾': [
         'Mekanisk Arm',
         ':mechanical_arm:',
         'Stærk',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'handicap',
+        'protese'
     ],
     '🦿': [
         'Mekanisk Ben',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'handicap',
+        'protese'
     ],
     '💅{{skin_tone}}': [
         'Søm Polsk',
         ':nail_polish:',
         'Fingre',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'hånd',
+        'kosmetik',
+        'negle',
+        'neglelak'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Telefon Kamera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'arm',
+        'foto',
+        'kamera',
+        'mobiltelefon',
+        'tager selfies',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Hånd skubber mod højre',
+        ':rightwards_pushing_hand:',
+        'afslå',
+        'blokere',
+        'hånd',
+        'highfive',
+        'mod højre',
+        'nægte',
+        'skubbe',
+        'stop',
+        'vent'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Hånd skubber mod venstre',
+        ':leftwards_pushing_hand:',
+        'afslå',
+        'blokere',
+        'hånd',
+        'highfive',
+        'mod venstre',
+        'nægte',
+        'skubbe',
+        'stop',
+        'vent'
+    ],
+    '🫆': [
+        'Fingeraftryk',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'identitet',
+        'retsmedicin',
+        'sikkerhed'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Bæ',
         ':pile_of_poo:',
         'Hund Jord',
         'Smilende Poop',
-        ':brown:'
+        ':brown:',
+        'bunke bæ',
+        'dynge lort',
+        'lort'
     ],
     '💋': [
         'Kys Mark',
         ':kiss_mark:',
         'Kys Læber',
-        ':red:'
+        ':red:',
+        'kys',
+        'læbeaftryk',
+        'læber',
+        'romantik',
+        'sexy'
     ],
     '🦴': [
         'Knogle',
-        ':bone:'
+        ':bone:',
+        'hund',
+        'kødben',
+        'skelet'
     ],
     '🧳': [
         'Bagage',
         ':luggage:',
-        'Kuffert'
+        'Kuffert',
+        'pakke',
+        'rejse',
+        'trolley'
     ],
     '🌂': [
         'Lukket Paraply',
@@ -9976,40 +15897,65 @@ emojis_language[lang][13] = {
         'Sammenfoldet Paraply',
         'Lyserød Paraply',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'paraply',
+        'regn',
+        'regnvejr'
     ],
     '☂️': [
         'Paraply',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'regn',
+        'tøj',
+        'vejr'
     ],
     '☔': [
         'Paraply med regndråber',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Regnweather Condition',
-        'Rainy'
+        'Rainy',
+        'dråbe',
+        'paraply',
+        'regn',
+        'vejr'
     ],
     '🧵': [
         'Spool af tråd',
-        ':spool_of_thread:'
+        ':spool_of_thread:',
+        'nål',
+        'rød tråd',
+        'sy',
+        'tråd',
+        'trisse'
     ],
     '🧶': [
         'Garnkugle',
-        ':ball_of_yarn:'
+        ':ball_of_yarn:',
+        'garn',
+        'garnnøgle',
+        'hækle',
+        'strikke',
+        'tråd'
     ],
     '💄': [
-        'Lipstick',
+        'Læbestift',
         ':lipstick:',
         'Lomme Glans',
         'Makeup',
-        ':red:'
+        ':red:',
+        'kosmetik'
     ],
     '💍': [
         'Ring',
         ':ring:',
         'Diamant Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'bryllup',
+        'diamant',
+        'forlovelse',
+        'romantik'
     ],
     '💎': [
         'Ædelsten sten',
@@ -10018,7 +15964,8 @@ emojis_language[lang][13] = {
         'Ædelsten',
         'Gemstone',
         'Juvel',
-        ':blue:'
+        ':blue:',
+        'romantik'
     ],
     '💥': [
         'Kollisions-symbol',
@@ -10027,22 +15974,31 @@ emojis_language[lang][13] = {
         'Eksplodere',
         'Virkning',
         'Rød Gnister',
-        'Eksplosion'
+        'Eksplosion',
+        'bombe',
+        'følelser',
+        'kollision',
+        'kollisionstegn'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Svimmel',
         ':dizzy_symbol:',
         'Cirkel Og Stjerne',
-        ':yellow:'
+        ':yellow:',
+        'følelser',
+        'se stjerner',
+        'stjerneskud'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
-        'sved_dråber',
+        'Sveddråber',
         'sved_dråber',
         'Plewds',
         'Splastering Af Vand',
         'Vanddråber',
-        ':blue:'
+        ':blue:',
+        'dråber',
+        'følelser',
+        'sved'
     ],
     '💨': [
         'Dashing Væk',
@@ -10052,7 +16008,13 @@ emojis_language[lang][13] = {
         'Dæmpning',
         'Vind',
         'Dash Symbol',
-        'Vindmølle med vind'
+        'Vindmølle med vind',
+        'er løbet',
+        'følelser',
+        'løber væk',
+        'røg',
+        'sky',
+        'smutter'
     ],
     '🌬️': [
         'Vind Ansigt',
@@ -10060,22 +16022,34 @@ emojis_language[lang][13] = {
         'Blødende Vind',
         'Moder Natur',
         'Vind Blødende Ansigt',
-        ':white:'
+        ':white:',
+        'ansigt',
+        'blæse',
+        'sky',
+        'vejr',
+        'vind',
+        'vindansigt'
     ],
     '🐾': [
-        'Paw Prints',
+        'Poteaftryk',
         ':paw_prints:',
         'Kat Paw Prints',
         'Hundepote Prints',
         'Kitten Paw Prints',
-        'Hvalp Paw Prints'
+        'Hvalp Paw Prints',
+        'dyr',
+        'poter',
+        'spor'
     ],
     '🕸️': [
         'Edderkop Web',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'edderkop',
+        'edderkoppespind',
+        'spind'
     ],
     '🦠': [
         'Mikrobe',
@@ -10086,11 +16060,17 @@ emojis_language[lang][13] = {
         'Kim',
         'Mikroorganisme',
         'Virus',
-        ':green:'
+        ':green:',
+        'amøbe',
+        'bakterie',
+        'videnskab'
     ],
     '💐': [
         'Blomster Buket',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'blomster',
+        'blomsterbuket',
+        'buket'
     ],
     '🌍': [
         'Globe Viser Europa- Afrika',
@@ -10101,7 +16081,11 @@ emojis_language[lang][13] = {
         'Planet',
         'Verden',
         'Globe Viser Europa og Afrika',
-        ':blue:'
+        ':blue:',
+        'Afrika',
+        'Europa',
+        'globus med Europa og Afrika',
+        'jorden'
     ],
     '🌎': [
         'Globe Viser Amerika',
@@ -10111,7 +16095,12 @@ emojis_language[lang][13] = {
         'Globe',
         'Planet',
         'Verden',
-        ':blue:'
+        ':blue:',
+        'Amerika',
+        'globus med Nord- og Sydamerika',
+        'jorden',
+        'Nordamerika',
+        'Sydamerika'
     ],
     '🌏': [
         'Globe Viser Asia-Australien',
@@ -10122,69 +16111,103 @@ emojis_language[lang][13] = {
         'Planet',
         'Verden',
         'Globe Viser Asien og Australien',
-        ':blue:'
+        ':blue:',
+        'Asien',
+        'Australien',
+        'globus med Asien og Australien',
+        'jorden'
     ],
     '🌐': [
         'Globe med Meridians',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'breddegrader',
+        'globus',
+        'globus med meridianer',
+        'længdegrader',
+        'verden'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Nymåne',
         ':new_moon:',
         'Mørk Måne',
         'Skygge Måne',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'måne',
+        'månefase'
     ],
     '🌒': [
         'Voksende Halvmånesymbol',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'måne',
+        'månefase',
+        'tiltagende måne'
     ],
     '🌓': [
         'Første Kvarter Måne Symbol',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'første kvarter måne',
+        'halvmåne 1. fjerdedel',
+        'måne',
+        'månefase'
     ],
     '🌔': [
         'Voksende Gibbous Moon Symbol',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'måne',
+        'månefase',
+        'tiltagende måne næsten fuld'
     ],
     '🌕': [
         'Fuld Måne Symbol',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'fuldmåne',
+        'måne',
+        'månefase'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Aftagende måne næsten fuld',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'måne',
+        'månefase'
     ],
     '🌗': [
         'Sidste Kvarter Måne Symbol',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'halvmåne 4. fjerdedel',
+        'måne',
+        'månefase',
+        'sidste kvarter måne'
     ],
     '🌘': [
         'Aftagende Halvmåne Symbol',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'aftagende måne',
+        'måne',
+        'månefase'
     ],
     '🌙': [
         'Halvmåne',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'tiltagende måne'
     ],
     '🌚': [
         'Ny måne med ansigt',
@@ -10194,7 +16217,10 @@ emojis_language[lang][13] = {
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ansigt i måne',
+        'nymåne',
+        'nymåne med ansigt'
     ],
     '🌝': [
         'Fuld måne med ansigt',
@@ -10202,19 +16228,34 @@ emojis_language[lang][13] = {
         'Moonface',
         'Smiley Månen',
         'Smilende Måne',
-        ':yellow:'
+        ':yellow:',
+        'fuldmåne',
+        'fuldmåne med ansigt',
+        'fuldmåneansigt',
+        'måne med ansigt',
+        'måneansigt'
     ],
     '🌛': [
         'Første kvartal måne med ansigt',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'halvmåne',
+        'måne',
+        'måne med ansigt 1. fjerdedel',
+        'måneansigt'
     ],
     '🌜': [
         'Sidste kvarter måne med ansigt',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        '4.',
+        'ansigt',
+        'fjerdedel',
+        'halvmåne',
+        'måne',
+        'måneansigt'
     ],
     '🌞': [
         'Søn med Ansigt',
@@ -10222,13 +16263,20 @@ emojis_language[lang][13] = {
         'Smiley Sol',
         'Sunface',
         'Smilende Sol',
-        ':yellow:'
+        ':yellow:',
+        'ansigt',
+        'sol',
+        'sol med ansigt'
     ],
     '☀️': [
         'Søn',
         ':sun:',
         'Solskin',
-        ':yellow:'
+        ':yellow:',
+        'lys',
+        'sol',
+        'stråler',
+        'vejr'
     ],
     '⭐': [
         'Stjerne',
@@ -10240,21 +16288,28 @@ emojis_language[lang][13] = {
         'Glødende Stjerne',
         ':glowing_star:',
         'Den Lysende Stjerne',
-        ':yellow:'
+        ':yellow:',
+        'blinkende stjerne',
+        'lysende stjerne',
+        'lyser',
+        'skinner',
+        'stjerneskin'
     ],
     '☁️': [
         'Sky',
         ':cloud:',
         'Overskyet',
-        'Overskyet',
-        ':white:'
+        ':white:',
+        'vejr'
     ],
     '⛅': [
         'Sol Bag Sky',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'sky',
+        'sol'
     ],
     '⛈️': [
         'Sky med lynnedslag og regn',
@@ -10262,7 +16317,12 @@ emojis_language[lang][13] = {
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Tordenskyen og regnweather condition',
-        ':white:'
+        ':white:',
+        'regn',
+        'sky',
+        'sky med lyn og regn',
+        'torden',
+        'vejr'
     ],
     '🌤️': [
         'Hvid Sol med Lille Sky',
@@ -10271,13 +16331,20 @@ emojis_language[lang][13] = {
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'sky',
+        'sol',
+        'sol bag lille sky',
+        'vejr'
     ],
     '🌥️': [
         'Sol Bag Stor Sky',
         ':sun_behind_large_cloud:',
         'Hvid Sol Bag Sky',
-        ':white:'
+        ':white:',
+        'sky',
+        'sol',
+        'vejr'
     ],
     '🌦️': [
         'Hvid Sol Bag Sky med Regn',
@@ -10285,34 +16352,56 @@ emojis_language[lang][13] = {
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'regn',
+        'sky',
+        'sol',
+        'sol bag sky med regn',
+        'vejr'
     ],
     '🌧️': [
         'Sky med regn',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'regn',
+        'sky',
+        'vejr'
     ],
     '🌨️': [
         'Sky med sne',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'kulde',
+        'sky',
+        'sne',
+        'vejr'
     ],
     '🌩️': [
         'Sky med Lightning',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'lyn',
+        'sky',
+        'tordensky',
+        'vejr'
     ],
     '🌪️': [
         'Tornado',
         ':tornado:',
-        'Cloud med Tornado'
+        'Cloud med Tornado',
+        'hvirvelvind',
+        'sky',
+        'skypumpe',
+        'vejr'
     ],
     '🌫️': [
-        'Fog',
+        'Tåge',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'sky',
+        'vejr'
     ],
     '🌈': [
         'Regnbue',
@@ -10320,14 +16409,19 @@ emojis_language[lang][13] = {
         'Gay Pride',
         'Primær Regnbue',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'lgbt',
+        'regn',
+        'vejr'
     ],
     '❄️': [
         'Snefnug',
         ':snowflake:',
         'Sne',
-        'Sne',
-        ':white:'
+        ':white:',
+        'kulde',
+        'rimfrost',
+        'vejr'
     ],
     '🌀': [
         'Cyclon',
@@ -10335,20 +16429,30 @@ emojis_language[lang][13] = {
         'Orkan',
         'Spiral',
         'Hvirvel',
-        'Tornado'
+        'Tornado',
+        'cyklon',
+        'svimmel',
+        'tyfon'
     ],
     '⚡': [
         'Høj Spændingsskilt',
         ':high_voltage_sign:',
         'Lyn Bolt',
         'Thunderbolt',
-        'Højspænding'
+        'Højspænding',
+        'advarsel',
+        'elektricitet',
+        'fare',
+        'lyn'
     ],
     '☃️': [
         'Snemand',
         ':snowman:',
         'Snemand Med Snefnug',
-        ':white:'
+        ':white:',
+        'kulde',
+        'sne',
+        'vejr'
     ],
     '⛄': [
         'Snemand Uden Sne',
@@ -10357,11 +16461,15 @@ emojis_language[lang][13] = {
         'Frosty Snemanden',
         'Olaf',
         'Snemand',
-        ':white:'
+        ':white:',
+        'koldt',
+        'sne',
+        'snemand uden snevejr'
     ],
     '☄️': [
         'Komet',
-        ':comet:'
+        ':comet:',
+        'rummet'
     ],
     '🔥': [
         'Ild',
@@ -10373,18 +16481,42 @@ emojis_language[lang][13] = {
         ':red:'
     ],
     '💧': [
-        'Droplet',
+        'Dråbe',
         ':droplet:',
         'Vand',
         'Vand Drop',
-        ':blue:'
+        ':blue:',
+        'dråbe sved',
+        'følelser',
+        'ked af det',
+        'koldsved',
+        'sveddråbe'
     ],
     '✨': [
-        'Sparkles',
+        'Stjerner',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'Ny'
+        'Ny',
+        'glimt',
+        'magi',
+        'skinne',
+        'stjerne'
+    ],
+    '🫟': [
+        'Klat',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'maling',
+        'plet',
+        'spild'
     ],
     '🌊': [
         'Vandbølge',
@@ -10392,30 +16524,36 @@ emojis_language[lang][13] = {
         'Strand',
         'Ocean Wave',
         'Hav',
-        ':blue:'
+        ':blue:',
+        'bølge',
+        'havbølge'
     ],
     '🎄': [
         'Juletræ',
         'christmas_tree',
         'Jul',
         'Xmas Træ',
-        ':green:'
+        ':green:',
+        'grantræ',
+        'træ'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Græskarmand',
         'jack_o_lanterne',
         'Halloween',
         'Græskar',
-        ':orange:'
+        ':orange:',
+        'græskarlygte'
     ],
     '🌻': [
         'Solsikke',
         ':sunflower:',
         'Gul Blomst',
-        ':yellow:'
+        ':yellow:',
+        'blomst'
     ],
     '🌼': [
-        'Blossom',
+        'Blomst',
         ':blossom:',
         'Blossoming Blomst',
         'Daisy',
@@ -10423,22 +16561,28 @@ emojis_language[lang][13] = {
         ':yellow:'
     ],
     '🌷': [
-        'Tulip',
+        'Tulipan',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'blomst'
     ],
     '🌹': [
         'Rose Blomst',
         ':rose_flower:',
         'Rød Rose',
-        ':red:'
+        ':red:',
+        'blomst',
+        'kærlighed',
+        'rose'
     ],
     '☘️': [
-        'Shamrock',
-        ':shamrock:',
         'Kløver',
+        ':shamrock:',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'grøn',
+        'Irland',
+        'plante'
     ],
     '🍀': [
         'Fire Bladkløver',
@@ -10447,14 +16591,19 @@ emojis_language[lang][13] = {
         'Irland',
         'Heldig',
         'Fortune',
-        ':green:'
+        ':green:',
+        'firkløver',
+        'held'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Kirsebærblomst',
         ':cherry_blossom:',
         'Lyserød Blomst',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'blomst',
+        'blomstrende kirsebær',
+        'kirsebær'
     ],
     '💮': [
         'Hvid Blomst',
@@ -10462,18 +16611,39 @@ emojis_language[lang][13] = {
         'Cherry Blossom',
         'Papir Doily',
         'Veludført Stempel',
-        ':white:'
+        ':white:',
+        'blomst'
     ],
     '🌺': [
         'Hibiscus',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'blomst',
+        'hawaiiblomst'
     ],
     '🏵️': [
-        'Rosette',
+        'Roset',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'plante'
+    ],
+    '🥀': [
+        'Vissen blomst',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'afblomstret',
+        'blomst',
+        'visnet',
+        'vissen'
     ],
     '🌱': [
         'Frø',
@@ -10481,45 +16651,84 @@ emojis_language[lang][13] = {
         'Forår',
         'Sprout',
         'Spropper',
-        ':green:'
+        ':green:',
+        'plantespire',
+        'spire'
     ],
     '🌲': [
         'Stedgrønt Træ',
         ':evergreen_tree:',
         'Fir Træ',
         'Fyrretræ',
-        ':green:'
+        ':green:',
+        'grantræ',
+        'juletræ',
+        'nåletræ',
+        'stedsegrøn',
+        'træ'
     ],
     '🌳': [
         'LÃ¸vfÃ¦ldende Træ',
         ':deciduous_tree:',
         'Afrundet Træ',
-        ':green:'
+        ':green:',
+        'løvfældende træ',
+        'løvtræ',
+        'skov',
+        'træ',
+        'trækrone'
+    ],
+    '🪾': [
+        'Træ uden blade',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'gold',
+        'tørke',
+        'vinter'
     ],
     '🌴': [
         'Palme Træ',
         ':palm_tree:',
         'Kokosnød Træ',
-        ':green:'
+        ':green:',
+        'palme',
+        'palmetræ'
     ],
     '🎋': [
         'Tanabata Træ',
         ':tanabata_tree:',
         'Tanabata',
-        'Ønske Træ'
+        'Ønske Træ',
+        'festival',
+        'japansk',
+        'træ med papirpynt'
     ],
     '🎍': [
         'Fyrretræ Dekoration',
         ':pine_decoration:',
         'Bambus',
         'Kadomatsu',
-        'Nytår Dekoration'
+        'Nytår Dekoration',
+        'fyrretræsdekoration',
+        'japansk nytår'
     ],
     '🌵': [
-        'Cactus',
+        'Kaktus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'kaktusplante',
+        'ørken',
+        'plante'
     ],
     '🌾': [
         'Sheaf ris',
@@ -10527,32 +16736,42 @@ emojis_language[lang][13] = {
         'Beskær',
         'Landbrug',
         'Hvede',
-        'Øre af ris'
+        'Øre af ris',
+        'korn',
+        'ris',
+        'risplante'
     ],
     '🌿': [
         'Urter',
         ':herb:',
         'Beskær',
         'Plante',
-        ':green:'
+        ':green:',
+        'blade',
+        'urt'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Ahornblad',
         ':maple_leaf:',
         'Canada',
         'Canadisk',
         'Ahorn',
-        ':brown:'
+        ':brown:',
+        'efterår',
+        'efterårsblad'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Faldende blade',
         ':fallen_leaf:',
         'Efterår Leaf',
         'Efteråret Blade',
         'Brun Blade',
         'Efterår Blade',
         'Efterladte Blade',
-        ':brown:'
+        ':brown:',
+        'blade',
+        'efterårsblade',
+        'løvfald'
     ],
     '🍃': [
         'Leaf Fluttering i Vind',
@@ -10560,17 +16779,34 @@ emojis_language[lang][13] = {
         ':leaves:',
         'Grønne Blade',
         'Forår',
-        ':green:'
+        ':green:',
+        'blad',
+        'blade i vinden',
+        'blæst',
+        'vind'
     ],
     '🪴': [
         'Potteplanter',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'hjem',
+        'hus',
+        'indretning',
+        'kaktus',
+        'kedelig',
+        'nære',
+        'plante',
+        'pleje',
+        'potteplante',
+        'vokse'
     ],
     '🪸': [
         'Koral',
         ':coral:',
-        'Klimaændringer'
+        'Klimaændringer',
+        'hav',
+        'klimaforandring',
+        'rev'
     ],
     '🪷': [
         'Lotus',
@@ -10578,37 +16814,73 @@ emojis_language[lang][13] = {
         'Renhed',
         'Skønhed',
         'Rolighed',
-        'Serenitet'
+        'Serenitet',
+        'blomst',
+        'buddhisme',
+        'fred',
+        'hinduisme',
+        'Indien',
+        'ro',
+        'sindsro',
+        'Vietnam'
     ],
     '🪻': [
-        'Hyacinth',
+        'Hyacint',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'blå lupin',
+        'blålilla',
+        'blomst',
+        'blomstre',
+        'forår',
+        'lavendel',
+        'lilla',
+        'løvemund',
+        'lupin',
+        'plante'
     ],
     '🫛': [
-        'Pea Pod',
+        'Ærtebælg',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'ært',
+        'bælg',
+        'bælgfrugt',
+        'bønner',
+        'edamame',
+        'grøntsag',
+        'soyabønne'
     ],
     '🫚': [
-        'Ginger root',
+        'Ingefærrod',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'ginger ale',
+        'ingefær',
+        'krydderi',
+        'naturlig',
+        'rod',
+        'sundhed'
     ],
     '🔑': [
         'Nøgle',
         ':key:',
         'Guld Nøgle',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'adgangskode',
+        'password'
     ],
     '🗝️': [
         'Gammel Nøgle',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'gammel',
+        'lås',
+        'nøgle'
     ],
     '🔨': [
         'Hammer',
@@ -10620,32 +16892,62 @@ emojis_language[lang][13] = {
     '⛏️': [
         'Vælg',
         ':pick:',
-        'Hakke'
+        'Hakke',
+        'mine',
+        'værktøj'
     ],
     '🪓': [
         'Økse',
         ':axe:',
-        'brandmand'
+        'brandmand',
+        'kløve brænde',
+        'træ'
     ],
     '🪚': [
         'Tømrer Savl',
-        ':carpentry_saw:'
+        ':carpentry_saw:',
+        'sav',
+        'save',
+        'snedker',
+        'tømmer',
+        'tømrer',
+        'værktøj'
     ],
     '🪛': [
         'Skruetrækker',
-        ':screwdriver:'
+        ':screwdriver:',
+        'redskab',
+        'skrue',
+        'værktøj'
     ],
     '🪝': [
         'Krog',
-        ':hook:'
+        ':hook:',
+        'besnære',
+        'få på krogen',
+        'fange',
+        'fangst',
+        'hage',
+        'klo',
+        'lokkemiddel'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Svupper',
+        ':plunger:',
+        'blikkenslager',
+        'stoppet afløb',
+        'suge',
+        'sugekop',
+        'toilet',
+        'vvs',
+        'vvs-tekniker',
+        'wc'
     ],
     '🪣': [
         'Spand',
-        ':bucket:'
+        ':bucket:',
+        'bassin',
+        'beholder'
     ],
     '🔩': [
         'Møtrik og bolt',
@@ -10653,7 +16955,10 @@ emojis_language[lang][13] = {
         'Taxify',
         'Skrue',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bolt',
+        'møtrik',
+        'værktøj'
     ],
     '🗜️': [
         'Tang',
@@ -10662,66 +16967,96 @@ emojis_language[lang][13] = {
         'WinZip',
         'Komprimering',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'skruestik',
+        'skruetvinge',
+        'værktøj'
     ],
     '🔒': [
         'Låst',
         ':locked:',
         'Lukket Lås',
-        'Hængelås'
+        'Hængelås',
+        'lukket hængelås',
+        'privat'
     ],
     '🔓': [
         'Oplåst',
         ':unlocked:',
         'Åbn Padlock',
-        'Åbn Lås'
+        'Åbn Lås',
+        'åben hængelås',
+        'åben lås',
+        'låst op'
     ],
     '🔏': [
         'Låst med pen',
         ':locked_with_pen:',
         'Lås Og Pennen',
         'Lås Med Springvand Pen',
-        'Lås med blæk Pen'
+        'Lås med blæk Pen',
+        'fyldepen',
+        'lås med fyldepen',
+        'lukket hængelås med pen',
+        'privat'
     ],
     '🔐': [
         'Låst med nøgle',
         ':locked_with_key:',
-        'Lukket lås med nøgle'
+        'Lukket lås med nøgle',
+        'lås med nøgle',
+        'låst',
+        'lukket hængelås med nøgle',
+        'sikker'
     ],
     '🗡️': [
-        'Dagger',
+        'Dolk',
         ':dagger:',
         'Kniv Våben',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'daggert',
+        'kniv',
+        'våben'
     ],
     '⚔️': [
         'Krydset Sværd',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'korslagt',
+        'korslagte sværd',
+        'sværd',
+        'våben'
     ],
     '🔫': [
-        'Pistol',
+        'Vandpistol',
         ':pistol:',
         'Pistol',
         'Revolver',
         'Sprøjtepistol',
-        'Vandpistol',
-        'Vand Pistol'
+        'Vand Pistol',
+        'våben'
     ],
     '🧰': [
         'Værktøjskasse',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'håndværker',
+        'mekaniker',
+        'skruenøgle',
+        'værktøj'
     ],
     '🧲': [
         'Magnet',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'hestesko',
+        'magnetisk',
+        'tiltrækning'
     ],
     '💉': [
-        'Syringe',
+        'Sprøjte',
         ':syringe:',
         'Bloddonation',
         'Blodtest',
@@ -10729,51 +17064,94 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blod',
         'syg',
-        'ill'
+        'ill',
+        'indsprøjtning',
+        'injektion',
+        'kanyle',
+        'læge',
+        'medicin'
     ],
     '🧬': [
-        'DNA',
+        'Dna',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'biolog',
+        'evolution',
+        'gen',
+        'genetik',
+        'liv'
     ],
     '🧪': [
         'Testrør',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'eksperiment',
+        'forskning',
+        'kemi',
+        'kemiker',
+        'laboratorium',
+        'reagensglas'
     ],
     '🛏️': [
         'Seng',
         ':bed:',
-        'Soveværelse'
+        'Soveværelse',
+        'hotel',
+        'sove'
     ],
     '🛋️': [
         'Couch og lampe',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'hotel',
+        'lampe',
+        'sofa og lampe'
     ],
     '🪑': [
         'Formand',
-        ':chair:'
+        ':chair:',
+        'spisestuestol',
+        'stol'
     ],
     '🚪': [
         'Dør',
         ':door:',
         'Dørvej',
-        'Front Dør'
+        'Front Dør',
+        'hoveddør',
+        'lukket dør'
     ],
     '🪟': [
         'Vindue',
-        ':window:'
+        ':window:',
+        'åbning',
+        'frisk luft',
+        'gennemsigtig',
+        'gennemsigtighed',
+        'karm',
+        'rude',
+        'udsigt',
+        'vindueskarm'
     ],
     '🪜': [
         'Stige',
-        ':ladder:'
+        ':ladder:',
+        'bestige',
+        'klatre',
+        'ribbe',
+        'trin'
     ],
     '🪞': [
         'Spejl',
-        ':mirror:'
+        ':mirror:',
+        'genspejling',
+        'makeup',
+        'sminke',
+        'spejlbillede',
+        'spejling',
+        'spekulum'
     ],
     '🚽': [
         'Toilet',
@@ -10788,89 +17166,224 @@ emojis_language[lang][13] = {
         'Brusebad',
         ':shower:',
         'Brusebad Hoved',
-        ':shower:'
+        'bad',
+        'vand'
     ],
     '🛁': [
         'Badekar',
         ':bathtub:',
         'Boble Bad',
-        ':shower:'
+        ':shower:',
+        'bad',
+        'karbad'
     ],
     '🧴': [
         'Lotion Flaske',
-        ':location_bottle:'
+        ':location_bottle:',
+        'bodylotion',
+        'creme',
+        'fugtighedscreme',
+        'lotion',
+        'shampoo',
+        'solcreme'
     ],
     '🧷': [
         'Sikkerhedsnåle',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ble',
+        'punk-rock',
+        'sikkerhedsnål'
     ],
     '🧺': [
         'Kurv',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'indkøb',
+        'picnic',
+        'vasketøj'
     ],
     '🧻': [
         'Rulle af papir',
         ':roll_of_paper:',
         'Papir',
-        ':white:'
+        ':white:',
+        'køkkenrulle',
+        'papirrulle',
+        'toiletpapir',
+        'toiletrulle',
+        'wc'
     ],
     '🧼': [
         'Bar af sæbe',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bad',
+        'håndsæbe',
+        'sæbe',
+        'sæbeskål',
+        'sæbeskum',
+        'vaske'
     ],
     '🧽': [
         'Svamp',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'absorbere',
+        'porøs',
+        'suge',
+        'vaske',
+        'vaskesvamp'
     ],
     '🧯': [
         'Brandslukker',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'brand',
+        'pulverslukker',
+        'slukke'
     ],
     '🚬': [
         'CigaretName',
         ':cigarette:',
-        'Røg Symbol'
+        'Røg Symbol',
+        'cigaret',
+        'rygning',
+        'rygning tilladt'
     ],
     '⚰️': [
         'Kaffe',
         ':coffin:',
         'Casket',
         'Begravelse',
-        ':brown:'
+        ':brown:',
+        'død',
+        'kiste'
     ],
     '⚱️': [
         'Begravelsesurn',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'begravelse',
+        'død',
+        'urne'
     ],
     '🛡️': [
         'Skjold',
-        ':shield:'
+        ':shield:',
+        'våben'
     ],
     '⚙️': [
         'Redskab',
         ':gear:',
         'Indstillinger',
-        'Indstillinger',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gear',
+        'tandhjul',
+        'værktøj'
+    ],
+    '⚒️': [
+        'Hammer og hakke',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'hakke',
+        'værktøj'
+    ],
+    '🛠️': [
+        'Hammer og skruenøgle',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'skruenøgle',
+        'svensknøgle',
+        'værktøj'
+    ],
+    '🔧': [
+        'Skruenøgle',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'svensknøgle',
+        'værktøj'
+    ],
+    '📒': [
+        'Regnskabsbog',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'notesbog'
+    ],
+    '💹': [
+        'Stigende marked',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'opadgående graf',
+        'tendens',
+        'vækst'
+    ],
+    '✉️': [
+        'Konvolut',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'brev',
+        'kuvert',
+        'mail'
+    ],
+    '🗒️': [
+        'Notesblok',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'blok',
+        'noter',
+        'spiralryg'
     ],
     '⚖️': [
         'Saldo Skala',
         ':balance_scale:',
-        'Retsvæsenets skalaer'
+        'Retsvæsenets skalaer',
+        'balance',
+        'jura',
+        'retfærdighed',
+        'stjernetegn',
+        'vægt',
+        'værktøj'
     ],
     '⛓️': [
         'Kæder',
-        ':chains:'
+        ':chains:',
+        'kæde'
     ],
     '🔗': [
         'Link',
@@ -10879,17 +17392,24 @@ emojis_language[lang][13] = {
         'Hyperlink',
         'Sammenkædet Kæde',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'link-tegn'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Brudt kæde',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'brække',
+        'bryde',
+        'frihed',
+        'håndjern',
+        'kæde',
+        'knække'
     ],
     '💀': [
         'Kranium',
@@ -10897,19 +17417,31 @@ emojis_language[lang][13] = {
         'Død',
         'Grå Kranium',
         'Skelet',
-        ':white:'
+        ':white:',
+        'dødningehoved',
+        'kranie'
     ],
     '☠️': [
         'Kranium og krydsknogler',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'død',
+        'dødningehoved',
+        'korslagte knogler',
+        'kranie',
+        'kranium',
+        'kranium og korslagte knogler',
+        'monster'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Pariserhjul',
         ':ferris_wheel:',
         'Stort Hjul',
         'Fairgroundl',
-        'Observation Hjul'
+        'Observation Hjul',
+        'forlystelse',
+        'forlystelsespark',
+        'tivoli'
     ],
     '⛽': [
         'Brændstofpumpe',
@@ -10917,7 +17449,11 @@ emojis_language[lang][13] = {
         'Olie',
         'Benzin',
         'Gas',
-        ':red:'
+        ':red:',
+        'benzinpumpe',
+        'benzintank',
+        'tank',
+        'tankstation'
     ],
     '🚨': [
         'Politi Cars Revolving Light',
@@ -10926,7 +17462,12 @@ emojis_language[lang][13] = {
         'Nødlys',
         'Blinkende Lys',
         'Siren',
-        ':red:'
+        ':red:',
+        'politi',
+        'politiblink',
+        'politilys',
+        'rødt blink',
+        'rotorblink'
     ],
     '🚥': [
         'Vandret Trafiklys',
@@ -10934,7 +17475,12 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'blinklys',
+        'liggende trafiklys',
+        'lys',
+        'signal',
+        'trafik'
     ],
     '🚦': [
         'Lodret Trafiklys',
@@ -10942,42 +17488,68 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'blinklys',
+        'lys',
+        'signal',
+        'trafik',
+        'trafiklys'
     ],
     '⚓': [
         'Admiralty Mønster Anker',
         ':anchor:',
-        'Fisker'
+        'Fisker',
+        'anker',
+        'båd',
+        'skib',
+        'sømand',
+        'værktøj'
     ],
     '🚧': [
         'Konstruktion Skilt',
         ':construction_sign:',
         'Sort Og Gul Stribet Skilt',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'byggeri',
+        'spærring',
+        'vejspærring'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Faldskærm',
+        ':parachute:',
+        'hangglider',
+        'paraglider',
+        'skydiver'
     ],
     '💺': [
         'Sæde',
         ':seat:',
-        'Bus Flyvemaskinens Flyvemaskiner'
+        'Bus Flyvemaskinens Flyvemaskiner',
+        'plads',
+        'stol'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Planet med ringe',
+        ':saturn:',
+        'planet',
+        'Saturn'
     ],
     '🎆': [
         'Fyrværkeri',
         ':fireworks:',
-        'Eksplosion'
+        'Eksplosion',
+        'fest',
+        'nytår',
+        'raket'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Stjernekaster',
         ':senko_hanabi:',
-        'Fyrværkeri Sparkler'
+        'Fyrværkeri Sparkler',
+        'fyrværkeri',
+        'nytår',
+        'raket'
     ],
     '💷': [
         'Pund Seddel',
@@ -10987,16 +17559,21 @@ emojis_language[lang][13] = {
         'Tyve Quid Note',
         'Seddel med pund tegn',
         ':purple:',
-        'Money'
+        'Money',
+        'penge',
+        'pund',
+        'pundseddel'
     ],
     '💶': [
-        'Euro Banknote',
+        'Euroseddel',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Seddel med Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'euro',
+        'penge'
     ],
     '💵': [
         'Dollar Seddel',
@@ -11007,7 +17584,13 @@ emojis_language[lang][13] = {
         'Dollarregning',
         'Amerikansk Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'dollar',
+        'dollarseddel',
+        'penge',
+        'pengesedler',
+        'seddelbundt',
+        'sedler'
     ],
     '💴': [
         'Yen Seddel',
@@ -11017,35 +17600,74 @@ emojis_language[lang][13] = {
         'Yen Note',
         'Seddel med Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'penge',
+        'yen',
+        'yenseddel'
     ],
     '⛺': [
         'Camping Telt',
-        ':camping_tent:'
+        ':camping_tent:',
+        'camping',
+        'telt'
     ],
     '⛲': [
         'Springvand',
         ':fountain:',
         'Vand Funktion',
         'Vandspringvand',
-        'Parker'
+        'Parker',
+        'fontæne'
     ],
     '💰': [
         'Penge Taske',
         ':money_bag:',
         'Moneybags',
         'Rig',
-        '$'
+        '$',
+        'dollar',
+        'penge',
+        'pengepose'
+    ],
+    '🪎': [
+        'Skattekiste',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'bytte',
+        'diamanter',
+        'gevinst',
+        'guld',
+        'juveler',
+        'penge',
+        'rigdom',
+        'rov',
+        'smykke',
+        'sølv',
+        'værdigenstande'
     ],
     '💸': [
         'Penge med vinger',
         ':money_with_wings:',
         'Flyvende Penge',
-        ' Tabte Penge'
+        ' Tabte Penge',
+        'forbrug',
+        'penge'
     ],
     '🏷️': [
         'Etiket Mærke',
-        ':label_tag:'
+        ':label_tag:',
+        'etiket',
+        'label',
+        'mærkat',
+        'seddel'
     ],
     '🔖': [
         'Bogmærke',
@@ -11056,80 +17678,120 @@ emojis_language[lang][13] = {
     '📑': [
         'Bogmærke Faneblade',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'bogmærke',
+        'faner',
+        'mærke'
     ],
     '📯': [
         'Posthorn',
         ':postal_horn:',
         'Bugle',
-        'Fransk Horn'
+        'Fransk Horn',
+        'post'
     ],
     '🪁': [
         'Git',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'drage',
+        'drageflyver',
+        'flyve',
+        'legetøjsdrage',
+        'svæve'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Yoyo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'legetøj'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Konfetti',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'fest',
+        'konfettidåse',
+        'konfettiregn'
     ],
     '🎉': [
-        'Party Popper',
+        'Bordbombe',
         ':party_popper:',
         'Fejring',
-        'Fest Hat'
+        'Fest Hat',
+        'fest',
+        'konfetti',
+        'nytår'
     ],
     '🎈': [
         'Ballon',
         ':balloon:',
         'Fest',
         'Rød Ballon',
-        ':red:'
+        ':red:',
+        'fødselsdag'
     ],
     '🌡️': [
         'Termometer',
         ':thermometer:',
         'Varmt Vejr',
         'Temperatur',
-        ':red:'
+        ':red:',
+        'vejr'
     ],
     '🛢️': [
         'Olie Tromme',
-        ':oil_drum:'
+        ':oil_drum:',
+        'olie',
+        'olietønde',
+        'tønde'
     ],
     '💣': [
         'Bombe',
         ':bomb:',
-        'boom'
+        'boom',
+        'eksplosion',
+        'fare',
+        'følelse'
     ],
     '🔪': [
         'Køkken Kniv',
         ':kitchen_knife:',
         'Kniv',
         'Butchers Kniv',
-        'Hocho'
+        'Hocho',
+        'kok',
+        'køkkenkniv',
+        'madlavning',
+        'våben'
     ],
     '🏺': [
-        'Amphora',
+        'Amfora',
         ':amphora:',
         'Krukke',
-        'Vase'
+        'Vase',
+        'drik',
+        'kande',
+        'lerkrukke',
+        'madlavning',
+        'stjernetegn',
+        'vandmand'
     ],
     '🗺️': [
         'Verdenskort',
-        ':world_map:'
+        ':world_map:',
+        'kort',
+        'verden'
     ],
     '🎼': [
         'Musikalsk Score',
         ':musical_score:',
         'Noter Musik',
-        'Treble Clef'
+        'Treble Clef',
+        'g-nøgle',
+        'musik',
+        'noder',
+        'partitur'
     ],
     '🎬': [
         'Clapper Tavle',
@@ -11137,84 +17799,185 @@ emojis_language[lang][13] = {
         'Klip',
         'Handling',
         'Direktør',
-        'Film Skifer'
+        'Film Skifer',
+        'film',
+        'filmklapper',
+        'klapper',
+        'klaptræ'
     ],
     '🎻': [
         'Violin',
         ':violin:',
         'Streng Kvartet',
-        'Verdener Mindste Violin'
+        'Verdener Mindste Violin',
+        'instrument',
+        'musik',
+        'musikinstrument',
+        'strengeinstrument'
     ],
     '🎺': [
         'Trompet',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'instrument',
+        'musik',
+        'musikinstrument'
+    ],
+    '🪊': [
+        'Basun',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'messing',
+        'musik',
+        'sørgmodig',
+        'trækbasun'
     ],
     '🎸': [
         'Guitar',
         ':guitar:',
         'Akustisk Guitar',
         'Basguitar',
-        'Elektrisk Guitar'
+        'Elektrisk Guitar',
+        'elguitar',
+        'instrument',
+        'musik',
+        'musikinstrument',
+        'strengeinstrument'
     ],
     '🎷': [
         'Saxofon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'instrument',
+        'musik',
+        'musikinstrument'
     ],
     '🥁': [
         'Tromme',
         ':drum:',
-        'Tromme med trommestikker'
+        'Tromme med trommestikker',
+        'musik',
+        'rytme',
+        'trommestikker'
     ],
     '🎹': [
         'Klaver',
         ':piano:',
         'Musikalsk Tastatur',
         ':white:',
-        ':black:'
+        ':black:',
+        'instrument',
+        'keyboard',
+        'musik',
+        'musikinstrument'
     ],
     '🪕': [
         'Banjo',
-        ':banjo:'
+        ':banjo:',
+        'musik',
+        'strengeinstrument'
     ],
     '🪗': [
         'Harmonika',
-        ':accordion:'
+        ':accordion:',
+        'akkordeon',
+        'bandoneon',
+        'koncertina',
+        'musette',
+        'musik'
     ],
     '🪘': [
         'Lang Tromme',
-        ':long_drum:'
+        ':long_drum:',
+        'beat',
+        'conga',
+        'høj tromme',
+        'rytme',
+        'slagtøj',
+        'taktslag',
+        'tromme'
+    ],
+    '🪉': [
+        'Harpe',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'amor',
+        'kærlighed',
+        'musik',
+        'orkester'
+    ],
+    '🫈': [
+        'Behåret væsen',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'behåret',
+        'kæmpe',
+        'skov',
+        'skovmand',
+        'vildmand'
     ],
     '🎨': [
         'Kunstner Palet',
         ':artist_palette:',
         'Kunst',
-        'Maleri'
+        'Maleri',
+        'farver',
+        'kunstner',
+        'maler',
+        'palet'
     ],
     '🧩': [
         'Puslespil Stykke',
         ':puzzle_piece:',
         'Puslespil Piece',
-        ':green:'
+        ':green:',
+        'brik',
+        'brik til puslespil',
+        'puslespil',
+        'sammenhængende',
+        'spor'
     ],
     '🎲': [
         'Spillet Dø',
         ':game_die:',
         'Terninger',
-        ':white:'
+        ':white:',
+        'spil',
+        'terning',
+        'terningspil',
+        'underholdning'
     ],
     '🎭': [
         'Udfører Kunst',
         'performing_art',
         'Teater',
-        'Teater',
         'Drama Masker',
         'Græsk Teater Masker',
         'Tragedie og komedie Masker',
-        'Venedig'
+        'Venedig',
+        'masker',
+        'optræden',
+        'skuespiller'
     ],
     '🔍': [
         'Forstørrelsesglas Vippet Venstre',
@@ -11224,7 +17987,13 @@ emojis_language[lang][13] = {
         'Søg Ikon',
         'Forstørrelsesglas Til Venstrepegende',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'forstørrelse',
+        'forstørrelsesglas',
+        'forstørrelsesglas til venstre',
+        'lup',
+        'søgning',
+        'værktøj'
     ],
     '🔎': [
         'Forstørrelsesglas Vippet Højre',
@@ -11234,7 +18003,13 @@ emojis_language[lang][13] = {
         'Søg Ikon',
         'Højrepegende Forstørrelsesglas',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'forstørrelse',
+        'forstørrelsesglas',
+        'forstørrelsesglas til højre',
+        'lup',
+        'søgning',
+        'værktøj'
     ],
     '⌛': [
         'Timeglas Færdig',
@@ -11246,7 +18021,10 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'sand',
+        'tid',
+        'udløbet timeglas'
     ],
     '⏳': [
         'Timeglas Ikke Færdig',
@@ -11257,7 +18035,11 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'sand',
+        'tid',
+        'timeglas',
+        'timeglas med løbende sand'
     ],
     '🕐': [
         'Én OClock',
@@ -11266,7 +18048,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Én OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1.00',
+        '13.00',
+        'kl. 13',
+        'kl. et',
+        'klokkeslæt',
+        'ur'
     ],
     '🕜': [
         'Ur Ansigt Entredive',
@@ -11274,7 +18062,12 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1.30',
+        '13.30',
+        'halv to',
+        'klokken',
+        'ur'
     ],
     '🕑': [
         'To OClock',
@@ -11283,7 +18076,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt To Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14.00',
+        '2.00',
+        'kl. to',
+        'kl.14',
+        'klokkeslæt',
+        'ur'
     ],
     '🕝': [
         'Ur Ansigt To-Tredive',
@@ -11291,7 +18090,11 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14.30',
+        '2.30',
+        'halv tre',
+        'ur'
     ],
     '🕒': [
         'Tre OClock',
@@ -11300,7 +18103,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Tre Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15.00',
+        '3.00',
+        'kl. tre',
+        'kl.15',
+        'klokkeslæt',
+        'ur'
     ],
     '🕞': [
         'Ur Ansigt Tre-Tredive',
@@ -11308,7 +18117,12 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15.30',
+        '3.30',
+        'halv fire',
+        'klokkeslæt',
+        'ur'
     ],
     '🕓': [
         'Fire OClock',
@@ -11317,7 +18131,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Fire Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16.00',
+        '4.00',
+        'kl. 16',
+        'kl. fire',
+        'klokkeslæt',
+        'ur'
     ],
     '🕟': [
         'Ur Ansigt Fire Tredive',
@@ -11325,7 +18145,12 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16.30',
+        '4.30',
+        'halv fem',
+        'klokkeslæt',
+        'ur'
     ],
     '🕔': [
         'Fem OClock',
@@ -11334,7 +18159,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Fem Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17.00',
+        '5.00',
+        'kl. 17',
+        'kl. fem',
+        'klokkeslæt',
+        'ur'
     ],
     '🕠': [
         'Ur Ansigt Fem Tredive',
@@ -11342,7 +18173,12 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17.30',
+        '5.30',
+        'halv seks',
+        'klokkeslæt',
+        'ur'
     ],
     '🕕': [
         'Seks OClock',
@@ -11351,7 +18187,12 @@ emojis_language[lang][13] = {
         'Ur Ansigt Seks OOClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18.00',
+        '6.00',
+        'kl. 18',
+        'kl. seks',
+        'ur'
     ],
     '🕡': [
         'Ur Ansigt Seks-Tredive',
@@ -11359,7 +18200,12 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18.30',
+        '6.30',
+        'halv syv',
+        'klokkeslæt',
+        'ur'
     ],
     '🕖': [
         'Syv OClock',
@@ -11368,7 +18214,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Syv Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19.00',
+        '7.00',
+        'kl. 19',
+        'kl. syv',
+        'klokkeslæt',
+        'ur'
     ],
     '🕢': [
         'Ur Ansigt Syv-Tredive',
@@ -11376,7 +18228,12 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19.30',
+        '7.30',
+        'halv otte',
+        'klokkeslæt',
+        'ur'
     ],
     '🕗': [
         'Otte OClock',
@@ -11385,7 +18242,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Otte Otte OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20.00',
+        '8.00',
+        'kl. 20',
+        'kl. otte',
+        'klokkeslæt',
+        'ur'
     ],
     '🕣': [
         'Ur Ansigt Ott-Tredive',
@@ -11393,7 +18256,12 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20.30',
+        '8.30',
+        'halv ni',
+        'klokkeslæt',
+        'ur'
     ],
     '🕘': [
         'Ni OClock',
@@ -11402,7 +18270,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Ni OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21.00',
+        '9.00',
+        'kl. 21',
+        'kl. ni',
+        'klokkeslæt',
+        'ur'
     ],
     '🕤': [
         'Ur Ansigt Ni Tredive',
@@ -11410,7 +18284,12 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21.30',
+        '9.30',
+        'halv ti',
+        'klokkeslæt',
+        'ur'
     ],
     '🕙': [
         'Ti OClock',
@@ -11419,7 +18298,13 @@ emojis_language[lang][13] = {
         'Ur Ansigt Ti OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10.00',
+        '22.00',
+        'kl. 22',
+        'kl. ti',
+        'klokkeslæt',
+        'ur'
     ],
     '🕥': [
         'Ur Ansigt Ten-Tredive',
@@ -11427,16 +18312,26 @@ emojis_language[lang][13] = {
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10.30',
+        '22.30',
+        'halv elleve',
+        'klokkeslæt',
+        'ur'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Kl. elleve',
         ':click11:',
         ':eleven_oclock:',
         'Ur Ansigt Elleve Okkelås',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11.00',
+        '23.00',
+        'kl. 23',
+        'klokkeslæt',
+        'ur'
     ],
     '🕦': [
         'Ur Ansigt Eleven-Tredive',
@@ -11444,7 +18339,12 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11.30',
+        '23.30',
+        'halv tolv',
+        'klokkeslæt',
+        'ur'
     ],
     '🕛': [
         'Tolv OClock',
@@ -11453,7 +18353,12 @@ emojis_language[lang][13] = {
         'Ur Ansigt Tolv OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12.00',
+        '24.00',
+        'kl. 24',
+        'kl. tolv',
+        'tolv'
     ],
     '🕧': [
         'Ur Ansigt Tolv-Tredive',
@@ -11461,36 +18366,68 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '0.30',
+        '12.30',
+        'halv et',
+        'klokkeslæt',
+        'ur'
     ],
     '♨️': [
         'Varme Fjedre',
         ':hot_springs:',
         'Onsen',
         'Damp',
-        ':red:'
+        ':red:',
+        'kilder',
+        'varm',
+        'varme kilder'
     ],
     '💈': [
-        'Barber Pole',
+        'Barber',
         ':barber_pole:',
         'Barber Butik',
         'Barbers Striber',
         'Frisør',
         ':blue:',
-        ':red:'
+        ':red:',
+        'barbersalon'
     ],
     '🎪': [
         'Cirkus Telt',
         ':circus_tent:',
         'Stor Top',
-        'Cirkus'
+        'Cirkus',
+        'cirkustelt',
+        'telt'
     ],
     '💢': [
         'Vrede Symbol',
         ':anger_symbol:',
         'Vrede Skilt',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'følelse',
+        'tegn for vrede',
+        'vrede'
+    ],
+    '🫯': [
+        'Slagsmålssky',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'debat',
+        'kamp',
+        'rabalder',
+        'skænderi',
+        'slagsmål',
+        'uenighed',
+        'vrede'
     ],
     '🗯️': [
         'Højre Vrede Boble',
@@ -11498,15 +18435,24 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Vred Tale Bubble',
-        ':white:'
+        ':white:',
+        'ballon',
+        'boble',
+        'udråb',
+        'vred',
+        'vred taleboble til højre'
     ],
     '🗨️': [
         'Venstre Tale Bubble',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'dialog',
+        'snak',
+        'tale',
+        'taleboble til venstre'
     ],
     '💊': [
-        'Pill',
+        'Pille',
         ':pill:',
         'Kapsler',
         'Tablet',
@@ -11514,35 +18460,47 @@ emojis_language[lang][13] = {
         'Syg',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'læge',
+        'medicin'
     ],
     '🎎': [
         'Dukker',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dukker',
-        'Japanske Dukker'
+        'Japanske Dukker',
+        'fejring',
+        'festival',
+        'japansk'
     ],
     '🎏': [
         'Karpe Streamer',
         ':carp_streamer:',
         'Fisk Flag',
         'Koinobori',
-        'Vindsokker'
+        'Vindsokker',
+        'banner med fisk',
+        'banner med karper',
+        'karpevimpel'
     ],
     '🎐': [
         'Vind Chime',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Vind Bell'
+        'Vind Bell',
+        'vindpiber',
+        'vindspil'
     ],
     '🎀': [
         'Bånd Bue',
         ':ribbon_bow:',
         'Lyserød Bue',
         'Bue',
-        ':pink:'
+        ':pink:',
+        'fejring',
+        'sløjfe'
     ],
     '🎁': [
         'Indpakket Gave',
@@ -11552,31 +18510,45 @@ emojis_language[lang][13] = {
         'Gave',
         'Gavekasse',
         'Nuværende',
-        'Indpakket Gave'
+        'fødselsdag',
+        'overraskelse',
+        'pakke'
     ],
     '🎫': [
         'Bestilling',
         ':ticket:',
         'Bestilling Stub',
-        'World Tour Billet'
+        'World Tour Billet',
+        'billet',
+        'entré',
+        'forlystelse',
+        'underholdning'
     ],
     '🃏': [
         'Joker',
         ':joker:',
         'Joker- Kort',
-        'Afspilning Kort Sort Joker'
+        'Afspilning Kort Sort Joker',
+        'kort',
+        'kortspil',
+        'spil',
+        'spillekort'
     ],
     '💡': [
         'Lys Pære',
         ':light_bulb:',
         'Idé',
-        'Elektrisk Lyspærer'
+        'Elektrisk Lyspærer',
+        'elpære',
+        'ide',
+        'lys ide',
+        'pære'
     ],
     '🔦': [
         'Lommelygte',
         ':flashlight:',
-        'Lommelygte',
-        'Elektrisk Lommelygte'
+        'Elektrisk Lommelygte',
+        'lygte'
     ],
     '🏮': [
         'Rødt Papir Lanterne',
@@ -11587,59 +18559,88 @@ emojis_language[lang][13] = {
         'Japansk Lanterne',
         'Rød Lanterne',
         'Lanterne Izakaya',
-        ':red:'
+        ':red:',
+        'kulørte lamper',
+        'lanterne',
+        'papirlampe',
+        'papirlanterne',
+        'rød lygte'
     ],
     '📦': [
         'Pakke',
         ':package:',
         'Boks',
-        'Pakke',
-        ':brown:'
+        ':brown:',
+        'kasse',
+        'papkasse'
     ],
     '📇': [
         'Indeks Kort',
         ':card_index:',
         'Rolodex',
         'System Kort',
-        'Kort Indeks'
+        'Kort Indeks',
+        'indekskort',
+        'kartotek',
+        'kontakter'
     ],
     '🕳️': [
         'Hul',
         ':hole:',
-        ':black:'
+        ':black:',
+        'sort'
     ],
     '👁️‍🗨️': [
         'Jeg Er Et Vidne',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Øjne i taleboble'
+        'Øjne i taleboble',
+        'øje',
+        'øje i taleboble',
+        'se',
+        'taleboble',
+        'vidne'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Fransk lilje',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'fleur-de-lis',
+        'heraldik',
+        'heraldisk lilje',
+        'lilje'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Kolbe',
+        ':alembic:',
+        'kemi',
+        'værktøj'
     ],
     '🕯️': [
         'Lys',
         ':candle:',
-        ':white:'
+        ':white:',
+        'stearinlys'
     ],
     '🖼️': [
         'Billede Indrammet',
         ':framed_picture:',
         'Maleri',
         'Billedramme',
-        'Ramme med billede'
+        'Ramme med billede',
+        'billede',
+        'kunst',
+        'museum',
+        'ramme'
     ],
     '🛍️': [
         'Indkøbsposer',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'hotel',
+        'pose',
+        'shopping'
     ],
     '🛒': [
         'Indkøbskurv',
@@ -11648,45 +18649,74 @@ emojis_language[lang][13] = {
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'butik',
+        'forretning',
+        'indkøb',
+        'indkøbsvogn',
+        'køb',
+        'shopping',
+        'vogn'
     ],
     '🎟️': [
         'Adgang Bestillinger',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'adgang',
+        'adgangsbillet',
+        'billet',
+        'entré',
+        'entrébillet'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Hotelklokke',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'klokke'
     ],
     '🧾': [
         'Kvittering',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'bevis',
+        'bilag',
+        'bogføring',
+        'regnskab'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Kugleramme',
+        ':abacus:',
+        'matematik',
+        'regne',
+        'regning'
     ],
     '🧫': [
         'Petri Tallerken',
-        ':petri_dish:'
+        ':petri_dish:',
+        'bakterie',
+        'biolog',
+        'biologi',
+        'dyrkning',
+        'laboratorie',
+        'petriskål'
     ],
     '🧹': [
-        'Broom',
+        'Kost',
         ':broom:',
         'Børste',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'feje',
+        'heks',
+        'rengøring'
     ],
     '🎰': [
         'Spilleautomat',
@@ -11694,7 +18724,9 @@ emojis_language[lang][13] = {
         'Kasino',
         'Frugt Machine',
         'Spil',
-        'Poker Machine'
+        'Poker Machine',
+        'enarmet tyveknægt',
+        'spillemaskine'
     ],
     '🦽': [
         'Manuel Kørestol',
@@ -11703,7 +18735,12 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🦼': [
         'Motoriseret Kørestol',
@@ -11712,56 +18749,109 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'elektrisk kørestol',
+        'handicap',
+        'handikap',
+        'kørestol',
+        'rullestol',
+        'tilgængelighed'
     ],
     '🪔': [
         'Diya Lampe',
-        ':diya_lamp:'
+        ':diya_lamp:',
+        'diya',
+        'diya-lampe',
+        'lampe',
+        'olielampe'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Blindestok',
+        ':whie_cane:',
+        'blind',
+        'handicap'
     ],
     '🩸': [
-        'Drop of Blood',
+        'Bloddråbe',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'blod',
+        'bloddonor',
+        'medicin',
+        'menstruation',
+        'sår'
     ],
     '🩹': [
         'Selvklæbende Bandage',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'plaster'
     ],
     '🩺': [
         'Stetoskop',
-        ':stethoscope:'
+        ':stethoscope:',
+        'doktor',
+        'hjerte',
+        'læge',
+        'medicin'
     ],
     '🪶': [
         'Fjer',
         ':feather:',
-        'Animal'
+        'Animal',
+        'fjerdragt',
+        'flyve',
+        'let',
+        'pen',
+        'skrive'
     ],
     '🪤': [
         'Musefælde',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'fælde',
+        'fange',
+        'lokkemad',
+        'mus',
+        'ost',
+        'snare'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Tekande',
+        ':teapot:',
+        'drik',
+        'kande',
+        'mad',
+        'te',
+        'tepotte',
+        'the'
     ],
     '🪨': [
         'Sten',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kampesten',
+        'klippe',
+        'solid',
+        'tung'
     ],
     '🪵': [
         'Træ',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'bjælke',
+        'brænde',
+        'tømmer',
+        'træstamme',
+        'træstub'
     ],
     '🪄': [
         'Magisk Stav',
-        ':magin_wand:'
+        ':magin_wand:',
+        'heks',
+        'magi',
+        'troldmand',
+        'tryllekunstner',
+        'tryllestav'
     ],
     '🔮': [
         'Krystal Bold',
@@ -11770,66 +18860,139 @@ emojis_language[lang][13] = {
         'Fortune Teller',
         'Psykisk',
         'Lilla Krystal',
-        ':purple:'
+        ':purple:',
+        'krystalkugle',
+        'spådom',
+        'spådomskunst'
     ],
     '🪅': [
         'Pinţata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'cinco de mayo',
+        'fastelavn',
+        'fejring',
+        'fest',
+        'piñata'
     ],
     '🪆': [
         'Indlejrede Dukker',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'babusjka',
+        'dukke',
+        'matrjosjka',
+        'russisk',
+        'russiske dukker'
     ],
     '🪡': [
         'Synål',
-        ':swing_needle:'
+        ':swing_needle:',
+        'broderi',
+        'nål',
+        'skræddersyning',
+        'sting',
+        'sutur',
+        'syning',
+        'tråd'
     ],
     '🪢': [
         'Knude',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'binde',
+        'knob',
+        'reb',
+        'snor'
     ],
     '🪙': [
         'Mønt',
-        ':coin:'
+        ':coin:',
+        'guld',
+        'metal',
+        'penge',
+        'rig',
+        'skat',
+        'sølv'
     ],
     '🪃': [
         'Boomerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'Australien',
+        'bagslag',
+        'rikochettere',
+        'tilbagekastning',
+        'vende tilbage'
     ],
     '🪥': [
         'Tandbørste',
-        ':toothbrush:'
+        ':toothbrush:',
+        'badeværelse',
+        'børste',
+        'hygiejne',
+        'mund',
+        'mundhygiejne',
+        'rene tænder',
+        'tænder'
     ],
     '🪦': [
         'Hovedsten',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'død',
+        'grav',
+        'gravsten',
+        'hvil i fred',
+        'kirkegård',
+        'rip'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Skilt',
+        ':placard:',
+        'banner',
+        'demo',
+        'demonstration',
+        'protest',
+        'protestskilt',
+        'strejke'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Ragekniv',
+        ':razor:',
+        'barberblad',
+        'barbering',
+        'barberkniv',
+        'barberskraber',
+        'skraber'
     ],
     '🫙': [
         'Krukke',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'beholder',
+        'glas',
+        'ingenting',
+        'intet',
+        'konservere',
+        'sylte',
+        'tilbehør',
+        'tom'
     ],
     '🛞': [
         'Hjul',
         ':wheel:',
         'Køretøjer',
         'Biler',
-        ':black:'
+        ':black:',
+        'bil',
+        'cirkel',
+        'dæk',
+        'dreje',
+        'fælg',
+        'køretøj'
     ],
     '🛟': [
         'Ringebøjle',
@@ -11841,7 +19004,12 @@ emojis_language[lang][13] = {
         'Vand',
         'Livredning',
         ':red:',
-        ':white:'
+        ':white:',
+        'bøje',
+        'flyde',
+        'livredder',
+        'redde',
+        'redningskrans'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,12 +19024,32 @@ emojis_language[lang][13] = {
         'Vejledning',
         'Feminin Effekt',
         'Tro',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'beskyt',
+        'beskytte',
+        'Fatima',
+        'hånd',
+        'håndflade',
+        'lykke',
+        'Maria',
+        'Mirjam',
+        'vejlede',
+        'vejleder',
+        'velsignelse'
     ],
     '🪩': [
         'Spejl Bold',
         ':mirror_ball:',
-        'Disco Bold'
+        'Disco Bold',
+        'dans',
+        'disko',
+        'diskokugle',
+        'fest',
+        'glitter',
+        'kugle',
+        'spejl',
+        'spejlkugle'
     ],
     '🪫': [
         'Lavt Batteri',
@@ -11872,13 +19060,27 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'batteri',
+        'drænet',
+        'elektronik',
+        'ingen energi',
+        'lav energi',
+        'lavt batteriniveau'
     ],
     '🩻': [
         'Røntgen',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'knogler',
+        'kranie',
+        'kranium',
+        'læge',
+        'medicinsk',
+        'røntgenbillede',
+        'skelet',
+        'undersøgelse'
     ],
     '🫧': [
         'Bobler',
@@ -11886,7 +19088,17 @@ emojis_language[lang][13] = {
         'Sæbe Pludselige',
         'Karbonering',
         'Effektiv Personlighed',
-        ':transparent:'
+        ':transparent:',
+        'boble',
+        'bøvs',
+        'flyde',
+        'flyder',
+        'perle',
+        'ren',
+        'sæbe',
+        'svæve',
+        'under vand',
+        'undervands'
     ],
     '🪪': [
         'Identifikationskort',
@@ -11896,13 +19108,28 @@ emojis_language[lang][13] = {
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'autorisation',
+        'brugeroplysninger',
+        'dokument',
+        'identifikation',
+        'kørekort',
+        'legitimationskort',
+        'sikkerhed',
+        'tilladelse'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazaramulet',
         ':nazar_amulet:',
         'Ondt Øje',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'blå øje',
+        'det onde øje',
+        'lykkebringer',
+        'nazar',
+        'perle',
+        'talisman'
     ],
     '🧸': [
         'Bamse Bjørn',
@@ -11911,40 +19138,169 @@ emojis_language[lang][13] = {
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'bamse',
+        'bjørn',
+        'plys',
+        'tøjdyr'
     ],
     '🪽': [
-        'Wing',
+        'Vinge',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'engleagtig',
+        'flyve',
+        'flyver',
+        'flyvning',
+        'fugl',
+        'himlen',
+        'himmel',
+        'mytologi',
+        'opad',
+        'svæve',
+        'svæver'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Sammenklappelig håndvifte',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'afkøle',
+        'blafre',
+        'danse',
+        'flirt',
+        'flirte',
+        'genert',
+        'kølende',
+        'varmt',
+        'vifte'
     ],
     '🪮': [
-        'Hair Pick',
+        'Afrokam',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'hår',
+        'kam',
+        'rede'
     ],
     '🪈': [
-        'Flute',
+        'Fløjte',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'band',
+        'blokfløjte',
+        'fløjtenist',
+        'instrument',
+        'marchorkester',
+        'musik',
+        'orgelpibe',
+        'orkester',
+        'træblæseinstrument'
     ],
     '🪇': [
         'Maracas',
-        ':maracas:'
+        ':maracas:',
+        'danse',
+        'fest',
+        'instrument',
+        'musik',
+        'rangle',
+        'ryste',
+        'slagtøj'
+    ],
+    '🪏': [
+        'Skovl',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'grave',
+        'hul',
+        'skovle'
+    ],
+    '🧨': [
+        'Kanonslag',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'dynamit',
+        'eksplosiv',
+        'fyrværkeri',
+        'sprængstof'
+    ],
+    '🧧': [
+        'Pengegave',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'gave',
+        'held og lykke',
+        'lai see',
+        'penge'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'højttaler',
+        'kommunikation'
+    ],
+    '🎤': [
+        'Mikrofon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'sang',
+        'synge'
+    ],
+    '🎠': [
+        'Karrusel',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'karruselhest',
+        'karruseltur',
+        'køre i karrusel'
     ]
 };

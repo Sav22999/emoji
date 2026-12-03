@@ -3,3 +3,6 @@
 */.DS_Store
 /.ai
 /.junie
+
+# built packages (python3 tools/build.py)
+/dist/

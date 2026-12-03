@@ -28,7 +28,17 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Visage heureux',
-        'Émoticône'
+        'Émoticône',
+        'content',
+        'dents',
+        'grand sourire',
+        'heureux',
+        'joyeux',
+        'rire',
+        'sourire',
+        'super',
+        'visage',
+        'visage très souriant'
     ],
     '😃': [
         'Visage souriant avec de grands yeux',
@@ -37,7 +47,15 @@ emojis_language[lang][2] = {
         '::D:',
         'Visage heureux',
         'Émoticône',
-        'Visage souriant avec bouche ouverte'
+        'Visage souriant avec bouche ouverte',
+        'content',
+        'dents',
+        'formidable',
+        'grand sourire',
+        'heureux',
+        'sourire',
+        'super',
+        'visage très souriant avec la bouche ouverte'
     ],
     '😄': [
         'Visage souriant avec les yeux souriants',
@@ -46,13 +64,36 @@ emojis_language[lang][2] = {
         'Visage heureux',
         'Émoticône',
         'Souillant avec des yeux étincelants',
-        'Visage souriant avec la bouche ouverte et les yeux souriants'
+        'Visage souriant avec la bouche ouverte et les yeux souriants',
+        'content',
+        'grand sourire',
+        'heureux',
+        'joyeux',
+        'lol',
+        'mdr',
+        'rire',
+        'sourire',
+        'sourire mignon',
+        'visage avec la bouche ouverte et les yeux souriants',
+        'visage très souriant aux yeux rieurs'
     ],
     '😁': [
         'Beaming Face avec des yeux souriants',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Visage souriant avec les yeux souriants'
+        'Visage souriant avec les yeux souriants',
+        'content',
+        'dents',
+        'émoticône',
+        'grand sourire',
+        'heureux',
+        'sourire',
+        'sourire de toutes ses dents',
+        'super',
+        'visage',
+        'visage souriant aux yeux rieurs',
+        'visage souriant avec yeux souriants',
+        'yeux souriants'
     ],
     '😆': [
         'Visage épineux',
@@ -63,7 +104,17 @@ emojis_language[lang][2] = {
         'Sourire aux yeux fermés',
         'Rire',
         'Visage souriant avec des yeux serrés',
-        'Visage souriant avec bouche ouverte et yeux serrés'
+        'Visage souriant avec bouche ouverte et yeux serrés',
+        'ahah',
+        'bouche',
+        'content',
+        'émoticône',
+        'lol',
+        'mdr',
+        'sourire',
+        'visage',
+        'visage souriant avec bouche ouverte et yeux fermés',
+        'visage souriant avec yeux plissés'
     ],
     '😅': [
         'Sangsue avec sueur',
@@ -71,12 +122,37 @@ emojis_language[lang][2] = {
         'Exercice',
         'Sueur heureuse',
         'Grinning Face avec des yeux étincelants et une goutte de sueur',
-        'Visage souriant avec bouche ouverte et sueur froide'
+        'Visage souriant avec bouche ouverte et sueur froide',
+        'émoticône',
+        'excité',
+        'froid',
+        'goutte',
+        'sourire',
+        'sourire nerveux',
+        'stressé',
+        'sueur',
+        'sueurs froides',
+        'visage souriant avec une goutte de sueur'
     ],
     '🤣': [
-        'ROFL',
+        'Se rouler par terre de rire',
         ':rofl:',
-        'Lancer sur le sol riant'
+        'Lancer sur le sol riant',
+        'content',
+        'drôle',
+        'émoticône',
+        'hilare',
+        'joyeux',
+        'larmes',
+        'lol',
+        'mdr',
+        'pleurer de rire',
+        'rire',
+        'rire aux larmes',
+        'se rouler par terre',
+        'se tordre de rire',
+        'visage',
+        'visage qui rit aux larmes'
     ],
     '😂': [
         'Visage avec larmes de la joie',
@@ -84,14 +160,32 @@ emojis_language[lang][2] = {
         'Rire',
         'Cri riant',
         'Larmes riantes',
-        'LOL'
+        'LOL',
+        'content',
+        'émoticône',
+        'heureux',
+        'joie',
+        'larmes',
+        'mdr',
+        'pleurer de joie',
+        'pleurer de rire',
+        'rire aux larmes',
+        'sourire',
+        'visage riant aux larmes'
     ],
     '🙂': [
         'Visage légèrement souriant',
         ':smile:',
         '::):',
         'Légèrement heureux',
-        'C\'est bon'
+        'C\'est bon',
+        'content',
+        'émoticône',
+        'heureux',
+        'léger sourire',
+        'sourire',
+        'visage avec un léger sourire',
+        'visage souriant'
     ],
     '🙃': [
         'Face à l\'envers vers le bas',
@@ -99,7 +193,13 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Face vers le bas'
+        'Face vers le bas',
+        'émoticône',
+        'incroyable',
+        'renversée',
+        'tête',
+        'tête à l’envers',
+        'visage'
     ],
     '😉': [
         'Visage de clin d\'oeil',
@@ -107,7 +207,15 @@ emojis_language[lang][2] = {
         ':;):',
         'Clin d\'oeil',
         'Fais un clin d\'oeil',
-        'Visage clignotant'
+        'Visage clignotant',
+        'blague',
+        'clin d’œil',
+        'émoticône',
+        'flirter',
+        'plaisanter',
+        'sexy',
+        'visage',
+        'visage faisant un clin d’œil'
     ],
     '😊': [
         'Visage souriant avec les yeux souriants',
@@ -115,19 +223,51 @@ emojis_language[lang][2] = {
         ':^^:',
         'Visage heureux',
         'Sourire',
-        'Émoticône'
+        'Émoticône',
+        'content',
+        'heureux',
+        'œil',
+        'rougir',
+        'satisfait',
+        'visage',
+        'visage qui rougit',
+        'visage souriant avec yeux rieurs',
+        'visage souriant avec yeux souriants',
+        'yeux'
     ],
     '😇': [
         'Visage souriant avec Halo',
         ':smiling_angel:',
         'Ange',
-        'Halo'
+        'Halo',
+        'angélique',
+        'auréole',
+        'béni',
+        'Bible',
+        'émoticône',
+        'heureux',
+        'innocent',
+        'paix',
+        'sourire',
+        'spirituel',
+        'visage souriant avec auréole'
     ],
     '🥰': [
         'Visage souriant avec des cœurs',
         ':smiling_hearts:',
         'En Face d\'Amour',
-        'Visage souriant avec les yeux souriants et les trois cœurs'
+        'Visage souriant avec les yeux souriants et les trois cœurs',
+        'adorer',
+        'aimer',
+        'amour',
+        'béguin',
+        'coeur',
+        'cœurs',
+        'j’adore',
+        'Je t’aime',
+        'smiley avec 3 coeurs',
+        'sourire',
+        'visage souriant avec cœurs'
     ],
     '😍': [
         'Visage souriant avec les yeux de cœur',
@@ -137,7 +277,17 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Yeux de cœur',
         'Visage cardiaque',
-        'Visage souriant avec des yeux en forme de cœur'
+        'Visage souriant avec des yeux en forme de cœur',
+        'amour',
+        'amoureux',
+        'cœur',
+        'émoticône',
+        'œil',
+        'romantique',
+        'sourire',
+        'visage',
+        'visage souriant avec yeux en forme de cœur',
+        'yeux'
     ],
     '🤩': [
         'Sang-Étoile',
@@ -147,7 +297,18 @@ emojis_language[lang][2] = {
         'Œil étoilé',
         'Wow Face',
         'Visage aux yeux étoilés',
-        'Grinning Face avec les yeux des étoiles'
+        'Grinning Face avec les yeux des étoiles',
+        'étoile',
+        'étoiles dans les yeux',
+        'grand sourire',
+        'heureux',
+        'pressé',
+        'surexcité',
+        'tête avec étoiles',
+        'visage',
+        'visage avec des étoiles à la place des yeux',
+        'wow',
+        'yeux'
     ],
     '😘': [
         'Visage soufflant un baiser',
@@ -158,7 +319,18 @@ emojis_language[lang][2] = {
         'Coup d\'un baiser',
         'Baiser soufflant',
         'Baiser',
-        'Visage en train de lancer un baiser'
+        'Visage en train de lancer un baiser',
+        'amour',
+        'bise',
+        'bisou et cœur',
+        'bonjour',
+        'bonne nuit',
+        'cœur',
+        'embrasser',
+        'émoticône',
+        'je t’aime',
+        'visage envoyant un bisou',
+        'visage qui fait une bise avec un cœur'
     ],
     '😗': [
         'Visage embrassant',
@@ -168,7 +340,16 @@ emojis_language[lang][2] = {
         '::-*:',
         'Visage de canard',
         'Kissy Face',
-        'Siffler'
+        'Siffler',
+        'amour',
+        'bise',
+        'bisou',
+        'embrasser',
+        'émoticône',
+        'je t’aime',
+        'petit bisou',
+        'visage faisant un bisou',
+        'visage qui fait une bise'
     ],
     '☺️': [
         'Visage souriant',
@@ -176,13 +357,29 @@ emojis_language[lang][2] = {
         'Visage heureux',
         'Émoticône',
         'Sourire',
-        'Visage souriant blanc'
+        'Visage souriant blanc',
+        'content',
+        'décontracté',
+        'détendu',
+        'heureux',
+        'visage souriant avec les yeux fermés'
     ],
     '😚': [
         'Baiser la face avec les yeux fermés',
         ':kissing_face:',
         'Baiser la face',
-        'Kissy Face'
+        'Kissy Face',
+        'baiser',
+        'bise',
+        'bisou',
+        'bisou les yeux fermés',
+        'embrasser',
+        'émoticône',
+        'rougir',
+        'visage faisant un bisou avec les yeux fermés',
+        'visage qui fait une bise avec les yeux fermés',
+        'visage rougissant',
+        'yeux fermés'
     ],
     '😙': [
         'Baiser la face avec les yeux souriants',
@@ -190,7 +387,18 @@ emojis_language[lang][2] = {
         'Baiser la face',
         'Kissy',
         'Siffler',
-        'Siffler'
+        'amour',
+        'baiser',
+        'bise',
+        'bisou',
+        'embrasser',
+        'émoticône',
+        'gros bisou',
+        'je t’aime',
+        'sourire',
+        'visage aux yeux rieurs faisant un bisou',
+        'visage aux yeux souriants qui fait une bise',
+        'yeux fermés'
     ],
     '😋': [
         'Nourriture savoureuse face',
@@ -199,7 +407,19 @@ emojis_language[lang][2] = {
         'Affamé',
         'Lèvres lèvres souriantes',
         'Nourriture délicieuse face à face',
-        'Yum Yum'
+        'Yum Yum',
+        'bon',
+        'content',
+        'délicieux',
+        'émoticône',
+        'faim',
+        'heureux',
+        'langue',
+        'manger',
+        'miam',
+        'savourer',
+        'sourire',
+        'visage souriant qui tire la langue'
     ],
     '😛': [
         'Visage avec langue',
@@ -208,7 +428,14 @@ emojis_language[lang][2] = {
         'Joue',
         'Visage de langue',
         'Sortie de langue',
-        'Visage avec langue bloquée'
+        'Visage avec langue bloquée',
+        'cool',
+        'émoticône',
+        'génial',
+        'langue',
+        'super',
+        'visage',
+        'visage qui tire la langue'
     ],
     '😜': [
         'Visage du clin d\'oeil avec la langue',
@@ -217,16 +444,34 @@ emojis_language[lang][2] = {
         'Fou',
         'Visage fou',
         'Viser la face avec une langue bloquée',
-        'Visage avec une langue bloquée et un clin d\'oeil'
+        'Visage avec une langue bloquée et un clin d\'oeil',
+        'amusant',
+        'blague',
+        'clin d’œil',
+        'émoticône',
+        'langue',
+        'loufoque',
+        'marrant',
+        'œil',
+        'rigolo',
+        'visage',
+        'visage qui tire la langue et fait un clin d’œil'
     ],
     '🤪': [
-        'Zany Face',
+        'Tête de fou',
         ':crazy_face:',
         'Yeux fous',
         'Excité',
         'Sauvage',
         'Goofy Face',
-        'Grinning Face avec un grand et un petit œil'
+        'Grinning Face avec un grand et un petit œil',
+        'grand',
+        'large',
+        'oeil',
+        'œil',
+        'petit',
+        'tête folle',
+        'yeux'
     ],
     '😝': [
         'Quadrant la face avec la langue',
@@ -234,7 +479,19 @@ emojis_language[lang][2] = {
         ':xP:',
         'Sortie de la langue',
         'Face aux langages bloqués et aux yeux serrés',
-        'Visage avec langue bloquée et yeux serrés'
+        'Visage avec langue bloquée et yeux serrés',
+        'dégoûtant',
+        'émoticône',
+        'goût',
+        'horrible',
+        'langue',
+        'œil',
+        'omd',
+        'on ne vit qu’une fois',
+        'peu importe',
+        'visage qui tire la langue et ferme les yeux',
+        'visage qui tire la langue les yeux plissés',
+        'yeux fermés'
     ],
     '🤑': [
         'Mâche-bouche',
@@ -243,7 +500,13 @@ emojis_language[lang][2] = {
         '::$:',
         'Yeux de Panneau Dollar',
         'Face d’argent',
-        'Riche'
+        'Riche',
+        'argent',
+        'argent dans les yeux et la bouche',
+        'bouche',
+        'dollars',
+        'émoticône',
+        'yeux'
     ],
     '🤗': [
         'Visage d\'embrassage',
@@ -251,24 +514,38 @@ emojis_language[lang][2] = {
         'Câlin',
         'Accrochage',
         'Câlins',
-        'Un visage heureux avec des mains accablantes'
+        'Un visage heureux avec des mains accablantes',
+        'émoticône',
+        'gentil',
+        'mains',
+        'visage',
+        'visage qui fait un câlin'
     ],
     '🤭': [
         'Oups',
         ':oops:',
         'Visage à mains nues',
-        'Visage souriant avec les yeux souriants et la bouche recouverte à la main'
+        'Visage souriant avec les yeux souriants et la bouche recouverte à la main',
+        'malin',
+        'oops',
+        'rigole',
+        'secret',
+        'surprise',
+        'visage avec main devant la bouche',
+        'visage avec une main sur la bouche'
     ],
     '🤫': [
-        'Shh',
+        'Visage avec un doigt sur la bouche',
         ':shushing_face:',
         'Écraser',
         'Ecrasement du visage',
         'Masquage',
         'Silencieux',
-        'Silencieux',
-        'Silencieux',
-        'Visage avec les lèvres fermées couvertes par le doigt'
+        'Visage avec les lèvres fermées couvertes par le doigt',
+        'chut',
+        'pas un bruit',
+        'silence',
+        'tête qui dit chut'
     ],
     '🤔': [
         'Qu\'est-ce que',
@@ -278,40 +555,82 @@ emojis_language[lang][2] = {
         'Visage Pensant',
         'Pouce de menton',
         'Réfléchisseur',
-        'Lancer de l\'ombre'
+        'Lancer de l\'ombre',
+        'émoticône',
+        'hum',
+        'méditer',
+        'penser',
+        'réfléchir',
+        'réflexion',
+        'visage',
+        'visage en pleine réflexion'
     ],
     '🤐': [
         'Code postal',
         'silencieux',
-        'silencieux',
         ':zip_face:',
         'Zipper-bouche face',
         'Lèvres scellées',
-        'Lèvres scellées',
         'Zipper',
-        'Visage avec une bouche Zipper'
+        'Visage avec une bouche Zipper',
+        'bouche',
+        'bouche cousue',
+        'émoticône',
+        'fermeture éclair',
+        'motus',
+        'se taire',
+        'secret',
+        'visage',
+        'visage avec bouche cousue',
+        'visage avec bouche fermeture éclair'
     ],
     '🤨': [
         'Visage avec sourcils levés',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'Le Rocher',
-        'Visage avec sourcils levés',
-        'Visage avec un sourcil levé'
+        'Visage avec un sourcil levé',
+        'euh',
+        'hein',
+        'incrédule',
+        'méfiant',
+        'pas vrai',
+        'quoi',
+        'sceptique',
+        'surprise',
+        'tête avec sourcil levé',
+        'visage avec les sourcils relevés'
     ],
     '😐': [
         'Visage neutre',
         ':neutral_face:',
         ':|',
         'Face avec bouche droite',
-        'Face droite'
+        'Face droite',
+        'émoticône',
+        'gêné',
+        'neutre',
+        'ni chaud ni froid',
+        'pas drôle',
+        'peu importe',
+        'rester de marbre',
+        'sans commentaires',
+        'sans rire',
+        'visage sans expression'
     ],
     '😑': [
         'Visage sans expression',
         ':expressionless_face:',
         '-_-',
         'Face avec bouche droite',
-        'Visage droit'
+        'Visage droit',
+        'émoticône',
+        'inexpressif',
+        'mécontent',
+        'neutre',
+        'peu importe',
+        'sans expression',
+        'visage'
     ],
     '😶': [
         'Visage sans bouche',
@@ -319,7 +638,17 @@ emojis_language[lang][2] = {
         'Visage vide',
         'Sans bouche',
         'Silencieux',
-        'Silencieux'
+        'émoticône',
+        'muet',
+        'ne rien dire',
+        'neutre',
+        'sans commentaires',
+        'sans expression',
+        'sans voix',
+        'se taire',
+        'secret',
+        'silence',
+        'sourdine'
     ],
     '😏': [
         'Visage souriant',
@@ -327,7 +656,19 @@ emojis_language[lang][2] = {
         'Rinçage',
         'Visage sexuel',
         'Smug Face',
-        'Sourire suggestif'
+        'Sourire suggestif',
+        'arrogant',
+        'charmeur',
+        'émoticône',
+        'malin',
+        'ricaner',
+        'rusé',
+        'séducteur',
+        'sourire',
+        'sourire suffisant',
+        'suspicieux',
+        'visage avec un sourire malin',
+        'visage avec un sourire suffisant'
     ],
     '😒': [
         'Visage non utilisé',
@@ -335,13 +676,32 @@ emojis_language[lang][2] = {
         'Mécontent',
         'Meh',
         'Œil latéral',
-        'Sans impression'
+        'Sans impression',
+        'bizarre',
+        'blasé',
+        'émoticône',
+        'énervé',
+        'fâché',
+        'jaloux',
+        'pas content',
+        'peu importe',
+        'visage',
+        'visage qui s’ennuie'
     ],
     '🙄': [
         'Visage avec les yeux roulés',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Rouleau des yeux'
+        'Rouleau des yeux',
+        'agacé',
+        'émoticône',
+        'excédé',
+        'incrédulité',
+        'roulement',
+        'visage qui lève les yeux au ciel',
+        'visage qui roule des yeux',
+        'visage roulant des yeux',
+        'yeux'
     ],
     '😬': [
         'Visage grimaçant',
@@ -350,20 +710,39 @@ emojis_language[lang][2] = {
         'Eek',
         'Pied dans la montagne',
         'Nervous',
-        'Snapchat Mutuel #1 Meilleur Ami'
+        'Snapchat Mutuel #1 Meilleur Ami',
+        'dents',
+        'émoticône',
+        'gêné',
+        'grimace',
+        'rien',
+        'sourire',
+        'visage'
     ],
     '🤥': [
         'Face de mensonge',
         ':lying_face:',
         'menteur',
         'Nez long',
-        'Pinocchio'
+        'Pinocchio',
+        'émoticône',
+        'mensonge',
+        'visage',
+        'visage de menteur',
+        'visage dont le nez s’allonge'
     ],
     '😌': [
         'Visage retiré',
         ':relieved_face:',
         'Contenus',
-        'Plein de plaisir'
+        'Plein de plaisir',
+        'calme',
+        'émoticône',
+        'sérénité',
+        'soulagement',
+        'visage',
+        'visage soulagé',
+        'zen'
     ],
     '😔': [
         'Désolé',
@@ -373,19 +752,40 @@ emojis_language[lang][2] = {
         'Tristesse',
         'format@@0 Sadface',
         'Chagrin',
-        'Visage pensif triste'
+        'Visage pensif triste',
+        'abattu',
+        'déçu',
+        'émoticône',
+        'horrible',
+        'mort',
+        'perdu',
+        'triste',
+        'visage'
     ],
     '😪': [
         'Visage endormi',
         ':sleepy_face:',
         'Larme latérale',
-        'Bulle de chat Snot'
+        'Bulle de chat Snot',
+        'émoticône',
+        'fatigué',
+        'larme',
+        'pleurer',
+        'sommeil',
+        'triste',
+        'visage'
     ],
     '🤤': [
         'Salive',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'baver',
+        'délicieux',
+        'émoticône',
+        'mmh',
+        'visage',
+        'visage qui bave'
     ],
     '😴': [
         'Visage endormi',
@@ -394,12 +794,32 @@ emojis_language[lang][2] = {
         'ZZ',
         'Visage de sommeil',
         'Arrondissement',
-        'Zzz Face'
+        'Zzz Face',
+        'bonne nuit',
+        'coucher',
+        'dormir',
+        'émoticône',
+        'endormi',
+        'fatigué',
+        'sieste',
+        'sommeil',
+        'visage',
+        'visage somnolent',
+        'zzz'
     ],
     '🥱': [
         'Visage d\'anéantissement',
         'fatigué',
-        ':yawning_face:'
+        ':yawning_face:',
+        'bâille',
+        'bâiller',
+        'dormir',
+        'émoticône',
+        'ennui',
+        'fatigant',
+        'fatigue',
+        'sieste',
+        'visage bâillant'
     ],
     '😷': [
         'Visage avec Masque Médical',
@@ -410,7 +830,15 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Masque',
         'Masque chirurgical',
-        'ill'
+        'ill',
+        'bactéries',
+        'dentiste',
+        'docteur',
+        'émoticône',
+        'germes',
+        'médecin',
+        'rhume',
+        'visage avec masque'
     ],
     '🤒': [
         'Visage avec Thermomètre',
@@ -418,7 +846,10 @@ emojis_language[lang][2] = {
         ':sick:',
         ':ill:',
         'Ill',
-        'Malade'
+        'Malade',
+        'indisposé',
+        'thermomètre',
+        'visage'
     ],
     '🤕': [
         'Visage à la tête',
@@ -429,7 +860,17 @@ emojis_language[lang][2] = {
         'Tête bandée',
         'Maladroit',
         'Blessé',
-        'ill'
+        'ill',
+        'aïe',
+        'bandage',
+        'blessure',
+        'bobo',
+        'émoticône',
+        'pansement',
+        'tête',
+        'tête avec un bandage',
+        'visage',
+        'visage avec bandage autour de la tête'
     ],
     '🤢': [
         'Visage nauséé',
@@ -439,7 +880,15 @@ emojis_language[lang][2] = {
         'Visage vert',
         'Vomi',
         ':green:',
-        'ill'
+        'ill',
+        'dégoûtant',
+        'écœuré',
+        'émoticône',
+        'nausée',
+        'visage',
+        'visage nauséeux',
+        'visage vert qui a la nausée',
+        'vomir'
     ],
     '🤮': [
         'Vomissement de visage',
@@ -451,24 +900,51 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Eu',
-        'Dire',
         'Lancer vers le haut',
         'Vomi',
         'Vomissement de la bouche ouverte',
-        'ill'
+        'ill',
+        'gerbe',
+        'gerber',
+        'tête qui vomit',
+        'visage qui vomit',
+        'vomissure'
     ],
     '🤧': [
         'Visage éternuant',
         'malade',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'à tes souhaits',
+        'atchoum',
+        'émoticône',
+        'éternuement',
+        'éternuer',
+        'fièvre',
+        'grippe',
+        'mouchoir',
+        'rhume',
+        'se moucher',
+        'visage qui éternue'
     ],
     '🥵': [
         'Visage chaud',
         ':hot_face:',
         'Visage surchauffé',
-        ':red:'
+        ':red:',
+        'chaleur',
+        'chaud',
+        'coup de chaleur',
+        'coup de chaud',
+        'fièvre',
+        'sue',
+        'suer',
+        'toute rouge',
+        'transpiration',
+        'trop chaud',
+        'visage rouge et chaud',
+        'visage tout rouge'
     ],
     '🥶': [
         'Visage froid',
@@ -476,55 +952,128 @@ emojis_language[lang][2] = {
         'Cool',
         'Froideur',
         'Visage Glacant',
-        ':blue:'
+        ':blue:',
+        'bleu',
+        'ça caille',
+        'froid',
+        'gel',
+        'gelé',
+        'gelure',
+        'glacé',
+        'glacial',
+        'glaçon',
+        'visage bleu',
+        'visage bleu et froid'
     ],
     '🥴': [
         'Visage Woozy',
         ':woozy_face:',
         'Visage ivre',
-        'Visage avec les yeux inconnus et la bouche vague'
+        'Visage avec les yeux inconnus et la bouche vague',
+        'bouche ondulée',
+        'bourré',
+        'bourrée',
+        'dans les vapes',
+        'hébété',
+        'pas clair',
+        'pompette',
+        'rond',
+        'saoul',
+        'souler',
+        'tête qui tourne',
+        'visage éméché'
     ],
     '😵': [
-        'Dizzy Face',
+        'Visage étourdi',
         ':dizzy_face:',
         'Visage des yeux de croix',
-        'Visage des yeux en spirale'
+        'Visage des yeux en spirale',
+        'émoticône',
+        'fatigué',
+        'malade',
+        'mort',
+        'tournis',
+        'visage',
+        'visage avec le tournis'
     ],
     '🤯': [
         'Tête explosive',
         'boom',
         ':exploding_head:',
         'Coup d\'esprit',
-        'Face foudroyée avec tête explosive'
+        'Face foudroyée avec tête explosive',
+        'choc',
+        'choqué',
+        'surpris',
+        'surprise',
+        'tête choquée',
+        'tête qui explose'
     ],
     '🤠': [
         'Chapeau de Cowboy',
         ':cowboy_hat_face:',
         'Cowboy',
         'Visage de Cowboy',
-        'Visage avec Chapeau de Cowboy'
+        'Visage avec Chapeau de Cowboy',
+        'chapeau',
+        'visage'
     ],
     '🥳': [
         'Visage de groupe',
         ':partying_face:',
         'Visage de la fête',
-        'Face à Corne de la fête et Chapeau de fête'
+        'Face à Corne de la fête et Chapeau de fête',
+        'anniversaire',
+        'célébration',
+        'chapeau pointu',
+        'émoticône',
+        'fête',
+        'heureux',
+        'hourra',
+        'joyeux anniversaire',
+        'sifflet',
+        'visage de fête',
+        'visage festif',
+        'youpi'
     ],
     '😎': [
         'Visage souriant avec lunettes de soleil',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Meilleurs amis mutuels (Snapchat)',
-        'Lunettes de soleil'
+        'Lunettes de soleil',
+        'posé',
+        'tranquille',
+        'visage avec lunettes de soleil'
     ],
     '🤓': [
         'Visage Nerd',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'doué',
+        'futé',
+        'geek',
+        'idiot',
+        'intelligent',
+        'lunettes',
+        'personne',
+        'premier de la classe',
+        'ringard',
+        'surdoué',
+        'tronche',
+        'visage de geek'
     ],
     '🧐': [
         'Visage avec monocle',
-        ':face_with_monocle:'
+        ':face_with_monocle:',
+        'classe',
+        'collet monté',
+        'fortune',
+        'monocle',
+        'riche',
+        'tête avec monocle',
+        'vieux jeu',
+        'visage avec un monocle'
     ],
     '😕': [
         'Visage confus',
@@ -532,43 +1081,88 @@ emojis_language[lang][2] = {
         '::/:',
         '::S:',
         'Non pluss',
-        'Problème'
+        'Problème',
+        'confus',
+        'désolé',
+        'émoticône',
+        'ennuyé',
+        'je ne sais pas',
+        'triste',
+        'visage'
     ],
     '😟': [
         'Visage inquiet',
         ':worried_face:',
         '::(:',
         'Tristesse',
-        'format@@0 Sadface'
+        'format@@0 Sadface',
+        'anxieux',
+        'émoticône',
+        'inquiet',
+        'préoccupé',
+        'stressé',
+        'surpris',
+        'triste',
+        'visage'
     ],
     '🙁': [
         'Visage légèrement froncé',
         ':slightly_frowning_face:',
         '::(:',
-        'Légèrement triste'
+        'Légèrement triste',
+        'émoticône',
+        'mécontent',
+        'triste',
+        'visage',
+        'visage légèrement mécontent'
     ],
     '☹️': [
         'Face frontale',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'Face de frondaison blanche'
+        'Face de frondaison blanche',
+        'émoticône',
+        'malheureux',
+        'mécontent',
+        'triste',
+        'visage'
     ],
     '😮': [
-        'Wow',
+        'Visage avec bouche ouverte',
         ':wow:',
         '::O:',
         'Oh mon!',
-        'Visage avec bouche ouverte',
         'Bouche ouverte',
-        'Visage Surprisé avec bouche ouverte'
+        'Visage Surprisé avec bouche ouverte',
+        'bouche bée',
+        'choqué',
+        'émoticône',
+        'épaté',
+        'incroyable',
+        'omd',
+        'oubli',
+        'surpris',
+        'visage avec la bouche ouverte',
+        'visage étonné'
     ],
     '😯': [
         'Visage purgé',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Visage Surprisé'
+        'Visage Surprisé',
+        'émoticône',
+        'incroyable',
+        'omd',
+        'sans voix',
+        'stupéfait',
+        'stupeur',
+        'surpris',
+        'visage',
+        'visage à la bouche ouverte',
+        'visage ébahi',
+        'visage sans voix'
     ],
     '😲': [
         'Face Électrisée',
@@ -577,7 +1171,16 @@ emojis_language[lang][2] = {
         'Wow',
         'Visage étourdi',
         'Visage ivre',
-        'Visage gastrique'
+        'Visage gastrique',
+        'choc',
+        'choqué',
+        'émoticône',
+        'étonné',
+        'impossible',
+        'incroyable',
+        'omd',
+        'stupéfait',
+        'visage'
     ],
     '😳': [
         'Visage vidé',
@@ -586,7 +1189,36 @@ emojis_language[lang][2] = {
         'Visage flottant',
         'Embarrassé',
         'Honte',
-        'Visage avec des yeux ouverts larges'
+        'Visage avec des yeux ouverts larges',
+        'chaud',
+        'comment',
+        'ébahi',
+        'émoticône',
+        'étonné',
+        'gêné',
+        'impressionné',
+        'incrédule',
+        'incroyable',
+        'quoi',
+        'rouge',
+        'visage qui rougit'
+    ],
+    '🫪': [
+        'Visage déformé',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'anxiété',
+        'bouffi',
+        'choc',
+        'gonflé',
+        'panique',
+        'surprise',
+        'vulnérabilité'
     ],
     '🥺': [
         'Visage de tête',
@@ -595,27 +1227,67 @@ emojis_language[lang][2] = {
         'mendicité',
         'Yeux brillants',
         'Simp',
-        'Visage avec les Yeux Pleading'
+        'Visage avec les Yeux Pleading',
+        'embarrassé',
+        'excuse',
+        'gros yeux',
+        'pardon',
+        'pitié',
+        's’il te plaît',
+        'supplication',
+        'supplie',
+        'visage implorant',
+        'yeux de chiens battus'
     ],
     '😦': [
         'Frowning Face avec bouche ouverte',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Anéantissement'
+        'Anéantissement',
+        'bouche',
+        'déçu',
+        'effrayé',
+        'émoticône',
+        'ouverte',
+        'peur',
+        'pris au dépourvu',
+        'surpris',
+        'visage',
+        'visage déçu avec bouche ouverte',
+        'visage mécontent avec bouche ouverte'
     ],
     '😧': [
-        'Anguished Face',
+        'Visage angoissé',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'angoisse',
+        'comment',
+        'émoticône',
+        'hein',
+        'mécontent',
+        'oubli',
+        'peur',
+        'quoi',
+        'stressé',
+        'surpris',
+        'terrifié'
     ],
     '😨': [
         'Effrayé',
         ':scared:',
         ':D::',
         'Visage effrayant',
-        'Surprise'
+        'Surprise',
+        'anxieux',
+        'apeuré',
+        'blême',
+        'émoticône',
+        'inquiet',
+        'peur',
+        'terrifié',
+        'visage'
     ],
     '😰': [
         'Visage angélique avec sueur',
@@ -623,21 +1295,51 @@ emojis_language[lang][2] = {
         'Visage bleu',
         'Visage inquiet',
         'Visage nerveux',
-        'Visage avec bouche ouverte et sueur froide'
+        'Visage avec bouche ouverte et sueur froide',
+        'aah',
+        'bleu',
+        'bouche bée',
+        'effrayé',
+        'émoticône',
+        'froid',
+        'mince',
+        'nerveux',
+        'peur bleue',
+        'sueurs froides',
+        'terrifié',
+        'visage anxieux avec goutte de sueur',
+        'visage en sueur bouche ouverte'
     ],
     '😥': [
         'Sad mais Retrait de la face',
         ':sad_but_relieved_face:',
         '::(:',
         'Sueur sourcil',
-        'Visage dissolu mais soulagé'
+        'Visage dissolu mais soulagé',
+        'déçu',
+        'émoticône',
+        'ouf',
+        'pfiou',
+        'soulagé',
+        'sueur',
+        'triste',
+        'visage déçu mais soulagé',
+        'visage triste mais soulagé'
     ],
     '😢': [
         'Visage pleurant',
         ':crying_face:',
         '::(:',
         'En pleurant',
-        'Déchirure'
+        'Déchirure',
+        'émoticône',
+        'horrible',
+        'larme',
+        'larmes',
+        'malheureux',
+        'pleurer',
+        'triste',
+        'visage qui pleure'
     ],
     '😭': [
         'Visage fort pleurant',
@@ -645,53 +1347,126 @@ emojis_language[lang][2] = {
         'Bawling',
         'En pleurant',
         'Larmes tristes',
-        'Sobbing'
+        'Sobbing',
+        'émoticône',
+        'larme',
+        'larmes',
+        'malheureux',
+        'pleurer',
+        'pleurs',
+        'sangloter',
+        'triste',
+        'visage',
+        'visage qui pleure à chaudes larmes'
     ],
     '😱': [
         'Cri de peur',
         ':face_screaming_in_fear:',
         'Accueil seul',
         'Cri',
-        'Visage hurlant'
+        'Visage hurlant',
+        'choqué',
+        'effrayé',
+        'Munch',
+        'omd',
+        'peur',
+        'surpris',
+        'terreur',
+        'visage',
+        'visage qui hurle de peur'
     ],
     '😖': [
         'Visage ConFondé',
         ':confounded_face:',
         'Bouche carquoisante',
-        'Visage Scrunché'
+        'Visage Scrunché',
+        'confus',
+        'déconcerté',
+        'émoticône',
+        'fâché',
+        'frustré',
+        'irrité',
+        'triste',
+        'visage',
+        'yeux fermés'
     ],
     '😣': [
         'Visage persistant',
         ':persevering_face:',
         'Visage sans défense',
-        'Yeux croustillés'
+        'Yeux croustillés',
+        'concentré',
+        'émoticône',
+        'mal de tête',
+        'migraine',
+        'persévérant',
+        'visage'
     ],
     '😞': [
         'Visage désavoué',
         ':disappointed_face:',
         '::(:',
         'Tristesse',
-        'format@@0 Sadface'
+        'format@@0 Sadface',
+        'abattu',
+        'affreux',
+        'découragé',
+        'déçu',
+        'émoticône',
+        'malheureux',
+        'tort',
+        'triste',
+        'visage'
     ],
     '😓': [
         'Descendre la face avec la sueur',
         ':downcast_face_with_sweat:',
         'Travail difficile',
         'Visage de la sueur triste',
-        'Visage avec sueur froide'
+        'Visage avec sueur froide',
+        'émoticône',
+        'froide',
+        'mal de tête',
+        'migraine',
+        'mince',
+        'ouf',
+        'peur',
+        'sueur',
+        'triste',
+        'visage',
+        'visage démoralisé avec goutte de sueur',
+        'visage et sueurs froides'
     ],
     '😩': [
         'Visage Weary',
         ':weary_face:',
         'Visage Détraqué',
-        'Muriers'
+        'Muriers',
+        'échec',
+        'émoticône',
+        'épuisé',
+        'faim',
+        'fatigué',
+        'mécontent',
+        'non',
+        'pleurer',
+        'sommeil',
+        'triste',
+        'visage',
+        'visage las'
     ],
     '😫': [
         'Visage fatigué',
         ':tired_face:',
         'Épuisé',
         'Fed Up',
-        'Visage Détraqué'
+        'Visage Détraqué',
+        'contrarié',
+        'émoticône',
+        'fatigue',
+        'mécontent',
+        'triste',
+        'visage'
     ],
     '😤': [
         'Visage avec la vapeur du nez',
@@ -700,7 +1475,16 @@ emojis_language[lang][2] = {
         'Frustré',
         'Visage fou',
         'Vaporisation',
-        'Pousser avec la colère'
+        'Pousser avec la colère',
+        'colère',
+        'émoticône',
+        'énervé',
+        'fâché',
+        'mécontent',
+        'triomphe',
+        'victoire',
+        'visage',
+        'visage avec fumée sortant des narines'
     ],
     '😡': [
         'Visage en mouvement',
@@ -710,13 +1494,33 @@ emojis_language[lang][2] = {
         'Visage Grumpy',
         'Visage fou',
         'Visage rouge',
-        ':red:'
+        ':red:',
+        'colère',
+        'émoticône',
+        'énervé',
+        'exaspéré',
+        'fâché',
+        'furieux',
+        'mécontent',
+        'rageur',
+        'rouge',
+        'rouge de colère',
+        'sourcils froncés',
+        'visage boudeur'
     ],
     '😠': [
         'Visage en colère',
         ':angry_face:',
         'En colère',
-        'Visage Grumpy'
+        'Visage Grumpy',
+        'colère',
+        'émoticône',
+        'exaspéré',
+        'fâché',
+        'frustré',
+        'mécontent',
+        'rageur',
+        'sourcils froncés'
     ],
     '🤬': [
         'Taillade',
@@ -729,21 +1533,60 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Visage avec symboles à la bouche',
         'Visage sérieux avec symboles recouvrant la bouche',
-        ':red:'
+        ':red:',
+        'censuré',
+        'colère',
+        'gros mots',
+        'insulter',
+        'insultes',
+        'jurer',
+        'juron',
+        'tête avec des symboles sur la bouche',
+        'visage avec des symboles dans la bouche'
     ],
     '🥲': [
         'Visage souriant avec larme',
-        ':smiling_face_with_tear:'
+        ':smiling_face_with_tear:',
+        'ému',
+        'fier',
+        'heureux',
+        'larme',
+        'reconnaissant',
+        'smiley',
+        'soulagé',
+        'souriant',
+        'touché',
+        'visage souriant avec une larme'
     ],
     '😮‍💨': [
         'Exaltation de la face',
         ':face_exhaling:',
-        'Cuire'
+        'Cuire',
+        'chuchoter',
+        'découragé',
+        'déçu',
+        'expiration',
+        'exténué',
+        'fatigué',
+        'siffler',
+        'souffler',
+        'soulagement',
+        'soupir',
+        'sursaut',
+        'visage expirant'
     ],
     '😵‍💫': [
         'Visage avec les yeux en spirale',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'confusion',
+        'étourdi',
+        'hagard',
+        'malade',
+        'nausée',
+        'ouh la la',
+        'tête qui tourne',
+        'visage aux yeux en spirales'
     ],
     '😶‍🌫️': [
         'Visage dans les nuages',
@@ -751,23 +1594,61 @@ emojis_language[lang][2] = {
         ':face_in_clouds:',
         'Brain Fog',
         'Oublié',
-        'Dommage'
+        'Dommage',
+        'brouillard',
+        'dans les nuages',
+        'distrait',
+        'visage dans le brouillard'
     ],
     '🥸': [
         'Visage déguisé',
-        ':disguised_face:'
+        ':disguised_face:',
+        'déguisement',
+        'espion',
+        'faux nez',
+        'grimer',
+        'incognito',
+        'lunettes',
+        'moustache',
+        'postiche',
+        'smiley',
+        'sourcils ébouriffés'
     ],
     '🫠': [
         'Fondu du visage',
-        ':melting_face:'
+        ':melting_face:',
+        'disparaître',
+        'fondre',
+        'gêne',
+        'liquéfié',
+        'liquide',
+        'sarcasme',
+        'se dissoudre',
+        'visage qui fond'
     ],
     '🫢': [
         'Visage aux yeux ouverts et à la bouche',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'choqué',
+        'embarrassé',
+        'étonné',
+        'gêné',
+        'impressionné',
+        'stupéfait',
+        'surpris',
+        'visage avec yeux ouverts et main sur la bouche'
     ],
     '🫣': [
         'Visage à l\'œil étincelant',
-        ':face_with_peeking_eye:'
+        ':face_with_peeking_eye:',
+        'captivé',
+        'effrayé',
+        'fasciné',
+        'jeter un coup d’œil',
+        'regarder fixement',
+        'se cacher',
+        'timide',
+        'visage qui regarde entre ses doigts'
     ],
     '🫡': [
         'Visage de salut',
@@ -775,32 +1656,95 @@ emojis_language[lang][2] = {
         'Militaire',
         'Armée',
         'FRAF',
-        'Navy'
+        'Navy',
+        'bonne chance',
+        'compris',
+        'OK',
+        'oui',
+        'respect',
+        'salut',
+        'visage qui fait un salut militaire'
     ],
     '🫥': [
         'Face de ligne en pointillé',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'déprimé',
+        'disparaître',
+        'introverti',
+        'invisible',
+        'se cacher',
+        'visage en pointillés'
     ],
     '🫤': [
         'Visage avec bouche diagonale',
-        ':face_with_diagonal_mouth:'
+        ':face_with_diagonal_mouth:',
+        'bof',
+        'confus',
+        'déçu',
+        'euh',
+        'frustration',
+        'incertain',
+        'sceptique',
+        'visage avec bouche en diagonale'
     ],
     '🥹': [
         'Larmes du dos maintenues',
-        ':face_holding_back_tears:'
+        ':face_holding_back_tears:',
+        'admiration',
+        'ému',
+        'fierté',
+        'gratitude',
+        'larmes de joie',
+        'pleurs',
+        'retenir ses larmes',
+        'triste',
+        'visage retenant ses larmes'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Visage secoué',
+        ':shaking_face:',
+        'choc',
+        'étourdi',
+        'fou',
+        'omg',
+        'ouah',
+        'panique',
+        'secoué',
+        'surprenant',
+        'tremblement',
+        'tremblement de terre',
+        'vibration'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Tête secouée horizontalement',
+        ':head_shaking_horizontally:',
+        'non',
+        'secouer'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Tête secouée verticalement',
+        ':head_shaking_vertically:',
+        'hochement de tête',
+        'oui'
+    ],
+    '🫩': [
+        'Visage avec des valises sous les yeux',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'ensommeilé',
+        'épuisé',
+        'fatigué',
+        'sommeil'
     ],
     '😈': [
         'Visage souriant avec des cornes',
@@ -810,7 +1754,13 @@ emojis_language[lang][2] = {
         'Diable heureux',
         'Diable violet',
         'Diable rouge',
-        ':purple:'
+        ':purple:',
+        'cornes',
+        'émoticône',
+        'fâché',
+        'fantastique',
+        'sourire',
+        'visage'
     ],
     '👿': [
         'Face en colère avec des cornes',
@@ -821,30 +1771,65 @@ emojis_language[lang][2] = {
         'Gobelin violet',
         'Diable triste',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'démon',
+        'diablotin',
+        'émoticône',
+        'fantastique',
+        'malicieux',
+        'mauvais',
+        'visage',
+        'visage en colère avec des cornes'
     ],
     '🤡': [
         'Visage de clown',
         ':clown_face:',
         'Clown effrayant',
         'Clown du mal',
-        'Clown effrayant'
+        'clown',
+        'émoticône',
+        'maquillage',
+        'visage'
     ],
     '👽': [
         'Alien',
         ':alien:',
-        'ET'
+        'ET',
+        'créature',
+        'émoticône',
+        'espace',
+        'extraterrestre',
+        'monstre',
+        'ovni',
+        'science-fiction',
+        'visage'
     ],
     '👾': [
         'Monstre alien',
         ':alien_monster:',
         'Envahisseur de l\'espace',
-        'Monstre de jeu vidéo'
+        'Monstre de jeu vidéo',
+        'alien',
+        'créature',
+        'envahisseur',
+        'espace',
+        'extraterrestre',
+        'fantastique',
+        'jeu vidéo',
+        'monstre',
+        'monstre de l’espace',
+        'ovni',
+        'pixels'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Visage de robot'
+        'Visage de robot',
+        'androïde',
+        'automate',
+        'machine',
+        'monstre',
+        'visage'
     ],
     '👹': [
         'Ogre',
@@ -853,12 +1838,27 @@ emojis_language[lang][2] = {
         'Oni',
         'Monstre Rouge',
         'Ogres japonais',
-        ':red:'
+        ':red:',
+        'créature',
+        'effrayant',
+        'fantastique',
+        'japonais',
+        'monstre'
     ],
     '👻': [
         'Fantôme',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'blague',
+        'bouh',
+        'créature',
+        'effrayant',
+        'fantastique',
+        'hanter',
+        'monstre',
+        'peur',
+        'visage',
+        'visage de fantôme'
     ],
     '🗣️': [
         'Tête parlante',
@@ -867,7 +1867,10 @@ emojis_language[lang][2] = {
         'Cri',
         'En criant',
         'Tête parlante dans la Silhouette',
-        ':blue:'
+        ':blue:',
+        'parler',
+        'silhouette',
+        'tête qui parle'
     ],
     '👤': [
         'Poussière dans la Silhouette',
@@ -876,12 +1879,25 @@ emojis_language[lang][2] = {
         'Silhouette',
         'Utilisateur',
         'Silhouette de la personne',
-        ':blue:'
+        ':blue:',
+        'buste',
+        'mystère',
+        'silhouette de buste'
     ],
     '🫂': [
         'Des gens en train de se câliner',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'accolade',
+        'amitié',
+        'au revoir',
+        'bonjour',
+        'câlin',
+        'embrassades',
+        'étreinte',
+        'gratitude',
+        'merci',
+        'personne'
     ],
     '👥': [
         'Busts dans la Silhouette',
@@ -890,7 +1906,18 @@ emojis_language[lang][2] = {
         'Silhouettes',
         'Utilisateurs',
         'Silhouette de deux personnes',
-        ':blue:'
+        ':blue:',
+        'amis',
+        'bff',
+        'bustes',
+        'gens',
+        'meilleur ami',
+        'meilleure amie',
+        'meilleures amies',
+        'meilleurs amis',
+        'personnes',
+        'silhouettes de bustes',
+        'tout le monde'
     ]
 };
 /*people*/
@@ -899,32 +1926,69 @@ emojis_language[lang][3] = {
         'Bébé',
         ':baby:',
         'Enfant',
-        'Enfant'
+        'émoticône',
+        'enceinte',
+        'nouveau-né',
+        'petit'
     ],
     '🧒{{skin_tone}}': [
         'Enfant',
         ':child:',
-        'Sexe enfant neutre'
+        'Sexe enfant neutre',
+        'genre neutre',
+        'jeune',
+        'non-genré'
     ],
     '👧{{skin_tone}}': [
         'Fille',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'couettes',
+        'émoticône',
+        'enfant',
+        'grands yeux',
+        'jeune',
+        'nattes',
+        'personne',
+        'petite fille',
+        'tresses',
+        'vierge',
+        'visage',
+        'zodiaque'
+    ],
+    '👦{{skin_tone}}': [
+        'Garçon',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'émoticône',
+        'enfant',
+        'jeune',
+        'personne'
     ],
     '🧑{{skin_tone}}': [
         'Personne',
         ':person:',
         'Sexe Neutre Adulte',
         'Adulte',
-        ':person:'
+        'genre neutre',
+        'non-genré'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Personne barbue',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'barbe',
+        'barbu',
+        'personne avec une barbe'
     ],
     '🧑{{skin_tone}}‍🦰': [
         'Personne : Cheveux rouges',
@@ -932,38 +1996,65 @@ emojis_language[lang][3] = {
         'Personne de Ginger',
         'Roux de la personne',
         'Personne avec des cheveux rouges',
-        ':person:'
+        ':person:',
+        'adulte',
+        'cheveux roux',
+        'genre neutre',
+        'non-genré'
     ],
     '🧑{{skin_tone}}‍🦱': [
         'Personne: Cheveux bouclés',
         ':person_curly_hair:',
         'Personne aux cheveux bouclés',
-        ':person:'
+        ':person:',
+        'adulte',
+        'cheveux bouclés',
+        'genre neutre',
+        'non-genré'
     ],
     '🧑{{skin_tone}}‍🦳': [
         'Personne: Cheveux blancs',
         ':person_white_hair:',
         'Personne aux cheveux gris',
-        ':person:'
+        ':person:',
+        'adulte',
+        'cheveux blancs',
+        'genre neutre',
+        'non-genré'
     ],
     '🧑{{skin_tone}}‍🦲': [
         'Personne : Chauve',
         ':person_bald:',
         'Personne sans cheveux',
-        ':person:'
+        ':person:',
+        'adulte',
+        'chauve',
+        'genre neutre',
+        'non-genré'
     ],
     '👱{{skin_tone}}': [
         'Personne: Cheveux blonds',
         ':person_blond_hair:',
         'Personnes avec des cheveux Blonde',
-        ':person:'
+        ':person:',
+        'blond',
+        'cheveux',
+        'garçon',
+        'homme',
+        'humain',
+        'personne blonde',
+        'tête',
+        'visage'
     ],
     '👨{{skin_tone}}': [
         'Homme',
         ':man:',
-        'Homme',
         'Homme de Moustache',
-        ':man:'
+        'ami',
+        'garçon',
+        'personne',
+        'petit ami',
+        'pote'
     ],
     '🧔{{skin_tone}}‍♂️': [
         'Homme : Barbe',
@@ -971,7 +2062,8 @@ emojis_language[lang][3] = {
         'Barbe',
         'Homme barbé',
         'Personne Barbée',
-        ':man:'
+        ':man:',
+        'homme barbu'
     ],
     '👨{{skin_tone}}‍🦰': [
         'Homme : Cheveux rouges',
@@ -979,46 +2071,79 @@ emojis_language[lang][3] = {
         'Gingembre',
         'Man Redhead',
         'Homme aux cheveux rouges',
-        ':man:'
+        ':man:',
+        'ami',
+        'cheveux roux',
+        'garçon',
+        'homme',
+        'personne',
+        'petit ami',
+        'pote'
     ],
     '👨{{skin_tone}}‍🦱': [
         'Homme : Cheveux bouclés',
         ':man_curly_hair:',
         'Homme avec cheveux bouclés',
-        ':man:'
+        ':man:',
+        'ami',
+        'cheveux bouclés',
+        'garçon',
+        'homme',
+        'personne',
+        'petit ami',
+        'pote'
     ],
     '👨{{skin_tone}}‍🦳': [
         'Homme : Cheveux blancs',
         ':man_white_hair:',
         'Homme avec cheveux gris',
-        ':man:'
+        ':man:',
+        'ami',
+        'cheveux blancs',
+        'garçon',
+        'homme',
+        'personne',
+        'petit ami',
+        'pote'
     ],
     '👨{{skin_tone}}‍🦲': [
         'Homme : Chauve',
         ':man_bald:',
         'Homme sans cheveux',
-        ':man:'
+        ':man:',
+        'ami',
+        'chauve',
+        'garçon',
+        'homme',
+        'personne',
+        'petit ami',
+        'pote'
     ],
     '👱{{skin_tone}}‍♂️': [
         'Homme : Cheveux blonds',
         ':man_blond_hair:',
         'Homme avec cheveux Blonde',
-        ':man:'
+        ':man:',
+        'blond',
+        'cheveux',
+        'homme blond'
     ],
     '👩{{skin_tone}}': [
         'Femme',
         ':woman:',
-        'Femme',
         'Dame',
         'Femme jaune',
-        ':woman:'
+        'blonde',
+        'coupe de cheveux',
+        'personne'
     ],
     '🧔{{skin_tone}}‍♀️': [
         'Femme: Barbe',
         ':woman_beard:',
         'Barbe',
         'Femme Barbée',
-        ':woman:'
+        ':woman:',
+        'femme barbue'
     ],
     '👩{{skin_tone}}‍🦰': [
         'Femme: Cheveux rouges',
@@ -1026,31 +2151,55 @@ emojis_language[lang][3] = {
         'Ginger Femme',
         'Woman Redhead',
         'Femme aux cheveux rouges',
-        ':woman:'
+        ':woman:',
+        'blonde',
+        'cheveux roux',
+        'coupe de cheveux',
+        'femme',
+        'personne'
     ],
     '👩{{skin_tone}}‍🦱': [
         'Femme: Cheveux frisés',
         ':woman_curly_hair:',
         'Femme avec cheveux bouclés',
-        ':woman:'
+        ':woman:',
+        'blonde',
+        'cheveux bouclés',
+        'coupe de cheveux',
+        'femme',
+        'personne'
     ],
     '👩{{skin_tone}}‍🦳': [
         'Femme: Cheveux blancs',
         ':woman_white_hair:',
         'Femme aux cheveux gris',
-        ':woman:'
+        ':woman:',
+        'blonde',
+        'cheveux blancs',
+        'coupe de cheveux',
+        'femme',
+        'personne'
     ],
     '👩{{skin_tone}}‍🦲': [
         'Femme: Chauve',
         ':woman_bald:',
         'Femme sans cheveux',
-        ':woman:'
+        ':woman:',
+        'blonde',
+        'chauve',
+        'coupe de cheveux',
+        'femme',
+        'personne'
     ],
     '👱{{skin_tone}}‍♀️': [
         'Femme: Cheveux blonds',
         ':woman_blond_hair:',
         'Femme aux cheveux blonds',
-        ':woman:'
+        ':woman:',
+        'blonde',
+        'cheveux',
+        'femme',
+        'personne'
     ],
     '👴{{skin_tone}}': [
         'Homme plus ancien',
@@ -1059,25 +2208,46 @@ emojis_language[lang][3] = {
         'Homme aîné',
         'Grandpa',
         'Vieux homme',
-        ':man:'
+        ':man:',
+        'âgé',
+        'chauve',
+        'émoticône',
+        'grand-père',
+        'homme',
+        'papi',
+        'personne',
+        'personne âgée',
+        'sage',
+        'vieux monsieur'
     ],
     '👵{{skin_tone}}': [
         'Femme âgée',
         ':older_woman:',
         ':older:',
-        'Femme âgée',
         'Grand-mère',
         'Nanna',
         'Vielle Dame',
         'Vielle Femme',
-        ':woman:'
+        ':woman:',
+        'âgée',
+        'blonde',
+        'dame',
+        'émoticône',
+        'femme',
+        'mamie',
+        'personne',
+        'sage'
     ],
     '🧓{{skin_tone}}': [
         'Personne âgée',
         ':older_person:',
         ':older:',
         'Sexe Neutre Adulte',
-        ':person:'
+        ':person:',
+        'adulte',
+        'âgé',
+        'genre neutre',
+        'non-genré'
     ],
     '👼{{skin_tone}}': [
         'Bébé Ange',
@@ -1085,32 +2255,60 @@ emojis_language[lang][3] = {
         'Ange',
         'Cherub',
         'Cupidon',
-        'Rôle'
+        'Rôle',
+        'ailes',
+        'auréole',
+        'bébé',
+        'église',
+        'émoticône',
+        'fantastique',
+        'visage'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Père Noël',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'bonnet',
+        'fêtes',
+        'magie',
+        'noël',
+        'père',
+        'Santa Claus',
+        'tradition'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Mère Noël',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'bonnet',
+        'fêtes',
+        'mère',
+        'Noël',
+        'Santa'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Santa',
         ':mx_clause:',
         'Personne de Noël',
-        ':person:'
+        ':person:',
+        'joyeux Noël',
+        'noël',
+        'Papa Noël',
+        'Père Noël',
+        'personne',
+        'Saint-Nicolas'
     ],
     '🤴{{skin_tone}}': [
         'Prince',
         ':price:',
-        ':man:'
+        ':man:',
+        'couronne',
+        'royal',
+        'royauté'
     ],
     '👸{{skin_tone}}': [
         'Princesse',
@@ -1118,12 +2316,22 @@ emojis_language[lang][3] = {
         'Fille Blonde',
         'Fille avec couronne',
         'Fille avec Tiara',
-        ':woman:'
+        ':woman:',
+        'conte de fées',
+        'couronne',
+        'fantastique',
+        'personne',
+        'reine'
     ],
     '🫅{{skin_tone}}': [
         'Personne avec couronne',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'monarque',
+        'noble',
+        'personne avec une couronne',
+        'royal',
+        'royauté'
     ],
     '👳{{skin_tone}}‍♂️': [
         'Homme Portant un Turban',
@@ -1133,7 +2341,9 @@ emojis_language[lang][3] = {
         'Musulmans',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'homme',
+        'homme en turban'
     ],
     '👳{{skin_tone}}‍♀️': [
         'Turban portatif féminin',
@@ -1143,7 +2353,10 @@ emojis_language[lang][3] = {
         'Musulmans',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme avec turban',
+        'femme en turban'
     ],
     '👳{{skin_tone}}': [
         'Personnes qui portent un Turban',
@@ -1153,7 +2366,12 @@ emojis_language[lang][3] = {
         'Musulmans',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'homme avec turban',
+        'oriental',
+        'personne avec turban',
+        'personne en turban',
+        'visage'
     ],
     '👲{{skin_tone}}': [
         'Personne avec un chapeau crânien',
@@ -1161,32 +2379,47 @@ emojis_language[lang][3] = {
         'Homme asiatique',
         'Homme avec casquette chinoise',
         'Homme avec Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'casquette mao',
+        'chapeau',
+        'homme'
     ],
     '🧕{{skin_tone}}': [
         'Femme avec foulard',
         ':woman_with_headscarf:',
         'Hijab',
         'Personne avec foulard',
-        ':woman:'
+        ':woman:',
+        'bandana',
+        'femme avec un voile',
+        'foulard',
+        'mantilla',
+        'tichel',
+        'voile'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Homme à Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Homme en costume',
-        'Mariage',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
         'Femme à Tuxedo',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Femme en costume',
         'Mariage',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme en smoking',
+        'smoking'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Homme à Tuxedo',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Homme en costume',
+        'Mariage',
+        ':man:',
+        'homme',
+        'homme en smoking',
+        'smoking'
     ],
     '🤵{{skin_tone}}': [
         'Personne à Tuxedo',
@@ -1195,7 +2428,13 @@ emojis_language[lang][3] = {
         'Groom',
         'Personne en costume',
         'Mariage',
-        ':person:'
+        ':person:',
+        'élégant',
+        'homme',
+        'marié',
+        'personne en smoking',
+        'personne mariée',
+        'smoking'
     ],
     '👰{{skin_tone}}‍♂️': [
         'Homme avec voile',
@@ -1203,8 +2442,9 @@ emojis_language[lang][3] = {
         ':veil:',
         'Mariage',
         'Époux',
-        'Mariage',
-        ':man:'
+        ':man:',
+        'homme',
+        'voile'
     ],
     '👰{{skin_tone}}‍♀️': [
         'Femme avec voile',
@@ -1213,45 +2453,94 @@ emojis_language[lang][3] = {
         'Mariage',
         'Épouse',
         'Épouse de Voile',
-        'Mariage',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'voile'
     ],
     '👰{{skin_tone}}': [
         'Personne avec le Voile',
         ':person_with_veil:',
         ':veil:',
         'Mariage',
-        'Mariage',
-        ':person:'
+        ':person:',
+        'mariée',
+        'mariée avec voile',
+        'personne mariée avec voile',
+        'voile'
     ],
     '👨{{skin_tone}}‍🍼': [
         'Bébé nourrissant de l\'homme',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'allaitement',
+        'bébé',
+        'biberon',
+        'homme',
+        'homme allaitant un bébé',
+        'nouveau-né',
+        'papa',
+        'père',
+        'personne'
     ],
     '👩{{skin_tone}}‍🍼': [
         'Bébé nourri par la femme',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'allaitement',
+        'bébé',
+        'biberon',
+        'femme',
+        'femme allaitant un bébé',
+        'maman',
+        'mère',
+        'nounou',
+        'nouveau-né',
+        'personne'
     ],
     '🧑{{skin_tone}}‍🍼': [
         'Bébé nourrisson',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'allaitement',
+        'bébé',
+        'biberon',
+        'homme',
+        'maman',
+        'mère',
+        'nounou',
+        'nouveau-né',
+        'papa',
+        'père',
+        'personne',
+        'personne allaitant un bébé'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'assassin',
+        'combat',
+        'furtif',
+        'guerrier',
+        'masqué',
+        'personne',
+        'sabre',
+        'secret',
+        'soldat'
     ],
     '🫃{{skin_tone}}': [
         'Homme enceinte',
         ':pregnant_man:',
         ':pregnant:',
         'Grossesse',
-        ':man:'
+        ':man:',
+        'enceinte',
+        'homme enceint',
+        'personne enceinte',
+        'trop mangé',
+        'ventre'
     ],
     '🤰{{skin_tone}}': [
         'Femme enceinte',
@@ -1259,56 +2548,117 @@ emojis_language[lang][3] = {
         ':pregnant:',
         'Grossesse',
         'Dame enceinte',
-        ':woman:'
+        ':woman:',
+        'enceinte',
+        'femme'
     ],
     '🫄{{skin_tone}}': [
         'Personne enceinte',
         ':pregnant_person:',
         ':pregnant:',
         'Grossesse',
-        ':person:'
+        ':person:',
+        'enceinte',
+        'trop mangé',
+        'ventre'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Allaitement',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'bébé',
+        'maman',
+        'nourrice',
+        'nourrir le bébé',
+        'sein',
+        'soins'
     ],
     '🦸{{skin_tone}}‍♂️': [
         'Superhéros homme',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'bien',
+        'héros',
+        'homme',
+        'super-héros homme',
+        'super-pouvoir'
     ],
     '🦸{{skin_tone}}‍♀️': [
         'Superhéros Femme',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'bien',
+        'femme',
+        'héroïne',
+        'héros',
+        'super-héroïne',
+        'super-pouvoir'
     ],
     '🦸{{skin_tone}}': [
         'Superhéros de la personne',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'bien',
+        'cape',
+        'force',
+        'heroïne',
+        'héroïne',
+        'héros',
+        'personnage',
+        'sauver le monde',
+        'super pouvoir',
+        'super-héros',
+        'super-pouvoir',
+        'superhéros',
+        'superman',
+        'vengeur',
+        'voler'
     ],
     '🦹{{skin_tone}}‍♂️': [
         'Supervilain homme',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'criminel',
+        'homme',
+        'mal',
+        'méchant',
+        'super-pouvoir',
+        'super-vilain homme'
     ],
     '🦹{{skin_tone}}‍♀️': [
         'Supervilain femme',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'criminelle',
+        'femme',
+        'mal',
+        'méchante',
+        'super-pouvoir',
+        'super-vilain femme'
     ],
     '🦹{{skin_tone}}': [
         'Super-méchant',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'cape',
+        'criminel',
+        'déguisement',
+        'diabolique',
+        'mal',
+        'mauvais',
+        'méchant',
+        'personnage',
+        'super pouvoir',
+        'super vilain',
+        'super-pouvoir',
+        'super-vilain'
     ],
     '🧙{{skin_tone}}‍♂️': [
         'Mage de l\'homme',
@@ -1316,64 +2666,107 @@ emojis_language[lang][3] = {
         ':mage:',
         'Sorcerer',
         'Assistant',
-        ':man:'
+        ':man:',
+        'mage homme',
+        'magicien',
+        'sorcier'
     ],
     '🧙{{skin_tone}}‍♀️': [
         'Mage Femme',
         ':woman_mage:',
         ':mage:',
         'Sorcière',
-        'Sorcière',
         'Assistant',
-        ':woman:'
+        ':woman:',
+        'ensorceleuse'
     ],
     '🧙{{skin_tone}}': [
         'Mage de personne',
         ':person_mage:',
         ':mage:',
         'Assistant',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'chapeau',
+        'enchantement',
+        'ensorceleur',
+        'envoûtement',
+        'jeu de rôle',
+        'mage',
+        'magicien',
+        'personnage',
+        'sorcier',
+        'sorcière',
+        'sortilège'
     ],
     '🧚{{skin_tone}}‍♂️': [
         'Fée de l\'homme',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'féetaud',
+        'Obéron',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
         'Fée féminine',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'fée',
+        'Titania'
     ],
     '🧚{{skin_tone}}': [
         'Fée de personne',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'ailes',
+        'déguisement',
+        'fée',
+        'Fée clochette',
+        'féerie',
+        'magie',
+        'Obéron',
+        'personnage féérique',
+        'Puck',
+        'Titania',
+        'voler'
     ],
     '🧛{{skin_tone}}‍♂️': [
         'Vampire homme',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'mort-vivant'
     ],
     '🧛{{skin_tone}}‍♀️': [
         'Vampire féminin',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'morte-vivante',
+        'vampire femme'
     ],
     '🧛{{skin_tone}}': [
         'Vampire de personne',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'canines',
+        'cape',
+        'conte',
+        'déguisement',
+        'dents',
+        'dracula',
+        'halloween',
+        'mort-vivant',
+        'personnage',
+        'sang',
+        'vampire'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Triton',
         ':merman:',
         'Merboy',
         ':man:'
@@ -1385,47 +2778,80 @@ emojis_language[lang][3] = {
         ':woman:'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Créature aquatique',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'ariel',
+        'folklore',
+        'mer',
+        'océan',
+        'personnage',
+        'petite sirène',
+        'queue de poisson',
+        'sirène',
+        'trident',
+        'triton'
     ],
     '🧝{{skin_tone}}‍♂️': [
         'Elfe de l\'homme',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'elfe homme',
+        'magique'
     ],
     '🧝{{skin_tone}}‍♀️': [
         'Elfe Femme',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'magique'
     ],
     '🧝{{skin_tone}}': [
         'Elfe de personne',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'conte',
+        'elf',
+        'elfe',
+        'le seigneur des anneaux',
+        'legolas',
+        'magique',
+        'oreilles',
+        'personnage'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Génie homme',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'djinn'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Génie femme',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'djinn'
     ],
     '🧞': [
         'Génie de personne',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'aladin',
+        'djinn',
+        'génie',
+        'homme génie',
+        'lampe magique',
+        'magie',
+        'personnage',
+        'souhait',
+        'voeu',
+        'vœu'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
+    '🕵{{skin_tone}}‍♂️': [
         'Détective de l\'homme',
         ':man_detective:',
         ':detective:',
@@ -1436,9 +2862,13 @@ emojis_language[lang][3] = {
         'Sleuth ou Espion',
         '007',
         'Inspecteur',
-        ':man:'
+        ':man:',
+        'détective',
+        'enquêteur',
+        'espion',
+        'homme'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
+    '🕵{{skin_tone}}‍♀️': [
         'Détective Femme',
         ':woman_detective:',
         ':detective:',
@@ -1449,7 +2879,12 @@ emojis_language[lang][3] = {
         'Sleuth ou Espion',
         '007',
         'Inspecteur',
-        ':woman:'
+        ':woman:',
+        'détective',
+        'enquêteuse',
+        'enquêtrice',
+        'espionne',
+        'femme'
     ],
     '🕵{{skin_tone}}': [
         'Détective de personne',
@@ -1462,7 +2897,11 @@ emojis_language[lang][3] = {
         'Sleuth ou Espion',
         '007',
         'Inspecteur',
-        ':person:'
+        ':person:',
+        'détective',
+        'enquêteur',
+        'espion',
+        'homme'
     ],
     '💂{{skin_tone}}‍♂️': [
         'Homme : Garde',
@@ -1470,7 +2909,9 @@ emojis_language[lang][3] = {
         ':guard:',
         'Garde britannique',
         'Garde des pieds',
-        ':man:'
+        ':man:',
+        'garde',
+        'homme'
     ],
     '💂{{skin_tone}}‍♀️': [
         'Femme : Garde',
@@ -1478,7 +2919,13 @@ emojis_language[lang][3] = {
         ':guard:',
         'Garde britannique',
         'Garde des pieds',
-        ':woman:'
+        ':woman:',
+        'Buckingham Palace',
+        'casque',
+        'femme',
+        'garde',
+        'Londres',
+        'métier'
     ],
     '💂{{skin_tone}}': [
         'Personne: Garde',
@@ -1486,7 +2933,12 @@ emojis_language[lang][3] = {
         ':guard:',
         'Garde britannique',
         'Garde des pieds',
-        ':person:'
+        ':person:',
+        'Buckingham Palace',
+        'casque',
+        'garde',
+        'garde homme',
+        'Londres'
     ],
     '👮{{skin_tone}}‍♂️': [
         'Officier de Police',
@@ -1494,8 +2946,10 @@ emojis_language[lang][3] = {
         ':police_officer:',
         'Policier',
         'Police',
-        'Policier',
-        ':man:'
+        ':man:',
+        'flic',
+        'homme',
+        'officier'
     ],
     '👮{{skin_tone}}‍♀️': [
         'Policier Femme',
@@ -1504,7 +2958,17 @@ emojis_language[lang][3] = {
         'Policier',
         'Police',
         'Femme de police',
-        ':woman:'
+        ':woman:',
+        'autorité',
+        'femme',
+        'flic',
+        'loi',
+        'métier',
+        'officier',
+        'personne',
+        'policière',
+        'tenue',
+        'uniforme'
     ],
     '👮{{skin_tone}}': [
         'Officier de Police',
@@ -1512,62 +2976,116 @@ emojis_language[lang][3] = {
         ':police_officer:',
         'Policier',
         'Police',
-        ':person:'
+        ':person:',
+        'autorité',
+        'flic',
+        'homme',
+        'loi',
+        'métier',
+        'officier',
+        'personne',
+        'tenue',
+        'uniforme'
     ],
     '👨{{skin_tone}}‍🚒': [
         'Pompiers d\'homme',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'camion de pompiers',
+        'casque',
+        'casque de pompier',
+        'homme',
+        'métier',
+        'pompier'
     ],
     '👩{{skin_tone}}‍🚒': [
         'Femme pompière',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'camion de pompiers',
+        'casque',
+        'femme',
+        'métier',
+        'pompier'
     ],
     '🧑{{skin_tone}}‍🚒': [
         'Personne pompier',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'camion de pompiers',
+        'pompier'
     ],
     '👨{{skin_tone}}‍✈️': [
         'Pilote Homme',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'avion',
+        'homme',
+        'métier',
+        'pilote'
     ],
     '👩{{skin_tone}}‍✈️': [
         'Pilote Femme',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'avion',
+        'femme',
+        'métier',
+        'pilote'
     ],
     '🧑{{skin_tone}}‍✈️': [
         'Pilote de personne',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'avion',
+        'pilote'
     ],
     '👨{{skin_tone}}‍💻': [
         'Homme Technologue',
         ':man_technologist:',
         ':technologist:',
-        'Homme Technologue',
-        ':man:'
+        ':man:',
+        'codeur',
+        'développeur',
+        'homme',
+        'informaticien',
+        'inventeur',
+        'logiciels',
+        'métier',
+        'technologie'
     ],
     '👩{{skin_tone}}‍💻': [
         'Femme technologue',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'codeuse',
+        'développeuse',
+        'femme',
+        'informaticienne',
+        'inventrice',
+        'logiciels',
+        'métier',
+        'technologie'
     ],
     '🧑{{skin_tone}}‍💻': [
         'Technologue de personne',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'développeur',
+        'développeuse',
+        'informaticien',
+        'informaticien (tous genres)',
+        'informaticienne',
+        'logiciels',
+        'technologie'
     ],
     '👨{{skin_tone}}‍🎤': [
         'Chanteur d\'homme',
@@ -1575,94 +3093,185 @@ emojis_language[lang][3] = {
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'acteur',
+        'artiste',
+        'chanteur',
+        'homme',
+        'métier',
+        'rock',
+        'rockeur',
+        'star'
     ],
     '👩{{skin_tone}}‍🎤': [
         'Chanteur Femme',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'actrice',
+        'artiste',
+        'chanteuse',
+        'femme',
+        'métier',
+        'rock',
+        'rockeuse',
+        'star'
     ],
     '🧑{{skin_tone}}‍🎤': [
         'Chanteur de personne',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'artiste',
+        'chanteur',
+        'chanteur (tous genres)',
+        'chanteuse',
+        'rock',
+        'star'
     ],
     '👨{{skin_tone}}‍🎨': [
         'Artiste homme',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'artiste',
+        'homme',
+        'métier',
+        'palette',
+        'peintre'
     ],
     '👩{{skin_tone}}‍🎨': [
         'Artiste féminine',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'artiste',
+        'femme',
+        'métier',
+        'palette',
+        'peintre'
     ],
     '🧑{{skin_tone}}‍🎨': [
         'Artiste',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'palette'
     ],
     '👷{{skin_tone}}‍♂️': [
         'Employé de la construction d\'homme',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'bâtiment',
+        'homme',
+        'ouvrier',
+        'ouvrier du bâtiment'
     ],
     '👷{{skin_tone}}‍♀️': [
         'Travailleur de la construction féminine',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'bâtiment',
+        'casque',
+        'casque de chantier',
+        'chantier',
+        'femme',
+        'métier',
+        'ouvrier du bâtiment femme',
+        'ouvrière',
+        'ouvrière du bâtiment'
     ],
     '👷{{skin_tone}}': [
         'Employé de la construction',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'bâtiment',
+        'BTP',
+        'casque',
+        'chantier',
+        'construction',
+        'homme',
+        'métier',
+        'ouvrier',
+        'personne',
+        'personnel du bâtiment',
+        'réparer'
     ],
     '👨{{skin_tone}}‍🚀': [
         'Astronaute homme',
         ':man_astronaut:',
         ':astronaut:',
         'Cosmonaute de l\'homme',
-        ':man:'
+        ':man:',
+        'astronaute',
+        'casque',
+        'cosmonaute',
+        'espace',
+        'fusée',
+        'homme',
+        'métier',
+        'spationaute'
     ],
     '👩{{skin_tone}}‍🚀': [
         'Astronaute féminine',
         ':woman_astronaut:',
         ':astronaut:',
         'Cosmonaute des Femmes',
-        ':woman:'
+        ':woman:',
+        'astronaute',
+        'casque',
+        'cosmonaute',
+        'espace',
+        'femme',
+        'fusée',
+        'métier',
+        'spationaute'
     ],
     '🧑{{skin_tone}}‍🚀': [
         'Astronaute',
         ':person_astronaut:',
         ':astronaut:',
         'Cosmonaute de personne',
-        ':person:'
+        ':person:',
+        'fusée'
     ],
     '👨{{skin_tone}}‍🔬': [
         'Homme Scientifique',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'biologiste',
+        'chimiste',
+        'homme',
+        'ingénieur',
+        'mathématicien',
+        'métier',
+        'physicien',
+        'scientifique'
     ],
     '👩{{skin_tone}}‍🔬': [
         'Femme scientifique',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'biologiste',
+        'chimiste',
+        'femme',
+        'ingénieure',
+        'mathématicienne',
+        'métier',
+        'physicienne',
+        'scientifique'
     ],
     '🧑{{skin_tone}}‍🔬': [
         'Scientifique',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'chimiste'
     ],
     '👨{{skin_tone}}‍💼': [
         'Employé du bureau',
@@ -1670,7 +3279,15 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'PDG',
         'Entrepreneur',
-        ':man:'
+        ':man:',
+        'affaires',
+        'architecte',
+        'bureau',
+        'cadre',
+        'directeur',
+        'employé de bureau',
+        'homme',
+        'métier'
     ],
     '👩{{skin_tone}}‍💼': [
         'Travailleur de bureau féminin',
@@ -1678,7 +3295,15 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Entrepreneur',
         'PDG',
-        ':woman:'
+        ':woman:',
+        'affaires',
+        'architecte',
+        'bureau',
+        'cadre',
+        'directrice',
+        'employée de bureau',
+        'femme',
+        'métier'
     ],
     '🧑{{skin_tone}}‍💼': [
         'Employé du bureau',
@@ -1686,43 +3311,90 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Entreprise',
         'PDG',
-        ':person:'
+        ':person:',
+        'affaires',
+        'architecte',
+        'bureau',
+        'employé de bureau',
+        'employé de bureau (tous genres)',
+        'employée de bureau'
     ],
     '👨{{skin_tone}}‍🏭': [
         'Employé de l\'usine de l\'homme',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'assemblage',
+        'homme',
+        'industrie',
+        'métier',
+        'montage',
+        'ouvrier',
+        'usine'
     ],
     '👩{{skin_tone}}‍🏭': [
         'Travailleur d\'usine féminine',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'assemblage',
+        'femme',
+        'industrie',
+        'métier',
+        'montage',
+        'ouvrière',
+        'usine'
     ],
     '🧑{{skin_tone}}‍🏭': [
         'Employé de l\'usine',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'assemblage',
+        'industrie',
+        'ouvrier',
+        'ouvrier (tous genres)',
+        'ouvrière',
+        'usine'
     ],
     '👨{{skin_tone}}‍🔧': [
         'Homme mécanicien',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'électricien',
+        'homme',
+        'mécanicien',
+        'mécanique',
+        'métier',
+        'ouvrier',
+        'plombier'
     ],
     '👩{{skin_tone}}‍🔧': [
         'Mécanicien Femme',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'électricienne',
+        'femme',
+        'mécanicienne',
+        'mécanique',
+        'métier',
+        'ouvrière',
+        'plombier'
     ],
     '🧑{{skin_tone}}‍🔧': [
         'Mécanique de la personne',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'artisan',
+        'électricien',
+        'électricienne',
+        'mécanicien',
+        'mécanicien (tous genres)',
+        'mécanicienne',
+        'plombier'
     ],
     '👨{{skin_tone}}‍🍳': [
         'Cuisine d\'Homme',
@@ -1730,94 +3402,153 @@ emojis_language[lang][3] = {
         ':cook:',
         'Chef d\'homme',
         'Chef mâle',
-        ':man:'
+        ':man:',
+        'chef',
+        'cuisinier',
+        'homme',
+        'métier'
     ],
     '👩{{skin_tone}}‍🍳': [
         'Cuisine féminine',
         ':woman_cook:',
         ':cook:',
         'Chef Femme',
-        'Chef Femme',
-        ':woman:'
+        ':woman:',
+        'chef',
+        'cuisinière',
+        'femme',
+        'métier'
     ],
     '🧑{{skin_tone}}‍🍳': [
         'Cuisson de personne',
         ':person_cook:',
         ':cook:',
         'Chef de personne',
-        ':person:'
+        ':person:',
+        'chef',
+        'cuisinier',
+        'cuisinier (tous genres)',
+        'cuisinière'
     ],
     '👨{{skin_tone}}‍🌾': [
         'Homme agriculteur',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'agriculteur',
+        'fermier',
+        'homme',
+        'jardinier',
+        'métier'
     ],
     '👩{{skin_tone}}‍🌾': [
         'Fermier Femme',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'agricultrice',
+        'femme',
+        'fermière',
+        'jardinière',
+        'métier'
     ],
     '🧑{{skin_tone}}‍🌾': [
         'Fermier',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'fermier (tous genres)',
+        'fermière',
+        'jardinier',
+        'jardinière'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Juge homme',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'balance',
+        'homme',
+        'juge',
+        'justice',
+        'métier'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Juge femme',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'balance',
+        'femme',
+        'juge',
+        'justice',
+        'métier'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Juge',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'balance'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Enseignant',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'homme',
+        'instituteur',
+        'instructeur',
+        'métier',
+        'professeur'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Enseignante',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'institutrice',
+        'instructrice',
+        'professeure'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Personnel enseignant',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'enseignant',
+        'enseignante',
+        'formateur',
+        'formatrice',
+        'professeur'
     ],
     '👨{{skin_tone}}‍🎓': [
         'Etudiant de l\'homme',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'diplômé',
+        'étudiant',
+        'homme'
     ],
     '👩{{skin_tone}}‍🎓': [
         'Étudiant Femme',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'diplômée',
+        'étudiante',
+        'femme'
     ],
     '🧑{{skin_tone}}‍🎓': [
         'Étudiant',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'diplôme',
+        'étudiant (tous genres)',
+        'étudiante'
     ],
     '👨{{skin_tone}}‍⚕️': [
         'Travailleur de la santé humaine',
@@ -1825,7 +3556,16 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Médecin masculin',
         'Infirmière masculine',
-        ':man:'
+        ':man:',
+        'docteur',
+        'homme',
+        'homme profession médicale',
+        'infirmier',
+        'médecin',
+        'métier',
+        'profession médicale',
+        'professionnel de la santé',
+        'santé'
     ],
     '👩{{skin_tone}}‍⚕️': [
         'Travailleur en santé féminine',
@@ -1833,15 +3573,30 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Médecin Femme',
         'Infirmière féminine',
-        ':woman:'
+        ':woman:',
+        'docteur',
+        'docteure',
+        'femme',
+        'femme profession médicale',
+        'infirmière',
+        'médecin',
+        'métier',
+        'profession médicale',
+        'professionnelle de la santé',
+        'santé'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Professionnel de la santé (tous genres)',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'docteur',
+        'infirmier',
+        'médecin',
+        'santé',
+        'thérapeute'
     ],
     '🤷{{skin_tone}}‍♂️': [
         'Éclaboussures de l\'homme',
@@ -1849,7 +3604,19 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'homme de l\'idk',
         'dunno',
-        ':man:'
+        ':man:',
+        'aucune idée',
+        'doute',
+        'haussement',
+        'haussement d’épaules',
+        'homme',
+        'homme qui hausse les épaules',
+        'ignorance',
+        'indifférence',
+        'pas moi',
+        'personne',
+        'rien vu',
+        'sais pas'
     ],
     '🤷{{skin_tone}}‍♀️': [
         'Éclaboussures féminines',
@@ -1857,7 +3624,19 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'femme idk',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'aucune idée',
+        'doute',
+        'femme',
+        'femme qui hausse les épaules',
+        'haussement',
+        'haussement d’épaules',
+        'ignorance',
+        'indifférence',
+        'je sais pas',
+        'pas moi',
+        'personne',
+        'rien vu'
     ],
     '🤷{{skin_tone}}': [
         'Écrasement de la personne',
@@ -1865,439 +3644,923 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'personne idk',
         'dunno',
-        ':person:'
+        ':person:',
+        'aucune idée',
+        'c’est comme ça',
+        'doute',
+        'femme qui hausse les épaules',
+        'haussement d’épaules',
+        'ignorance',
+        'indifférence',
+        'je ne sais pas',
+        'personne',
+        'personne qui hausse les épaules',
+        'peut-être',
+        'que faire',
+        'qui sait'
     ],
     '🤦{{skin_tone}}‍♂️': [
         'Homme Facepalming',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'encore',
+        'exaspération',
+        'homme',
+        'homme avec la paume sur le visage',
+        'incrédulité',
+        'incroyable',
+        'main sur le visage',
+        'oh non',
+        'oubli',
+        'paume',
+        'personne'
     ],
     '🤦{{skin_tone}}‍♀️': [
         'Femme Facepalming',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'encore',
+        'exaspération',
+        'femme',
+        'femme avec la paume sur le visage',
+        'incrédulité',
+        'incroyable',
+        'j’y crois pas',
+        'main sur le visage',
+        'oh non',
+        'oubli',
+        'paume',
+        'personne'
     ],
     '🤦{{skin_tone}}': [
         'Personne Facepalming',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'drame',
+        'exaspération',
+        'femme avec paume sur visage',
+        'geste',
+        'incrédulité',
+        'incroyable',
+        'j’en peux plus',
+        'main',
+        'pas possible',
+        'paume de main',
+        'personne',
+        'personne avec la paume sur le visage',
+        'visage'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Homme qui s’incline',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'désolé',
+        'geste',
+        'homme',
+        'incliné'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Femme qui s’incline',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'désolée',
+        'excuses',
+        'femme',
+        'femme qui se prosterne',
+        'geste',
+        'inclinée',
+        'méditation',
+        'méditer'
     ],
     '🙇{{skin_tone}}': [
         'Arc de la personne',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'confus',
+        'désolé',
+        'excuses',
+        'geste',
+        'gronder',
+        'incliné',
+        'j’ai compris',
+        'OK',
+        'pardon',
+        'personne inclinée',
+        'personne qui s’incline'
     ],
     '🧏{{skin_tone}}‍♂️': [
         'Homme Sourd',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'entendre',
+        'malentendant',
+        'oreille',
+        'sourd'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Femme sourde',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'entendre',
+        'malentendant',
+        'oreille',
+        'sourd'
     ],
     '🧏{{skin_tone}}': [
         'Personne Sourde',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'entendre',
+        'malentendant',
+        'oreille',
+        'sourd',
+        'surdité'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Homme qui lève la main',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'geste',
+        'homme',
+        'je sais',
+        'main',
+        'main levée',
+        'moi',
+        'personne qui lève la main',
+        'répondre'
     ],
     '🙋{{skin_tone}}‍♀️': [
         'Main de l\'élevage des femmes',
         ':woman_raising_hand:',
         'Joyeuse Femme à une main',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme qui lève la main',
+        'geste',
+        'main levée'
     ],
     '🙋{{skin_tone}}': [
         'Main levée de la personne',
         ':person_raising_hand:',
         'Lever une main de la personne heureuse',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'compte sur moi',
+        'content',
+        'femme qui lève la main',
+        'geste',
+        'ici',
+        'je sais',
+        'levée',
+        'main',
+        'moi',
+        'participer',
+        'personne qui lève la main',
+        'présente'
     ],
     '💁{{skin_tone}}‍♂️': [
         'Main à pourboire de l\'homme',
         ':man_tipping_hand:',
         'Ordinateur de bureau d\'information',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'aide',
+        'apporter',
+        'diva',
+        'homme',
+        'homme avec paume vers le haut',
+        'homme paume vers le haut',
+        'informations',
+        'insolent',
+        'main',
+        'paume vers le haut',
+        'peu importe',
+        'potins',
+        'sarcastique'
     ],
     '💁{{skin_tone}}‍♀️': [
         'Main Tipping Femme',
         ':woman_tipping_hand:',
         'Bureau d\'information Femme',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme paume vers le haut',
+        'paume vers le haut'
     ],
     '💁{{skin_tone}}': [
         'Main de pourboire de personne',
         ':person_tipping_hand:',
         'Personne du bureau d\'information',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'aide',
+        'diva',
+        'femme',
+        'information',
+        'insouciante',
+        'main',
+        'personne',
+        'personne paume vers le haut',
+        'peu importe',
+        'potins',
+        'prétentieuse',
+        'sarcastique',
+        'sophistiqué'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Homme faisant un geste d’acceptation',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'd’accord',
+        'geste',
+        'homme',
+        'homme faisant un geste d’accord',
+        'main',
+        'ok'
     ],
     '🙆{{skin_tone}}‍♀️': [
         'Gesture Femme OK',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme faisant un geste d’acceptation',
+        'geste d’accord',
+        'main',
+        'ok'
     ],
     '🙆{{skin_tone}}': [
         'Geste de personne OK',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'd’accord',
+        'danser',
+        'exercice',
+        'femme',
+        'geste',
+        'grandir',
+        'lever les bras',
+        'main',
+        'OK',
+        'personne',
+        'personne faisant un geste d’acceptation'
     ],
     '🙅{{skin_tone}}‍♂️': [
         'N° de geste de l\'homme',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'geste',
+        'homme',
+        'homme faisant un geste d’interdiction',
+        'interdit',
+        'main',
+        'non'
     ],
     '🙅{{skin_tone}}‍♀️': [
         'N° de geste féminin',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme faisant un geste d’interdiction',
+        'geste',
+        'interdit',
+        'main'
     ],
     '🙅{{skin_tone}}': [
         'N° de geste de la personne',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'aucune chance',
+        'bloquer',
+        'femme',
+        'geste',
+        'impossible',
+        'interdit',
+        'main',
+        'niet',
+        'non',
+        'pas possible',
+        'personne faisant un geste d’interdiction',
+        'stop'
     ],
     '🙎{{skin_tone}}‍♂️': [
         'Poussage de l\'homme',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'boude',
+        'bouder',
+        'faire la moue',
+        'geste',
+        'homme',
+        'homme qui boude',
+        'moue'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Femme qui boude',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'boude',
+        'femme',
+        'geste'
     ],
     '🙎{{skin_tone}}': [
         'Pousse de personne',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'bouder',
+        'déçue',
+        'énervée',
+        'expression',
+        'fâchée',
+        'faire la tête',
+        'femme',
+        'froncer les sourcils',
+        'geste',
+        'inquiète',
+        'moue',
+        'personne',
+        'personne qui boude'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Homme fronçant les sourcils',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'froncement',
+        'geste',
+        'homme',
+        'homme mécontent',
+        'homme renfrogné'
     ],
     '🙍{{skin_tone}}‍♀️': [
         'Femme fronçant',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme fronçant les sourcils',
+        'froncement',
+        'geste'
     ],
     '🙍{{skin_tone}}': [
         'Frowning de personne',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'contrariée',
+        'déçue',
+        'embêtée',
+        'femme',
+        'froncer',
+        'gênée',
+        'geste',
+        'mécontente',
+        'pas contente',
+        'personne',
+        'personne fronçant les sourcils',
+        'sourcils',
+        'triste'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Zombie homme',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'mort-vivant'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Zombie femme',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'morte-vivante'
     ],
     '🧟': [
         'Zombie de personne',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'effrayant',
+        'flippant',
+        'halloween',
+        'horreur',
+        'mort vivant',
+        'mort-vivant',
+        'personnage',
+        'peur',
+        'zombie'
     ],
     '🚶{{skin_tone}}‍♂️': [
         'Marche de l\'homme',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'homme',
+        'homme qui marche',
+        'marche',
+        'piéton'
     ],
     '🚶{{skin_tone}}‍♀️': [
         'Marche féminine',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme qui marche',
+        'marche',
+        'marcher',
+        'piétonne',
+        'randonneuse'
     ],
     '🚶{{skin_tone}}': [
         'Marche de personne',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'balade',
+        'en route',
+        'flâner',
+        'homme',
+        'marche',
+        'marcher',
+        'nonchalant',
+        'personne',
+        'personne qui marche',
+        'piéton',
+        'promenade',
+        'se balader'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Homme qui marche : vers la droite',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'droite',
+        'homme',
+        'homme qui marche',
+        'la',
+        'marche',
+        'piéton',
+        'vers'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Femme qui marche : vers la droite',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'droite',
+        'femme',
+        'femme qui marche',
+        'la',
+        'marche',
+        'marcher',
+        'piétonne',
+        'randonneuse',
+        'vers'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Personne qui marche : vers la droite',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'balade',
+        'droite',
+        'en route',
+        'flâner',
+        'homme',
+        'la',
+        'marche',
+        'marcher',
+        'nonchalant',
+        'personne',
+        'personne qui marche',
+        'piéton',
+        'promenade',
+        'se balader',
+        'vers'
     ],
     '🧍{{skin_tone}}‍♂️': [
         'Homme debout',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'debout',
+        'homme'
     ],
     '🧍{{skin_tone}}‍♀️': [
         'Femme debout',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'debout',
+        'femme'
     ],
     '🧍{{skin_tone}}': [
         'Personnes debout',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'debout',
+        'personne debout'
     ],
     '🧎{{skin_tone}}‍♂️': [
         'Homme à genoux',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'à genoux',
+        'homme'
     ],
     '🧎{{skin_tone}}‍♀️': [
         'Femme à genoux',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'à genoux',
+        'femme'
     ],
     '🧎{{skin_tone}}': [
         'Personnes à genoux',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'à genoux',
+        'personne à genoux',
+        'prière',
+        'religion'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Homme à genoux : vers la droite',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'à genoux',
+        'droite',
+        'homme',
+        'homme à genoux',
+        'la',
+        'vers'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Femme à genoux : vers la droite',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'à genoux',
+        'droite',
+        'femme',
+        'femme à genoux',
+        'la',
+        'vers'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Personne à genoux : vers la droite',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'à genoux',
+        'droite',
+        'la',
+        'personne à genoux',
+        'prière',
+        'religion',
+        'vers'
     ],
     '👨{{skin_tone}}‍🦯': [
         'Homme avec canne blanche',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'aveugle',
+        'déficient visuel',
+        'handicap',
+        'handicap visuel',
+        'homme',
+        'malvoyant'
     ],
     '👩{{skin_tone}}‍🦯': [
         'Femme avec canne blanche',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'aveugle',
+        'déficiente visuelle',
+        'femme',
+        'handicap',
+        'malvoyante'
     ],
     '🧑{{skin_tone}}‍🦯': [
         'Personne avec la Canne Blanche',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'aveugle',
+        'personne avec une canne blanche'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Homme avec canne blanche : vers la droite',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'aveugle',
+        'déficient visuel',
+        'droite',
+        'handicap',
+        'handicap visuel',
+        'homme',
+        'homme avec canne blanche',
+        'la',
+        'malvoyant',
+        'vers'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Femme avec canne blanche : vers la droite',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'aveugle',
+        'déficiente visuelle',
+        'droite',
+        'femme',
+        'femme avec canne blanche',
+        'handicap',
+        'la',
+        'malvoyante',
+        'vers'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Personne avec une canne blanche : vers la droite',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'aveugle',
+        'droite',
+        'la',
+        'personne avec une canne blanche',
+        'vers'
     ],
     '👨{{skin_tone}}‍🦼': [
         'Homme en fauteuil roulant motorisé',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'fauteuil roulant',
+        'handicap',
+        'homme',
+        'homme en fauteuil motorisé'
     ],
     '👩{{skin_tone}}‍🦼': [
         'Femme en fauteuil roulant motorisé',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'fauteuil roulant',
+        'femme',
+        'femme en fauteuil motorisé',
+        'handicap'
     ],
     '🧑{{skin_tone}}‍🦼': [
         'Personne en fauteuil roulant motorisé',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'fauteuil roulant',
+        'personne en fauteuil motorisé'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Homme en fauteuil motorisé : vers la droite',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'handicap',
+        'homme',
+        'homme en fauteuil motorisé',
+        'la',
+        'vers'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Femme en fauteuil motorisé : vers la droite',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'femme',
+        'femme en fauteuil motorisé',
+        'handicap',
+        'la',
+        'vers'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Personne en fauteuil motorisé : vers la droite',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'la',
+        'personne en fauteuil motorisé',
+        'vers'
     ],
     '👨{{skin_tone}}‍🦽': [
         'Homme en fauteuil roulant manuel',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'fauteuil roulant',
+        'handicap',
+        'homme'
     ],
     '👩{{skin_tone}}‍🦽': [
         'Femme en fauteuil roulant manuel',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'fauteuil roulant',
+        'femme',
+        'handicap'
     ],
     '🧑{{skin_tone}}‍🦽': [
         'Personne en fauteuil roulant manuel',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'fauteuil roulant'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Homme en fauteuil roulant manuel : vers la droite',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'handicap',
+        'homme',
+        'homme en fauteuil roulant manuel',
+        'la',
+        'vers'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Femme en fauteuil roulant manuel : vers la droite',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'femme',
+        'femme en fauteuil roulant manuel',
+        'handicap',
+        'la',
+        'vers'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Personne en fauteuil roulant manuel : vers la droite',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'accessibilité',
+        'droite',
+        'fauteuil roulant',
+        'la',
+        'personne en fauteuil roulant manuel',
+        'vers'
     ],
-    '👯‍♂️': [
+    '👯{{skin_tone}}‍♂️': [
         'Hommes aux Oreilles de Lapin',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'amis',
+        'danseur',
+        'faire la fête',
+        'fête',
+        'homme',
+        'hommes avec des oreilles de lapin',
+        'oreilles de lapin'
     ],
-    '👯‍♀️': [
+    '👯{{skin_tone}}‍♀️': [
         'Femmes aux lanières',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'danseuse',
+        'femme',
+        'femmes avec des oreilles de lapin',
+        'fête',
+        'oreilles de lapin'
     ],
-    '👯': [
+    '👯{{skin_tone}}': [
         'Personnes avec les lanières de lapin',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'amies',
+        'bunny',
+        'danseuse',
+        'déguisement',
+        'double',
+        'femme',
+        'femmes',
+        'fête',
+        'fille',
+        'filles',
+        'jumelles',
+        'oreilles de lapin',
+        'personnes avec des oreilles de lapin',
+        'synchro'
     ],
-    '🕴️{{skin_tone}}': [
+    '🕴{{skin_tone}}': [
         'Personne en costume lévitant',
         ':person_in_suit_levitating:',
         'Homme aéroglisseur',
         'Garçon de Rude',
         'Walt Jabsco',
         'Homme en costume d\'affaires lévitant',
-        ':person:'
+        ':person:',
+        'affaires',
+        'costume',
+        'homme',
+        'homme d’affaires en lévitation'
     ],
     '🧖{{skin_tone}}‍♂️': [
         'Homme dans la salle à vapeur',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Homme au sauna',
-        ':man:'
+        ':man:',
+        'hammam',
+        'homme au hammam',
+        'sauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
         'Femme dans la salle à vapeur',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Femme au sauna',
-        ':woman:'
+        ':woman:',
+        'femme au hammam',
+        'hammam',
+        'sauna'
     ],
     '🧖{{skin_tone}}': [
         'Personne dans la salle à vapeur',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Personne dans le sauna',
-        ':person:'
+        ':person:',
+        'bien-être',
+        'chaud',
+        'détente',
+        'hammam',
+        'personne au hammam',
+        'personne dans un sauna',
+        'relaxation',
+        'sauna',
+        'spa',
+        'vapeur'
     ],
     '👫{{skin_tone}}': [
         'Main tendue féminine et homme',
@@ -2306,7 +4569,18 @@ emojis_language[lang][3] = {
         'Couple hétérosexuel',
         'Couple droit',
         'Homme et Femme tenant les mains',
-        ':woman:'
+        ':woman:',
+        'amis',
+        'amoureux',
+        'couple',
+        'femme',
+        'femme et homme se tenant la main',
+        'homme',
+        'homme et femme se donnant la main',
+        'main dans la main',
+        'petit ami',
+        'petite amie',
+        'rendez-vous'
     ],
     '👬{{skin_tone}}': [
         'Main tendue masculine',
@@ -2314,7 +4588,26 @@ emojis_language[lang][3] = {
         ':men_holding_hands:',
         'Couple gay',
         'Deux mains tendues masculines',
-        ':man:'
+        ':man:',
+        'amis',
+        'amitié',
+        'amoureux',
+        'couple',
+        'deux hommes se donnant la main',
+        'deux hommes se tenant la main',
+        'fils',
+        'frères',
+        'gay',
+        'Gémeaux',
+        'hommes',
+        'homosexuels',
+        'jumeaux',
+        'LGBT',
+        'main dans la main',
+        'meilleurs amis',
+        'petit ami',
+        'rendez-vous',
+        'zodiaque'
     ],
     '👭{{skin_tone}}': [
         'Main tendue féminine',
@@ -2322,9 +4615,29 @@ emojis_language[lang][3] = {
         ':women_holding_hands:',
         'Couple Lesbien',
         'Deux femmes tenant la main',
-        ':woman:'
+        ':woman:',
+        'amies',
+        'amitié',
+        'amoureuses',
+        'couple',
+        'deux femmes se donnant la main',
+        'deux femmes se tenant la main',
+        'femmes',
+        'filles',
+        'gay',
+        'homosexuelles',
+        'jumelles',
+        'lesbiennes',
+        'LGBT',
+        'LGBTQ',
+        'LGBTQIA',
+        'main dans la main',
+        'meilleures amies',
+        'petite amie',
+        'rendez-vous',
+        'sœurs'
     ],
-    '🧑‍🤝‍🧑': [
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
         'Personnes qui tiennent la main',
         ':holding_hands:',
         ':people_holding_hands:',
@@ -2332,172 +4645,447 @@ emojis_language[lang][3] = {
         'Couple inclusif de genre',
         'Couple neutre de genre',
         'Couple de sexe non conforme',
-        ':person:'
+        ':person:',
+        'couple',
+        'couple homosexuel',
+        'deux personnes se tenant la main',
+        'gay',
+        'main',
+        'personne',
+        'personnes se tenant par la main',
+        'poignée de main',
+        'tenir la main'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Famille : adulte, adulte, enfant',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'adulte',
+        'enfant',
+        'famille : adulte'
     ],
     '👨‍👩‍👦': [
         'Famille avec la Mère, le Père et le Fils',
         ':family_with_mother_father_and_son:',
-        'Famille: Homme, Femme, Garçon'
+        'Famille: Homme, Femme, Garçon',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👩‍👧': [
         'Famille avec la Mère, le Père et la Fille',
         ':family_with_mother_father_and_daughter:',
-        'Famille: Homme, Femme, Fille'
+        'Famille: Homme, Femme, Fille',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👨‍👦': [
         'Famille avec deux pères et fils',
         ':family_with_two_fathers_and_son:',
         'Famille: Homme, Homme, Garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👨‍👧': [
         'Famille avec deux pères et filles',
         ':family_with_two_fathers_and_daughter:',
         'Famille: Homme, homme, fille',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👩‍👦': [
         'Famille avec deux mères et fils',
         ':family_with_two_mothers_and_son:',
         'Famille: Femme, Femme, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👩‍👧': [
         'Famille avec deux mères et filles',
         ':family_with_two_mothers_and_daughter:',
         'Famille: Femme, Femme, Fille',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Famille : adulte, adulte, enfant, enfant',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'adulte',
+        'enfant',
+        'famille : adulte'
     ],
     '👨‍👩‍👧‍👦': [
         'Famille avec Mère, Père, Fils et Fille',
         ':family_with_mother_father_son_and_daughter:',
-        'Famille: Homme, Femme, Fille, Garçon'
+        'Famille: Homme, Femme, Fille, Garçon',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👩‍👦‍👦': [
         'Famille avec la mère, le père et les deux fils',
         ':family_with_mother_father_and_two_sons:',
-        'Famille: Homme, Femme, Garçon'
+        'Famille: Homme, Femme, Garçon',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👩‍👧‍👧': [
         'Famille avec la mère, le père et les deux filles',
         ':family_with_mother_father_and_two_daughters:',
-        'Famille: Homme, Femme, Fille'
+        'Famille: Homme, Femme, Fille',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👨‍👧‍👦': [
         'Famille avec deux pères, fils et fille',
         ':family_with_two_fathers_son_and_daughter:',
         'Famille: Homme, Homme, Fille, Garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👨‍👦‍👦': [
         'Famille avec deux pères et deux fils',
         ':family_with_two_fathers_and_two_sons:',
         'Famille: Homme, homme, garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👨‍👧‍👧': [
         'Famille avec deux pères et deux filles',
         ':family_with_two_fathers_and_two_daughters:',
         'Famille: Homme, Homme, Fille',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👩‍👧‍👦': [
         'Famille avec deux mères, fils et fille',
         ':family_with_two_mothers_son_and_daughter:',
         'Famille: Femme, Femme, Fille, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👩‍👦‍👦': [
         'Famille avec deux mères et deux fils',
         ':family_with_two_mothers_and_two_sons:',
         'Famille: Femme, Femme, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👩‍👧‍👧': [
         'Famille avec deux mères et deux filles',
         ':family_with_two_mothers_and_two_daughters:',
         'Famille: Femme, Femme, Fille, Fille',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Famille : adulte, enfant',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'enfant',
+        'famille : adulte',
+        'famille monoparentale'
     ],
     '👨‍👦': [
         'Famille avec le Père et le Fils',
         ':family_with_father_and_son:',
         'Famille: Homme, Garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👧': [
         'Famille avec père et fille',
         ':family_with_father_and_daughter:',
         'Famille: Homme, Fille',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👧': [
         'Famille avec mère et fille',
         ':family_with_mother_and_daughter:',
         'Famille: Femme, Fille',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👧‍👧': [
         'Famille avec le père et les deux filles',
         ':family_with_father_and_two_daughters:',
         'Famille: Homme, Fille',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Famille : adulte, enfant, enfant',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'enfant',
+        'famille : adulte',
+        'famille monoparentale'
     ],
     '👨‍👦‍👦': [
         'Famille avec le père et les deux fils',
         ':family_with_father_and_two_sons:',
         'Famille: Homme, garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👨‍👧‍👦': [
         'Famille avec Père, Fils et Fille',
         ':family_with_father_son_and_daughter:',
         'Famille: Homme, Fille, Garçon',
-        ':man:'
+        ':man:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👦': [
         'Famille avec Mère et Fils',
         ':family_with_mother_and_son:',
         'Famille: Femme, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👦‍👦': [
         'Famille avec mère et deux fils',
         ':family_with_mother_and_two_sons:',
         'Famille: Femme, Garçon, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👧‍👦': [
         'Famille avec Mère, Fils et Fille',
         ':family_with_mother_son_and_daughter:',
         'Famille: Femme, Fille, Garçon',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '👩‍👧‍👧': [
         'Famille avec mère et deux filles',
         ':family_with_mother_and_two_daughters:',
         'Famille: Femme, Fille, Fille',
-        ':woman:'
+        ':woman:',
+        'enfant',
+        'famille',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fille',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
+    ],
+    '👪': [
+        'Famille',
+        ':family:',
+        'Families',
+        'child',
+        'enfant',
+        'famille avec un père, une mère et un fils',
+        'femme',
+        'fils',
+        'garçon',
+        'homme',
+        'mère',
+        'père'
     ],
     '💑{{skin_tone}}': [
         'Couple avec le cœur',
@@ -2505,92 +5093,209 @@ emojis_language[lang][3] = {
         'Couple Amour',
         'Couple amoureux',
         'Couple neutre de genre',
-        ':person:'
+        ':person:',
+        'amour',
+        'anniversaire',
+        'cœur',
+        'couple',
+        'couple avec cœur',
+        'femme',
+        'homme',
+        'rendez-vous'
     ],
-    '👩‍❤️‍👨': [
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Homme et Femme avec cœur',
         ':man_and_woman_with_heart:',
         'Couple Amour',
         'Couple amoureux',
-        'Couple avec le cœur'
+        'Couple avec le cœur',
+        'amour',
+        'anniversaire',
+        'cœur',
+        'couple',
+        'couple avec cœur',
+        'femme',
+        'homme',
+        'rendez-vous'
     ],
-    '👨‍❤️‍👨': [
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Deux hommes avec cœur',
         ':two_men_with_heart:',
         'Couple avec Coeur: Homme, Homme',
-        ':man:'
+        ':man:',
+        'amour',
+        'anniversaire',
+        'cœur',
+        'couple',
+        'couple avec cœur',
+        'femme',
+        'homme',
+        'rendez-vous'
     ],
-    '👩‍❤️‍👩': [
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
         'Deux femmes au cœur',
         ':two_women_with_heart:',
         'Couple avec cœur : Femme, Femme',
-        ':woman:'
+        ':woman:',
+        'amour',
+        'anniversaire',
+        'cœur',
+        'couple',
+        'couple avec cœur',
+        'femme',
+        'homme',
+        'rendez-vous'
     ],
     '💏{{skin_tone}}': [
         'Baiser couple',
         ':couple_kissing:',
         'Baiser',
         'Baiser du couple neutre du genre',
-        ':person:'
+        ':person:',
+        'amour',
+        'anniversaire',
+        'bisou',
+        'couple',
+        'femme',
+        'homme'
     ],
-    '👩‍❤️‍💋‍👨': [
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Baiser homme et femme',
-        ':man_and_woman_kissing:'
+        ':man_and_woman_kissing:',
+        'amour',
+        'anniversaire',
+        'baiser',
+        'bisou',
+        'couple',
+        'femme',
+        'homme'
     ],
-    '👨‍❤️‍💋‍👨': [
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Baiser deux hommes',
         ':two_men_kissing:',
         'Baiser homme et homme',
-        ':man:'
+        ':man:',
+        'amour',
+        'anniversaire',
+        'baiser',
+        'bisou',
+        'couple',
+        'femme',
+        'homme'
     ],
-    '👩‍❤️‍💋‍👩': [
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
         'Deux femmes embrassant',
         ':two_women_kissing:',
         'Femme et baiser féminin',
-        ':woman:'
+        ':woman:',
+        'amour',
+        'anniversaire',
+        'baiser',
+        'bisou',
+        'couple',
+        'femme',
+        'homme'
     ],
     '💆{{skin_tone}}‍♂️': [
         'Massage de la tête de l\'homme',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'apaiser',
+        'homme',
+        'homme qui se fait masser',
+        'homme qui se fait masser le visage',
+        'mal de tête',
+        'massage',
+        'migraine',
+        'relaxation',
+        'salon',
+        'tension',
+        'visage'
     ],
     '💆{{skin_tone}}‍♀️': [
         'Massage de la tête des femmes',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'femme qui se fait masser',
+        'massage',
+        'visage'
     ],
     '💆{{skin_tone}}': [
         'Massage de la tête de personne',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'détente',
+        'femme qui se fait masser',
+        'fermer les yeux',
+        'massage',
+        'personne qui se fait masser',
+        'relaxation',
+        'repos',
+        'salon',
+        'tête',
+        'thérapie',
+        'visage',
+        'zen'
     ],
     '💇{{skin_tone}}‍♂️': [
         'L\'homme se fait tailler des cheveux',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'coiffeur',
+        'coiffure',
+        'coupe de cheveux',
+        'couper les cheveux',
+        'homme',
+        'homme chez le coiffeur',
+        'homme qui se fait couper les cheveux',
+        'salon de coiffure'
     ],
     '💇{{skin_tone}}‍♀️': [
         'Coupe de cheveux féminine',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'coiffure',
+        'femme',
+        'femme qui se fait couper les cheveux'
     ],
     '💇{{skin_tone}}': [
         'Coupe de cheveux de la personne',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'barbier',
+        'beauté',
+        'cheveux',
+        'ciseaux',
+        'coiffure',
+        'coupe de cheveux',
+        'couper',
+        'femme qui se fait couper les cheveux',
+        'personne',
+        'personne qui se fait couper les cheveux',
+        'salon',
+        'style'
     ],
     '🛌{{skin_tone}}': [
         'Hébergement de couchage',
         'fatigué',
         ':sleeping_accommodation:',
         'Personne au lit',
-        'Sommeil de personne'
+        'Sommeil de personne',
+        'auberge',
+        'bonne nuit',
+        'coucher',
+        'dodo',
+        'dormir',
+        'hôtel',
+        'lit',
+        'sieste'
     ],
     '🛀{{skin_tone}}': [
         'Personne qui prend bain',
@@ -2604,11 +5309,18 @@ emojis_language[lang][3] = {
         'Savon',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'baignoire',
+        'personne qui prend un bain'
     ],
     '🧌': [
         'Troll',
-        ':troll:'
+        ':troll:',
+        'conte de fées',
+        'légende',
+        'monstre',
+        'mythe',
+        'troller'
     ],
     '👺': [
         'Gobelin',
@@ -2616,7 +5328,15 @@ emojis_language[lang][3] = {
         'Nez long',
         'Masque rouge',
         'Tengu',
-        'Gobelin japonais'
+        'Gobelin japonais',
+        'colère',
+        'créature',
+        'fantastique',
+        'farfadet',
+        'japonais',
+        'masque',
+        'méchant',
+        'monstre'
     ]
 };
 /*animals*/
@@ -2629,7 +5349,13 @@ emojis_language[lang][4] = {
         'Chat Joyeux',
         'Chat souriant',
         'format@@0 Happy Cat Face',
-        'Cat visage souriant avec bouche ouverte'
+        'Cat visage souriant avec bouche ouverte',
+        'animal',
+        'bouche ouverte',
+        'chat',
+        'chat qui sourit',
+        'sourire',
+        'visage'
     ],
     '😸': [
         'Chat souriant aux yeux souriants',
@@ -2637,14 +5363,32 @@ emojis_language[lang][4] = {
         '::D:',
         'Chat mouillant',
         'Chat Joyeux',
-        'Visage de chat mouillant'
+        'Visage de chat mouillant',
+        'animal',
+        'chat',
+        'chat avec un grand sourire',
+        'chat qui sourit avec des yeux rieurs',
+        'sourire',
+        'visage',
+        'yeux rieurs',
+        'yeux souriants'
     ],
     '😹': [
         'Chat avec larmes de joie',
         ':laughing_cat:',
         '::):',
         'Cat Larmes Joyeuses',
-        'Chat riant'
+        'Chat riant',
+        'animal',
+        'chat',
+        'chat qui rit aux larmes',
+        'joie',
+        'larmes',
+        'lol',
+        'mdr',
+        'pleurer de rire',
+        'rire',
+        'rire aux larmes'
     ],
     '😻': [
         'Chat souriant avec les yeux de cœur',
@@ -2652,21 +5396,50 @@ emojis_language[lang][4] = {
         ':*.*:',
         'Chat des yeux de cœur',
         'Chat Amoureux',
-        'Cat souriant avec des yeux en forme de cœur'
+        'Cat souriant avec des yeux en forme de cœur',
+        'amour',
+        'amoureux',
+        'chat',
+        'chat souriant aux yeux en cœurs',
+        'chat souriant avec des coeurs dans les yeux',
+        'cœur',
+        'coeurs',
+        'coeurs dans les yeux',
+        'sourire',
+        'yeux'
     ],
     '😼': [
         'Chat avec Wry Smile',
         ':cat_with_wry_smile:',
         'Chat souriant',
         'Visage de chat rampant',
-        'Visage de chat avec sourire de Wry'
+        'Visage de chat avec sourire de Wry',
+        'animal',
+        'chat',
+        'chat avec sourire en coin',
+        'ironique',
+        'narquois',
+        'sourire en coin',
+        'sourire narquois',
+        'tête de chat',
+        'visage'
     ],
     '😽': [
         'Chat embrassant',
         ':kissing_cat:',
         '::*:',
         'Face de chat embrassant',
-        'Face de chat baiser avec les yeux fermés'
+        'Face de chat baiser avec les yeux fermés',
+        'animal',
+        'baiser',
+        'bise',
+        'bisou',
+        'chat',
+        'chat qui embrasse',
+        'chat qui fait un bisou',
+        'chat qui fait une bise avec les yeux fermés',
+        'embrasser',
+        'tête de chat'
     ],
     '🙀': [
         'Chat Weary',
@@ -2675,20 +5448,47 @@ emojis_language[lang][4] = {
         'Chat effrayé',
         'Chat hurlant',
         'Cri du visage du chat dans la peur',
-        'Visage de chat portatif'
+        'Visage de chat portatif',
+        'animal',
+        'chat',
+        'chat fatigué',
+        'fatigue',
+        'inquiet',
+        'oh',
+        'surpris',
+        'tête de chat avec la bouche ouverte',
+        'visage'
     ],
     '😿': [
         'Chat pleurant',
         ':crying_cat:',
         '::(:',
         'Chat triste',
-        'Visage de chat pleurant'
+        'Visage de chat pleurant',
+        'animal',
+        'chat',
+        'chat qui pleure',
+        'larme',
+        'pleurer',
+        'tête de chat',
+        'triste',
+        'visage'
     ],
     '😾': [
         'Chat Poussant',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Visage de chat en mouvement'
+        'Visage de chat en mouvement',
+        'animal',
+        'bouder',
+        'chat',
+        'chat en colère',
+        'chat qui boude',
+        'colère',
+        'désaccord',
+        'ennui',
+        'tête de chat',
+        'visage'
     ],
     '🙈': [
         'Voir-No-Maléfique singe',
@@ -2697,7 +5497,24 @@ emojis_language[lang][4] = {
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Yeux recouverts de singes'
+        'Yeux recouverts de singes',
+        'animal',
+        'caché',
+        'effrayé',
+        'embarras',
+        'gêne',
+        'geste',
+        'interdit',
+        'ne pas voir',
+        'non',
+        'omd',
+        'oubli',
+        'peur',
+        'rien vu rien entendu',
+        'secret',
+        'visage',
+        'voir',
+        'yeux'
     ],
     '🙉': [
         'Singe Hear-No-Evil',
@@ -2706,53 +5523,106 @@ emojis_language[lang][4] = {
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Oreilles de Couverture des Singes'
+        'Oreilles de Couverture des Singes',
+        'animal',
+        'écouter',
+        'geste',
+        'interdit',
+        'ne pas entendre',
+        'non',
+        'oreilles',
+        'rien vu rien entendu',
+        'secret',
+        'singe ne rien entendre',
+        'sourd',
+        'visage'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Singe ne rien dire',
         'Singe',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Bouche de couverture singe',
-        'Pas de parole'
+        'Pas de parole',
+        'animal',
+        'bouche cousue',
+        'chut',
+        'geste',
+        'interdit',
+        'motus',
+        'muet',
+        'non',
+        'parler',
+        'se taire',
+        'secret',
+        'silence',
+        'visage'
     ],
     '🐵': [
         'Face singe',
         ':monkey_face:',
         'Singe',
-        'Tête de singe'
+        'Tête de singe',
+        'animal',
+        'Georges le petit curieux',
+        'sourire',
+        'visage'
     ],
     '🐒': [
         'Singe',
         ':monkey:',
-        'Singe Cheeky'
+        'Singe Cheeky',
+        'animal',
+        'primate'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Gorille',
+        ':gorilla:',
+        'animal',
+        'primate'
     ],
     '🐶': [
         'Visage de chien',
         ':dog_face:',
         'Chien',
-        'Chiot'
+        'Chiot',
+        'animal',
+        'animal domestique',
+        'tête de chien',
+        'visage'
     ],
     '🐕': [
         'Chien',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'aboyer',
+        'animal',
+        'animal domestique'
     ],
     '🦮': [
         'Visant le chien des yeux',
         ':seeing_eye_dog:',
-        'Chien guide'
+        'Chien guide',
+        'accessibilité',
+        'animal',
+        'aveugle',
+        'guide',
+        'malvoyant',
+        'non-voyant'
     ],
     '🐕‍🦺': [
         'Chien de service',
-        ':service_dog:'
+        ':service_dog:',
+        'accessibilité',
+        'aide',
+        'animal',
+        'assistance',
+        'chien d’assistance',
+        'chien-guide',
+        'handicap'
     ],
     '🐩': [
         'Poufle',
@@ -2760,100 +5630,185 @@ emojis_language[lang][4] = {
         'Chien',
         'Pouille miniature',
         'Poufle standard',
-        'Poodle de jouet'
+        'Poodle de jouet',
+        'animal',
+        'caniche'
     ],
     '🐺': [
         'Loup',
         ':wolf:',
         'Visage de loup',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'animal',
+        'louve',
+        'tête',
+        'tête de loup'
     ],
     '🦊': [
         'Renard',
         ':fox:',
         'Visage du renard',
-        ':orange:'
+        ':orange:',
+        'animal',
+        'nature',
+        'tête',
+        'visage'
     ],
     '🦝': [
         'Raton laveur',
-        ':raccoon:'
+        ':raccoon:',
+        'animal',
+        'curieux',
+        'sournois'
     ],
     '🐱': [
         'Visage de chat',
         ':cat_face:',
         ':3',
         'Chaton',
-        'Chaton'
+        'animal',
+        'chat',
+        'miaou',
+        'minou',
+        'tête de chat'
     ],
     '🐈': [
         'Chat',
         ':cat:',
         'Chat domestique',
         'Félix',
-        'Maissecat'
+        'Maissecat',
+        'animal',
+        'animal domestique',
+        'chaton',
+        'miaou',
+        'miauler'
     ],
     '🐈‍⬛': [
         'Chat Noir',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'animal',
+        'chat',
+        'chaton',
+        'félin',
+        'halloween',
+        'malchanceux',
+        'matou',
+        'miaou',
+        'noir',
+        'superstition'
     ],
     '🦁': [
-        'Lion',
+        'Tête de lion',
         ':lion:',
-        'Visage du Lion'
+        'Visage du Lion',
+        'animal',
+        'astrologie',
+        'crinière',
+        'fort',
+        'horoscope',
+        'lion',
+        'roi',
+        'rugissement',
+        'safari',
+        'savane',
+        'visage',
+        'zodiaque'
     ],
     '🐯': [
         'Visage du tigre',
         ':tiger_face:',
-        'Tigre Mignon'
+        'Tigre Mignon',
+        'animal',
+        'félin',
+        'prédateur',
+        'tête de tigre',
+        'tigre',
+        'visage'
     ],
     '🐅': [
         'Tigre',
         ':tiger:',
-        'Tigre du Bengale'
+        'Tigre du Bengale',
+        'animal',
+        'félin',
+        'prédateur',
+        'tigresse',
+        'zoo'
     ],
     '🐆': [
-        'Leopard',
+        'Léopard',
         ':leopard:',
         'Léopard africain',
-        'Jaguar'
+        'Jaguar',
+        'animal',
+        'félin',
+        'prédateur',
+        'zoo'
     ],
     '🐴': [
         'Visage de cheval',
         ':horse_face:',
-        'Tête de cheval'
+        'Tête de cheval',
+        'animal',
+        'cheval',
+        'dressage',
+        'équitation',
+        'ferme',
+        'jument'
     ],
     '🐎': [
         'Cheval',
         ':horse:',
         'Cheval galopant',
-        'Cheval de course'
+        'Cheval de course',
+        'animal',
+        'course hippique',
+        'hippodrome',
+        'tiercé'
     ],
     '🦄': [
         'Licorne',
         ':unicorn:',
-        'Visage de licorne'
+        'Visage de licorne',
+        'animal',
+        'licrone',
+        'tête',
+        'tête de licorne'
     ],
     '🦓': [
-        'Zebra',
+        'Zèbre',
         ':zebra:',
         'Visage zèbre',
         ':white:',
-        ':black:'
+        ':black:',
+        'animal',
+        'noir et blanc',
+        'rayure',
+        'rayures',
+        'zébrure'
     ],
     '🦌': [
         'Cerf',
         ':deer:',
         'Buck',
         'Renne',
-        'Stag'
+        'Stag',
+        'animal',
+        'bois'
     ],
     '🐮': [
         'Visage de vache',
         ':cow_face:',
         'Vache',
-        'Vache heureuse'
+        'Vache heureuse',
+        'animal',
+        'lait',
+        'meuh',
+        'tête de vache',
+        'visage'
     ],
     '🐂': [
         'Oeuf',
@@ -2861,187 +5816,330 @@ emojis_language[lang][4] = {
         'Taureau',
         'Tauffage',
         'Océan',
-        'Diriger'
+        'Diriger',
+        'animal',
+        'astrologie',
+        'bœuf',
+        'ferme',
+        'horoscope',
+        'zodiaque'
     ],
     '🐃': [
         'Buffalo d\'eau',
         ':water_buffalo:',
         'Buffalo',
-        'Buffal d\'Eau Domestique'
+        'Buffal d\'Eau Domestique',
+        'animal',
+        'buffle',
+        'corne',
+        'zoo'
     ],
     '🐄': [
         'Vache',
         ':cow:',
-        'Vache laitière'
+        'Vache laitière',
+        'animal',
+        'ferme',
+        'lait',
+        'meuh'
     ],
     '🐷': [
         'Visage de cochon',
         ':pig_fase:',
         'Cochon',
         'Tête de cochon',
-        ':pink:'
+        ':pink:',
+        'animal',
+        'ferme',
+        'porc',
+        'visage'
     ],
     '🐖': [
         'Cochon',
         ':pig:',
         'Porc',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'animal',
+        'ferme',
+        'gros',
+        'jambon',
+        'truie'
     ],
     '🐗': [
         'Sanglier',
         ':boar:',
         'Guerrier',
         'Sanglier sauvage',
-        'Cochon sauvage'
+        'Cochon sauvage',
+        'animal',
+        'Game of Thrones'
     ],
     '🐽': [
         'Nez de cochon',
-        ':pig_nose:'
+        ':pig_nose:',
+        'animal',
+        'cochon',
+        'ferme',
+        'flair',
+        'groin',
+        'museau',
+        'porc',
+        'sentir',
+        'tête de cochon'
     ],
     '🐏': [
-        'Ram',
+        'Bélier',
         ':ram:',
-        'Mouton'
+        'Mouton',
+        'animal',
+        'astrologie',
+        'corne',
+        'ferme',
+        'horoscope',
+        'zodiaque'
     ],
     '🐑': [
-        'Ewe',
+        'Mouton',
         ':ewe:',
         'Lamb',
-        'Mouton'
+        'animal',
+        'bêler',
+        'brebis',
+        'doux',
+        'ferme',
+        'laine',
+        'lait'
     ],
     '🐐': [
         'Chèvre',
-        ':goat:'
+        ':goat:',
+        'animal',
+        'astrologie',
+        'Capricorne',
+        'ferme',
+        'fromage',
+        'horoscope',
+        'lait',
+        'zodiaque'
     ],
     '🐪': [
         'Chameau',
         ':camel:',
         'Chameau arabe',
         'Camelle Dromedaire',
-        'Camouflage 1 Bump'
+        'Camouflage 1 Bump',
+        'animal',
+        'bosse',
+        'désert',
+        'dromadaire',
+        'une bosse'
     ],
     '🐫': [
         'Camouflage à deux sauts',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Camel asiatique',
-        'Camelle bactrienne'
+        'Camelle bactrienne',
+        'animal',
+        'bosse',
+        'chameau',
+        'chameau à deux bosses',
+        'désert',
+        'deux bosses'
     ],
     '🦙': [
-        'Llama',
+        'Lama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpaga',
+        'animal',
+        'guanaco',
+        'laine',
+        'llama',
+        'pérou',
+        'vicuña',
+        'vigogne'
     ],
     '🦒': [
-        'Giraffe',
+        'Girafe',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'animal',
+        'cou',
+        'taches'
     ],
     '🐘': [
         'Éléphant',
-        ':elephant:'
+        ':elephant:',
+        'animal',
+        'pachyderme',
+        'trompe'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Rhinocéros',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'animal',
+        'corne'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hippopotame',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'animal'
     ],
     '🐭': [
         'Visage de la souris',
         ':mouse_face:',
-        'Souris'
+        'Souris',
+        'animal',
+        'tête de souris',
+        'visage'
     ],
     '🐁': [
         'Souris',
         ':mouse:',
         'Dormir',
         'Tentant',
-        'Souris'
+        'animal'
     ],
     '🐀': [
         'Rat',
         ':rat:',
-        'Tentant'
+        'Tentant',
+        'animal'
     ],
     '🐹': [
         'Hamster',
         ':hamster:',
-        'Visage de hamster'
+        'Visage de hamster',
+        'animal',
+        'animal domestique',
+        'tête',
+        'tête de hamster',
+        'visage'
     ],
     '🐰': [
         'Visage de Lapin',
         ':rabbit_face:',
-        'lapin de Pâques'
+        'lapin de Pâques',
+        'animal',
+        'animal domestique',
+        'dents',
+        'lapin',
+        'tête de lapin'
     ],
     '🐇': [
         'Lapin',
         'Bunny',
         ':rabbit:',
-        'Lapin de lapin'
+        'Lapin de lapin',
+        'animal',
+        'animal domestique'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Écureuil',
         ':chipmunk:',
-        'Écureuil'
+        'animal',
+        'noisettes'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Hérisson',
+        ':hedgehog:',
+        'animal',
+        'épines',
+        'épineux',
+        'piquant',
+        'porc-épic'
     ],
     '🦇': [
         'Chauve-souris',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'animal',
+        'vampire'
     ],
     '🐻': [
         'Ours',
         ':bear:',
         'Visage d\'ours',
         'Ours en peluche',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'miel',
+        'nounours',
+        'ours brun',
+        'teddy',
+        'tête',
+        'visage'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Visage de Koala'
+        'Visage de Koala',
+        'animal',
+        'Australie'
     ],
     '🐼': [
         'Panda',
         ':panda:',
-        'Visage de panda'
+        'Visage de panda',
+        'animal',
+        'tête',
+        'tête de panda',
+        'visage'
     ],
     '🦘': [
         'Kangourou',
         ':kangaroo:',
-        'Famille Roo'
+        'Famille Roo',
+        'austalie',
+        'joey',
+        'kangoo',
+        'marsupial',
+        'marsupiaux',
+        'saut'
     ],
     '🦡': [
         'blaireau',
-        ':badger:'
+        ':badger:',
+        'animal',
+        'ratel'
     ],
     '🦃': [
         'La Turquie',
         ':turkey:',
         'Dinde d\'Action de grâce',
-        'Turquie sauvage'
+        'Turquie sauvage',
+        'action de grâces',
+        'animal',
+        'dinde',
+        'dindon',
+        'oiseau',
+        'thanksgiving',
+        'volaille'
     ],
     '🐔': [
         'Poulet',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'animal',
+        'coq',
+        'ferme',
+        'oiseau',
+        'poule',
+        'volaille'
     ],
     '🐓': [
-        'Cock',
+        'Coq',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'animal',
+        'oiseau',
+        'volaille'
     ],
     '🐣': [
         'Poulet d\'éclosion',
@@ -3049,185 +6147,351 @@ emojis_language[lang][4] = {
         'Bébé Poulet',
         'Éclosion de poule',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'bébé',
+        'éclosion',
+        'naissance',
+        'naître',
+        'nouveau-né',
+        'œuf',
+        'oiseau',
+        'poussin',
+        'poussin qui éclôt'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Œuf',
+        ':egg:',
+        'nourriture'
     ],
     '🐤': [
         'Poulet de bébé',
         ':baby_chick:',
         'Oiseau jaune',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'oiseau',
+        'poussin',
+        'tête de poussin'
     ],
     '🐥': [
         'Poulet de bébé frontal',
         ':front_baby_chick:',
         'Poulet de bébé',
         'Poulet debout',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'bébé',
+        'nouveau-né',
+        'oiseau',
+        'poussin',
+        'poussin de face'
     ],
     '🐦': [
         'Oiseau',
-        ':bird:'
+        ':bird:',
+        'animal',
+        'ornithologie'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pingouin',
+        ':penguin:',
+        'animal',
+        'Antarctique',
+        'banquise',
+        'manchot',
+        'oiseau'
     ],
     '🕊️': [
         'Colombe',
         ':Dove:',
         'Colombe de la paix',
-        ':white:'
+        ':white:',
+        'animal',
+        'oiseau',
+        'paix',
+        'rameau',
+        'voler'
     ],
     '🦅': [
         'Aigle',
         ':Eagle:',
-        'Aigle Chauve'
+        'Aigle Chauve',
+        'animal',
+        'oiseau',
+        'rapace'
     ],
     '🦆': [
         'Canard',
-        ':Duck:'
+        ':Duck:',
+        'animal',
+        'coin-coin',
+        'oiseau'
     ],
     '🦢': [
         'Cygne',
         ':swan:',
-        ':white:'
+        ':white:',
+        'animal',
+        'jeune cygne',
+        'oiseau',
+        'vilain petit canard'
     ],
     '🦉': [
         'Hibou',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'chouette',
+        'oiseau',
+        'sage'
     ],
     '🦚': [
         'Paon',
-        ':peacock:'
+        ':peacock:',
+        'animal',
+        'bel oiseau',
+        'coloré',
+        'fier',
+        'fière',
+        'oiseau',
+        'paonne',
+        'prétentieux'
     ],
     '🦜': [
         'Perroquet',
-        ':parrot:'
+        ':parrot:',
+        'animal',
+        'oiseau',
+        'parle',
+        'pirate',
+        'répète'
     ],
     '🐸': [
         'Grenouille',
         ':frog:',
         'Trappe',
         'Face de grenouille',
-        ':green:'
+        ':green:',
+        'animal',
+        'crapaud',
+        'tête',
+        'tête de grenouille'
     ],
     '🐊': [
         'Crocodile',
         ':crocodile:',
         'Alligateur',
         'Croc',
-        ':green:'
+        ':green:',
+        'alligator',
+        'animal',
+        'caïman',
+        'reptile',
+        'zoo'
     ],
     '🐢': [
         'Tortue',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'animal',
+        'carapace',
+        'lentement',
+        'reptile'
     ],
     '🦎': [
         'Lézard',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'animal',
+        'reptile'
     ],
     '🐍': [
         'Serpent',
         ':snake:',
-        'Serpent'
+        'animal',
+        'reptile',
+        'serpent à sonnette',
+        'venin'
     ],
     '🐲': [
         'Visage du Dragon',
         ':dragon_face:',
-        'Tête de dragon'
+        'Tête de dragon',
+        'animal',
+        'dragon',
+        'mythe',
+        'tradition'
     ],
     '🐉': [
         'Dragon',
-        ':dragon:'
+        ':dragon:',
+        'animal',
+        'Chine',
+        'chinois',
+        'Game of Thrones',
+        'mythe',
+        'tradition'
     ],
     '🦕': [
         'Sauropode',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'animal',
+        'brachiosaure',
+        'brontosaure',
+        'dinosaure',
+        'diplodocus'
     ],
     '🦖': [
         'T-Rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'animal',
+        'dinosaure',
+        'T. rex',
+        'tyrannosaure'
     ],
     '🐳': [
         'Baleine époustouflante',
         ':spouting_whale:',
-        'Baleine Mignonne'
+        'Baleine Mignonne',
+        'animal',
+        'baleine',
+        'baleine avec évent',
+        'baleine soufflant par son évent',
+        'mer',
+        'océan',
+        'plage',
+        'souffle'
     ],
     '🐋': [
         'Baleine',
-        ':whale:'
+        ':whale:',
+        'animal',
+        'mer',
+        'océan',
+        'plage'
     ],
     '🐬': [
         'Dauphin',
-        ':dolphin:'
+        ':dolphin:',
+        'animal',
+        'Flipper',
+        'mer',
+        'océan',
+        'plage'
+    ],
+    '🫍': [
+        'Orque',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'baleine',
+        'marin',
+        'océan'
     ],
     '🐟': [
         'Poisson',
         ':fish:',
-        'Poisson d\'eau douce'
+        'Poisson d\'eau douce',
+        'alimentation',
+        'animal',
+        'astrologie',
+        'horoscope',
+        'manger',
+        'nourriture',
+        'poissons',
+        'repas',
+        'zodiaque'
     ],
     '🐠': [
         'Poisson tropical',
         ':tropical_fish:',
         'Poisson',
-        'Poisson jaune-bleu'
+        'Poisson jaune-bleu',
+        'animal'
     ],
     '🐡': [
         'Poisson-soufflet',
         ':blowfish:',
         'Fugu',
-        'Poisson-globe'
+        'Poisson-globe',
+        'animal',
+        'poisson',
+        'poisson-lune'
     ],
     '🦈': [
         'Requin',
         ':shark:',
-        'Grand requin blanc'
+        'Grand requin blanc',
+        'animal',
+        'Dents de la mer',
+        'poisson'
     ],
     '🐙': [
         'Pieuvre',
-        ':octopus:'
+        ':octopus:',
+        'animal',
+        'créature',
+        'mer',
+        'mollusque',
+        'océan',
+        'poulpe'
     ],
     '🐚': [
         'Coquille spirale',
         ':spiral_shell:',
         'Enfer de mer',
-        'Coquille'
+        'Coquille',
+        'animal',
+        'conque',
+        'coquillage',
+        'coquille en spirale',
+        'mer',
+        'plage',
+        'spirale'
     ],
     '🐌': [
         'Songes',
         ':snail:',
         'Limace',
-        'Songle de jardin'
+        'Songle de jardin',
+        'animal',
+        'escargot',
+        'jardin',
+        'lentement',
+        'nature'
     ],
     '🦋': [
         'Papillon',
-        ':butterfly:'
+        ':butterfly:',
+        'animal',
+        'insecte',
+        'mignon',
+        'printemps'
     ],
     '🐛': [
-        'Bug',
+        'Chenille',
         ':bug:',
         'Chariot',
-        'Insecte'
+        'Insecte',
+        'animal',
+        'jardin'
     ],
     '🐜': [
-        'Ant',
+        'Fourmi',
         ':ant:',
         'Bug',
-        'Insecte'
+        'Insecte',
+        'animal',
+        'jardin'
     ],
     '🐝': [
         'Abeille de miel',
@@ -3235,162 +6499,352 @@ emojis_language[lang][4] = {
         'Abeille',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'animal',
+        'bourdon',
+        'guêpe',
+        'insecte',
+        'miel',
+        'nature',
+        'printemps'
     ],
     '🐞': [
         'Scarabée dame',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'animal',
+        'bête',
+        'coccinelle',
+        'insecte',
+        'jardin',
+        'nature'
     ],
     '🦗': [
-        'Cricket',
+        'Criquet',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'animal',
+        'insecte',
+        'sauterelle'
     ],
     '🕷️': [
         'Araignée',
-        ':spider:'
+        ':spider:',
+        'animal',
+        'insecte'
     ],
     '🦂': [
         'Scorpion',
-        ':scorpion:'
+        ':scorpion:',
+        'animal',
+        'astrologie',
+        'désert',
+        'horoscope',
+        'zodiaque'
     ],
     '🦟': [
         'moustique',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'fièvre',
+        'infection',
+        'insecte',
+        'maladie',
+        'malaria',
+        'piqûre',
+        'virus'
     ],
     '🦀': [
         'Crabe',
         ':crab:',
-        ':red:'
+        ':red:',
+        'animal',
+        'astrologie',
+        'Cancer',
+        'horoscope',
+        'mer',
+        'pinces',
+        'plage',
+        'zodiaque'
     ],
     '🦞': [
         'Homard',
-        ':lobster:'
+        ':lobster:',
+        'animal',
+        'bisque',
+        'fruit de mer',
+        'fruits de mer',
+        'pinces'
     ],
     '🦐': [
         'Crevettes',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'aliment',
+        'crevette',
+        'crustacé',
+        'fruits de mer',
+        'nourriture'
     ],
     '🦑': [
         'Calamar',
-        ':squid:'
+        ':squid:',
+        'aliment',
+        'animal',
+        'encornet',
+        'mollusque',
+        'nourriture'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'Orang-outan',
+        ':orangutan:',
+        'animal',
+        'primate',
+        'singe'
     ],
     '🦥': [
         'Paresseux',
-        ':sloth:'
+        ':sloth:',
+        'aï',
+        'animal',
+        'endormi',
+        'lent'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Loutre',
+        ':otter:',
+        'animal',
+        'joueur',
+        'mignon',
+        'pêcheur'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Mouffette',
+        ':skunk:',
+        'animal',
+        'odeur',
+        'puer',
+        'putois'
     ],
     '🦬': [
         'Bison',
-        ':bison:'
+        ':bison:',
+        'animal',
+        'buffle',
+        'cornes',
+        'herbivore',
+        'nature',
+        'troupeau'
     ],
     '🦣': [
         'Mammouth',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'défenses',
+        'extinction',
+        'géant',
+        'grand',
+        'laineux'
     ],
     '🦫': [
         'Castor',
-        ':beaver:'
+        ':beaver:',
+        'animal',
+        'barrage',
+        'dents',
+        'rongeur'
     ],
     '🐻‍❄️': [
         'Ours polaire',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'arctique',
+        'blanc',
+        'ours'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'animal',
+        'Dronte',
+        'espèce éteinte',
+        'extinction',
+        'grand',
+        'Maurice',
+        'oiseau'
     ],
     '🦭': [
         'Sceau',
-        ':seal:'
+        ':seal:',
+        'animal',
+        'lion de mer',
+        'océan',
+        'otarie',
+        'phoque'
     ],
     '🪲': [
         'Scarabée',
-        ':beetle:'
+        ':beetle:',
+        'animal',
+        'insecte'
     ],
     '🪳': [
         'Rugissement de coqs',
-        ':cockroach:'
+        ':cockroach:',
+        'animal',
+        'blatte',
+        'cafard',
+        'coquerelle',
+        'insecte',
+        'nuisible'
     ],
     '🪰': [
         'Vol',
-        ':fly:'
+        ':fly:',
+        'animal',
+        'asticot',
+        'insecte',
+        'maladie',
+        'mouche',
+        'nuisible',
+        'pourrissement',
+        'puanteur',
+        'putréfaction',
+        'tsé-tsé'
     ],
     '🪱': [
         'Ver',
-        ':worm:'
+        ':worm:',
+        'animal',
+        'annélide',
+        'insecte',
+        'lombric',
+        'parasite',
+        'ver de terre'
     ],
     '🦩': [
         'Flamant',
-        ':flamingo:'
+        ':flamingo:',
+        'animal',
+        'oiseau',
+        'rose',
+        'tropical'
     ],
     '🪹': [
         'Nid vide',
         ':empty_nest:',
         'Oiseaux',
-        'Accueil'
+        'Accueil',
+        'branches',
+        'faire son nid',
+        'maison',
+        'nid'
     ],
     '🪺': [
         'Nid avec des œufs',
         ':nest_with_eggs:',
         'Oiseaux',
-        'Accueil'
+        'Accueil',
+        'branches',
+        'faire son nid',
+        'nid',
+        'nid avec œufs',
+        'oiseau'
     ],
     '🫏': [
-        'Donkey',
+        'Âne',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'animal',
+        'bourricot',
+        'mammifère',
+        'mule',
+        'têtu'
     ],
     '🫎': [
-        'Moose',
+        'Élan',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'bois',
+        'cervidé',
+        'mammifère',
+        'orignal',
+        'ramure'
     ],
     '🪿': [
-        'Goose',
+        'Oie',
         ':goose:',
-        ':white:'
+        ':white:',
+        'animal',
+        'bête',
+        'cacarder',
+        'canard',
+        'jars',
+        'oiseau',
+        'troupeau',
+        'volaille',
+        'volée'
     ],
     '🪼': [
-        'Jellyfish',
+        'Méduse',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'aïe',
+        'animal',
+        'aquarium',
+        'brûlure',
+        'gélatineux',
+        'invertébré',
+        'marin',
+        'mer',
+        'mou',
+        'océan',
+        'piqûre',
+        'plancton',
+        'tentacules',
+        'vie marine'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Oiseau noir',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'animal',
+        'bec',
+        'corbeau',
+        'corneille',
+        'corvidé',
+        'croasser',
+        'merle',
+        'noir',
+        'oiseau'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Phénix',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'ailes',
+        'cendres',
+        'feu',
+        'gloire',
+        'immortel',
+        'mythologie',
+        'oiseau',
+        'renaissance',
+        'renaître',
+        'revivre',
+        'transformation'
     ]
 };
 /*symbols*/
@@ -3400,7 +6854,14 @@ emojis_language[lang][5] = {
         ':heart_with_arrow:',
         'Flèche de Cupidon',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'cœur',
+        'cœur et flèche',
+        'coeur transpercé',
+        'Cupidon',
+        'flèche',
+        'sentiment'
     ],
     '💝': [
         'Coeur avec ruban',
@@ -3408,22 +6869,38 @@ emojis_language[lang][5] = {
         'Boîte de chocolat',
         'Coffret Cadeau',
         'Cadeau de coeur',
-        ':red:'
+        ':red:',
+        'amour',
+        'anniversaire',
+        'cœur',
+        'cœur avec ruban',
+        'ruban',
+        'Saint-Valentin',
+        'sentiment'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Cœur étincelant',
         ':sparkling_heart:',
         'Coeur étincelant',
-        'Coeur étincelant',
         'Coeur des étoiles',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'cœur',
+        'étincelles',
+        'sentiment'
     ],
     '💗': [
         'Cœur grandissant',
         ':growing_heart:',
         'Cœur multiple',
         'Triple Coeur',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'cœur',
+        'cœur battant',
+        'cœur qui bat',
+        'pulsations',
+        'sentiment'
     ],
     '💓': [
         'Vaincre le cœur',
@@ -3431,25 +6908,50 @@ emojis_language[lang][5] = {
         'Alarme cardiaque',
         'Heartbeat',
         'Coeur de Wifi',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'cardio',
+        'cœur',
+        'cœur battant',
+        'cœur qui bat',
+        'pulsations',
+        'sentiment'
     ],
     '💞': [
         'Coeurs tournants',
         ':revolving_hearts:',
         'Deux cœurs',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'anniversaire',
+        'cœurs',
+        'cœurs qui tournent',
+        'sentiment',
+        'tourbillon'
     ],
     '💕': [
         'Deux cœurs',
         ':two_hearts:',
         'Petits cœurs',
         'Deux cœurs roses',
-        ':pink:'
+        ':pink:',
+        'amour',
+        'anniversaire',
+        'cœurs',
+        'rendez-vous',
+        'sentiment'
     ],
     '💟': [
         'Décoration Coeur',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'amour',
+        'cœur',
+        'cœur blanc',
+        'cœur décoré',
+        'cœur violet',
+        'décoration avec cœur',
+        'sentiment'
     ],
     '❣️': [
         'Exclamation cardiaque',
@@ -3457,15 +6959,25 @@ emojis_language[lang][5] = {
         'Cœur au-dessus du point',
         'Coeur Rouge comme Marque d\'Exclamation',
         'Ornement de Marque d\'Exclamation de Coeur Lourd',
-        ':red:'
+        ':red:',
+        'amour',
+        'cœur',
+        'cœur point d’exclamation',
+        'exclamation',
+        'ponctuation'
     ],
     '💔': [
         'Cœur cassé',
         ':broken_heart:',
         'Cœur de rupture',
         'Cœur brisé',
-        'Cœur cassé',
-        ':red:'
+        ':red:',
+        'amour',
+        'cœur',
+        'malheureux',
+        'sentiment',
+        'séparé',
+        'triste'
     ],
     '❤️‍🩹': [
         'Coeur de Réparation',
@@ -3473,12 +6985,21 @@ emojis_language[lang][5] = {
         'Cœur Bandagé',
         'Cœur de Guérison',
         'Cœur ininterrompu',
-        ':red:'
+        ':red:',
+        'cœur avec bandages',
+        'réconforter',
+        'réparer',
+        'soigner'
     ],
     '❤️‍🔥': [
         'Cœur en feu',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'amour',
+        'cœur enflammé',
+        'désir',
+        'feu',
+        'passion'
     ],
     '❤️': [
         'Je t\'aime',
@@ -3486,14 +7007,19 @@ emojis_language[lang][5] = {
         'Coeur Rouge',
         'Coeur',
         'Coeur d\'amour',
-        'Coeur Rouge',
-        ':red:'
+        ':red:',
+        'amour',
+        'cœur',
+        'cœur rouge',
+        'sentiment'
     ],
     '🧡': [
         'Coeur Orange',
         ':orange_heart:',
         'Je t\'aime',
-        ':orange:'
+        ':orange:',
+        'cœur orange',
+        'orange'
     ],
     '💛': [
         'Cœur jaune',
@@ -3501,66 +7027,116 @@ emojis_language[lang][5] = {
         'Snapchat #1 BF',
         'Coeur d\'Or',
         'Je t\'aime',
-        ':yellow:'
+        ':yellow:',
+        'amour',
+        'cœur',
+        'sentiment'
     ],
     '💚': [
         'Coeur Vert',
         ':green_heart:',
         'Cœur jaloux',
         'Je t\'aime',
-        ':green:'
+        ':green:',
+        'amour',
+        'cœur',
+        'sentiment',
+        'vert'
     ],
     '💙': [
         'Cœur Bleu',
         ':blue_heart:',
         'Je t\'aime',
-        ':blue:'
+        ':blue:',
+        'amour',
+        'cœur',
+        'sentiment'
     ],
     '💜': [
         'Coeur Violet',
         ':purple_heart:',
         'Je t\'aime',
-        ':purple:'
+        ':purple:',
+        'amour',
+        'cœur',
+        'sentiment',
+        'violet'
     ],
     '🖤': [
         'Coeur Noir',
         ':black_heart:',
         'Coeur Sombre',
         'Je t\'aime',
-        ':black:'
+        ':black:',
+        'cœur',
+        'noir'
     ],
     '🤍': [
         'Cœur blanc',
         ':white_heart:',
         'Je t\'aime',
-        ':white:'
+        ':white:',
+        'blanc',
+        'cœur'
     ],
     '🤎': [
         'Coeur marron',
         ':brown_heart:',
         'Je t\'aime',
-        ':brown:'
+        ':brown:',
+        'brun',
+        'cœur',
+        'marron'
     ],
     '🩷': [
-        'Pink Heart',
+        'Cœur rose',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        '143',
+        'adorable',
+        'aimer',
+        'amour',
+        'cœur',
+        'émotion',
+        'jtm',
+        'mignon',
+        'rose'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Cœur bleu clair',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '143',
+        'aimer',
+        'amour',
+        'bleu ciel',
+        'bleu clair',
+        'cyan',
+        'émotion',
+        'jtm',
+        'mignon',
+        'spécial'
     ],
     '🩶': [
-        'Grey Heart',
+        'Cœur gris',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '143',
+        'amour',
+        'ardoise',
+        'argent',
+        'argenté',
+        'cœur',
+        'émotion',
+        'gris',
+        'jtm',
+        'spécial'
     ],
     '💯': [
         'Cent Points',
@@ -3569,21 +7145,41 @@ emojis_language[lang][5] = {
         '%',
         'Garder 100',
         'Score parfait',
-        'Symbole de cent points'
+        'Symbole de cent points',
+        'cent',
+        'score'
     ],
     '💬': [
         'Ballon vocal',
         ':speech_balloon:',
         'Bulle de chat',
         'Bulle vocale',
-        ':white:'
+        ':white:',
+        'bande dessinée',
+        'BD',
+        'bulle',
+        'bulle de parole',
+        'dialogue',
+        'écrire',
+        'message',
+        'SMS'
     ],
     '💭': [
         'Ballon de pensée',
         ':thought_balloon:',
         'Bulle de pensée',
-        'Bulle de pensée',
-        ':white:'
+        ':white:',
+        'bande dessinée',
+        'BD',
+        'bulle',
+        'idée',
+        'imaginer',
+        'inventer',
+        'invention',
+        'pensée',
+        'penser',
+        'rêve',
+        'rêver'
     ],
     '💤': [
         'ZZ',
@@ -3592,53 +7188,93 @@ emojis_language[lang][5] = {
         'Nageoire',
         'Sommeil',
         'Signe de sommeil',
-        'Symbole de sommeil'
+        'Symbole de sommeil',
+        'bande dessinée',
+        'BD',
+        'bonne nuit',
+        'dormir',
+        'endormi',
+        'fatigué',
+        'ronfler',
+        'zzz'
     ],
-    '♠': [
+    '♠️': [
         'Costume de paille',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'carte',
+        'couleur',
+        'jeu',
+        'pique'
     ],
-    '♥': [
+    '♥️': [
         'Costume Coeur',
         ':heart_suit:',
         'Carte avec cœur',
         'Coeurs',
-        'Costume Coeur Noir'
+        'Costume Coeur Noir',
+        'cartes à jouer',
+        'cœur',
+        'cœur cartes',
+        'couleur',
+        'jeu',
+        'rouge'
     ],
-    '♦': [
+    '♦️': [
         'Costume en Diamant',
         ':diamond_suit:',
         'Diamants',
-        'Costume en Diamant Noir'
+        'Costume en Diamant Noir',
+        'carreau',
+        'carreaux',
+        'carte',
+        'couleur',
+        'jeu'
     ],
-    '♣': [
+    '♣️': [
         'Costume de club',
         ':club_suit:',
         'Clubs',
-        'Costume de Club Noir'
+        'Costume de Club Noir',
+        'cartes à jouer',
+        'couleur',
+        'jeu',
+        'noir',
+        'trèfle',
+        'trèfle cartes'
     ],
     '🏧': [
         'Panneau ATM',
         ':atm_sign:',
         'DAB',
         'Telleer automatique',
-        ':blue:'
+        ':blue:',
+        'argent',
+        'banque',
+        'distributeur',
+        'distributeur automatiques de billets',
+        'distributeur de billets',
+        'guichet automatique',
+        'retrait'
     ],
     '🎧': [
         'Casque',
         ':headphone:',
         'Écouteur',
         'iPod',
-        'Écouteurs'
+        'Écouteurs',
+        'musique',
+        'son'
     ],
     '🎵': [
         'Note musicale',
         ':musical_note:',
         'Paire de huitième Notes à faisceau',
         'Paire de quavers à faisceaux',
-        'Note de musique'
+        'Note de musique',
+        'musique',
+        'note'
     ],
     '🎶': [
         'Notes musicales',
@@ -3646,7 +7282,10 @@ emojis_language[lang][5] = {
         'Musique',
         'Notes de musique',
         'Chantage',
-        'Notes musicales multiples'
+        'Notes musicales multiples',
+        'note',
+        'notes',
+        'partition'
     ],
     '🔔': [
         'Cloche',
@@ -3654,7 +7293,9 @@ emojis_language[lang][5] = {
         'Cloche de la Liberté',
         'Ringer',
         'Cloche de mariage',
-        ':yellow:'
+        ':yellow:',
+        'clochette',
+        'sonner'
     ],
     '🔕': [
         'Cloche avec Slash',
@@ -3663,44 +7304,87 @@ emojis_language[lang][5] = {
         'Sonnerie désactivée',
         'Cloche en sourdine',
         'Cloche avec trait d\'annulation',
-        ':yellow:'
+        ':yellow:',
+        'alarme désactivée',
+        'barrée',
+        'cloche',
+        'silence'
     ],
     '🔈': [
         'Volume faible du haut-parleur',
         ':speaker_low_volum:',
         'Volume',
-        'Haut-parleur'
+        'Haut-parleur',
+        'enceinte',
+        'haut-parleur d’enceinte',
+        'son',
+        'volume bas',
+        'volume des enceintes faible'
     ],
     '🔉': [
         'Volume moyen du haut-parleur',
         ':speaker_medium_volume:',
         'Réduire le volume',
         'Haut-parleur avec volume moyen',
-        'Haut-parleur avec une seule vague sonore'
+        'Haut-parleur avec une seule vague sonore',
+        'enceinte',
+        'haut-parleur',
+        'haut-parleur d’enceinte',
+        'son',
+        'volume des enceintes moyen',
+        'volume moyen'
     ],
     '🔊': [
         'Haut volume du haut-parleur',
         ':speaker_high_volume:',
         'Augmenter le volume',
-        'Haut-parleur avec trois vagues sonores'
+        'Haut-parleur avec trois vagues sonores',
+        'enceinte',
+        'fort',
+        'haut-parleur',
+        'haut-parleur d’enceinte',
+        'musique',
+        'son',
+        'volume des enceintes élevé',
+        'volume élevé'
     ],
     '🔇': [
         'Haut-parleur muet',
         ':muted_speaker:',
         'Couper le volume',
-        'Haut-parleur avec trait d\'annulation'
+        'Haut-parleur avec trait d\'annulation',
+        'chut',
+        'enceinte',
+        'haut-parleur barré',
+        'haut-parleur d’enceinte',
+        'muet',
+        'silence',
+        'son',
+        'sourdine'
     ],
     '📢': [
-        'Loudspeaker',
+        'Haut-parleur',
         ':loudspeaker:',
         'Annonce',
         'Système de PA',
-        'Haut-parleur d\'adresse publique'
+        'Haut-parleur d\'adresse publique',
+        'communication',
+        'fort',
+        'mégaphone',
+        'message',
+        'son'
     ],
     '⛔': [
         'Aucune entrée',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'circulation',
+        'entrée interdite',
+        'interdiction',
+        'interdit',
+        'non',
+        'panneau',
+        'sens interdit'
     ],
     '🚫': [
         'Interdit',
@@ -3711,28 +7395,47 @@ emojis_language[lang][5] = {
         'Cercle rouge croisé',
         'Restreint',
         'Pas de panneau d\'entrée',
-        ':red:'
+        ':red:',
+        'entrée interdite',
+        'interdiction',
+        'symbole d’interdiction'
     ],
     '🚳': [
         'Pas de vélos',
         ':no_bicycles:',
         'Pas de pancarte cyclable',
         ':red:',
-        ':black:'
+        ':black:',
+        'bicyclette',
+        'interdiction',
+        'interdit',
+        'vélo',
+        'vélos interdits'
     ],
     '🚭': [
         'Pas de fumée',
         ':no_smoking:',
         'Symbole de non-fumeur',
         ':red:',
-        ':black:'
+        ':black:',
+        'cigarette barrée',
+        'fumer',
+        'interdiction',
+        'interdiction de fumer',
+        'interdit',
+        'interdit de fumer'
     ],
     '🚯': [
         'Pas de débordement',
         ':no_littering:',
         'Ne pas utiliser le symbole de la terreur',
         ':red:',
-        ':black:'
+        ':black:',
+        'déchets',
+        'dépôt d’ordures interdit',
+        'interdiction',
+        'interdit',
+        'ne pas jeter'
     ],
     '🚱': [
         'Eau Non Potable',
@@ -3742,7 +7445,12 @@ emojis_language[lang][5] = {
         'Pas d\'eau potable',
         'Symbole de l\'eau non potable',
         ':red:',
-        ':black:'
+        ':black:',
+        'eau',
+        'imbuvable',
+        'interdiction',
+        'interdit',
+        'ne pas boire'
     ],
     '🚷': [
         'Pas de piétons',
@@ -3750,7 +7458,10 @@ emojis_language[lang][5] = {
         'Aucune personne',
         'Pas de marche',
         ':red:',
-        ':black:'
+        ':black:',
+        'interdiction',
+        'interdit',
+        'interdit aux piétons'
     ],
     '🔞': [
         'Personne de moins de dix-huit ans',
@@ -3759,7 +7470,16 @@ emojis_language[lang][5] = {
         'Symbole de moins de dix-huit ans',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        '18 ans et plus',
+        'dix-huit',
+        'interdiction',
+        'interdit',
+        'interdit aux mineurs',
+        'interdit aux moins de dix-huit ans',
+        'limite d’âge',
+        'majorité',
+        'mineur'
     ],
     '📵': [
         'Aucun téléphone mobile',
@@ -3768,28 +7488,43 @@ emojis_language[lang][5] = {
         'Aucun téléphone',
         'Aucun Smartphone',
         ':red:',
-        ':black:'
+        ':black:',
+        'interdiction',
+        'interdit',
+        'portable',
+        'téléphone',
+        'téléphones portables interdits'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioactif',
         ':radioactive:',
         'Symbole de rayonnement international',
         'Nucléaire',
         'Panneau radioactif',
-        ':orange:'
+        ':orange:',
+        'radioactivité',
+        'symbole'
     ],
     '☣️': [
         'Risque biologique',
         ':biohazard:',
         'Panneau "Biohazard"',
-        ':orange:'
+        ':orange:',
+        'danger',
+        'danger biologique',
+        'symbole'
     ],
     '⬆️': [
         'Bouton Flèche vers le haut',
         ':up_arrow_button:',
         'Flèche pointant vers le haut',
         'Flèche noire vers le haut',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche haut',
+        'nord',
+        'sens'
     ],
     '↗️': [
         'Bouton de flèche vers le haut à droite',
@@ -3797,14 +7532,24 @@ emojis_language[lang][5] = {
         ':up_right_arrow_button:',
         'Flèche diagonale vers la droite',
         'Flèche nord-est',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche haut droite',
+        'nord-est',
+        'sens'
     ],
     '➡️': [
         'Bouton de la flèche droite',
         ':right_arrow_button:',
         'Flèche à droite',
         'Flèche noire vers la droite',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'droite',
+        'est',
+        'flèche',
+        'sens'
     ],
     '↘️': [
         'Bouton de flèche vers le bas à droite',
@@ -3812,14 +7557,24 @@ emojis_language[lang][5] = {
         ':down_right_arrow_button:',
         'Flèche diagonale vers le bas à droite',
         'Flèche sud-est',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche bas droite',
+        'sens',
+        'sud-est'
     ],
     '⬇️': [
         'Bouton de la flèche vers le bas',
         ':down_arrow_button:',
         'Pointage de flèches vers le bas',
         'Flèche noire vers le bas',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche bas',
+        'sens',
+        'sud'
     ],
     '↙️': [
         'Bouton de la flèche vers le bas gauche',
@@ -3827,14 +7582,24 @@ emojis_language[lang][5] = {
         ':down_left_arrow_button:',
         'Flèche diagonale vers le bas gauche',
         'Flèche Sud-Ouest',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche bas gauche',
+        'sens',
+        'sud-ouest'
     ],
     '⬅️': [
         'Bouton de la flèche gauche',
         ':left_arrow_button:',
         'Flèche à gauche',
         'Flèche noire à gauche',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche gauche',
+        'ouest',
+        'sens'
     ],
     '↖️': [
         'Bouton de la flèche vers le haut à gauche',
@@ -3842,7 +7607,12 @@ emojis_language[lang][5] = {
         ':up_left_arrow_button:',
         'Flèche diagonale vers la gauche',
         'Flèche Nord-Ouest',
-        ':blue:'
+        ':blue:',
+        'direction',
+        'flèche',
+        'flèche haut gauche',
+        'nord-ouest',
+        'sens'
     ],
     '↕️': [
         'Bouton de la flèche vers le haut',
@@ -3850,7 +7620,10 @@ emojis_language[lang][5] = {
         ':up_down_arrow_button:',
         'Flèches verticales',
         'Flèche vers le haut',
-        ':blue:'
+        ':blue:',
+        'flèche',
+        'flèche dans les deux sens',
+        'flèche haut bas'
     ],
     '↔️': [
         'Bouton de flèche gauche-droite',
@@ -3859,7 +7632,8 @@ emojis_language[lang][5] = {
         'Flèches horizontales',
         'Flèches latérales',
         'Flèche gauche droite',
-        ':blue:'
+        ':blue:',
+        'flèche'
     ],
     '↩️': [
         'Bouton gauche de la flèche droite',
@@ -3867,7 +7641,9 @@ emojis_language[lang][5] = {
         'Répondre par e-mail',
         'Flèche courbée gauche',
         'Flèche gauche avec crochet',
-        ':blue:'
+        ':blue:',
+        'flèche',
+        'flèche courbe gauche'
     ],
     '↪️': [
         'Bouton de droite de la flèche gauche',
@@ -3875,26 +7651,40 @@ emojis_language[lang][5] = {
         'Envoi d\'email',
         'Flèche courbée droite',
         'Flèche à droite avec crochet',
-        ':blue:'
+        ':blue:',
+        'flèche',
+        'flèche courbe droite'
     ],
     '⤴️': [
         'Bouton de courbe de la flèche droite vers le haut',
         ':right_arrow_curving_up_button:',
         'Flèche pointant vers la droite puis courbant vers le haut',
-        ':blue:'
+        ':blue:',
+        'flèche',
+        'flèche courbe haut',
+        'flèche courbe vers la droite et le haut'
     ],
     '⤵️': [
         'Bouton vers le bas de la flèche droite',
         ':right_arrow_curving_down_button:',
         'Flèche incurvée vers le bas',
         'Flèche pointant vers la droite puis courbant vers le bas',
-        ':blue:'
+        ':blue:',
+        'bas',
+        'flèche',
+        'flèche courbe bas'
     ],
     '🔃': [
         'Bouton Flèches verticales dans le sens horaire',
         ':clockwise_vertical_button:',
         'Sens horaire vers le bas et vers le haut ouvrir des flèches circulaires',
-        ':blue:'
+        ':blue:',
+        'actualiser',
+        'flèche',
+        'flèches dans le sens horaire',
+        'sens des aiguilles d’une montre',
+        'sens horaire',
+        'symbole Recharger'
     ],
     '🔄': [
         'Bouton Flèches dans le sens inverse des aiguilles d\'une montre',
@@ -3904,53 +7694,81 @@ emojis_language[lang][5] = {
         'Commuter',
         'Flèches dans le sens anti-horaire',
         'Flèches circulaires ouvertes vers le bas et vers le haut',
-        ':blue:'
+        ':blue:',
+        'actualiser',
+        'flèche',
+        'flèches',
+        'flèches dans le sens antihoraire',
+        'retour',
+        'sens antihoraire',
+        'sens contraire des aiguilles d’une montre',
+        'sens horaire inverse',
+        'sens inverse des aiguilles d’une montre'
     ],
     '🔙': [
         'Flèche arrière',
         ':back_arrow:',
         'Précédent',
         'Retour avec flèche gauche au dessus',
-        ':black:'
+        ':black:',
+        'flèche',
+        'flèche vers la gauche',
+        'retour'
     ],
     '🔚': [
         'Fin de la Flèche',
         ':end_arrow:',
         'Fin',
         'Terminer avec la flèche gauche au dessus',
-        ':black:'
+        ':black:',
+        'flèche',
+        'flèche vers la gauche'
     ],
     '🔛': [
         'Allumé! Flèche',
         ':on_arrow:',
         'Activé',
         'Activé avec le point d\'exclamation avec la flèche droite gauche ci-dessus',
-        ':black:'
+        ':black:',
+        'droite et gauche',
+        'flèche',
+        'flèche dans les deux sens'
     ],
     '🔜': [
         'Bientôt Flèche',
         ':soon_arrow:',
         'Bientôt',
         'Bientôt avec des flèches à droite au dessus',
-        ':black:'
+        ':black:',
+        'flèche'
     ],
     '🔝': [
         'Flèche du haut',
         ':top_arrow:',
         'En haut',
         'Top avec la flèche vers le haut au-dessus',
-        ':black:'
+        ':black:',
+        'flèche',
+        'flèche En haut',
+        'flèche vers le haut',
+        'haut'
     ],
     '🛐': [
         'Lieu de culte',
         ':place_of_worship:',
         'Bâtiment religieux',
-        ':purple:'
+        ':purple:',
+        'culte',
+        'prier',
+        'religion'
     ],
     '⚛️': [
         'Symbole Atom',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'athée',
+        'atome',
+        'symbole de l’atome'
     ],
     '🕉️': [
         'Symbole Om',
@@ -3959,168 +7777,289 @@ emojis_language[lang][5] = {
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindou',
+        'om',
+        'religion'
     ],
     '✡️': [
         'Etoile de David',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'David',
+        'étoile',
+        'étoile de David',
+        'judaïsme',
+        'juif',
+        'juive',
+        'religion'
     ],
     '☸️': [
         'Roue du Dharma',
         ':wheel_of_dharma:',
         'Heaume',
-        ':purple:'
+        ':purple:',
+        'bouddhisme',
+        'bouddhiste',
+        'dharma',
+        'religion',
+        'roue',
+        'roue de dharma'
     ],
     '☯️': [
-        'Yin Yang',
+        'Yin yang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'complémentaire',
+        'religion',
+        'tao',
+        'taoïsme',
+        'yang',
+        'yin'
     ],
     '✝️': [
         'Croix latine',
         ':latin_cross:',
         'Croix chrétienne',
-        ':purple:'
+        ':purple:',
+        'chrétien',
+        'chrétienne',
+        'croix',
+        'religion'
     ],
     '☦️': [
         'Croix orthodoxe',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'chrétien',
+        'chrétienne',
+        'croix',
+        'religion'
     ],
     '☪️': [
         'Étoile et Croissant de Lune',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'étoile',
+        'islam',
+        'lune',
+        'lune et étoile',
+        'musulman',
+        'musulmane',
+        'ramadan',
+        'religion'
     ],
     '☮️': [
         'Symbole de la paix',
         ':peace:',
         'Panneau de Paix',
-        ':purple:'
+        ':purple:',
+        'paix',
+        'paix et amour',
+        'peace and love',
+        'symbole de paix'
     ],
     '🕎': [
-        'Menorah',
+        'Chandelier à sept branches',
         ':menorah:',
         'Candelabrum',
         'Bougies',
         'Chanukiah',
         'Menorah',
         'Menorah avec neuf branches',
-        ':purple:'
+        ':purple:',
+        'candélabre',
+        'chandelier',
+        'Hanoucca',
+        'Hanoukka',
+        'judaïsme',
+        'juif',
+        'juive',
+        'menora',
+        'religion'
     ],
     '🔯': [
         'Étoile pointillée à six pointes',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six étoiles pointues avec point central',
-        ':purple:'
+        ':purple:',
+        'chance',
+        'étoile',
+        'étoile à 6 branches',
+        'judaïsme',
+        'juif',
+        'juive'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'deg tegh fateh',
+        'foi',
+        'khalsa',
+        'religion',
+        'sikh',
+        'sikhisme'
+    ],
+    '⏸️': [
+        'Bouton pause',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical'
+    ],
+    '⏺️': [
+        'Bouton enregistrer',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'cercle',
+        'enregistrement',
+        'enregistrer',
+        'point blanc'
     ],
     '♈': [
         'Baies',
         ':aries:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'Bélier',
+        'horoscope'
     ],
     '♉': [
-        'Taurus',
+        'Taureau',
         ':taurus:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♊': [
-        'Gemini',
+        'Gémeaux',
         ':gemini:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♋': [
         'Cancer',
         ':cancer:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'crabe',
+        'horoscope'
     ],
     '♌': [
-        'Leo',
+        'Lion',
         ':leo:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♍': [
         'Vierge',
         ':virgo:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♎': [
         'Librairie',
         ':libra:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'balance',
+        'horoscope',
+        'justice'
     ],
     '♏': [
         'Scorpion',
         ':scorpio:',
         ':zodiac:',
-        'Scorpion',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♐': [
-        'Sagittarius',
+        'Sagittaire',
         ':sagittarius:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '♑': [
         'Capricorne',
         ':capricorn:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'chèvre',
+        'horoscope'
     ],
     '♒': [
         'Verseau',
         ':aquarius:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'eau',
+        'horoscope'
     ],
     '♓': [
-        'Pisces',
+        'Poissons',
         ':pisces:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'astrologie',
+        'horoscope'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Serpentaire',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiaque',
-        ':purple:'
+        ':purple:',
+        'ophiuchus',
+        'serpent'
     ],
     '⏭️': [
         'Ignorer le symbole avant',
         'Triangle double à pointe droite noir avec barre verticale',
         ':skip_forward_button:',
         'Bouton de la piste suivante',
-        ':blue:'
+        ':blue:',
+        'bouton piste suivante',
+        'bouton suivant',
+        'double flèche',
+        'piste suivante',
+        'scène suivante',
+        'suivant',
+        'triangle'
     ],
     '⏮️': [
         'Revenir en arrière',
@@ -4128,7 +8067,13 @@ emojis_language[lang][5] = {
         ':skip_backward_button:',
         'Bouton de la dernière piste',
         'Piste précédente',
-        ':blue:'
+        ':blue:',
+        'bouton piste précédente',
+        'bouton précédent',
+        'flèche',
+        'précédent',
+        'scène précédente',
+        'triangle'
     ],
     '⏯️': [
         'Bouton Lecture ou Pause',
@@ -4138,13 +8083,22 @@ emojis_language[lang][5] = {
         ':play_or_pause_button:',
         'Jouer à Symbole',
         'Mettre en pause le symbole',
-        ':blue:'
+        ':blue:',
+        'bouton lecture/pause',
+        'flèche',
+        'lecture',
+        'pause',
+        'triangle'
     ],
     '🔀': [
         'Bouton Lecture aléatoire des traces',
         ':shuffle_tracks_button:',
         'Flèches torsadées vers la droite',
-        ':blue:'
+        ':blue:',
+        'bouton lecture aléatoire',
+        'flèche',
+        'flèches croisées',
+        'lecture aléatoire'
     ],
     '🔁': [
         'Bouton de répétition',
@@ -4152,7 +8106,14 @@ emojis_language[lang][5] = {
         'Symbole de boucle',
         'Retweet',
         'Ouverture de flèches circulaires dans le sens horaire à droite et à gauche',
-        ':blue:'
+        ':blue:',
+        'bouton répéter',
+        'bouton répétition',
+        'flèche',
+        'flèches en cercle',
+        'répéter',
+        'sens des aiguilles d’une montre',
+        'sens horaire'
     ],
     '🔂': [
         'Répéter un seul bouton',
@@ -4161,7 +8122,14 @@ emojis_language[lang][5] = {
         'Boucler le symbole Une fois',
         'Symbole de répétition d\'une piste unique',
         'Flèches ouvertes circulaires dans le sens horaire à droite et à gauche avec une superposition encerclée',
-        ':blue:'
+        ':blue:',
+        'bouton répétition de la piste',
+        'flèche',
+        'flèches en cercle avec n°1',
+        'répéter',
+        'répéter une fois',
+        'sens des aiguilles d’une montre',
+        'sens horaire'
     ],
     '▶️': [
         'Bouton de lecture',
@@ -4169,7 +8137,13 @@ emojis_language[lang][5] = {
         'Triangle droit',
         'Triangle pointant vers la droite',
         'Triangle noir à droite',
-        ':blue:'
+        ':blue:',
+        'bouton lecture',
+        'droite',
+        'flèche',
+        'lecture',
+        'lire',
+        'triangle'
     ],
     '◀️': [
         'Bouton inversé',
@@ -4177,7 +8151,12 @@ emojis_language[lang][5] = {
         'Triangle gauche',
         'Triangle pointant à gauche',
         'Triangle noir à gauche',
-        ':blue:'
+        ':blue:',
+        'bouton retour',
+        'flèche',
+        'gauche',
+        'retour',
+        'triangle'
     ],
     '🔼': [
         'Bouton vers le haut',
@@ -4185,7 +8164,11 @@ emojis_language[lang][5] = {
         'Triangle Haut',
         'Triangle vers le haut',
         'Petit triangle rouge pointant vers le haut',
-        ':blue:'
+        ':blue:',
+        'bouton haut',
+        'flèche',
+        'haut',
+        'petit triangle haut'
     ],
     '🔽': [
         'Bouton vers le bas',
@@ -4193,7 +8176,11 @@ emojis_language[lang][5] = {
         'Triangle Bas',
         'Triangle de pointage inférieur',
         'Petit triangle rouge vers le bas',
-        ':blue:'
+        ':blue:',
+        'bas',
+        'bouton bas',
+        'flèche',
+        'petit triangle bas'
     ],
     '⏩': [
         'Bouton Avance Rapide',
@@ -4202,29 +8189,49 @@ emojis_language[lang][5] = {
         'Avance rapide',
         'Symbole d\'Avance Rapide',
         'Triangle double pointant vers la droite noir',
-        ':blue:'
+        ':blue:',
+        'avance',
+        'bouton',
+        'double flèche',
+        'flèche Avance rapide'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Bouton retour rapide',
         ':fast_reverse_button:',
         'Rewind',
         'Revenir en arrière',
         'Triangle double à gauche noir',
-        ':blue:'
+        ':blue:',
+        'bouton',
+        'double flèche',
+        'flèche',
+        'flèche Retour rapide',
+        'retour',
+        'retour rapide'
     ],
     '⏫': [
         'Bouton rapide vers le haut',
         ':fast_up_button:',
         'Triangle double vers le haut',
         'Triangle double à pointe noire',
-        ':blue:'
+        ':blue:',
+        'double flèche vers le haut',
+        'flèche double',
+        'flèche vers le haut',
+        'haut',
+        'rapide'
     ],
     '⏬': [
         'Bouton rapide vers le bas',
         ':fast_down_button:',
         'Triangle double vers le bas',
         'Triangle double du point noir vers le bas',
-        ':blue:'
+        ':blue:',
+        'bas',
+        'double flèche vers le bas',
+        'flèche double',
+        'flèche vers le bas',
+        'rapide'
     ],
     '⏹️': [
         'Bouton d\'arrêt',
@@ -4232,23 +8239,29 @@ emojis_language[lang][5] = {
         'Arrêter',
         'Arrêt du symbole',
         'Carré noir pour Stop',
-        ':blue:'
+        ':blue:',
+        'bouton stop',
+        'carré',
+        'stop'
     ],
     '⏏️': [
         'Bouton d\'éjection',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'bouton éjecter',
+        'éjecter'
     ],
     '🎦': [
         'Cinéma',
         ':cinema_button:',
         'Écran de cinéma',
         'Films',
-        'Cinéma',
         'Symbole du cinéma',
         'Enregistrement en cours',
-        ':blue:'
+        ':blue:',
+        'caméra',
+        'film'
     ],
     '📶': [
         'Barres d\'antenne',
@@ -4258,7 +8271,14 @@ emojis_language[lang][5] = {
         'Stairs',
         'Symbole de force du signal',
         'Antenne avec barres',
-        ':blue:'
+        ':blue:',
+        'barres de réseau',
+        'communication',
+        'couverture',
+        'portable',
+        'réception',
+        'réseau',
+        'téléphone'
     ],
     '✖️': [
         'Multiplier',
@@ -4266,81 +8286,155 @@ emojis_language[lang][5] = {
         'Nombre de fois',
         'Symbole de la multiplication',
         'Multiplication lourde X',
-        ':black:'
+        ':black:',
+        '*',
+        '×',
+        'annuler',
+        'croix noire',
+        'multiplication',
+        'non',
+        'signe multiplier',
+        'x'
     ],
     '➕': [
         'Plus',
         ':plus:',
         'Symbole Plus',
         'Panneau lourd Plus',
-        ':black:'
+        ':black:',
+        '+',
+        'addition',
+        'ajouter',
+        'arithmétique',
+        'mathématiques',
+        'signe plus',
+        'somme'
     ],
     '➖': [
-        'Minus',
+        'Moins',
         ':minus:',
         'Minus Symbol',
         'Panneau lourd Minus',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'arithmétique',
+        'mathématiques',
+        'signe moins',
+        'soustraction',
+        'soustraire'
     ],
     '➗': [
         'Diviser',
         ':divide:',
         'Symbole de division',
         'Panneau de division lourde',
-        ':black:'
+        ':black:',
+        '÷',
+        'algèbre',
+        'division',
+        'math',
+        'mathématique',
+        'mathématiques',
+        'signe'
     ],
     '🟰': [
         'Panneau Égal Lourd',
         ':heavy_equals_sign:',
         'Egal',
         'Résultat',
-        ':black:'
+        ':black:',
+        'égal',
+        'égalité',
+        'mathématiques',
+        'réponse',
+        'signe égal gras'
     ],
     '♾️': [
         'Infini',
         ':infinity:',
-        'Panneau en papier permanent'
+        'Panneau en papier permanent',
+        'éternité',
+        'illimité',
+        'universel'
     ],
     '‼️': [
         'Marque de double Exclamation',
         ':double_exclamation_mark:',
         'Marque de double Exclamation Rouge',
-        ':red:'
+        ':red:',
+        '!',
+        '!!',
+        'double point d’exclamation',
+        'exclamation',
+        'point',
+        'ponctuation',
+        'surprise'
     ],
     '⁉️': [
         'Point de question d\'exclamation',
         ':exclamation_question_mark:',
         'Marque d\'exclamation rouge et point d\'interrogation',
-        ':red:'
+        ':red:',
+        '!',
+        '!?',
+        '?',
+        'exclamation',
+        'interrogation',
+        'point d’exclamation et d’interrogation',
+        'points d’exclamation et d’interrogation',
+        'ponctuation',
+        'question',
+        'surprise'
     ],
     '❓': [
         'Marque de questions',
         ':question_mark:',
         'Marque de question rouge',
         'Ornement de la note de question noire',
-        ':red:'
+        ':red:',
+        '?',
+        'interrogation',
+        'point d’interrogation',
+        'point d’interrogation rouge',
+        'ponctuation',
+        'question'
     ],
     '❔': [
         'Point d\'interrogation blanc',
         ':white_question_mark:',
         ':question_mark:',
-        'Point d\'interrogation blanc',
         'Ornement de la marque blanche de question',
-        ':white:'
+        ':white:',
+        '?',
+        'interrogation',
+        'point d’interrogation blanc',
+        'ponctuation',
+        'question'
     ],
     '❗': [
         'Marque d\'Exclamation',
         ':exclamation_mark:',
         'Marque d\'Exclamation Rouge',
         'Symbole de marque d\'exclamation lourde',
-        ':red:'
+        ':red:',
+        '!',
+        'exclamation',
+        'point d’exclamation',
+        'point d’exclamation rouge',
+        'ponctuation'
     ],
     '❕': [
         'Marque d\'Exclamation Blanche',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'Ornement de Marque d\'Exclamation Blanche',
-        ':white:'
+        ':white:',
+        '!',
+        'exclamation',
+        'point d’exclamation blanc',
+        'ponctuation',
+        'surprise'
     ],
     '⭕': [
         'Cercle rouge creux',
@@ -4350,7 +8444,12 @@ emojis_language[lang][5] = {
         'Cercle rouge',
         'Marque du cercle',
         'Grand cercle lourd',
-        ':red:'
+        ':red:',
+        '0',
+        'anneau',
+        'gros cercle',
+        'o',
+        'rouge'
     ],
     '☑️': [
         'Cocher la case avec la case de contrôle',
@@ -4358,7 +8457,17 @@ emojis_language[lang][5] = {
         'V',
         'Case à cocher',
         'Cocher dans la case à cocher',
-        'Boîte aux urnes avec contrôle'
+        'Boîte aux urnes avec contrôle',
+        '✓',
+        'bouton',
+        'carré',
+        'case cochée',
+        'coche',
+        'OK',
+        'oui',
+        'sélection',
+        'terminé',
+        'voilà'
     ],
     '✔️': [
         'Cocher la note',
@@ -4368,14 +8477,27 @@ emojis_language[lang][5] = {
         'Cocher',
         'Checkmark',
         'Marque de contrôle lourde',
-        ':black:'
+        ':black:',
+        '✓',
+        'coche',
+        'coche noire',
+        'OK',
+        'oui',
+        'sélection',
+        'terminé',
+        'voilà'
     ],
     '❌': [
         'Marque de Croix',
         ':cross_mark:',
         'Croix',
         'X',
-        ':red:'
+        ':red:',
+        '×',
+        'annuler',
+        'croix rouge',
+        'multiplication',
+        'multiplier'
     ],
     '✅': [
         'Bouton de la note',
@@ -4385,7 +8507,18 @@ emojis_language[lang][5] = {
         'Coche Verte',
         'Cocher la note',
         'Marque de contrôle blanche lourde',
-        ':green:'
+        ':green:',
+        '✓',
+        'bouton coché',
+        'carré',
+        'coche',
+        'coche blanche',
+        'marque',
+        'OK',
+        'oui',
+        'sélection',
+        'terminé',
+        'voilà'
     ],
     '❎': [
         'Bouton croix',
@@ -4394,7 +8527,10 @@ emojis_language[lang][5] = {
         'X',
         'Marque X',
         'Marque de croix carrée négative',
-        ':green:'
+        ':green:',
+        '×',
+        'multiplier',
+        'vert'
     ],
     '#️⃣': [
         'Panneau numérique Keycap',
@@ -4405,114 +8541,164 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Clé livrée',
         'Panneau numérique',
-        ':blue:'
+        ':blue:',
+        'touches'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Touches : *',
         ':asterisk:',
         'Casquette de clés Étoile',
-        ':blue:'
+        ':blue:',
+        'touches'
     ],
     '0️⃣': [
         'Nombre 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'touches',
+        'zéro'
     ],
     '1️⃣': [
         'Numéro 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'touches',
+        'un'
     ],
     '2️⃣': [
         'Numéro 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'deux',
+        'touches'
     ],
     '3️⃣': [
         'Numéro 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'touches',
+        'trois'
     ],
     '4️⃣': [
         'Numéro 4',
         ':number_4:',
-        'Chiffre Clavier 4'
+        'Chiffre Clavier 4',
+        '4',
+        'quatre',
+        'touches'
     ],
     '5️⃣': [
         'Numéro 5',
         ':number_5:',
-        'Chiffre Cinq Keycap'
+        'Chiffre Cinq Keycap',
+        '5',
+        'cinq',
+        'touches'
     ],
     '6️⃣': [
         'Numéro 6',
         ':number_6:',
-        'Chiffre Clavier Six'
+        'Chiffre Clavier Six',
+        '6',
+        'six',
+        'touches'
     ],
     '7️⃣': [
         'Numéro 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'sept',
+        'touches'
     ],
     '8️⃣': [
         'N° 8',
         ':number_8:',
-        'Numéroter Huitième Numérotation'
+        'Numéroter Huitième Numérotation',
+        '8',
+        'huit',
+        'touches'
     ],
     '9️⃣': [
         'N° 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'neuf',
+        'touches'
     ],
     '🔟': [
         'Numéro 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'touches'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Majuscules',
         ':input_latin_uppercase:',
         'ABCD',
         'Majuscule',
         'Symbole d\'entrée pour lettres majuscules',
         'Symbole d\'entrée pour les lettres de la majuscule latine',
-        ':blue:'
+        ':blue:',
+        'alphabet latin',
+        'lettres',
+        'lettres latines',
+        'saisie',
+        'saisie en lettres majuscules'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Minuscules',
         ':input_latin_lowercase:',
         'abcd',
         'minuscule',
         'Symbole d\'entrée pour lettres minuscules',
         'Symbole d\'entrée pour les petites lettres latines',
-        ':blue:'
+        ':blue:',
+        'alphabet latin',
+        'lettre',
+        'lettres',
+        'lettres latines',
+        'saisie',
+        'saisie de lettres minuscules'
     ],
     '🔢': [
-        'Input Numbers',
+        'Saisie de chiffres',
         ':input_numbers:',
         '1234',
         'Numéros',
         'Numeric Input',
         'Symbole d\'entrée pour les nombres',
-        ':blue:'
+        ':blue:',
+        'chiffres',
+        'saisie'
     ],
     '🔣': [
         'Symbole d\'entrée pour les Symboles',
         ':input_symbols:',
         'Symboles',
         'Entrée de symbole',
-        ':blue:'
+        ':blue:',
+        'saisie',
+        'saisie de symboles'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Alphabet latin',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Lettres',
         'Symbole d\'entrée pour les lettres',
         'Symbole d\'entrée pour les lettres latines',
-        ':blue:'
+        ':blue:',
+        'saisie',
+        'saisie de lettres'
     ],
     '🅰️': [
         'Un bouton (Blood Type)',
@@ -4520,7 +8706,10 @@ emojis_language[lang][5] = {
         'Type de sang A',
         'Lettre A',
         'Lettre A de la capitale latine carrée négative',
-        ':red:'
+        ':red:',
+        'A',
+        'groupe sanguin',
+        'groupe sanguin A'
     ],
     '🆎': [
         'Bouton AB (Blood Type)',
@@ -4528,7 +8717,10 @@ emojis_language[lang][5] = {
         'Lettres AB',
         'Type de sang AB',
         'Carré négatif AB',
-        ':red:'
+        ':red:',
+        'AB',
+        'groupe sanguin',
+        'groupe sanguin AB'
     ],
     '🅱️': [
         'Bouton B (Blood Type)',
@@ -4536,7 +8728,10 @@ emojis_language[lang][5] = {
         'Lettre B',
         'Type de sang B',
         'Lettre capitale latine carrée négative B',
-        ':red:'
+        ':red:',
+        'B',
+        'groupe sanguin',
+        'groupe sanguin B'
     ],
     '🆑': [
         'Bouton CL',
@@ -4546,7 +8741,11 @@ emojis_language[lang][5] = {
         'Panneau CL',
         'format@@0 Squared CL',
         'Lettres CL',
-        ':red:'
+        ':red:',
+        'bouton Effacer',
+        'CL',
+        'effacer',
+        'icône Effacer'
     ],
     '🆒': [
         'Bouton de refroidissement',
@@ -4554,7 +8753,10 @@ emojis_language[lang][5] = {
         'Carré froid',
         'Signe cool',
         'Cool carré',
-        ':blue:'
+        ':blue:',
+        'bouton Cool',
+        'cool',
+        'icône Cool'
     ],
     '🆓': [
         'Bouton gratuit',
@@ -4562,16 +8764,20 @@ emojis_language[lang][5] = {
         'Gratuit',
         'Panneau Libre',
         'Carré libre',
-        ':blue:'
+        ':blue:',
+        'icône Gratuit'
     ],
     'ℹ️': [
-        'Information',
+        'Source d’informations',
         ':info_button:',
         'Infos',
         'minuscule I',
         'Informations touristiques',
         'Source des informations',
-        ':blue:'
+        ':blue:',
+        'guichet d’informations',
+        'i',
+        'informations'
     ],
     '🆔': [
         'Bouton ID',
@@ -4580,7 +8786,10 @@ emojis_language[lang][5] = {
         'Identification',
         'Panneau d\'identification',
         'ID carré',
-        ':purple:'
+        ':purple:',
+        'bouton',
+        'icône Identifiant',
+        'identifiant'
     ],
     '🆕': [
         'Nouveau bouton',
@@ -4588,7 +8797,10 @@ emojis_language[lang][5] = {
         'Nouveau',
         'Nouveau panneau',
         'Nouveau carré',
-        ':blue:'
+        ':blue:',
+        'bouton Nouveau',
+        'icône Nouveau',
+        'nouveauté'
     ],
     '🅾️': [
         'Bouton O (Blood Type)',
@@ -4597,17 +8809,20 @@ emojis_language[lang][5] = {
         '0',
         'Lettre capitale latine carrée négative',
         'Lettre O',
-        ':red:'
+        ':red:',
+        'groupe sanguin',
+        'groupe sanguin O',
+        'O'
     ],
     '🆗': [
         'Bouton OK',
         ':ok_button:',
         'OK',
-        'Ok',
         'Carré',
         'Panneau OK',
         'Carré OK',
-        ':blue:'
+        ':blue:',
+        'icône OK'
     ],
     '🅿️': [
         'Bouton P',
@@ -4616,7 +8831,11 @@ emojis_language[lang][5] = {
         'Panneau de stationnement',
         'Lettre capitale latine carrée négative',
         'Lettre P',
-        ':blue:'
+        ':blue:',
+        'bouton',
+        'P',
+        'panneau parking',
+        'parking'
     ],
     '🆘': [
         'Bouton SOS',
@@ -4627,7 +8846,10 @@ emojis_language[lang][5] = {
         'Panneau SOS',
         'SOS carré',
         'Aide',
-        ':red:'
+        ':red:',
+        'à l’aide',
+        'au secours',
+        'icône SOS'
     ],
     '🆙': [
         'Haut! Bouton',
@@ -4636,13 +8858,23 @@ emojis_language[lang][5] = {
         'Monter',
         'Inscription haut',
         'Carré vers le haut avec un point d\'exclamation',
-        ':blue:'
+        ':blue:',
+        'bouton Vers le haut',
+        'icône Nouveauté',
+        'nouveau',
+        'nouveauté',
+        'up'
     ],
     '🆚': [
         'Bouton contre',
         ':vs_button:',
         'Carré contre',
-        ':orange:'
+        ':orange:',
+        'bouton VS',
+        'contre',
+        'icône Contre',
+        'versus',
+        'vs'
     ],
     '🆖': [
         'Bouton NG',
@@ -4652,246 +8884,451 @@ emojis_language[lang][5] = {
         'Pas de bien',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'bouton Pas bien',
+        'interdit',
+        'mauvais',
+        'NG'
     ],
     '🔴': [
         'Cercle rouge',
         ':red_circle:',
         'Grand cercle rouge',
-        ':red:'
+        ':red:',
+        'cercle',
+        'disque rouge',
+        'forme géométrique',
+        'géométrie',
+        'rond',
+        'rouge'
     ],
     '🟠': [
         'Cercle orange',
         ':orange_circle:',
         'Grand cercle orange',
-        ':orange:'
+        ':orange:',
+        'cercle',
+        'disque orange',
+        'forme géométrique',
+        'géométrie',
+        'orange',
+        'rond'
     ],
     '🟡': [
         'Cercle jaune',
         ':yellow_circle:',
         'Grand cercle jaune',
-        ':yellow:'
+        ':yellow:',
+        'cercle',
+        'disque jaune',
+        'forme géométrique',
+        'géométrie',
+        'jaune',
+        'rond'
     ],
     '🟢': [
         'Cercle vert',
         ':green_circle:',
         'Grand cercle vert',
-        ':green:'
+        ':green:',
+        'cercle',
+        'disque vert',
+        'forme géométrique',
+        'géométrie',
+        'rond',
+        'vert'
     ],
     '🔵': [
         'Cercle Bleu',
         ':blue_circle:',
         'Grand cercle bleu',
-        ':blue:'
+        ':blue:',
+        'bleu',
+        'cercle',
+        'disque bleu',
+        'forme géométrique',
+        'géométrie',
+        'rond'
     ],
     '🟣': [
         'Cercle violet',
         ':purple_circle:',
         'Grand cercle violet',
-        ':purple:'
+        ':purple:',
+        'cercle',
+        'disque violet',
+        'forme géométrique',
+        'géométrie',
+        'rond',
+        'violet'
     ],
     '🟤': [
         'Cercle marron',
         ':brown_circle:',
         'Grand cercle marron',
-        ':brown:'
+        ':brown:',
+        'brun',
+        'cercle',
+        'disque brun',
+        'disque marron',
+        'forme géométrique',
+        'géométrie',
+        'marron',
+        'rond'
     ],
     '⚫': [
         'Cercle Noir',
         ':black_circle:',
         'Cercle noir moyen',
-        ':black:'
+        ':black:',
+        'cercle',
+        'disque noir',
+        'forme géométrique',
+        'géométrie',
+        'noir',
+        'rond'
     ],
     '⚪': [
         'Cercle blanc',
         ':white_circle:',
         'Cercle blanc moyen',
-        ':white:'
+        ':white:',
+        'blanc',
+        'cercle',
+        'disque blanc',
+        'forme géométrique',
+        'géométrie',
+        'rond'
     ],
     '🟥': [
         'Carré rouge',
         ':red_square:',
         'Grand carré rouge',
-        ':red:'
+        ':red:',
+        'carré',
+        'forme géométrique',
+        'géométrie',
+        'rouge'
     ],
     '🟧': [
         'Carré orange',
         ':orange_square:',
         'Grand Carré Orange',
-        ':orange:'
+        ':orange:',
+        'carré',
+        'forme géométrique',
+        'géométrie',
+        'orange'
     ],
     '🟨': [
         'Carré jaune',
         ':yellow_square:',
         'Grand carré jaune',
-        ':yellow:'
+        ':yellow:',
+        'carré',
+        'forme géométrique',
+        'géométrie',
+        'jaune'
     ],
     '🟩': [
         'Carré vert',
         ':green_square:',
         'Grand Carré Vert',
-        ':green:'
+        ':green:',
+        'carré',
+        'forme géométrique',
+        'géométrie',
+        'vert'
     ],
     '🟦': [
         'Carré Bleu',
         ':blue_square:',
         'Grand Carré Bleu',
-        ':blue:'
+        ':blue:',
+        'bleu',
+        'carré',
+        'forme géométrique',
+        'géométrie'
     ],
     '🟪': [
         'Carré violet',
         ':purple_square:',
         'Grand carré pourpre',
-        ':purple:'
+        ':purple:',
+        'carré',
+        'forme géométrique',
+        'géométrie',
+        'violet'
     ],
     '🟫': [
         'Carré marron',
         ':brown_square:',
         'Grand carré marron',
-        ':brown:'
+        ':brown:',
+        'carré',
+        'carré brun',
+        'forme géométrique',
+        'géométrie',
+        'marron'
     ],
     '⬛': [
         'Grand carré noir',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'carré',
+        'forme',
+        'forme géométrique',
+        'géométrie'
     ],
     '⬜': [
         'Grand carré blanc',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'carré',
+        'forme',
+        'géométrie'
     ],
     '◼️': [
         'Carré moyen noir',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'carré',
+        'forme',
+        'forme géométrique',
+        'géométrie'
     ],
     '◻️': [
         'Carré moyen blanc',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'carré',
+        'forme',
+        'forme géométrique',
+        'géométrie'
     ],
     '◾': [
         'Petit carré noir et moyen',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'carré',
+        'carré petit moyen noir',
+        'forme',
+        'géométrie'
     ],
     '◽': [
         'Petit carré blanc et moyen',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'carré',
+        'carré petit moyen blanc',
+        'forme',
+        'géométrie'
     ],
     '▪️': [
         'Petit Carré Noir',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'carré',
+        'forme',
+        'forme géométrique',
+        'géométrie'
     ],
     '▫️': [
         'Petit carré blanc',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'carré',
+        'forme',
+        'forme géométrique',
+        'géométrie'
     ],
     '💠': [
         'Forme en diamant avec un point à l\'intérieur',
         ':diamond_shape_with_dot:',
         'La mignonne',
         'Fleur de Diamant',
-        'Kawaii'
+        'Kawaii',
+        'bande dessinée',
+        'BD',
+        'dessin',
+        'diamant',
+        'diamant avec un point',
+        'géométrie',
+        'géométrique',
+        'intérieur'
     ],
     '🔶': [
         'Grand Diamant Orange',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'forme géométrique',
+        'géométrie',
+        'grand losange orange',
+        'losange'
     ],
     '🔷': [
         'Grand Diamant Bleu',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'forme géométrique',
+        'géométrie',
+        'grand losange bleu',
+        'grand losange orange',
+        'losange'
     ],
     '🔸': [
         'Petit Diamant Orange',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'forme géométrique',
+        'géométrie',
+        'losange',
+        'petit losange orange'
     ],
     '🔹': [
         'Petit Diamant Bleu',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'forme géométrique',
+        'géométrie',
+        'losange',
+        'petit losange bleu'
     ],
     '🔺': [
         'Triangle rouge pointé vers le haut',
         ':red_triangle_pointed_up:',
         'Triangle rouge vers le haut',
-        ':red:'
+        ':red:',
+        'flèche',
+        'forme géométrique',
+        'géométrie',
+        'rouge',
+        'triangle haut',
+        'triangle rouge pointant vers le haut'
     ],
     '🔻': [
         'Triangle rouge pointé vers le bas',
         ':red_triangle_pointed_down:',
         'Triangle rouge vers le bas',
-        ':red:'
+        ':red:',
+        'bas',
+        'flèche',
+        'forme',
+        'géométrie',
+        'rouge',
+        'triangle bas',
+        'triangle rouge pointant vers le bas'
     ],
     '🔳': [
         'Bouton du carré blanc',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'bouton',
+        'carré',
+        'carré blanc',
+        'forme',
+        'géométrie'
     ],
     '🔲': [
         'Bouton du carré noir',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'bouton',
+        'carré',
+        'carré noir',
+        'forme',
+        'géométrie'
     ],
     '©️': [
         'Droit d\'auteur',
         ':copyright:',
         ':c:',
-        'Panneau de droit d\'auteur'
+        'Panneau de droit d\'auteur',
+        '©',
+        'c',
+        'copyright',
+        'droits d’auteur',
+        'propriété intellectuelle',
+        'symbole copyright'
     ],
     '®️': [
         'Enregistré',
         ':registered:',
         ':r:',
-        'Panneau Enregistré'
+        'Panneau Enregistré',
+        '®',
+        'marque commerciale',
+        'marque déposée',
+        'r'
     ],
     '™️': [
         'Marque commerciale',
         ':trade_mark:',
         ':tm:',
-        'Marque commerciale',
-        'Panneau de Marque Commerciale'
+        'Panneau de Marque Commerciale',
+        'marque commerciale déposée',
+        'marque déposée',
+        'TM'
     ],
     '🛅': [
         'Bagages restants',
         ':left_luggage:',
         'Sac avec clé',
         'Suitcase verrouillée',
-        ':blue:'
+        ':blue:',
+        'bagages',
+        'casier',
+        'clé',
+        'consigne',
+        'valise'
     ],
     '🛄': [
         'Revendication de bagages',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'aéroport',
+        'arrivée',
+        'avion',
+        'bagages',
+        'retrait des bagages',
+        'valise',
+        'voyage'
     ],
     '🛃': [
         'Douanes',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'douane'
     ],
     '🛂': [
         'Contrôle du passeport',
         ':passport_control:',
         'Contrôle des bordures',
-        ':blue:'
+        ':blue:',
+        'contrôle',
+        'contrôle des passeports',
+        'passeport'
     ],
     '🛜': [
-        'Wireless',
+        'Sans fil',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'connexion',
+        'haut débit',
+        'hotspot',
+        'internet',
+        'ordinateur',
+        'réseau',
+        'routeur',
+        'smartphone',
+        'wlan'
     ],
     '🚰': [
         'Symbole de l\'eau potable',
@@ -4899,7 +9336,11 @@ emojis_language[lang][5] = {
         'Soif',
         'Assoiffé',
         'Robinet d\'eau',
-        'Faucet d\'eau'
+        'Faucet d\'eau',
+        'eau',
+        'eau du robinet',
+        'eau potable',
+        'robinet'
     ],
     '🇦': [
         'Lettre A',
@@ -5061,38 +9502,61 @@ emojis_language[lang][5] = {
         'Lettre d\'amour',
         ':love_letter:',
         'Enveloppe Coeur',
-        'Flirtmessage'
+        'Flirtmessage',
+        'amour',
+        'cœur',
+        'lettre',
+        'lettre d’amour',
+        'Saint-Valentin'
     ],
     '🚮': [
         'Mettre le Litter dans son Symbole de Place',
         ':put_litter_in_bing_sign:',
         'Signe de la corbeille',
         'Mettre le Litter dans la Corbeille',
-        'Personne avec la corbeille'
+        'Personne avec la corbeille',
+        'corbeille',
+        'déchets',
+        'icône Poubelle',
+        'jeter',
+        'poubelle'
     ],
     '♿': [
         'Symbole du fauteuil roulant',
         ':wheelchair_symbol:',
-        'Salle de bains accessible'
+        'Salle de bains accessible',
+        'accès',
+        'accès handicapés',
+        'fauteuil roulant',
+        'mobilité réduite',
+        'symbole Accès handicapés'
     ],
     '🚹': [
         'Symbole des hommes',
         ':mens_symbol:',
-        'Symbole des hommes',
         'Toilet pour hommes',
         'Restroom masculin',
         'WC masculin',
-        ':blue:'
+        ':blue:',
+        'homme',
+        'symbole Homme',
+        'symbole Toilettes hommes',
+        'toilettes',
+        'WC'
     ],
     '🚺': [
         'Symbole de la femme',
         ':womens_symbol:',
-        'Symbole de la femme',
         'Toilette pour femmes',
         'Restroom féminin',
         'Cave de Famille',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'femme',
+        'symbole Femme',
+        'symbole Toilettes femmes',
+        'toilettes',
+        'WC'
     ],
     '🚻': [
         'Restructuration',
@@ -5100,7 +9564,10 @@ emojis_language[lang][5] = {
         'Panneau de la salle de bains',
         'Panneau de toilette',
         'Panneau WC',
-        ':blue:'
+        ':blue:',
+        'panneau Toilettes',
+        'toilettes',
+        'WC'
     ],
     '🚼': [
         'Symbole du bébé',
@@ -5108,86 +9575,142 @@ emojis_language[lang][5] = {
         'Poste de changement de Bébé',
         'Symbole du changement de bébé',
         'Infirmière',
-        ':orange:'
+        ':orange:',
+        'bébé',
+        'espace de change',
+        'symbole Bébé'
     ],
     '🚾': [
         'Armoire à eau',
         ':wc:',
         'Toiles',
         'WC de toilette',
-        ':blue:'
+        ':blue:',
+        'toilettes',
+        'WC'
     ],
     '⚠️': [
         'Panneau d\'avertissement',
         ':warning_sign:',
         'Symbole d\'alerte',
-        ':yellow:'
+        ':yellow:',
+        'attention',
+        'avertissement',
+        'symbole d’avertissement'
     ],
     '🚸': [
         'Enfants en traversant',
         ':children_crossing:',
         'Croisement des enfants',
         'Croisement de l\'école',
-        ':yellow:'
+        ':yellow:',
+        'circulation',
+        'école',
+        'enfants',
+        'piétons',
+        'traversée d’enfants'
     ],
     '🔅': [
         'Symbole de faible luminosité',
         ':low_brightness_symbol:',
         'Bouton d\'atténuation',
-        'Diminuer la luminosité'
+        'Diminuer la luminosité',
+        'brillance',
+        'lumière',
+        'luminosité',
+        'luminosité faible',
+        'soleil'
     ],
     '🔆': [
         'Symbole de haute luminosité',
         ':high_brightness_symbol:',
         'Augmenter la luminosité',
-        'Bouton lumineux'
+        'Bouton lumineux',
+        'brillance',
+        'lumière',
+        'luminosité',
+        'luminosité élevée',
+        'soleil'
     ],
     '📳': [
         'Mode vibreur',
         ':vibration_mode:',
         'Coeur du téléphone',
         'Mode silencieux',
-        ':orange:'
+        ':orange:',
+        'communication',
+        'portable',
+        'téléphone',
+        'vibreur'
     ],
     '📴': [
         'Téléphone mobile éteint',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'éteindre',
+        'portable',
+        'téléphone',
+        'téléphone éteint'
     ],
     '〰️': [
         'Vague',
         'Tiret Vageux',
-        ':wave:'
+        ':wave:',
+        'ligne ondulée',
+        'ponctuation',
+        'tiret',
+        'trait d’union ondulé'
     ],
     '💱': [
         'Échange de devises',
-        ':currency_exchange:'
+        ':currency_exchange:',
+        'argent',
+        'banque',
+        'change',
+        'conversion',
+        'conversion de devise',
+        'devise'
     ],
     '💲': [
         'Panneau en dollar lourd',
         ':dollar_symbol:',
         'Dollar',
-        'Panneau Dollar'
+        'Panneau Dollar',
+        'argent',
+        'devise',
+        'espèces',
+        'payer',
+        'symbole dollar'
     ],
     '♻️': [
         'Symbole de recyclage noir universel',
         ':recycling_symbol:',
         'Symbole de recyclage',
         'Logo de recyclage',
-        ':green:'
+        ':green:',
+        'recyclage',
+        'symbole Recyclage'
     ],
     '🔱': [
         'Emblème de Trident',
         ':trident_emblem:',
         'Fourche à fourche',
-        'Trident'
+        'Trident',
+        'ancre',
+        'bateau',
+        'fourche',
+        'mer',
+        'Poséidon'
     ],
     '📛': [
         'Nom du badge',
         ':name_badge:',
         'Tofu en feu',
         'Etiquette de Nom',
-        'Etiquette de Feu'
+        'Etiquette de Feu',
+        'badge',
+        'badge nominatif',
+        'nom'
     ],
     '🔰': [
         'Symbole japonais pour le débutant',
@@ -5195,49 +9718,79 @@ emojis_language[lang][5] = {
         'Marque Shoshinsha',
         'Bouclier vert jaune',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'chevron',
+        'chevron jaune et vert',
+        'débutant',
+        'symbole japonais',
+        'symbole japonais de débutant'
     ],
     '➰': [
         'Boucle bouclée',
         ':curly_loop:',
         'Boucle de curling',
-        'Boucle'
+        'Boucle',
+        'bouclette'
     ],
     '➿': [
         'Boucle double',
         ':double_curly_loop:',
         'Boucle Double Curling',
-        'Courriel vocal'
+        'Courriel vocal',
+        'boucle',
+        'double boucle'
     ],
     '〽️': [
         'Marque alternative de la pièce',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'alternance',
+        'symbole'
     ],
     '✳️': [
         'Huit Asterisk parlé.',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'astérique',
+        'astérique huit branches',
+        'astérisque',
+        'astérisque huit branches',
+        'étoile',
+        'huit'
     ],
     '✴️': [
         'Huit étoiles noires pointues',
         ':eight_pointed_star:',
         'Étoile orange',
         'Huit étoiles pointées',
-        ':orange:'
+        ':orange:',
+        '*',
+        'astérisque',
+        'étoile',
+        'étoile huit branches',
+        'huit'
     ],
     '❇️': [
         'Étincelle',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'briller',
+        'éclat',
+        'étinceler',
+        'scintiller'
     ],
     'Ⓜ️': [
         'M cerclé',
         'Lettre M du capital latin encerclé',
         ':circled_m:',
         'Métro',
-        ':blue:'
+        ':blue:',
+        'cercle',
+        'm',
+        'm encerclé'
     ],
     '🈁': [
         'Signe de mot japonais signifiant ici',
@@ -5245,13 +9798,21 @@ emojis_language[lang][5] = {
         ':japanese_here:',
         'Ici',
         'Destination',
-        ':blue:'
+        ':blue:',
+        'bouton ici en japonais',
+        'idéogramme',
+        'idéogramme katakana ici',
+        'japonais'
     ],
     '🈂️': [
         'Signe Japonaise signifiant Service ou Service Frais',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'bouton frais de service en japonais',
+        'frais de service',
+        'idéogramme katakana',
+        'japonais'
     ],
     '🈷️': [
         'Montant mensuel du signe japonais',
@@ -5259,7 +9820,11 @@ emojis_language[lang][5] = {
         ':japanese_monthly_amouny:',
         '74 radicaux',
         '月',
-        ':orange:'
+        ':orange:',
+        'bouton montant mensuel en japonais',
+        'idéogramme',
+        'japonais',
+        'montant mensuel'
     ],
     '🈶': [
         'Signe Japonais signifiant Non Gratuit',
@@ -5267,7 +9832,12 @@ emojis_language[lang][5] = {
         ':japanese_own:',
         'Propre',
         '有',
-        ':orange:'
+        ':orange:',
+        'bouton pas gratuit en japonais',
+        'idéogramme',
+        'japonais',
+        'pas gratuit',
+        'payant'
     ],
     '🈯': [
         'Signe Japonais Sens Réservé',
@@ -5275,7 +9845,11 @@ emojis_language[lang][5] = {
         ':japanese_reserved:',
         'Poignée du doigt',
         '指',
-        ':green:'
+        ':green:',
+        'bouton réservé en japonais',
+        'idéogramme',
+        'japonais',
+        'réservé'
     ],
     '🉐': [
         'Bargain de sens du signe japonais',
@@ -5283,7 +9857,12 @@ emojis_language[lang][5] = {
         ':japanese_acquire:',
         'Acquérir',
         '得',
-        ':red:'
+        ':red:',
+        'bonne affaire',
+        'bouton bonne affaire en japonais',
+        'idéogramme',
+        'idéogramme avantage',
+        'japonais'
     ],
     '🈹': [
         'Remise sur le Signe Japonais',
@@ -5291,7 +9870,12 @@ emojis_language[lang][5] = {
         ':japanese_discount:',
         'Vente de Bargain',
         '割',
-        ':red:'
+        ':red:',
+        'bouton réduction en japonais',
+        'idéogramme',
+        'japonais',
+        'rabais',
+        'réduction'
     ],
     '🈚': [
         'Signe Japonais Gratuit',
@@ -5299,7 +9883,11 @@ emojis_language[lang][5] = {
         ':japanese_lacking:',
         'Manquant',
         '無',
-        ':orange:'
+        ':orange:',
+        'bouton gratuit en japonais',
+        'gratuit',
+        'idéogramme',
+        'japonais'
     ],
     '🈲': [
         'Signe japonais interdit',
@@ -5307,14 +9895,22 @@ emojis_language[lang][5] = {
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'bouton interdit en japonais',
+        'idéogramme',
+        'idéogramme interdit',
+        'japonais'
     ],
     '🉑': [
         'Signe Japonais Acceptable',
         'Accepter l\'idéographe encerclé',
         ':japanese_accept:',
         'Accepter',
-        ':orange:'
+        ':orange:',
+        'acceptable',
+        'bouton accepter en japonais',
+        'idéogramme',
+        'japonais'
     ],
     '🈸': [
         'Application de sens du signe japonais',
@@ -5324,7 +9920,12 @@ emojis_language[lang][5] = {
         'Singe',
         'Demander',
         '申',
-        ':orange:'
+        ':orange:',
+        'application',
+        'bouton application en japonais',
+        'idéogramme',
+        'idéogramme appliquer',
+        'japonais'
     ],
     '🈴': [
         'Signe japonais signifiant passage (Grade)',
@@ -5332,7 +9933,12 @@ emojis_language[lang][5] = {
         ':japanese_agreement:',
         'Accord',
         '合',
-        ':red:'
+        ':red:',
+        'bouton note pour réussir en japonais',
+        'idéogramme',
+        'japonais',
+        'note de passage',
+        'note pour réussir'
     ],
     '🈳': [
         'Signe japonais signifiant vacance',
@@ -5340,20 +9946,33 @@ emojis_language[lang][5] = {
         ':japanese_available:',
         'Vide et disponible',
         '空',
-        ':blue:'
+        ':blue:',
+        'bouton chambres disponibles en japonais',
+        'chambres disponibles',
+        'idéogramme',
+        'idéogramme vide',
+        'japonais'
     ],
     '㊗️': [
         'Félicitations au Signe Japonais',
         'Félicitations idéographiques encerclées',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'bouton félicitations en japonais',
+        'félicitations',
+        'idéogramme',
+        'japonais'
     ],
     '㊙️': [
         'Secret de l\'idéographe encerclé',
         ':japanese_secret:',
         'Secret de la signification du signe japonais',
         'Secrète',
-        ':red:'
+        ':red:',
+        'bouton secret en japonais',
+        'idéogramme',
+        'japonais',
+        'secret'
     ],
     '🈺': [
         'Signe Japonais Sensant Ouvert pour les Entreprises',
@@ -5361,7 +9980,12 @@ emojis_language[lang][5] = {
         ':japanese_open_for_business:',
         'Travail',
         '営',
-        ':orange:'
+        ':orange:',
+        'bouton ouvert pour affaires en japonais',
+        'idéogramme',
+        'japonais',
+        'ouvert',
+        'ouvert pour affaires'
     ],
     '🈵': [
         'Signe japonais signifiant plein; Pas de vacance',
@@ -5369,17 +9993,32 @@ emojis_language[lang][5] = {
         ':japanese_full:',
         'Plein',
         '満',
-        ':red:'
+        ':red:',
+        'bouton complet en japonais',
+        'complet',
+        'idéogramme',
+        'idéogramme plénitude',
+        'japonais'
     ],
     '🔘': [
         'Bouton radio',
-        ':radio_button:'
+        ':radio_button:',
+        'bouton',
+        'forme',
+        'géométrie',
+        'géométrique',
+        'radio',
+        'rond'
     ],
     '🛑': [
         'Panneau d\'arrêt',
         ':stop_sign:',
         'Panneau octogonal',
-        ':red:'
+        ':red:',
+        'octogonal',
+        'panneau',
+        'signe',
+        'stop'
     ],
     '⚕️': [
         'Symbole médical',
@@ -5387,29 +10026,44 @@ emojis_language[lang][5] = {
         'Esculapius',
         'Asklepios',
         'Sceptre d\'Asclepius',
-        'Bâton d\'Aesculapius'
+        'Bâton d\'Aesculapius',
+        'caducée',
+        'docteur',
+        'Esculape',
+        'médecine',
+        'personnel'
     ],
     '🛗': [
         'Élévateur',
         ':elevator:',
         ':lift:',
-        'Ascenseur'
+        'Ascenseur',
+        'accessibilité',
+        'descente',
+        'monte-charge',
+        'monte-personnes',
+        'montée'
     ],
     '⚧️': [
         'Symbole transgenres',
-        ':transgender_sign:'
+        ':transgender_sign:',
+        'symbole de la communauté transgenre',
+        'transgenre'
     ],
     '♂️': [
         'Panneau masculin',
         ':male_sign:',
         'Symbole de l\'homme',
-        'Symbole de Mars'
+        'Symbole de Mars',
+        'homme',
+        'symbole de l’homme'
     ],
     '♀️': [
         'Panneau féminin',
         ':female_sign:',
         'Symbole de la femme',
-        'Venus Symbol'
+        'Venus Symbol',
+        'femme'
     ]
 };
 /*food and drinks*/
@@ -5418,52 +10072,81 @@ emojis_language[lang][6] = {
         'Raisins',
         ':grapes:',
         'Raisin',
-        ':purple:'
+        ':purple:',
+        'fruit',
+        'nourriture'
     ],
     '🍈': [
         'Pastèque',
         ':melon:',
         'Cantaloupe',
         'Miel',
-        'Muskmelon'
+        'Muskmelon',
+        'fruit',
+        'melon'
     ],
     '🍉': [
         'Pastèque',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'fruit'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandarine',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'agrume',
+        'clémentine',
+        'fruit',
+        'nourriture',
+        'orange',
+        'vitamine C'
     ],
     '🍋': [
         'Citron',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'acide',
+        'agrume',
+        'fruit',
+        'nourriture',
+        'zeste'
     ],
     '🍌': [
         'Banane',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'fruit',
+        'nourriture',
+        'potassium'
     ],
     '🍍': [
         'Ananas',
-        ':pineapple:'
+        ':pineapple:',
+        'fruit',
+        'nourriture',
+        'tropical'
     ],
     '🥭': [
-        'Mango',
-        ':mango:'
+        'Mangue',
+        ':mango:',
+        'fruit',
+        'nourriture',
+        'tropical',
+        'tropique'
     ],
     '🍎': [
         'Pomme rouge',
         ':red_apple:',
         ':apple:',
         'Pomme délicieuse rouge',
-        ':red:'
+        ':red:',
+        'fruit',
+        'nourriture',
+        'pomme'
     ],
     '🍏': [
         'Pomme verte',
@@ -5471,11 +10154,16 @@ emojis_language[lang][6] = {
         ':apple:',
         'Pomme délicieuse dorée',
         'Pomme de Grand-Smith',
-        ':green:'
+        ':green:',
+        'fruit',
+        'nourriture',
+        'pomme'
     ],
     '🍐': [
         'Poire',
-        ':pear:'
+        ':pear:',
+        'fruit',
+        'nourriture'
     ],
     '🍑': [
         'Pêche',
@@ -5483,19 +10171,25 @@ emojis_language[lang][6] = {
         'Bas',
         'format@@0 Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'fruit',
+        'nourriture'
     ],
     '🍒': [
         'Cerises',
         ':cherry:',
         'Cerise',
         'Fleur sauvage',
-        ':red:'
+        ':red:',
+        'fruit',
+        'nourriture'
     ],
     '🍓': [
         'Fraise',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'fruit',
+        'nourriture'
     ],
     '🥝': [
         'Fruit de Kiwi',
@@ -5503,22 +10197,35 @@ emojis_language[lang][6] = {
         'Baie de Goose Chinoise',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'fruit',
+        'nourriture'
     ],
     '🍅': [
         'Tomate',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'fruit',
+        'légume',
+        'nourriture',
+        'plante'
     ],
     '🥥': [
         'Noix de coco',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'coco',
+        'fruit',
+        'nourriture',
+        'palmier',
+        'piña colada'
     ],
     '🥑': [
-        'Avocado',
+        'Avocat',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'fruit',
+        'nourriture'
     ],
     '🍆': [
         'Plante d\'Agneau',
@@ -5527,40 +10234,58 @@ emojis_language[lang][6] = {
         'Aubergine',
         'Phallique',
         'Légumes Violets',
-        ':purple:'
+        ':purple:',
+        'légume',
+        'nourriture'
     ],
     '🥔': [
         'Pomme de terre',
         ':potato:',
         'Patate cuite',
-        'Idaho Patate'
+        'Idaho Patate',
+        'légume',
+        'nourriture',
+        'patate',
+        'purée'
     ],
     '🥕': [
         'Carotte',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'légume',
+        'nourriture'
     ],
     '🌽': [
         'Oreille de maïs',
         ':ear_of_corn:',
         'Maïs',
         'Le maïs sur le crâne',
-        'Maïs',
-        'Oreille du Maïs'
+        'Oreille du Maïs',
+        'épi',
+        'épi de maïs',
+        'ferme',
+        'nourriture'
     ],
     '🌶️': [
         'Poivron chaud',
         ':hot_pepper:',
         'Poivron de Chili',
         'Épicé',
-        ':red:'
+        ':red:',
+        'nourriture',
+        'piment',
+        'piment rouge',
+        'piquant'
     ],
     '🥒': [
         'Concombre',
         ':cucumber:',
         'Gherkin',
         'Corniche',
-        ':green:'
+        ':green:',
+        'cornichon',
+        'légume',
+        'nourriture'
     ],
     '🥬': [
         'Vert feuillu',
@@ -5570,119 +10295,220 @@ emojis_language[lang][6] = {
         'Cos Lettuce',
         'Laitue romaine',
         'Verts feuillus',
-        ':green:'
+        ':green:',
+        'bok choy',
+        'chou',
+        'chou frisé',
+        'chou pommé',
+        'kale',
+        'laitue',
+        'légume à feuilles vertes',
+        'salade'
     ],
     '🥦': [
         'Brocoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'broccoli',
+        'chou',
+        'chou sauvage',
+        'légume'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Citron vert',
         ':lime:',
-        ':green:'
+        ':green:',
+        'acide',
+        'agrume',
+        'citron',
+        'fruit',
+        'lime',
+        'mojito',
+        'tropical',
+        'vert',
+        'zeste'
+    ],
+    '🫜': [
+        'Légume-racine',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'betterave',
+        'jardin',
+        'légume',
+        'navet',
+        'racine'
     ],
     '🍄': [
         'Champignon',
         ':mushroom:',
-        'Champignon',
-        'Toadstool'
+        'Toadstool',
+        'champignon vénéneux',
+        'Mario',
+        'plante'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Champignon marron',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'automne',
+        'brun',
+        'cèpe',
+        'champignon',
+        'fongus',
+        'marron',
+        'nature',
+        'nourriture'
     ],
     '🥜': [
-        'Peanuts',
+        'Cacahuètes',
         ':peanuts:',
         'Noix',
-        ':brown:'
+        ':brown:',
+        'arachide',
+        'cacahuète',
+        'noisette',
+        'nourriture'
     ],
     '🌰': [
         'Châtaignier',
         ':chestnut:',
         'maïs',
         'Écrou',
-        ':brown:'
+        ':brown:',
+        'châtaigne',
+        'marron',
+        'nourriture',
+        'plante'
     ],
     '🍞': [
         'Pain',
         ':bread:',
         'Pain de pain',
-        ':brown:'
+        ':brown:',
+        'miche',
+        'nourriture',
+        'pain de mie'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'nourriture',
+        'pain',
+        'petit-déjeuner',
+        'viennoiserie'
     ],
     '🥖': [
         'Pain de Baguette',
         ':baguette_bread:',
         'Pain français',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'nourriture',
+        'pain'
     ],
     '🥨': [
-        'Pretzel',
+        'Bretzel',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'nourriture',
+        'torsade'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'boulangerie',
+        'petit-déjeuner',
+        'sandwich',
+        'schmear'
     ],
     '🥞': [
         'Crêpes',
         ':pancakes:',
         'Créatures',
         'Gâteau Raccourci',
-        ':yellow:'
+        ':yellow:',
+        'crêpe',
+        'goûter',
+        'nourriture',
+        'pancake',
+        'pancakes',
+        'petit-déjeuner'
     ],
     '🧀': [
         'Bord de fromage',
         ':cheese_wedge:',
         'Fromage',
-        ':yellow:'
+        ':yellow:',
+        'nourriture',
+        'part de fromage'
     ],
     '🍖': [
         'Viande en os',
         ':meat_on_bone:',
         'Barbecue',
-        'Barbecue',
         'Viande de Manga',
-        ':red:'
+        ':red:',
+        'nourriture',
+        'os',
+        'viande',
+        'viande sur un os'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Cuisse de poulet',
         ':poultry_leg:',
         'Baton de tambour',
         'Jambe de Turquie',
-        ':red:'
+        ':red:',
+        'cuisse',
+        'dinde',
+        'nourriture',
+        'os',
+        'poulet',
+        'volaille'
     ],
     '🥩': [
         'Découpe de Viande',
         ':cut_of_meat:',
         'Viande',
         'Steak',
-        ':red:'
+        ':red:',
+        'côtelette',
+        'côtelette d’agneau',
+        'côtelette de porc',
+        'morceau de viande',
+        'nourriture',
+        'viande rouge'
     ],
     '🥓': [
-        'Bacon',
+        'Lard',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'bacon',
+        'nourriture',
+        'porc',
+        'viande'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'fast food',
+        'nourriture'
     ],
     '🍟': [
         'Frites françaises',
@@ -5690,34 +10516,54 @@ emojis_language[lang][6] = {
         'Jetons',
         'Frites',
         'Frites McDonalds',
-        ':yellow:'
+        ':yellow:',
+        'fast food',
+        'potatoes',
+        'potatœs'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pizza de Pepperoni',
         'Tranche de pizza',
-        ':red:'
+        ':red:',
+        'fromage',
+        'nourriture',
+        'part',
+        'pepperoni',
+        'tranche'
     ],
     '🌭': [
         'Chien chaud',
         ':hot_dog:',
         'Hotdog',
         'Saucisse',
-        ':red:'
+        ':red:',
+        'hot dog',
+        'nourriture',
+        'saucisse de Francfort'
     ],
     '🥪': [
         'Sandwich',
-        ':sandwich:'
+        ':sandwich:',
+        'nourriture',
+        'pain',
+        'pain de mie',
+        'pique-nique'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'mexicain',
+        'nourriture'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Envelopper'
+        'Envelopper',
+        'kebab',
+        'mexicain',
+        'wrap'
     ],
     '🥙': [
         'Pain farci',
@@ -5725,71 +10571,122 @@ emojis_language[lang][6] = {
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Sandwich Pita'
+        'Sandwich Pita',
+        'falafel',
+        'kebab',
+        'nourriture',
+        'pain pita'
     ],
     '🍳': [
         'Cuisine',
         ':cooking:',
         'Petit déjeuner',
         'Oeuf frit',
-        'Poêle à frire'
+        'Poêle à frire',
+        'friture',
+        'nourriture',
+        'œuf',
+        'œuf au plat',
+        'petit-déjeuner',
+        'poêle',
+        'se faire cuire un œuf'
     ],
     '🥘': [
         'Poêle peu profond de nourriture',
         ':shallow_pan_of_food:',
         'Paella',
-        'Poêle de nourriture'
+        'Poêle de nourriture',
+        'casserole',
+        'Espagne',
+        'plat',
+        'plat mitonné',
+        'poêle',
+        'riz'
     ],
     '🍲': [
         'Pot de nourriture',
         ':pot_of_food:',
         'Bol de nourriture',
         'Soupe',
-        'Ragoût'
+        'Ragoût',
+        'marmite',
+        'nourriture'
     ],
     '🥣': [
         'Bol à cuillère',
         ':bowl_with_spoon:',
-        'Bol de céréales'
+        'Bol de céréales',
+        'bol avec cuillère',
+        'bol avec une cuillère',
+        'céréales',
+        'congee',
+        'déjeuner',
+        'petit déjeuner',
+        'soupe'
     ],
     '🥗': [
         'Salade verte',
         ':green_salad:',
         'Salade',
-        ':green:'
+        ':green:',
+        'nourriture',
+        'verte'
     ],
     '🍿': [
         'Pop-corn',
         ':popcorn:',
-        'Poussière de maïs'
+        'Poussière de maïs',
+        'cinéma',
+        'nourriture'
     ],
     '🧂': [
         'Sel',
         ':salt:',
         'format@@0 Salt Shaker',
-        ':white:'
+        ':white:',
+        'condiment',
+        'salé',
+        'salière',
+        'saveur'
     ],
     '🥫': [
         'Nourriture en conserve',
         ':canned_food:',
         'Boîte de nourriture',
         'Boîte d\'Étain',
-        'Nourriture étanche'
+        'Nourriture étanche',
+        'aliments en conserve',
+        'boîte de conserve',
+        'conserve',
+        'nourriture'
     ],
     '🍱': [
         'Boîte Bento',
         ':bento_box:',
-        'Boîte à lunch'
+        'Boîte à lunch',
+        'bento',
+        'boîte',
+        'déjeuner',
+        'nourriture'
     ],
     '🍘': [
         'Craqueur de riz',
         ':rice_cracker:',
-        'Craqueur'
+        'Craqueur',
+        'cracker',
+        'galette de riz',
+        'nourriture',
+        'riz'
     ],
     '🍙': [
         'Boule de riz',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'boulette de riz',
+        'japonais',
+        'nourriture',
+        'plat',
+        'riz'
     ],
     '🍚': [
         'Riz cuit',
@@ -5797,154 +10694,289 @@ emojis_language[lang][6] = {
         'Riz bouilli',
         'Riz',
         'Bol de riz',
-        'Riz à la vapeur'
+        'Riz à la vapeur',
+        'nourriture'
     ],
     '🍛': [
         'Riz de Curry',
         ':curry_rice:',
         'Curry',
         'Nourriture indienne',
-        'Curry et riz'
+        'Curry et riz',
+        'nourriture',
+        'riz',
+        'riz au curry'
     ],
     '🍜': [
         'Bol à vapeur',
         ':steaming_bowl:',
         'Nouilles',
         'Nouilles avec baguettes',
-        'Ramen'
+        'Ramen',
+        'bol',
+        'bol fumant',
+        'nourriture',
+        'vapeur'
     ],
     '🍝': [
         'Spaghetti',
         ':spaghetti:',
-        'Pâtes'
+        'Pâtes',
+        'italien',
+        'nourriture',
+        'restaurant',
+        'sauce bolognaise'
     ],
     '🍠': [
         'Pomme de terre sucrée rôtie',
         ':roasted_sweet_potato:',
         'Pomme de terre sucrée',
-        'Yam'
+        'Yam',
+        'nourriture',
+        'patate',
+        'patate douce',
+        'patate douce au four'
     ],
     '🍢': [
-        'Oden',
+        'Brochette de poisson',
         ':oden:',
         'Kebab',
-        'Broche'
+        'Broche',
+        'brochette',
+        'fruits de mer',
+        'nourriture',
+        'restaurant'
     ],
     '🍣': [
-        'sushi',
+        'Sushi',
         ':sushi:',
         'Sashimi',
         'Fruit de la mer',
-        ':pink:'
+        ':pink:',
+        'japonais',
+        'nourriture',
+        'poisson',
+        'riz'
     ],
     '🍤': [
         'Crevettes frites',
         ':fried_shrimp:',
         'Crête frite',
-        'Tempura des crevettes'
+        'Tempura des crevettes',
+        'beignet de crevette',
+        'crevette'
     ],
     '🍥': [
         'Gâteau de poisson avec tourbillon',
         ':fish_cake_with_swirl:',
         'Gâteau aux poissons',
-        'Pink Swirl'
+        'Pink Swirl',
+        'croquette de poisson',
+        'gâteau',
+        'narutomaki',
+        'nourriture',
+        'poisson',
+        'restaurant',
+        'surimi'
     ],
     '🥮': [
         'Gâteau de Lune',
         ':moon_cake:',
-        'Gâteau de Lune'
+        'automne',
+        'festival',
+        'moon cake',
+        'yuèbǐng'
     ],
     '🍡': [
-        'Dango',
+        'Brochette de bonbons',
         ':dango:',
         'Bâton de dessert',
-        'Boules Vertes Roses'
+        'Boules Vertes Roses',
+        'bonbons',
+        'dango',
+        'dessert',
+        'japonais',
+        'nourriture'
     ],
     '🥟': [
         'Beignets',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'boulette de pâte',
+        'dumpling',
+        'gyoza',
+        'jiaozi',
+        'potsticker',
+        'ravioli'
     ],
     '🥠': [
         'Cookie de Fortune',
-        ':fortune_cookie:'
+        ':fortune_cookie:',
+        'biscuit chinois',
+        'nourriture',
+        'prophétie'
     ],
     '🥡': [
         'Boîte de décollage',
         ':takeout_box:',
         'Boîte-alimentaire chinoise',
-        'Oyster Pail'
+        'Oyster Pail',
+        'baguettes',
+        'boîte à emporter',
+        'carton',
+        'chinois',
+        'nourriture à emporter'
     ],
     '🍦': [
         'Crème glacée douce',
         ':soft_ice_cream:',
         'M. Whippy',
-        'Serve doux'
+        'Serve doux',
+        'cornet de glace',
+        'dessert',
+        'glace',
+        'glace italienne',
+        'nourriture',
+        'sucré'
     ],
     '🍧': [
         'Glace rasée',
         ':shaved_ice:',
-        'Cône de neige'
+        'Cône de neige',
+        'coupe de glace',
+        'crème glacée',
+        'dessert',
+        'glace',
+        'granité',
+        'nourriture',
+        'restaurant',
+        'sucré'
     ],
     '🍨': [
         'Crème glacée',
         ':ice_cream:',
         'Bol de glace',
-        'Dessert'
+        'Dessert',
+        'coupe de glace',
+        'crème',
+        'glace',
+        'nourriture',
+        'restaurant',
+        'sucré'
     ],
     '🍩': [
         'Noisette',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'dessert',
+        'doughnut',
+        'goûter',
+        'nourriture',
+        'sucré',
+        'sucrerie'
     ],
     '🍪': [
         'Cookie',
         ':cookie:',
         'Biscuit',
         'Cookie de Puce de Chocolat',
-        ':brown:'
+        ':brown:',
+        'dessert',
+        'gâteau',
+        'goûter',
+        'nourriture',
+        'pépites de chocolat',
+        'sucré'
     ],
     '🎂': [
         'Gâteau d\'anniversaire',
         ':birthday_cake:',
         'Date d\'anniversaire',
         'Gâteau',
-        'Gâteau aux bougies'
+        'Gâteau aux bougies',
+        'anniversaire',
+        'bougies',
+        'dessert',
+        'fête',
+        'gâteau d’anniversaire',
+        'goûter',
+        'joyeux anniversaire',
+        'nourriture',
+        'pâtisserie'
     ],
     '🍰': [
         'Gâteau court',
         ':shortcake:',
         'Gâteau',
         'Pièce de gâteau',
-        'Shortcake de fraise'
+        'Shortcake de fraise',
+        'dessert',
+        'gâteau sablé',
+        'goûter',
+        'nourriture',
+        'pâtisserie',
+        'sucré'
     ],
     '🧁': [
         'Gâteau à la coupe',
         ':cupcake:',
-        'Gâteau aux fées'
+        'Gâteau aux fées',
+        'cupcake',
+        'dessert',
+        'muffin',
+        'pâtisserie',
+        'sucre',
+        'sucrerie'
     ],
     '🥧': [
         'Tarte à tarte',
-        ':pie:'
+        ':pie:',
+        'décoration',
+        'garniture',
+        'gâteau',
+        'nourriture',
+        'pâte à tarte',
+        'pâtisserie',
+        'tarte',
+        'tarte aux fruits',
+        'tourte'
     ],
     '🍫': [
         'Barre de chocolat',
         ':chocolate_bar:',
         'Barre de bonbons',
         'Chocolat',
-        ':brown:'
+        ':brown:',
+        'barre',
+        'barre chocolatée',
+        'dessert',
+        'goûter',
+        'nourriture',
+        'sucré'
     ],
     '🍬': [
         'Bonbons',
         ':candy:',
         'Tout le monde',
-        'Doux'
+        'Doux',
+        'bonbon',
+        'dessert',
+        'goûter',
+        'nourriture',
+        'sucré',
+        'sucrerie'
     ],
     '🍭': [
         'Pop-Lollipop',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'dessert',
+        'goûter',
+        'nourriture',
+        'sucette',
+        'sucré',
+        'sucrerie'
     ],
     '🍮': [
         'Pousse',
@@ -5952,25 +10984,41 @@ emojis_language[lang][6] = {
         'Creme Caramel',
         'Dessert',
         'Frappe',
-        'Pudding'
+        'Pudding',
+        'crème renversée',
+        'flan',
+        'nourriture',
+        'sucré'
     ],
     '🍯': [
         'Pot de miel',
         ':honey_pot:',
         'Miel',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'nourriture',
+        'ours',
+        'sucré'
     ],
     '🍼': [
         'Bouteille de bébé',
         ':baby_bottle:',
-        'Alimentation en bouteille'
+        'Alimentation en bouteille',
+        'bébé',
+        'biberon',
+        'boisson',
+        'lait',
+        'naissance',
+        'nouveau-né',
+        'tétine'
     ],
     '🥛': [
         'Verre de Lait',
         ':glass_of_milk:',
         'Lait',
-        ':white:'
+        ':white:',
+        'boisson',
+        'verre'
     ],
     '☕': [
         'Boissons chaudes',
@@ -5978,7 +11026,11 @@ emojis_language[lang][6] = {
         'Café',
         'Espresso',
         'Chocolat chaud',
-        'Thé'
+        'Thé',
+        'boisson',
+        'boisson chaude',
+        'caféine',
+        'matin'
     ],
     '🍵': [
         'Thé sans poignée',
@@ -5986,60 +11038,122 @@ emojis_language[lang][6] = {
         'Thé vert',
         'Matcha',
         'Thé vert Matcha',
-        ':green:'
+        ':green:',
+        'boisson',
+        'tasse',
+        'tasse de thé sans anse',
+        'thé'
     ],
     '🍶': [
-        'Sake',
+        'Saké',
         ':sake:',
         'Bouteille',
         'Vin de riz',
-        'Bouteille et coupe de saké'
+        'Bouteille et coupe de saké',
+        'boisson',
+        'bouteille et verre',
+        'restaurant',
+        'verre'
     ],
     '🍾': [
         'Bouteille avec Cork Popping',
         ':champagne:',
         'Célébration',
         'Champagne',
-        'Vin étincelant'
+        'Vin étincelant',
+        'alcool',
+        'boisson',
+        'bouchon',
+        'bouteille',
+        'bouteille de champagne',
+        'félicitations',
+        'fête',
+        'pop'
     ],
     '🍷': [
         'Verre à vin',
         ':wine_glass:',
         'Alcool',
         'Vin Rouge',
-        'Vin'
+        'Vin',
+        'bar',
+        'boisson',
+        'club',
+        'restaurant',
+        'verre',
+        'verre de vin'
     ],
     '🍸': [
         'Verre à cocktails',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'alcool',
+        'bar',
+        'boisson',
+        'club',
+        'verre',
+        'verre à cocktail',
+        'verre à pied'
     ],
     '🍹': [
         'Boisson tropicale',
         ':tropical_drink:',
         'Coup de fruits',
-        'Boisson de Tiki'
+        'Boisson de Tiki',
+        'alcool',
+        'bar',
+        'boîte',
+        'cocktail',
+        'cocktail tropical',
+        'fête',
+        'tequila sunrise',
+        'verre'
     ],
     '🍺': [
         'Tasse à bière',
         ':beer_mug:',
         'Bière',
         'Stein de bière',
-        ':yellow:'
+        ':yellow:',
+        'alcool',
+        'bar',
+        'boisson',
+        'chope',
+        'chope de bière',
+        'oktoberfest',
+        'picoler',
+        'pinte',
+        'santé'
     ],
     '🍻': [
         'Tasses à bière à bières à patinage',
         ':clinking_beer_mugs:',
         'Bières',
-        'Cordialement'
+        'Cordialement',
+        'alcool',
+        'bière',
+        'boisson',
+        'chopes de bière',
+        'santé',
+        'tchin',
+        'trinquer'
     ],
     '🥂': [
         'Lunettes à patinage',
         ':clinking_glasses:',
         'Célébration',
         'Lunettes de champagne',
-        'Cordialement'
+        'Cordialement',
+        'alcool',
+        'célébrer',
+        'champagne',
+        'fêter',
+        'santé',
+        'tchin',
+        'trinquer',
+        'verre',
+        'verres'
     ],
     '🥃': [
         'Verre de Tumbler',
@@ -6048,7 +11162,10 @@ emojis_language[lang][6] = {
         'Liqueur',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'alcool',
+        'tumbler',
+        'verre'
     ],
     '🥤': [
         'Coupe avec paille',
@@ -6056,11 +11173,19 @@ emojis_language[lang][6] = {
         'Milkshake',
         'Lissage',
         'Pop de soude',
-        'Boisson douce'
+        'Boisson douce',
+        'boisson',
+        'eau',
+        'gobelet avec paille',
+        'jus de fruit',
+        'jus de fruits',
+        'soda',
+        'verre avec une paille'
     ],
     '🥢': [
         'Baguettes',
-        ':chopsticks:'
+        ':chopsticks:',
+        'hashi'
     ],
     '🍽️': [
         'Fork et Couteau avec Plaque',
@@ -6068,7 +11193,15 @@ emojis_language[lang][6] = {
         'Dîner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'assiette',
+        'assiette et couverts',
+        'couteau',
+        'cuisine',
+        'fourchette',
+        'fourchette et couteau avec assiette',
+        'restaurant',
+        'table'
     ],
     '🍴': [
         'Fork et Couteau',
@@ -6077,99 +11210,214 @@ emojis_language[lang][6] = {
         'Couteau et fourche',
         'Argent',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'couteau et fourchette',
+        'couverts',
+        'faim',
+        'fourchette et couteau',
+        'manger',
+        'nourriture',
+        'repas',
+        'restaurant'
     ],
     '🥄': [
         'Cuillère',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'couvert',
+        'manger'
     ],
     '🧄': [
         'Ail',
-        ':garlic:'
+        ':garlic:',
+        'aromate',
+        'assaisonnement',
+        'condiment',
+        'légume',
+        'vampire'
     ],
     '🧅': [
         'Oignon',
-        ':onion:'
+        ':onion:',
+        'assaisonnement',
+        'condiment',
+        'légume',
+        'ognon'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Gaufre',
+        ':waffle:',
+        'brunch',
+        'gourmandise',
+        'goûter',
+        'moule',
+        'pâtisserie',
+        'petit déjeuner',
+        'petit-déjeuner'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        'Falafels',
+        ':falafel:',
+        'boulette',
+        'boulettes',
+        'falafel',
+        'pois chiches',
+        'seitan',
+        'soja',
+        'viande'
     ],
     '🧈': [
         'Beurre',
-        ':butter:'
+        ':butter:',
+        'gras',
+        'produit laitier'
     ],
     '🦪': [
         'Huître',
-        ':oyster:'
+        ':oyster:',
+        'coquillage',
+        'coquille',
+        'mollusque',
+        'perle'
     ],
     '🧃': [
         'Boîte-boissons',
         ':beverage_box:',
-        'Boîte de jus'
+        'Boîte de jus',
+        'boisson',
+        'briquette de jus',
+        'carton',
+        'jus',
+        'jus de fruits',
+        'paille'
     ],
     '🧉': [
         'Boire au matelas',
         ':mate_drink:',
         'Chimarra',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'boisson',
+        'maté'
     ],
     '🫒': [
         'Olive',
         ':olive:',
-        ':green:'
+        ':green:',
+        'aliment',
+        'apéritif',
+        'apéro',
+        'nourriture',
+        'olivier',
+        'rameau'
     ],
     '🫐': [
         'Myrtilles',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'airelles',
+        'baies',
+        'bleu',
+        'bleuets',
+        'fruit',
+        'nourriture',
+        'violet'
     ],
     '🫑': [
         'Poivron de la cloche',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'légume',
+        'piment',
+        'poivron',
+        'poivron rouge',
+        'poivron vert'
     ],
     '🫓': [
         'Pain',
-        ':flatbread:'
+        ':flatbread:',
+        'arepa',
+        'galette',
+        'gordita',
+        'lavash',
+        'naan',
+        'nourriture',
+        'pain plat',
+        'pita'
     ],
     '🫔': [
         'Tamalé',
         ':tamale:',
-        'tamoul'
+        'tamoul',
+        'mexicain',
+        'nourriture',
+        'pamonha',
+        'papillote',
+        'tamal'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'bourguignonne',
+        'chocolat',
+        'fromage',
+        'plat',
+        'poêlon',
+        'savoyarde',
+        'ski',
+        'suisse'
     ],
     '🧋': [
         'Thé bulle',
         ':boba:',
-        'Boba'
+        'Boba',
+        'boisson',
+        'bubble tea',
+        'bulle',
+        'lait',
+        'paille',
+        'perle',
+        'thé aux bulles',
+        'thé aux perles',
+        'thé froid',
+        'zenzou'
     ],
     '🧊': [
         'Cube de glace',
-        ':ice_cube:'
+        ':ice_cube:',
+        'cube',
+        'froid',
+        'glace',
+        'glaçon',
+        'iceberg'
     ],
     '🫘': [
-        'Beans',
+        'Haricots',
         'Flatulence',
         ':beans:',
         'Fèves de café',
-        'Spill the beans'
+        'Spill the beans',
+        'haricot rouge',
+        'légume',
+        'légumineuse',
+        'nourriture',
+        'petit',
+        'rognon'
     ],
     '🫗': [
         'Verser du liquide',
         ':puring_liquid:',
         'Verser une boisson',
-        'Eau'
+        'Eau',
+        'accident',
+        'boisson',
+        'oups',
+        'renverser',
+        'verre',
+        'verser',
+        'verser un liquide',
+        'vider'
     ]
 };
 /*flags*/
@@ -6181,7 +11429,15 @@ emojis_language[lang][7] = {
         'Grille Fille',
         'Drapeau de course',
         ':black:',
-        ':white:'
+        ':white:',
+        'course automobile',
+        'damier',
+        'drapeau',
+        'drapeau à damier',
+        'formule 1',
+        'ligne d’arrivée',
+        'sport automobile',
+        'vainqueur'
     ],
     '🚩': [
         'Drapeau triangulaire',
@@ -6189,24 +11445,33 @@ emojis_language[lang][7] = {
         'Drapeau sur le mât',
         'Drapeau rouge',
         'Drapeau triangulaire sur message',
-        ':red:'
+        ':red:',
+        'drapeau',
+        'fanion',
+        'golf'
     ],
     '🎌': [
         'Drapeaux croisés',
         ':crossed_flags:',
-        'Deux drapeaux'
+        'Deux drapeaux',
+        'drapeaux',
+        'japonais'
     ],
     '🏴': [
         'Drapeau noir',
         ':black_flag:',
         'Drapeau noir agité',
-        ':black:'
+        ':black:',
+        'drapeau',
+        'drapeau qui flotte au vent'
     ],
     '🏳️': [
         'Drapeau blanc',
         ':white_flag:',
         'Drapeau blanc agitant',
-        ':white:'
+        ':white:',
+        'drapeau',
+        'drapeau qui flotte au vent'
     ],
     '🏳️‍🌈': [
         'Drapeau arc-en-ciel',
@@ -6218,7 +11483,9 @@ emojis_language[lang][7] = {
         'Transsexuel',
         'Lesbian',
         'Asexuel',
-        'Queer'
+        'Queer',
+        'arc-en-ciel',
+        'drapeau'
     ],
     '🏳️‍⚧️': [
         'Indicateur de transgenres',
@@ -6226,7 +11493,12 @@ emojis_language[lang][7] = {
         'Bleu, rose et drapeau blanc',
         'Drapeau Trans',
         'Blue',
-        'Pink'
+        'Pink',
+        'blanc',
+        'bleu clair',
+        'drapeau transgenre',
+        'rose',
+        'transgenre'
     ],
     '🏴‍☠️': [
         'Drapeau Pirate',
@@ -6235,421 +11507,503 @@ emojis_language[lang][7] = {
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'drapeau de pirate',
+        'pillage',
+        'piller',
+        'pirate',
+        'trésor'
     ],
     '🇺🇳': [
         'Drapeau des Nations Unies',
         ':un:',
-        'Drapeau : Nations Unies'
+        'Drapeau : Nations Unies',
+        'drapeau'
     ],
     '🇪🇺': [
         'Drapeau de l\'Union européenne',
         ':eu:',
         'Drapeau : Union européenne',
-        'EU Flag'
+        'EU Flag',
+        'drapeau'
     ],
     '🇦🇨': [
         'Drapeau de l\'île de l\'Ascension',
-        ':ac:'
+        ':ac:',
+        'drapeau'
     ],
     '🇦🇩': [
         'Drapeau d\'Andorre',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'drapeau'
     ],
     '🇦🇪': [
         'Drapeau des Émirats Arabes Unis',
         ':ae:',
         'Emirati Flag',
-        'Drapeau Émirats Arabes Unis'
+        'Drapeau Émirats Arabes Unis',
+        'drapeau'
     ],
     '🇦🇫': [
         'Drapeau de l\'Afghanistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'drapeau'
     ],
     '🇦🇬': [
         'Drapeau d\'Antigua-et-Barbuda',
-        ':ag:'
+        ':ag:',
+        'drapeau'
     ],
     '🇦🇮': [
         'Drapeau d\'Anguilla',
         ':ai:',
-        'Drapeau Anguillan'
+        'Drapeau Anguillan',
+        'drapeau'
     ],
     '🇦🇱': [
         'Drapeau de l\'Albanie',
         ':al:',
-        'Drapeau albanais'
+        'Drapeau albanais',
+        'drapeau'
     ],
     '🇦🇲': [
         'Drapeau d\'Arménie',
         ':am:',
-        'Drapeau d\'Arménie'
+        'drapeau'
     ],
     '🇦🇴': [
         'Drapeau d\'Angola',
         ':ao:',
-        'Drapeau angolais'
+        'Drapeau angolais',
+        'drapeau'
     ],
     '🇦🇶': [
         'Drapeau de l\'Antarctique',
         ':aq:',
-        'Drapeau Antarctique'
+        'Drapeau Antarctique',
+        'drapeau'
     ],
     '🇦🇷': [
         'Drapeau de l\'Argentine',
         ':ar:',
-        'Drapeau argentin'
+        'Drapeau argentin',
+        'drapeau'
     ],
     '🇦🇸': [
         'Drapeau des Samoa Américaines',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'drapeau'
     ],
     '🇦🇹': [
         'Drapeau de l\'Autriche',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'drapeau'
     ],
     '🇦🇺': [
         'Drapeau de l\'Australie',
         ':au:',
         'Drapeau australien',
-        'Drapeau australien'
+        'drapeau'
     ],
     '🇦🇼': [
         'Drapeau d\'Aruba',
         ':aw:',
-        'Drapeau Aruban'
+        'Drapeau Aruban',
+        'drapeau'
     ],
     '🇦🇽': [
         'Drapeau des îles A<unk> land',
         ':ax:',
-        'Drapeau A<unk> land'
+        'Drapeau A<unk> land',
+        'drapeau'
     ],
     '🇦🇿': [
         'Drapeau d\'Azerbaïdjan',
         ':az:',
-        'Drapeau azerbaïdjanais'
+        'Drapeau azerbaïdjanais',
+        'drapeau'
     ],
     '🇧🇦': [
         'Drapeau de la Bosnie-et-Herzégovine',
-        ':ba:'
+        ':ba:',
+        'drapeau'
     ],
     '🇧🇧': [
         'Drapeau de la Barbade',
         ':bb:',
         'Drapeau Barbadien',
-        'Drapeau Bajan'
+        'Drapeau Bajan',
+        'drapeau'
     ],
     '🇧🇩': [
         'Drapeau du Bangladesh',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'drapeau'
     ],
     '🇧🇪': [
         'Drapeau de la Belgique',
         ':be:',
-        'Drapeau belge'
+        'Drapeau belge',
+        'drapeau'
     ],
     '🇧🇫': [
         'Drapeau du Burkina Faso',
         ':bf:',
-        'Drapeau Burkinabé'
+        'Drapeau Burkinabé',
+        'drapeau'
     ],
     '🇧🇬': [
         'Drapeau de la Bulgarie',
         ':bg:',
-        'Drapeau bulgare'
+        'Drapeau bulgare',
+        'drapeau'
     ],
     '🇧🇭': [
         'Drapeau de Bahreïn',
         ':bh:',
         'Drapeau bahrani',
-        'Drapeau bahreïnien'
+        'Drapeau bahreïnien',
+        'drapeau'
     ],
     '🇧🇮': [
         'Drapeau du Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'drapeau'
     ],
     '🇧🇯': [
         'Drapeau du Bénin',
         ':bj:',
-        'Drapeau béninais'
+        'Drapeau béninais',
+        'drapeau'
     ],
     '🇧🇱': [
         'Drapeau de Saint Barthélemy',
         ':bl:',
-        'Drapeau : Saint-Barthélemy'
+        'Drapeau : Saint-Barthélemy',
+        'drapeau'
     ],
     '🇧🇲': [
         'Drapeau des Bermudes',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'drapeau'
     ],
     '🇧🇳': [
         'Drapeau de Brunei',
         ':bn:',
-        'Drapeau Brunéien'
+        'Drapeau Brunéien',
+        'drapeau'
     ],
     '🇧🇴': [
         'Drapeau de la Bolivie',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'drapeau'
     ],
     '🇧🇶': [
         'Drapeau des Caraïbes Pays-Bas',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'drapeau'
     ],
     '🇧🇷': [
         'Drapeau du Brésil',
         ':br:',
-        'Drapeau brésilien'
+        'Drapeau brésilien',
+        'drapeau'
     ],
     '🇧🇸': [
         'Drapeau des Bahamas',
         ':bs:',
-        'Drapeau bahamien'
+        'Drapeau bahamien',
+        'drapeau'
     ],
     '🇧🇹': [
         'Drapeau du Bhoutan',
         ':bt:',
-        'Drapeau bhoutanais'
+        'Drapeau bhoutanais',
+        'drapeau'
     ],
     '🇧🇻': [
         'Drapeau de l\'île de Bouvet',
         ':bv:',
-        'Drapeau : Île Bouvet'
+        'Drapeau : Île Bouvet',
+        'drapeau'
     ],
     '🇧🇼': [
         'Drapeau du Botswana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'drapeau'
     ],
     '🇧🇾': [
         'Drapeau de la Biélorussie',
         ':by:',
-        'Drapeau biélorusse'
+        'Drapeau biélorusse',
+        'drapeau'
     ],
     '🇧🇿': [
         'Drapeau de Belize',
         ':bz:',
-        'Drapeau Belizean'
+        'Drapeau Belizean',
+        'drapeau'
     ],
     '🇨🇦': [
         'Drapeau du Canada',
         'Drapeau canadien',
-        ':ca:'
+        ':ca:',
+        'drapeau'
     ],
     '🇨🇨': [
         'Drapeau des îles Cocos (Keeling)',
-        ':cc:'
+        ':cc:',
+        'drapeau'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Drapeau : Congo-Kinshasa',
+        ':cd:',
+        'drapeau'
     ],
     '🇨🇫': [
         'Drapeau de la République centrafricaine',
         ':cf:',
-        'Drapeau centrafricain'
+        'Drapeau centrafricain',
+        'drapeau'
     ],
     '🇨🇬': [
         'Drapeau du Congo - Brazzaville',
-        ':cg:'
+        ':cg:',
+        'drapeau'
     ],
     '🇨🇭': [
         'Drapeau suisse',
         ':ch:',
         'Croix Rouge',
-        'Drapeau suisse'
+        'drapeau'
     ],
     '🇨🇮': [
         'Drapeau de la Côte d\'Ivoire',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'drapeau'
     ],
     '🇨🇰': [
         'Drapeau des îles Cook',
         ':ck:',
-        'Drapeau de l\'Île Cook'
+        'Drapeau de l\'Île Cook',
+        'drapeau'
     ],
     '🇨🇱': [
         'Drapeau du Chili',
         ':cl:',
-        'Drapeau chilien'
+        'Drapeau chilien',
+        'drapeau'
     ],
     '🇨🇲': [
         'Drapeau du Cameroun',
         ':cm:',
-        'Drapeau camerounais'
+        'Drapeau camerounais',
+        'drapeau'
     ],
     '🇨🇳': [
         'Drapeau de la Chine',
         ':cn:',
-        'Drapeau Chinois'
+        'Drapeau Chinois',
+        'drapeau'
     ],
     '🇨🇴': [
         'Drapeau de la Colombie',
         ':co:',
-        'Drapeau colombien'
+        'Drapeau colombien',
+        'drapeau'
     ],
     '🇨🇵': [
         'Drapeau de l\'île Clipperton',
         ':cp:',
-        'Drapeau : Île Clipperton'
+        'Drapeau : Île Clipperton',
+        'drapeau'
     ],
     '🇨🇷': [
         'Drapeau du Costa Rica',
         ':cr:',
-        'Drapeau costaricien'
+        'Drapeau costaricien',
+        'drapeau'
     ],
     '🇨🇺': [
         'Drapeau de Cuba',
         ':cu:',
-        'Drapeau cubain'
+        'Drapeau cubain',
+        'drapeau'
     ],
     '🇨🇻': [
         'Drapeau du Cap-Vert',
         ':cv:',
-        'Drapeau du Cap-Verdien'
+        'Drapeau du Cap-Verdien',
+        'drapeau'
     ],
     '🇨🇼': [
         'Drapeau de Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'drapeau'
     ],
     '🇨🇽': [
         'Drapeau de l\'île de Noël',
         ':cx:',
-        'Drapeau de l\'île de Noël'
+        'drapeau'
     ],
     '🇨🇾': [
         'Drapeau de Chypre',
         ':cy:',
-        'Drapeau chypriote'
+        'Drapeau chypriote',
+        'drapeau'
     ],
     '🇨🇿': [
         'Drapeau de Tchéquie',
         ':cz:',
-        'Drapeau tchèque'
+        'Drapeau tchèque',
+        'drapeau'
     ],
     '🇩🇪': [
         'Drapeau de l\'Allemagne',
         ':de:',
         'Drapeau Deutsch',
-        'Drapeau allemand'
+        'Drapeau allemand',
+        'drapeau'
     ],
     '🇩🇬': [
         'Drapeau de Diego Garcia',
         ':dg:',
-        'Drapeau : Diego Garcia'
+        'Drapeau : Diego Garcia',
+        'drapeau'
     ],
     '🇩🇯': [
         'Drapeau de Djibouti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'drapeau'
     ],
     '🇩🇰': [
         'Drapeau du Danemark',
         ':dk:',
-        'Drapeau danois'
+        'Drapeau danois',
+        'drapeau'
     ],
     '🇩🇲': [
         'Drapeau de la Dominique',
-        ':dm:'
+        ':dm:',
+        'drapeau'
     ],
     '🇩🇴': [
         'Drapeau de la République Dominicaine',
         ':do:',
         'Drapeau du dieu',
-        'Drapeau Dominicain'
+        'Drapeau Dominicain',
+        'drapeau'
     ],
     '🇩🇿': [
         'Drapeau de l\'Algérie',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'drapeau'
     ],
     '🇪🇦': [
         'Drapeau de Ceuta & Melilla',
         ':ea:',
         'Drapeau de Melilla',
         'Drapeau de Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'drapeau'
     ],
     '🇪🇨': [
         'Drapeau de l\'Équateur',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'drapeau'
     ],
     '🇪🇪': [
         'Drapeau de l\'Estonie',
         ':ee:',
-        'Drapeau estonien'
+        'Drapeau estonien',
+        'drapeau'
     ],
     '🇪🇬': [
         'Drapeau de l\'Égypte',
         ':eg:',
-        'Drapeau égyptien'
+        'Drapeau égyptien',
+        'drapeau'
     ],
     '🇪🇭': [
         'Drapeau du Sahara occidental',
         ':eh:',
-        'Drapeau du Sahara occidental'
+        'drapeau'
     ],
     '🇪🇷': [
         'Drapeau d\'Érythrée',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'drapeau'
     ],
     '🇪🇹': [
         'Drapeau de l\'Éthiopie',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'drapeau'
     ],
     '🇪🇸': [
         'Drapeau de l\'Espagne',
         ':es:',
-        'Drapeau espagnol'
+        'Drapeau espagnol',
+        'drapeau'
     ],
     '🇫🇮': [
         'Drapeau de la Finlande',
         ':fi:',
-        'Drapeau finlandais'
+        'Drapeau finlandais',
+        'drapeau'
     ],
     '🇫🇯': [
         'Drapeau des Fidji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'drapeau'
     ],
     '🇫🇰': [
         'Drapeau des îles Malouines',
         ':fk:',
-        'Drapeau Falklander'
+        'Drapeau Falklander',
+        'drapeau'
     ],
     '🇫🇲': [
         'Drapeau de Micronésie',
         ':fm:',
-        'Drapeau Micronésien'
+        'Drapeau Micronésien',
+        'drapeau'
     ],
     '🇫🇴': [
         'Drapeau des îles Féroé',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'drapeau'
     ],
     '🇫🇷': [
         'Drapeau de la France',
         ':fr:',
-        'Drapeau français'
+        'Drapeau français',
+        'drapeau'
     ],
     '🇬🇦': [
         'Drapeau du Gabon',
         ':ga:',
-        'Drapeau gabonais'
+        'Drapeau gabonais',
+        'drapeau'
     ],
     '🇬🇧': [
         'Drapeau de la Grande-Bretagne',
@@ -6657,900 +12011,1078 @@ emojis_language[lang][7] = {
         'Drapeau britannique',
         'Royaume-Uni',
         'Jack de l\'Union',
-        'RU'
+        'RU',
+        'drapeau'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Drapeau : Angleterre',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'drapeau'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Drapeau : Pays de Galles',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'drapeau'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Drapeau : Écosse',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'drapeau'
     ],
     '🇬🇩': [
         'Drapeau de la Grenade',
         ':gd:',
-        'Drapeau Grenadien'
+        'Drapeau Grenadien',
+        'drapeau'
     ],
     '🇬🇪': [
         'Drapeau de la Géorgie',
         ':ge:',
-        'Drapeau géorgien'
+        'Drapeau géorgien',
+        'drapeau'
     ],
     '🇬🇫': [
         'Drapeau de la Guyane française',
         ':gf:',
-        'Drapeau Guinéen français'
+        'Drapeau Guinéen français',
+        'drapeau'
     ],
     '🇬🇬': [
         'Drapeau de Guernesey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'drapeau'
     ],
     '🇬🇭': [
         'Drapeau du Ghana',
         ':gh:',
-        'Drapeau ghanéen'
+        'Drapeau ghanéen',
+        'drapeau'
     ],
     '🇬🇮': [
         'Drapeau de Gibraltar',
         ':gi:',
-        'Drapeau Gibraltaire'
+        'Drapeau Gibraltaire',
+        'drapeau'
     ],
     '🇬🇱': [
         'Drapeau du Groenland',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'drapeau'
     ],
     '🇬🇲': [
         'Drapeau de la Gambie',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'drapeau'
     ],
     '🇬🇳': [
         'Drapeau de la Guinée',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'drapeau'
     ],
     '🇬🇵': [
         'Drapeau de la Guadeloupe',
         ':gp:',
-        'Drapeau guadeloupéen'
+        'Drapeau guadeloupéen',
+        'drapeau'
     ],
     '🇬🇶': [
         'Drapeau de Guinée équatoriale',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Drapeau équato-guinéen'
+        'Drapeau équato-guinéen',
+        'drapeau'
     ],
     '🇬🇷': [
         'Drapeau de la Grèce',
         ':gr:',
-        'Drapeau grec'
+        'Drapeau grec',
+        'drapeau'
     ],
     '🇬🇸': [
         'Drapeau de la Géorgie du Sud et des îles Sandwich du Sud',
-        ':gs:'
+        ':gs:',
+        'drapeau'
     ],
     '🇬🇹': [
         'Drapeau du Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'drapeau'
     ],
     '🇬🇺': [
         'Drapeau de Guam',
         ':gu:',
         'Drapeau guaméen',
-        'Drapeau Chamorro'
+        'Drapeau Chamorro',
+        'drapeau'
     ],
     '🇬🇼': [
         'Drapeau de la Guinée-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'drapeau'
     ],
     '🇬🇾': [
         'Drapeau de la Guyane',
         ':gy:',
-        'Drapeau guyanais'
+        'Drapeau guyanais',
+        'drapeau'
     ],
     '🇭🇰': [
         'Drapeau de Hong Kong SAR Chine',
         ':hk:',
-        'Drapeau Hong Kong'
+        'Drapeau Hong Kong',
+        'drapeau'
     ],
     '🇭🇲': [
         'Drapeau des îles Heard & McDonald',
         ':hm:',
-        'Drapeau : Îles Heard & McDonald'
+        'Drapeau : Îles Heard & McDonald',
+        'drapeau'
     ],
     '🇭🇳': [
         'Drapeau du Honduras',
         ':hn:',
-        'Drapeau Hondurien'
+        'Drapeau Hondurien',
+        'drapeau'
     ],
     '🇭🇷': [
         'Drapeau de la Croatie',
         ':hr:',
-        'Drapeau croate'
+        'Drapeau croate',
+        'drapeau'
     ],
     '🇭🇹': [
         'Drapeau d\'Haïti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'drapeau'
     ],
     '🇭🇺': [
         'Drapeau de la Hongrie',
         ':hu:',
-        'Drapeau hongrois'
+        'Drapeau hongrois',
+        'drapeau'
     ],
     '🇮🇨': [
         'Drapeau des îles Canaries',
-        ':ic:'
+        ':ic:',
+        'drapeau'
     ],
     '🇮🇩': [
         'Drapeau de l\'Indonésie',
         ':id:',
-        'Drapeau indonésien'
+        'Drapeau indonésien',
+        'drapeau'
     ],
     '🇮🇪': [
         'Drapeau de l\'Irlande',
         ':ie:',
-        'Drapeau irlandais'
+        'Drapeau irlandais',
+        'drapeau'
     ],
     '🇮🇱': [
         'Drapeau d\'Israël',
         ':il:',
-        'Drapeau israélien'
+        'Drapeau israélien',
+        'drapeau'
     ],
     '🇮🇲': [
         'Drapeau de l\'île de Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'drapeau'
     ],
     '🇮🇳': [
         'Drapeau de l\'Inde',
         ':in:',
-        'Drapeau Indien'
+        'Drapeau Indien',
+        'drapeau'
     ],
     '🇮🇴': [
         'Drapeau du territoire britannique de l\'océan Indien',
         ':io:',
-        'Drapeau britannique de l\'océan Indien'
+        'Drapeau britannique de l\'océan Indien',
+        'drapeau'
     ],
     '🇮🇶': [
         'Drapeau de l\'Irak',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'drapeau'
     ],
     '🇮🇷': [
         'Drapeau de l’Iran',
         ':ir:',
-        'Drapeau iranien'
+        'Drapeau iranien',
+        'drapeau'
     ],
     '🇮🇸': [
         'Drapeau de l\'Islande',
         ':is:',
-        'Drapeau islandais'
+        'Drapeau islandais',
+        'drapeau'
     ],
     '🇮🇹': [
         'Drapeau de l\'Italie',
         ':it:',
-        'Drapeau italien'
+        'Drapeau italien',
+        'drapeau'
     ],
     '🇯🇪': [
         'Drapeau de Jersey',
         ':je:',
-        'Drapeau de Jersey'
+        'drapeau'
     ],
     '🇯🇲': [
         'Drapeau de la Jamaïque',
         ':jm:',
-        'Drapeau jamaïcain'
+        'Drapeau jamaïcain',
+        'drapeau'
     ],
     '🇯🇴': [
         'Drapeau de la Jordanie',
         ':jo:',
-        'Drapeau jordanien'
+        'Drapeau jordanien',
+        'drapeau'
     ],
     '🇯🇵': [
         'Drapeau du Japon',
         ':jp:',
-        'Drapeau japonais'
+        'Drapeau japonais',
+        'drapeau'
     ],
     '🇰🇪': [
         'Drapeau du Kenya',
         ':ke:',
-        'Drapeau kényan'
+        'Drapeau kényan',
+        'drapeau'
     ],
     '🇰🇬': [
         'Drapeau du Kirghizstan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'drapeau'
     ],
     '🇰🇭': [
         'Drapeau du Cambodge',
         ':kh:',
-        'Drapeau cambodgien'
+        'Drapeau cambodgien',
+        'drapeau'
     ],
     '🇰🇮': [
         'Drapeau de Kiribati',
         ':ki:',
-        'Drapeau I-Kiribati'
+        'Drapeau I-Kiribati',
+        'drapeau'
     ],
     '🇰🇲': [
         'Drapeau des Comores',
         ':km:',
-        'Drapeau comorien'
+        'Drapeau comorien',
+        'drapeau'
     ],
     '🇰🇳': [
         'Drapeau de Saint-Christophe-et-Nevis',
-        ':kn:'
+        ':kn:',
+        'drapeau'
     ],
     '🇰🇵': [
         'Drapeau de la Corée du Nord',
         ':kp:',
-        'Drapeau nord-coréen'
+        'Drapeau nord-coréen',
+        'drapeau'
     ],
     '🇰🇷': [
         'Drapeau de la Corée du Sud',
         ':kr:',
-        'Drapeau sud-coréen'
+        'Drapeau sud-coréen',
+        'drapeau'
     ],
     '🇰🇼': [
         'Drapeau du Koweït',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'drapeau'
     ],
     '🇰🇾': [
         'Drapeau des îles Caïman',
         ':ky:',
-        'Drapeau caymanien'
+        'Drapeau caymanien',
+        'drapeau'
     ],
     '🇰🇿': [
         'Drapeau du Kazakhstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'drapeau'
     ],
     '🇱🇦': [
         'Drapeau du Laos',
         ':la:',
         'Drapeau laotien',
-        'Drapeau laotien'
+        'drapeau'
     ],
     '🇱🇧': [
         'Drapeau du Liban',
         ':lb:',
-        'Drapeau libanais'
+        'Drapeau libanais',
+        'drapeau'
     ],
     '🇱🇨': [
         'Drapeau de Sainte-Lucie',
-        ':lc:'
+        ':lc:',
+        'drapeau'
     ],
     '🇱🇮': [
         'Drapeau du Liechtenstein',
         ':lt:',
-        'Drapeau du Liechtensteiner'
+        'Drapeau du Liechtensteiner',
+        'drapeau'
     ],
     '🇱🇰': [
         'Drapeau du Sri Lanka',
         ':lk:',
-        'Drapeau sri-lankais'
+        'Drapeau sri-lankais',
+        'drapeau'
     ],
     '🇱🇷': [
         'Drapeau du Liberia',
         ':lr:',
-        'Drapeau libérien'
+        'Drapeau libérien',
+        'drapeau'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Drapeau : Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'drapeau'
     ],
     '🇱🇹': [
         'Drapeau de la Lituanie',
         ':lt:',
-        'Drapeau lituanien'
+        'Drapeau lituanien',
+        'drapeau'
     ],
     '🇱🇺': [
         'Drapeau luxembourgeois',
         ':lu:',
-        'Drapeau luxembourgeois'
+        'drapeau'
     ],
     '🇱🇻': [
         'Drapeau de Lettonie',
         ':lv:',
-        'Drapeau Letton'
+        'Drapeau Letton',
+        'drapeau'
     ],
     '🇱🇾': [
         'Drapeau de la Libye',
         ':ly:',
-        'Drapeau libyen'
+        'Drapeau libyen',
+        'drapeau'
     ],
     '🇲🇦': [
         'Drapeau du Maroc',
         ':ma:',
-        'Drapeau marocain'
+        'Drapeau marocain',
+        'drapeau'
     ],
     '🇲🇨': [
         'Drapeau de Monaco',
         ':mc:',
-        'Drapeau monégasque'
+        'Drapeau monégasque',
+        'drapeau'
     ],
     '🇲🇩': [
         'Drapeau de la Moldavie',
         ':md:',
-        'Drapeau moldave'
+        'Drapeau moldave',
+        'drapeau'
     ],
     '🇲🇪': [
         'Drapeau du Monténégro',
         ':me:',
-        'Drapeau Monténégrin'
+        'Drapeau Monténégrin',
+        'drapeau'
     ],
     '🇲🇫': [
         'Drapeau de Saint Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'drapeau'
     ],
     '🇲🇬': [
         'Drapeau de Madagascar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'drapeau'
     ],
     '🇲🇭': [
         'Drapeau des îles Marshall',
         ':mh:',
-        'Drapeau Marshallais'
+        'Drapeau Marshallais',
+        'drapeau'
     ],
     '🇲🇰': [
         'Drapeau de la Macédoine',
         ':mk:',
-        'Drapeau macédonien'
+        'Drapeau macédonien',
+        'drapeau'
     ],
     '🇲🇱': [
         'Drapeau du Mali',
         ':ml:',
-        'Drapeau malien'
+        'Drapeau malien',
+        'drapeau'
     ],
     '🇲🇲': [
         'Drapeau du Myanmar (Birmanie)',
         ':mm:',
         'Drapeau du Myanmar',
         'Drapeau pour la Birmanie',
-        'Drapeau birman'
+        'Drapeau birman',
+        'drapeau'
     ],
     '🇲🇳': [
         'Drapeau de Mongolie',
         ':mn:',
-        'Drapeau mongol'
+        'Drapeau mongol',
+        'drapeau'
     ],
     '🇲🇴': [
         'Drapeau de Macao Sar Chine',
         ':mo:',
-        'Drapeau macanais'
+        'Drapeau macanais',
+        'drapeau'
     ],
     '🇲🇵': [
         'Drapeau des îles Mariannes du Nord',
         ':mp:',
-        'Drapeau Micronésien'
+        'Drapeau Micronésien',
+        'drapeau'
     ],
     '🇲🇶': [
         'Drapeau de la Martinique',
         ':mq:',
         'Drapeau serpent de Martinique',
-        'Drapeau Martiniquais'
+        'Drapeau Martiniquais',
+        'drapeau'
     ],
     '🇲🇷': [
         'Drapeau de la Mauritanie',
         ':mr:',
-        'Drapeau mauritanien'
+        'Drapeau mauritanien',
+        'drapeau'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Drapeau : Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'drapeau'
     ],
     '🇲🇹': [
         'Drapeau de Malte',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'drapeau'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Drapeau : Maurice',
         ':mu:',
-        'Drapeau Mauricien'
+        'Drapeau Mauricien',
+        'drapeau'
     ],
     '🇲🇻': [
         'Drapeau des Maldives',
         ':mv:',
-        'Drapeau des Maldiviens'
+        'Drapeau des Maldiviens',
+        'drapeau'
     ],
     '🇲🇼': [
         'Drapeau du Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'drapeau'
     ],
     '🇲🇽': [
         'Drapeau du Mexique',
         ':mx:',
-        'Drapeau mexicain'
+        'Drapeau mexicain',
+        'drapeau'
     ],
     '🇲🇾': [
         'Drapeau de Malaisie',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'drapeau'
     ],
     '🇲🇿': [
         'Drapeau du Mozambique',
         ':mz:',
-        'Drapeau mozambicain'
+        'Drapeau mozambicain',
+        'drapeau'
     ],
     '🇳🇦': [
         'Drapeau de la Namibie',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'drapeau'
     ],
     '🇳🇨': [
         'Drapeau de la Nouvelle-Calédonie',
         ':nc:',
-        'Nouveau drapeau calédonien'
+        'Nouveau drapeau calédonien',
+        'drapeau'
     ],
     '🇳🇪': [
         'Drapeau du Niger',
         ':ne:',
-        'Drapeau Nigérien'
+        'Drapeau Nigérien',
+        'drapeau'
     ],
     '🇳🇫': [
         'Drapeau de l\'île Norfolk',
         ':nf:',
-        'Drapeau de l\'île Norfolk'
+        'drapeau'
     ],
     '🇳🇬': [
         'Drapeau du Nigeria',
         ':ng:',
-        'Drapeau nigérian'
+        'Drapeau nigérian',
+        'drapeau'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Drapeau : Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'drapeau'
     ],
     '🇳🇱': [
         'Drapeau des Pays-Bas',
         ':nl:',
         'Drapeau néerlandais',
-        'Hollande'
+        'Hollande',
+        'drapeau'
     ],
     '🇳🇴': [
         'Drapeau de la Norvège',
         ':no:',
-        'Drapeau norvégien'
+        'Drapeau norvégien',
+        'drapeau'
     ],
     '🇳🇵': [
         'Drapeau du Népal',
         ':np:',
-        'Drapeau népalais'
+        'Drapeau népalais',
+        'drapeau'
     ],
     '🇳🇷': [
         'Drapeau de Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'drapeau'
     ],
     '🇳🇺': [
         'Drapeau de Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'drapeau'
     ],
     '🇳🇿': [
         'Drapeau de la Nouvelle-Zélande',
         ':nz:',
-        'Drapeau Kiwi'
+        'Drapeau Kiwi',
+        'drapeau'
     ],
     '🇴🇲': [
         'Drapeau d\'Oman',
         ':om:',
-        'Drapeau omanais'
+        'Drapeau omanais',
+        'drapeau'
     ],
     '🇵🇦': [
         'Drapeau du Panama',
         ':pa:',
-        'Drapeau panaméen'
+        'Drapeau panaméen',
+        'drapeau'
     ],
     '🇵🇪': [
         'Drapeau du Pérou',
         ':pe:',
-        'Drapeau péruvien'
+        'Drapeau péruvien',
+        'drapeau'
     ],
     '🇵🇫': [
         'Drapeau de la Polynésie Française',
         ':pf:',
-        'Drapeau Polynésien français'
+        'Drapeau Polynésien français',
+        'drapeau'
     ],
     '🇵🇬': [
         'Drapeau de la Papouasie - Nouvelle-Guinée',
         ':pg:',
         'Indicateur PNG',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'drapeau'
     ],
     '🇵🇭': [
         'Drapeau des Philippines',
-        ':ph:'
+        ':ph:',
+        'drapeau'
     ],
     '🇵🇰': [
         'Drapeau du Pakistan',
         ':pk:',
-        'Drapeau pakistanais'
+        'Drapeau pakistanais',
+        'drapeau'
     ],
     '🇵🇱': [
         'Drapeau de la Pologne',
         ':pl:',
-        'Drapeau polonais'
+        'Drapeau polonais',
+        'drapeau'
     ],
     '🇵🇲': [
         'Drapeau de Saint Pierre & Miquelon',
-        ':pm:'
+        ':pm:',
+        'drapeau'
     ],
     '🇵🇳': [
         'Drapeau de Pitcairn',
-        ':pn:'
+        ':pn:',
+        'drapeau'
     ],
     '🇵🇷': [
         'Drapeau de Porto Rico',
         ':pr:',
-        'Drapeau de Porto Rican'
+        'Drapeau de Porto Rican',
+        'drapeau'
     ],
     '🇵🇸': [
         'Drapeau des Territoires palestiniens',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'drapeau'
     ],
     '🇵🇹': [
         'Drapeau du Portugal',
         ':pt:',
-        'Drapeau portugais'
+        'Drapeau portugais',
+        'drapeau'
     ],
     '🇵🇼': [
         'Drapeau de Palau',
         ':pw:',
-        'Drapeau Palauan'
+        'Drapeau Palauan',
+        'drapeau'
     ],
     '🇵🇾': [
         'Drapeau du Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'drapeau'
     ],
     '🇶🇦': [
         'Drapeau du Qatar',
         ':qa:',
-        'Drapeau Qatari'
+        'Drapeau Qatari',
+        'drapeau'
     ],
     '🇷🇪': [
         'Drapeau de la Réunion',
         ':re:',
-        'Drapeau Réunionnais'
+        'Drapeau Réunionnais',
+        'drapeau'
     ],
     '🇷🇴': [
         'Drapeau de la Roumanie',
         ':ro:',
-        'Drapeau roumain'
+        'Drapeau roumain',
+        'drapeau'
     ],
     '🇷🇸': [
         'Drapeau de Serbie',
         ':rs:',
-        'Drapeau serbe'
+        'Drapeau serbe',
+        'drapeau'
     ],
     '🇷🇺': [
         'Drapeau de la Russie',
         ':ru:',
-        'Drapeau Russe'
+        'Drapeau Russe',
+        'drapeau'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Drapeau : Rwanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'drapeau'
     ],
     '🇸🇦': [
         'Drapeau de l\'Arabie Saoudite',
         ':sa:',
-        'Drapeau Arabe Saoudite'
+        'Drapeau Arabe Saoudite',
+        'drapeau'
     ],
     '🇸🇧': [
         'Drapeau des îles Salomon',
         ':sb:',
-        'Drapeau de Salomon'
+        'Drapeau de Salomon',
+        'drapeau'
     ],
     '🇸🇨': [
         'Drapeau des Seychelles',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'drapeau'
     ],
     '🇸🇩': [
         'Drapeau du Soudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'drapeau'
     ],
     '🇸🇪': [
         'Drapeau de la Suède',
         ':se:',
-        'Drapeau suédois'
+        'Drapeau suédois',
+        'drapeau'
     ],
     '🇸🇬': [
         'Drapeau de Singapour',
         ':sg:',
-        'Drapeau singapourien'
+        'Drapeau singapourien',
+        'drapeau'
     ],
     '🇸🇭': [
         'Drapeau de Sainte-Hélène',
-        ':sh:'
+        ':sh:',
+        'drapeau'
     ],
     '🇸🇮': [
         'Drapeau de la Slovénie',
         ':si:',
-        'Drapeau slovène'
+        'Drapeau slovène',
+        'drapeau'
     ],
     '🇸🇯': [
         'Drapeau de Svalbard & Jan Mayen',
-        ':sj:'
+        ':sj:',
+        'drapeau'
     ],
     '🇸🇰': [
         'Drapeau de la Slovaquie',
         ':sk:',
         'Drapeau slovaque',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'drapeau'
+    ],
+    '🇨🇶': [
+        'Drapeau : Sercq',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'drapeau'
     ],
     '🇸🇱': [
         'Drapeau de la Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'drapeau'
     ],
     '🇸🇲': [
         'Drapeau de Saint-Marin',
         ':sm:',
-        'Drapeau sammarin'
+        'Drapeau sammarin',
+        'drapeau'
     ],
     '🇸🇳': [
         'Drapeau du Sénégal',
         ':sn:',
-        'Drapeau sengalais'
+        'Drapeau sengalais',
+        'drapeau'
     ],
     '🇸🇴': [
         'Drapeau de la Somalie',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'drapeau'
     ],
     '🇸🇷': [
         'Drapeau du Suriname',
         ':sr:',
-        'Drapeau Surinamer'
+        'Drapeau Surinamer',
+        'drapeau'
     ],
     '🇸🇸': [
         'Drapeau du Sud-Soudan',
         ':ss:',
-        'Drapeau sud-soudanais'
+        'Drapeau sud-soudanais',
+        'drapeau'
     ],
     '🇸🇹': [
         'Drapeau de Sa<unk> o Tomé & Príncipe',
-        ':st:'
+        ':st:',
+        'drapeau'
     ],
     '🇸🇻': [
         'Drapeau du Salvador',
         ':sv:',
-        'Drapeau du Salvador'
+        'drapeau'
     ],
     '🇸🇽': [
         'Drapeau de Saint-Martin',
-        ':sx:'
+        ':sx:',
+        'drapeau'
     ],
     '🇸🇾': [
         'Drapeau de la Syrie',
         ':sy:',
-        'Drapeau syrien'
+        'Drapeau syrien',
+        'drapeau'
     ],
     '🇸🇿': [
         'Drapeau du Swaziland',
         ':sz:',
-        'Drapeau Eswatini'
+        'Drapeau Eswatini',
+        'drapeau'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Drapeau : Tristan da Cunha',
+        ':ta:',
+        'drapeau'
     ],
     '🇹🇨': [
         'Drapeau des îles Turques et Caïques',
-        ':tc:'
+        ':tc:',
+        'drapeau'
     ],
     '🇹🇩': [
         'Drapeau du Tchad',
         ':td:',
-        'Drapeau tchadien'
+        'Drapeau tchadien',
+        'drapeau'
     ],
     '🇹🇫': [
         'Drapeau des territoires français du Sud',
         ':tf:',
-        'Drapeau français des Terres du Sud'
+        'Drapeau français des Terres du Sud',
+        'drapeau'
     ],
     '🇹🇬': [
         'Drapeau du Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'drapeau'
     ],
     '🇹🇭': [
         'Drapeau de la Thaïlande',
         ':th:',
-        'Drapeau Thaï'
+        'Drapeau Thaï',
+        'drapeau'
     ],
     '🇹🇯': [
         'Drapeau du Tadjikistan',
         ':tj:',
-        'Drapeau du Tadjik'
+        'Drapeau du Tadjik',
+        'drapeau'
     ],
     '🇹🇰': [
         'Drapeau de Tokelau',
         ':tk:',
-        'Drapeau Tokelauan'
+        'Drapeau Tokelauan',
+        'drapeau'
     ],
     '🇹🇱': [
         'Drapeau du Timor-Leste',
         ':tl:',
-        'Drapeau du Timor-Leste',
-        'Drapeau du Timor oriental'
+        'Drapeau du Timor oriental',
+        'drapeau'
     ],
     '🇹🇲': [
         'Drapeau du Turkménistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'drapeau'
     ],
     '🇹🇳': [
         'Drapeau de la Tunisie',
         ':tn:',
-        'Drapeau tunisien'
+        'Drapeau tunisien',
+        'drapeau'
     ],
     '🇹🇴': [
         'Drapeau de Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'drapeau'
     ],
     '🇹🇷': [
         'Drapeau de la Turquie',
         ':tr:',
-        'Drapeau turc'
+        'Drapeau turc',
+        'drapeau'
     ],
     '🇹🇹': [
         'Drapeau de Trinité-et-Tobago',
-        ':tt:'
+        ':tt:',
+        'drapeau'
     ],
     '🇹🇻': [
         'Drapeau de Tuvalu',
         ':tv:',
-        'Drapeau tuvaluan'
+        'Drapeau tuvaluan',
+        'drapeau'
     ],
     '🇹🇼': [
         'Drapeau de Taïwan',
         ':tw:',
-        'Drapeau taïwanais'
+        'Drapeau taïwanais',
+        'drapeau'
     ],
     '🇹🇿': [
         'Drapeau de la Tanzanie',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'drapeau'
     ],
     '🇺🇦': [
         'Drapeau de l’Ukraine',
         ':ua:',
-        'Drapeau ukrainien'
+        'Drapeau ukrainien',
+        'drapeau'
     ],
     '🇺🇬': [
         'Drapeau de l\'Ouganda',
         ':ug:',
-        'Drapeau ougandais'
+        'Drapeau ougandais',
+        'drapeau'
     ],
     '🇺🇲': [
         'Drapeau : Îles éloignées des États-Unis',
-        ':um:'
+        ':um:',
+        'drapeau'
     ],
     '🇺🇸': [
         'Drapeau des États-Unis',
         ':us:',
         'Drapeau américain',
-        'Drapeau américain'
+        'drapeau'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Drapeau : Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'drapeau'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Drapeau : Ouzbékistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'drapeau'
     ],
     '🇻🇦': [
         'Drapeau du Saint-Siège',
         ':va:',
-        'Drapeau Vanticanien'
+        'Drapeau Vanticanien',
+        'drapeau'
     ],
     '🇻🇨': [
         'Drapeau de Saint-Vincent-et-Grenadines',
-        ':vc:'
+        ':vc:',
+        'drapeau'
     ],
     '🇻🇪': [
         'Drapeau du Venezuela',
         ':ve:',
-        'Drapeau vénézuélien'
+        'Drapeau vénézuélien',
+        'drapeau'
     ],
     '🇻🇬': [
         'Drapeau des îles Vierges britanniques',
         ':vg:',
-        'Drapeau de l\'île Vierge Britannique'
+        'Drapeau de l\'île Vierge Britannique',
+        'drapeau'
     ],
     '🇻🇮': [
         'Drapeau des îles Vierges américaines',
         ':vi:',
-        'Drapeau de l\'île Vierge des États-Unis'
+        'Drapeau de l\'île Vierge des États-Unis',
+        'drapeau'
     ],
     '🇻🇳': [
         'Drapeau du Viêt Nam',
         ':vn:',
-        'Drapeau vietnamien'
+        'Drapeau vietnamien',
+        'drapeau'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Drapeau : Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'drapeau'
     ],
     '🇼🇫': [
         'Drapeau de Wallis & Futuna',
-        ':wf:'
+        ':wf:',
+        'drapeau'
     ],
     '🇼🇸': [
         'Drapeau de Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'drapeau'
     ],
     '🇽🇰': [
         'Drapeau du Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'drapeau'
     ],
     '🇾🇪': [
         'Drapeau du Yémen',
         ':ye:',
-        'Drapeau yéménite'
+        'Drapeau yéménite',
+        'drapeau'
     ],
     '🇾🇹': [
         'Drapeau de Mayotte',
         ':yt:',
-        'Drapeau Mayotte'
+        'Drapeau Mayotte',
+        'drapeau'
     ],
     '🇿🇦': [
         'Drapeau de l\'Afrique du Sud',
         ':za:',
-        'Drapeau sud-africain'
+        'Drapeau sud-africain',
+        'drapeau'
     ],
     '🇿🇲': [
         'Drapeau de la Zambie',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'drapeau'
     ],
     '🇿🇼': [
         'Drapeau du Zimbabwe',
         ':zw:',
-        'Drapeau du Zimbabwe',
-        'Drapeau Zim'
+        'Drapeau Zim',
+        'drapeau'
     ]
 };
 /*sports*/
@@ -7560,16 +13092,19 @@ emojis_language[lang][8] = {
         ':man_climbing:',
         ':climbing:',
         'Escalade masculine',
-        'Escalade de l\'homme',
-        ':man:'
+        ':man:',
+        'alpiniste',
+        'grimpeur',
+        'homme qui grimpe'
     ],
     '🧗{{skin_tone}}‍♀️': [
         'Escalade féminine',
         ':woman_climbing:',
         ':climbing:',
-        'Escalade féminine',
-        'Escalade féminine',
-        ':woman:'
+        ':woman:',
+        'alpiniste',
+        'femme qui grimpe',
+        'grimpeuse'
     ],
     '🧗{{skin_tone}}': [
         'Escalade par personne',
@@ -7577,138 +13112,299 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Escaladeur de roche',
         'Escalade de personne',
-        ':person:'
+        ':person:',
+        'alpiniste',
+        'escalader',
+        'grimper',
+        'grimpeur',
+        'montagne',
+        'personne qui escalade',
+        'personne qui grimpe',
+        'sport'
     ],
     '🏇{{skin_tone}}': [
         'Course de chevaux',
         ':horse_racing:',
-        'Course de chevaux',
-        'Jockey'
+        'Jockey',
+        'cheval',
+        'course hippique',
+        'sport'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Skieur',
+        ':skier:',
+        'ski',
+        'snow',
+        'neige',
+        'sport'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Snowboardeur',
+        ':snowboarder:',
+        'homme',
+        'neige',
+        'ski',
+        'snowboard',
+        'sport'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Golfeur',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'golf',
+        'homme'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
+    '🏌{{skin_tone}}‍♀️': [
         'Golfeur Femme',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'golf',
+        'golfeuse',
+        'practice',
+        'sport'
     ],
-    '🏌️{{skin_tone}}': [
+    '🏌{{skin_tone}}': [
         'Golfeur',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'balle',
+        'golf',
+        'green',
+        'homme',
+        'joueur de golf',
+        'personne',
+        'pga',
+        'pitch',
+        'sport'
     ],
     '🏄{{skin_tone}}‍♂️': [
         'Surfeur homme',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'homme',
+        'surf',
+        'surfeur'
     ],
     '🏄{{skin_tone}}‍♀️': [
         'Surfeur féminin',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'mer',
+        'océan',
+        'plage',
+        'sport',
+        'surf',
+        'surfeuse',
+        'vagues'
+    ],
+    '🛶': [
+        'Canoë',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'bateau',
+        'rame',
+        'ramer'
+    ],
+    '🛹': [
+        'Planche à roulettes',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'glisse',
+        'longboard',
+        'roulettes',
+        'skateboard'
     ],
     '🏄{{skin_tone}}': [
         'Surfeur',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'glisse',
+        'homme',
+        'mer',
+        'océan',
+        'personne',
+        'personne faisant du surf',
+        'plage',
+        'planche',
+        'sport',
+        'surf',
+        'vagues'
     ],
     '🚣{{skin_tone}}‍♂️': [
         'Bateau à Voile Homme',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'barque',
+        'bateau',
+        'homme',
+        'rameur dans une barque'
     ],
     '🚣{{skin_tone}}‍♀️': [
         'Bateau en voûte féminine',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'barque',
+        'bateau',
+        'femme',
+        'lac',
+        'navigation',
+        'pêche',
+        'plaisance',
+        'ramer',
+        'rameuse dans une barque',
+        'rivière',
+        'sport'
     ],
     '🚣{{skin_tone}}': [
         'Bateau à ramer de personne',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'barque',
+        'bateau',
+        'lac',
+        'naviguer',
+        'pêche',
+        'personne',
+        'personne ramant dans une barque',
+        'ramer',
+        'rameur',
+        'rivière',
+        'sport'
     ],
     '🏊{{skin_tone}}‍♂️': [
         'Nager Homme',
         ':man_swimming:',
         ':swimming:',
         'Nageur homme',
-        ':man:'
+        ':man:',
+        'homme',
+        'nage',
+        'nageur'
     ],
     '🏊{{skin_tone}}‍♀️': [
         'Nager Femme',
         ':woman_swimming:',
         ':swimming:',
         'Nageuse féminine',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'nage',
+        'nageuse',
+        'natation',
+        'sport'
     ],
     '🏊{{skin_tone}}': [
         'Nager en personne',
         ':person_swimming:',
         ':swimming:',
         'Nageur',
-        ':person:'
+        ':person:',
+        'crawl',
+        'eau',
+        'exercice',
+        'homme',
+        'nage',
+        'natation',
+        'personne',
+        'personne nageant',
+        'piscine',
+        'sport'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
+    '⛹{{skin_tone}}‍♂️': [
         'Balle rebondissante',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Joueur de basket-ball homme',
-        ':man:'
+        ':man:',
+        'ballon',
+        'homme',
+        'homme avec ballon'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
+    '⛹{{skin_tone}}‍♀️': [
         'Balle rebondissante Femme',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Joueur de basket-ball féminin',
-        ':woman:'
+        ':woman:',
+        'ballon',
+        'basket-ball',
+        'basketteuse',
+        'femme',
+        'femme avec ballon',
+        'sport'
     ],
-    '⛹️{{skin_tone}}': [
+    '⛹{{skin_tone}}': [
         'Balle rebondissante',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Joueur de basket-ball',
-        ':person:'
+        ':person:',
+        'athlétique',
+        'ballon',
+        'basket-ball',
+        'basketteur',
+        'dribble',
+        'joueur',
+        'match',
+        'personne',
+        'personne avec ballon',
+        'rebond',
+        'sport'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
+    '🏋{{skin_tone}}‍♂️': [
         'Lever les poids des hommes',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Haut-poids de l\'homme',
-        ':man:'
+        ':man:',
+        'haltérophile',
+        'homme'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
+    '🏋{{skin_tone}}‍♀️': [
         'Poids des femmes levantes',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Poids de la femme',
-        ':woman:'
+        ':woman:',
+        'entraînement',
+        'exercice',
+        'femme',
+        'haltérophile',
+        'sport'
     ],
-    '🏋️{{skin_tone}}': [
+    '🏋{{skin_tone}}': [
         'Poids de levier de la personne',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Poids de la personne',
-        ':person:'
+        ':person:',
+        'bodybuilding',
+        'entraînement',
+        'force',
+        'haltérophile',
+        'haltérophilie',
+        'homme',
+        'lever des poids',
+        'muscles',
+        'personne',
+        'poids',
+        'sport'
     ],
     '🚴{{skin_tone}}‍♂️': [
         'Moto Homme',
@@ -7716,146 +13412,304 @@ emojis_language[lang][8] = {
         ':biking:',
         'Cycliste homme',
         'Cycliste mâle',
-        ':man:'
+        ':man:',
+        'cyclisme',
+        'cycliste',
+        'homme',
+        'vélo'
     ],
     '🚴{{skin_tone}}‍♀️': [
         'Vélo féminin',
         ':woman_biking:',
         ':biking:',
         'Cycliste féminin',
-        'Cycliste féminin',
-        ':woman:'
+        ':woman:',
+        'cyclisme',
+        'cycliste',
+        'femme',
+        'sport',
+        'vélo'
     ],
     '🚴{{skin_tone}}': [
         'Vélo',
         ':person_biking:',
         ':biking:',
         'Cycliste',
-        'Cycliste',
-        ':person:'
+        ':person:',
+        'course',
+        'guidon',
+        'homme',
+        'pédaler',
+        'personne',
+        'rouler',
+        'sport',
+        'tour de france'
     ],
     '🚵{{skin_tone}}‍♂️': [
         'Vélo de montagne de l\'homme',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Motards en montagne',
-        ':man:'
+        ':man:',
+        'cycliste',
+        'homme',
+        'homme en VTT',
+        'vélo',
+        'VTT'
     ],
     '🚵{{skin_tone}}‍♀️': [
         'Vélo de montagne féminin',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Motards de montagne féminins',
-        ':woman:'
+        ':woman:',
+        'cycliste',
+        'femme',
+        'femme en VTT',
+        'montagne',
+        'sport',
+        'vélo',
+        'VTT',
+        'VTTiste'
     ],
     '🚵{{skin_tone}}': [
         'Vélo de montagne',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Personnes de Motards de montagne',
-        ':person:'
+        ':person:',
+        'coureur',
+        'cyclisme',
+        'grimper',
+        'homme en VTT',
+        'montagne',
+        'personne',
+        'personne en VTT',
+        'sport',
+        'tour de France',
+        'vélo',
+        'VTT'
     ],
     '🤸{{skin_tone}}‍♂️': [
         'Chariot d\'homme',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Roue de charpente de l\'homme',
-        ':man:'
+        ':man:',
+        'acrobatie',
+        'content',
+        'faire la roue',
+        'garçon',
+        'gymnastique',
+        'homme',
+        'homme faisant la roue',
+        'personne',
+        'roue',
+        'souple',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♀️': [
         'Chariot Femme',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Roue de chariot Femme',
-        ':woman:'
+        ':woman:',
+        'acrobatie',
+        'exercice',
+        'faire la roue',
+        'femme',
+        'femme faisant la roue',
+        'gymnaste',
+        'gymnastique',
+        'personne',
+        'roue',
+        'sport'
     ],
     '🤸{{skin_tone}}': [
         'Roue-voiture de la personne',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person de la roue dentée',
-        ':person:'
+        ':person:',
+        'agilité',
+        'athlète',
+        'faire la roue',
+        'femme faisant la roue',
+        'gymnaste',
+        'gymnastique',
+        'personne',
+        'personne faisant la roue',
+        'roue',
+        'sport'
     ],
-    '🤼‍♂️': [
+    '🤼{{skin_tone}}‍♂️': [
         'Lutte des hommes',
         ':men_wrestling:',
         ':wrestling:',
         'Lutte',
         'Lutteurs',
-        ':man:'
+        ':man:',
+        'athlètes',
+        'bataille',
+        'force',
+        'hommes',
+        'personne',
+        'personnes',
+        'sport',
+        'sur le ring'
     ],
-    '🤼‍♀️': [
+    '🤼{{skin_tone}}‍♀️': [
         'Lutte contre les femmes',
         ':women_wrestling:',
         ':wrestling:',
         'Lutte',
         'Lutteurs',
-        ':woman:'
+        ':woman:',
+        'bataille',
+        'combat',
+        'duel',
+        'femmes',
+        'lutteuse',
+        'lutteuses',
+        'personne',
+        'personnes',
+        'sport'
     ],
-    '🤼': [
+    '🤼{{skin_tone}}': [
         'Les gens luttent',
         ':people_wrestling:',
         ':wrestling:',
         'Lutte',
         'Lutteurs',
-        ':person:'
+        ':person:',
+        'bataille',
+        'lutteur',
+        'personnes',
+        'personnes faisant de la lutte',
+        'sport'
     ],
     '🤽{{skin_tone}}‍♂️': [
         'Polo de l\'Homme Jouant à l\'eau',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'ballon',
+        'eau',
+        'homme',
+        'jeu',
+        'joueur de water-polo',
+        'match',
+        'personne',
+        'piscine',
+        'sport',
+        'water-polo'
     ],
     '🤽{{skin_tone}}‍♀️': [
         'Polo d\'eau de jeu féminin',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'ballon',
+        'femme',
+        'joueuse de water-polo',
+        'nager',
+        'personne',
+        'piscine',
+        'sport',
+        'water-polo'
     ],
     '🤽{{skin_tone}}': [
         'Polo de la personne qui joue à l\'eau',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'ballon',
+        'homme qui joue au water-polo',
+        'personne',
+        'personne jouant au water-polo',
+        'piscine',
+        'sport',
+        'water-polo'
     ],
     '🤾{{skin_tone}}‍♂️': [
         'Handball de jeu d\'homme',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'handball',
+        'handballeur',
+        'homme',
+        'sport'
     ],
     '🤾{{skin_tone}}‍♀️': [
         'Femme à main jouant',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'athlète',
+        'attaquante',
+        'ballon',
+        'femme',
+        'handball',
+        'handballeuse',
+        'personne',
+        'sport',
+        'tir'
     ],
     '🤾{{skin_tone}}': [
         'Personne qui joue au handball',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'athlète',
+        'ballon',
+        'handball',
+        'handballeur',
+        'lancer',
+        'personne',
+        'personne jouant au handball',
+        'sport'
     ],
     '🤹{{skin_tone}}‍♂️': [
         'Jonglerie de l\'homme',
         ':man_juggling:',
         ':juggling:',
         'Jongleur d\'homme',
-        ':man:'
+        ':man:',
+        'acrobatie',
+        'artiste',
+        'balles',
+        'cirque',
+        'homme',
+        'jonglage',
+        'jongleur',
+        'multitâche',
+        'personne'
     ],
     '🤹{{skin_tone}}‍♀️': [
         'Jonglerie féminine',
         ':woman_juggling:',
         ':juggling:',
         'Jongleur féminin',
-        ':woman:'
+        ':woman:',
+        'femme',
+        'jonglage',
+        'jongleuse',
+        'multitâche'
     ],
     '🤹{{skin_tone}}': [
         'Jongler avec une personne',
         ':person_juggling:',
         ':juggling:',
         'Jongleur de personne',
-        ':person:'
+        ':person:',
+        'artiste',
+        'cirque',
+        'gérer',
+        'jongler',
+        'jongleur',
+        'multitâche',
+        'personne qui jongle'
     ],
     '🧘{{skin_tone}}‍♂️': [
         'Homme dans la position Lotus',
@@ -7865,7 +13719,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Pantalon croisé',
         'Yoga',
-        ':man:'
+        ':man:',
+        'homme dans la posture du lotus',
+        'position du lotus'
     ],
     '🧘{{skin_tone}}‍♀️': [
         'Position de la femme dans le lotus',
@@ -7875,7 +13731,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Pantalon croisé',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'femme dans la posture du lotus',
+        'position du lotus'
     ],
     '🧘{{skin_tone}}': [
         'Personne à la position Lotus',
@@ -7885,61 +13743,169 @@ emojis_language[lang][8] = {
         'Zen',
         'Pantalon croisé',
         'Yoga',
-        ':person:'
+        ':person:',
+        'détendu',
+        'femme',
+        'lotus',
+        'personne assise en position du lotus',
+        'personne dans la posture du lotus',
+        'position du lotus',
+        'relax',
+        'relaxation',
+        'tailleur'
     ],
     '🏃{{skin_tone}}‍♂️': [
         'Course d\'Hommes',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'course à pied',
+        'homme',
+        'homme qui court',
+        'jogging',
+        'marathon'
     ],
     '🏃{{skin_tone}}‍♀️': [
         'Course de Femmes',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'course à pied',
+        'femme',
+        'femme qui court',
+        'joggeuse',
+        'jogging',
+        'marathon',
+        'running',
+        'se dépêcher',
+        'vite',
+        'vitesse'
     ],
     '🏃{{skin_tone}}': [
         'Personne en cours d\'exécution',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'arriver',
+        'coureur',
+        'courir',
+        'course à pied',
+        'homme qui court',
+        'jogging',
+        'marathon',
+        'marathonien',
+        'personne qui court',
+        'pressé',
+        'rapide',
+        'sportif',
+        'vite'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Homme qui court : vers la droite',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'course à pied',
+        'droite',
+        'homme',
+        'homme qui court',
+        'jogging',
+        'la',
+        'marathon',
+        'vers'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Danseuse de ballet',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'ballerine',
+        'danse classique',
+        'danseuse'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Femme qui court : vers la droite',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'course à pied',
+        'droite',
+        'femme',
+        'femme qui court',
+        'joggeuse',
+        'jogging',
+        'la',
+        'marathon',
+        'running',
+        'se dépêcher',
+        'vers',
+        'vite',
+        'vitesse'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Personne qui court : vers la droite',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'arriver',
+        'coureur',
+        'courir',
+        'course à pied',
+        'droite',
+        'homme qui court',
+        'jogging',
+        'la',
+        'marathon',
+        'marathonien',
+        'personne qui court',
+        'pressé',
+        'rapide',
+        'sportif',
+        'vers',
+        'vite'
     ],
     '🕺{{skin_tone}}': [
         'Danse de l\'homme',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'danse',
+        'danseur',
+        'femme',
+        'fête',
+        'flamenco',
+        'homme',
+        'homme qui danse',
+        'rythme',
+        'salsa'
     ],
     '💃{{skin_tone}}': [
         'Danse féminine',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'danse',
+        'danseuse',
+        'femme',
+        'femme qui danse',
+        'fête',
+        'flamenco',
+        'rythme',
+        'salsa',
+        'sortir danser',
+        'tango'
     ],
     '🤺': [
         'Clôture de personne',
         ':person_fencing:',
         'Eclat',
-        ':fencing:'
+        ':fencing:',
+        'épée',
+        'escrime',
+        'escrimeur',
+        'escrimeuse',
+        'personne',
+        'sport'
     ],
     '🏆': [
         'Trophée',
@@ -7947,14 +13913,28 @@ emojis_language[lang][8] = {
         'Championnat',
         'Gagnant',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'champion',
+        'championne',
+        'coupe',
+        'gagner',
+        'prix',
+        'victoire'
     ],
     '🏅': [
         'Médaille de sport',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'champion',
+        'championne',
+        'médaille',
+        'médaille d’or',
+        'médaille sportive',
+        'sport',
+        'vainqueur',
+        'victoire'
     ],
     '🥇': [
         'Médaille de la 1ère Place',
@@ -7963,7 +13943,12 @@ emojis_language[lang][8] = {
         'Médaille de la première place',
         'Médaille d\'Or',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        '1er',
+        'médaille',
+        'médaille d’or',
+        'or',
+        'premier'
     ],
     '🥈': [
         'Médaille de la 2ème Place',
@@ -7973,7 +13958,12 @@ emojis_language[lang][8] = {
         'Médaille d\'Argent',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        '2e',
+        'argent',
+        'deuxième',
+        'médaille',
+        'médaille d’argent'
     ],
     '🥉': [
         'Médaille de la 3ème place',
@@ -7982,36 +13972,59 @@ emojis_language[lang][8] = {
         'Médaille de la troisième place',
         'Médaille de Bronze',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        '3e',
+        'bronze',
+        'médaille',
+        'troisième'
     ],
     '⚽': [
-        'Football',
+        'Ballon de football',
         ':football:',
         'Football',
         ':white:',
-        ':black:'
+        ':black:',
+        'balle',
+        'ballon',
+        'sport'
     ],
     '⚾': [
         'Baseball',
         ':baseball:',
         'Boule Softball',
-        ':white:'
+        ':white:',
+        'balle',
+        'balle de baseball',
+        'sport'
     ],
     '🥎': [
         'Boule Softball',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'balle',
+        'gant',
+        'softball',
+        'sports'
     ],
     '🏀': [
         'Basket-ball',
         ':basketball:',
         ':orange:',
-        'Basket-ball et Hoop'
+        'Basket-ball et Hoop',
+        'ballon',
+        'basket',
+        'panier',
+        'sport'
     ],
     '🏐': [
         'Volley-ball',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'ballon',
+        'jeu',
+        'match',
+        'sport',
+        'volley'
     ],
     '🏈': [
         'Football américain',
@@ -8019,15 +14032,19 @@ emojis_language[lang][8] = {
         'Football',
         'Gridiron',
         'Superbol',
-        ':brown:'
+        ':brown:',
+        'ballon',
+        'sport',
+        'Super Bowl'
     ],
     '🏉': [
-        'Rugby Football',
+        'Rugby',
         ':rugby:',
         'Football',
         'La ligue',
-        'Rugby',
-        'Union'
+        'Union',
+        'ballon',
+        'sport'
     ],
     '🎾': [
         'Tennis',
@@ -8036,63 +14053,107 @@ emojis_language[lang][8] = {
         'Balle',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'balle de tennis',
+        'sport'
     ],
     '🥏': [
         'Disque volant',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'discoplane',
+        'disque',
+        'disque-volant',
+        'sport',
+        'ultimate',
+        'ultime-passe'
     ],
     '🎳': [
         'Bowling',
         ':bowling:',
         'Épingles',
         'Skittles',
-        'Dix Pins de Bowling'
+        'Dix Pins de Bowling',
+        'boule',
+        'jeu',
+        'partie',
+        'quilles',
+        'sport',
+        'strike'
     ],
     '🏏': [
         'Cricket',
         ':cricket:',
         'Chauve-souris',
-        'Balle'
+        'Balle',
+        'balle de cricket',
+        'batte',
+        'jeu',
+        'match',
+        'sport'
     ],
     '🏑': [
         'Hockey de champ',
         ':field_hockey:',
         'Balle',
-        'Bâton'
+        'Bâton',
+        'crosse',
+        'hockey',
+        'hockey sur gazon',
+        'sport'
     ],
     '🏒': [
         'Hockey sur glace',
         ':ice_hockey:',
         'Balle',
-        'Bâton'
+        'Bâton',
+        'crosse',
+        'hockey',
+        'palet',
+        'sport'
     ],
     '🥍': [
-        'Lacrosse',
+        'Crosse',
         ':lacrosse:',
         'Balle',
         'Bâton',
-        ':red:'
+        ':red:',
+        'but',
+        'lacrosse',
+        'raquette',
+        'sport'
     ],
     '🏓': [
-        'Ping Pong',
+        'Ping-pong',
         ':ping_pong:',
         ':table_tennis:',
         'Tennis de table',
         'Balle',
-        'Paddle'
+        'Paddle',
+        'jeu',
+        'partie',
+        'raquette',
+        'sport'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'jeu',
+        'match',
+        'raquette',
+        'sport',
+        'volant'
     ],
     '🥊': [
         'Gants de boxe',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boxe',
+        'gant',
+        'gant de boxe',
+        'sport'
     ],
     '🥋': [
         'Uniforme d\'arts martiaux',
@@ -8102,52 +14163,93 @@ emojis_language[lang][8] = {
         ':kung_fu:',
         'Judo',
         'Karaté',
-        'Kung Fu'
+        'Kung Fu',
+        'arts martiaux',
+        'kimono',
+        'sport',
+        'taekwondo',
+        'tenue',
+        'tenue d’arts martiaux'
     ],
     '⛳': [
         'Signaler dans un trou',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Drapeau de golf'
+        'Drapeau de golf',
+        'golf',
+        'sport',
+        'trou'
     ],
     '⛸️': [
         'Patinage sur Glace',
         ':ice_skate:',
-        'Patinage'
+        'Patinage',
+        'glace',
+        'patin',
+        'patin à glace',
+        'patiner',
+        'patinoire',
+        'sport'
     ],
     '🎣': [
         'Pêche',
         ':fishing:',
         'Pôle',
         'Poisson',
-        'Canne à pêche'
+        'Canne à pêche',
+        'pêche à la ligne',
+        'sport'
     ],
     '🎽': [
         'Chemise de Course',
         ':running_shirt:',
         'Singlet',
-        'Ceinture'
+        'Ceinture',
+        'athlétisme',
+        'course à pied',
+        'jogging',
+        'maillot de course',
+        'running',
+        'sport',
+        'tee-shirt de course'
     ],
     '🎿': [
-        'Skis',
+        'Ski',
         ':skis:',
         'En cours de ski',
-        'Démarrage'
+        'Démarrage',
+        'neige',
+        'sport'
     ],
     '🛷': [
         'Lèche',
-        ':sled:'
+        ':sled:',
+        'glisser',
+        'luge',
+        'neige',
+        'traîneau'
     ],
     '🥌': [
         'Pierre de curling',
-        ':curling_stone:'
+        ':curling_stone:',
+        'curling',
+        'granit',
+        'jeu',
+        'match',
+        'partie',
+        'pierre',
+        'sport'
     ],
     '🎯': [
         'Coup direct',
         ':direct_hit:',
         'Tir à l\'arc',
         'Bullseye',
-        'Flèches'
+        'Flèches',
+        'cible',
+        'dans le mille',
+        'fléchettes',
+        'jeu'
     ],
     '🎱': [
         'Pool 8 Balle',
@@ -8155,7 +14257,14 @@ emojis_language[lang][8] = {
         'Boule de Cue',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        'billard',
+        'boule de billard',
+        'boule magique',
+        'huit',
+        'jeu',
+        'pool'
     ],
     '🎮': [
         'Contrôleur de jeu vidéo',
@@ -8165,21 +14274,41 @@ emojis_language[lang][8] = {
         'Playstation',
         'Xbox',
         'Manette de jeu',
-        'Wii U'
+        'Wii U',
+        'jeu vidéo',
+        'joystick',
+        'manette'
     ],
     '♟️': [
         'Pion d\'échecs noirs',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'duper',
+        'échec',
+        'pion d’échec',
+        'sacrifiable'
     ],
     '🏹': [
         'Arc et Flèche',
         ':arch:',
-        'Arche'
+        'Arche',
+        'arc',
+        'archer',
+        'astrologie',
+        'flèche',
+        'horoscope',
+        'Sagittaire',
+        'sport',
+        'tir à l’arc',
+        'zodiaque'
     ],
     '🥅': [
         'Filet d\'objectif',
-        ':goal_net:'
+        ':goal_net:',
+        'but',
+        'cage',
+        'filet',
+        'sport'
     ],
     '🀄': [
         'Dragon Rouge de Mahjong',
@@ -8187,7 +14316,11 @@ emojis_language[lang][8] = {
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Dragon Rouge de la tuile de Mahjong'
+        'Dragon Rouge de la tuile de Mahjong',
+        'dragon rouge mahjong',
+        'jeu',
+        'mah-jong',
+        'rouge'
     ],
     '🎴': [
         'Cartes de jeu de fleurs',
@@ -8195,7 +14328,14 @@ emojis_language[lang][8] = {
         'Deck de cartes',
         'Hanafuda',
         'Hwatu',
-        'Cartes de jeu'
+        'Cartes de jeu',
+        'carte',
+        'carte à jouer',
+        'fleur',
+        'fleurs',
+        'japonais',
+        'jeu',
+        'jeu des fleurs'
     ]
 };
 /*travel and places*/
@@ -8204,324 +14344,636 @@ emojis_language[lang][9] = {
         'Locomotive à vapeur',
         ':steam_train:',
         'Train à vapeur',
-        'Locomotive ferroviaire'
+        'Locomotive ferroviaire',
+        'chemin de fer',
+        'locomotive',
+        'machine à vapeur',
+        'moyen de transport',
+        'rail',
+        'tchou tchou',
+        'train',
+        'vapeur',
+        'voyage'
     ],
     '🚃': [
         'Voiture ferroviaire',
         ':railway_car:',
         'Voiture de fer',
-        'Voiture ferroviaire',
         'Véhicule de fer',
-        'Wagon ferroviaire'
+        'Wagon ferroviaire',
+        'chemin de fer',
+        'moyen de transport',
+        'rail',
+        'train',
+        'tram',
+        'tramway',
+        'voiture',
+        'voyage',
+        'wagon'
     ],
     '🚄': [
         'Train à grande vitesse',
-        ':high_speed_train:'
+        ':high_speed_train:',
+        'chemin de fer',
+        'moyen de transport',
+        'rail',
+        'rapide',
+        'TGV',
+        'train',
+        'vitesse',
+        'voyage'
     ],
     '🚅': [
         'Train à balles',
         ':bullet_train:',
         'Shinkansen',
-        'Train à grande vitesse avec nez de balle'
+        'Train à grande vitesse avec nez de balle',
+        'chemin de fer',
+        'moyen de transport',
+        'rail',
+        'rapide',
+        'TGV',
+        'train',
+        'train à grande vitesse',
+        'voyage'
     ],
     '🚆': [
         'Former',
-        ':train:'
+        ':train:',
+        'arrivée',
+        'chemin de fer',
+        'moyen de transport',
+        'rail',
+        'train',
+        'voyage'
     ],
     '🚇': [
         'Souterrain',
         ':underground:',
         'Tube',
         'Métro',
-        'Métro'
+        'moyen de transport'
     ],
     '🚈': [
         'Rail léger',
         ':light_rail:',
-        'Former'
+        'Former',
+        'métro',
+        'métro léger',
+        'monorail',
+        'moyen de transport',
+        'rail',
+        'RER'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Tramway',
+        ':tram:',
+        'moyen de transport',
+        'RER',
+        'tram',
+        'transport',
+        'trolley',
+        'trolleybus'
     ],
     '🚝': [
         'Monorail',
         ':monorail:',
-        'Former'
+        'Former',
+        'moyen de transport',
+        'véhicule'
     ],
     '🚞': [
         'Chemin de fer de montagne',
         ':mountain_railway:',
         'Funicular',
-        'Train et Montagne'
+        'Train et Montagne',
+        'chemin de fer',
+        'moyen de transport',
+        'rail',
+        'train',
+        'train de montagne',
+        'voyage',
+        'wagon'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Wagon de tramway',
+        ':tram_car:',
+        'moyen de transport',
+        'tram',
+        'trolleybus',
+        'voiture',
+        'voyage'
     ],
     '🚌': [
         'Bus',
         ':bus:',
-        'Coach'
+        'Coach',
+        'école',
+        'moyen de transport',
+        'véhicule'
     ],
     '🚍': [
         'Bus en cours',
         ':front_of_bus:',
-        'Devant du bus'
+        'Devant du bus',
+        'bus',
+        'bus de face',
+        'bus qui arrive',
+        'car',
+        'moyen de transport'
     ],
     '🚎': [
         'Trolleybus',
         ':trolleybus:',
-        'Bus électrique'
+        'Bus électrique',
+        'bus',
+        'moyen de transport',
+        'tram',
+        'tramway',
+        'trolley'
     ],
     '🚐': [
         'Minibus',
         ':minibus:',
         'Minivan',
-        'Transporteur de personnes'
+        'Transporteur de personnes',
+        'bus',
+        'moyen de transport',
+        'navette',
+        'véhicule'
     ],
     '🚑': [
         'Ambulance',
-        ':ambulance:'
+        ':ambulance:',
+        'urgences',
+        'véhicule'
     ],
     '🚒': [
         'Moteur de feu',
         ':fire_engine:',
         'Service d\'incendie',
-        'Camion de Feu'
+        'Camion de Feu',
+        'camion de pompier',
+        'pin-pon',
+        'pompier'
     ],
     '🚓': [
         'Voiture de police',
         ':police_car:',
         'Voiture Policier',
-        'Voiture de police'
+        'flic',
+        'patrouille',
+        'police',
+        'véhicule'
     ],
     '🚔': [
         'Voiture de police en cours',
         ':front_of_police_car:',
         'Devant de la voiture de police',
-        'Voiture Policier'
+        'Voiture Policier',
+        'police',
+        'véhicule',
+        'voiture de police de face',
+        'voiture de police qui arrive'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'Taxi de New York',
-        'Côté Taxi'
+        'Côté Taxi',
+        'moyen de transport',
+        'taxi jaune',
+        'uber',
+        'véhicule'
     ],
     '🚖': [
-        'Taxi',
+        'Taxi de face',
         ':front_of_taxi:',
         'Taxi à venir',
-        'Devant du Taxi'
+        'Devant du Taxi',
+        'joe le taxi',
+        'new york',
+        'taxi',
+        'taxi jaune',
+        'uber',
+        'voiture'
     ],
     '🚗': [
-        'Automobile',
+        'Voiture',
         ':car:',
         'Voiture rouge',
         'Côté voiture',
-        'Voiture'
+        'automobile',
+        'conduire',
+        'moyen de transport',
+        'véhicule',
+        'voyage'
     ],
     '🚘': [
         'Automobile à venir',
         ':front_of_car:',
         'Voiture rouge',
-        'Devant de la voiture'
+        'Devant de la voiture',
+        'automobile',
+        'conduire',
+        'moyen de transport',
+        'véhicule',
+        'voiture',
+        'voiture de face',
+        'voiture qui arrive',
+        'voyage'
     ],
     '🚚': [
         'Camion de livraison',
         ':lorry:',
-        'Camion'
+        'Camion',
+        'camionnette',
+        'moyen de transport',
+        'véhicule'
     ],
     '🚛': [
         'Lorry articulé',
         ':articulated_lorry:',
-        'Camion Vert'
+        'Camion Vert',
+        'camion',
+        'moyen de transport',
+        'poids lourd',
+        'semi',
+        'semi-remorque',
+        'véhicule'
     ],
     '🚜': [
         'tracteur',
         ':tractor:',
-        'Ferme'
+        'Ferme',
+        'moyen de transport',
+        'véhicule'
     ],
     '🛻': [
         'Camion de ramassage',
-        ':pickup_truck:'
+        ':pickup_truck:',
+        'auto',
+        'camion benne',
+        'camionnette',
+        'pick-up',
+        'pickup',
+        'plateau',
+        'poids lourd',
+        'transports',
+        'véhicule'
     ],
     '🏎️': [
         'Voiture de course',
         ':racing_car:',
         'F1',
         'Formule 1',
-        'Voiture de course'
+        'course',
+        'course automobile',
+        'voiture'
     ],
     '🏍️': [
         'Moto',
         ':motorbike:',
-        'Moto'
+        'course'
     ],
     '🛵': [
         'Trottinette motrice',
         ':motor_scooter:',
         'Vespa',
         'Vélo moteur',
-        'Vélo moteur'
+        'scooter'
     ],
     '🛺': [
         'Rickshaw automatique',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'rickshaw',
+        'taxi',
+        'thaï',
+        'tricycle'
     ],
     '🚲': [
         'Vélo',
         ':bike:',
-        'Vélo'
+        'bicyclette',
+        'cyclisme',
+        'moyen de transport',
+        'voyage'
     ],
     '🛴': [
         'Expulser la trottinette',
-        ':kick_scooter:'
+        ':kick_scooter:',
+        'trottinette'
     ],
     '⛵': [
         'Voilier',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'bateau',
+        'mer',
+        'moyen de transport',
+        'plaisance',
+        'voyage'
     ],
     '🚤': [
-        'Speedboat',
+        'Hors-bord',
         ':speedboat:',
         'Bateau à moteur',
-        'Bateau à moteur'
+        'bateau',
+        'été',
+        'luxe',
+        'moyen de transport',
+        'vedette',
+        'voyage'
     ],
     '🛳️': [
         'Vaisseau Passager',
-        ':passenger_ship:'
+        ':passenger_ship:',
+        'bateau',
+        'croisière',
+        'paquebot',
+        'voyage'
     ],
     '⛴️': [
         'Baies',
-        ':ferry:'
+        ':ferry:',
+        'bateau',
+        'ferry',
+        'moyen de transport',
+        'voyage'
     ],
     '🛥️': [
         'Bateau à moteur',
-        ':motor_boat:'
+        ':motor_boat:',
+        'bateau'
     ],
     '🚢': [
         'Navire de croisière',
-        ':cruise_ship:'
+        ':cruise_ship:',
+        'bateau',
+        'croisière',
+        'moyen de transport',
+        'navire',
+        'paquebot',
+        'Titanic',
+        'voyage'
     ],
     '✈️': [
         'Avion',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'avion en vol',
+        'jet',
+        'moyen de transport',
+        'véhicule',
+        'vol',
+        'voyage'
+    ],
+    '🌁': [
+        'Brume',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'brouillard',
+        'voyage'
+    ],
+    '🌉': [
+        'Pont de nuit',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'nuit',
+        'pont'
+    ],
+    '🚙': [
+        'Véhicule utilitaire sport',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'automobile',
+        'conduire',
+        'loisirs',
+        'moyen de transport',
+        'véhicule de loisirs',
+        'voiture',
+        'voyage'
     ],
     '🛩️': [
         'Petit avion',
         ':small_airplane:',
-        'Petit Aéroplan'
+        'Petit Aéroplan',
+        'avion',
+        'moyen de transport',
+        'voyage'
     ],
     '🚁': [
         'Hélicoptère',
-        ':helicopter:'
+        ':helicopter:',
+        'hélico',
+        'moyen de transport',
+        'véhicule'
     ],
     '🚟': [
         'Voie ferrée de suspension',
-        ':suspension_railway:'
+        ':suspension_railway:',
+        'moyen de transport',
+        'train',
+        'train suspendu',
+        'voyage'
     ],
     '🚠': [
         'Téléphérique de montagne',
-        ':mountain_cableway:'
+        ':mountain_cableway:',
+        'montagne',
+        'moyen de transport',
+        'ski',
+        'télécabine',
+        'téléphérique'
     ],
     '🚡': [
         'Tramway aérien',
         ':aerial_tramway:',
         'Câble Car',
         'Gondola',
-        'Voie ferrée'
+        'Voie ferrée',
+        'moyen de transport',
+        'télécabine',
+        'tramway'
     ],
     '🛰️': [
         'Satellite',
-        ':satellite:'
+        ':satellite:',
+        'espace'
     ],
     '🚀': [
         'Fusée',
         ':rocket:',
-        'Navette Espace'
+        'Navette Espace',
+        'décollage',
+        'espace',
+        'moyen de transport',
+        'voyage'
     ],
     '🛸': [
         'Saucer Volant',
         ':flying_saucer:',
-        'OVNI'
+        'OVNI',
+        'alien',
+        'extraterrestre',
+        'soucoupe volante'
     ],
     '🚉': [
         'Gare ferroviaire',
         ':train_station:',
-        'Plateau de Train'
+        'Plateau de Train',
+        'chemin de fer',
+        'gare',
+        'moyen de transport',
+        'rail',
+        'RER',
+        'train'
     ],
     '🚏': [
         'Arrêt de bus',
-        ':bus_stop:'
+        ':bus_stop:',
+        'bus'
     ],
     '🛣️': [
         'Autoroute',
         ':motorway:',
         'Route',
-        'Autoroute',
-        'Préfecture'
+        'Préfecture',
+        'voyage'
     ],
     '🛤️': [
         'Voie ferrée',
-        ':railway_track:'
+        ':railway_track:',
+        'chemin de fer',
+        'rail',
+        'train',
+        'voyage'
     ],
     '🛫': [
         'Départ avion',
         ':airplane_departure:',
-        'Décollage'
+        'Décollage',
+        'avion',
+        'avion au décollage',
+        'départ',
+        'moyen de transport',
+        'voyage'
     ],
     '🛬': [
         'Arrivée en avion',
         ':airplane_arrival:',
         'Avion Arrivé',
-        'Atterrissage'
+        'Atterrissage',
+        'arrivée',
+        'avion',
+        'avion à l’atterrissage',
+        'moyen de transport',
+        'voyage'
     ],
     '🗾': [
         'Carte du Japon',
-        ':map_of_japan:'
+        ':map_of_japan:',
+        'carte',
+        'japon',
+        'voyage'
     ],
     '⛰️': [
         'Montagne',
-        ':mountain:'
+        ':mountain:',
+        'nature',
+        'sommet',
+        'voyage'
+    ],
+    '🛘': [
+        'Éboulement',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'catastrophe',
+        'coulée de boue',
+        'glissement de terrain',
+        'montagne',
+        'rochers',
+        'tremblement de terre'
     ],
     '🏔️': [
         'Montagne enneigée',
-        ':snow_capped_mountain:'
+        ':snow_capped_mountain:',
+        'froid',
+        'montagne',
+        'neige',
+        'sommet',
+        'voyage'
     ],
     '🌋': [
         'Volcan',
-        ':volcano:'
+        ':volcano:',
+        'éruption',
+        'lave',
+        'nature'
     ],
     '🗻': [
         'Mont Fuji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'montagne',
+        'nature',
+        'sommet',
+        'voyage'
     ],
     '🏕️': [
         'Camping',
         ':camping:',
-        'Camping'
+        'nature',
+        'tente avec un sapin',
+        'voyage'
     ],
     '🏖️': [
         'Plage avec parapluie',
-        ':beach_with_umbrella:'
+        ':beach_with_umbrella:',
+        'parasol',
+        'plage',
+        'plage avec parasol',
+        'voyage'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Désert',
+        ':desert:',
+        'voyage'
     ],
     '🏝️': [
         'Île du Désert',
-        ':desert_island:'
+        ':desert_island:',
+        'cocotier',
+        'île',
+        'île déserte',
+        'palmier',
+        'voyage'
     ],
     '🏞️': [
         'Parc national',
-        ':national_park:'
+        ':national_park:',
+        'nature',
+        'voyage'
     ],
     '🏟️': [
         'Stade',
@@ -8533,50 +14985,101 @@ emojis_language[lang][9] = {
         'Bâtiment classique',
         ':classical_building:',
         'Grecque',
-        'Rome'
+        'Rome',
+        'colonnes',
+        'monument',
+        'monument classique',
+        'voyage'
     ],
     '🏗️': [
         'Construction de Bâtiment',
         ':building_construction:',
-        'Grue'
+        'Grue',
+        'chantier',
+        'construction',
+        'construction d’un bâtiment'
+    ],
+    '🧱': [
+        'Brique',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'argile',
+        'briques',
+        'mortier',
+        'mur',
+        'mur de briques',
+        'the wall',
+        'voie 9 3/4'
     ],
     '🏘️': [
         'Bâtiments',
         ':houses_building:',
-        'Groupe de Maisons'
+        'Groupe de Maisons',
+        'bâtiment',
+        'maison',
+        'maisons',
+        'pavillons'
     ],
     '🏚️': [
         'Déréguler le bâtiment de la maison',
         ':old_house:',
         'Maison abandonnée',
         'Vieille Maison',
-        'Maison hantée'
+        'Maison hantée',
+        'maison'
     ],
     '🏠': [
         'Accueil',
         ':home:',
-        'Bâtiment de maison'
+        'Bâtiment de maison',
+        'bâtiment',
+        'foyer',
+        'maison',
+        'maison simple',
+        'pavillon',
+        'résidentiel'
     ],
     '🏡': [
         'Maison avec jardin',
         ':house_with_garden:',
-        'Maison et arbre'
+        'Maison et arbre',
+        'foyer',
+        'jardin',
+        'maison',
+        'pavillon',
+        'résidentiel'
     ],
     '🏢': [
         'Immeuble de bureau',
         ':office_building:',
         'Bâtiment de la Ville',
-        'Bâtiment haut de gamme'
+        'Bâtiment haut de gamme',
+        'bureaux',
+        'immeuble',
+        'immeuble de bureaux',
+        'ville'
     ],
     '🏣': [
         'Poste japonaise',
         ':japanese_post_office:',
-        'Marque postale japonaise'
+        'Marque postale japonaise',
+        'bâtiment',
+        'bureau de poste japonais',
+        'Japon',
+        'poste',
+        'voyage'
     ],
     '🏤': [
         'Bureau de poste',
         ':european_post_office:',
-        'Poste européenne'
+        'Poste européenne',
+        'bâtiment',
+        'européen',
+        'poste'
     ],
     '🏥': [
         'Hôpital',
@@ -8586,7 +15089,11 @@ emojis_language[lang][9] = {
         'Salle d\'urgence',
         'Accident et urgence',
         'Croix Rouge',
-        'Médicale'
+        'Médicale',
+        'bâtiment',
+        'docteur',
+        'médecin',
+        'urgences'
     ],
     '🏦': [
         'Bancaire',
@@ -8594,18 +15101,27 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Branche bancaire',
-        'Bakkureru'
+        'banque',
+        'bâtiment'
     ],
     '🏨': [
         'Hôtel',
         ':hotel:',
         'Hébergement',
-        'Construction H'
+        'Construction H',
+        'bâtiment',
+        'voyage'
     ],
     '🏩': [
         'Hôtel d\'amour',
         ':love_hotel:',
-        'Hôtel Coeur d\'Amour'
+        'Hôtel Coeur d\'Amour',
+        'amour',
+        'bâtiment',
+        'cœur',
+        'hôtel',
+        'love hotel',
+        'voyage'
     ],
     '🏪': [
         'Magasin de commodité',
@@ -8613,19 +15129,29 @@ emojis_language[lang][9] = {
         'Boutique 24h',
         '7-Onze',
         'Magasin d\'angle',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24h/24',
+        'bâtiment',
+        'épicerie',
+        'magasin',
+        'supérette',
+        'supermarché'
     ],
     '🏫': [
         'École',
         ':school:',
         'Tour de l\'horloge',
-        'Moyen élémentaire supérieur'
+        'Moyen élémentaire supérieur',
+        'bâtiment'
     ],
     '🏬': [
         'Magasin du Département',
         ':department_store:',
         'Centre commercial',
-        'Magasins'
+        'Magasins',
+        'bâtiment',
+        'grand magasin',
+        'magasin'
     ],
     '🏭': [
         'Usine',
@@ -8633,117 +15159,219 @@ emojis_language[lang][9] = {
         'Industriel',
         'Industrie',
         'Pollution',
-        'Brouillard'
+        'Brouillard',
+        'bâtiment'
     ],
     '🏯': [
         'Château japonais',
         ':japanese_castle:',
-        'Forteresse'
+        'Forteresse',
+        'bâtiment',
+        'château',
+        'japonais',
+        'voyage'
     ],
     '🏰': [
         'Château Européen',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'bâtiment',
+        'château',
+        'européen',
+        'voyage'
     ],
     '💒': [
         'Coeur d\'église',
         ':church_heart:',
         'Mariage de l\'église',
-        'Mariage'
+        'Mariage',
+        'amour',
+        'chapelle',
+        'cœur',
+        'église'
     ],
     '🗼': [
         'Tour de Tokyo',
         ':tokyo_tower:',
         'Tour Eiffel',
-        'Tour rouge'
+        'Tour rouge',
+        'Japon',
+        'Tokyo',
+        'tour',
+        'voyage'
     ],
     '🗽': [
         'Statue de la Liberté',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'liberté',
+        'statue',
+        'voyage'
     ],
     '⛪': [
         'Bâtiment de l\'église',
         ':church_building:',
-        'Croix'
+        'Croix',
+        'bâtiment',
+        'chapelle',
+        'chrétien',
+        'église',
+        'religion',
+        'voyage'
     ],
     '🕌': [
         'Mosquée',
         ':mosque:',
         'Toit en dôme',
-        'Minaret'
+        'Minaret',
+        'islam',
+        'musulman',
+        'musulmane',
+        'religion',
+        'voyage'
     ],
     '🛕': [
         'Temple hindou',
-        ':hindu_temple:'
+        ':hindu_temple:',
+        'bouddhisme',
+        'hindou',
+        'pagode',
+        'religion',
+        'stupa',
+        'temple',
+        'temple bouddhiste'
     ],
     '🕍': [
         'Synagogue',
         ':synagogue:',
         'Juif',
         'Synagog',
-        'Temple'
+        'Temple',
+        'judaïsme',
+        'juive',
+        'religion',
+        'voyage'
     ],
     '⛩️': [
         'Sanctuaire du Shinto',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'religion',
+        'sanctuaire shinto',
+        'shinto',
+        'voyage'
     ],
     '🕋': [
         'Kaaba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'islam',
+        'musulman',
+        'musulmane',
+        'religion',
+        'voyage'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Ville',
+        ':cityscape:',
+        'bâtiment',
+        'voyage'
     ],
     '⛱️': [
         'Parapluie au sol',
         ':beach_umbrella:',
-        'Parapluie de plage'
+        'Parapluie de plage',
+        'météo',
+        'parapluie',
+        'parasol',
+        'parasol sur le sol',
+        'plage',
+        'pluie',
+        'soleil',
+        'voyage'
     ],
     '🌄': [
         'Lever du soleil sur les montagnes',
         ':sunrise_over_mountains:',
         'Matin',
-        'Lever du soleil'
+        'Lever du soleil',
+        'lever de soleil',
+        'nature',
+        'soleil',
+        'soleil levant derrière les montagnes',
+        'voyage'
     ],
     '🌅': [
         'Lever du soleil',
         ':sunrise:',
         ':sunset:',
-        'Coucher du soleil'
+        'Coucher du soleil',
+        'lever de soleil',
+        'matin',
+        'nature',
+        'soleil',
+        'soleil levant',
+        'voyage'
     ],
     '🌆': [
         'Paysage urbain au crépuscule',
         ':cityscape_at_dusk:',
         'Ciel Orange',
-        'Ville crépusculaire'
+        'Ville crépusculaire',
+        'coucher de soleil',
+        'crépuscule',
+        'immeubles',
+        'soir',
+        'soleil',
+        'tombée de la nuit',
+        'ville',
+        'ville au crépuscule',
+        'voyage'
     ],
     '🌇': [
         'Bâtiments du coucher du soleil',
         ':sunset_over_buildings:',
-        'Coucher du soleil de la ville'
+        'Coucher du soleil de la ville',
+        'coucher de soleil',
+        'coucher de soleil en ville',
+        'crépuscule',
+        'soir',
+        'soleil',
+        'tombée de la nuit',
+        'ville',
+        'voyage'
     ],
     '🌃': [
         'Nuit avec étoiles',
         ':night_with_stars:',
         'Ville la nuit',
-        'Nuit Étoilée'
+        'Nuit Étoilée',
+        'étoiles',
+        'nuit',
+        'ville',
+        'voyage'
     ],
     '🗿': [
         'Moai',
         ':moai:',
         'Statue de l\'île de Pâques',
         'Gravure de Roche Humaine',
-        'Statue Moyai'
+        'Statue Moyai',
+        'île de Pâques',
+        'moaï',
+        'monolithe',
+        'statue',
+        'voyage'
     ],
     '🌠': [
         'Étoile de tir',
         ':shooting_star:',
         'Quand vous souhaitez dans une étoile',
-        'Météoroïde'
+        'Météoroïde',
+        'espace',
+        'étoile',
+        'étoile filante',
+        'nuit'
     ],
     '🌌': [
         'Voie lactée',
@@ -8752,7 +15380,8 @@ emojis_language[lang][9] = {
         'Ciel de la nuit',
         'Espace libre',
         'Étoiles',
-        'Univers'
+        'Univers',
+        'espace'
     ],
     '🎑': [
         'Cérémonie d\'observation de la lune',
@@ -8760,23 +15389,40 @@ emojis_language[lang][9] = {
         'Herbe, Beignets et Lune',
         'Récolter la Lune',
         'Fête de la Lune',
-        'Tsukimi'
+        'Tsukimi',
+        'cérémonie',
+        'cérémonie de la lune',
+        'lune'
     ],
     '🛖': [
         'Cabane',
-        ':hut:'
+        ':hut:',
+        'abri',
+        'case',
+        'hutte',
+        'maison',
+        'maisonnette',
+        'yourte'
     ],
     '🎢': [
         'Coastre Roll-up',
         ':roller_coaster:',
         'Rollercoaster',
-        'Parc d\'attractions'
+        'Parc d\'attractions',
+        'attractions',
+        'montagnes',
+        'parc d’attractions',
+        'russes'
     ],
     '🛝': [
         'Diapositive de terrain de jeu',
         ':playground_slide:',
         'Bébé',
-        'Enfants'
+        'Enfants',
+        'aire de jeu',
+        'glissade',
+        'jouer',
+        'toboggan'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
@@ -8785,49 +15431,98 @@ emojis_language[lang][10] = {
         'Regarder',
         ':watch:',
         'Feuille de temps',
-        'Montre Pomme'
+        'Montre Pomme',
+        'heure',
+        'montre'
     ],
     '⏰': [
         'Horloge alarme',
-        ':alarm_clock:'
+        ':alarm_clock:',
+        'alarme',
+        'attendre',
+        'dring',
+        'heure',
+        'matin',
+        'retard',
+        'réveil',
+        'sonnerie'
     ],
     '⏱️': [
         'Chronomètre',
-        ':stopwatch:'
+        ':stopwatch:',
+        'heure',
+        'temps'
     ],
     '⏲️': [
         'Horloge de minuterie',
-        ':timer_clock:'
+        ':timer_clock:',
+        'heure',
+        'horloge',
+        'minuteur',
+        'temps'
     ],
     '🕰️': [
         'Horloge de Mantelpiece',
-        ':mantelpiece_clock:'
+        ':mantelpiece_clock:',
+        'horloge',
+        'horloge posée',
+        'pendule'
     ],
     '🧭': [
         'Boussole',
-        ':compass:'
+        ':compass:',
+        'compas',
+        'direction',
+        'magnétique',
+        'navigation',
+        'orientation'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Manette de jeu',
+        ':joystick:',
+        'jeu',
+        'jeu vidéo',
+        'joystick'
     ],
     '🎙️': [
         'Microphone Studio',
-        ':studio_microphone:'
+        ':studio_microphone:',
+        'chant',
+        'enregistrement',
+        'micro',
+        'micro de studio',
+        'microphone',
+        'musique',
+        'studio'
     ],
     '🎚️': [
         'Curseur de niveau',
-        ':level_slider:'
+        ':level_slider:',
+        'curseur',
+        'musique',
+        'niveau'
     ],
     '🎛️': [
         'Contrôler les Knobs',
-        ':control_knobs:'
+        ':control_knobs:',
+        'boutons',
+        'boutons de commande',
+        'boutons de contrôle',
+        'boutons de réglage',
+        'commande',
+        'musique',
+        'réglages'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Radio numérique',
-        'Sans-fil'
+        'Sans-fil',
+        'actualités',
+        'communication',
+        'loisirs',
+        'musique',
+        'vidéo'
     ],
     '📱': [
         'Téléphone mobile',
@@ -8835,19 +15530,31 @@ emojis_language[lang][10] = {
         'Téléphone intelligent',
         'iPhone',
         'Téléphone cellulaire',
-        'Device'
+        'Device',
+        'communication',
+        'smartphone',
+        'téléphone',
+        'téléphone portable'
     ],
     '📲': [
         'Téléphone mobile avec Flèche droite à gauche',
         ':phone_call:',
         'Appel téléphonique',
-        'Pointer vers le téléphone'
+        'Pointer vers le téléphone',
+        'appel',
+        'appel entrant',
+        'communication',
+        'recevoir un appel',
+        'smartphone',
+        'téléphone portable avec une flèche'
     ],
     '☎️': [
         'Téléphone noir',
         ':rotary_phone:',
         'Téléphone Rotatif',
-        ':red:'
+        ':red:',
+        'téléphone',
+        'téléphone rouge'
     ],
     '📞': [
         'Récepteur de téléphone',
@@ -8855,32 +15562,44 @@ emojis_language[lang][10] = {
         'Handset',
         'Téléphone',
         ':black:',
-        'Device'
+        'Device',
+        'combiné téléphonique',
+        'communication'
     ],
     '📟': [
         'Téléavertisseur',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'bip',
+        'bipeur',
+        'communication',
+        'pager'
     ],
     '📠': [
         'Télécopieur',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'communication'
     ],
     '🔋': [
         'Batterie',
         ':battery:',
         'Batterie AA',
-        'Batterie du téléphone'
+        'Batterie du téléphone',
+        'pile'
     ],
     '🔌': [
         'Prise électrique',
         ':power_cable:',
         'AC Adaptor',
         'Câble d\'alimentation',
-        'Prise d\'alimentation'
+        'Prise d\'alimentation',
+        'branché',
+        'câble avec fiche électrique',
+        'électricité',
+        'prise'
     ],
     '💻': [
         'Ordinateur portable',
@@ -8891,7 +15610,10 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'bureau',
+        'ordinateur',
+        'travail'
     ],
     '🖥️': [
         'Ordinateur de bureau',
@@ -8899,26 +15621,40 @@ emojis_language[lang][10] = {
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'moniteur',
+        'ordinateur'
     ],
     '🖨️': [
         'Imprimante',
         ':printer:',
-        'Device'
+        'Device',
+        'imprimer',
+        'ordinateur'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Clavier',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'informatique',
+        'ordinateur'
     ],
     '🖱️': [
         'Souris de l\'ordinateur',
         ':computer_mouse:',
-        'Souris à trois boutons'
+        'Souris à trois boutons',
+        'informatique',
+        'souris',
+        'souris d’ordinateur'
     ],
     '🖲️': [
         'Balle de Trackball',
-        ':trackball:'
+        ':trackball:',
+        'boule de commande',
+        'informatique',
+        'ordinateur',
+        'souris à boule',
+        'trackball'
     ],
     '💽': [
         'Disque de l\'ordinateur',
@@ -8927,59 +15663,97 @@ emojis_language[lang][10] = {
         'CD',
         'Dvd',
         'Blu-ray',
-        'BD'
+        'BD',
+        'disque',
+        'disque d’ordinateur'
     ],
     '💾': [
         'Disquette',
         ':floppy_disk:',
         'Disque de 3,5′′',
-        'Disque'
+        'Disque',
+        'informatique',
+        'ordinateur'
     ],
     '💿': [
         'Disque optique',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Disque compact'
+        'Disque compact',
+        'blu-ray',
+        'disque',
+        'DVD'
     ],
     '📀': [
-        'Dvd',
+        'DVD',
         'DVD-ROM',
         ':dvd:',
-        'Vidéo DVD'
+        'Vidéo DVD',
+        'blu-ray',
+        'CD',
+        'disque'
     ],
     '🎥': [
         'Caméra de film',
         ':movie_camera:',
-        'Caméra de film',
         'Hollywood',
-        'Films'
+        'Films',
+        'caméra',
+        'cinéma',
+        'film',
+        'filmer',
+        'réalisateur',
+        'réalisatrice',
+        'vidéo'
     ],
     '🎞️': [
         'Cadres de film',
-        ':film_frames:'
+        ':film_frames:',
+        'bande',
+        'cinéma',
+        'film',
+        'pellicule'
     ],
     '📽️': [
         'Projecteur de film',
-        ':film_projector:'
+        ':film_projector:',
+        'cinéma',
+        'film',
+        'projecteur',
+        'projecteur cinématographique',
+        'vidéo'
     ],
     '📺': [
         'Télévision',
         ':tv:',
-        'Télévision'
+        'petit écran',
+        'télé',
+        'téléviseur',
+        'TV'
     ],
     '📷': [
         'Appareil photo numérique',
-        ':digital_camera:'
+        ':digital_camera:',
+        'appareil photo',
+        'photo',
+        'selfie',
+        'vidéo'
     ],
     '📸': [
         'Caméra avec Flash',
-        ':camera_flash:'
+        ':camera_flash:',
+        'appareil photo',
+        'appareil photo avec flash',
+        'flash'
     ],
     '📹': [
         'Caméra Vidéo',
         ':video_camera:',
-        'Caméra'
+        'Caméra',
+        'caméscope',
+        'filmer',
+        'vidéo'
     ],
     '📼': [
         'Vidéocassette',
@@ -8987,7 +15761,9 @@ emojis_language[lang][10] = {
         'VHS',
         'VCR',
         'Bande vidéo',
-        'Vidéocassette'
+        'cassette vidéo',
+        'magnétoscope',
+        'vintage'
     ],
     '💳': [
         'Carte de Crédit',
@@ -8997,97 +15773,188 @@ emojis_language[lang][10] = {
         'Diners Club',
         'American Express',
         'Mastercard',
-        'Carte VISA'
+        'Carte VISA',
+        'argent',
+        'bancaire',
+        'banque',
+        'carte',
+        'payer'
     ],
     '📧': [
         'Courriel',
         ':email:',
-        'Courriel'
+        'courrier électronique',
+        'e-mail',
+        'lettre',
+        'message'
     ],
     '📨': [
         'Enveloppe Entrante',
         ':incoming_envelope:',
         'Enveloppe avec des lignes',
-        'Enveloppe rapide'
+        'Enveloppe rapide',
+        'courriel',
+        'courrier',
+        'courrier électronique',
+        'e-mail',
+        'enveloppe',
+        'envoyer',
+        'lettre',
+        'message',
+        'message électronique',
+        'message reçu',
+        'recevoir'
     ],
     '📩': [
         'Enveloppe avec Flèche vers le bas ci-dessus',
         ':insert_in_envelope:',
         'Enveloppe de la flèche vers le bas',
-        'Insérer dans l\'Enveloppe'
+        'Insérer dans l\'Enveloppe',
+        'communication',
+        'courriel',
+        'courrier électronique',
+        'e-mail',
+        'enveloppe',
+        'enveloppe avec flèche',
+        'envoi',
+        'envoyer',
+        'flèche',
+        'message',
+        'message électronique',
+        'message envoyé'
     ],
     '📤': [
         'Boîte de réception',
-        ':outbox_tray:'
+        ':outbox_tray:',
+        'boîte d’envoi',
+        'courriel',
+        'courrier électronique',
+        'e-mail',
+        'envoyer',
+        'flèche',
+        'lettre',
+        'message',
+        'message électronique'
     ],
     '📥': [
         'Boîte de réception',
-        ':inbox_tray:'
+        ':inbox_tray:',
+        'courriel',
+        'courrier électronique',
+        'e-mail',
+        'flèche',
+        'lettre',
+        'message',
+        'message électronique',
+        'recevoir'
     ],
     '📮': [
         'Boîte aux lettres',
-        ':postbox:'
+        ':postbox:',
+        'courrier',
+        'poste'
     ],
     '📁': [
         'Dossier de fichier',
         ':file_folder:',
         'Répertoire',
-        'Répertoire',
-        'Dossier de fichiers fermés'
+        'Dossier de fichiers fermés',
+        'dossier',
+        'fichier'
     ],
     '📂': [
         'Ouvrir le dossier de fichier',
         ':open_file_folder:',
-        'Répertoire'
+        'Répertoire',
+        'dossier',
+        'dossier ouvert',
+        'ouvrir',
+        'ouvrir le dossier'
     ],
     '🗂️': [
         'Diviseurs d\'indices de cartes',
-        ':card_index_dividers:'
+        ':card_index_dividers:',
+        'classement',
+        'classeur',
+        'index',
+        'intercalaire',
+        'intercalaires'
     ],
     '📅': [
         'Calendrier',
         ':calendar:',
         '17 Juillet',
-        'Journée mondiale de l\'émoji'
+        'Journée mondiale de l\'émoji',
+        'date'
     ],
     '🗓️': [
         'Pad du calendrier en spirale',
-        ':spiral_calendar_pad:'
+        ':spiral_calendar_pad:',
+        'bloc-notes',
+        'calendrier',
+        'calendrier à spirale',
+        'calendrier à spirales'
     ],
     '📆': [
         'Calendrier de déchirage',
         ':day_calendar:',
         'Calendrier du jour',
-        'Calendrier de bureau'
+        'Calendrier de bureau',
+        'agenda',
+        'calendrier',
+        'date',
+        'éphéméride',
+        'planning'
     ],
     '📈': [
         'Augmentation du graphique',
         ':increasing_chart:',
         'Graphique positif',
         'Graphique pointant vers le haut',
-        'Graphique avec tendance vers le haut'
+        'Graphique avec tendance vers le haut',
+        'croissance',
+        'données',
+        'graphique',
+        'graphique en hausse',
+        'hausse',
+        'haut',
+        'tendance'
     ],
     '📉': [
         'Diminution de la carte',
         ':decreasing_chart:',
         'Graphique négatif',
         'Graphique de pointe vers le bas',
-        'Graphique avec tendance vers le bas'
+        'Graphique avec tendance vers le bas',
+        'baisse',
+        'bas',
+        'chute',
+        'données',
+        'graphique',
+        'graphique en baisse',
+        'négatif',
+        'tendance'
     ],
     '📊': [
         'Graphique à barres',
         ':bar_chart:',
-        'Graphique à barres'
+        'données',
+        'graphique',
+        'graphiques à barres'
     ],
     '📌': [
-        'Pushpin',
+        'Punaise',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'fournitures'
     ],
     '📋': [
         'Presse-papiers',
-        ':clipboard:'
+        ':clipboard:',
+        'fournitures',
+        'liste',
+        'porte-bloc'
     ],
     '📍': [
         'Pushpin rond',
@@ -9096,198 +15963,360 @@ emojis_language[lang][10] = {
         'Épingle de la carte',
         'Épingler',
         'Épingle rouge',
-        ':red:'
+        ':red:',
+        'carte',
+        'emplacement',
+        'épingle',
+        'fournitures',
+        'punaise ronde'
     ],
     '📎': [
-        'Paperclip',
+        'Trombone',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'fournitures'
     ],
     '📏': [
         'Règle Droite',
-        ':straight_ruler:'
+        ':straight_ruler:',
+        'fournitures',
+        'mathématiques',
+        'règle',
+        'règle plate'
     ],
     '📐': [
         'Règle triangulaire',
         ':triangular_ruler:',
-        'Règle du Triangle'
+        'Règle du Triangle',
+        'équerre',
+        'fournitures',
+        'mathématiques'
     ],
     '✂️': [
-        'Scissors',
+        'Ciseaux',
         ':scissors:',
-        'Couper'
+        'Couper',
+        'découper',
+        'fournitures',
+        'papier'
     ],
     '✏️': [
         'Crayon',
         ':pencil:',
-        'Crayon de plomb'
+        'Crayon de plomb',
+        'crayon à papier',
+        'gomme',
+        'mine'
     ],
     '✒️': [
         'Nib noir',
         ':black_nib:',
         'Stylo Nib',
-        'Fontaine de stylo'
+        'Fontaine de stylo',
+        'écrire',
+        'stylo',
+        'stylo plume noir'
     ],
     '🖋️': [
         'Fontaine de stylo',
         ':fountain_pen:',
-        'Fontaine Gauche Bas'
+        'Fontaine Gauche Bas',
+        'écrire',
+        'stylo',
+        'stylo plume'
     ],
     '🖊️': [
         'Stylo',
         ':pen:',
         'Stylo à bille gauche inférieur',
-        'Stylo à bille'
+        'Stylo à bille',
+        'écrire',
+        'stylo bille',
+        'stylo-bille'
     ],
     '🖌️': [
         'Pinceau',
         ':paintbrush:',
         'Brosse',
-        'Pinceau inférieur gauche'
+        'Pinceau inférieur gauche',
+        'peinture'
     ],
     '🖍️': [
-        'Crayon',
+        'Crayon pastel',
         ':crayon:',
-        'Ecrayon inférieur gauche'
+        'Ecrayon inférieur gauche',
+        'pastel',
+        'rouge'
     ],
     '📝': [
         'Mémo',
         ':memo:',
         'Memorandum',
         'Note',
-        'Crayon et Papier'
+        'Crayon et Papier',
+        'bloc-notes',
+        'crayon',
+        'écrire'
     ],
     '🗑️': [
         'Panier en papier usé',
         ':wastepaper_basket:',
         'Boîte à ordures',
         'Corbeille',
-        'Poubelle'
+        'Poubelle',
+        'corbeille à papiers'
     ],
     '📡': [
         'Antenne satellite',
-        ':satellite_antenna:'
+        ':satellite_antenna:',
+        'antenne',
+        'antenne parabolique',
+        'parabole',
+        'satellite',
+        'science'
     ],
     '🔭': [
         'Télescope',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'astronomie',
+        'espace',
+        'outil',
+        'planètes',
+        'science'
     ],
     '🔬': [
         'Microscope',
         ':microscope:',
         'Magnify',
-        'La science'
+        'La science',
+        'expérience',
+        'laboratoire',
+        'outil',
+        'science'
     ],
     '📭': [
         'Ouvrir la boîte aux lettres avec un drapeau réduit',
-        ':open_mailbox_lowered:'
+        ':open_mailbox_lowered:',
+        'boîte aux lettres',
+        'boîte aux lettres ouverte drapeau baissé',
+        'courrier'
     ],
     '📬': [
         'Ouvrir la boîte aux lettres avec un drapeau élevé',
         ':open_mailbox_raised:',
-        'Ouvrir la boîte aux lettres'
+        'Ouvrir la boîte aux lettres',
+        'boîte aux lettres',
+        'boîte aux lettres ouverte drapeau levé',
+        'courrier'
     ],
     '📪': [
         'Boîte aux lettres fermée avec drapeau réduit',
-        ':closed_mailbox_lowered:'
+        ':closed_mailbox_lowered:',
+        'boîte aux lettres',
+        'boîte aux lettres fermée drapeau baissé',
+        'courrier'
     ],
     '📫': [
         'Boîte aux lettres fermée avec drapeau élevé',
-        ':closed_mailbox_raised:'
+        ':closed_mailbox_raised:',
+        'boîte aux lettres',
+        'boîte aux lettres fermée drapeau levé',
+        'courrier'
     ],
     '📰': [
         'Journaux',
-        ':newspaper:'
+        ':newspaper:',
+        'actualités',
+        'communication',
+        'gros titres',
+        'journal',
+        'presse',
+        'une'
     ],
     '🗞️': [
         'Journal de décollage',
         ':rolled_up_newspaper:',
-        'Livraison des journaux'
+        'Livraison des journaux',
+        'actualités',
+        'journal',
+        'journal roulé',
+        'presse'
     ],
     '📄': [
         'Page face vers le haut',
         ':printed_page:',
-        'Page imprimée'
+        'Page imprimée',
+        'document',
+        'page'
     ],
     '📜': [
         'Défilement',
         ':scroll:',
         'Diplôme',
-        'Parchment'
+        'Parchment',
+        'papier',
+        'parchemin'
     ],
     '📃': [
         'Page avec Curl',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'document',
+        'page',
+        'page enroulée'
     ],
     '📓': [
         'Carnet',
         ':notebook:',
-        'Livre noir et blanc'
+        'Livre noir et blanc',
+        'cahier',
+        'écrire'
     ],
     '📔': [
         'Bloc-notes avec couverture décorative',
-        ':notebook_decorative_cover:'
+        ':notebook_decorative_cover:',
+        'cahier',
+        'carnet',
+        'carnet avec couverture',
+        'école',
+        'écrire',
+        'livre'
     ],
     '📕': [
         'Livre fermé',
         ':closed_book:',
         'Livre Rouge',
         'Manuel rouge',
-        ':red:'
+        ':red:',
+        'apprendre',
+        'école',
+        'enseignement',
+        'lire',
+        'littérature',
+        'livre',
+        'manuel scolaire',
+        'savoir'
     ],
     '📖': [
         'Livre Ouvert',
         ':open_book:',
         'Réserver',
-        'Révélation'
+        'Révélation',
+        'apprendre',
+        'bibliothèque',
+        'école',
+        'enseignement',
+        'étudier',
+        'lecture',
+        'lire',
+        'littérature',
+        'manuel scolaire',
+        'roman',
+        'savoir'
     ],
     '📗': [
         'Livre vert',
         ':green_book:',
         'Manuel vert',
-        ':green:'
+        ':green:',
+        'apprendre',
+        'bibliothèque',
+        'école',
+        'enseignement',
+        'étudier',
+        'lecture',
+        'lire',
+        'littérature',
+        'livre',
+        'manuel scolaire',
+        'savoir'
     ],
     '📘': [
         'Livre Bleu',
         ':blue_book:',
         'Manuel bleu',
-        ':blue:'
+        ':blue:',
+        'apprendre',
+        'école',
+        'éducation',
+        'lecture',
+        'lire',
+        'littérature',
+        'livre',
+        'manuel scolaire',
+        'roman'
     ],
     '📙': [
         'Livre orange',
         ':orange_book:',
         'Manuel orange',
-        ':orange:'
+        ':orange:',
+        'apprendre',
+        'école',
+        'éducation',
+        'lecture',
+        'lire',
+        'littérature',
+        'livre',
+        'manuel scolaire',
+        'roman'
     ],
     '📚': [
         'Livres',
         ':books:',
         'Tas de Livres',
-        'Pile de livres'
+        'Pile de livres',
+        'apprendre',
+        'bibliothèque',
+        'école',
+        'enseignement',
+        'étudier',
+        'lecture',
+        'lire',
+        'littérature',
+        'manuels scolaires',
+        'roman',
+        'savoir'
     ],
     '🗳️': [
         'Boîte aux urnes avec feuille',
         ':ballot_box:',
         'Boîte aux votes',
-        'Vote'
+        'Vote',
+        'a voté',
+        'bulletin de vote',
+        'urne',
+        'urne électorale',
+        'urne électorale avec un bulletin',
+        'voter'
     ],
     '🗄️': [
         'Cabinet de dossier',
         ':file_cabinet:',
-        'Cabinet de dépôt'
+        'Cabinet de dépôt',
+        'classement',
+        'classer',
+        'classeur',
+        'dossier',
+        'meuble',
+        'meuble à dossiers'
     ],
     '🗃️': [
         'Boîte de fichiers de carte',
-        ':card_file_box:'
+        ':card_file_box:',
+        'boîte à dossiers',
+        'classeur',
+        'dossier'
     ],
     '🖇️': [
         'Clips de papier liés',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'fournitures',
+        'trombones'
     ]
 };
 /*clothes and accessories*/
@@ -9296,107 +16325,205 @@ emojis_language[lang][11] = {
         'Empreintes',
         ':footprints:',
         'Pieds',
-        'Étapes'
+        'Étapes',
+        'pied',
+        'pieds nus',
+        'traces de pas'
     ],
     '👓': [
         'Lunettes',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'accessoire',
+        'lunettes de vue',
+        'œil',
+        'vêtements',
+        'yeux'
     ],
     '🕶️': [
         'Lunettes de soleil',
-        ':sunglasses:'
+        ':sunglasses:',
+        'lunettes',
+        'lunettes noires',
+        'soleil'
     ],
     '🥽': [
         'Lunettes',
-        ':goggles:'
+        ':goggles:',
+        'lunettes de chimiste',
+        'lunettes de labo',
+        'lunettes de piscine',
+        'lunettes de protection',
+        'lunettes de soudage',
+        'lunettes de soudure',
+        'masque',
+        'natation',
+        'protection des yeux',
+        'soudage'
     ],
     '🥼': [
         'Manteau de laboratoire',
-        ':lab_coat:'
+        ':lab_coat:',
+        'blouse',
+        'blouse blanche',
+        'docteur',
+        'expérience',
+        'expérimentation',
+        'labo',
+        'laboratoire',
+        'manteau blanc',
+        'médecin',
+        'scientifique',
+        'vêtements'
     ],
     '👔': [
-        'Necktie',
+        'Cravate',
         ':necktie:',
         'Chemise de commerce',
-        'Chemise et cravate'
+        'Chemise et cravate',
+        'chemise',
+        'travail',
+        'vêtements'
     ],
     '👕': [
         'T-shirt',
         ':t_shirt:',
         ':t-shirt:',
         'Chemise en tee',
-        'Polo chemise'
+        'Polo chemise',
+        'bleu',
+        'chemise',
+        'courses',
+        'décontracté',
+        'polo',
+        'shopping',
+        'tee-shirt',
+        'vêtements',
+        'week-end'
     ],
     '👖': [
-        'Jeans',
+        'Jean',
         ':jeans:',
         'Denim',
         'Pantalon',
-        'Pantalon'
+        'bleu',
+        'courses',
+        'shopping',
+        'vêtements',
+        'week-end'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Foulard',
+        ':scarf:',
+        'cou',
+        'écharpe',
+        'froid',
+        'glagla',
+        'vêtements'
     ],
     '🧤': [
         'Gants',
-        ':gloves:'
+        ':gloves:',
+        'gant',
+        'main',
+        'vêtements'
     ],
     '🧥': [
         'Manteau',
-        ':coat:'
+        ':coat:',
+        'froid',
+        'glagla',
+        'veste',
+        'vêtements'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Chaussettes',
+        ':socks:',
+        'pieds',
+        'vêtements'
     ],
     '👗': [
         'Robe',
         ':dress:',
         'Jupe',
-        'Toile'
+        'Toile',
+        'courses',
+        'élégante',
+        'jolie',
+        'shopping',
+        'vêtements'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Toge de toilette',
-        'Robe japonaise'
+        'Robe japonaise',
+        'vêtements'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'Baigneurs',
-        'Costume de bain'
+        'Costume de bain',
+        'maillot de bain',
+        'nager',
+        'piscine',
+        'plage',
+        'vêtements'
     ],
     '🩱': [
         'Costume de bain en une pièce',
         '1 maillot de bain',
-        'maillot de bain'
+        'maillot de bain',
+        'maillot',
+        'maillot de bain une pièce',
+        'maillot une pièce'
     ],
     '👚': [
         'Vêtements pour femmes',
         ':womans_clothes:',
-        'Vêtements pour femmes',
         'Blouse',
         'Chemise rose',
-        'Blouse'
+        'chemise',
+        'chemisier',
+        'courses',
+        'femme',
+        'shopping',
+        'vêtements',
+        'vêtements de femme'
     ],
     '👛': [
         'Porte-monnaie',
         ':purse:',
-        'Portefeuille'
+        'Portefeuille',
+        'accessoire',
+        'courses',
+        'monnaie',
+        'sac à main',
+        'shopping',
+        'vêtements'
     ],
     '👜': [
         'Sac à main',
-        ':handbag:'
+        ':handbag:',
+        'accessoire',
+        'courses',
+        'sac',
+        'shopping',
+        'vêtements'
     ],
     '👝': [
         'Sac d\'embrayage',
         ':clutch_bag:',
         'Embrayage',
         'Petit sac',
-        'Pouch'
+        'Pouch',
+        'accessoire',
+        'pochette',
+        'sac',
+        'sac à main',
+        'trousse',
+        'vêtements'
     ],
     '🎒': [
         'Sac à dos',
@@ -9404,15 +16531,25 @@ emojis_language[lang][11] = {
         'Sac',
         'Sac d\'école',
         'Sacoche de l\'école',
-        'Rucksack'
+        'Rucksack',
+        'cartable',
+        'école'
     ],
     '👞': [
-        'Mans Shoe',
+        'Chaussure d’homme',
         ':mans_shoe:',
         'Mans Shoe',
         'Chaussure',
         'Show marron',
-        'Série de costumes'
+        'Série de costumes',
+        'accessoire',
+        'coup de pied',
+        'courses',
+        'homme',
+        'marron',
+        'pied',
+        'shopping',
+        'vêtements'
     ],
     '👟': [
         'Chaussure athlétique',
@@ -9421,38 +16558,93 @@ emojis_language[lang][11] = {
         'Sneaker',
         'Coureur',
         'Entraîneur',
-        'Chaussure de tennis'
+        'Chaussure de tennis',
+        'accessoire',
+        'athlétisme',
+        'basket',
+        'chaussure',
+        'chaussure de sport',
+        'coup de pied',
+        'courir',
+        'courses',
+        'shopping',
+        'tennis',
+        'vêtements',
+        'vite'
     ],
     '🥾': [
         'Botte de randonnée',
-        ':hiking_boot:'
+        ':hiking_boot:',
+        'camping',
+        'chaussure de marche',
+        'chaussure de randonnée',
+        'chaussures de chantier',
+        'chaussures de montagne',
+        'chaussures de sécurité',
+        'chaussures marron',
+        'marche',
+        'rando',
+        'randonnée',
+        'timberland',
+        'vêtements'
     ],
     '🥿': [
         'Chaussure plate',
-        ':flat_shoe:'
+        ':flat_shoe:',
+        'ballerine',
+        'chaussure sans lacets',
+        'chaussures plates',
+        'mule',
+        'vêtements'
     ],
     '👠': [
         'Chaussure à haut talon',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'talons hauts'
+        'talons hauts',
+        'accessoire',
+        'chaussure',
+        'chaussure à talon',
+        'chaussure à talon haut',
+        'chaussure de femme',
+        'courses',
+        'mode',
+        'shopping',
+        'stilletto',
+        'talon aiguille',
+        'talon haut',
+        'vêtements'
     ],
     '👡': [
         'Sandale féminine',
         ':womans_sandal:',
-        'Sandale féminine',
         'Sandale à talon',
         'Sandales',
-        'Sandal'
+        'Sandal',
+        'chaussure',
+        'chaussure à talon',
+        'chaussure de femme',
+        'femme',
+        'sandale',
+        'sandale de femme',
+        'talon haut',
+        'vêtements'
     ],
     '👢': [
         'Bottes pour femmes',
         ':womans_boots_',
-        'Bottes pour femmes',
         'Bottes de Cowgirl',
         'Bottes hautes du genou',
-        'Bottes à talon'
+        'Bottes à talon',
+        'accessoire',
+        'botte',
+        'botte de femme',
+        'chaussure',
+        'courses',
+        'femme',
+        'shopping',
+        'vêtements'
     ],
     '👑': [
         'Couronne',
@@ -9463,21 +16655,38 @@ emojis_language[lang][11] = {
         'Royal',
         'Princesse',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'accessoire',
+        'famille royale',
+        'monarchie',
+        'monarque',
+        'royauté',
+        'succès',
+        'vêtements'
     ],
     '👒': [
         'Chapeau',
         ':hat:',
         'Chapeau Femme',
         'Chapeau avec arc',
-        'Chapeau de dames'
+        'Chapeau de dames',
+        'chapeau de femme',
+        'femme',
+        'vêtements'
     ],
     '🎩': [
         'Chapeau Haut',
         ':top_hat:',
         'Veste formelle',
         'Groom',
-        ':black:'
+        ':black:',
+        'accessoire',
+        'chapeau',
+        'élégant',
+        'haut de forme',
+        'haut-de-forme',
+        'magie',
+        'vêtements'
     ],
     '🎓': [
         'Casquette de Graduation',
@@ -9487,12 +16696,23 @@ emojis_language[lang][11] = {
         'Tableau de mortiers',
         'Université',
         'Casquette académique carrée',
-        ':black:'
+        ':black:',
+        'accessoire',
+        'chapeau',
+        'diplôme',
+        'étudiant',
+        'toque universitaire',
+        'vêtements'
     ],
     '🧢': [
         'Casquette Facturée',
         ':billed_cap:',
-        'Casquette de baseball'
+        'Casquette de baseball',
+        'baseball cap',
+        'casquette',
+        'casquette américaine',
+        'chapeau',
+        'vêtements'
     ],
     '⛑️': [
         'Casque avec Croix Blanche',
@@ -9502,12 +16722,22 @@ emojis_language[lang][11] = {
         ':rescue_workers_helmet:',
         'Casque de sauvetage des employés',
         ':red:',
-        ':white:'
+        ':white:',
+        'assistance',
+        'casque',
+        'casque croix blanche',
+        'casque de sauveteur',
+        'casque de secouriste',
+        'croix',
+        'secours'
     ],
     '💼': [
         'Porte-documents',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'accessoire',
+        'bureau',
+        'cartable'
     ],
     '🎖️': [
         'Médaille Militaire',
@@ -9521,25 +16751,55 @@ emojis_language[lang][11] = {
         'Perles de prière',
         ':prayer_beads:',
         'Perles de Dhikr',
-        'Perles Rosaires'
+        'Perles Rosaires',
+        'accessoire',
+        'chapelet',
+        'collier',
+        'perles',
+        'prière',
+        'religion',
+        'vêtements'
     ],
     '🎗️': [
         'Rappel Ribbo',
-        ':reminder_ribbo:'
+        ':reminder_ribbo:',
+        'mémoire',
+        'ruban',
+        'ruban de mémoire',
+        'souvenir'
     ],
     '🤿': [
         'Masque de plongée',
-        ':diving_mask:'
+        ':diving_mask:',
+        'apnée',
+        'masque',
+        'masque et tuba',
+        'plongée',
+        'plonger',
+        'snorkeling',
+        'tuba'
     ],
     '🦺': [
         'Gilet de sécurité',
-        ':safety_vest:'
+        ':safety_vest:',
+        'chantier',
+        'fluo',
+        'gilet jaune',
+        'gilet orange',
+        'sécurité',
+        'sûreté',
+        'visibilité'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'inde',
+        'mode',
+        'robe',
+        'traditionnel',
+        'vêtement'
     ],
     '🩲': [
         'Briques',
@@ -9548,35 +16808,82 @@ emojis_language[lang][11] = {
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'maillot de bain',
+        'slip',
+        'slip de bain',
+        'sous-vêtement',
+        'une pièce'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Short',
+        ':shorts:',
+        'baignade',
+        'caleçon',
+        'maillot de bain',
+        'piscine',
+        'plage',
+        'short de bain',
+        'sous-vêtement'
     ],
     '🛼': [
         'Patinage à Roulettes',
         ':roller_skate:',
         'Patinage en ligne',
-        'Derby à rouleau'
+        'Derby à rouleau',
+        'derby',
+        'patin à roulettes',
+        'roller',
+        'roulette',
+        'roulettes',
+        'sport'
     ],
     '🩴': [
         'Retourner le flop',
         ':flip_flop:',
-        'Sandale Thong'
+        'Sandale Thong',
+        'claquettes',
+        'été',
+        'mer',
+        'plage',
+        'sandales',
+        'sandales de plage',
+        'tatanes',
+        'tong',
+        'tongs'
     ],
     '🪖': [
         'Casque militaire',
-        ':military_helmet:'
+        ':military_helmet:',
+        'armée',
+        'casque',
+        'équipement',
+        'guerre',
+        'guerrier',
+        'militaire',
+        'protection',
+        'soldat'
     ],
     '🩰': [
         'Chaussures à Ballet',
         ':ballet_shoes:',
-        'Chaussure de Pointe'
+        'Chaussure de Pointe',
+        'ballerines',
+        'ballet',
+        'chaussons de danse',
+        'chaussures',
+        'classique',
+        'danse'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Béquille',
+        ':crutch:',
+        'accident',
+        'aide',
+        'blessé',
+        'boiter',
+        'canne',
+        'handicap'
     ]
 };
 /*hands and parts of body*/
@@ -9588,63 +16895,115 @@ emojis_language[lang][12] = {
         'Au revoir',
         'Vague à la main',
         'Bonjour',
-        'Hi'
+        'Hi',
+        'à bientôt',
+        'à plus tard',
+        'bye',
+        'coucou',
+        'hello',
+        'il y a quelqu’un ?',
+        'main',
+        'main qui salue',
+        'salut',
+        'signe',
+        'signe de la main'
     ],
-    '🖐️{{skin_tone}}': [
+    '🖐{{skin_tone}}': [
         'Livrez avec les doigts en rafale',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Cinq mains',
         'Coupé à la main',
-        'Main levée avec doigts en rafale'
+        'Main levée avec doigts en rafale',
+        'doigts',
+        'main',
+        'main levée doigts écartés',
+        'paume',
+        'stop'
     ],
     '🤚{{skin_tone}}': [
         'Décollage de la main',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Retour arrière'
+        'Retour arrière',
+        'dos de main levée',
+        'levée',
+        'main'
     ],
     '✋{{skin_tone}}': [
         'Main levée',
         ':raised_hand:',
         ':hand:',
         'Haut Cinq',
-        'Arrêter'
+        'Arrêter',
+        'feuille',
+        'main',
+        'paume de la main',
+        'stop',
+        'tope là'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Salut vulcain',
         ':vulcan_salute:',
         'Spock',
         'Trek des étoiles',
-        'Main levée avec une partie entre le milieu et les doigts de l\'anneau'
+        'Main levée avec une partie entre le milieu et les doigts de l\'anneau',
+        'doigts',
+        'main',
+        'Star Trek',
+        'vulcain'
     ],
     '👌{{skin_tone}}': [
         'Panneau OK',
         ':ok_hand:',
         'Ok',
         'Parfait',
-        'Oui'
+        'Oui',
+        'compris',
+        'd’accord',
+        'geste',
+        'main',
+        'nickel',
+        'super',
+        'tout va bien'
     ],
-    '✌️{{skin_tone}}': [
+    '✌{{skin_tone}}': [
         'Main de Victoire',
         ':victory_hand:',
         'Devis de l\'air',
         'Panneau de Paix',
-        'Panneau V'
+        'Panneau V',
+        'ciseaux',
+        'doigts',
+        'main',
+        'paix et amour',
+        'peace and love',
+        'V de la victoire',
+        'victoire'
     ],
     '🤞{{skin_tone}}': [
         'Doigts croisés',
         ':crossed_fingers:',
-        'Doigts croisés',
         'Bonne chance',
-        'Livrez avec l\'index et les doigts du milieu croisés'
+        'Livrez avec l\'index et les doigts du milieu croisés',
+        'chance',
+        'croisés',
+        'doigts',
+        'main'
     ],
     '🤟{{skin_tone}}': [
         'Geste d\'amour-vous',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'Signe de la main Je t\'aime'
+        'Signe de la main Je t\'aime',
+        'amour',
+        'geste pour je t’aime',
+        'ILY',
+        'je t’aime',
+        'main',
+        'signe je t’aime',
+        'trois doigts'
     ],
     '🤘{{skin_tone}}': [
         'Signe des cornes',
@@ -9653,76 +17012,154 @@ emojis_language[lang][12] = {
         ':metal:',
         'Doigts du Diable',
         'Métal lourd',
-        'Roche activée'
+        'Roche activée',
+        'cornes',
+        'cornes avec les doigts',
+        'cornes du diable',
+        'doigts',
+        'main',
+        'rock',
+        'rock’n roll',
+        'yeah'
     ],
     '🤙{{skin_tone}}': [
         'Appelez-moi Signe à la main',
         ':call_me_hand:',
         ':call_me:',
         'Main de téléphone',
-        'Shaka'
+        'Shaka',
+        'appel',
+        'main',
+        'signe',
+        'signe appel téléphonique avec les doigts',
+        'téléphone'
     ],
     '🤏{{skin_tone}}': [
         'Pincement à la main',
-        ':pinching_hand:'
+        ':pinching_hand:',
+        'à deux doigts',
+        'petit',
+        'petite',
+        'petite quantité',
+        'petite somme',
+        'peu',
+        'pouce et index rapprochés',
+        'un peu'
     ],
     '👈{{skin_tone}}': [
         'Indice de l\'index arrière à gauche',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'Index du dos du pointeur gauche blanc'
+        'Index du dos du pointeur gauche blanc',
+        'doigt',
+        'gauche',
+        'index',
+        'index pointé vers la gauche',
+        'main',
+        'main avec index pointant à gauche'
     ],
     '👉{{skin_tone}}': [
         'Indice de pointage du dos à droite',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'Index du dos de la pointe blanche à droite'
+        'Index du dos de la pointe blanche à droite',
+        'doigt',
+        'droite',
+        'index',
+        'index pointé vers la droite',
+        'main',
+        'main avec index pointant à droite'
     ],
     '👆{{skin_tone}}': [
         'Indice de pointage vers le haut de l\'index',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'Index du dos pointant le White Up',
-        'Doigt du milieu'
+        'Doigt du milieu',
+        'doigt',
+        'haut',
+        'index',
+        'index vers le haut',
+        'main',
+        'main avec index pointant vers le haut',
+        'montrer'
     ],
     '👇{{skin_tone}}': [
         'Indice de pointage arrière vers le bas',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'Index du dos du point blanc vers le bas',
-        'Pointant vers le bas'
+        'Pointant vers le bas',
+        'bas',
+        'doigt',
+        'index',
+        'index vers le bas',
+        'main',
+        'main avec index pointant vers le bas',
+        'montrer'
     ],
     '☝{{skin_tone}}': [
         'Indice de pointage vers le haut',
         ':point_up:',
         ':index_pointing_up:',
         'Index de pointage de White Up',
-        'Secrète'
+        'Secrète',
+        'doigt',
+        'haut',
+        'index',
+        'index pointant vers le haut',
+        'index pointé vers le haut',
+        'main',
+        'moi'
     ],
     '🖕{{skin_tone}}': [
         'Doigt du milieu',
         ':middle_finger:',
         'Retourner l\'oiseau',
         'Doigt Rude',
-        'Main inversée avec le poignet moyen étendu'
+        'Main inversée avec le poignet moyen étendu',
+        'doigt',
+        'doigt d’honneur',
+        'main',
+        'majeur'
     ],
     '👍{{skin_tone}}': [
         'Signe de pouce vers le haut',
         ':thumbs_up_sign:',
         'J\'aime',
-        'Oui'
+        'Oui',
+        '+1',
+        'bien',
+        'compris',
+        'd’accord',
+        'génial',
+        'haut',
+        'OK',
+        'super'
     ],
     '👎{{skin_tone}}': [
         'Panneau des vignettes vers le bas',
         ':thumbs_down_sign:',
         'Mauvais',
         'Dislike',
-        'Non'
+        'Non',
+        'bas',
+        'main',
+        'nul',
+        'pouce',
+        'pouce baissé',
+        'pouce vers le bas'
     ],
     '✊{{skin_tone}}': [
         'Poing élevé',
         ':raised_fist:',
-        'Pompe de poing'
+        'Pompe de poing',
+        'main',
+        'pierre',
+        'poing',
+        'poing levé',
+        'poing serré',
+        'solidarité'
     ],
     '👊{{skin_tone}}': [
         'Poing à venir',
@@ -9732,21 +17169,50 @@ emojis_language[lang][12] = {
         'Bump du poing',
         'Frappe',
         'Poing fermé',
-        'Panneau Poing Poing'
+        'Panneau Poing Poing',
+        'absolument',
+        'battre',
+        'boum',
+        'correct',
+        'coup de poing',
+        'd’accord',
+        'main',
+        'mon pote',
+        'poing',
+        'poing de face',
+        'serrer'
     ],
     '🤛{{skin_tone}}': [
         'Bump du poing gauche',
-        ':left_fist_bump:'
+        ':left_fist_bump:',
+        'fistbump',
+        'gauche',
+        'main',
+        'poing',
+        'poing à gauche'
     ],
     '🤜{{skin_tone}}': [
         'Bump du poing droit',
-        ':right_fist:bump:'
+        ':right_fist:bump:',
+        'droite',
+        'main',
+        'poing',
+        'poing à droite'
     ],
     '🤌{{skin_tone}}': [
         'Doigts pinçés',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Doigts'
+        'Doigts',
+        'agacement',
+        'argumentation',
+        'bout des doigts joints',
+        'geste',
+        'interrogation',
+        'main',
+        'parler avec les mains',
+        'patience',
+        'silence !'
     ],
     '👏{{skin_tone}}': [
         'Embrasement du panneau des mains',
@@ -9756,7 +17222,16 @@ emojis_language[lang][12] = {
         'Clap',
         'Clapage',
         'Clapet de golf',
-        'Cycle des applaudissements'
+        'Cycle des applaudissements',
+        'bien joué',
+        'bon travail',
+        'bravo',
+        'félicitations',
+        'formidable',
+        'geste',
+        'mains',
+        'mains qui applaudissent',
+        'super'
     ],
     '🙌{{skin_tone}}': [
         'Lever les deux mains en célébration',
@@ -9768,23 +17243,48 @@ emojis_language[lang][12] = {
         'Miracle du Festival',
         'Hallelujah',
         'Mains louées',
-        'Deux mains'
+        'Deux mains',
+        'air',
+        'geste',
+        'hourra',
+        'mains',
+        'mains en l’air',
+        'mains levées',
+        'youpi'
     ],
     '👐{{skin_tone}}': [
         'Ouvrir le panneau des mains',
         ':open_hands_sign:',
         'Câlin',
-        'Mains de Jazz'
+        'Mains de Jazz',
+        'main',
+        'mains écartées',
+        'mains ouvertes',
+        'ouvert'
     ],
     '🤲{{skin_tone}}': [
         'Palmiers ensemble',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'espérer',
+        'mains',
+        'paume contre paume doigts vers le haut',
+        'paumes des mains ensemble',
+        'prier',
+        'prière'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Poignée de main',
         ':handshake:',
-        'Secouement des mains'
+        'Secouement des mains',
+        'd’accord',
+        'main',
+        'mains',
+        'marché conclu',
+        'poignée',
+        'présentation',
+        'rencontre',
+        'serrer la main'
     ],
     '🙏{{skin_tone}}': [
         'Mains pliées',
@@ -9793,157 +17293,352 @@ emojis_language[lang][12] = {
         'S\'il vous plaît',
         'Prière',
         'Merci',
-        'Personne avec les mains pliées'
+        'Personne avec les mains pliées',
+        'demander',
+        'félicitations',
+        'mains',
+        'mains en prière',
+        'mains l’une contre l’autre',
+        'prier',
+        's’il te plaît',
+        's’il vous plaît',
+        'salut',
+        'se taper dans la main',
+        'tope là'
     ],
     '✍{{skin_tone}}': [
         'Main d\'écriture',
-        ':writing_hand:'
+        ':writing_hand:',
+        'écrire',
+        'main',
+        'main qui écrit'
     ],
     '🫱{{skin_tone}}': [
         'Main droite',
-        ':rightwards_hand:'
+        ':rightwards_hand:',
+        'droite',
+        'main vers la droite',
+        'serrer la main',
+        'tenir la main',
+        'vers la droite'
     ],
     '🫲{{skin_tone}}': [
         'Main gauche',
-        ':leftwards_hand:'
+        ':leftwards_hand:',
+        'gauche',
+        'main vers la gauche',
+        'serrer la main',
+        'tenir la main',
+        'vers la gauche'
     ],
     '🫳{{skin_tone}}': [
         'Main de la paume',
-        ':palm_down_hand:'
+        ':palm_down_hand:',
+        'chasser',
+        'choisir',
+        'faire partir',
+        'laisser tomber',
+        'main paume vers le bas',
+        'ouste',
+        'rejeter'
     ],
     '🫴{{skin_tone}}': [
         'Main paume vers le haut',
-        ':palm_up_hand:'
+        ':palm_up_hand:',
+        'appeler de la main',
+        'attirer',
+        'faire venir',
+        'offre'
     ],
     '🫰{{skin_tone}}': [
         'Livrez avec le doigt d\'index et le pouce croisé',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'amour',
+        'argent',
+        'cher',
+        'claquer des doigts',
+        'cœur',
+        'main avec index et pouce croisés'
     ],
     '🫵{{skin_tone}}': [
         'Indexer le pointage à la visionneuse',
-        ':index_pointing_at_the_viewer:'
+        ':index_pointing_at_the_viewer:',
+        'index pointant vers l’utilisateur',
+        'pointer',
+        'toi'
     ],
     '🫶{{skin_tone}}': [
         'Mains de cœur',
         ':heart_hands:',
-        'Amour'
+        'Amour',
+        'cœur',
+        'mains qui forment un cœur'
     ],
     '💪{{skin_tone}}': [
         'Biceps Flexed',
         ':flexed_biceps:',
         'Muscles des bras flexibles',
         'Musle',
-        'Forte'
+        'Forte',
+        'bande dessinée',
+        'BD',
+        'biceps',
+        'bodybuilding',
+        'contracté',
+        'corps',
+        'culturisme',
+        'entraînement',
+        'exercice',
+        'force',
+        'haltérophilie',
+        'muscle',
+        'muscles',
+        'soulever'
     ],
     '🦵{{skin_tone}}': [
         'Jambe',
-        ':leg:'
+        ':leg:',
+        'coup de pied',
+        'cuisse',
+        'genou',
+        'genou fléchi',
+        'genoux',
+        'membre',
+        'pied'
     ],
     '🦶{{skin_tone}}': [
         'Pied',
-        ':foot:'
+        ':foot:',
+        'cheville',
+        'coup de pied',
+        'pas lourd'
     ],
     '👂{{skin_tone}}': [
         'Oreille',
         ':ear:',
         'Oreilles',
         'Audience',
-        'Écoute'
+        'Écoute',
+        'corps',
+        'écouter',
+        'entendre',
+        'ouïe',
+        'son'
     ],
     '👃{{skin_tone}}': [
         'Nez',
         ':nose:',
         'Imbriquer',
         'Sniffage',
-        'Stinky'
+        'Stinky',
+        'corps',
+        'narines',
+        'odeur',
+        'sentir'
     ],
     '🦻{{skin_tone}}': [
         'Oreille avec aide auditive',
-        ':ear_with_hearing_aid:'
+        ':ear_with_hearing_aid:',
+        'accessibilité',
+        'handicap',
+        'malentendant',
+        'oreille appareillée',
+        'prothèse auditive',
+        'sonotone',
+        'sourd',
+        'surdité'
     ],
     '🧠': [
         'Cerveau',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'intelligent',
+        'intelligente'
     ],
     '🦷': [
         'Dent',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'carie',
+        'dentiste',
+        'émail diamant'
     ],
     '👀': [
         'Yeux',
         ':eyes:',
         'Boules d\'yeux',
         'Yeux bouleversants',
-        'Yeux sages'
+        'Yeux sages',
+        'chercher',
+        'corps',
+        'coup d’œil',
+        'œil',
+        'regarder',
+        'visage',
+        'voir'
     ],
     '👁️': [
         'Oeil',
         ':eye:',
-        'Œil unique'
+        'Œil unique',
+        'corps',
+        'œil'
     ],
     '👅': [
         'Sortie de la langue',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'corps',
+        'langue',
+        'lécher'
     ],
     '👄': [
         'Bouche',
         ':mouth:',
         'Lèvres embrassantes',
         'Lèvres',
-        ':red:'
+        ':red:',
+        'baiser',
+        'beauté',
+        'bise',
+        'bisou',
+        'corps',
+        'embrasser',
+        'rouge à lèvres'
     ],
     '🫦': [
         'lèvres mordantes',
         ':biting_lip:',
         'Lèvres',
-        ':red:'
+        ':red:',
+        'anxieux',
+        'flirt',
+        'inquiet',
+        'lèvre mordue',
+        'lèvres qui se mordent',
+        'mal à l’aise',
+        'nerveux'
     ],
     '🫀': [
         'Cœur anatomique',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomie',
+        'battement de coeur',
+        'battements',
+        'cardiologie',
+        'cœur',
+        'organe',
+        'pouls',
+        'pulsation'
     ],
     '🫁': [
         'Poumons',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'anatomie',
+        'expiration',
+        'inspiration',
+        'organe',
+        'respiration',
+        'respirer',
+        'souffle'
     ],
     '🦾': [
         'Bras mécanique',
         ':mechanical_arm:',
         'Forte',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilité',
+        'bras',
+        'bras robot',
+        'handicap',
+        'prothèse',
+        'prothèse de bras'
     ],
     '🦿': [
         'Jambe mécanique',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilité',
+        'handicap',
+        'jambe artificielle',
+        'jambe robot',
+        'prothèse',
+        'prothèse de jambe'
     ],
     '💅{{skin_tone}}': [
         'Pointe polonaise',
         ':nail_polish:',
         'Doigts',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'cosmétiques',
+        'manucure',
+        'maquillage',
+        'peu importe',
+        's’ennuyer',
+        'vernis à ongles'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Caméra du téléphone',
-        'Main de Selfie'
+        'Main de Selfie',
+        'appareil photo',
+        'photo',
+        'téléphone'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Main qui pousse vers la droite',
+        ':rightwards_pushing_hand:',
+        'arrêter',
+        'attendre',
+        'bloquer',
+        'droite',
+        'halte',
+        'high five',
+        'main',
+        'pousser',
+        'refuser',
+        'stop',
+        'tape m’en cinq',
+        'top là'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Main qui pousse vers la gauche',
+        ':leftwards_pushing_hand:',
+        'arrêter',
+        'attendre',
+        'bloquer',
+        'gauche',
+        'halte',
+        'high five',
+        'main',
+        'pousser',
+        'refuser',
+        'stop',
+        'tape m’en cinq',
+        'top là'
+    ],
+    '🫆': [
+        'Empreinte digitale',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'dermatoglyphe',
+        'données biométriques',
+        'identité',
+        'sécurité'
     ]
 };
 /*other*/
@@ -9953,22 +17648,50 @@ emojis_language[lang][13] = {
         ':pile_of_poo:',
         'Terre de chien',
         'Crotte souriante',
-        ':brown:'
+        ':brown:',
+        'bande dessinée',
+        'BD',
+        'caca',
+        'crotte',
+        'dessin',
+        'excrément',
+        'odeur',
+        'popo',
+        'puer',
+        'sentir mauvais',
+        'tas de crotte',
+        'visage'
     ],
     '💋': [
         'Marque Baiser',
         ':kiss_mark:',
         'Lèvres embrassantes',
-        ':red:'
+        ':red:',
+        'baiser',
+        'bise',
+        'bisou',
+        'bouche',
+        'embrasser',
+        'lèvres',
+        'rendez-vous',
+        'rouge',
+        'sexy',
+        'trace de rouge à lèvres'
     ],
     '🦴': [
         'Os',
-        ':bone:'
+        ':bone:',
+        'chien',
+        'halloween',
+        'squelette'
     ],
     '🧳': [
         'Bagages',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'bagage',
+        'valise',
+        'voyage'
     ],
     '🌂': [
         'Parapluie fermé',
@@ -9976,49 +17699,87 @@ emojis_language[lang][13] = {
         'Parapluie réduit',
         'Parapluie rose',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'météo',
+        'parapluie',
+        'pluie'
     ],
     '☂️': [
         'Parapluie',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'parapluie ouvert',
+        'pluie'
     ],
     '☔': [
         'Parapluie avec gouttes de pluie',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Pluie',
-        'Rainy'
+        'Rainy',
+        'gouttes',
+        'météo',
+        'parapluie',
+        'parapluie avec gouttes'
     ],
     '🧵': [
         'Slot de fil de discussion',
-        ':spool_of_thread:'
+        ':spool_of_thread:',
+        'aiguille',
+        'bobine',
+        'bobine de fil',
+        'coudre',
+        'couture',
+        'ficelle',
+        'fil'
     ],
     '🧶': [
         'Balle de Yarn',
-        ':ball_of_yarn:'
+        ':ball_of_yarn:',
+        'boule',
+        'crochet',
+        'fil',
+        'laine',
+        'pelote',
+        'tricot'
     ],
     '💄': [
-        'Lipstick',
+        'Rouge à lèvres',
         ':lipstick:',
         'Glose des lèvres',
         'Maquillage',
-        ':red:'
+        ':red:',
+        'cosmétiques',
+        'rendez-vous'
     ],
     '💍': [
         'Sonnerie',
         ':ring:',
         'Bague en Diamant',
-        'Bague d\'engagement'
+        'Bague d\'engagement',
+        'alliance',
+        'amour',
+        'bague',
+        'brillant',
+        'diamant',
+        'étincelant',
+        'fiançailles',
+        'mariage',
+        'solitaire'
     ],
     '💎': [
         'Gemme',
         ':gem_stone:',
         'Diamant',
-        'Gemme',
-        'Gemme',
         'Bijoux',
-        ':blue:'
+        ':blue:',
+        'argent',
+        'bijou',
+        'fiançailles',
+        'joyau',
+        'mariage',
+        'pierre précieuse',
+        'romantique'
     ],
     '💥': [
         'Symbole de collision',
@@ -10027,13 +17788,28 @@ emojis_language[lang][13] = {
         'Éclater',
         'Impact',
         'Étincelle rouge',
-        'Explosion'
+        'Explosion',
+        'bande dessinée',
+        'BD',
+        'bombe',
+        'boum',
+        'collision',
+        'détonation',
+        'étincelles'
     ],
     '💫': [
         'Symbole étourdissant',
         ':dizzy_symbol:',
         'Cercle et étoile',
-        ':yellow:'
+        ':yellow:',
+        'bande dessinée',
+        'BD',
+        'étincelles',
+        'étoile',
+        'étoile filante',
+        'étourdissement',
+        'tournis',
+        'voir des étoiles'
     ],
     '💦': [
         'Symbole de la sueur éclaboussante',
@@ -10042,7 +17818,17 @@ emojis_language[lang][13] = {
         'Pleins d\'appâts',
         'Éclaboussure d\'eau',
         'Gouttes d\'eau',
-        ':blue:'
+        ':blue:',
+        'bande dessinée',
+        'BD',
+        'eau',
+        'éclabousser',
+        'éclaboussures',
+        'effort',
+        'entraînement',
+        'gouttes',
+        'gouttes de sueur',
+        'sueur'
     ],
     '💨': [
         'Absent',
@@ -10052,7 +17838,18 @@ emojis_language[lang][13] = {
         'Vaporisation',
         'Vent',
         'Symbole du tableau de bord',
-        'Rafale de vent'
+        'Rafale de vent',
+        'bande dessinée',
+        'BD',
+        'décamper',
+        'déguerpir',
+        'détaler',
+        'filer',
+        'fumée',
+        'nuage',
+        'partir en courant',
+        'pet',
+        'vite'
     ],
     '🌬️': [
         'Visage du vent',
@@ -10060,7 +17857,13 @@ emojis_language[lang][13] = {
         'Vent soufflant',
         'Nature Mère',
         'Visage soufflant du vent',
-        ':white:'
+        ':white:',
+        'météo',
+        'nuage',
+        'souffle',
+        'vent',
+        'vent avec visage',
+        'visage'
     ],
     '🐾': [
         'Impressions de pattes',
@@ -10068,14 +17871,20 @@ emojis_language[lang][13] = {
         'Impression de pattes de chat',
         'Impression de pattes de chien',
         'Impression de pattes de chats',
-        'Impression de pattes de chiot'
+        'Impression de pattes de chiot',
+        'empreintes',
+        'empreintes d’animaux',
+        'empreintes de pattes',
+        'pattes'
     ],
     '🕸️': [
         'Toile d\'araignée',
         ':spider_web:',
         'Toile oblique',
         'Web',
-        'Toile d\'araignée'
+        'araignée',
+        'toile',
+        'toile d’araignée'
     ],
     '🦠': [
         'Microbe',
@@ -10086,11 +17895,25 @@ emojis_language[lang][13] = {
         'Germe',
         'Microorganisme',
         'Virus',
-        ':green:'
+        ':green:',
+        'amibe',
+        'bactérie',
+        'biologie',
+        'phagocytose',
+        'pseudopode',
+        'science'
     ],
     '💐': [
         'Bouquet de fleurs',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'amoureux',
+        'anniversaire',
+        'bouquet',
+        'fleur',
+        'fleurs',
+        'plante',
+        'rendez-vous',
+        'roses'
     ],
     '🌍': [
         'Globe montrant Europe-Afrique',
@@ -10101,7 +17924,12 @@ emojis_language[lang][13] = {
         'Planète',
         'Monde',
         'Globe montrant l\'Europe et l\'Afrique',
-        ':blue:'
+        ':blue:',
+        'afrique',
+        'espace',
+        'europe',
+        'globe présentant l’Europe et l’Afrique',
+        'globe tourné sur l’Afrique et l’Europe'
     ],
     '🌎': [
         'Globe Show Americas',
@@ -10111,7 +17939,11 @@ emojis_language[lang][13] = {
         'Globe',
         'Planète',
         'Monde',
-        ':blue:'
+        ':blue:',
+        'amérique',
+        'espace',
+        'globe présentant l’Amérique',
+        'globe tourné sur les Amériques'
     ],
     '🌏': [
         'Globe montrant l\'Asie-Australie',
@@ -10122,14 +17954,25 @@ emojis_language[lang][13] = {
         'Planète',
         'Monde',
         'Globe montrant l\'Asie et l\'Australie',
-        ':blue:'
+        ':blue:',
+        'asie',
+        'australie',
+        'espace',
+        'globe présentant l’Asie et l’Australie',
+        'globe tourné sur l’Asie et l’Australie'
     ],
     '🌐': [
         'Globe avec Meridians',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'globe avec méridiens',
+        'globe terrestre',
+        'méridiens',
+        'monde',
+        'net',
+        'toile'
     ],
     '🌑': [
         'Nouveau symbole de lune',
@@ -10137,54 +17980,102 @@ emojis_language[lang][13] = {
         'Lune Sombre',
         'Lune des ombres',
         'Éclipse solaire',
-        ':black:'
+        ':black:',
+        'espace',
+        'lune',
+        'nouvelle lune',
+        'sombre'
     ],
     '🌒': [
         'Symbole de lune du Croissant de Lune',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'espace',
+        'lune',
+        'lune croissante',
+        'nuit'
     ],
     '🌓': [
         'Symbole du premier quart de lune',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'espace',
+        'lune',
+        'nuit',
+        'premier quartier',
+        'premier quartier de lune',
+        'quartier'
     ],
     '🌔': [
         'Symbole de la lune Gibbeuse cireuse',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'croissant',
+        'espace',
+        'gibbeux',
+        'lune',
+        'lune gibbeuse croissante',
+        'nuit'
     ],
     '🌕': [
         'Symbole de la pleine lune',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'espace',
+        'lune',
+        'nuit',
+        'pleine lune'
     ],
     '🌖': [
         'Symbole de la Lune Gibbous Waning',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'décroissant',
+        'espace',
+        'gibbeux',
+        'lune',
+        'lune gibbeuse décroissante',
+        'nuit'
     ],
     '🌗': [
         'Symbole du dernier quart de lune',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'dernier quartier',
+        'dernier quartier de lune',
+        'espace',
+        'lune',
+        'quartier'
     ],
     '🌘': [
         'Symbole du Croissant de Lune Waning',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'croissant',
+        'croissant de lune',
+        'espace',
+        'lune',
+        'lune décroissante',
+        'lune descendante',
+        'nuit'
     ],
     '🌙': [
         'Lune du Croissant de Lune',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'croissant',
+        'croissant de lune',
+        'espace',
+        'lune',
+        'nuit',
+        'Ramadan'
     ],
     '🌚': [
         'Nouvelle lune avec visage',
@@ -10194,7 +18085,12 @@ emojis_language[lang][13] = {
         'Lune de Molester',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'espace',
+        'lune',
+        'nouvelle lune à visage',
+        'nuit',
+        'visage'
     ],
     '🌝': [
         'Pleine Lune avec visage',
@@ -10202,19 +18098,42 @@ emojis_language[lang][13] = {
         'Moonface',
         'Émoticône de la Lune',
         'Lune souriante',
-        ':yellow:'
+        ':yellow:',
+        'lune',
+        'lune à visage',
+        'nuit',
+        'pleine lune',
+        'sourire',
+        'visage'
     ],
     '🌛': [
         'Premier quart de lune avec visage',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'croissant de lune',
+        'espace',
+        'lune',
+        'lune à visage',
+        'nuit',
+        'premier quartier de lune',
+        'premier quartier de lune avec visage',
+        'quartier',
+        'visage'
     ],
     '🌜': [
         'Dernier quart de lune avec visage',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'croissant de lune',
+        'dernier quartier de lune',
+        'dernier quartier de lune avec visage',
+        'lune',
+        'lune à visage',
+        'nuit',
+        'quartier',
+        'visage'
     ],
     '🌞': [
         'Soleil avec visage',
@@ -10222,39 +18141,76 @@ emojis_language[lang][13] = {
         'Émoticône du Soleil',
         'Sunface',
         'Soleil souriant',
-        ':yellow:'
+        ':yellow:',
+        'chaleur',
+        'chaud',
+        'éclatant',
+        'ensoleillé',
+        'jour',
+        'lumière',
+        'météo',
+        'plage',
+        'rayon de soleil',
+        'soleil',
+        'soleil à visage'
     ],
     '☀️': [
         'Dim',
         ':sun:',
         'Éclat du soleil',
-        ':yellow:'
+        ':yellow:',
+        'beau temps',
+        'brillant',
+        'espace',
+        'grand soleil',
+        'météo',
+        'rayons',
+        'soleil'
     ],
     '⭐': [
         'Étoiles',
         ':star:',
         'Étoile blanche moyenne',
-        ':yellow:'
+        ':yellow:',
+        'astronomie',
+        'étoile',
+        'nuit'
     ],
     '🌟': [
         'Étoile rayonnante',
         ':glowing_star:',
         'Étoile brillante',
-        ':yellow:'
+        ':yellow:',
+        'éclat',
+        'étincelant',
+        'étincelle',
+        'étoile',
+        'nuit',
+        'nuit étoilée',
+        'succès'
     ],
     '☁️': [
         'Nuage',
         ':cloud:',
         'Nuageux',
         'Overcast',
-        ':white:'
+        ':white:',
+        'gris',
+        'météo'
     ],
     '⛅': [
         'Soleil Derrière le nuage',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'caché',
+        'météo',
+        'nuage',
+        'nuageux',
+        'soleil',
+        'soleil derrière les nuages',
+        'soleil derrière nuages'
     ],
     '⛈️': [
         'Nuage avec foudre et pluie',
@@ -10262,7 +18218,13 @@ emojis_language[lang][13] = {
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Nuage de tonnerre et pluie',
-        ':white:'
+        ':white:',
+        'éclair',
+        'météo',
+        'nuage',
+        'nuage avec éclair et pluie',
+        'orage',
+        'pluie'
     ],
     '🌤️': [
         'Soleil blanc avec petit nuage',
@@ -10271,13 +18233,25 @@ emojis_language[lang][13] = {
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'caché',
+        'météo',
+        'nuage',
+        'soleil',
+        'soleil derrière petit nuage',
+        'soleil derrière un petit nuage'
     ],
     '🌥️': [
         'Soleil Derrière le grand nuage',
         ':sun_behind_large_cloud:',
         'Soleil blanc Derrière le nuage',
-        ':white:'
+        ':white:',
+        'caché',
+        'météo',
+        'nuage',
+        'soleil',
+        'soleil derrière gros nuage',
+        'soleil derrière un gros nuage'
     ],
     '🌦️': [
         'Le soleil blanc derrière le nuage avec la pluie',
@@ -10285,34 +18259,71 @@ emojis_language[lang][13] = {
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'caché',
+        'gouttes',
+        'météo',
+        'nuage',
+        'pluie',
+        'soleil',
+        'soleil derrière un nuage',
+        'soleil derrière un nuage de pluie'
     ],
     '🌧️': [
         'Nuage avec pluie',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'averse',
+        'gouttes',
+        'mauvais temps',
+        'météo',
+        'nuage',
+        'nuage de pluie',
+        'pluie'
     ],
     '🌨️': [
         'Nuage avec neige',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'flocons',
+        'froid',
+        'hiver',
+        'météo',
+        'neige',
+        'nuage',
+        'nuage de neige'
     ],
     '🌩️': [
         'Nuage avec la foudre',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'éclair',
+        'nuage',
+        'nuage avec éclair',
+        'nuage avec un éclair',
+        'orage',
+        'orageux',
+        'temps'
     ],
     '🌪️': [
         'Tornade',
         ':tornado:',
-        'Nuage avec Tornade'
+        'Nuage avec Tornade',
+        'cyclone',
+        'météo',
+        'nuage',
+        'tourbillon'
     ],
     '🌫️': [
-        'Fog',
+        'Brouillard',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'brume',
+        'fog',
+        'météo',
+        'nuage'
     ],
     '🌈': [
         'Arc en Ciel',
@@ -10320,14 +18331,26 @@ emojis_language[lang][13] = {
         'Fierté Gay',
         'Arc en Ciel Primaire',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'arc-en-ciel',
+        'bisexuelle',
+        'Gay Pride',
+        'homosexuelle',
+        'lesbienne',
+        'LGBTQIA',
+        'météo',
+        'nature',
+        'pluie',
+        'transgenre'
     ],
     '❄️': [
         'Flocon de neige',
         ':snowflake:',
         'Neige',
-        'Neige',
-        ':white:'
+        ':white:',
+        'flocon',
+        'froid',
+        'météo'
     ],
     '🌀': [
         'Cyclone',
@@ -10335,20 +18358,33 @@ emojis_language[lang][13] = {
         'Ouragan',
         'Spirale',
         'Tourbillon',
-        'Tornade'
+        'Tornade',
+        'typhon',
+        'vertige'
     ],
     '⚡': [
         'Panneau à haute tension',
         ':high_voltage_sign:',
         'Éclair',
         'Éclair de tonnerre',
-        'Tension élevée'
+        'Tension élevée',
+        'courant',
+        'danger',
+        'électricité',
+        'haute tension',
+        'nature',
+        'orage',
+        'symbole haute tension',
+        'tension',
+        'vitesse'
     ],
     '☃️': [
         'Bonhomme de neige',
         ':snowman:',
         'Bonhomme de neige avec flocons',
-        ':white:'
+        ':white:',
+        'flocons',
+        'neige'
     ],
     '⛄': [
         'Bonhomme de neige sans neige',
@@ -10357,11 +18393,16 @@ emojis_language[lang][13] = {
         'Bonhomme de neige givré',
         'Olaf',
         'Bonhomme de neige',
-        ':white:'
+        ':white:',
+        'bonhomme de neige sans flocons',
+        'froid',
+        'neige'
     ],
     '☄️': [
         'Comète',
-        ':comet:'
+        ':comet:',
+        'espace',
+        'météore'
     ],
     '🔥': [
         'Feu',
@@ -10370,21 +18411,55 @@ emojis_language[lang][13] = {
         'Chaud',
         'Lit',
         'Série instantanée',
-        ':red:'
+        ':red:',
+        'allumer',
+        'brûler',
+        'fournaise',
+        'incendie'
     ],
     '💧': [
-        'Droplet',
+        'Goutte d’eau',
         ':droplet:',
         'Eau',
         'Goutte d\'eau',
-        ':blue:'
+        ':blue:',
+        'BD',
+        'froid',
+        'goutte',
+        'larme',
+        'météo',
+        'nature',
+        'pluie',
+        'sueurs froides',
+        'tristesse'
     ],
     '✨': [
         'Étincelles',
         ':sparkles:',
         'Paillette',
         'Shiny',
-        'Nouveau'
+        'Nouveau',
+        '*',
+        'étoile',
+        'étoiles',
+        'magie',
+        'nuit',
+        'nuit étoilée',
+        'scintiller'
+    ],
+    '🫟': [
+        'Éclaboussure',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'peinture',
+        'tache'
     ],
     '🌊': [
         'Vague d\'eau',
@@ -10392,53 +18467,93 @@ emojis_language[lang][13] = {
         'Plage',
         'Vague de l\'océan',
         'La mer',
-        ':blue:'
+        ':blue:',
+        'eau',
+        'Kanagawa',
+        'lame',
+        'large',
+        'marée',
+        'mer',
+        'nature',
+        'océan',
+        'remous',
+        'rouleau',
+        'surf',
+        'vague'
     ],
     '🎄': [
         'Arbre de Noël',
         'arborescence',
         'Noël',
-        'Arbre de Noël',
-        ':green:'
+        ':green:',
+        'arbre',
+        'fête',
+        'fêtes',
+        'guirlandes',
+        'sapin de Noël'
     ],
     '🎃': [
         'Citrouille-Lanterne',
         'format@@0 jack_o_lantern',
         'Halloween',
         'Citrouille',
-        ':orange:'
+        ':orange:',
+        'lanterne'
     ],
     '🌻': [
         'Tournesol',
         ':sunflower:',
         'Fleur jaune',
-        ':yellow:'
+        ':yellow:',
+        'champs',
+        'fleur',
+        'plante',
+        'soleil'
     ],
     '🌼': [
-        'Blossom',
+        'Bourgeon',
         ':blossom:',
         'Fleur florissante',
         'Daisy',
         'Fleur jaune',
-        ':yellow:'
+        ':yellow:',
+        'bouton d’or',
+        'dent-de-lion',
+        'fleur',
+        'pissenlit',
+        'plante',
+        'printemps'
     ],
     '🌷': [
-        'Tulip',
+        'Tulipe',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'bourgeon',
+        'fleur',
+        'plante',
+        'printemps'
     ],
     '🌹': [
         'Fleur de rose',
         ':rose_flower:',
         'Rose Rouge',
-        ':red:'
+        ':red:',
+        'amour',
+        'beauté',
+        'fleur',
+        'plante',
+        'rose',
+        'rouge',
+        'Saint-Valentin'
     ],
     '☘️': [
         'Pierre de chamane',
         ':shamrock:',
         'Trèfle',
         'Fièvre du trésor',
-        ':green:'
+        ':green:',
+        'Irlande',
+        'plante'
     ],
     '🍀': [
         'Trèfle à quatre feuilles',
@@ -10447,14 +18562,25 @@ emojis_language[lang][13] = {
         'L\'Irlande',
         'Chanceux',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        'chance',
+        'feuilles',
+        'Irlande',
+        'plante',
+        'porte-bonheur',
+        'quatre'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Fleur de cerisier',
         ':cherry_blossom:',
         'Fleur rose',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'bourgeon',
+        'fleur',
+        'plante',
+        'printemps'
     ],
     '💮': [
         'Fleur blanche',
@@ -10462,18 +18588,39 @@ emojis_language[lang][13] = {
         'Cherry Blossom',
         'Papier Doly',
         'Tampon bien fait',
-        ':white:'
+        ':white:',
+        'fleur'
     ],
     '🌺': [
         'Hibiscus',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'fleur',
+        'plante'
     ],
     '🏵️': [
         'Rosette',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'plante'
+    ],
+    '🥀': [
+        'Fleur fanée',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'fanée',
+        'fleur',
+        'mort',
+        'rose'
     ],
     '🌱': [
         'Graine',
@@ -10481,45 +18628,105 @@ emojis_language[lang][13] = {
         'Printemps',
         'Sprout',
         'Propulsion',
-        ':green:'
+        ':green:',
+        'germe',
+        'jeune plant',
+        'jeune pousse',
+        'plante',
+        'plantule',
+        'pousser',
+        'semis'
     ],
     '🌲': [
         'Arbre vert éternel',
         ':evergreen_tree:',
         'Arbre du sapin',
         'Pin',
-        ':green:'
+        ':green:',
+        'arbre',
+        'conifère',
+        'feuilles persistantes',
+        'forêt',
+        'plante',
+        'sapin',
+        'sapin de Noël'
     ],
     '🌳': [
         'Arbre décimal',
         ':deciduous_tree:',
         'Arbre arrondi',
-        ':green:'
+        ':green:',
+        'arbre',
+        'arbre à feuilles caduques',
+        'feuilles caduques',
+        'feuillu',
+        'forêt',
+        'nature',
+        'plante'
+    ],
+    '🪾': [
+        'Arbre sans feuille',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'aride',
+        'hiver',
+        'sécheresse'
     ],
     '🌴': [
         'Palmier',
         ':palm_tree:',
         'Arbre de noix de coco',
-        ':green:'
+        ':green:',
+        'arbre',
+        'cocotier',
+        'plage',
+        'plante',
+        'tropical',
+        'tropiques'
     ],
     '🎋': [
         'Arbre de Tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Arbre de vœux'
+        'Arbre de vœux',
+        'arbre',
+        'arbre à vœux',
+        'fête',
+        'Japon',
+        'prières',
+        'vœux'
     ],
     '🎍': [
         'Décoration de pin',
         ':pine_decoration:',
         'Bambou',
         'Kadomatsu',
-        'Décoration du Nouvel An'
+        'Décoration du Nouvel An',
+        'bambou décoratif',
+        'fête',
+        'japonais',
+        'plante'
     ],
     '🌵': [
         'Cactus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'désert',
+        'épines',
+        'nature',
+        'piquant',
+        'plante',
+        'sécheresse'
     ],
     '🌾': [
         'Feuille de riz',
@@ -10527,14 +18734,21 @@ emojis_language[lang][13] = {
         'Rogner',
         'Fermeture',
         'Blé',
-        'Oreille de riz'
+        'Oreille de riz',
+        'grain',
+        'plant de riz',
+        'plante',
+        'riz'
     ],
     '🌿': [
         'Herbe',
         ':herb:',
         'Rogner',
         'Plante',
-        ':green:'
+        ':green:',
+        'arbre',
+        'feuille',
+        'feuilles'
     ],
     '🍁': [
         'Feuille d\'érable',
@@ -10542,7 +18756,12 @@ emojis_language[lang][13] = {
         'Le Canada',
         'Canadien',
         'Érable',
-        ':brown:'
+        ':brown:',
+        'automne',
+        'feuille',
+        'feuille d’érable',
+        'feuille morte',
+        'tomber'
     ],
     '🍂': [
         'Feuille tombée',
@@ -10550,9 +18769,13 @@ emojis_language[lang][13] = {
         'Feuille d\'automne',
         'Feuilles d\'automne',
         'Feuilles marron',
-        'Feuilles d\'automne',
         'Feuilles tombées',
-        ':brown:'
+        ':brown:',
+        'automne',
+        'feuille',
+        'feuille morte',
+        'feuilles mortes',
+        'tomber'
     ],
     '🍃': [
         'Feuille flottant dans le vent',
@@ -10560,17 +18783,35 @@ emojis_language[lang][13] = {
         ':leaves:',
         'Feuilles Vertes',
         'Printemps',
-        ':green:'
+        ':green:',
+        'bourrasque',
+        'feuille',
+        'feuille virevoltante',
+        'souffle',
+        'tourbillon de feuilles',
+        'vent',
+        'virevolter'
     ],
     '🪴': [
         'Plante en pot',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'décoration',
+        'ennuyeux',
+        'faire pousser',
+        'intérieur',
+        'nature',
+        'plante',
+        'pousser',
+        'prendre soin'
     ],
     '🪸': [
         'Corail',
         ':coral:',
-        'Changement climatique'
+        'Changement climatique',
+        'océan',
+        'réchauffement climatique',
+        'récif'
     ],
     '🪷': [
         'Lotus',
@@ -10578,74 +18819,145 @@ emojis_language[lang][13] = {
         'Pureté',
         'Beauté',
         'Calme',
-        'Sérénité'
+        'Sérénité',
+        'bouddhisme',
+        'fleur',
+        'hindouisme'
     ],
     '🪻': [
-        'Hyacinth',
+        'Jacinthe',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'fleur',
+        'fleurir',
+        'indigo',
+        'lavande',
+        'lilas',
+        'lupin',
+        'mauve',
+        'muflier',
+        'plante',
+        'printemps',
+        'violet'
     ],
     '🫛': [
-        'Pea Pod',
+        'Cosse de petits pois',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'cosse',
+        'edamame',
+        'fève',
+        'haricot',
+        'légume',
+        'légumineuse',
+        'pois',
+        'soja'
     ],
     '🫚': [
-        'Ginger root',
+        'Racine de gingembre',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'bière',
+        'épice',
+        'gingembre',
+        'naturel',
+        'racine',
+        'santé'
     ],
     '🔑': [
         'Clés',
         ':key:',
         'Clé d\'Or',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'clé',
+        'mot de passe',
+        'ouvrir',
+        'serrure'
     ],
     '🗝️': [
         'Ancienne clé',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'clé',
+        'clé ancienne',
+        'fermer',
+        'indice',
+        'serrure',
+        'verrouiller'
     ],
     '🔨': [
         'Marteau',
         ':hammer:',
         'Marteau de griffe',
         'Handyman',
-        'Outil'
+        'Outil',
+        'réparer',
+        'travaux'
     ],
     '⛏️': [
         'Choisir',
         ':pick:',
-        'Pioche'
+        'Pioche',
+        'mine',
+        'outil'
     ],
     '🪓': [
         'Hache',
         ':axe:',
-        'pompier'
+        'pompier',
+        'bois',
+        'bûcheron',
+        'fendre',
+        'hachette'
     ],
     '🪚': [
         'Scie de menuiserie',
-        ':carpentry_saw:'
+        ':carpentry_saw:',
+        'bois',
+        'outil',
+        'scie',
+        'scie à bois',
+        'scie égoïne',
+        'scier'
     ],
     '🪛': [
         'Tournevis',
-        ':screwdriver:'
+        ':screwdriver:',
+        'outil',
+        'outillage',
+        'vis'
     ],
     '🪝': [
         'Crochet',
-        ':hook:'
+        ':hook:',
+        'accrocher',
+        'appâter',
+        'attraper',
+        'capitaine',
+        'ferrer',
+        'hameçon',
+        'hameçonner'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Ventouse',
+        ':plunger:',
+        'bouché',
+        'déboucheur',
+        'dégorgement',
+        'outil',
+        'plombier',
+        'succion',
+        'toilettes'
     ],
     '🪣': [
         'Seau',
-        ':bucket:'
+        ':bucket:',
+        'conteneur',
+        'plage'
     ],
     '🔩': [
         'Écrou et rouleau',
@@ -10653,7 +18965,12 @@ emojis_language[lang][13] = {
         'Bolt',
         'Vis',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'boulon',
+        'écrou',
+        'outil',
+        'travaux',
+        'vis et écrou'
     ],
     '🗜️': [
         'Ramper',
@@ -10662,66 +18979,116 @@ emojis_language[lang][13] = {
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'compresser',
+        'comprimer',
+        'outil',
+        'serre-joint',
+        'serre-joints'
     ],
     '🔒': [
         'Verrouillé',
         ':locked:',
         'Verrouillage fermé',
-        'Verrouillage'
+        'Verrouillage',
+        'cadenas',
+        'cadenas fermé',
+        'privé',
+        'verrouiller'
     ],
     '🔓': [
         'Déverrouillé',
         ':unlocked:',
         'Ouvrir le cadenas',
-        'Verrouillage Ouvert'
+        'Verrouillage Ouvert',
+        'cadenas',
+        'déverrouiller',
+        'ouvert',
+        'ouvrir'
     ],
     '🔏': [
         'Verrouillé avec stylo',
         ':locked_with_pen:',
         'Verrouiller et stylo',
         'Verrouiller avec le stylet Fontaine',
-        'Verrouiller avec stylo encre'
+        'Verrouiller avec stylo encre',
+        'cadenas avec un stylo plume',
+        'cadenas fermé avec stylo',
+        'confidentiel',
+        'privé',
+        'stylo plume',
+        'verrouillé'
     ],
     '🔐': [
         'Verrouillé avec la clé',
         ':locked_with_key:',
-        'Verrouillage fermé avec clé'
+        'Verrouillage fermé avec clé',
+        'cadenas',
+        'cadenas avec une clé',
+        'cadenas fermé avec clé',
+        'clé',
+        'fermé',
+        'privé',
+        'sécurisé',
+        'verrouillé'
     ],
     '🗡️': [
-        'Dagger',
+        'Dague',
         ':dagger:',
         'Arme de couteau',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arme',
+        'couteau',
+        'poignard'
     ],
     '⚔️': [
         'Épées croisées',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arme',
+        'armes',
+        'croisées',
+        'épées'
     ],
     '🔫': [
-        'Pistol',
+        'Pistolet à eau',
         ':pistol:',
         'Fusil',
         'Revolver',
         'Canon d\'écureuil',
-        'Pistolet à eau',
-        'Pistolet d\'eau'
+        'Pistolet d\'eau',
+        'arme',
+        'arme à feu',
+        'flingue',
+        'pistolet'
     ],
     '🧰': [
         'Boîte à outils',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'caisse à outils',
+        'coffre',
+        'mécanique',
+        'mécano',
+        'outil',
+        'outils'
     ],
     '🧲': [
         'Aimant',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'aimanter',
+        'attirer',
+        'attraction',
+        'fer à cheval',
+        'magnet',
+        'magnétique',
+        'positif négatif'
     ],
     '💉': [
-        'Syringe',
+        'Seringue',
         ':syringe:',
         'Donation de sang',
         'Test sanguin',
@@ -10729,51 +19096,99 @@ emojis_language[lang][13] = {
         'Vaccination',
         'Sang',
         'malade',
-        'ill'
+        'ill',
+        'docteur',
+        'médecine',
+        'piqûre',
+        'vaccin'
     ],
     '🧬': [
         'ADN',
         ':dna:',
-        'ADN double hélix'
+        'ADN double hélix',
+        'biologie',
+        'biologiste',
+        'évolution',
+        'gène',
+        'génétique',
+        'science',
+        'vie'
     ],
     '🧪': [
         'Tube de test',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'chimie',
+        'chimiste',
+        'expérience',
+        'expérimentation',
+        'labo',
+        'laboratoire',
+        'réaction',
+        'science',
+        'sciences',
+        'tube à essai'
     ],
     '🛏️': [
         'Lit',
         ':bed:',
-        'Chambre à coucher'
+        'Chambre à coucher',
+        'dormir',
+        'hôtel'
     ],
     '🛋️': [
         'Canapé et Lampe',
         ':couch_and_lamp:',
         'Salon',
         'Réglages',
-        'Canapé'
+        'Canapé',
+        'canapé avec une lampe',
+        'lampe'
     ],
     '🪑': [
         'Chaise',
-        ':chair:'
+        ':chair:',
+        'assis',
+        'siège'
     ],
     '🚪': [
         'Porte',
         ':door:',
         'Chemin de la porte',
-        'Porte avant'
+        'Porte avant',
+        'placard',
+        'porte d’entrée'
     ],
     '🪟': [
         'Fenêtre',
-        ':window:'
+        ':window:',
+        'air frais',
+        'cadre',
+        'carreaux',
+        'ouverture',
+        'transparent',
+        'vitre',
+        'vue'
     ],
     '🪜': [
         'Échelle',
-        ':ladder:'
+        ':ladder:',
+        'ascension',
+        'barreau',
+        'échelon',
+        'escabeau',
+        'grimper',
+        'monter'
     ],
     '🪞': [
         'Miroir',
-        ':mirror:'
+        ':mirror:',
+        'beauté',
+        'glace',
+        'image',
+        'maquillage',
+        'psyché',
+        'reflet'
     ],
     '🚽': [
         'Toilette',
@@ -10782,78 +19197,147 @@ emojis_language[lang][13] = {
         'Loo',
         'Restructuration',
         'Toiles',
-        ':white:'
+        ':white:',
+        'cabinets',
+        'toilettes',
+        'WC'
     ],
     '🚿': [
         'Douche',
         ':shower:',
         'Tête de douche',
-        ':shower:'
+        'eau',
+        'pommeau de douche'
     ],
     '🛁': [
         'Baignoire',
         ':bathtub:',
         'Bain de bulles',
-        ':shower:'
+        ':shower:',
+        'bain',
+        'mousse'
     ],
     '🧴': [
         'Bouteille de lotion',
-        ':location_bottle:'
+        ':location_bottle:',
+        'après-shampoing',
+        'crème hydratante',
+        'crème pour le corps',
+        'crème solaire',
+        'flacon',
+        'hydratant',
+        'lotion',
+        'shampoing',
+        'shampooing'
     ],
     '🧷': [
         'Épingle de sécurité',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'couche',
+        'épingle à nourrice',
+        'épingle de nourrice',
+        'épingle de sûreté',
+        'imperdable',
+        'lange',
+        'punk rock'
     ],
     '🧺': [
         'Panier',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'agriculture',
+        'cueillette',
+        'lessive',
+        'linge',
+        'pique-nique'
     ],
     '🧻': [
         'Rouleau de Papier',
         ':roll_of_paper:',
         'Papier de toilette',
-        ':white:'
+        ':white:',
+        'essuie-tout',
+        'papier hygiénique',
+        'papier toilette',
+        'rouleau de pq'
     ],
     '🧼': [
         'Barre de savon',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bain',
+        'bulles',
+        'lavage',
+        'laver',
+        'me lave',
+        'me laver',
+        'mousse',
+        'pain de savon',
+        'porte-savon',
+        'savon',
+        'se lave',
+        'se laver'
     ],
     '🧽': [
         'Éponge',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'absorbante',
+        'absorbe',
+        'laver',
+        'nettoyage',
+        'nettoyer',
+        'poreuse',
+        'savonner'
     ],
     '🧯': [
         'Extincteur de feu',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'chaud',
+        'éteindre',
+        'extincteur',
+        'feu',
+        'fire',
+        'incendie'
     ],
     '🚬': [
         'Cigarette',
         ':cigarette:',
-        'Symbole de la fumée'
+        'Symbole de la fumée',
+        'cigarette allumée',
+        'fumer',
+        'fumeur',
+        'signe Fumeur'
     ],
     '⚰️': [
         'Cercueil',
         ':coffin:',
         'Casket',
         'Funérailles',
-        ':brown:'
+        ':brown:',
+        'enterrement',
+        'mort',
+        'obsèques',
+        'vampire'
     ],
     '⚱️': [
         'Urne funéraire',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'cendres',
+        'mort',
+        'obsèques',
+        'urne'
     ],
     '🛡️': [
         'Bouclier',
-        ':shield:'
+        ':shield:',
+        'arme'
     ],
     '⚙️': [
         'Équipement',
@@ -10861,16 +19345,124 @@ emojis_language[lang][13] = {
         'Réglages',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'engrenage',
+        'outil',
+        'roue dentée'
+    ],
+    '⚒️': [
+        'Marteau et pioche',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'burin',
+        'marteau',
+        'marteau et burin',
+        'outil',
+        'outils',
+        'pioche'
+    ],
+    '🛠️': [
+        'Marteau et clé à molette',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'clé',
+        'clé à molette',
+        'marteau',
+        'outil',
+        'outils'
+    ],
+    '🔧': [
+        'Clé à molette',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'clé',
+        'outil',
+        'travaux'
+    ],
+    '📒': [
+        'Carnet de compte',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'cahier',
+        'classeur',
+        'grand livre'
+    ],
+    '💹': [
+        'Courbe avec yen en hausse',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'banque',
+        'croissance',
+        'devise',
+        'graphique',
+        'hausse',
+        'marché',
+        'monnaie',
+        'tendance'
+    ],
+    '✉️': [
+        'Enveloppe',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'courrier électronique',
+        'lettre',
+        'message'
+    ],
+    '🗒️': [
+        'Bloc-notes à spirale',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'bloc-notes à spirales',
+        'cahier',
+        'notes'
     ],
     '⚖️': [
         'Échelle de solde',
         ':balance_scale:',
-        'Écailles de la justice'
+        'Écailles de la justice',
+        'astrologie',
+        'balance',
+        'balance à poids',
+        'horoscope',
+        'justice',
+        'poids',
+        'zodiaque'
     ],
     '⛓️': [
         'Chaînes',
-        ':chains:'
+        ':chains:',
+        'chaîne'
     ],
     '🔗': [
         'Lier',
@@ -10879,17 +19471,24 @@ emojis_language[lang][13] = {
         'Lien hypertexte',
         'Chaîne liée',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'chaînons',
+        'maillons',
+        'mousqueton'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Chaîne brisée',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'chaîne',
+        'chaîne cassée',
+        'chaîne rompue',
+        'liberté'
     ],
     '💀': [
         'Crâne',
@@ -10897,19 +19496,34 @@ emojis_language[lang][13] = {
         'Mort',
         'Crâne gris',
         'Squelette',
-        ':white:'
+        ':white:',
+        'corps',
+        'dead',
+        'fantastique',
+        'je suis mort',
+        'tête de mort',
+        'visage',
+        'yolo'
     ],
     '☠️': [
         'Crâne et Os de croix',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'crâne',
+        'mort',
+        'os',
+        'tête',
+        'tête de mort'
     ],
     '🎡': [
         'Roue de Ferris',
         ':ferris_wheel:',
         'Grande roue',
         'Fairgroundl',
-        'Roue d’observation'
+        'Roue d’observation',
+        'attractions',
+        'parc d’attractions',
+        'roue'
     ],
     '⛽': [
         'Pompe de carburant',
@@ -10917,7 +19531,11 @@ emojis_language[lang][13] = {
         'Pétrole',
         'Essence',
         'Gaz',
-        ':red:'
+        ':red:',
+        'diesel',
+        'gazole',
+        'pompe à essence',
+        'station'
     ],
     '🚨': [
         'Voitures de police légères',
@@ -10926,7 +19544,15 @@ emojis_language[lang][13] = {
         'Lumière d\'urgence',
         'Lumière clignotante',
         'Siren',
-        ':red:'
+        ':red:',
+        'alarme',
+        'alerte',
+        'gyrophare',
+        'lumière',
+        'police',
+        'sirène',
+        'urgences',
+        'voiture'
     ],
     '🚥': [
         'Feu de circulation horizontal',
@@ -10934,7 +19560,13 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'carrefour',
+        'croisement',
+        'feu',
+        'feu de circulation',
+        'feu tricolore horizontal',
+        'tricolore'
     ],
     '🚦': [
         'Feu de circulation vertical',
@@ -10942,61 +19574,104 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'carrefour',
+        'croisement',
+        'feu',
+        'feu de circulation',
+        'feu tricolore vertical',
+        'tricolore'
     ],
     '⚓': [
         'Schéma d\'ancrage d\'amirauté',
         ':anchor:',
-        'pêcheur'
+        'pêcheur',
+        'ancre',
+        'bateau',
+        'outil',
+        'voyage'
     ],
     '🚧': [
         'Panneau de construction',
         ':construction_sign:',
         'Panneau rayé noir et jaune',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'barrière',
+        'travaux'
     ],
     '🪂': [
         'Parachute',
-        ':parachute:'
+        ':parachute:',
+        'chute libre',
+        'parachute ascensionnel',
+        'parapente',
+        'sensations fortes'
     ],
     '💺': [
         'Siège',
         ':seat:',
-        'Avion de train d\'autobus'
+        'Avion de train d\'autobus',
+        'chaise',
+        'fauteuil',
+        'place'
     ],
     '🪐': [
         'Saturne',
-        ':saturn:'
+        ':saturn:',
+        'anneaux',
+        'planète à anneaux',
+        'saturnien',
+        'saturnienne'
     ],
     '🎆': [
         'Feux d\'artifice',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        '14 juillet',
+        'artifice',
+        'fête',
+        'feu d’artifice'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Cierge magique',
         ':senko_hanabi:',
-        'Feu d\'artifice'
+        'Feu d\'artifice',
+        '14 juillet',
+        'artifice',
+        'étincelle',
+        'étincelles',
+        'fête',
+        'feu d’artifice'
     ],
     '💷': [
-        'Pound Banknote',
+        'Billet en livres',
         ':pound:',
         ':pound_banknote:',
         'Note de 20 £',
         'Note de Vingt Quid',
         'Billets de banque avec panneau livre sterling',
         ':purple:',
-        'Money'
+        'Money',
+        'argent',
+        'billet',
+        'billet de banque',
+        'livres',
+        'payer'
     ],
     '💶': [
-        'Euro Banknote',
+        'Billet en euros',
         ':euro:',
         ':euro_banknote:',
         'Note de 100 €',
         'Billet de banque avec panneau Euro',
         ':blue:',
-        'Money'
+        'Money',
+        'argent',
+        'billet',
+        'billet de banque',
+        'euros',
+        'payer'
     ],
     '💵': [
         'Billets en dollars',
@@ -11007,41 +19682,94 @@ emojis_language[lang][13] = {
         'Facture en dollars',
         'Dollar américain',
         ':green:',
-        'Money'
+        'Money',
+        'argent',
+        'billet',
+        'billet de banque',
+        'billet en dollars',
+        'dollar',
+        'payer'
     ],
     '💴': [
-        'Yen Banknote',
+        'Billet en yens',
         ':yen:',
         ':yen_banknote:',
         'Note de 1000 yens',
         'Note de Yen',
         'Billet de banque avec panneau Yen',
         ':yellow:',
-        'Money'
+        'Money',
+        'argent',
+        'billet',
+        'billet de banque',
+        'payer',
+        'yens'
     ],
     '⛺': [
         'Tente de Camping',
-        ':camping_tent:'
+        ':camping_tent:',
+        'camping',
+        'nature',
+        'tente',
+        'voyage'
     ],
     '⛲': [
         'Fontaine',
         ':fountain:',
         'Fonctionnalité de l\'eau',
         'Fontaine d\'eau',
-        'Stationner'
+        'Stationner',
+        'eau'
     ],
     '💰': [
         'Porte-monnaie',
         ':money_bag:',
         'Sacs d\'argent',
         'Riche',
-        '$'
+        '$',
+        'argent',
+        'avare',
+        'banque',
+        'dollar',
+        'parier',
+        'payer',
+        'sac',
+        'sac d’argent',
+        'sac plein d’argent'
+    ],
+    '🪎': [
+        'Coffre au trésor',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'argent',
+        'argenterie',
+        'bijoux',
+        'butin',
+        'objets de valeur',
+        'or',
+        'pierre précieuse',
+        'richesse'
     ],
     '💸': [
         'Argent avec des Ailes',
         ':money_with_wings:',
         'Argent Volant',
-        ' Perdre de l\'argent'
+        ' Perdre de l\'argent',
+        'ailes',
+        'argent',
+        'billet',
+        'billet avec des ailes',
+        'billet de banque',
+        'dollars',
+        'payer'
     ],
     '🏷️': [
         'Étiquette',
@@ -11051,85 +19779,140 @@ emojis_language[lang][13] = {
         'Marque-page',
         ':bookmark:',
         'Tags de prix',
-        'Étiquette'
+        'Étiquette',
+        'marqueur',
+        'signet'
     ],
     '📑': [
         'Onglets de signet',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'marque',
+        'marqueur',
+        'onglets',
+        'signet',
+        'signets'
     ],
     '📯': [
         'Corne postale',
         ':postal_horn:',
         'Bugle',
-        'Corne française'
+        'Corne française',
+        'cor de facteur',
+        'cor postal',
+        'facteur',
+        'poste'
     ],
     '🪁': [
         'Cerf-volant',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'planer',
+        'voler'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Yoyo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'descendre',
+        'jouet',
+        'monter',
+        'osciller'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Confettis',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'anniversaire',
+        'fête'
     ],
     '🎉': [
         'Popper de fête',
         ':party_popper:',
         'Célébration',
-        'Chapeau de fête'
+        'Chapeau de fête',
+        'anniversaire',
+        'cotillons',
+        'fête',
+        'super'
     ],
     '🎈': [
         'Ballon',
         ':balloon:',
         'Soirée',
         'Ballon rouge',
-        ':red:'
+        ':red:',
+        'anniversaire',
+        'ballon de baudruche',
+        'ballon gonflable',
+        'fête'
     ],
     '🌡️': [
         'Thermomètre',
         ':thermometer:',
         'Météo chaude',
         'Température',
-        ':red:'
+        ':red:',
+        'météo'
     ],
     '🛢️': [
         'Tambour de pétrole',
-        ':oil_drum:'
+        ':oil_drum:',
+        'baril',
+        'baril de pétrole',
+        'pétrole'
     ],
     '💣': [
         'Bombe',
         ':bomb:',
-        'boom'
+        'boom',
+        'bande dessinée',
+        'BD',
+        'boum',
+        'danger',
+        'dessin',
+        'explosion'
     ],
     '🔪': [
         'Couteau de cuisine',
         ':kitchen_knife:',
         'Couteau',
         'Couteau de boucher',
-        'Hocho'
+        'Hocho',
+        'arme',
+        'chef',
+        'cuisine',
+        'outil'
     ],
     '🏺': [
-        'Amphora',
+        'Amphore',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'astrologie',
+        'cuisine',
+        'grec',
+        'Grèce',
+        'horoscope',
+        'Verseau',
+        'zodiaque'
     ],
     '🗺️': [
         'Carte du Monde',
-        ':world_map:'
+        ':world_map:',
+        'carte',
+        'monde',
+        'planisphère',
+        'voyage'
     ],
     '🎼': [
         'Score musical',
         ':musical_score:',
         'Partitions musicales',
-        'Treble Clef'
+        'Treble Clef',
+        'musique',
+        'note',
+        'partition'
     ],
     '🎬': [
         'Planche de clappe',
@@ -11137,74 +19920,173 @@ emojis_language[lang][13] = {
         'Couper',
         'Action',
         'Directeur',
-        'Ardoise de film'
+        'Ardoise de film',
+        'ça tourne',
+        'clap',
+        'film'
     ],
     '🎻': [
         'Violon',
         ':violin:',
         'Quatuor à cordes',
-        'Violon le plus petit du monde'
+        'Violon le plus petit du monde',
+        'instrument',
+        'musique'
     ],
     '🎺': [
-        'Trumpet',
+        'Trompette',
         ':trumpet:',
         'Corne',
-        'Jazz.'
+        'Jazz.',
+        'instrument',
+        'musique'
+    ],
+    '🪊': [
+        'Trombone à coulisse',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'cuivre',
+        'musique'
     ],
     '🎸': [
         'Guitare',
         ':guitar:',
         'Guitare acoustique',
         'Guitare basses',
-        'Guitare électrique'
+        'Guitare électrique',
+        'instrument',
+        'musique'
     ],
     '🎷': [
         'Saxophone',
         ':saxophone:',
         'Jazz.',
-        'Sax'
+        'Sax',
+        'instrument',
+        'musique'
     ],
     '🥁': [
         'Tambour',
         ':drum:',
-        'Tambour à bâtonnets'
+        'Tambour à bâtonnets',
+        'baguette',
+        'baguettes',
+        'batterie',
+        'musique'
     ],
     '🎹': [
         'Piano',
         ':piano:',
         'Clavier musical',
         ':white:',
-        ':black:'
+        ':black:',
+        'clavier',
+        'instrument',
+        'musique',
+        'touches'
     ],
     '🪕': [
         'Famille Banjo',
-        ':banjo:'
+        ':banjo:',
+        'banjo',
+        'cordes',
+        'instrument',
+        'instrument à cordes',
+        'musique'
     ],
     '🪗': [
         'Accordéon',
-        ':accordion:'
+        ':accordion:',
+        'bandonéon',
+        'concert',
+        'concertina',
+        'instrument',
+        'mélodie',
+        'musique',
+        'piano à bretelles'
     ],
     '🪘': [
         'Tambour long',
-        ':long_drum:'
+        ':long_drum:',
+        'battement',
+        'conga',
+        'djembé',
+        'instrument',
+        'musique',
+        'percussions',
+        'rythme',
+        'tambour'
+    ],
+    '🪉': [
+        'Harpe',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'amour',
+        'cupidon',
+        'musique',
+        'orchestre'
+    ],
+    '🫈': [
+        'Créature velue',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'cryptide',
+        'forêt',
+        'géant',
+        'homme sauvage',
+        'poilu',
+        'yéti'
     ],
     '🎨': [
         'Palette d\'artistes',
         ':artist_palette:',
         'Art',
-        'Peinture'
+        'Peinture',
+        'artiste',
+        'couleurs',
+        'musée de peinture',
+        'palette de peinture',
+        'peindre',
+        'peintre'
     ],
     '🧩': [
         'Pièce de puzzle',
         ':puzzle_piece:',
         'Pièce de puzzle de scie puzzle',
-        ':green:'
+        ':green:',
+        'assemblage',
+        'énigme',
+        'indice',
+        'interloqué',
+        'pièce manquante',
+        'puzzle'
     ],
     '🎲': [
         'Mort de jeu',
         ':game_die:',
         'Dés',
-        ':white:'
+        ':white:',
+        'dé',
+        'hasard',
+        'jeu'
     ],
     '🎭': [
         'Arts de la scène',
@@ -11214,7 +20096,13 @@ emojis_language[lang][13] = {
         'Masques de drame',
         'Masques de théâtre grec',
         'Masques tragiques et comiques',
-        'Venise'
+        'Venise',
+        'acteur',
+        'actrice',
+        'art',
+        'masque',
+        'spectacle',
+        'spectacle vivant'
     ],
     '🔍': [
         'Agrandissement du verre incliné à gauche',
@@ -11224,7 +20112,13 @@ emojis_language[lang][13] = {
         'Icône de recherche',
         'Verre Magnifiant à gauche',
         'Chercher',
-        ':transparent:'
+        ':transparent:',
+        'agrandir',
+        'détective',
+        'loupe',
+        'loupe gauche',
+        'loupe orientée à gauche',
+        'recherche'
     ],
     '🔎': [
         'Loupe de verre inclinée à droite',
@@ -11234,7 +20128,13 @@ emojis_language[lang][13] = {
         'Icône de recherche',
         'Verre Magnifiant à pointe droite',
         'Chercher',
-        ':transparent:'
+        ':transparent:',
+        'agrandir',
+        'détective',
+        'loupe',
+        'loupe droite',
+        'loupe orientée à droite',
+        'recherche'
     ],
     '⌛': [
         'Verre horaire terminé',
@@ -11246,7 +20146,12 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'chronomètre',
+        'minuteur',
+        'sable',
+        'sablier',
+        'temps'
     ],
     '⏳': [
         'Verre horaire non fait',
@@ -11257,7 +20162,14 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'attendre',
+        'chronomètre',
+        'minuteur',
+        'sable',
+        'sablier',
+        'sablier avec sable qui coule',
+        'temps'
     ],
     '🕐': [
         'Un OClock',
@@ -11266,7 +20178,13 @@ emojis_language[lang][13] = {
         'Verrouillage Horloge Face 1',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1 h',
+        '13 h',
+        'heure',
+        'horloge',
+        'treize heures',
+        'une heure'
     ],
     '🕜': [
         'Face d\'horloge - Trente',
@@ -11274,7 +20192,13 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1 h 30',
+        '13 h 30',
+        'heure',
+        'horloge',
+        'treize heures trente',
+        'une heure et demie'
     ],
     '🕑': [
         'Deux OClock',
@@ -11283,7 +20207,13 @@ emojis_language[lang][13] = {
         'Horloge Face Deux Verrouillage',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14 h',
+        '2 h',
+        'deux heures',
+        'heure',
+        'horloge',
+        'quatorze heures'
     ],
     '🕝': [
         'Face de l\'horloge deux fois trente',
@@ -11291,7 +20221,13 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14 h 30',
+        '2 h 30',
+        'deux heures et demie',
+        'heure',
+        'horloge',
+        'quatorze heures trente'
     ],
     '🕒': [
         'Trois OClock',
@@ -11300,7 +20236,13 @@ emojis_language[lang][13] = {
         'Horloge face trois OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15 h',
+        '3 h',
+        'heure',
+        'horloge',
+        'quinze heures',
+        'trois heures'
     ],
     '🕞': [
         'Visage de l\'horloge trois-trente',
@@ -11308,7 +20250,13 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15 h 30',
+        '3 h 30',
+        'heure',
+        'horloge',
+        'quinze heures trente',
+        'trois heures et demie'
     ],
     '🕓': [
         'Quatre OClock',
@@ -11317,7 +20265,11 @@ emojis_language[lang][13] = {
         'Horloge Face Quatre Verrouillage',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16 h',
+        '4 h',
+        'quatre heures',
+        'seize heures'
     ],
     '🕟': [
         'Visage de l\'horloge Quatre-trente',
@@ -11325,7 +20277,13 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16 h 30',
+        '4 h 30',
+        'heure',
+        'horloge',
+        'quatre heures et demie',
+        'seize heures trente'
     ],
     '🕔': [
         'Cinq OClock',
@@ -11334,7 +20292,13 @@ emojis_language[lang][13] = {
         'Horloge face à cinq',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17 h',
+        '5 h',
+        'cinq heures',
+        'dix-sept heures',
+        'heure',
+        'horloge'
     ],
     '🕠': [
         'Face d\'horloge cinq-trente',
@@ -11342,7 +20306,13 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17 h 30',
+        '5 h 30',
+        'cinq heures et demie',
+        'dix-sept heures trente',
+        'heure',
+        'horloge'
     ],
     '🕕': [
         '6 OClock',
@@ -11351,7 +20321,13 @@ emojis_language[lang][13] = {
         'Horloge Face Six Verrouillage',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18 h',
+        '6 h',
+        'dix-huit heures',
+        'heure',
+        'horloge',
+        'six heures'
     ],
     '🕡': [
         'Face d\'horloge - Six-Trente',
@@ -11359,7 +20335,13 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18 h 30',
+        '6 h 30',
+        'dix-huit heures trente',
+        'heure',
+        'horloge',
+        'six heures et demie'
     ],
     '🕖': [
         'Sept OClock',
@@ -11368,7 +20350,13 @@ emojis_language[lang][13] = {
         'Horloge Face Seven',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19 h',
+        '7 h',
+        'dix-neuf heures',
+        'heure',
+        'horloge',
+        'sept heures'
     ],
     '🕢': [
         'Face d\'horloge Seven-Trente',
@@ -11376,7 +20364,13 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19 h 30',
+        '7 h 30',
+        'dix-neuf heures trente',
+        'heure',
+        'horloge',
+        'sept heures et demie'
     ],
     '🕗': [
         'Huit OClock',
@@ -11385,7 +20379,13 @@ emojis_language[lang][13] = {
         'Horloge Face Huit Verrouillage',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20 h',
+        '8 h',
+        'heure',
+        'horloge',
+        'huit heures',
+        'vingt heures'
     ],
     '🕣': [
         'Visage de l\'horloge des Huit - Trente',
@@ -11393,7 +20393,13 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20 h 30',
+        '8 h 30',
+        'heure',
+        'horloge',
+        'huit heures et demie',
+        'vingt heures trente'
     ],
     '🕘': [
         'Neuf OClock',
@@ -11402,7 +20408,10 @@ emojis_language[lang][13] = {
         'Verrouillage Horloge Face Neuf',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21 h',
+        '9 h',
+        'neuf heures'
     ],
     '🕤': [
         'Visage de l\'horloge à neuf et trente',
@@ -11410,7 +20419,13 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21 h 30',
+        '9 h 30',
+        'heure',
+        'horloge',
+        'neuf heures et demie',
+        'vingt et une heures trente'
     ],
     '🕙': [
         'Dix OClock',
@@ -11419,7 +20434,13 @@ emojis_language[lang][13] = {
         'Verrouillage horloge face 10',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10 h',
+        '22 h',
+        'dix heures',
+        'heure',
+        'horloge',
+        'vingt-deux heures'
     ],
     '🕥': [
         'Face de l\'horloge Dix Trente',
@@ -11427,16 +20448,27 @@ emojis_language[lang][13] = {
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10 h 30',
+        '22 h 30',
+        'dix heures et demie',
+        'heure',
+        'horloge',
+        'vingt-deux heures trente'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Onze heures',
         ':click11:',
         ':eleven_oclock:',
         'Horloge Face Onze',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11 h',
+        '23 h',
+        'heure',
+        'horloge',
+        'vingt-trois heures'
     ],
     '🕦': [
         'Face d\'horloge Onze - Trente',
@@ -11444,7 +20476,13 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11 h 30',
+        '23 h 30',
+        'heure',
+        'horloge',
+        'onze heures et demie',
+        'vingt-trois heures trente'
     ],
     '🕛': [
         'Douze OClock',
@@ -11453,7 +20491,16 @@ emojis_language[lang][13] = {
         'Horloge face douze verrous',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '0 h',
+        '12 h',
+        'heure',
+        'horloge',
+        'midi',
+        'midi pile',
+        'midi/minuit',
+        'minuit',
+        'minuit pile'
     ],
     '🕧': [
         'Face de l\'horloge - Douze - Trente',
@@ -11461,14 +20508,24 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00 h 30',
+        '12 h 30',
+        'heure',
+        'horloge',
+        'midi et demi',
+        'midi/minuit et demie',
+        'minuit et demi'
     ],
     '♨️': [
         'Sources thermales',
         ':hot_springs:',
         'Onsen',
         'Vapeur',
-        ':red:'
+        ':red:',
+        'chaud',
+        'source',
+        'sources chaudes'
     ],
     '💈': [
         'Pôle de Barbier',
@@ -11477,20 +20534,49 @@ emojis_language[lang][13] = {
         'Rayures de Barbiers',
         'Coiffeur',
         ':blue:',
-        ':red:'
+        ':red:',
+        'coiffure',
+        'enseigne',
+        'enseigne de barbier',
+        'salon'
     ],
     '🎪': [
         'Tente de cirque',
         ':circus_tent:',
         'Gros haut',
-        'Circus'
+        'Circus',
+        'chapiteau',
+        'cirque'
     ],
     '💢': [
         'Symbole de colère',
         ':anger_symbol:',
         'Panneau de Colère',
         'Pop de Veine',
-        ':red:'
+        ':red:',
+        'bande dessinée',
+        'BD',
+        'colère',
+        'dessin',
+        'furieux'
+    ],
+    '🫯': [
+        'Nuage de colère',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'bagarre',
+        'combat',
+        'désaccord',
+        'discussion',
+        'dispute',
+        'grabuge',
+        'lutte'
     ],
     '🗯️': [
         'Bulle de Colère Droite',
@@ -11498,15 +20584,27 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Bulle de parole en colère',
-        ':white:'
+        ':white:',
+        'bande dessinée',
+        'BD',
+        'bulle',
+        'colère',
+        'crier',
+        'droite',
+        'hurler'
     ],
     '🗨️': [
         'Bulle de dialogue gauche',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'bulle',
+        'bulle à gauche',
+        'bulle de parole gauche',
+        'dialogue',
+        'gauche'
     ],
     '💊': [
-        'Pill',
+        'Pilule',
         ':pill:',
         'Capsule',
         'Tablette',
@@ -11514,35 +20612,53 @@ emojis_language[lang][13] = {
         'Malade',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'docteur',
+        'gélule',
+        'médecine',
+        'médicament',
+        'vitamines'
     ],
     '🎎': [
         'Poupées',
         ':dolls:',
         'Hinamatsuri',
         'Poupées Impériales',
-        'Poupées Japonaises'
+        'Poupées Japonaises',
+        'festival',
+        'Japon'
     ],
     '🎏': [
         'Streamer carpe',
         ':carp_streamer:',
         'Drapeau de poisson',
         'Koinobori',
-        'Chaussettes de Vent'
+        'Chaussettes de Vent',
+        'carpe',
+        'fête'
     ],
     '🎐': [
         'Jeton de vent',
         ':wind_chime:',
         'Furin',
         'Méduse',
-        'Cloche du vent'
+        'Cloche du vent',
+        'carillon',
+        'carillon éolien',
+        'clochette',
+        'fête',
+        'vent'
     ],
     '🎀': [
         'Arc en ruban',
         ':ribbon_bow:',
         'Arc rose',
         'Arc',
-        ':pink:'
+        ':pink:',
+        'fête',
+        'nœud',
+        'ruban',
+        'ruban rose'
     ],
     '🎁': [
         'Cadeau emballé',
@@ -11552,31 +20668,49 @@ emojis_language[lang][13] = {
         'Cadeau',
         'Coffret Cadeau',
         'Présent',
-        'Cadeau emballé'
+        'anniversaire',
+        'fête',
+        'Noël',
+        'nœud',
+        'surprise'
     ],
     '🎫': [
         'Billet',
         ':ticket:',
         'Billet de ticket',
-        'Ticket de Tour du Monde'
+        'Ticket de Tour du Monde',
+        'place',
+        'spectacle'
     ],
     '🃏': [
-        'Joker',
-        ':joker:',
         'Carte Joker',
-        'Carte de jeu Joker Noir'
+        ':joker:',
+        'Carte de jeu Joker Noir',
+        'cartes à jouer',
+        'jeu',
+        'Joker'
     ],
     '💡': [
         'Ampoule',
         ':light_bulb:',
         'Idée',
-        'Ampoule électrique'
+        'Ampoule électrique',
+        'allumer',
+        'bande dessinée',
+        'BD',
+        'dessin',
+        'lampe',
+        'lumière'
     ],
     '🔦': [
         'Lampe de poche',
         ':flashlight:',
         'Torche',
-        'Torche électrique'
+        'Torche électrique',
+        'lampe électrique',
+        'lampe torche',
+        'lumière',
+        'outil'
     ],
     '🏮': [
         'Lanterne de Papier Rouge',
@@ -11587,21 +20721,32 @@ emojis_language[lang][13] = {
         'Lanterne japonaise',
         'Lanterne rouge',
         'Lanterne d\'Izakaya',
-        ':red:'
+        ':red:',
+        'japonais',
+        'lampion rouge',
+        'lanterne',
+        'lumière',
+        'restaurant',
+        'rouge'
     ],
     '📦': [
         'Paquet',
         ':package:',
         'Boîte',
         'Colis',
-        ':brown:'
+        ':brown:',
+        'livraison'
     ],
     '📇': [
         'Index de la carte',
         ':card_index:',
         'Rolodex',
         'Carte système',
-        'Index de la carte'
+        'carnet d’adresses',
+        'carte',
+        'fiche',
+        'index',
+        'vintage'
     ],
     '🕳️': [
         'Trou',
@@ -11613,33 +20758,60 @@ emojis_language[lang][13] = {
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Bulle de chat Oeil'
+        'Bulle de chat Oeil',
+        'bande dessinée',
+        'BD',
+        'bulle de BD',
+        'œil',
+        'œil dans une bulle de BD',
+        'témoin',
+        'voir'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Fleur de lys',
         ':fleur_de_lis:',
         'Eclaireurs',
-        'Saints de la Nouvelle-Orléans'
+        'Saints de la Nouvelle-Orléans',
+        'blason',
+        'fleur de lis',
+        'reine',
+        'roi',
+        'royauté française'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Alambic',
+        ':alembic:',
+        'chimie',
+        'outil'
     ],
     '🕯️': [
         'Bougie',
         ':candle:',
-        ':white:'
+        ':white:',
+        'chandelle',
+        'lumière'
     ],
     '🖼️': [
         'Image encadrée',
         ':framed_picture:',
         'Peinture',
         'Cadre d\'image',
-        'Cadre avec image'
+        'Cadre avec image',
+        'art',
+        'image',
+        'musée',
+        'tableau',
+        'tableau encadré'
     ],
     '🛍️': [
         'Sacs de vente',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'achats',
+        'courses',
+        'sac',
+        'sacs',
+        'sacs de shopping',
+        'shopping'
     ],
     '🛒': [
         'Panier',
@@ -11648,36 +20820,74 @@ emojis_language[lang][13] = {
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'caddie',
+        'chariot',
+        'courses',
+        'shopping',
+        'supermarché'
     ],
     '🎟️': [
         'Billets d\'entrée',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'billet d’entrée',
+        'place',
+        'spectacle'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Cloche de comptoir',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'cloche',
+        'clochette',
+        'hôtel',
+        'réception',
+        'sonnette'
     ],
     '🧾': [
         'Reçu',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'compta',
+        'comptabilité',
+        'comptable',
+        'facture',
+        'faire les comptes',
+        'justificatif',
+        'preuve',
+        'ticket de caisse'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Abaque',
+        ':abacus:',
+        'boulier',
+        'calcul',
+        'calculation',
+        'math',
+        'mathématiques'
     ],
     '🧫': [
         'Plat de Petri',
-        ':petri_dish:'
+        ':petri_dish:',
+        'bactérie',
+        'bactériologie',
+        'biologie',
+        'biologiste',
+        'boîte de petri',
+        'boîte de pétri',
+        'culture',
+        'labo',
+        'laboratoire',
+        'micro-organismes',
+        'microbiologie',
+        'science'
     ],
     '🧹': [
         'Balai',
@@ -11686,7 +20896,14 @@ emojis_language[lang][13] = {
         'Balayage',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'balais',
+        'ménage',
+        'nettoie',
+        'nettoyage',
+        'nettoyé',
+        'nettoyer',
+        'sorcière'
     ],
     '🎰': [
         'Machine à Sous',
@@ -11703,7 +20920,10 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accessibilité',
+        'fauteuil roulant',
+        'handicap'
     ],
     '🦼': [
         'Fauteuil roulant motorisé',
@@ -11712,56 +20932,128 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accessibilité',
+        'fauteuil motorisé',
+        'fauteuil roulant',
+        'handicap'
     ],
     '🪔': [
         'Lampe Diya',
-        ':diya_lamp:'
+        ':diya_lamp:',
+        'ārtī',
+        'Diwali',
+        'diya',
+        'fête inde',
+        'huile',
+        'lampe',
+        'lampe à beurre',
+        'lampe inde'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Canne blanche',
+        ':whie_cane:',
+        'accessibilité',
+        'aveugle',
+        'déficient visuel',
+        'malvoyant'
     ],
     '🩸': [
         'Abandon de sang',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'don du sang',
+        'goutte de sang',
+        'médecine',
+        'menstruation',
+        'menstruations',
+        'règles',
+        'sang'
     ],
     '🩹': [
         'Bandage adhésif',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'bandage',
+        'bobo',
+        'médecine',
+        'pansement',
+        'premiers secours',
+        'sparadrap'
     ],
     '🩺': [
         'stéthoscope',
-        ':stethoscope:'
+        ':stethoscope:',
+        'cœur',
+        'diagnostic',
+        'docteur',
+        'médecin',
+        'médecine',
+        'poumons'
     ],
     '🪶': [
         'Plume',
         ':feather:',
-        'Animal'
+        'Animal',
+        'écrire',
+        'écrivain',
+        'léger',
+        'oiseau',
+        'plumage',
+        'voler'
     ],
     '🪤': [
         'Piège à souris',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'apât',
+        'appât',
+        'fromage',
+        'leurre',
+        'piège',
+        'rat',
+        'tapette',
+        'tapette à souris'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Théière',
+        ':teapot:',
+        'boisson',
+        'boisson chaude',
+        'infusion',
+        'thé'
     ],
     '🪨': [
         'Roche',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'caillou',
+        'dur',
+        'lourd',
+        'pierre',
+        'roc',
+        'rocher',
+        'solide'
     ],
     '🪵': [
         'Bois',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'arbre',
+        'bûche',
+        'bûcheron',
+        'rondins',
+        'tronc'
     ],
     '🪄': [
         'Baguette magique',
-        ':magin_wand:'
+        ':magin_wand:',
+        'abracadabra',
+        'magicien',
+        'magie',
+        'sorcier',
+        'sorcière',
+        'sort',
+        'tour de magie'
     ],
     '🔮': [
         'Balle de cristal',
@@ -11770,66 +21062,158 @@ emojis_language[lang][13] = {
         'Vendeur de Fortune',
         'Psychique',
         'Cristal Violet',
-        ':purple:'
+        ':purple:',
+        'avenir',
+        'boule de cristal',
+        'cristal',
+        'magie',
+        'voyant',
+        'voyante'
     ],
     '🪅': [
         'Épinglé',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        '5 mai',
+        'bonbons',
+        'cinco de mayo',
+        'confiseries',
+        'fête',
+        'mexicain',
+        'piñata'
     ],
     '🪆': [
         'Poupées imbriquées',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'emboîté',
+        'empiler',
+        'jouet',
+        'matriochka',
+        'poupée gigogne',
+        'poupée russe',
+        'poupées russes',
+        'russe',
+        'russie'
     ],
     '🪡': [
         'Aiguille de couture',
-        ':swing_needle:'
+        ':swing_needle:',
+        'aiguille à coudre',
+        'broderie',
+        'coudre',
+        'couture',
+        'fil à coudre',
+        'points',
+        'suture',
+        'tailleur'
     ],
     '🪢': [
         'Nœud',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'attacher',
+        'corde',
+        'entrelacer',
+        'lien',
+        'noué',
+        'tordre'
     ],
     '🪙': [
         'Pièce',
-        ':coin:'
+        ':coin:',
+        'argent',
+        'euro',
+        'fortune',
+        'métal',
+        'or',
+        'pièce de monnaie',
+        'riche',
+        'sou',
+        'trésor'
     ],
     '🪃': [
         'Boomerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'aborigène',
+        'australie',
+        'jeu',
+        'outil',
+        'répercussion',
+        'retour'
     ],
     '🪥': [
         'Brosse à dents',
-        ':toothbrush:'
+        ':toothbrush:',
+        'brosse',
+        'brosser les dents',
+        'dentaire',
+        'dents',
+        'hygiène',
+        'laver',
+        'laver les dents',
+        'salle de bain'
     ],
     '🪦': [
         'Pierre de Tête',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cimetière',
+        'enterrement',
+        'funérailles',
+        'mémorial',
+        'mort',
+        'pierre tombale',
+        'RIP',
+        'sépulture',
+        'stèle',
+        'tombe'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Pancarte',
+        ':placard:',
+        'affiche',
+        'écriteau',
+        'grève',
+        'manifestation',
+        'panneau',
+        'protestation',
+        'signe'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Rasoir',
+        ':razor:',
+        'coupant',
+        'lame',
+        'raser',
+        'tranchant'
     ],
     '🫙': [
-        'Jar',
+        'Bocal',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'condiments',
+        'conserver',
+        'pot',
+        'récipient',
+        'rien',
+        'sauce',
+        'vide'
     ],
     '🛞': [
         'Roue',
         ':wheel:',
         'Véhicules',
         'Voitures',
-        ':black:'
+        ':black:',
+        'cercle',
+        'pneu',
+        'tourner',
+        'véhicule',
+        'voiture'
     ],
     '🛟': [
         'Bouée de l\'anneau',
@@ -11841,10 +21225,15 @@ emojis_language[lang][13] = {
         'Eau',
         'Vie animale',
         ':red:',
-        ':white:'
+        ':white:',
+        'bouée de sauvetage',
+        'flotter',
+        'sauver',
+        'sauveteur',
+        'secours'
     ],
     '🪬': [
-        'Hamsa',
+        'Main de Fatma',
         ':hamsa:',
         'Islam',
         'Judaïsme',
@@ -11856,12 +21245,24 @@ emojis_language[lang][13] = {
         'Orientation',
         'Puissance féminine',
         'Foi',
-        ':blue:'
+        ':blue:',
+        'amulette',
+        'Fatma',
+        'hamsa',
+        'khamsa',
+        'Myriam',
+        'protection'
     ],
     '🪩': [
         'Balle miroir',
         ':mirror_ball:',
-        'Boule Disco'
+        'Boule Disco',
+        'boule à facettes',
+        'briller',
+        'danse',
+        'disco',
+        'fête',
+        'soirée'
     ],
     '🪫': [
         'Batterie Faible',
@@ -11872,13 +21273,25 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'batterie',
+        'déchargé',
+        'électronique',
+        'énergie faible',
+        'pile faible'
     ],
     '🩻': [
         'Rayon X',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'cage thoracique',
+        'docteur',
+        'médical',
+        'os',
+        'radiographie',
+        'rayons X',
+        'squelette'
     ],
     '🫧': [
         'Bulles',
@@ -11886,7 +21299,11 @@ emojis_language[lang][13] = {
         'Souds de savon',
         'Carbonation',
         'Personnalité Effervescente',
-        ':transparent:'
+        ':transparent:',
+        'bulle',
+        'propre',
+        'savon',
+        'sous l’eau'
     ],
     '🪪': [
         'Carte d\'identité',
@@ -11896,13 +21313,30 @@ emojis_language[lang][13] = {
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'carte d’identité',
+        'justificatif',
+        'papiers',
+        'permis de conduire',
+        'pièce d’identité',
+        'sécurité'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Mauvais œil',
         ':nazar_amulet:',
         'Œil Maléfique',
-        ':blue:'
+        ':blue:',
+        'amulette',
+        'l’oeil bleu',
+        'mauvais oeil',
+        'nazar',
+        'nazar boncuk',
+        'nazarboncuk',
+        'œil bleu',
+        'perle',
+        'superstition',
+        'talisman',
+        'talisman turc'
     ],
     '🧸': [
         'Ours en peluche',
@@ -11911,40 +21345,173 @@ emojis_language[lang][13] = {
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'jeu',
+        'nounours',
+        'ours',
+        'peluche'
     ],
     '🪽': [
-        'Wing',
+        'Aile',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'angélique',
+        'aviation',
+        'céleste',
+        'mythologie',
+        'oiseau',
+        's’élever',
+        's’envoler',
+        'voler'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Éventail',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'agiter',
+        'chaleur',
+        'charmer',
+        'chaud',
+        'danse',
+        'danser',
+        'éventer',
+        'rafraîchir',
+        'timide'
     ],
     '🪮': [
-        'Hair Pick',
+        'Peigne afro',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'cheveux',
+        'démêler',
+        'démêloir',
+        'peigne',
+        'peigner'
     ],
     '🪈': [
-        'Flute',
+        'Flûte',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'bois',
+        'fanfare',
+        'fifre',
+        'flûte à bec',
+        'flûtiste',
+        'instrument',
+        'musique',
+        'orchestre',
+        'piccolo'
     ],
     '🪇': [
         'Maracas',
-        ':maracas:'
+        ':maracas:',
+        'cha cha cha',
+        'danse',
+        'danser',
+        'fête',
+        'hochet',
+        'instrument',
+        'musique',
+        'percussion',
+        'secouer'
+    ],
+    '🪏': [
+        'Pelle',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'bêche',
+        'creuser',
+        'trou'
+    ],
+    '🧨': [
+        'Pétard',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'étincelle',
+        'explosif',
+        'feu d’artifice',
+        'tnt'
+    ],
+    '🧧': [
+        'Enveloppe rouge',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'argent',
+        'bonne chance',
+        'cadeau',
+        'lai see'
+    ],
+    '📣': [
+        'Porte-voix',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'encourager',
+        'hourra',
+        'manifestation',
+        'mégaphone'
+    ],
+    '🎤': [
+        'Micro',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'chanter',
+        'karaoké',
+        'microphone',
+        'musique'
+    ],
+    '🎠': [
+        'Cheval de manège',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'cheval',
+        'manège'
     ]
 };

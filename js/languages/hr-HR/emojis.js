@@ -23,39 +23,74 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        'Nasmijano lice',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        'cerek',
+        'lice',
+        'lijepo',
+        'smajlić',
+        'smiješak',
+        'sretno',
+        'usta',
+        'veselo',
+        'zubi'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        'Nasmijano lice s velikim očima',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        'izvrsno',
+        'lice',
+        'otvorena usta',
+        'smajlić',
+        'smijanje',
+        'smiješak',
+        'sretno',
+        'usta',
+        'zubi'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        'Nasmijano lice s nasmiješenim očima',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        'lice',
+        'oči',
+        'oko',
+        'otvoreno',
+        'smajlić',
+        'smiješak',
+        'sretno',
+        'usta'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        'Sretno lice s nasmiješenim očima',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        'lice',
+        'lice koje sija od zadovoljstva s nasmiješenim očima',
+        'lijepo',
+        'oči',
+        'oko',
+        'smajlić',
+        'smiješak',
+        'sretno',
+        'zubi'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        'Nasmijano lice s čvrsto zatvorenim očima',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +98,177 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        'haha',
+        'hahaha',
+        'otvorena usta',
+        'smijeh',
+        'smiješak',
+        'sreća',
+        'sretno',
+        'zadovoljno',
+        'zatvorene oči'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'Nasmijano lice s kapljicom znoja',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'hladno',
+        'nervozno',
+        'otvoreno',
+        'pod stresom',
+        'smajlić',
+        'smiješak',
+        'stres',
+        'uzbuđeno',
+        'znoj'
     ],
     '🤣': [
-        'ROFL',
+        'Valjanje od smijeha',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'hahaha',
+        'hehe',
+        'plačem',
+        'plačem od smijeha',
+        'smajlić',
+        'smijeh',
+        'smiješno',
+        'umirem od smijeha',
+        'veselje'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        'Lice sa suzama radosnicama',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        'hahaha',
+        'plač od smijeha',
+        'plačem',
+        'smajlić',
+        'smijeh',
+        'smiješno',
+        'sreća',
+        'veselje'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        'Blago nasmiješeno lice',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        'lice',
+        'smajlić',
+        'smiješak'
     ],
     '🙃': [
-        'Upside-Down Face',
+        'Naopačke okrenuto lice',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        'gore-dolje',
+        'lice',
+        'smajlić'
     ],
     '😉': [
-        'Winking Face',
+        'Lice koje namiguje',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        'flert',
+        'lice',
+        'namigivanje',
+        'smajlić',
+        'zavodljivo'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        'Nasmiješeno lice s nasmiješenim očima',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        'lice',
+        'oči',
+        'rumeno',
+        'smajlić',
+        'smiješak'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        'Nasmiješeno lice s aureolom',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        'anđeli',
+        'anđeo',
+        'aureola',
+        'bajka',
+        'blagoslovljeno',
+        'duh',
+        'fantazija',
+        'nevinost',
+        'smajlić'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        'Nasmijano lice sa srcima',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        'lice',
+        'ljubav',
+        'nasmijano lice s 3 srca',
+        'nasmijano sa srcima',
+        'obožavanje',
+        'romansa',
+        'romantika',
+        'volim te',
+        'zaljubiti se',
+        'zaljubljenost'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        'Nasmiješeno lice s očima u obliku srca',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'lice',
+        'ljubav',
+        'oči',
+        'smajlić',
+        'smiješak',
+        'srce'
     ],
     '🤩': [
-        'Star-Struck',
+        'Lice s očima u obliku zvijezda',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'lice',
+        'oči',
+        'oduševljenje',
+        'smajlić',
+        'smiješak',
+        'uzbuđenost',
+        'zvijezda'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'Lice koje šalje poljubac',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +276,219 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'flert',
+        'lice',
+        'ljubav',
+        'ljubavnik',
+        'nedostaješ mi',
+        'poljubac',
+        'romantično',
+        'srce',
+        'volim te'
     ],
     '😗': [
-        'Kissing Face',
+        'Lice koje ljubi',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'flert',
+        'izlasci',
+        'lice',
+        'ljubav',
+        'poljubac',
+        'pusa',
+        'smajlić',
+        'spoj',
+        'volim te'
     ],
     '☺️': [
-        'Smiling Face',
+        'Nasmiješeno lice',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'istaknuto',
+        'lice',
+        'opušteno',
+        'smajlić',
+        'smiješak'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'Lice koje ljubi zatvorenih očiju',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        'flert',
+        'izlasci',
+        'lice',
+        'oči',
+        'oko',
+        'poljubac',
+        'poljupci',
+        'pusa',
+        'puse',
+        'rumeno',
+        'smajlić',
+        'spoj',
+        'zatvoreno'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Lice koje ljubi s nasmiješenim očima',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        'flert',
+        'izlasci',
+        'lice',
+        'ljubav',
+        'noć',
+        'oči',
+        'oko',
+        'poljubac',
+        'poljupci',
+        'smajlić',
+        'smiješak',
+        'spoj',
+        'zatvorene oči'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Lice koje uživa u hrani',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'fino',
+        'glad',
+        'jesti',
+        'lice',
+        'njam',
+        'puno',
+        'smajlić',
+        'smiješak',
+        'ukusno'
     ],
     '😛': [
-        'Face with Tongue',
+        'Lice s isplaženim jezikom',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'izvrsno',
+        'jezik',
+        'lice',
+        'lice s jezikom',
+        'lijepo',
+        'slatko',
+        'smajlić',
+        'zabava'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Lice s isplaženim jezikom koje namiguje',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'jezik',
+        'ludo',
+        'namigivanje',
+        'oči',
+        'šala',
+        'šašavo',
+        'smajlić',
+        'smiješno',
+        'zabava'
     ],
     '🤪': [
-        'Zany Face',
+        'Ludo lice',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'lude oči',
+        'ludo',
+        'malo',
+        'nejednake oči',
+        'oči',
+        'oko',
+        'šašavo',
+        'veliko'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Lice s isplaženim jezikom i zatvorenim očima',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'gadno',
+        'jezik',
+        'lice',
+        'lice s isplaženim jezikom i čvrsto zatvorenim očima',
+        'oči',
+        'odvratno',
+        'oko',
+        'okus',
+        'užasno'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Pohlepno lice',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'lice',
+        'novac',
+        'plaća',
+        'smajlić',
+        'usta'
     ],
     '🤗': [
-        'Hugging Face',
+        'Lice koje grli',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'grljenje',
+        'lice',
+        'otvorene ruke',
+        'ruke',
+        'smajlić',
+        'zagrljaj'
     ],
     '🤭': [
-        'Oops',
+        'Lice s rukom preko usta',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'hihotanje',
+        'iznenađenje',
+        'iznenadna spoznaja',
+        'smajlić',
+        'šok',
+        'tajna',
+        'ups'
     ],
     '🤫': [
-        'Shh',
+        'Lice koje ušutkava',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +496,29 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'smajlić',
+        'tišina',
+        'ušutkavanje'
     ],
     '🤔': [
-        'What',
+        'Lice koje razmišlja',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        'brada',
+        'lice',
+        'razmatrati',
+        'razmišljanje',
+        'smajlić',
+        'zapitati se'
     ],
     '🤐': [
-        'Zip',
+        'Lice s patentnim zatvaračem preko usta',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +526,252 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'lice',
+        'lice s ustima zatvorenim patentnim zatvaračem',
+        'patentni zatvarač',
+        'smajlić',
+        'tajna',
+        'tiho',
+        'usta'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'Lice s podignutom obrvom',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'blago iznenađenje',
+        'hm',
+        'iznenađenje',
+        'neodobravanje',
+        'nepovjerenje',
+        'nevjerica',
+        'skepticizam',
+        'skeptično',
+        'skeptik'
     ],
     '😐': [
-        'Neutral Face',
+        'Neutralno lice',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'bezizražajno',
+        'čudno',
+        'loše',
+        'mrtvo',
+        'neutralno',
+        'nije impresivno',
+        'nije smiješno',
+        'nije zabavno',
+        'prazno',
+        'ravno lice'
     ],
     '😑': [
-        'Expressionless Face',
+        'Bezizražajno lice',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'bezizražajno',
+        'čudno',
+        'loše',
+        'mrtvo',
+        'neutralno',
+        'nije impresivno',
+        'nije smiješno',
+        'nije zabavno',
+        'prazno',
+        'ravno lice'
     ],
     '😶': [
-        'Face Without Mouth',
+        'Lice bez usta',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'bez riječi',
+        'bezizražajno',
+        'čudno',
+        'lice',
+        'ne mogu',
+        'prazno',
+        'tajna',
+        'tiho',
+        'tišina'
     ],
     '😏': [
-        'Smirking Face',
+        'Lice koje se smijulji',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'flert',
+        'frend',
+        'namigivanje',
+        'obrve',
+        'šaliti se',
+        'smajlić',
+        'smijuljenje',
+        'sumnjivo',
+        'uglađeno'
     ],
     '😒': [
-        'Unamused Face',
+        'Lice s izrazom dosade',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'čudno',
+        'dosađivanje',
+        'lice',
+        'ljubomorno',
+        'nervozno',
+        'nesretno',
+        'nezadovoljstvo',
+        'nije zabavno',
+        'smajlić',
+        'u redu'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Lice s kolutajućim očima',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'kolutanje',
+        'kolutanje očima',
+        'lice',
+        'nije me briga',
+        'oči',
+        'smajlić',
+        'svejedno'
     ],
     '😬': [
-        'Grimacing Face',
+        'Lice s grimasom',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'cerekanje',
+        'čudno',
+        'grimasa',
+        'lice',
+        'lice sa zubima',
+        'ništa',
+        'smajlić',
+        'smiješak',
+        'zubar'
     ],
     '🤥': [
-        'Lying Face',
+        'Lice koje laže',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'laganje',
+        'laž',
+        'lice',
+        'pinokio',
+        'smajlić'
     ],
     '😌': [
-        'Relieved Face',
+        'Lice s izrazom olakšanja',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'lice',
+        'mir',
+        'olakšanje',
+        'smajlić',
+        'smireno',
+        'zen'
     ],
     '😔': [
-        'Sorry',
+        'Zamišljeno lice',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'bezvoljnost',
+        'dosadno',
+        'gubitak',
+        'lice',
+        'mrtav',
+        'razočaranje',
+        'smajlić',
+        'tuga',
+        'užasno',
+        'zamišljenost'
     ],
     '😪': [
-        'Sleepy Face',
+        'Pospano lice',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'laku noć',
+        'lice',
+        'plakanje',
+        'smajlić',
+        'spavanje',
+        'tužno',
+        'umorno'
     ],
     '🤤': [
-        'Saliva',
+        'Lice koje slini',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'lice',
+        'slinjenje'
     ],
     '😴': [
-        'Sleeping Face',
+        'Lice koje spava',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'drijemati',
+        'krevet',
+        'laku noć',
+        'noć',
+        'pospano',
+        'spavanje',
+        'umor',
+        'vrijeme za spavanje',
+        'zijevanje'
     ],
     '🥱': [
-        'Yawning Face',
+        'Zijevajuće lice',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'dosadno',
+        'drijemati',
+        'drijemež',
+        'laku noć',
+        'lice',
+        'noć',
+        'pospanost',
+        'umor',
+        'vrijeme za spavanje',
+        'zijevanje',
+        'zz',
+        'zzz',
+        'zzzz'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Lice s medicinskom maskom',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +779,31 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'bolest',
+        'dermatolog',
+        'doktor',
+        'lice',
+        'maska',
+        'medicina',
+        'mikrobi',
+        'prehlada',
+        'zubar'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Lice s toplomjerom',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'bolesno',
+        'lice',
+        'prehlada',
+        'toplomjer'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Lice sa zavojem',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +811,28 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'bol',
+        'lice',
+        'ozljeda',
+        'zavoj'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Lice kojem je pozlilo',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'lice',
+        'muka',
+        'odvratno',
+        'povraćanje'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Lice koje povraća',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +841,571 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'bolest',
+        'mučnina',
+        'povraćanje'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Lice koje kiše',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'bolesno',
+        'kihanje',
+        'lice',
+        'nazdravlje',
+        'prehlada'
     ],
     '🥵': [
-        'Hot Face',
+        'Pregrijano lice',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'crveno lice',
+        'dahtanje',
+        'isplažen jezik',
+        'lice',
+        'toplinski udar',
+        'umiranje',
+        'vruće',
+        'vrućica',
+        'znoj'
     ],
     '🥶': [
-        'Cold Face',
+        'Zamrznuto lice',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'hladni zubi',
+        'hladno',
+        'ledeno',
+        'lice',
+        'ozebline',
+        'plavo lice',
+        'poplaviti',
+        'smrznuto'
     ],
     '🥴': [
-        'Woozy Face',
+        'Ošamućeno lice',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'intoksikacija',
+        'iskrivljena usta',
+        'nejednake oči',
+        'pripitost',
+        'vrtoglavica'
     ],
     '😵': [
-        'Dizzy Face',
+        'Lice s vrtoglavicom',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'bolest',
+        'lice',
+        'mrtvo',
+        'nokautiran',
+        'osjećaj',
+        'prekrižene oči',
+        'umor',
+        'vrtoglavica'
     ],
     '🤯': [
-        'Exploding Head',
+        'Eksplodirajuća glava',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'šok'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Kauboj sa šeširom',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'kauboj',
+        'kaubojka',
+        'lice',
+        'šešir'
     ],
     '🥳': [
-        'Partying Face',
+        'Lice koje se zabavlja',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'hura',
+        'proslava',
+        'rođendan',
+        'rođendanski šešir',
+        'šešir',
+        'slavlje',
+        'sretan rođendan',
+        'tulum',
+        'uzbuđenje',
+        'zabava'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Nasmiješeno lice sa sunčanim naočalama',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'izvrsno',
+        'kuliranje',
+        'naočale',
+        'opuštenost',
+        'plaža',
+        'smiješak',
+        'stil',
+        'sunčane naočale'
     ],
     '🤓': [
-        'Nerd Face',
+        'Štrebersko lice',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'inteligentan',
+        'lice',
+        'lukav',
+        'pametan',
+        'pametnjaković',
+        'smajlić',
+        'šmokljan',
+        'štreber',
+        'stručnjak'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Lice s monoklom',
+        ':face_with_monocle:',
+        'bogataš',
+        'otmjeno',
+        'smajlić',
+        'uštogljeno'
     ],
     '😕': [
-        'Confused Face',
+        'Zbunjeno lice',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'hmm',
+        'lice',
+        'ne znam',
+        'nisam siguran',
+        'tužan',
+        'žao mi je',
+        'zbunjen',
+        'zbunjenost'
     ],
     '😟': [
-        'Worried Face',
+        'Zabrinuto lice',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'anksioznost',
+        'briga',
+        'iznenađenje',
+        'lice',
+        'pod stresom',
+        'stres',
+        'tuga',
+        'zabrinutost',
+        'živčanost',
+        'živci'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Blago namrgođeno lice',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'lice',
+        'mrgođenje',
+        'tužno'
     ],
     '☹️': [
-        'Frowning Face',
+        'Namrgođeno lice',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'lice',
+        'mrgođenje',
+        'tužno'
     ],
     '😮': [
-        'Wow',
+        'Lice s otvorenim ustima',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'iznenađenje',
+        'lice',
+        'ne vjerujem',
+        'nestvarno',
+        'nevjerojatno',
+        'otvoreno',
+        'šok',
+        'suosjećanje',
+        'usta'
     ],
     '😯': [
-        'Hushed Face',
+        'Iznenađeno lice',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'ajme',
+        'iznenađenje',
+        'lice',
+        'nevjerojatno',
+        'ušutkano',
+        'zapanjen'
     ],
     '😲': [
-        'Shocked Face',
+        'Zapanjeno lice',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'lice',
+        'nema šanse',
+        'nevjerojatno',
+        'šok',
+        'zapanjenost'
     ],
     '😳': [
-        'Flushed Face',
+        'Zarumenjeno lice',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'čudno',
+        'krivnja',
+        'lice',
+        'nesigurnost',
+        'neugoda',
+        'nevjerica',
+        'rumenost',
+        'vruće',
+        'zacrvenjeno lice'
+    ],
+    '🫪': [
+        'Izobličeno lice',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'iznenađenje',
+        'otečen',
+        'panika',
+        'ranjivost',
+        'šok',
+        'tjeskoba'
     ],
     '🥺': [
-        'Pleading Face',
+        'Molećivo lice',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'milost',
+        'molim',
+        'molim lijepo',
+        'molim vas',
+        'moliti',
+        'pseći pogled',
+        'tužno',
+        'velike oči',
+        'zašto ne'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Namrgođeno lice s otvorenim ustima',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'iznenađenje',
+        'iznenađeno',
+        'lice',
+        'mrgođenje',
+        'preplašeno',
+        'što',
+        'strašno',
+        'usta',
+        'vau'
     ],
     '😧': [
-        'Anguished Face',
+        'Izmučeno lice',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'iznenađenje',
+        'lice',
+        'muka',
+        'nesretan',
+        'pod stresom',
+        'preplašeno',
+        'što',
+        'strašno',
+        'vau',
+        'zaboravljeno'
     ],
     '😨': [
-        'Scared',
+        'Preplašeno lice',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'anksioznost',
+        'krivnja',
+        'lice',
+        'preplašenost',
+        'strah',
+        'zabrinutost'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Anksiozno lice s kapljicom znoja',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'hladno',
+        'lice',
+        'lice s otvorenim ustima i hladnim znojem',
+        'nervozno',
+        'plavo',
+        'preplašeno',
+        'užurbano',
+        'znoj'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Tužno lice, ali s izrazom olakšanja',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'anksiozno',
+        'komplicirano',
+        'lice',
+        'ne ovaj put',
+        'olakšanje',
+        'razočaranje',
+        'tužno',
+        'zamalo',
+        'znoj'
     ],
     '😢': [
-        'Crying Face',
+        'Lice koje plače',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'grozno',
+        'lice',
+        'nedostajati',
+        'nesretan',
+        'osjećaj',
+        'plakanje',
+        'plakati',
+        'suze',
+        'tuga'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Lice koje glasno plače',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'jecanje',
+        'lice',
+        'nesretan',
+        'plakanje',
+        'ridanje',
+        'suze',
+        'tuga',
+        'tužan'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Lice koje vrišti od straha',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'iznenađenje',
+        'krik',
+        'lice',
+        'munch',
+        'šok',
+        'šokiran',
+        'strah',
+        'vrisak'
     ],
     '😖': [
-        'Confounded Face',
+        'Smeteno lice',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'frustriranost',
+        'lice',
+        'lud',
+        'osjećaj',
+        'smetenost',
+        'susramlje',
+        'tužan',
+        'zbunjeno lice',
+        'zbunjenost',
+        'živčanost'
     ],
     '😣': [
-        'Persevering Face',
+        'Odlučno lice',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'glavobolja',
+        'koncentracija',
+        'koncentrirati se',
+        'lice',
+        'usredotočenost',
+        'ustrajanje'
     ],
     '😞': [
-        'Disappointed Face',
+        'Razočarano lice',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'grozno',
+        'gubitak',
+        'krivnja',
+        'lice',
+        'nesretan',
+        'razočaranje',
+        'tuga',
+        'užasno'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Tužno lice s kapljicom znoja',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'glavobolja',
+        'hladno',
+        'lice',
+        'nervoza',
+        'osjećaj',
+        'strah',
+        'to je bilo blizu',
+        'tuga',
+        'znoj'
     ],
     '😩': [
-        'Weary Face',
+        'Tegobno lice',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'brige',
+        'glad',
+        'lice',
+        'neee',
+        'nesretan',
+        'neuspjeh',
+        'plakanje',
+        'pospanost',
+        'tužno lice',
+        'umor'
     ],
     '😫': [
-        'Tired Face',
+        'Umorno lice',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'drijemanje',
+        'kihanje',
+        'lice',
+        'osjećaj',
+        'tužno',
+        'umor'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Lice kojem ide para na nos',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'bijes',
+        'lice',
+        'ljut',
+        'ljutnja',
+        'ljuto',
+        'nesretan',
+        'para',
+        'pobjeda',
+        'trijumf'
     ],
     '😡': [
-        'Pouting Face',
+        'Lice koje se duri',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'bijes',
+        'crvenilo',
+        'crveno',
+        'durenje',
+        'izluđujuće',
+        'ljut',
+        'ljutnja',
+        'lud',
+        'nesretan',
+        'uzrujan'
     ],
     '😠': [
-        'Angry Face',
+        'Ljutito lice',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'bijes',
+        'frustriranost',
+        'izluđujuće',
+        'krivnja',
+        'ljut',
+        'ljutnja',
+        'lud',
+        'nesretan',
+        'osjećaj',
+        'uzrujan'
     ],
     '🤬': [
-        'Swearing',
+        'Lice sa simbolima na ustima',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1415,235 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'cenzura',
+        'lud',
+        'psovanje',
+        'ružne riječi',
+        'uzrujan'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Nasmiješeno lice sa suzom',
+        ':smiling_face_with_tear:',
+        'bol',
+        'dirnutost',
+        'lice',
+        'olakšanje',
+        'ponos',
+        'smiješak',
+        'sreća',
+        'suza',
+        'zahvalnost'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Lice koje izdiše',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'dim',
+        'iscrpljenost',
+        'izdisaj',
+        'olakšanje',
+        'puhanje',
+        'šapat',
+        'stenjanje',
+        'uzdah',
+        'zvižduk'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Lice sa spiralnim očima',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'hipnotizirano',
+        'iznenađenje',
+        'nevolja',
+        'spiralno',
+        'vrtoglavica',
+        'zbunjeno'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Lice u oblacima',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'glava u oblacima',
+        'lice u magli',
+        'zaboravnost'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Prerušeno lice',
+        ':disguised_face:',
+        'brkovi',
+        'inkognito',
+        'lice',
+        'maska',
+        'naočale',
+        'nos',
+        'obrve',
+        'špijun',
+        'špijuniranje'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Lice koje se topi',
+        ':melting_face:',
+        'haha',
+        'nestajanje',
+        'posramljeno',
+        'razgrađivanje',
+        'sarkastično',
+        'sarkazam',
+        'tekućina',
+        'toplina',
+        'topljenje',
+        'toplo'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Lice s otvorenim očima i rukom preko usta',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'čuđenje',
+        'divljenje',
+        'iznenađenje',
+        'nevjerica',
+        'omg',
+        'preplašenost',
+        'šok',
+        'šokantno',
+        'strah'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Virenje na jedno oko',
+        ':face_with_peeking_eye:',
+        'neugoda',
+        'očaranost',
+        'preplašenost',
+        'skrivanje',
+        'sram',
+        'sramežljivost',
+        'strah',
+        'virenje',
+        'viriti'
     ],
     '🫡': [
-        'Saluting Face',
+        'Lice koje salutira',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'da',
+        'poštovanje',
+        'pozdrav',
+        'salutiranje',
+        'sretno',
+        'sunčano',
+        'u redu',
+        'vojska'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Lice obrubljeno točkastom crtom',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'depresivno',
+        'introvert',
+        'meh',
+        'nestajanje',
+        'nestati',
+        'nevidljivo',
+        'sakrivanje',
+        'sakriveno',
+        'svejedno'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Lice s nakošenim ustima',
+        ':face_with_diagonal_mouth:',
+        'frustracija',
+        'frustrirano',
+        'meh',
+        'nesigurno',
+        'razočarano',
+        'skeptično',
+        'svejedno',
+        'zbunjeno',
+        'zbunjenost'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Lice koje se suzdržava od suza',
+        ':face_holding_back_tears:',
+        'aw',
+        'aww',
+        'divljenje',
+        'ljutito',
+        'molim',
+        'osjećaji',
+        'otpor',
+        'plač',
+        'ponos',
+        'sram',
+        'suze radosnice',
+        'tuga',
+        'zahvalnost'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Drhteće lice',
+        ':shaking_face:',
+        'drhtanje',
+        'iznenađenje',
+        'lice',
+        'ludilo',
+        'omg',
+        'potres',
+        'šok',
+        'trešnja',
+        'vibracija',
+        'vibriranje'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Vodoravno okretanje glavom',
+        ':head_shaking_horizontally:',
+        'gesta ne'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Okomito klimanje glavom',
+        ':head_shaking_vertically:',
+        'gesta da'
+    ],
+    '🫩': [
+        'Lice s podočnjacima',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'iscrpljenost',
+        'pospano',
+        'umorno'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Nasmiješeno lice s rogovima',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'bajka',
+        'lice',
+        'ljubičasto lice',
+        'rogovi',
+        'smiješak',
+        'vrag',
+        'zlo'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Vražićak',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1651,434 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'bajka',
+        'demon',
+        'fantazija',
+        'ljubičasto lice',
+        'ljuto',
+        'ljuto lice s rogovima',
+        'nestašno',
+        'vrag',
+        'zlo'
     ],
     '🤡': [
-        'Clown Face',
+        'Lice klauna',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'klaun',
+        'lice'
     ],
     '👽': [
-        'Alien',
+        'Izvanzemaljac',
         ':alien:',
-        'ET'
+        'ET',
+        'lice',
+        'mašta',
+        'nlo',
+        'stvor'
     ],
     '👾': [
-        'Alien Monster',
+        'Izvanzemaljsko čudovište',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'čudovište',
+        'izvanzemaljac',
+        'lice',
+        'nlo',
+        'stvor'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'čudovište',
+        'lice',
+        'robotsko lice'
     ],
     '👹': [
-        'Ogre',
+        'Japanski div',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'bajka',
+        'čudovište',
+        'fantazija',
+        'lice',
+        'maska',
+        'ogar',
+        'strašno',
+        'stvor',
+        'vrag'
     ],
     '👻': [
-        'Ghost',
+        'Duh',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'bajka',
+        'čudovište',
+        'mašta',
+        'stvor'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Glava koja govori',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'glava',
+        'govor',
+        'lice',
+        'silueta'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Poprsje u silueti',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'poprsje',
+        'silueta',
+        'sjena'
     ],
     '🫂': [
-        'People Hugging',
+        'Osobe koje se grle',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'hvala',
+        'ljubav',
+        'oproštaj',
+        'pozdrav',
+        'prijateljstvo',
+        'utjeha',
+        'zagrljaj',
+        'zbogom'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Poprsja u silueti',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'poprsje',
+        'prijatelji',
+        'silueta'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        'Beba',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'djetešce',
+        'dojenče'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Dijete',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'mlada osoba',
+        'mlado',
+        'osoba',
+        'rodno neutralno'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Djevojčica',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'djeva',
+        'djevica',
+        'djevojka',
+        'izražajne oči',
+        'kćer',
+        'mlada',
+        'repići',
+        'zodijak'
+    ],
+    '👦{{skin_tone}}': [
+        'Dječak',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'dečkić',
+        'dečko',
+        'mladić',
+        'muško'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Odrasla osoba',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        'neodređeni spol',
+        'osoba',
+        'rodno neutralno'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Muškarac s bradom',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'brada',
+        'bradonja',
+        'muškarac',
+        'osoba'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Odrasla osoba: crvena kosa',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'crvena kosa',
+        'neodređeni spol',
+        'odrasla osoba',
+        'osoba',
+        'rodno neutralno'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Odrasla osoba: kovrčava kosa',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'kovrčava kosa',
+        'neodređeni spol',
+        'odrasla osoba',
+        'osoba',
+        'rodno neutralno'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Odrasla osoba: sijeda kosa',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'neodređeni spol',
+        'odrasla osoba',
+        'osoba',
+        'rodno neutralno',
+        'sijeda kosa'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Odrasla osoba: bez kose',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'bez kose',
+        'neodređeni spol',
+        'odrasla osoba',
+        'osoba',
+        'rodno neutralno'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Plavokosa osoba',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'čovjek',
+        'kosa',
+        'lice',
+        'muškarac',
+        'osoba',
+        'plava kosa'
     ],
     '👨{{skin_tone}}': [
-        'Man',
+        'Muškarac',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        'dečko',
+        'muško',
+        'osoba',
+        'prijatelj'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Muškarac: brada',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'brada',
+        'muškarac'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Muškarac: crvena kosa',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'crvena kosa',
+        'dečko',
+        'muškarac',
+        'muško',
+        'osoba',
+        'prijatelj'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Muškarac: kovrčava kosa',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'dečko',
+        'kovrčava kosa',
+        'muškarac',
+        'muško',
+        'osoba',
+        'prijatelj'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Muškarac: sijeda kosa',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'dečko',
+        'muškarac',
+        'muško',
+        'osoba',
+        'prijatelj',
+        'sijeda kosa'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Muškarac: bez kose',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'bez kose',
+        'dečko',
+        'muškarac',
+        'muško',
+        'osoba',
+        'prijatelj'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Plavokosi muškarac',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'kosa',
+        'muškarac',
+        'plava kosa'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        'Žena',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'dama',
+        'osoba',
+        'plavuša',
+        'žensko'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Žena: brada',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'brada',
+        'žena'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Žena: crvena kosa',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'crvena kosa',
+        'dama',
+        'osoba',
+        'plavuša',
+        'žena',
+        'žensko'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Žena: kovrčava kosa',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'dama',
+        'kovrčava kosa',
+        'osoba',
+        'plavuša',
+        'žena',
+        'žensko'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Žena: sijeda kosa',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'dama',
+        'osoba',
+        'plavuša',
+        'sijeda kosa',
+        'žena',
+        'žensko'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Žena: bez kose',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'bez kose',
+        'dama',
+        'osoba',
+        'plavuša',
+        'žena',
+        'žensko'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Plavokosa žena',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'osoba',
+        'plavojka',
+        'plavuša',
+        'žena'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Starac',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'ćelav',
+        'djed',
+        'mudrost',
+        'muškarac',
+        'odrasla osoba',
+        'starost'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Starica',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,83 +2086,130 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'baka',
+        'dama',
+        'loša fizura',
+        'mudrost',
+        'osoba',
+        'osoba plave boje kose',
+        'starost',
+        'žena'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Starija osoba',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'osoba',
+        'rodno neutralno',
+        'stara osoba'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Beba anđeo',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'anđeo',
+        'bajka',
+        'beba',
+        'lice',
+        'mašta'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Djed Božićnjak',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'bajka',
+        'božić',
+        'djed mraz',
+        'mašta',
+        'slavlje'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Baka Mraz',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'Božić',
+        'majka',
+        'osoba',
+        'slavlje'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Osoba Mraz',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'Božić',
+        'Djed Božićnjak',
+        'Djed Mraz',
+        'Mraz',
+        'osoba',
+        'šešir',
+        'Sretan Božić'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Princ',
         ':price:',
-        ':man:'
+        ':man:',
+        'kraljevska osoba',
+        'osoba'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'Princeza',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'bajka',
+        'kraljica',
+        'kruna',
+        'mašta',
+        'osoba'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Osoba s krunom',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'kraljevski',
+        'kruna',
+        'monarh',
+        'plemenito',
+        'plemić',
+        'plemstvo'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Muškarac s turbanom',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'muškarac'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Žena s turbanom',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'žena'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Osoba s turbanom',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
@@ -1156,277 +2219,435 @@ emojis_language[lang][3] = {
         ':person:'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Muškarac s kineskom kapom',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'kapa',
+        'kina',
+        'okrugla kapa',
+        'osoba',
+        'osoba s kineskom kapom'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Žena s maramom',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'hidžab',
+        'marama'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Žena u smokingu',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'smoking',
+        'žena'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Muškarac u smokingu',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'muškarac',
+        'smoking'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Osoba u smokingu',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'mladoženja',
+        'odijelo',
+        'osoba',
+        'smoking'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Muškarac s velom',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'veo'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Žena s velom',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'veo',
+        'žena'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Nevjesta s velom',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'mladenka',
+        'osoba',
+        'veo',
+        'vjenčanje'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Muškarac hrani bebu',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'beba',
+        'bočica',
+        'dadilja',
+        'dojenje',
+        'hranjenje',
+        'ljubav',
+        'muškarac',
+        'novorođenče',
+        'otac',
+        'tata'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Žena hrani bebu',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'beba',
+        'bočica',
+        'dadilja',
+        'dojenje',
+        'dojilja',
+        'hranjenje',
+        'ljubav',
+        'majka',
+        'mama',
+        'novorođenče',
+        'osoba',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Osoba hrani bebu',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'beba',
+        'dadilja',
+        'dojenje',
+        'hranjenje',
+        'mama',
+        'osoba',
+        'tata'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        'Nindža',
+        ':ninja:',
+        'borac',
+        'osoba',
+        'prikradanje',
+        'rat',
+        'skrivanje',
+        'tajna',
+        'ubojica',
+        'vojnik'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Trudni muškarac',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'naduto',
+        'prejedanje',
+        'puno',
+        'sit',
+        'trbuh',
+        'trudnoća'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Trudnica',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'žena'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Trudna osoba',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'naduto',
+        'prejedanje',
+        'puno',
+        'sitost',
+        'trbuh',
+        'trudno',
+        'trudnoća'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Dojenje',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'beba',
+        'grudi'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Superjunak',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'dobročinitelj',
+        'junak',
+        'muškarac',
+        'supermoći'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Superjunakinja',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'dobročinitelj',
+        'junak',
+        'junakinja',
+        'supermoći',
+        'žena'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Superheroj',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'dobročinitelj',
+        'junak',
+        'junakinja',
+        'superjunak',
+        'supermoći'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Stripovski zločinac',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'kriminalac',
+        'muškarac',
+        'supermoći',
+        'zlo',
+        'zločinac'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Stripovska zločinka',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'kriminalka',
+        'supermoći',
+        'žena',
+        'zlo',
+        'zločinka'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Zločinac',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'kriminalac',
+        'osoba',
+        'supermoći',
+        'zlo'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Čarobnjak',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'vještac'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Čarobnica',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'vještica'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Magičar',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'čarobnjak',
+        'čarolija',
+        'fantazija',
+        'igranje uloga',
+        'mag',
+        'magija',
+        'prizivati',
+        'vještac',
+        'vještica'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Kućni duh',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Malik Tintilinić'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Vila',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Kosjenka'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Vilinsko biće',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'bajka',
+        'fantazija',
+        'Kosjenka',
+        'krila',
+        'Malik Tintilinić',
+        'priča',
+        'vila'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Vampir',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'Drakula'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Vampirica',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'neživa'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Neživa osoba',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'besmrtni',
+        'Drakula',
+        'kostim',
+        'krv',
+        'maškare',
+        'natprirodno',
+        'Noć vještica',
+        'očnjaci',
+        'vampir'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Muška sirena',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'Triton'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Sirena',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'ženska sirena'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Morska sirena',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'muška sirena',
+        'oceanska stvorenja',
+        'osoba',
+        'sirena',
+        'trozubac'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Vilenjak',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'magično'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Vilenjakinja',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'magično'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Šumski vilenjak',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'folklor',
+        'magično',
+        'mit',
+        'vilenjaci'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Muški džin',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'duh'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Ženski džin',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'duh'
     ],
     '🧞': [
-        'Person Genie',
+        'Džin',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'duh',
+        'fantazija',
+        'mistično',
+        'mistika',
+        'mit',
+        'protrljajte lampu',
+        'svjetiljka',
+        'želje'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Istražitelj',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2657,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'detektiv',
+        'muškarac',
+        'privatni istražitelj',
+        'špijun'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Istražiteljica',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2674,16 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'detektiv',
+        'detektivka',
+        'istražitelj',
+        'privatna istražiteljica',
+        'špijunka',
+        'žena'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Detektiv',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2693,1955 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'špijun'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Stražar',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'čuvar',
+        'muškarac'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Stražarica',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'Buckinghamska palača',
+        'čuvarica',
+        'London',
+        'stražar',
+        'žena'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Čuvar',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'Buckinghamska palača',
+        'kaciga',
+        'London',
+        'osoba',
+        'stražar'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Policijski djelatnik',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'pandur',
+        'policajac',
+        'policija',
+        'redarstvenik'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Policajka',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'pandurka',
+        'privođenje',
+        'redarstvenica',
+        'uhićenje',
+        'žena'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Policajac',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'pandur',
+        'policija',
+        'privesti',
+        'privođenje',
+        'uhićenje',
+        'zakon'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Vatrogasac',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'vatrogasno vozilo'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Vatrogaskinja',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'vatrogasna kola',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Vatrogasni djelatnik',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'vatrogasno vozilo'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Pilot',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'avion',
+        'muškarac',
+        'zrakoplov'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Pilotkinja',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'avion',
+        'pilot',
+        'žena',
+        'zrakoplov'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Pilot zrakoplova',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'zrakoplov'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Tehnološki inženjer',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'izumitelj',
+        'koder',
+        'muškarac',
+        'programer',
+        'softver'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Tehnološka inženjerka',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'izumiteljica',
+        'koderica',
+        'programerka',
+        'softver',
+        'žena'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Tehnološki djelatnik',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'izumitelj',
+        'koder',
+        'programer',
+        'softver',
+        'tehnološki inženjer'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Pjevač',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'glumac',
+        'muškarac',
+        'zabavljač',
+        'zvijezda'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Pjevačica',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'glumica',
+        'zabavljačica',
+        'žena',
+        'zvijezda'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Izvođač',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'glumac',
+        'pjevač',
+        'rock',
+        'zabavljač',
+        'zvijezda'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Umjetnik',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'paleta',
+        'slikar'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Umjetnica',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'paleta',
+        'slikarica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Slikar',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'paleta'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Zidar',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'gradnja',
+        'radnik'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Zidarica',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'gradnja',
+        'kaciga',
+        'radnica',
+        'žena'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Građevinski radnik',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'građevina',
+        'gradnja',
+        'izgraditi',
+        'kaciga',
+        'muškarac',
+        'osoba',
+        'rad',
+        'radnik',
+        'šljem'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Astronaut',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'raketa',
+        'svemir'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Astronautkinja',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'raketa',
+        'svemir',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Kozmonaut',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'astronaut',
+        'raketa'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Znanstvenik',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'biolog',
+        'fizičar',
+        'inženjer',
+        'kemičar',
+        'muškarac',
+        'zanimanje'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Znanstvenica',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'biologinja',
+        'fizičarka',
+        'inženjerka',
+        'kemičarka',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Biokemičar',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biolog',
+        'fizičar',
+        'inženjer',
+        'kemičar',
+        'znanstvenik'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Službenik',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'arhitekt',
+        'menadžer',
+        'muškarac',
+        'poslovni čovjek',
+        'ured'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Službenica',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'arhitektica',
+        'arhitektkinja',
+        'menadžerica',
+        'poslovna žena',
+        'ured',
+        'žena'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Uredski djelatnik',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'arhitekt',
+        'menadžer',
+        'poslovni čovjek',
+        'službenik'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Tvornički radnik',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'industrija',
+        'muškarac',
+        'radnik',
+        'traka',
+        'tvornica'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Tvornička radnica',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'industrija',
+        'radnica',
+        'traka',
+        'tvornica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Radnik u tvornici',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'industrija',
+        'radnik',
+        'traka',
+        'tvornica'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Mehaničar',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'električar',
+        'majstor',
+        'muškarac',
+        'vodoinstalater'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Mehaničarka',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'električarka',
+        'majstorica',
+        'vodoinstalaterka',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Serviser',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'električar',
+        'majstor',
+        'mehaničar',
+        'vodoinstalater'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Kuhar',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'osoba',
+        'šef kuhinje'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Kuharica',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'šefica kuhinje',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Šef kuhinje',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'kuhar'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Poljoprivrednik',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'farmer',
+        'muškarac',
+        'seljak',
+        'vrtlar'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Poljoprivrednica',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'farmerica',
+        'seljakinja',
+        'vrtlarica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Farmer',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'poljoprivrednik',
+        'vrtlar'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Sudac',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'osoba',
+        'pravda',
+        'pravo'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Sutkinja',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'osoba',
+        'pravda',
+        'žena'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Arbitar',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'pravda',
+        'sudac',
+        'vaga'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Učitelj',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'nastavnik',
+        'profesor'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Učiteljica',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'nastavnica',
+        'profesorica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Profesor',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instruktor',
+        'učitelj'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Student',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'diplomant',
+        'muškarac'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Studentica',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'diplomantica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Diplomant',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'student'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Liječnik',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'bolničar',
+        'doktor',
+        'muškarac',
+        'terapeut',
+        'zdravstveni djelatnik'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Liječnica',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'bolničarka',
+        'doktorica',
+        'osoba',
+        'terapeutkinja',
+        'zdravstvena djelatnica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Zdravstveni djelatnik',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'liječnik',
+        'medicinska sestra',
+        'terapeut',
+        'zdravstvo'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Muškarac sliježe ramenima',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'možda',
+        'muškarac',
+        'ne znam',
+        'nezainteresiranost',
+        'neznanje',
+        'osoba',
+        'sumnja',
+        'svejedno',
+        'tko zna'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Žena sliježe ramenima',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'možda',
+        'ne znam',
+        'nezainteresiranost',
+        'neznanje',
+        'osoba',
+        'sumnja',
+        'svejedno',
+        'tko zna',
+        'žena'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Slijeganje ramenima',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'možda',
+        'ne znam',
+        'nesigurnost',
+        'nezainteresiranost',
+        'neznanje',
+        'osoba',
+        'sumnja',
+        'valjda'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Muškarac lupa dlanom o čelo',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'dlan o čelo',
+        'muškarac',
+        'ne opet',
+        'nevjerica',
+        'očaj',
+        'šok'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Žena lupa dlanom o čelo',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'dlan o čelo',
+        'ne opet',
+        'nevjerica',
+        'očaj',
+        'osoba',
+        'šok',
+        'žena'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Lupanje dlanom o čelo',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'dlan',
+        'lice',
+        'ne opet',
+        'nevjerica',
+        'očaj',
+        'osoba',
+        'osoba lupa dlanom o čelo',
+        'šok'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Muškarac u dubokom naklonu',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'ispričavanje',
+        'isprika',
+        'naklon',
+        'usluga'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Žena u dubokom naklonu',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'ispričavanje',
+        'isprika',
+        'meditacija',
+        'meditirati',
+        'naklon',
+        'usluga',
+        'žao mi je',
+        'žena'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Osoba koja se klanja',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'ispričavanje',
+        'klanjanje',
+        'kretnja',
+        'meditacija',
+        'naklon',
+        'oprost',
+        'osoba',
+        'žaljenje',
+        'žao mi je'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Gluhi muškarac',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'gluh',
+        'muškarac'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Gluha žena',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'gluha',
+        'žena'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Gluha osoba',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'gluhoća',
+        'pomagalo',
+        'sluh',
+        'uho'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Muškarac podiže ruku',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'gestikulacija',
+        'ja',
+        'osoba',
+        'osoba s podignutom rukom',
+        'pitanje',
+        'podignuta ruka'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Žena podiže ruku',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'gestikulacija',
+        'podignuta ruka'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Osoba s podignutom rukom',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'ja mogu pomoći',
+        'ja znam',
+        'kretnja',
+        'odaberi me',
+        'osoba',
+        'pitanje',
+        'podići',
+        'ruka',
+        'sreća',
+        'žena s podignutom rukom'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Muškarac s nagnutim dlanom',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'drskost',
+        'muškarac',
+        'osoba',
+        'otvorena ruka'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Žena s nagnutim dlanom',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'drskost',
+        'otvorena ruka'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Osoba s nagnutim dlanom',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'informacije',
+        'osoba',
+        'ozbiljno',
+        'pomoć',
+        'ruka',
+        'sarkastično',
+        'sarkazam',
+        'trač',
+        'zabacivanje kose'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Muškarac pokazuje "u redu"',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'gestikulacija',
+        'muškarac',
+        'u redu',
+        'vježbanje'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Žena pokazuje "u redu"',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'gestikulacija',
+        'u redu'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Osoba pokazuje "u redu"',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'kretnja',
+        'ok',
+        'osoba',
+        'ruka',
+        'u redu',
+        'vježbanje',
+        'žena pokazuje "u redu"'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Muškarac pokazuje "ne"',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'ne',
+        'nedopušteno',
+        'nije u redu',
+        'osoba',
+        'zabranjeno'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Žena pokazuje "ne"',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'ne',
+        'nedopušteno',
+        'nije u redu',
+        'zabranjeno'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Osoba pokazuje "ne"',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'isključeno',
+        'kretnja',
+        'ne',
+        'nema šanse',
+        'osoba',
+        'ruka',
+        'zabraniti',
+        'zabranjeno',
+        'žena pokazuje "ne"'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Nadureni muškarac',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'durenje',
+        'izraz lica',
+        'muškarac',
+        'osoba'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Nadurena žena',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'durenje',
+        'izraz lica',
+        'žena'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Osoba koja se duri',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'durenje',
+        'grimasa',
+        'izraz lica',
+        'mrštenje',
+        'razočaranje',
+        'žena koja se duri'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Namršteni muškarac',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'izraz lica',
+        'mrštenje',
+        'muškarac',
+        'uzrujanost'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Namrštena žena',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'izraz lica',
+        'mrštenje',
+        'žena'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Osoba koja se mršti',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'frustracija',
+        'gesta',
+        'izraz lica',
+        'mrštenje',
+        'osoba',
+        'razočaranje',
+        'uzrujanost',
+        'žena koja se mršti'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Muški zombi',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'živi mrtvac'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Ženski zombi',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'živi mrtvac'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombi',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'horor',
+        'maškare',
+        'nemrtvi',
+        'Noć vještica',
+        'strašno',
+        'živi mrtvac'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Muškarac hoda',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'hod',
+        'šetnja'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Žena hoda',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'hod',
+        'osoba',
+        'pješakinja',
+        'šetnja',
+        'žena'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Pješak',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'hodanje',
+        'koračati',
+        'korak',
+        'muškarac hoda',
+        'osoba',
+        'osoba hoda',
+        'šetanje',
+        'šetnja'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Muškarac hoda: udesno',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'hod',
+        'muškarac hoda',
+        'šetnja',
+        'udesno'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Žena hoda: udesno',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'hod',
+        'osoba',
+        'pješakinja',
+        'šetnja',
+        'udesno',
+        'žena',
+        'žena hoda'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Pješak: udesno',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'hodanje',
+        'koračati',
+        'korak',
+        'muškarac hoda',
+        'osoba',
+        'osoba hoda',
+        'pješak',
+        'šetanje',
+        'šetnja',
+        'udesno'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Muškarac stoji',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'stajanje'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Žena stoji',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'stajanje',
+        'žena'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Osoba stoji',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'stajanje',
+        'stajati'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Muškarac kleči',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'klečanje',
+        'muškarac'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Žena kleči',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'klečanje',
+        'žena'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Osoba kleči',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'klečati',
+        'kleknuti',
+        'na koljenima'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Muškarac kleči: udesno',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'klečanje',
+        'muškarac',
+        'muškarac kleči',
+        'udesno'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Žena kleči: udesno',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'klečanje',
+        'udesno',
+        'žena',
+        'žena kleči'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Osoba kleči: udesno',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'klečati',
+        'kleknuti',
+        'na koljenima',
+        'osoba kleči',
+        'udesno'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Muškarac s bijelim štapom',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'pomagalo',
+        'slijep',
+        'slijepac'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Žena s bijelim štapom',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'pomagalo',
+        'slijepa',
+        'slijepica',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Osoba s bijelim štapom',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'pomagalo',
+        'slijep'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Muškarac s bijelim štapom: udesno',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'muškarac s bijelim štapom',
+        'pomagalo',
+        'slijep',
+        'slijepac',
+        'udesno'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Žena s bijelim štapom: udesno',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'pomagalo',
+        'slijepa',
+        'slijepica',
+        'udesno',
+        'žena',
+        'žena s bijelim štapom'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Osoba s bijelim štapom: udesno',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'osoba s bijelim štapom',
+        'pomagalo',
+        'slijep',
+        'udesno'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Muškarac u motornim invalidskim kolicima',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'čovjek u kolicima',
+        'invalidska kolica',
+        'kolica',
+        'muškarac',
+        'pomagalo'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Žena u motornim invalidskim kolicima',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo',
+        'žena',
+        'žena u kolicima'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Osoba u invalidskim kolicima na motorni pogon',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'invalidska kolica',
+        'pomagalo'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Muškarac u motornim invalidskim kolicima: udesno',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'čovjek u kolicima',
+        'invalidska kolica',
+        'kolica',
+        'muškarac',
+        'muškarac u motornim invalidskim kolicima',
+        'pomagalo',
+        'udesno'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Žena u motornim invalidskim kolicima: udesno',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo',
+        'udesno',
+        'žena',
+        'žena u kolicima',
+        'žena u motornim invalidskim kolicima'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Osoba u invalidskim kolicima na motorni pogon: udesno',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'invalidska kolica',
+        'osoba u invalidskim kolicima na motorni pogon',
+        'pomagalo',
+        'udesno'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Muškarac u invalidskim kolicima na ručni pogon',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'čovjek u kolicima',
+        'invalidska kolica',
+        'kolica',
+        'muškarac',
+        'pomagalo'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Žena u invalidskim kolicima na ručni pogon',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo',
+        'žena',
+        'žena u kolicima'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Osoba u invalidskim kolicima na ručni pogon',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'invalidska kolica',
+        'pomagalo'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Muškarac u invalidskim kolicima na ručni pogon: udesno',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'čovjek u kolicima',
+        'invalidska kolica',
+        'kolica',
+        'muškarac',
+        'muškarac u invalidskim kolicima na ručni pogon',
+        'pomagalo',
+        'udesno'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Žena u invalidskim kolicima na ručni pogon: udesno',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo',
+        'udesno',
+        'žena',
+        'žena u invalidskim kolicima na ručni pogon',
+        'žena u kolicima'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Osoba u invalidskim kolicima na ručni pogon: udesno',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'invalidska kolica',
+        'osoba u invalidskim kolicima na ručni pogon',
+        'pomagalo',
+        'udesno'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Muškarci sa zečjim ušima',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'blizanci',
+        'muškarci',
+        'ples',
+        'plesači',
+        'zabava',
+        'zečje uši'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Žene sa zečjim ušima',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'plesačice',
+        'zabava',
+        'zečje uši'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Osobe sa zečjim ušima',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'najbolje prijateljice',
+        'osoba',
+        'ples',
+        'uho',
+        'uživanje',
+        'zabava',
+        'zečica',
+        'zečice'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Muškarac u poslovnom odijelu koji levitira',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'odijelo',
+        'osoba',
+        'osoba u poslovnom odijelu koja levitira',
+        'posao'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Muškarac u sauni',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'parna kupelj',
+        'sauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Žena u sauni',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'parna kupelj',
+        'sauna'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Osoba u sauni',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'hamam',
+        'luksuz',
+        'opuštanje',
+        'para',
+        'parna kupelj',
+        'sauna',
+        'spa',
+        'spa dan',
+        'toplice'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'Muškarac i žena koji se drže za ruke',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'držanje',
+        'držanje za ruke',
+        'muškarac',
+        'par',
+        'ruke',
+        'žena'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'Muškarci koji se drže za ruke',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'blizanci',
+        'držanje za ruke',
+        'horoskop',
+        'muškarac',
+        'muškarci',
+        'par'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'Žene koje se drže za ruke',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'držanje ruku',
+        'najbolje prijateljice',
+        'osoba',
+        'par',
+        'prijateljice',
+        'ruka',
+        'žene'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'Osobe koje se drže za ruke',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'držanje za ruke',
+        'držati',
+        'osoba',
+        'par',
+        'ruka'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Obitelj: odrasla osoba, odrasla osoba, dijete',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'dijete',
+        'obitelj',
+        'odrasla osoba'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Obitelj: muškarac, žena i dječak',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj',
+        'žena'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Obitelj: muškarac, žena i djevojčica',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj',
+        'žena'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Obitelj: muškarac, muškarac i dječak',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Obitelj: muškarac, muškarac i djevojčica',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Obitelj: žena, žena i dječak',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'obitelj',
+        'žena'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Obitelj: žena, žena i djevojčica',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'djevojčica',
+        'obitelj',
+        'žena'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Obitelj: odrasla osoba, odrasla osoba, dijete, dijete',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'dijete',
+        'obitelj',
+        'odrasla osoba'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Obitelj: muškarac, žena, djevojčica i dječak',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'dijete',
+        'dječak',
+        'djevojčica',
+        'muškarac',
+        'obitelj',
+        'žena'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Obitelj: muškarac, žena, dječak i dječak',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj',
+        'žena'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Obitelj: muškarac, žena, djevojčica i djevojčica',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj',
+        'žena'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Obitelj: muškarac, muškarac, djevojčica i dječak',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Obitelj: muškarac, muškarac, dječak i dječak',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Obitelj: muškarac, muškarac, djevojčica i djevojčica',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Obitelj: žena, žena, djevojčica i dječak',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'djevojčica',
+        'obitelj',
+        'žena'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Obitelj: žena, žena, dječak i dječak',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'obitelj',
+        'žena'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Obitelj: žena, žena, djevojčica i djevojčica',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'djevojčica',
+        'obitelj',
+        'žena'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Obitelj: odrasla osoba, dijete',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'dijete',
+        'obitelj',
+        'odrasla osoba'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Obitelj: muškarac i dječak',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Obitelj: muškarac i djevojčica',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Obitelj: žena i djevojčica',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'djevojčica',
+        'obitelj',
+        'žena'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Obitelj: muškarac, djevojčica i djevojčica',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'dijete',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Obitelj: odrasla osoba, dijete, dijete',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'dijete',
+        'obitelj',
+        'odrasla osoba'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Obitelj: muškarac, dječak i dječak',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'muškarac',
+        'obitelj'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Obitelj: muškarac, djevojčica i dječak',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'dijete',
+        'dječak',
+        'djevojčica',
+        'muškarac',
+        'obitelj'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Obitelj: žena i dječak',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'obitelj',
+        'žena'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Obitelj: žena, dječak i dječak',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'obitelj',
+        'žena'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Obitelj: žena, djevojčica i dječak',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'dječak',
+        'djevojčica',
+        'obitelj',
+        'žena'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Obitelj: žena, djevojčica i djevojčica',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'dijete',
+        'djevojčica',
+        'obitelj',
+        'žena'
+    ],
+    '👪': [
+        'Obitelj',
+        ':family:',
+        'Families',
+        'child',
+        'dijete'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Par sa srcem',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'godišnjica',
+        'ljubav',
+        'osoba',
+        'par',
+        'romantika',
+        'srce'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Par sa srcem: žena i muškarac',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'godišnjica',
+        'ljubav',
+        'muškarac',
+        'osoba',
+        'par',
+        'par sa srcem',
+        'romantika',
+        'srce',
+        'žena'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Par sa srcem: muškarac i muškarac',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'godišnjica',
+        'ljubav',
+        'muškarac',
+        'osoba',
+        'par',
+        'par sa srcem',
+        'romantika',
+        'srce'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Par sa srcem: žena i žena',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'godišnjica',
+        'ljubav',
+        'osoba',
+        'par',
+        'par sa srcem',
+        'romantika',
+        'srce',
+        'žena'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Poljubac',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'godišnjica',
+        'osoba',
+        'par',
+        'romantika',
+        'srce'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Poljubac: žena i muškarac',
+        ':man_and_woman_kissing:',
+        'godišnjica',
+        'muškarac',
+        'osoba',
+        'par',
+        'poljubac',
+        'romantika',
+        'srce',
+        'žena'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Poljubac: muškarac i muškarac',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'godišnjica',
+        'muškarac',
+        'osoba',
+        'par',
+        'poljubac',
+        'romantika',
+        'srce'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Poljubac: žena i žena',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'godišnjica',
+        'osoba',
+        'par',
+        'poljubac',
+        'romantika',
+        'srce',
+        'žena'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Muškarac na masaži',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'lice',
+        'masaža',
+        'muškarac',
+        'opuštanje'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Žena na masaži',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'masaža'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Osoba na masaži',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'glavobolja',
+        'lice',
+        'masaža',
+        'napetost',
+        'opuštanje',
+        'osoba',
+        'salon',
+        'terapija',
+        'žena na masaži'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Muškarac na šišanju',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'frizura',
+        'muškarac',
+        'muškarac se šiša',
+        'osoba',
+        'šišanje'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Žena na šišanju',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'šišanje',
+        'žena se šiša'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Šišanje',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'frizer',
+        'frizerski salon',
+        'frizura',
+        'osoba',
+        'salon',
+        'uljepšavanje',
+        'žena na šišanju'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Osoba u krevetu',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'hotel',
+        'laku noć',
+        'noć',
+        'počinak',
+        'spavanje',
+        'umor',
+        'vrijeme za spavanje',
+        'zz',
+        'zzz'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Osoba koja se kupa u kadi',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,11 +4652,18 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'kada',
+        'kupanje'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trol',
+        ':troll:',
+        'bajka',
+        'čudovište',
+        'fantastika',
+        'trolanje',
+        'zeleno čudovište'
     ],
     '👺': [
         'Goblin',
@@ -2616,974 +4671,1636 @@ emojis_language[lang][3] = {
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'bajka',
+        'čudovište',
+        'fantazija',
+        'lice',
+        'ljut',
+        'maska',
+        'stvor',
+        'zlo'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'Nasmijana mačka',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'lice',
+        'mačka',
+        'otvorena usta',
+        'smiješak',
+        'usta',
+        'životinja'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'Nasmijana mačka s nasmiješenim očima',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'cerenje',
+        'lice',
+        'mačka',
+        'nasmijano lice mačke s nasmiješenim očima',
+        'oči',
+        'smiješak',
+        'životinja'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'Mačka sa suzama radosnicama',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'lice',
+        'lice mačke sa suzama radosnicama',
+        'mačka',
+        'smijanje',
+        'smijeh',
+        'suze',
+        'veselje',
+        'životinja'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'Nasmiješena mačka s očima u obliku srca',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'lice',
+        'ljubav',
+        'mačka',
+        'nasmiješeno lice mačke s očima u obliku srca',
+        'oči',
+        'smiješak',
+        'srce',
+        'životinja'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'Mačka s kiselim osmijehom',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'ironija',
+        'iskrivljeno',
+        'lice',
+        'lice mačke s kiselim osmijehom',
+        'mačka',
+        'smiješak',
+        'životinja'
     ],
     '😽': [
-        'Kissing Cat',
+        'Mačka koja ljubi',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'lice',
+        'lice mačke koja šalje poljubac sa zatvorenim očima',
+        'mačka',
+        'oko',
+        'poljubac',
+        'životinja'
     ],
     '🙀': [
-        'Weary Cat',
+        'Izbezumljena mačka',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'briga',
+        'iznenađenje',
+        'lice',
+        'mačka',
+        'životinja'
     ],
     '😿': [
-        'Crying Cat',
+        'Uplakana mačka',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'lice',
+        'mačka',
+        'plakanje',
+        'suze',
+        'tuga',
+        'životinja'
     ],
     '😾': [
-        'Pouting Cat',
+        'Mačka koja se duri',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'durenje',
+        'lice',
+        'mačka',
+        'životinja'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Majmun koji ne vidi ništa loše',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'majmun',
+        'ne',
+        'ne mogu gledati',
+        'neugodno',
+        'tajna',
+        'vidjeti',
+        'zaboravio',
+        'životinja',
+        'zlo'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Majmun koji ne čuje ništa loše',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'čuti',
+        'majmun',
+        'ne',
+        'slušanje',
+        'tajna',
+        'uši',
+        'zabranjeno',
+        'životinja',
+        'zlo'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Majmun koji ne govori ništa loše',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'govoriti',
+        'majmun',
+        'nevidljivo',
+        'tajna',
+        'tiho',
+        'ups',
+        'zabranjeno',
+        'životinja',
+        'zlo'
     ],
     '🐵': [
-        'Monkey Face',
+        'Lice majmuna',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'banana',
+        'lice',
+        'majmun',
+        'životinja'
     ],
     '🐒': [
-        'Monkey',
+        'Majmun',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'banana',
+        'životinja'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Gorila',
+        ':gorilla:',
+        'životinja'
     ],
     '🐶': [
-        'Dog Face',
+        'Lice psa',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'lice',
+        'ljubimac',
+        'pas',
+        'životinja'
     ],
     '🐕': [
-        'Dog',
+        'Pas',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'ljubimac',
+        'životinja',
+        'životinje'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'Pas vodič',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'pomagalo',
+        'sljepoća',
+        'vodič'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'Radni pas',
+        ':service_dog:',
+        'pas',
+        'pas pomagač',
+        'pas vodič',
+        'pomagalo',
+        'pomoć',
+        'traganje'
     ],
     '🐩': [
-        'Poodle',
+        'Pudl',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'ljubimac',
+        'pas',
+        'životinja'
     ],
     '🐺': [
-        'Wolf',
+        'Vuk',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'lice',
+        'životinja'
     ],
     '🦊': [
-        'Fox',
+        'Lisica',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'lice',
+        'životinja'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Rakun',
+        ':raccoon:',
+        'lukavost',
+        'znatiželja'
     ],
     '🐱': [
-        'Cat Face',
+        'Lice mačke',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'lice',
+        'ljubimac',
+        'mačka',
+        'životinja'
     ],
     '🐈': [
-        'Cat',
+        'Mačka',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'ljubimac',
+        'maca',
+        'životinja',
+        'životinje'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'Crna mačka',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'crno',
+        'mačak',
+        'mačka',
+        'mijau',
+        'nesreća',
+        'Noć vještica',
+        'životinja'
     ],
     '🦁': [
-        'Lion',
+        'Lav',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'horoskop',
+        'lice',
+        'lice lava',
+        'safari',
+        'životinja',
+        'zodijak'
     ],
     '🐯': [
-        'Tiger Face',
+        'Lice tigra',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'lice',
+        'tigar',
+        'životinja'
     ],
     '🐅': [
-        'Tiger',
+        'Tigar',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'mačka',
+        'životinja'
     ],
     '🐆': [
         'Leopard',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'velika mačka',
+        'životinja'
     ],
     '🐴': [
-        'Horse Face',
+        'Lice konja',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'konj',
+        'lice',
+        'životinja'
     ],
     '🐎': [
-        'Horse',
+        'Konj',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'trkaći konj',
+        'utrka',
+        'životinja'
     ],
     '🦄': [
-        'Unicorn',
+        'Jednorog',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'lice'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'pruge',
+        'životinja'
     ],
     '🦌': [
-        'Deer',
+        'Jelen',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'životinja'
     ],
     '🐮': [
-        'Cow Face',
+        'Lice krave',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'krava',
+        'lice',
+        'mlijeko',
+        'životinja'
     ],
     '🐂': [
-        'Ox',
+        'Vol',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'bik',
+        'govedo',
+        'horoskop',
+        'životinja',
+        'zodijak'
     ],
     '🐃': [
-        'Water Buffalo',
+        'Vodeni bivol',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'bivol',
+        'voda',
+        'životinja',
+        'životinje'
     ],
     '🐄': [
-        'Cow',
+        'Krava',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'mlijeko',
+        'životinja'
     ],
     '🐷': [
-        'Pig Face',
+        'Lice svinje',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'lice',
+        'svinja',
+        'životinja'
     ],
     '🐖': [
-        'Pig',
+        'Svinja',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'krmača',
+        'prase',
+        'životinja'
     ],
     '🐗': [
-        'Boar',
+        'Vepar',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'divlja',
+        'svinja',
+        'životinja'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Njuška svinje',
+        ':pig_nose:',
+        'lice',
+        'njuška',
+        'prase',
+        'svinja',
+        'životinja'
     ],
     '🐏': [
-        'Ram',
+        'Ovan',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'horoskop',
+        'ovca',
+        'rogovi',
+        'životinja',
+        'zodijak'
     ],
     '🐑': [
-        'Ewe',
+        'Ovca',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'farma',
+        'janje',
+        'vuna',
+        'životinja'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'Koza',
+        ':goat:',
+        'horoskop',
+        'jarac',
+        'životinja',
+        'zodijak'
     ],
     '🐪': [
-        'Camel',
+        'Deva',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'dromedar',
+        'grba',
+        'jednogrba deva',
+        'životinja'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'Dvogrba deva',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'deva',
+        'grba',
+        'pustinja',
+        'životinja'
     ],
     '🦙': [
-        'Llama',
+        'Ljama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpaka',
+        'gvanako',
+        'vuna',
+        'životinja'
     ],
     '🦒': [
-        'Giraffe',
+        'Žirafa',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'točke',
+        'životinja'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'Slon',
+        ':elephant:',
+        'životinja'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Nosorog',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'životinja'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Vodenkonj',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'hippopotamus',
+        'nilski konj',
+        'vodeni konj'
     ],
     '🐭': [
-        'Mouse Face',
+        'Lice miša',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'lice',
+        'miš',
+        'životinja'
     ],
     '🐁': [
-        'Mouse',
+        'Miš',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'životinja'
     ],
     '🐀': [
-        'Rat',
+        'Štakor',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'životinja'
     ],
     '🐹': [
-        'Hamster',
+        'Hrčak',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'lice',
+        'ljubimac',
+        'životinja'
     ],
     '🐰': [
-        'Rabbit Face',
+        'Lice zeca',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'kunić',
+        'lice',
+        'ljubimac',
+        'zec',
+        'životinja'
     ],
     '🐇': [
-        'Rabbit',
+        'Zec',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'kunić',
+        'ljubimac',
+        'životinja'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Vjeverica',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'životinja'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Jež',
+        ':hedgehog:',
+        'bodlje'
     ],
     '🦇': [
-        'Bat',
+        'Šišmiš',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'vampir',
+        'životinja'
     ],
     '🐻': [
-        'Bear',
+        'Medvjed',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'grizli',
+        'lice',
+        'životinja'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'Australija',
+        'medvjed',
+        'životinja'
     ],
     '🐼': [
         'Panda',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'bambus',
+        'lice',
+        'životinja'
     ],
     '🦘': [
-        'Kangaroo',
+        'Klokan',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'Australija',
+        'skakanje',
+        'tobolac',
+        'životinja'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'Jazavac',
+        ':badger:',
+        'medojedni jazavac',
+        'štetočina',
+        'životinja'
     ],
     '🦃': [
-        'Turkey',
+        'Puran',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'purica',
+        'životinja'
     ],
     '🐔': [
-        'Chicken',
+        'Kokoš',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'koka',
+        'životinja'
     ],
     '🐓': [
-        'Cock',
+        'Pijetao',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'kokot',
+        'ptice',
+        'životinja'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Pile izleglo iz jajeta',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'beba',
+        'izlijeganje',
+        'pile',
+        'životinja'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Jaje',
+        ':egg:',
+        'doručak',
+        'hrana',
+        'jaja'
     ],
     '🐤': [
-        'Baby Chick',
+        'Pile',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'beba',
+        'ptica',
+        'životinja'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Pile sprijeda',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'beba',
+        'pile',
+        'životinja'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'Ptica',
+        ':bird:',
+        'ornitologija',
+        'životinja'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pingvin',
+        ':penguin:',
+        'antarktika',
+        'ptica',
+        'životinja'
     ],
     '🕊️': [
-        'Dove',
+        'Golubica',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'letenje',
+        'mir',
+        'ptica',
+        'životinja'
     ],
     '🦅': [
-        'Eagle',
+        'Orao',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'ptica',
+        'životinja'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'Patka',
+        ':Duck:',
+        'ptica',
+        'životinja'
     ],
     '🦢': [
-        'Swan',
+        'Labud',
         ':swan:',
-        ':white:'
+        ':white:',
+        'ptica',
+        'ružno pače',
+        'životinja'
     ],
     '🦉': [
-        'Owl',
+        'Sova',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'mudrost',
+        'ptica',
+        'životinja'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Paun',
+        ':peacock:',
+        'paunica',
+        'ponos',
+        'ptica',
+        'razmetljivost',
+        'ukras',
+        'životinja'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'Papiga',
+        ':parrot:',
+        'govor',
+        'gusar',
+        'ptica'
     ],
     '🐸': [
-        'Frog',
+        'Žaba',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'lice',
+        'životinja'
     ],
     '🐊': [
-        'Crocodile',
+        'Krokodil',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'životinja',
+        'zoo'
     ],
     '🐢': [
-        'Turtle',
+        'Kornjača',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'životinja'
     ],
     '🦎': [
-        'Lizard',
+        'Gušter',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'reptil',
+        'životinja'
     ],
     '🐍': [
-        'Snake',
+        'Zmija',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'horoskop',
+        'ophiuchus',
+        'životinja',
+        'zmijonosac',
+        'zodijak'
     ],
     '🐲': [
-        'Dragon Face',
+        'Lice zmaja',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'bajka',
+        'lice',
+        'životinja',
+        'zmaj'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'Zmaj',
+        ':dragon:',
+        'bajka',
+        'životinja'
     ],
     '🦕': [
         'Sauropod',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'brahiosaur',
+        'brontosaur',
+        'diplodok'
     ],
     '🦖': [
-        'T-Rex',
+        'Tiranosaur',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinosaur',
+        't-rex',
+        'životinja'
     ],
     '🐳': [
-        'Spouting Whale',
+        'Kit koji izbacuje mlaz vode',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'kit',
+        'lice',
+        'mlaz',
+        'životinja'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'Kit',
+        ':whale:',
+        'ocean',
+        'životinja'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Dupin',
+        ':dolphin:',
+        'delfin',
+        'Flipper',
+        'ocean',
+        'plaža',
+        'životinja'
+    ],
+    '🫍': [
+        'Orka',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'kit',
+        'morski'
     ],
     '🐟': [
-        'Fish',
+        'Riba',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'horoskop',
+        'ribe',
+        'životinja',
+        'zodijak'
     ],
     '🐠': [
-        'Tropical Fish',
+        'Tropska ribica',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'riba',
+        'tropi',
+        'životinja'
     ],
     '🐡': [
-        'Blowfish',
+        'Riba napuhača',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'riba',
+        'životinja'
     ],
     '🦈': [
-        'Shark',
+        'Morski pas',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'riba',
+        'životinja'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'Hobotnica',
+        ':octopus:',
+        'ocean',
+        'životinja'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Spiralna školjka',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'more',
+        'plaža',
+        'školja',
+        'školjka',
+        'spirala',
+        'životinja'
     ],
     '🐌': [
-        'Snail',
+        'Puž',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'vrt',
+        'životinja'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'Leptir',
+        ':butterfly:',
+        'insekt',
+        'ljepota'
     ],
     '🐛': [
-        'Bug',
+        'Gusjenica',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'insekt',
+        'životinja'
     ],
     '🐜': [
-        'Ant',
+        'Mrav',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'insekt',
+        'kukac',
+        'životinja'
     ],
     '🐝': [
-        'Honeybee',
+        'Pčela',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'insekt',
+        'kukac',
+        'proljeće',
+        'životinja'
     ],
     '🐞': [
-        'Lady Beetle',
+        'Bubamara',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'buba',
+        'insekt'
     ],
     '🦗': [
-        'Cricket',
+        'Cvrčak',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'insekt',
+        'kukac',
+        'skakavac'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'Pauk',
+        ':spider:',
+        'insekt'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Škorpion',
+        ':scorpion:',
+        'horoskop',
+        'zodijak'
     ],
     '🦟': [
-        'Mosquito',
+        'Komarac',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'bolest',
+        'groznica',
+        'insekt',
+        'malarija',
+        'ugriz',
+        'virus',
+        'zaraza'
     ],
     '🦀': [
-        'Crab',
+        'Rak',
         ':crab:',
-        ':red:'
+        ':red:',
+        'horoskop',
+        'zodijak'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Jastog',
+        ':lobster:',
+        'crveni jastog',
+        'kliješta',
+        'morski plodovi',
+        'oklop'
     ],
     '🦐': [
-        'Shrimp',
+        'Škamp',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'hrana',
+        'rak',
+        'školjka'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'Lignja',
+        ':squid:',
+        'hrana',
+        'mekušac',
+        'životinja'
     ],
     '🦧': [
         'Orangutan',
-        ':orangutan:'
+        ':orangutan:',
+        'majmun',
+        'životinja'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Ljenjivac',
+        ':sloth:',
+        'lijen',
+        'spor'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Vidra',
+        ':otter:',
+        'ribolov',
+        'zaigranost'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Tvor',
+        ':skunk:',
+        'smrad'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Bizon',
+        ':bison:',
+        'europski bizon',
+        'govedo',
+        'stado',
+        'životinja'
     ],
     '🦣': [
-        'Mammoth',
+        'Mamut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'izumrla životinja',
+        'izumrli',
+        'kljove',
+        'veliki',
+        'vuneni',
+        'životinja'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'Dabar',
+        ':beaver:',
+        'brana',
+        'životinja',
+        'zubi'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'Polarni medvjed',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'arktik',
+        'bijelo',
+        'medvjed'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'izumrlo',
+        'Mauricijus',
+        'ptica',
+        'veliko',
+        'životinja'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'Tuljan',
+        ':seal:',
+        'morski lav',
+        'ocean',
+        'životinja'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'Buba',
+        ':beetle:',
+        'insekt',
+        'kukac',
+        'životinja'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'Žohar',
+        ':cockroach:',
+        'insekt',
+        'kukac',
+        'nametnik'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'Muha',
+        ':fly:',
+        'bolest',
+        'crv',
+        'insekt',
+        'kukac',
+        'nametnik',
+        'trulež'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'Crv',
+        ':worm:',
+        'glista',
+        'kolutićavac',
+        'parazit',
+        'životinja'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        'Plamenac',
+        ':flamingo:',
+        'flamingo',
+        'tropski'
     ],
     '🪹': [
-        'Empty Nest',
+        'Prazno gnijezdo',
         ':empty_nest:',
         'Birds',
-        'Home'
+        'Home',
+        'dom',
+        'gniježđenje',
+        'gnijezdo'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Gnijezdo s jajima',
         ':nest_with_eggs:',
         'Birds',
-        'Home'
+        'Home',
+        'gniježđenje',
+        'gnijezdo s plavim jajima',
+        'jaja',
+        'jaje',
+        'ptica'
     ],
     '🫏': [
-        'Donkey',
+        'Magarac',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'mago',
+        'sisavac',
+        'tovar',
+        'tvrdoglav',
+        'životinja'
     ],
     '🫎': [
-        'Moose',
+        'Los',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'jelen',
+        'rogovi',
+        'sisavac',
+        'životinja'
     ],
     '🪿': [
-        'Goose',
+        'Guska',
         ':goose:',
-        ':white:'
+        ':white:',
+        'gukanje',
+        'jato',
+        'perad',
+        'ptica',
+        'smiješno',
+        'životinja'
     ],
     '🪼': [
-        'Jellyfish',
+        'Meduza',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'beskralješnjak',
+        'jao',
+        'more',
+        'morska',
+        'ocean',
+        'opekotina',
+        'plankton',
+        'žarnjak',
+        'životinja'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Crna ptica',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'crno',
+        'gavran',
+        'kljun',
+        'ptica',
+        'vrana',
+        'životinja'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Feniks',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'besmrtno',
+        'fantazija',
+        'oživjeti',
+        'podići se',
+        'ponovno rođenje',
+        'preživjeti',
+        'reinkarnacija',
+        'slava',
+        'vatrena ptica'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Srce sa strelicom',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'kupid',
+        'romantika',
+        'srce',
+        'strelica'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Srce s trakom',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'emocija',
+        'godišnjica',
+        'poljupci',
+        'puse',
+        'srce',
+        'traka',
+        'valentinovo'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Svjetlucavo srce',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'dobro jutro',
+        'emocija',
+        'iskre',
+        'laku noć',
+        'osjećaji',
+        'poljupci',
+        'puse',
+        'srce',
+        'uzbuđenost'
     ],
     '💗': [
-        'Growing Heart',
+        'Srce koje raste',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'emocija',
+        'nervoza',
+        'poljupci',
+        'puls',
+        'pulsiranje',
+        'srce',
+        'uzbuđenje',
+        'uzbuđenost'
     ],
     '💓': [
-        'Beating Heart',
+        'Srce koje kuca',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'kucanje',
+        'otkucaj',
+        'puls',
+        'srce'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Srca koja se vrte u krug',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'godišnjica',
+        'okretanje',
+        'srce'
     ],
     '💕': [
-        'Two Hearts',
+        'Dva srca',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'godišnjica',
+        'ljubav',
+        'poljupci',
+        'puse',
+        'spoj',
+        'srca',
+        'srce'
     ],
     '💟': [
-        'Heart Decoration',
+        'Ukras srca',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'bijelo srce',
+        'emocija',
+        'ljubičasto srce',
+        'srce'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Uskličnik u obliku srca',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'interpunkcija',
+        'srce',
+        'uskličnik'
     ],
     '💔': [
-        'Broken Heart',
+        'Slomljeno srce',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'emocija',
+        'slomljeno',
+        'slomljenog srca',
+        'srce',
+        'tužno',
+        'usamljenost',
+        'zdrobljeno'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Srce koje se liječi',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'dobro',
+        'obnavljanje',
+        'oporavak',
+        'poboljšanje',
+        'zarastanje',
+        'zdravije'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Srce u plamenu',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'ljubav',
+        'požuda',
+        'srce',
+        'sveto srce',
+        'vatra'
     ],
     '❤️': [
-        'I Love You',
+        'Crveno srce',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'ljubav',
+        'osjećaji',
+        'srce'
     ],
     '🧡': [
-        'Orange Heart',
+        'Narančasto srce',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'narančasto',
+        'srce'
     ],
     '💛': [
-        'Yellow Heart',
+        'Žuto srce',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'srce',
+        'žuto'
     ],
     '💚': [
-        'Green Heart',
+        'Zeleno srce',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'emocija',
+        'ljubav',
+        'romantika',
+        'srce',
+        'zeleno'
     ],
     '💙': [
-        'Blue Heart',
+        'Plavo srce',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'emocija',
+        'ljubav',
+        'plavo',
+        'romantika',
+        'srce'
     ],
     '💜': [
-        'Purple Heart',
+        'Ljubičasto srce',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'ljubičasto',
+        'srce'
     ],
     '🖤': [
-        'Black Heart',
+        'Crno srce',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'crno',
+        'iskvareno',
+        'srce',
+        'zlo'
     ],
     '🤍': [
-        'White Heart',
+        'Bijelo srce',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'bijelo',
+        'srce'
     ],
     '🤎': [
-        'Brown Heart',
+        'Smeđe srce',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'smeđe',
+        'srce'
     ],
     '🩷': [
-        'Pink Heart',
+        'Ružičasto srce',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'emocija',
+        'ljubav',
+        'neodoljivo',
+        'posebno',
+        'roza',
+        'ružičasto',
+        'slatko',
+        'srce',
+        'sviđanje'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Svjetloplavo srce',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'emocija',
+        'nebesko plavo',
+        'plavo',
+        'posebno',
+        'slatko',
+        'srce',
+        'svjetloplavo',
+        'tirkizno'
     ],
     '🩶': [
-        'Grey Heart',
+        'Sivo srce',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'emocija',
+        'ljubav',
+        'osjećaj',
+        'posebno',
+        'sivo',
+        'srce',
+        'srebrno'
     ],
     '💯': [
-        'Hundred Points',
+        'Sto bodova',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'apsolutno',
+        'da',
+        'definitivno',
+        'istina',
+        'jasno',
+        'potpuno',
+        'rezultat',
+        'šala',
+        'savršen rezultat',
+        'sto',
+        'točno',
+        'točno to',
+        'vjerno'
     ],
     '💬': [
-        'Speech Balloon',
+        'Govorni oblačić',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'dijalog',
+        'govor',
+        'mjehurić',
+        'oblačić',
+        'poruka',
+        'razgovor',
+        'sms',
+        'strip',
+        'tekst',
+        'tipkanje'
     ],
     '💭': [
-        'Thought Balloon',
+        'Oblačić za misao',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'crtić',
+        'ideja',
+        'izum',
+        'izumiti',
+        'misao',
+        'misli',
+        'oblačić',
+        'oblak',
+        'odluke',
+        'razmišljanje',
+        'san',
+        'sanjarenje',
+        'shvatiti',
+        'snovi',
+        'strip',
+        'zapitati se'
     ],
     '💤': [
         'Zzz',
@@ -3592,118 +6309,169 @@ emojis_language[lang][5] = {
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'karikatura',
+        'laku noć',
+        'noć',
+        'pospano',
+        'spavanje',
+        'umor',
+        'zz'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Pik',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'igra',
+        'karta'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Herc',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'igra',
+        'karta',
+        'srce'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Karo',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'igra',
+        'karta'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Tref',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'igra',
+        'karta'
     ],
     '🏧': [
-        'ATM Sign',
+        'Znak za bankomat',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'banka',
+        'bankomat',
+        'gotovina'
     ],
     '🎧': [
-        'Headphone',
+        'Slušalice',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'slušalica',
+        'zvuk'
     ],
     '🎵': [
-        'Musical Note',
+        'Glazbena nota',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'glazba',
+        'nota',
+        'zvuk'
     ],
     '🎶': [
-        'Musical Notes',
+        'Glazbene note',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'glazba',
+        'nota',
+        'note'
     ],
     '🔔': [
-        'Bell',
+        'Zvono',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'crkva',
+        'zvuk'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Prekriženo zvono',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'isključen zvuk',
+        'tišina',
+        'zabranjeno',
+        'zvono'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Stišan zvučnik',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'tiho',
+        'utišano'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Srednje glasan zvučnik',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'srednja glasnoća',
+        'zvuk'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Glasan zvučnik',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'glasno',
+        'glazba',
+        'zvučnik'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Isključen zvučnik',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'glasnoća',
+        'isključen zvuk',
+        'utišano',
+        'zvučnik'
     ],
     '📢': [
-        'Loudspeaker',
+        'Razglas',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'glasno',
+        'obraćanje javnosti',
+        'zvuk'
     ],
     '⛔': [
-        'No Entry',
+        'Zabrana ulaza',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'ne',
+        'promet',
+        'ulaz',
+        'zabranjeno'
     ],
     '🚫': [
-        'Prohibited',
+        'Zabranjeno',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +6479,1026 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'dim',
+        'nema',
+        'ulaz'
     ],
     '🚳': [
-        'No Bicycles',
+        'Zabranjeno za bicikle',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bicikl',
+        'ne',
+        'promet',
+        'vozilo',
+        'zabranjeno'
     ],
     '🚭': [
-        'No Smoking',
+        'Zabranjeno pušenje',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'nema',
+        'pušenje',
+        'zabranjeno'
     ],
     '🚯': [
-        'No Littering',
+        'Zabranjeno bacanje otpadaka',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'nema',
+        'otpaci',
+        'zabranjen otpad',
+        'zabranjeno'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Voda nije za piće',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'nije pitko',
+        'voda',
+        'zabranjeno'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Zabranjeno za pješake',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'pješak',
+        'promet',
+        'zabranjeno'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        'Zabranjeno za mlađe od osamnaest',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'dobno ograničenje',
+        'maloljetnici',
+        'ne',
+        'osamnaest',
+        'zabranjeno'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Zabranjena uporaba mobilnih telefona',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'mobitel',
+        'ne',
+        'telefon',
+        'zabranjena upotreba mobilnih telefona',
+        'zabranjeno'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioaktivnost',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'radioaktivno'
     ],
     '☣️': [
-        'Biohazard',
+        'Biološka opasnost',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'biološki opasno',
+        'znak'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Strelica prema gore',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'sjever',
+        'smjer',
+        'strelica'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Strelica prema gore-desno',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'sjeveroistok',
+        'smjer',
+        'strelica'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Strelica prema desno',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'istok',
+        'smjer',
+        'strelica'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Strelica prema dolje-desno',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'jugoistok',
+        'smjer',
+        'strelica'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Strelica prema dolje',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'jug',
+        'smjer',
+        'strelica'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Strelica prema dolje-lijevo',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'jugozapad',
+        'smjer',
+        'strelica'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Strelica prema lijevo',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'smjer',
+        'strelica',
+        'zapad'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Strelica prema gore-lijevo',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'sjeverozapad',
+        'smjer',
+        'strelica'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Strelica gore-dolje',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'strelica'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Strelica lijevo-desno',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'strelica'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Desna strelica koja se zakrivljuje ulijevo',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'strelica'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Lijeva strelica koja se zakrivljuje udesno',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'strelica'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Desna strelica koja se zakrivljuje prema gore',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'strelica'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Desna strelica koja se zakrivljuje prema dolje',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'dolje',
+        'strelica'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Okomite strelice u smjeru kazaljki na satu',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'ponovno učitavanje',
+        'smjer kazaljki na satu',
+        'strelica'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Tipka sa strelicama ulijevo',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'strelica',
+        'suprotno od kazaljki na satu'
     ],
     '🔙': [
-        'Back Arrow',
+        'Strelica s natpisom "back"',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'natrag',
+        'strelica'
     ],
     '🔚': [
-        'End Arrow',
+        'Strelica s natpisom "end"',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'kraj',
+        'strelica'
     ],
     '🔛': [
-        'On! Arrow',
+        'Strelica s natpisom "on!"',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'oznaka',
+        'strelica',
+        'uključeno'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Strelica s natpisom "soon"',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'strelica',
+        'strelica s natpisom "uskoro"',
+        'uskoro'
     ],
     '🔝': [
-        'Top Arrow',
+        'Strelica s natpisom "top"',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'gore',
+        'strelica',
+        'vrh'
     ],
     '🛐': [
-        'Place of Worship',
+        'Mjesto za bogoslužje',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'bogoslužje',
+        'molitva',
+        'religija'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Simbol atoma',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateizam',
+        'atom'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hinduizam',
+        'religija'
     ],
     '✡️': [
-        'Star of David',
+        'Davidova zvijezda',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'David',
+        'religija',
+        'židovstvo',
+        'zvijezda'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Kotač dharme',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'budizam',
+        'dharma',
+        'kotač',
+        'religija'
     ],
     '☯️': [
-        'Yin Yang',
+        'Jin i jang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'jang',
+        'jin',
+        'religija',
+        'taoizam'
     ],
     '✝️': [
-        'Latin Cross',
+        'Latinski križ',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'križ',
+        'kršćanstvo',
+        'religija'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Pravoslavni križ',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'križ',
+        'kršćanstvo',
+        'religija'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Zvijezda i polumjesec',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'islam',
+        'religija'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Simbol mira',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'mir'
     ],
     '🕎': [
-        'Menorah',
+        'Menora',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'hanuka',
+        'religija',
+        'svijećnjak',
+        'židovstvo'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Šesterokraka zvijezda s točkom',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'sreća',
+        'židovska zvijezda',
+        'židovstvo',
+        'zvijezda'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'religija',
+        'sikh',
+        'Sikhi',
+        'sikizam',
+        'vjera'
+    ],
+    '⏸️': [
+        'Tipka za pauzu',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'dvostruko',
+        'okomito',
+        'pauziranje',
+        'privremeno zaustavljanje',
+        'trake'
+    ],
+    '⏺️': [
+        'Tipka za snimanje',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'krug',
+        'snimanje'
     ],
     '♈': [
-        'Aries',
+        'Astrološki znak ovna',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'astrologija',
+        'horoskop',
+        'ovan',
+        'zodijak'
     ],
     '♉': [
-        'Taurus',
+        'Astrološki znak bika',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bik',
+        'horoskop',
+        'zodijak'
     ],
     '♊': [
-        'Gemini',
+        'Astrološki znak blizanaca',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'blizanci',
+        'horoskop',
+        'zodijak'
     ],
     '♋': [
-        'Cancer',
+        'Astrološki znak raka',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'rak',
+        'zodijak'
     ],
     '♌': [
-        'Leo',
+        'Astrološki znak lava',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'lav',
+        'zodijak'
     ],
     '♍': [
-        'Virgo',
+        'Astrološki znak djevice',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'djevica',
+        'horoskop',
+        'zodijak'
     ],
     '♎': [
-        'Libra',
+        'Astrološki znak vage',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'vaga',
+        'zodijak'
     ],
     '♏': [
-        'Scorpio',
+        'Astrološki znak škorpiona',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'škorpion',
+        'zodijak'
     ],
     '♐': [
-        'Sagittarius',
+        'Astrološki znak strijelca',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'strijelac',
+        'zodijak'
     ],
     '♑': [
-        'Capricorn',
+        'Astrološki znak jarca',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'jarac',
+        'zodijak'
     ],
     '♒': [
-        'Aquarius',
+        'Astrološki znak vodenjaka',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'vodenjak',
+        'zodijak'
     ],
     '♓': [
-        'Pisces',
+        'Astrološki znak riba',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'ribe',
+        'zodijak'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Astrološki znak zmijonosca',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'zmija',
+        'zmijonosac',
+        'zodijak'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Tipka za sljedeću pjesmu',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'sljedeća pjesma',
+        'sljedeći prizor',
+        'strelica',
+        'trokut'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Tipka za posljednju pjesmu',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'prethodna pjesma',
+        'prethodni prizor',
+        'strelica',
+        'trokut'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Tipka za reprodukciju ili pauzu',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'desno',
+        'pauza',
+        'reprodukcija',
+        'strelica',
+        'trokut'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Tipka za nasumičnu reprodukciju pjesama',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'prekriženo',
+        'strelica'
     ],
     '🔁': [
-        'Repeat Button',
+        'Tipka za ponavljanje',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'ponavljanje',
+        'strelica',
+        'u smjeru kazaljki na satu'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Tipka za ponavljanje jedne pjesme',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'jedanput',
+        'smjer kazaljki na satu',
+        'strelica',
+        'u smjeru kazaljki na satu'
     ],
     '▶️': [
-        'Play Button',
+        'Tipka za reprodukciju',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'desno',
+        'reprodukcija',
+        'strelica',
+        'trokut'
     ],
     '◀️': [
-        'Reverse Button',
+        'Tipka za pretraživanje unatrag',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'lijevo',
+        'strelica',
+        'trokut',
+        'vraćanje'
     ],
     '🔼': [
-        'Upwards Button',
+        'Tipka prema gore',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'gore',
+        'gumb',
+        'strelica',
+        'tipka'
     ],
     '🔽': [
-        'Downwards Button',
+        'Tipka prema dolje',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'dolje',
+        'strelica',
+        'tipka'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Tipka za pretraživanje unaprijed',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dvostruko brzo',
+        'premotavanje',
+        'strelica',
+        'unaprijed'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Tipka za brzo pretraživanje unatrag',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dvostruko brzo',
+        'premotavanje',
+        'strelica',
+        'unatrag'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Tipka za brzo kretanje prema gore',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dvostruko brzo',
+        'gore',
+        'strelica'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Tipka za brzo kretanje prema dolje',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dolje',
+        'dvostruko brzo',
+        'strelica'
     ],
     '⏹️': [
-        'Stop Button',
+        'Tipka za zaustavljanje',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'kvadrat',
+        'zaustavljanje'
     ],
     '⏏️': [
-        'Eject Button',
+        'Tipka za izbacivanje',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'izbacivanje'
     ],
     '🎦': [
-        'Cinema',
+        'Kino',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'kamera'
     ],
     '📶': [
-        'Antenna Bars',
+        'Crtice jačine signala',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'antena',
+        'crtice',
+        'mobitel',
+        'prijam',
+        'prijem',
+        'signal',
+        'signal telefona',
+        'snaga signala',
+        'telefon'
     ],
     '✖️': [
-        'Multiply',
+        'Množenje',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'operator',
+        'otkaži',
+        'pomnoži',
+        'x',
+        'znak množenja'
     ],
     '➕': [
         'Plus',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'matematika',
+        'znak'
     ],
     '➖': [
         'Minus',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        'matematika',
+        'znak'
     ],
     '➗': [
-        'Divide',
+        'Znak dijeljenja',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'dijeliti',
+        'dijeljenje',
+        'matematika',
+        'znak'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Podebljani znak jednakosti',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'jednako',
+        'matematika',
+        'rezultat',
+        'znak jednakosti'
     ],
     '♾️': [
-        'Infinity',
+        'Beskonačnost',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'beskrajno',
+        'univerzalno',
+        'zauvijek'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Dvostruki uskličnik',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        'interpunkcija',
+        'uskličnik',
+        'znak'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Uskličnik-upitnik',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        'interpunkcija',
+        'pitanje',
+        'upitnik',
+        'uskličnik',
+        'znak'
     ],
     '❓': [
-        'Question Mark',
+        'Crveni upitnik',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        'interpunkcija',
+        'oznaka',
+        'pitanje',
+        'upitnik',
+        'znak'
     ],
     '❔': [
-        'White Question Mark',
+        'Bijeli upitnik',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        'interpunkcija',
+        'obris',
+        'pitanje',
+        'upitnik',
+        'znak'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Crveni uskličnik',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'interpunkcija',
+        'oznaka',
+        'uskličnik',
+        'znak'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Bijeli uskličnik',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        'interpunkcija',
+        'obris',
+        'uskličnik',
+        'znak'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Crveni krug s rupom',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'crveni',
+        'krug',
+        'o',
+        'veliki',
+        'veliki crveni krug s rupom'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Potvrdni okvir s kvačicom',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '✓',
+        'okvir',
+        'potvrda'
     ],
     '✔️': [
-        'Check Mark',
+        'Kvačica',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '✓',
+        'oznaka'
     ],
     '❌': [
-        'Cross Mark',
+        'Križić',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        'množenje',
+        'odustajanje',
+        'oznaka križića',
+        'puta',
+        'znak'
     ],
     '✅': [
-        'Check Mark Button',
+        'Tipka s kvačicom',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '✓',
+        'gotovo',
+        'gumb',
+        'kvačica',
+        'oznaka',
+        'potvrđeno',
+        'riješeno'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Tipka s oznakom križića',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        'kvadrat',
+        'množenje',
+        'tipka',
+        'znak'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Tipka: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,185 +7506,256 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'tipka'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Tipka: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'tipka'
     ],
     '0️⃣': [
-        'Number 0',
+        'Tipka: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'nula',
+        'tipka'
     ],
     '1️⃣': [
-        'Number 1',
+        'Tipka: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'jedan',
+        'tipka'
     ],
     '2️⃣': [
-        'Number 2',
+        'Tipka: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'dva',
+        'tipka'
     ],
     '3️⃣': [
-        'Number 3',
+        'Tipka: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'tipka',
+        'tri'
     ],
     '4️⃣': [
-        'Number 4',
+        'Tipka: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'četiri',
+        'tipka'
     ],
     '5️⃣': [
-        'Number 5',
+        'Tipka: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'pet',
+        'tipka'
     ],
     '6️⃣': [
-        'Number 6',
+        'Tipka: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'šest',
+        'tipka'
     ],
     '7️⃣': [
-        'Number 7',
+        'Tipka: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'sedam',
+        'tipka'
     ],
     '8️⃣': [
-        'Number 8',
+        'Tipka: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'osam',
+        'tipka'
     ],
     '9️⃣': [
-        'Number 9',
+        'Tipka: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'devet',
+        'tipka'
     ],
     '🔟': [
-        'Number 10',
+        'Tipka: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'tipka'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Unos velikih latiničnih slova',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'latinica',
+        'slova',
+        'unos',
+        'velika'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Unos malih latiničnih slova',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'latinica',
+        'mala',
+        'mala slova',
+        'unos'
     ],
     '🔢': [
-        'Input Numbers',
+        'Unos brojeva',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'brojevi',
+        'unos'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Unos simbola',
         ':input_symbols:',
         'Symbols',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '&',
+        '%',
+        '♪',
+        '〒',
+        'simboli',
+        'unos'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Unos latiničnih slova',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'abeceda',
+        'latinica',
+        'slova'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'Tipka krvne grupe A',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'a',
+        'krv'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'Tipka krvne grupe AB',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'ab',
+        'krv',
+        'krvna grupa'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'Tipka krvne grupe B',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'krv'
     ],
     '🆑': [
-        'CL Button',
+        'Tipka CL',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'cl',
+        'gumb',
+        'tipka'
     ],
     '🆒': [
-        'Cool Button',
+        'Tipka COOL',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'cool',
+        'gumb',
+        'tipka'
     ],
     '🆓': [
-        'Free Button',
+        'Tipka FREE',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'gumb',
+        'tipka'
     ],
     'ℹ️': [
-        'Information',
+        'Izvor informacija',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'i',
+        'informacije'
     ],
     '🆔': [
-        'ID Button',
+        'Tipka ID',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'gumb',
+        'identitet'
     ],
     '🆕': [
-        'New Button',
+        'Tipka NEW',
         ':new_button:',
         'New',
         'New Sign',
@@ -4591,35 +7763,41 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'Tipka krvne grupe 0',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'krv',
+        'krvna grupa 0'
     ],
     '🆗': [
-        'OK Button',
+        'Tipka OK',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'u redu'
     ],
     '🅿️': [
-        'P Button',
+        'Tipka P',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'parking',
+        'parkiranje',
+        'znak za parkiranje'
     ],
     '🆘': [
-        'SOS Button',
+        'Tipka SOS',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +7805,413 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        'pomoć'
     ],
     '🆙': [
-        'Up! Button',
+        'Tipka UP!',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'gore',
+        'znak'
     ],
     '🆚': [
-        'Vs Button',
+        'Tipka VS',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'protiv',
+        'versus',
+        'vs'
     ],
     '🆖': [
-        'NG Button',
+        'Tipka NG',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'gumb',
+        'ng'
     ],
     '🔴': [
-        'Red Circle',
+        'Crveni krug',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'crveno',
+        'geometrija',
+        'krug'
     ],
     '🟠': [
-        'Orange Circle',
+        'Narančasti krug',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'krug',
+        'narančasti'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Žuti krug',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'krug',
+        'žuti'
     ],
     '🟢': [
-        'Green Circle',
+        'Zeleni krug',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'krug',
+        'zeleni'
     ],
     '🔵': [
-        'Blue Circle',
+        'Plavi krug',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'geometrija',
+        'krug',
+        'plavo'
     ],
     '🟣': [
-        'Purple Circle',
+        'Ljubičasti krug',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'krug',
+        'ljubičasti'
     ],
     '🟤': [
-        'Brown Circle',
+        'Smeđi krug',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'krug',
+        'smeđi'
     ],
     '⚫': [
-        'Black Circle',
+        'Crni krug',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'geometrija',
+        'krug'
     ],
     '⚪': [
-        'White Circle',
+        'Bijeli krug',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'geometrija',
+        'krug'
     ],
     '🟥': [
-        'Red Square',
+        'Crveni kvadrat',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'crveni',
+        'kvadrat'
     ],
     '🟧': [
-        'Orange Square',
+        'Narančasti kvadrat',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'kvadrat',
+        'narančasti'
     ],
     '🟨': [
-        'Yellow Square',
+        'Žuti kvadrat',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'kvadrat',
+        'žuti'
     ],
     '🟩': [
-        'Green Square',
+        'Zeleni kvadrat',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'kvadrat',
+        'zeleni'
     ],
     '🟦': [
-        'Blue Square',
+        'Plavi kvadrat',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'kvadrat',
+        'plavi'
     ],
     '🟪': [
-        'Purple Square',
+        'Ljubičasti kvadrat',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'kvadrat',
+        'ljubičasti'
     ],
     '🟫': [
-        'Brown Square',
+        'Smeđi kvadrat',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'kvadrat',
+        'smeđi'
     ],
     '⬛': [
-        'Black Large Square',
+        'Veliki crni kvadrat',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'crni kvadrat',
+        'geometrija',
+        'kvadrat'
     ],
     '⬜': [
-        'White Large Square',
+        'Veliki bijeli kvadrat',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'bijeli kvadrat',
+        'geometrija',
+        'kvadrat'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Srednji crni kvadrat',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'geometrija',
+        'geometrijski lik',
+        'kvadrat'
     ],
     '◻️': [
-        'White Medium Square',
+        'Srednji bijeli kvadrat',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'geometrija',
+        'kvadrat'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Srednje mali crni kvadrat',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'geometrija',
+        'kvadrat'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Srednje mali bijeli kvadrat',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'geometrija',
+        'geometrijski lik',
+        'kvadrat'
     ],
     '▪️': [
-        'Black Small Square',
+        'Mali crni kvadrat',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'geometrija',
+        'kvadrat'
     ],
     '▫️': [
-        'White Small Square',
+        'Mali bijeli kvadrat',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'geometrija',
+        'kvadrat'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Romb s točkom',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'dijamant',
+        'geometrija',
+        'romb',
+        'unutra'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Veliki narančasti romb',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'dijamant',
+        'geometrija',
+        'narančasto',
+        'romb',
+        'veliki romb'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Veliki plavi romb',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'geometrija',
+        'plavo',
+        'romb'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Mali narančasti romb',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'dijamant',
+        'geometrija',
+        'narančasti romb',
+        'narančasto',
+        'romb'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Mali plavi romb',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'dijamant',
+        'geometrija',
+        'plavi romb',
+        'plavo',
+        'romb'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Crveni trokut usmjeren prema gore',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'crveni trokut',
+        'crveno',
+        'geometrija',
+        'gore',
+        'trokut'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Crveni trokut usmjeren prema dolje',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'crveno',
+        'dolje',
+        'geometrija',
+        'trokut'
     ],
     '🔳': [
-        'White Square Button',
+        'Bijela uglata tipka',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'bijelo',
+        'crni kvadrat s bijelim obrubom',
+        'geometrija',
+        'gumb',
+        'obris',
+        'uglato'
     ],
     '🔲': [
-        'Black Square Button',
+        'Crna uglata tipka',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'crno',
+        'geometrija',
+        'gumb',
+        'tipka',
+        'tipka s crnim okvirom',
+        'uglato'
     ],
     '©️': [
-        'Copyright',
+        'Znak za autorska prava',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        'autorska prava',
+        'copyright'
     ],
     '®️': [
-        'Registered',
+        'Znak za registrirano',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        'registrirano'
     ],
     '™️': [
-        'Trade Mark',
+        'Zaštitni znak tm',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'tm',
+        'zaštitni znak',
+        'znak'
     ],
     '🛅': [
-        'Left Luggage',
+        'Odlaganje prtljage',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'odlaganje',
+        'ormarići',
+        'prtljaga'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Preuzimanje prtljage',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'preuzimanje',
+        'prtljaga',
+        'putovanje',
+        'torbe',
+        'zrakoplov'
     ],
     '🛃': [
-        'Customs',
+        'Carina',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'pakiranje'
     ],
     '🛂': [
-        'Passport Control',
+        'Kontrola putovnica',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'kontrola',
+        'putovnica'
     ],
     '🛜': [
-        'Wireless',
+        'Bežična mreža',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'hotspot',
+        'internet',
+        'mreža',
+        'pametni telefon',
+        'povezivanje',
+        'računalo',
+        'ruter',
+        'veza',
+        'WLAN'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Pitka voda',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'piće',
+        'pitka',
+        'voda'
     ],
     '🇦': [
         'Letter A',
@@ -5058,355 +8370,497 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'Ljubavno pismo',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'ljubav',
+        'pismo',
+        'pošta',
+        'smajlić',
+        'srce'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Znak za koš za smeće',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'koš za otpatke',
+        'koš za smeće',
+        'otpad',
+        'smeće',
+        'znak za koš za otpatke'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Invalidska kolica',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'invalid',
+        'pristup',
+        'simbol'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Muški toalet',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'muški',
+        'toalet',
+        'wc',
+        'zahod'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Ženski toalet',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'toalet',
+        'wc',
+        'zahod',
+        'ženski'
     ],
     '🚻': [
-        'Restroom',
+        'Toalet',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'WC',
+        'zahod'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Simbol bebe',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'beba',
+        'mijenjanje',
+        'prematanje',
+        'presvlačenje'
     ],
     '🚾': [
-        'Water Closet',
+        'Nužnik',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'toalet',
+        'zahod'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Upozorenje',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'oprez'
     ],
     '🚸': [
-        'Children Crossing',
+        'Pješački prijelaz za djecu',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'dijete',
+        'pješak',
+        'prijelaz',
+        'promet',
+        'zebra'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'Tipka za smanjivanje svjetline',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'gumb',
+        'slabo',
+        'svjetlina',
+        'tamno'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'Tipka za povećanje svjetline',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'svijetlo',
+        'svjetlina',
+        'svjetlo'
     ],
     '📳': [
-        'Vibration Mode',
+        'Način vibracije',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'mobitel',
+        'način rada',
+        'telefon',
+        'vibracija'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Isključen mobilni telefon',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'isključeno',
+        'mobilni telefon',
+        'mobitel',
+        'telefon'
     ],
     '〰️': [
-        'Wave',
+        'Valovita crta',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'crta',
+        'interpunkcija',
+        'valovito'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Mjenjačnica',
+        ':currency_exchange:',
+        'banka',
+        'novac',
+        'valuta'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Masno otisnut znak dolara',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'dolar',
+        'milijun',
+        'novac',
+        'plaćanje',
+        'valuta',
+        'znak'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Simbol recikliranja',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'recikliranje'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Znak trozupca',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'alat',
+        'brod',
+        'grb',
+        'posejdon',
+        'sidro',
+        'trozubac'
     ],
     '📛': [
-        'Name Badge',
+        'Bedž s imenom',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'bedž',
+        'ime',
+        'značka',
+        'značka s imenom'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'Japanski simbol za početnika',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'čin',
+        'japanski',
+        'list',
+        'početnik',
+        'strelica prema dolje',
+        'žuto'
     ],
     '➰': [
-        'Curly Loop',
+        'Vitičasta petlja',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'petlja',
+        'vitica'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Dvostruka vitičasta petlja',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'dvostruko',
+        'petlja',
+        'vitica'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Oznaka djelomične alternacije',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'djelomično',
+        'znak'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Osmerokraka zvjezdica',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        'zvjezdica'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Osmerokraka zvijezda',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        'zvijezda'
     ],
     '❇️': [
-        'Sparkle',
+        'Iskra',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        'zvjezdica'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'Slovo m u krugu',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'krug',
+        'm'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Tipka s ideogramom "ovdje"',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        'japanski'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Tipka s ideogramom "naplata usluge"',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'gumb',
+        'japanski'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Tipka s ideogramom "mjesečni iznos"',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        'japanski',
+        'mjesečni iznos'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Tipka s ideogramom "nije besplatno"',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        'japanski',
+        'naplaćuje se',
+        'nije besplatno'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Tipka s ideogramom "rezervirano"',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        'gumb "rezervirano"',
+        'japanski'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Tipka s ideogramom "povoljno"',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        'japanski',
+        'povoljno'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Tipka s ideogramom "popust"',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        'gumb',
+        'japanski'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Tipka s ideogramom "besplatno"',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        'gumb "besplatno"',
+        'japanski'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Tipka s ideogramom "zabranjeno"',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'japanski',
+        'zabranjeno'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Tipka s ideogramom "prihvatljivo"',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japanski',
+        'prihvatljivo',
+        'tipka s ideogramom "prihvatljivo'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Tipka s ideogramom "zahtjev"',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        'gumb',
+        'japanski'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Tipka s ideogramom "prolazna ocjena"',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        'japanski',
+        'prolazna ocjena'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Tipka s ideogramom "ima slobodnih mjesta"',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        'ima slobodnih mjesta',
+        'japanski'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Tipka s ideogramom "čestitke"',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'čestitanje',
+        'čestitke',
+        'ideogram',
+        'japanski'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Tipka s ideogramom "tajna"',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japanski',
+        'tajna'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Tipka s ideogramom "otvoreno"',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japanski',
+        'otvoreno'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Tipka s ideogramom "popunjeno"',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        'gumb',
+        'japanski',
+        'popunjeno'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'Kružić za označavanje',
+        ':radio_button:',
+        'geometrija',
+        'kružić'
     ],
     '🛑': [
-        'Stop Sign',
+        'Znak stop',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'osmerokut',
+        'stop',
+        'znak'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'Simbol medicine',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'Asklepijev štap',
+        'medicina'
     ],
     '🛗': [
-        'Elevator',
+        'Dizalo',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'dizanje',
+        'pristupačnost'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'Simbol transrodnosti',
+        ':transgender_sign:',
+        'transrodnost'
     ],
     '♂️': [
-        'Male Sign',
+        'Muški simbol',
         ':male_sign:',
         'Man Symbol',
         'Mars Symbol'
     ],
     '♀️': [
-        'Female Sign',
+        'Ženski simbol',
         ':female_sign:',
         'Woman Symbol',
         'Venus Symbol'
@@ -5415,801 +8869,1314 @@ emojis_language[lang][5] = {
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'Grožđe',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'biljka',
+        'voće'
     ],
     '🍈': [
-        'Melon',
+        'Dinja',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'biljka',
+        'voće'
     ],
     '🍉': [
-        'Watermelon',
+        'Lubenica',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'biljka',
+        'voće'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandarina',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'biljka',
+        'naranča',
+        'vitamin c',
+        'voće'
     ],
     '🍋': [
-        'Lemon',
+        'Limun',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'biljka',
+        'voće'
     ],
     '🍌': [
         'Banana',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'hrana',
+        'voće'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'Ananas',
+        ':pineapple:',
+        'biljka',
+        'hrana',
+        'voće'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'tropsko',
+        'voće'
     ],
     '🍎': [
-        'Red Apple',
+        'Crvena jabuka',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'biljka',
+        'crvena',
+        'jabuka',
+        'voće'
     ],
     '🍏': [
-        'Green Apple',
+        'Zelena jabuka',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'biljka',
+        'jabuka',
+        'voće',
+        'zelena'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'Kruška',
+        ':pear:',
+        'biljka',
+        'hrana',
+        'voće'
     ],
     '🍑': [
-        'Peach',
+        'Breskva',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'biljka',
+        'hrana',
+        'voće'
     ],
     '🍒': [
-        'Cherries',
+        'Trešnje',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'biljka',
+        'crveno',
+        'hrana',
+        'trešnja',
+        'voće'
     ],
     '🍓': [
-        'Strawberry',
+        'Jagoda',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'biljka',
+        'hrana',
+        'voće'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'Kivi',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'hrana',
+        'voće'
     ],
     '🍅': [
-        'Tomato',
+        'Rajčica',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'biljka',
+        'hrana',
+        'povrće',
+        'voće'
     ],
     '🥥': [
-        'Coconut',
+        'Kokos',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'hrana',
+        'palma',
+        'pina colada',
+        'voće'
     ],
     '🥑': [
-        'Avocado',
+        'Avokado',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'hrana',
+        'voće'
     ],
     '🍆': [
-        'Eggplant',
+        'Patlidžan',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'biljka',
+        'povrće'
     ],
     '🥔': [
-        'Potato',
+        'Krumpir',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'hrana',
+        'povrće'
     ],
     '🥕': [
-        'Carrot',
+        'Mrkva',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'biljka',
+        'hrana',
+        'povrće'
     ],
     '🌽': [
-        'Ear of Corn',
+        'Klip kukuruza',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'biljka',
+        'hrana',
+        'klip',
+        'kukuruz'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'Ljuta papričica',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'biljka',
+        'hrana',
+        'ljuto',
+        'papričica',
+        'paprika'
     ],
     '🥒': [
-        'Cucumber',
+        'Krastavac',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'biljka',
+        'hrana',
+        'kiseli krastavac',
+        'povrće'
     ],
     '🥬': [
-        'Leafy Green',
+        'Lisnato povrće',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'blitva',
+        'kelj',
+        'kupus',
+        'salata',
+        'zelena salata',
+        'zeleno lisnato'
     ],
     '🥦': [
-        'Broccoli',
+        'Brokula',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'biljka',
+        'povrće'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Limeta',
         ':lime:',
-        ':green:'
+        ':green:',
+        'citrus',
+        'kiselo',
+        'margarita',
+        'mojito',
+        'salsa',
+        'sok',
+        'tekila',
+        'tropsko',
+        'voće'
+    ],
+    '🫜': [
+        'Korjenasto povrće',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'cikla',
+        'korijen',
+        'povrće',
+        'repa',
+        'vrt'
     ],
     '🍄': [
-        'Mushroom',
+        'Gljiva',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'biljka'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Smeđa gljiva',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'gljive',
+        'hrana',
+        'pizza',
+        'povrće',
+        'priroda',
+        'tartuf',
+        'vegetarijanski'
     ],
     '🥜': [
-        'Peanuts',
+        'Kikiriki',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'grickalice',
+        'hrana',
+        'povrće'
     ],
     '🌰': [
-        'Chestnut',
+        'Kesten',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'biljka'
     ],
     '🍞': [
-        'Bread',
+        'Kruh',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'restoran',
+        'štruca',
+        'tost',
+        'ugljikohidrati'
     ],
     '🥐': [
-        'Croissant',
+        'Kroasan',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'francuska',
+        'hrana',
+        'kruh'
     ],
     '🥖': [
-        'Baguette Bread',
+        'Baget',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'francuska',
+        'francuski kruh',
+        'hrana',
+        'kruh'
     ],
     '🥨': [
-        'Pretzel',
+        'Perec',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'ispleteno',
+        'isprepleteno',
+        'uvijeno'
     ],
     '🥯': [
-        'Bagel',
+        'Pecivo',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'doručak',
+        'krafna',
+        'kruh',
+        'pekarski proizvod',
+        'uštipak'
     ],
     '🥞': [
-        'Pancakes',
+        'Palačinke',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'crêpe',
+        'hrana'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'Komad sira',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'sir'
     ],
     '🍖': [
-        'Meat on Bone',
+        'Meso na kosti',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'hrana',
+        'kost',
+        'meso'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Batak',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'hrana',
+        'kost',
+        'noga',
+        'perad',
+        'piletina',
+        'puretina'
     ],
     '🥩': [
-        'Cut of Meat',
+        'Odrezak',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'crveno meso',
+        'janjetina',
+        'meso',
+        'svinjetina'
     ],
     '🥓': [
-        'Bacon',
+        'Slanina',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'hrana',
+        'meso'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'brza hrana',
+        'hrana'
     ],
     '🍟': [
-        'French Fries',
+        'Pomfrit',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'brza hrana',
+        'hrana',
+        'krumpirić',
+        'prženo'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'hrana',
+        'kriška',
+        'salama',
+        'sir'
     ],
     '🌭': [
-        'Hot Dog',
+        'Hot dog',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'hrana',
+        'hrenovka',
+        'kobasica'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Sendvič',
+        ':sandwich:',
+        'kruh'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'hrana',
+        'meksička'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'hrana',
+        'meksička'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'Kebab',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'falafel',
+        'giros',
+        'hrana',
+        'lepinja'
     ],
     '🍳': [
-        'Cooking',
+        'Kuhanje',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'doručak',
+        'jaje',
+        'pečenje',
+        'restoran',
+        'tava'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'Posuda s hranom',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'hrana',
+        'lonac',
+        'plitko',
+        'posuda'
     ],
     '🍲': [
-        'Pot of Food',
+        'Lonac s hranom',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'gulaš',
+        'hrana',
+        'juha',
+        'lonac',
+        'zdjela',
+        'zdjela s hranom'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'Zdjelica sa žlicom',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'doručak',
+        'hrana',
+        'žitarice'
     ],
     '🥗': [
-        'Green Salad',
+        'Zelena salata',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'hrana',
+        'salata',
+        'zeleno'
     ],
     '🍿': [
-        'Popcorn',
+        'Kokice',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'hrana',
+        'kino'
     ],
     '🧂': [
-        'Salt',
+        'Sol',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'okus',
+        'slano',
+        'soljenka',
+        'uzrujan',
+        'začin'
     ],
     '🥫': [
-        'Canned Food',
+        'Konzerva',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'hrana',
+        'limenka'
     ],
     '🍱': [
-        'Bento Box',
+        'Bento kutija',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'bento',
+        'hrana',
+        'kutija'
     ],
     '🍘': [
-        'Rice Cracker',
+        'Keks od riže',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'hrana',
+        'keks',
+        'riža'
     ],
     '🍙': [
-        'Rice Ball',
+        'Kuglica od riže',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'hrana',
+        'japan',
+        'kuglica',
+        'riža'
     ],
     '🍚': [
-        'Cooked Rice',
+        'Kuhana riža',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'hrana',
+        'kuhana',
+        'riža'
     ],
     '🍛': [
-        'Curry Rice',
+        'Curry riža',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'hrana',
+        'riža'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'Kipuća zdjelica',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'hrana',
+        'para',
+        'tjestenina',
+        'zdjelica'
     ],
     '🍝': [
-        'Spaghetti',
+        'Špageti',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'hrana',
+        'mesne okruglice',
+        'restoran',
+        'tjestenina'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'Pečeni batat',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'batat',
+        'biljka',
+        'krumpir',
+        'pečeno',
+        'slatki krumpir'
     ],
     '🍢': [
         'Oden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'hrana',
+        'morski plodovi',
+        'ražnjić',
+        'štapić'
     ],
     '🍣': [
         'Sushi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'hrana'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'Prženi račić',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'hrana',
+        'kozica',
+        'prženo',
+        'račić',
+        'tempura'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'Riblji kolač s motivom spirale',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'hrana',
+        'kolač',
+        'riba',
+        'spirala',
+        'tijesto'
     ],
     '🥮': [
-        'Moon Cake',
+        'Mjesečev kolač',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'festival',
+        'jesen',
+        'slastica'
     ],
     '🍡': [
         'Dango',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'desert',
+        'hrana',
+        'japan',
+        'ražnjić',
+        'slatko',
+        'štapić'
     ],
     '🥟': [
-        'Dumpling',
+        'Okruglica',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'gyōza',
+        'jiaozi',
+        'školjkica'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Kolačić sreće',
+        ':fortune_cookie:',
+        'kolačić za sreću',
+        'proročanstvo'
     ],
     '🥡': [
-        'Takeout Box',
+        'Kutija za dostavu',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'dostava hrane',
+        'kutija',
+        'kutija za kinesku hranu',
+        'štapići za jelo'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'Meki sladoled',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'desert',
+        'hrana',
+        'led',
+        'meko',
+        'sladoled',
+        'slatko',
+        'vrhnje'
     ],
     '🍧': [
-        'Shaved Ice',
+        'Sladoled s komadićima leda',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'desert',
+        'hrana',
+        'komadići',
+        'led',
+        'restoran',
+        'slatko'
     ],
     '🍨': [
-        'Ice Cream',
+        'Sladoled',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'desert',
+        'hrana',
+        'led',
+        'restoran',
+        'slatko',
+        'vrhnje'
     ],
     '🍩': [
-        'Doughnut',
+        'Krafna',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'desert',
+        'hrana',
+        'slatko'
     ],
     '🍪': [
-        'Cookie',
+        'Keks',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'desert',
+        'hrana',
+        'slatko'
     ],
     '🎂': [
-        'Birthday Cake',
+        'Rođendanska torta',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'desert',
+        'hrana',
+        'rođendan',
+        'slatkiš',
+        'slatko',
+        'slavlje',
+        'tijesto',
+        'torta',
+        'tulum',
+        'zabava'
     ],
     '🍰': [
-        'Shortcake',
+        'Komad kolača',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'desert',
+        'kolač',
+        'kriška',
+        'slatko',
+        'tijesto',
+        'torta'
     ],
     '🧁': [
-        'Cupcake',
+        'Muffin',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'desert',
+        'kolač',
+        'pekarski proizvod',
+        'šećer',
+        'slastica'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'Pita',
+        ':pie:',
+        'kriška pite',
+        'pita od jabuke',
+        'punjenje',
+        'tijesto'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'Tabla čokolade',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'čokolada',
+        'desert',
+        'hrana',
+        'slatko',
+        'tabla'
     ],
     '🍬': [
-        'Candy',
+        'Bombon',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'desert',
+        'hrana',
+        'karijes',
+        'slatko'
     ],
     '🍭': [
-        'Lollipop',
+        'Lizalica',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'bombon',
+        'desert',
+        'hrana',
+        'slatko'
     ],
     '🍮': [
-        'Custard',
+        'Krema od jaja',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'desert',
+        'hrana',
+        'puding',
+        'slastice',
+        'slatko'
     ],
     '🍯': [
-        'Honey Pot',
+        'Tegla meda',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'hrana',
+        'med',
+        'medvjed',
+        'slatko',
+        'tegla'
     ],
     '🍼': [
-        'Baby Bottle',
+        'Bočica za bebe',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'beba',
+        'bočica',
+        'hrana',
+        'mlijeko',
+        'piti',
+        'rođenje'
     ],
     '🥛': [
-        'Glass of Milk',
+        'Čaša mlijeka',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'čaša',
+        'mlijeko',
+        'piće'
     ],
     '☕': [
-        'Hot Beverage',
+        'Vrući napitak',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'čaj',
+        'jutro',
+        'kava',
+        'kofein',
+        'napitak',
+        'šalica',
+        'vruće'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'Šalica za čaj bez ručke',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'čaj',
+        'napitak',
+        'piće',
+        'piti',
+        'šalica'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'bar',
+        'boca',
+        'napitak',
+        'piće',
+        'šalica'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'Boca iz koje izlijeće čep',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'bar',
+        'boca',
+        'čep',
+        'piće'
     ],
     '🍷': [
-        'Wine Glass',
+        'Čaša za vino',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'alkohol',
+        'bar',
+        'čaša',
+        'klub',
+        'piće',
+        'restoran',
+        'vino'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'Čaša za koktel',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'bar',
+        'čaša',
+        'klub',
+        'koktel',
+        'piće'
     ],
     '🍹': [
-        'Tropical Drink',
+        'Tropsko piće',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'alkohol',
+        'bar',
+        'klub',
+        'koktel',
+        'piće',
+        'tropi',
+        'zabava'
     ],
     '🍺': [
-        'Beer Mug',
+        'Krigla za pivo',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'bar',
+        'krigla',
+        'piće',
+        'pivo'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'Zdravica kriglama piva',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'alkohol',
+        'bar',
+        'krigla',
+        'kucanje',
+        'piće',
+        'pivo',
+        'zdravica'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'Zdravica',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'čaša',
+        'kucanje',
+        'piće',
+        'proslava'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'Žestoko piće',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'čaša',
+        'piće',
+        'viski',
+        'žestoko'
     ],
     '🥤': [
-        'Cup with Straw',
+        'Čaša sa slamkom',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'piće',
+        'sok',
+        'voda'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'Štapići',
+        ':chopsticks:',
+        'kineski štapići',
+        'štapići za jelo'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'Vilica i nož s tanjurom',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kuhanje',
+        'nož',
+        'tanjur',
+        'vilica'
     ],
     '🍴': [
-        'Fork and Knife',
+        'Vilica i nož',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'doručak',
+        'glad',
+        'hrana',
+        'nož',
+        'pribor za jelo',
+        'restoran',
+        'ručak',
+        'večera',
+        'vilica'
     ],
     '🥄': [
-        'Spoon',
+        'Žlica',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hranjenje',
+        'pribor za jelo'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'Češnjak',
+        ':garlic:',
+        'povrće'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'Luk',
+        ':onion:',
+        'povrće'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Vafel',
+        ':waffle:',
+        'doručak',
+        'neodlučan',
+        'tost'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'ćufte',
+        'okruglice',
+        'slanutak'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'Maslac',
+        ':butter:',
+        'mliječni',
+        'proizvod'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Kamenica',
+        ':oyster:',
+        'biser',
+        'izroniti',
+        'školjka'
     ],
     '🧃': [
-        'Beverage Box',
+        'Sok u tetrapaku',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'sok',
+        'tetrapak'
     ],
     '🧉': [
-        'Mate Drink',
+        'Mate',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'čaj',
+        'piće'
     ],
     '🫒': [
-        'Olive',
+        'Maslina',
         ':olive:',
-        ':green:'
+        ':green:',
+        'hrana'
     ],
     '🫐': [
-        'Blueberries',
+        'Borovnice',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'bobica',
+        'borovnica',
+        'plavo',
+        'šumsko voće',
+        'voće'
     ],
     '🫑': [
-        'Bell Pepper',
+        'Paprika',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'babura',
+        'hrana',
+        'papričica',
+        'povrće'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'Lepinja',
+        ':flatbread:',
+        'bublica',
+        'hrana',
+        'kruh',
+        'naan',
+        'pecivo',
+        'pita'
     ],
     '🫔': [
-        'Tamale',
+        'Tamal',
         ':tamale:',
-        'Tamal'
+        'hrana',
+        'meksička hrana',
+        'meksičko',
+        'umotano'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        'Fondi',
+        ':fondue:',
+        'čokolada',
+        'fondue',
+        'hrana',
+        'otopljeno',
+        'posuda',
+        'rastopljeni sir',
+        'sir',
+        'skijanje',
+        'švicarsko'
     ],
     '🧋': [
-        'Bubble Tea',
+        'Mjehuričasti čaj',
         ':boba:',
-        'Boba'
+        'Boba',
+        'čaj',
+        'kuglica',
+        'mjehurić',
+        'mjehurići',
+        'mlijeko',
+        'napitak',
+        'piće'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Kocka leda',
+        ':ice_cube:',
+        'blok leda',
+        'hladno',
+        'led',
+        'santa leda'
     ],
     '🫘': [
-        'Beans',
+        'Grah',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'hrana',
+        'mahunarka',
+        'malo'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Izlijevanje tekućine',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'čaša',
+        'nezgoda',
+        'piće',
+        'prazno',
+        'proliti',
+        'ups',
+        'voda'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Zastava s crno-bijelom šahovnicom',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'cilj',
+        'pobjeda',
+        'šahovnica',
+        'sport',
+        'utrka',
+        'zastava'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Trokutasta zastava',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'golf',
+        'pošta',
+        'radovi',
+        'zastava'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Prekrižene zastave',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'japan',
+        'križ',
+        'prekriženo',
+        'slavlje'
     ],
     '🏴': [
-        'Black Flag',
+        'Crna zastava',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'vijorenje'
     ],
     '🏳️': [
-        'White Flag',
+        'Bijela zastava',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'vijorenje'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Zastava duginih boja',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,2672 +10185,3861 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'biseksualno',
+        'duga',
+        'homoseksualno',
+        'lezbijski',
+        'lgbtq',
+        'pride',
+        'trans',
+        'zastava'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'Zastava pokreta transrodnih osoba',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'bijela',
+        'ružičasta',
+        'svjetloplava',
+        'transrodne osobe',
+        'zastava'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Gusarska zastava',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'blago',
+        'gusar'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Zastava: Ujedinjeni narodi',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'zastava'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Zastava: Europska unija',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'zastava'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Zastava: Otok Uzašašća',
+        ':ac:',
+        'zastava'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Zastava: Andora',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'zastava'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Zastava: Ujedinjeni Arapski Emirati',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'zastava'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Zastava: Afganistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'zastava'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Zastava: Antigva i Barbuda',
+        ':ag:',
+        'zastava'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Zastava: Angvila',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'zastava'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Zastava: Albanija',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'zastava'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Zastava: Armenija',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'zastava'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Zastava: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'zastava'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Zastava: Antarktika',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'zastava'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Zastava: Argentina',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'zastava'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Zastava: Američka Samoa',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'zastava'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Zastava: Austrija',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'zastava'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Zastava: Australija',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'zastava'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Zastava: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'zastava'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Zastava: Ålandski otoci',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'zastava'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Zastava: Azerbajdžan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'zastava'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Zastava: Bosna i Hercegovina',
+        ':ba:',
+        'zastava'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Zastava: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'zastava'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Zastava: Bangladeš',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'zastava'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Zastava: Belgija',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'zastava'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Zastava: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'zastava'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Zastava: Bugarska',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'zastava'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Zastava: Bahrein',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'zastava'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Zastava: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'zastava'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Zastava: Benin',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'zastava'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Zastava: Saint Barthélemy',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'zastava'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Zastava: Bermudi',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'zastava'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Zastava: Brunej',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'zastava'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Zastava: Bolivija',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'zastava'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Zastava: Karipski otoci Nizozemske',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'zastava'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Zastava: Brazil',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'zastava'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Zastava: Bahami',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'zastava'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Zastava: Butan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'zastava'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Zastava: Otok Bouvet',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'zastava'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Zastava: Bocvana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'zastava'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Zastava: Bjelorusija',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'zastava'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Zastava: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'zastava'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Zastava: Kanada',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'zastava'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Zastava: Kokosovi (Keelingovi) Otoci',
+        ':cc:',
+        'zastava'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Zastava: Kongo - Kinshasa',
+        ':cd:',
+        'zastava'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Zastava: Srednjoafrička Republika',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'zastava'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Zastava: Kongo - Brazzaville',
+        ':cg:',
+        'zastava'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Zastava: Švicarska',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'zastava'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Zastava: Obala Bjelokosti',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'zastava'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Zastava: Cookovi Otoci',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'zastava'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Zastava: Čile',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'zastava'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Zastava: Kamerun',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'zastava'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Zastava: Kina',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'zastava'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Zastava: Kolumbija',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'zastava'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Zastava: Otok Clipperton',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'zastava'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Zastava: Kostarika',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'zastava'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Zastava: Kuba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'zastava'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Zastava: Zelenortska Republika',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'zastava'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Zastava: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'zastava'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Zastava: Božićni Otok',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'zastava'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Zastava: Cipar',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'zastava'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Zastava: Češka',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'zastava'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Zastava: Njemačka',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'zastava'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Zastava: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'zastava'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Zastava: Džibuti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'zastava'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Zastava: Danska',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'zastava'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Zastava: Dominika',
+        ':dm:',
+        'zastava'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Zastava: Dominikanska Republika',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'zastava'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Zastava: Alžir',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'zastava'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Zastava: Ceuta i Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'zastava'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Zastava: Ekvador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'zastava'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Zastava: Estonija',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'zastava'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Zastava: Egipat',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'zastava'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Zastava: Zapadna Sahara',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'zastava'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Zastava: Eritreja',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'zastava'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Zastava: Etiopija',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'zastava'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Zastava: Španjolska',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'zastava'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Zastava: Finska',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'zastava'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Zastava: Fidži',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'zastava'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Zastava: Falklandski Otoci',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'zastava'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Zastava: Mikronezija',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'zastava'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Zastava: Farski Otoci',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'zastava'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Zastava: Francuska',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'zastava'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Zastava: Gabon',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'zastava'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Zastava: Ujedinjeno Kraljevstvo',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'zastava'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Zastava: Engleska',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'zastava'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Zastava: Wales',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'zastava'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Zastava: Škotska',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'zastava'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Zastava: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'zastava'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Zastava: Gruzija',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'zastava'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Zastava: Francuska Gijana',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'zastava'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Zastava: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'zastava'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Zastava: Gana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'zastava'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Zastava: Gibraltar',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'zastava'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Zastava: Grenland',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'zastava'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Zastava: Gambija',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'zastava'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Zastava: Gvineja',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'zastava'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Zastava: Guadalupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'zastava'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Zastava: Ekvatorska Gvineja',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'zastava'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Zastava: Grčka',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'zastava'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Zastava: Južna Georgia i Otoci Južni Sandwich',
+        ':gs:',
+        'zastava'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Zastava: Gvatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'zastava'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Zastava: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'zastava'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Zastava: Gvineja Bisau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'zastava'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Zastava: Gvajana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'zastava'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Zastava: PUP Hong Kong Kina',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'zastava'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Zastava: Otoci Heard i McDonald',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'zastava'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Zastava: Honduras',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'zastava'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Zastava: Hrvatska',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'zastava'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Zastava: Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'zastava'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Zastava: Mađarska',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'zastava'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Zastava: Kanari',
+        ':ic:',
+        'zastava'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Zastava: Indonezija',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'zastava'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Zastava: Irska',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'zastava'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Zastava: Izrael',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'zastava'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Zastava: Otok Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'zastava'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Zastava: Indija',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'zastava'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Zastava: Britanski Indijskooceanski Teritorij',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'zastava'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Zastava: Irak',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'zastava'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Zastava: Iran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'zastava'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Zastava: Island',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'zastava'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Zastava: Italija',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'zastava'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Zastava: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'zastava'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Zastava: Jamajka',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'zastava'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Zastava: Jordan',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'zastava'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Zastava: Japan',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'zastava'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Zastava: Kenija',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'zastava'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Zastava: Kirgistan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'zastava'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Zastava: Kambodža',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'zastava'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Zastava: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'zastava'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Zastava: Komori',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'zastava'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Zastava: Sveti Kristofor i Nevis',
+        ':kn:',
+        'zastava'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Zastava: Sjeverna Koreja',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'zastava'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Zastava: Južna Koreja',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'zastava'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Zastava: Kuvajt',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'zastava'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Zastava: Kajmanski Otoci',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'zastava'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Zastava: Kazahstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'zastava'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Zastava: Laos',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'zastava'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Zastava: Libanon',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'zastava'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Zastava: Sveta Lucija',
+        ':lc:',
+        'zastava'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Zastava: Lihtenštajn',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'zastava'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Zastava: Šri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'zastava'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Zastava: Liberija',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'zastava'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Zastava: Lesoto',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'zastava'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Zastava: Litva',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'zastava'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Zastava: Luksemburg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'zastava'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Zastava: Latvija',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'zastava'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Zastava: Libija',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'zastava'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Zastava: Maroko',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'zastava'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Zastava: Monako',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'zastava'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Zastava: Moldavija',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'zastava'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Zastava: Crna Gora',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'zastava'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Zastava: Saint Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'zastava'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Zastava: Madagaskar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'zastava'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Zastava: Maršalovi Otoci',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'zastava'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Zastava: Sjeverna Makedonija',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'zastava'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Zastava: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'zastava'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Zastava: Mjanmar (Burma)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'zastava'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Zastava: Mongolija',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'zastava'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Zastava: PUP Makao Kina',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'zastava'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Zastava: Sjevernomarijanski Otoci',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'zastava'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Zastava: Martinik',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'zastava'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Zastava: Mauretanija',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'zastava'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Zastava: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'zastava'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Zastava: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'zastava'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Zastava: Mauricijus',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'zastava'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Zastava: Maldivi',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'zastava'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Zastava: Malavi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'zastava'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Zastava: Meksiko',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'zastava'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Zastava: Malezija',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'zastava'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Zastava: Mozambik',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'zastava'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Zastava: Namibija',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'zastava'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Zastava: Nova Kaledonija',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'zastava'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Zastava: Niger',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'zastava'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Zastava: Otok Norfolk',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'zastava'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Zastava: Nigerija',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'zastava'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Zastava: Nikaragva',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'zastava'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Zastava: Nizozemska',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'zastava'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Zastava: Norveška',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'zastava'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Zastava: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'zastava'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Zastava: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'zastava'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Zastava: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'zastava'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Zastava: Novi Zeland',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'zastava'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Zastava: Oman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'zastava'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Zastava: Panama',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'zastava'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Zastava: Peru',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'zastava'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Zastava: Francuska Polinezija',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'zastava'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Zastava: Papua Nova Gvineja',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'zastava'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Zastava: Filipini',
+        ':ph:',
+        'zastava'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Zastava: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'zastava'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Zastava: Poljska',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'zastava'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Zastava: Sveti Petar i Mikelon',
+        ':pm:',
+        'zastava'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Zastava: Pitcairnovi Otoci',
+        ':pn:',
+        'zastava'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Zastava: Portoriko',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'zastava'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Zastava: Palestinsko područje',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'zastava'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Zastava: Portugal',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'zastava'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Zastava: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'zastava'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Zastava: Paragvaj',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'zastava'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Zastava: Katar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'zastava'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Zastava: Réunion',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'zastava'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Zastava: Rumunjska',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'zastava'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Zastava: Srbija',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'zastava'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Zastava: Rusija',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'zastava'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Zastava: Ruanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'zastava'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Zastava: Saudijska Arabija',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'zastava'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Zastava: Salomonovi Otoci',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'zastava'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Zastava: Sejšeli',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'zastava'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Zastava: Sudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'zastava'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Zastava: Švedska',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'zastava'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Zastava: Singapur',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'zastava'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Zastava: Sveta Helena',
+        ':sh:',
+        'zastava'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Zastava: Slovenija',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'zastava'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Zastava: Svalbard i Jan Mayen',
+        ':sj:',
+        'zastava'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Zastava: Slovačka',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'zastava'
+    ],
+    '🇨🇶': [
+        'Zastava: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'zastava'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Zastava: Sijera Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'zastava'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Zastava: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'zastava'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Zastava: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'zastava'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Zastava: Somalija',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'zastava'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Zastava: Surinam',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'zastava'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Zastava: Južni Sudan',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'zastava'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Zastava: Sveti Toma i Princip',
+        ':st:',
+        'zastava'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Zastava: Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'zastava'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Zastava: Sint Maarten',
+        ':sx:',
+        'zastava'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Zastava: Sirija',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'zastava'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Zastava: Esvatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'zastava'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Zastava: Tristan da Cunha',
+        ':ta:',
+        'zastava'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Zastava: Otoci Turks i Caicos',
+        ':tc:',
+        'zastava'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Zastava: Čad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'zastava'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Zastava: Francuski Južni Teritoriji',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'zastava'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Zastava: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'zastava'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Zastava: Tajland',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'zastava'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Zastava: Tadžikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'zastava'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Zastava: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'zastava'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Zastava: Timor-Leste',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'zastava'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Zastava: Turkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'zastava'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Zastava: Tunis',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'zastava'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Zastava: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'zastava'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Zastava: Turska',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'zastava'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Zastava: Trinidad i Tobago',
+        ':tt:',
+        'zastava'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Zastava: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'zastava'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Zastava: Tajvan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'zastava'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Zastava: Tanzanija',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'zastava'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Zastava: Ukrajina',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'zastava'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Zastava: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'zastava'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Zastava: Mali udaljeni otoci SAD-a',
+        ':um:',
+        'zastava'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Zastava: Sjedinjene Američke Države',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'zastava'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Zastava: Urugvaj',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'zastava'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Zastava: Uzbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'zastava'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Zastava: Vatikan',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'zastava'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Zastava: Sveti Vincent i Grenadini',
+        ':vc:',
+        'zastava'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Zastava: Venezuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'zastava'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Zastava: Britanski Djevičanski Otoci',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'zastava'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Zastava: Američki Djevičanski Otoci',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'zastava'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Zastava: Vijetnam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'zastava'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Zastava: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'zastava'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Zastava: Wallis i Futuna',
+        ':wf:',
+        'zastava'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Zastava: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'zastava'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Zastava: Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'zastava'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Zastava: Jemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'zastava'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Zastava: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'zastava'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Zastava: Južnoafrička Republika',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'zastava'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Zastava: Zambija',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'zastava'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Zastava: Zimbabve',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'zastava'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Muškarac se penje',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'penjanje'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Žena se penje',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'penjanje'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Osoba se penje',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'penjač',
+        'penjanje',
+        'planina',
+        'planinarenje'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'Konjičke utrke',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'džokej',
+        'konj',
+        'sport',
+        'utrka'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Skijaš',
+        ':skier:',
+        'ski',
+        'snow',
+        'skijanje',
+        'snijeg'
     ],
     '🏂{{skin_tone}}': [
         'Snowboarder',
-        ':snowboarder:'
+        ':snowboarder:',
+        'daskanje',
+        'skijanje',
+        'snijeg',
+        'sport'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Muškarac igra golf',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'golf',
+        'golfer'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Žena igra golf',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'golf',
+        'golferica',
+        'loptica za golf',
+        'žena'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Osoba igra golf',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'golf',
+        'loptica',
+        'osoba',
+        'sport'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Muškarac surfa',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'surfanje',
+        'surfer'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Žena surfa',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'osoba surfa',
+        'sport',
+        'surfanje',
+        'surfer',
+        'surferica',
+        'žena'
+    ],
+    '🛶': [
+        'Kanu',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'brodica',
+        'čamac'
+    ],
+    '🛹': [
+        'Skateboard',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'kotači',
+        'skejt',
+        'skejter'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Surfer',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'daskanje',
+        'ocean',
+        'plaža',
+        'sport',
+        'surfanje',
+        'valovi'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Muškarac vesla',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'veslač',
+        'veslanje'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Žena vesla',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'brod',
+        'čamac na vesla',
+        'jezero',
+        'krstarenje',
+        'ribolov',
+        'rijeka',
+        'veslačica',
+        'veslanje',
+        'veslati',
+        'žena'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Osoba vesla',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'čamac',
+        'osoba',
+        'plovilo',
+        'sport',
+        'veslanje',
+        'vozilo'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Muškarac pliva',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'plivač',
+        'plivanje'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Žena pliva',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'plivačica',
+        'plivanje',
+        'sport',
+        'žena'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Osoba pliva',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'osoba',
+        'plivač',
+        'plivanje',
+        'slobodni stil',
+        'sport'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Muškarac vodi loptu',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'lopta',
+        'muškarac'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Žena vodi loptu',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'košarka',
+        'lopta',
+        'sport',
+        'žena'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Osoba vodi loptu',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'driblanje',
+        'košarka',
+        'lopta',
+        'osoba',
+        'prvenstvo',
+        'slobodno bacanje',
+        'sport',
+        'sportaš'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Muškarac diže utege',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'dizanje utega'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Žena diže utege',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'dizanje utega',
+        'osoba',
+        'sport',
+        'žena'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Osoba diže utege',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'dizač',
+        'dizač utega',
+        'osoba',
+        'sport',
+        'trening',
+        'utezi'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Muškarac vozi bicikl',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'bicikl',
+        'bicikliranje'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Žena vozi bicikl',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'bicikl',
+        'bicikliranje',
+        'osoba',
+        'sport',
+        'žena'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Osoba vozi bicikl',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'bicikl',
+        'biciklist',
+        'osoba',
+        'sport'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Muškarac vozi brdski bicikl',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'bicikl',
+        'bicikliranje'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Žena vozi brdski bicikl',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'bicikl',
+        'bicikliranje',
+        'sport',
+        'žena'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Osoba vozi brdski bicikl',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'bicikl',
+        'biciklist',
+        'brda',
+        'planina',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Muškarac izvodi zvijezdu',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'aktivnost',
+        'gimnastika',
+        'muškarac',
+        'osoba',
+        'sport',
+        'sreća',
+        'zvijezda'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Žena izvodi zvijezdu',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'gimnastika',
+        'osoba',
+        'sport',
+        'sreća',
+        'uzbuđenost',
+        'žena',
+        'zvijezda'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Osoba izvodi zvijezdu',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'aktivnost',
+        'gimnastika',
+        'osoba',
+        'sport',
+        'sreća',
+        'sretna',
+        'uzbuđenost',
+        'zvijezda'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Muškarci se hrvaju',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'duel',
+        'hrvanje',
+        'muškarci',
+        'sport',
+        'u ringu'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Žene se hrvaju',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'hrvačice',
+        'hrvanje',
+        'sport',
+        'u ringu',
+        'žene'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Osobe se hrvaju',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'borba',
+        'duel',
+        'hrvač',
+        'hrvanje',
+        'ljudi',
+        'osoba',
+        'sport',
+        'u ringu'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Muškarac igra vaterpolo',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'plivanje',
+        'sport',
+        'vaterpolo',
+        'vodeni sport'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Žena igra vaterpolo',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'plivanje',
+        'sport',
+        'vaterpolo',
+        'vodeni sport',
+        'žena'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Osobe igraju vaterpolo',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'osoba',
+        'plivanje',
+        'polo',
+        'sport',
+        'vaterpolo',
+        'voda',
+        'vodeni sport'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Muškarac igra rukomet',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'rukomet',
+        'sport'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Žena igra rukomet',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'gađanje',
+        'rukomet',
+        'rukometašica',
+        'sport',
+        'sportašica',
+        'žena'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Osoba igra rukomet',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'bacanje',
+        'gađanje',
+        'lopta',
+        'osoba',
+        'rukomet',
+        'rukometaš',
+        'sport'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Muškarac žonglira',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'muškarac',
+        'žongler'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Žena žonglira',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'žena',
+        'žonglerica'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Osoba žonglira',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'multitasking',
+        'održavanje ravnoteže',
+        'osoba',
+        'vještina',
+        'žongliranje'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Muškarac u položaju lotosa',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'meditacija'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Žena u položaju lotosa',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'meditacija'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Osoba u položaju lotosa',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'joga',
+        'meditacija',
+        'mir',
+        'opuštanje',
+        'prekrižene noge'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Muškarac trči',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'maraton',
+        'trčanje',
+        'utrka'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Žena trči',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'brzo',
+        'maraton',
+        'sport',
+        'trčanje',
+        'trkačica',
+        'utrka',
+        'utrkivanje',
+        'žena'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Osoba trči',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'brzina',
+        'brzo',
+        'dolazim',
+        'maraton',
+        'muškarac trči',
+        'osoba',
+        'sport',
+        'trčanje',
+        'trkač',
+        'utrka'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Muškarac trči: udesno',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'maraton',
+        'muškarac trči',
+        'trčanje',
+        'udesno',
+        'utrka'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Balerina',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'balet',
+        'plesačica'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Žena trči: udesno',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'brzo',
+        'maraton',
+        'sport',
+        'trčanje',
+        'trkačica',
+        'udesno',
+        'utrka',
+        'utrkivanje',
+        'žena',
+        'žena trči'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Osoba trči: udesno',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'brzina',
+        'brzo',
+        'dolazim',
+        'maraton',
+        'muškarac trči',
+        'osoba',
+        'sport',
+        'trčanje',
+        'trkač',
+        'udesno',
+        'utrka'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Muškarac pleše',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'čovjek',
+        'elegantno',
+        'flamenco',
+        'osoba',
+        'ples',
+        'plesač',
+        'salsa',
+        'tango'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Žena pleše',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'elegantno',
+        'flamenco',
+        'osoba',
+        'plesačica',
+        'plesanje',
+        'salsa',
+        'tango',
+        'žena'
     ],
     '🤺': [
-        'Person Fencing',
+        'Osoba se mačuje',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'mač',
+        'mačevalac',
+        'mačevanje',
+        'osoba'
     ],
     '🏆': [
-        'Trophy',
+        'Trofej',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'nagrada',
+        'pehar',
+        'pobjeda',
+        'prvaci',
+        'sport'
     ],
     '🏅': [
-        'Sports Medal',
+        'Sportska medalja',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'medalja',
+        'prva',
+        'prvi',
+        'zlatna medalja'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Zlatna medalja',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'medalja',
+        'prva',
+        'prvi',
+        'zlato'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Srebrna medalja',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'druga',
+        'drugi',
+        'medalja',
+        'srebro'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Brončana medalja',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronca',
+        'medalja',
+        'treća',
+        'treći'
     ],
     '⚽': [
-        'Football',
+        'Nogometna lopta',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'lopta',
+        'nogomet'
     ],
     '⚾': [
-        'Baseball',
+        'Lopta za bejzbol',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'lopta',
+        'sport'
     ],
     '🥎': [
-        'Softball',
+        'Lopta za softball',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'lopta',
+        'rukavica',
+        'softball'
     ],
     '🏀': [
-        'Basketball',
+        'Košarkaška lopta',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'lopta',
+        'skok',
+        'sport'
     ],
     '🏐': [
-        'Volleyball',
+        'Odbojkaška lopta',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'igra',
+        'lopta',
+        'sport'
     ],
     '🏈': [
-        'American Football',
+        'Američki nogomet',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'amerika',
+        'lopta',
+        'nogomet',
+        'sport'
     ],
     '🏉': [
-        'Rugby Football',
+        'Ragbi',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'američki nogomet',
+        'lopta',
+        'sport'
     ],
     '🎾': [
-        'Tennis',
+        'Tenis',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'loptica',
+        'reket',
+        'sport'
     ],
     '🥏': [
-        'Flying Disk',
+        'Frizbi',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'disk',
+        'leteći disk',
+        'ultimate frizbi'
     ],
     '🎳': [
-        'Bowling',
+        'Kuglanje',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'igra',
+        'kugla',
+        'sport'
     ],
     '🏏': [
-        'Cricket',
+        'Kriket',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'igra',
+        'kugla',
+        'palica',
+        'sport'
     ],
     '🏑': [
-        'Field Hockey',
+        'Hokej na travi',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'hokej',
+        'lopta',
+        'palica',
+        'sport',
+        'teren',
+        'trava'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Palica i pak za hokej na ledu',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'hokej',
+        'igra',
+        'led',
+        'pak',
+        'palica',
+        'sport'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'gol',
+        'lakros',
+        'lopta',
+        'sport',
+        'štap'
     ],
     '🏓': [
-        'Ping Pong',
+        'Stolni tenis',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'igra',
+        'loptica',
+        'ping pong',
+        'reket',
+        'sport',
+        'stol',
+        'tenis'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'igra',
+        'loptica',
+        'mrežica za badminton',
+        'reket',
+        'sport'
     ],
     '🥊': [
-        'Boxing Glove',
+        'Boksačka rukavica',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boks',
+        'rukavica',
+        'sport'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Uniforma za borilačke vještine',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'borilačke vještine',
+        'borilački sportovi',
+        'džudo',
+        'kimono',
+        'taekwondo',
+        'uniforma'
     ],
     '⛳': [
-        'Flag in Hole',
+        'Zastavica u rupi',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'golf',
+        'rupa',
+        'sport'
     ],
     '⛸️': [
-        'Ice Skate',
+        'Klizaljka',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'klizanje',
+        'led',
+        'sport'
     ],
     '🎣': [
-        'Fishing',
+        'Ribički štap',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'riba',
+        'sport',
+        'štap'
     ],
     '🎽': [
-        'Running Shirt',
+        'Majica za trčanje',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'atletika',
+        'majica',
+        'sport',
+        'trčanje'
     ],
     '🎿': [
-        'Skis',
+        'Skije',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'skijanje',
+        'snijeg',
+        'sport'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Sanjke',
+        ':sled:',
+        'sanjkanje',
+        'snijeg',
+        'spuštanje'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'Kamen za karling',
+        ':curling_stone:',
+        'curling',
+        'igra',
+        'kamen',
+        'kamen za curling'
     ],
     '🎯': [
-        'Direct Hit',
+        'Pogodak u sredinu',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'cilj',
+        'igra',
+        'meta',
+        'pogodak',
+        'sredina',
+        'strelica'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Biljarske kugle',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        'crna osmica',
+        'igra',
+        'kugla',
+        'osam'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Videoigrica',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'igra',
+        'kontroler'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'Šahovski pješak',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'pijun',
+        'potrošno',
+        'šah'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'Luk i strijela',
         ':arch:',
-        'Arch'
+        'Arch',
+        'alat',
+        'horoskop',
+        'luk',
+        'oružje',
+        'strijela',
+        'strijelac',
+        'zodijak'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Gol',
+        ':goal_net:',
+        'mreža',
+        'sport'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Mahjong crveni zmaj',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'crveno',
+        'igra'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Igraće karte s cvijećem',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'cvijeće',
+        'igra',
+        'japan',
+        'kartanje',
+        'karte'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'Lokomotiva',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'motor',
+        'para',
+        'putovanje',
+        'vlak',
+        'vozilo',
+        'željeznica'
     ],
     '🚃': [
-        'Railway Car',
+        'Vagon',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'pruga',
+        'tramvaj',
+        'trolejbus',
+        'vlak',
+        'željeznica'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Brzi vlak',
+        ':high_speed_train:',
+        'brzina',
+        'japanski vlak shinkansen',
+        'prijevoz',
+        'vlak',
+        'željeznica'
     ],
     '🚅': [
-        'Bullet Train',
+        'Japanski brzi vlak shinkansen',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'brzi vlak s lokomotivom u obliku metka',
+        'brzi vlak shinkansen',
+        'brzina',
+        'japan',
+        'metak',
+        'putovanje',
+        'vlak',
+        'željeznica'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'Vlak',
+        ':train:',
+        'dolazak vlaka',
+        'vozilo',
+        'željeznica'
     ],
     '🚇': [
-        'Underground',
+        'Podzemna željeznica',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        'podzemna',
+        'putovanje',
+        'vozilo'
     ],
     '🚈': [
-        'Light Rail',
+        'Laka željeznica',
         ':light_rail:',
-        'Train'
+        'Train',
+        'dolazak',
+        'vozilo',
+        'željeznica'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Tramvaj',
+        ':tram:',
+        'trolejbus',
+        'vozilo'
     ],
     '🚝': [
-        'Monorail',
+        'Jednotračna željeznica',
         ':monorail:',
-        'Train'
+        'Train',
+        'vozilo',
+        'željeznica'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Planinska željeznica',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'planina',
+        'vagon',
+        'vozilo',
+        'željeznica'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Tramvajska kola',
+        ':tram_car:',
+        'tramvaj',
+        'trolejbus',
+        'vagon',
+        'vozilo'
     ],
     '🚌': [
-        'Bus',
+        'Autobus',
         ':bus:',
-        'Coach'
+        'Coach',
+        'prijevoz',
+        'škola',
+        'školski autobus',
+        'vozilo'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Autobus u dolasku',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'autobus',
+        'automobili',
+        'dolazak',
+        'prijevoz',
+        'vozilo'
     ],
     '🚎': [
-        'Trolleybus',
+        'Trolejbus',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'autobus',
+        'prijevoz',
+        'prijevozno sredstvo',
+        'tramvaj',
+        'vozilo'
     ],
     '🚐': [
         'Minibus',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'autobus',
+        'kamionet',
+        'kombi',
+        'prijevoz',
+        'vozilo'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Ambulantno vozilo',
+        ':ambulance:',
+        'hitna',
+        'hitna pomoć',
+        'prijevoz',
+        'vozilo'
     ],
     '🚒': [
-        'Fire Engine',
+        'Vatrogasno vozilo',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'kamion',
+        'požar',
+        'prijevoz',
+        'vatra',
+        'vozilo'
     ],
     '🚓': [
-        'Police Car',
+        'Policijski automobil',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'automobil',
+        'patrola',
+        'policija',
+        'vozilo'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Policijski automobil u dolasku',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'automobil',
+        'dolazak',
+        'policija',
+        'vozilo'
     ],
     '🚕': [
-        'Taxi',
+        'Taksi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'vozilo',
+        'vožnja',
+        'žuti taksi'
     ],
     '🚖': [
-        'Taxi',
+        'Taksi u dolasku',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'dolazak',
+        'taksi',
+        'vozilo'
     ],
     '🚗': [
-        'Automobile',
+        'Automobil',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'vozilo',
+        'vožnja'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Automobil u dolasku',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'automobil',
+        'dolazak',
+        'vozilo'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Dostavni kamion',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'dostava',
+        'kamion',
+        'vozilo'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Zglobni kamion',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'kamion',
+        'prikolica',
+        'tegljač',
+        'vozilo',
+        'zglob'
     ],
     '🚜': [
-        'Tractor',
+        'Traktor',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'vozilo'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Kamionet',
+        ':pickup_truck:',
+        'automobil',
+        'pick-up',
+        'prijevoz',
+        'teretno vozilo'
     ],
     '🏎️': [
-        'Racing Car',
+        'Trkaći automobil',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'automobil',
+        'prijevoz',
+        'utrka',
+        'vozilo'
     ],
     '🏍️': [
-        'Motorbike',
+        'Motocikl',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'motor',
+        'prijevoz',
+        'utrka',
+        'vozilo'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Skuter',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'motor',
+        'motorkotač',
+        'vozilo'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Rikša',
         ':auto_rickshaw:',
         'Tuk Tuk'
     ],
     '🚲': [
-        'Bicycle',
+        'Bicikl',
         ':bike:',
-        'Bike'
+        'Bike',
+        'vozilo',
+        'vožnja',
+        'vožnja bicikla'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        'Romobil',
+        ':kick_scooter:',
+        'noga'
     ],
     '⛵': [
-        'Sailboat',
+        'Jedrilica',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'brodica',
+        'čamac',
+        'jahta',
+        'jedrenje',
+        'more',
+        'odmor'
     ],
     '🚤': [
-        'Speedboat',
+        'Gliser',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'brodica',
+        'čamac',
+        'ljeto',
+        'putovanje',
+        'vozilo'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'Putnički brod',
+        ':passenger_ship:',
+        'brod',
+        'putnik',
+        'vozilo'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'Trajekt',
+        ':ferry:',
+        'brod',
+        'putnici'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'Motorni čamac',
+        ':motor_boat:',
+        'čamac',
+        'motor',
+        'plovilo',
+        'prijevoz',
+        'vozilo'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'Brod',
+        ':cruise_ship:',
+        'prijevoz',
+        'put',
+        'putnici',
+        'putovanje',
+        'vozilo'
     ],
     '✈️': [
-        'Airplane',
+        'Zrakoplov',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'avion',
+        'let',
+        'letjeti',
+        'prijevoz',
+        'putovanje',
+        'vozilo'
+    ],
+    '🌁': [
+        'Maglovito',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'magla',
+        'vrijeme'
+    ],
+    '🌉': [
+        'Most noću',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'most',
+        'noć',
+        'zvijezde'
+    ],
+    '🚙': [
+        'Rekreacijsko vozilo',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'rekreacija',
+        'rv',
+        'vozilo'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Mali zrakoplov',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'vozilo',
+        'zrakoplov'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'Helikopter',
+        ':helicopter:',
+        'putovanje',
+        'vozilo'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Viseća željeznica',
+        ':suspension_railway:',
+        'prijevoz',
+        'viseća',
+        'vozilo',
+        'željeznica'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Žičara',
+        ':mountain_cableway:',
+        'gondola',
+        'planina',
+        'vozilo'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Zračni tramvaj',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'tramvaj',
+        'vozilo',
+        'žičara'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'Satelit',
+        ':satellite:',
+        'orbita',
+        'svemir'
     ],
     '🚀': [
-        'Rocket',
+        'Raketa',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'putovanje',
+        'svemir',
+        'vozilo'
     ],
     '🛸': [
-        'Flying Saucer',
+        'Leteći tanjur',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'NLO',
+        'svemirski brod',
+        'vanzemaljci'
     ],
     '🚉': [
-        'Train Station',
+        'Postaja',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'vlak',
+        'vozilo',
+        'željeznica'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Autobusna stanica',
+        ':bus_stop:',
+        'autobus',
+        'postaja',
+        'stanica'
     ],
     '🛣️': [
-        'Motorway',
+        'Autocesta',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'autoput',
+        'cesta'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'Željeznička pruga',
+        ':railway_track:',
+        'prijevoz',
+        'putovanje',
+        'tračnice',
+        'vlak',
+        'vozilo',
+        'željeznica'
     ],
     '🛫': [
-        'Airplane Departure',
+        'Polijetanje zrakoplova',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'avion',
+        'odlazak',
+        'polijetanje',
+        'prijava',
+        'prijevoz',
+        'vozilo',
+        'zrakoplov'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'Slijetanje zrakoplova',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'dolazak',
+        'slijetanje',
+        'zrakoplov'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'Karta Japana',
+        ':map_of_japan:',
+        'japan',
+        'karta'
     ],
     '⛰️': [
-        'Mountain',
+        'Planina',
         ':mountain:'
     ],
+    '🛘': [
+        'Odron',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'kamenje',
+        'katastrofa',
+        'klizište',
+        'lavina',
+        'opasnost',
+        'planina',
+        'potres'
+    ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'Planina sa snježnim vrhovima',
+        ':snow_capped_mountain:',
+        'hladno',
+        'planina',
+        'snijeg'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'Vulkan',
+        ':volcano:',
+        'erupcija',
+        'planina',
+        'vrijeme'
     ],
     '🗻': [
-        'Mount Fuji',
+        'Planina Fuji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'fuji',
+        'japan',
+        'planina',
+        'priroda'
     ],
     '🏕️': [
-        'Camping',
+        'Kampiranje',
         ':camping:',
         'Campsite'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'Plaža sa suncobranom',
+        ':beach_with_umbrella:',
+        'plaža',
+        'suncobran'
     ],
     '🏜️': [
-        'Desert',
+        'Pustinja',
         ':desert:'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'Pusti otok',
+        ':desert_island:',
+        'otok',
+        'otok s palmom',
+        'pusto'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Nacionalni park',
+        ':national_park:',
+        'park'
     ],
     '🏟️': [
-        'Stadium',
+        'Stadion',
         ':stadium:',
         'Grandstand',
         'Sport Stadium'
     ],
     '🏛️': [
-        'Classical Building',
+        'Antička građevina',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'antika',
+        'građevina',
+        'zgrada'
     ],
     '🏗️': [
-        'Building Construction',
+        'Gradilište',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'dizalica',
+        'gradnja',
+        'kran',
+        'zgrada'
+    ],
+    '🧱': [
+        'Cigle',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'cigla',
+        'glina',
+        'žbuka',
+        'zid'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'Kuće',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'kuća',
+        'zgrada'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Zapuštena kuća',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'kuća',
+        'zapušteno',
+        'zgrada'
     ],
     '🏠': [
-        'Home',
+        'Kuća',
         ':home:',
-        'House Building'
+        'House Building',
+        'dom',
+        'građevina',
+        'jednostavno',
+        'predgrađe',
+        'vikendica',
+        'zgrada'
     ],
     '🏡': [
-        'House With Garden',
+        'Kuća s vrtom',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'dom',
+        'dvorište',
+        'kuća',
+        'kućica u cvijeću',
+        'predgrađe',
+        'vrt'
     ],
     '🏢': [
-        'Office Building',
+        'Poslovna zgrada',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'poslovni prostor',
+        'ured',
+        'uredski prostor',
+        'zgrada'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Japanski poštanski ured',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'japan',
+        'pošta',
+        'zgrada'
     ],
     '🏤': [
-        'Post Office',
+        'Poštanski ured',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'Europa',
+        'pošta',
+        'zgrada'
     ],
     '🏥': [
-        'Hospital',
+        'Bolnica',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'doktor',
+        'liječnik',
+        'medicina',
+        'zgrada'
     ],
     '🏦': [
-        'Bank',
+        'Banka',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'zgrada'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'zgrada'
     ],
     '🏩': [
-        'Love Hotel',
+        'Ljubavni hotel',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'hotel',
+        'ljubav',
+        'zgrada'
     ],
     '🏪': [
-        'Convenience Store',
+        'Trgovina mješovitom robom',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'dućan',
+        'otvoreno 24 sata',
+        'trgovina',
+        'zgrada'
     ],
     '🏫': [
-        'School',
+        'Škola',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'zgrada'
     ],
     '🏬': [
-        'Department Store',
+        'Robna kuća',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'trgovina',
+        'zgrada'
     ],
     '🏭': [
-        'Factory',
+        'Tvornica',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'zgrada'
     ],
     '🏯': [
-        'Japanese Castle',
+        'Japanski dvorac',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'dvorac',
+        'japan',
+        'zgrada'
     ],
     '🏰': [
-        'European Castle',
+        'Dvorac',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'Europa',
+        'europski',
+        'zgrada'
     ],
     '💒': [
-        'Church Heart',
+        'Vjenčanje',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'crkva',
+        'kapelica',
+        'romantika'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'Tokijski toranj',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'tokio',
+        'toranj'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'Kip slobode',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'kip',
+        'sloboda'
     ],
     '⛪': [
-        'Church Building',
+        'Crkva',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'križ',
+        'kršćanstvo',
+        'religija',
+        'zgrada'
     ],
     '🕌': [
-        'Mosque',
+        'Džamija',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'islam',
+        'muslimani',
+        'religija'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'Hinduski hram',
+        ':hindu_temple:',
+        'hinduski',
+        'hram'
     ],
     '🕍': [
-        'Synagogue',
+        'Sinagoga',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'hram',
+        'judaizam',
+        'religija',
+        'židovi',
+        'židovstvo'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Šintoistički hram',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'hram',
+        'religija',
+        'šintoizam',
+        'svetište'
     ],
     '🕋': [
-        'Kaaba',
+        'Kaba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'islam',
+        'muslimani',
+        'religija',
+        'umrah'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Panorama grada',
+        ':cityscape:',
+        'grad',
+        'zgrada'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'Suncobran',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'sunce',
+        'vrijeme'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'Izlazak sunca iznad planina',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'jutro',
+        'planina',
+        'sunce',
+        'vrijeme',
+        'zora'
     ],
     '🌅': [
-        'Sunrise',
+        'Izlazak sunca',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'jutro',
+        'priroda',
+        'sunce',
+        'vrijeme'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'Panorama grada u sumrak',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'grad',
+        'krajolik',
+        'sumrak',
+        'večer',
+        'zalazak',
+        'zgrada'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'Zalazak sunca',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'sumrak',
+        'sunce',
+        'vrijeme',
+        'zgrada'
     ],
     '🌃': [
-        'Night with Stars',
+        'Zvjezdana noć',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'noć',
+        'vrijeme',
+        'zvijezde'
     ],
     '🗿': [
         'Moai',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'kameni kip',
+        'kipovi',
+        'lice',
+        'rapa nui'
     ],
     '🌠': [
-        'Shooting Star',
+        'Zvijezda padalica',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'komet',
+        'meteor',
+        'padanje',
+        'zvijezda'
     ],
     '🌌': [
-        'Milky Way',
+        'Mliječna staza',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'Kumova slama',
+        'Mliječni put',
+        'svemir'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Mjesečeva svečanost',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'mjesec',
+        'slavlje',
+        'svečanost'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        'Koliba',
+        ':hut:',
+        'dom',
+        'kuća',
+        'kuća od slame',
+        'slamnata kuća'
     ],
     '🎢': [
-        'Roller Coaster',
+        'Vlak smrti',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'smrt',
+        'vlak',
+        'vrtuljak',
+        'zabavni park'
     ],
     '🛝': [
-        'Playground Slide',
+        'Dječji tobogan',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'igra',
+        'igralište',
+        'spuštanje niz tobogan',
+        'zabavni park'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'Ručni sat',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'sat'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'Budilica',
+        ':alarm_clock:',
+        'alarm',
+        'čekanje',
+        'kašnjenje',
+        'sat',
+        'sati',
+        'vrijeme'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'Štoperica',
+        ':stopwatch:',
+        'sat',
+        'vrijeme'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'Tajmer',
+        ':timer_clock:',
+        'brojač',
+        'sat'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Stolni sat',
+        ':mantelpiece_clock:',
+        'sat',
+        'vrijeme'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'Kompas',
+        ':compass:',
+        'magnetski',
+        'navigacija',
+        'orijentacija'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Igraća palica',
+        ':joystick:',
+        'igra',
+        'videoigra'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'Studijski mikrofon',
+        ':studio_microphone:',
+        'glazba',
+        'mikrofon',
+        'studio'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Kliznik za podešavanje',
+        ':level_slider:',
+        'glazba',
+        'klizač',
+        'razina'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Kontrolni gumbi',
+        ':control_knobs:',
+        'glazba',
+        'gumbi',
+        'kontrola'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'zabava'
     ],
     '📱': [
-        'Mobile Phone',
+        'Mobilni telefon',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'mobitel',
+        'telefon'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Mobilni telefon sa strelicom',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'dolazni poziv',
+        'mobilni telefon',
+        'mobitel',
+        'strelica',
+        'telefon'
     ],
     '☎️': [
-        'Black Telephone',
+        'Telefon',
         ':rotary_phone:',
         'Rotary Phone',
         ':red:'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Telefonska slušalica',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'slušalica',
+        'telefon'
     ],
     '📟': [
-        'Pager',
+        'Dojavljivač',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'pager'
     ],
     '📠': [
-        'Fax Machine',
+        'Faks',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'telefaks'
     ],
     '🔋': [
-        'Battery',
+        'Baterija',
         ':battery:',
         'AA Battery',
         'Phone Battery'
     ],
     '🔌': [
-        'Electric Plug',
+        'Strujni utikač',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'struja',
+        'utikač'
     ],
     '💻': [
-        'Laptop',
+        'Prijenosno računalo',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +14047,871 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'osobno računalo',
+        'računalo',
+        'ured'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Stolno računalo',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'ekran',
+        'računalo'
     ],
     '🖨️': [
-        'Printer',
+        'Pisač',
         ':printer:',
-        'Device'
+        'Device',
+        'računalo'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Tipkovnica',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'računalo'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'Računalni miš',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'miš',
+        'računalo'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'Upravljačka kuglica',
+        ':trackball:',
+        'računalo'
     ],
     '💽': [
-        'Computer Disk',
+        'Minidisk',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'disk',
+        'optički',
+        'računalo'
     ],
     '💾': [
-        'Floppy Disk',
+        'Disketa',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'računalo'
     ],
     '💿': [
-        'Optical Disk',
+        'Optički disk',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'blu-ray',
+        'disk',
+        'optički',
+        'računalo'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'blu-ray',
+        'cd',
+        'disk',
+        'optički',
+        'računalo'
     ],
     '🎥': [
-        'Movie Camera',
+        'Filmska kamera',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'film',
+        'kamera',
+        'kino'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'Filmska vrpca',
+        ':film_frames:',
+        'film',
+        'filmska traka',
+        'kadrovi',
+        'kino'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'Filmski projektor',
+        ':film_projector:',
+        'film',
+        'kino',
+        'projektor',
+        'video',
+        'videozapis'
     ],
     '📺': [
-        'Television',
+        'Televizor',
         ':tv:',
-        'TV'
+        'TV',
+        'video'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'Fotoaparat',
+        ':digital_camera:',
+        'kamera',
+        'putovanje',
+        'selfie',
+        'video'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'Fotoaparat s bljeskalicom',
+        ':camera_flash:',
+        'bljeskalica',
+        'fotoaparat',
+        'kamera',
+        'video'
     ],
     '📹': [
-        'Video Camera',
+        'Videokamera',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'kamera',
+        'video'
     ],
     '📼': [
-        'Videocassette',
+        'Videokaseta',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'stara škola',
+        'video',
+        'vrpca'
     ],
     '💳': [
-        'Credit Card',
+        'Kreditna kartica',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'banka',
+        'kartica',
+        'kredit',
+        'novac'
     ],
     '📧': [
-        'E-Mail',
+        'E-pošta',
         ':email:',
-        'Email'
+        'Email',
+        'pismo',
+        'pošta'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Omotnica dolazne pošte',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'dolazno',
+        'e-pošta',
+        'omotnica',
+        'pismo',
+        'primanje'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Omotnica sa strelicom',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'e-mail',
+        'e-pošta',
+        'komunikacija',
+        'odlazno',
+        'pismo',
+        'slanje',
+        'strelica'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Ladica odlazne pošte',
+        ':outbox_tray:',
+        'ladica',
+        'ladica izlazne pošte',
+        'odlazna pošta',
+        'pismo',
+        'pošta',
+        'slanje'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Ladica dolazne pošte',
+        ':inbox_tray:',
+        'dolazna pošta',
+        'ladica',
+        'pismo',
+        'pošta',
+        'primanje'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Poštanski sandučić',
+        ':postbox:',
+        'pošta',
+        'sandučić'
     ],
     '📁': [
-        'File Folder',
+        'Mapa',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'datoteka'
     ],
     '📂': [
-        'Open File Folder',
+        'Otvorena mapa',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'datoteka',
+        'mapa',
+        'otvoreno'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Razdjelnici',
+        ':card_index_dividers:',
+        'indeks',
+        'kartice',
+        'pregradni karton',
+        'razdjelnici kartica',
+        'razdjelnik'
     ],
     '📅': [
-        'Calendar',
+        'Kalendar',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'datum'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Spiralni kalendar',
+        ':spiral_calendar_pad:',
+        'blok',
+        'kalendar',
+        'spirala'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Kalendar na trganje',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'kalendar'
     ],
     '📈': [
-        'Chart Increasing',
+        'Grafikon uzlaznog trenda',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'grafikon',
+        'rast',
+        'uzlazni trend'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Grafikon silaznog trenda',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'grafikon',
+        'pad',
+        'silazni trend'
     ],
     '📊': [
-        'Bar Chart',
+        'Trakasti grafikon',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'grafikon',
+        'podaci',
+        'traka'
     ],
     '📌': [
-        'Pushpin',
+        'Pribadača',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'igla'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Držač spisa',
+        ':clipboard:',
+        'bilješke',
+        'popis zadataka'
     ],
     '📍': [
-        'Round Pushpin',
+        'Zaobljena pribadača',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'čavlić',
+        'karta',
+        'lokacija',
+        'pribadača'
     ],
     '📎': [
-        'Paperclip',
+        'Spajalica',
         ':paperclip:',
         'Clippy'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'Ravnalo',
+        ':straight_ruler:',
+        'matematika',
+        'ravno'
     ],
     '📐': [
-        'Triangular Ruler',
+        'Trokut',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'matematika',
+        'ravnalo'
     ],
     '✂️': [
-        'Scissors',
+        'Škare',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'alat',
+        'izrezivanje'
     ],
     '✏️': [
-        'Pencil',
+        'Olovka',
         ':pencil:',
         'Lead Pencil'
     ],
     '✒️': [
-        'Black Nib',
+        'Crno pero',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'pero',
+        'pisanje',
+        'tinta'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Nalivpero',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'olovka',
+        'pero'
     ],
     '🖊️': [
-        'Pen',
+        'Penkala',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'kemijska olovka'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Kist',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'slikanje'
     ],
     '🖍️': [
-        'Crayon',
+        'Bojica',
         ':crayon:',
         'Lower Left Crayon'
     ],
     '📝': [
-        'Memo',
+        'Bilješka',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'olovka',
+        'pismo'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'Koš za smeće',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
         'Trash Can'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'Satelitska antena',
+        ':satellite_antenna:',
+        'antena',
+        'satelit',
+        'tanjur'
     ],
     '🔭': [
-        'Telescope',
+        'Teleskop',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'alat',
+        'kontakt',
+        'vanzemaljski',
+        'znanost'
     ],
     '🔬': [
-        'Microscope',
+        'Mikroskop',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'alat',
+        'eksperiment',
+        'laboratorij',
+        'znanost'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'Otvoreni sandučić sa spuštenom zastavicom',
+        ':open_mailbox_lowered:',
+        'otvoreni poštanski sandučić sa spuštenom zastavicom',
+        'otvoreno',
+        'pošta',
+        'poštanski sandučić',
+        'sandučić',
+        'spušteno'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'Otvoreni sandučić s podignutom zastavicom',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'otvoreni poštanski sandučić s podignutom zastavicom',
+        'otvoreno',
+        'pošta',
+        'poštanski sandučić',
+        'sandučić'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'Zatvoreni sandučić sa spuštenom zastavicom',
+        ':closed_mailbox_lowered:',
+        'pošta',
+        'sandučić',
+        'spušteno',
+        'zatvoreni poštanski sandučić sa spuštenom zastavicom',
+        'zatvoreno'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'Zatvoreni sandučić s podignutom zastavicom',
+        ':closed_mailbox_raised:',
+        'pošta',
+        'poštanski sandučić',
+        'sandučić',
+        'zatvoreni poštanski sandučić s podignutom zastavicom',
+        'zatvoreno'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'Novine',
+        ':newspaper:',
+        'papir',
+        'vijesti'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'Zarolane novine',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'novine',
+        'papir',
+        'presavinuto',
+        'vijesti'
     ],
     '📄': [
-        'Page Facing Up',
+        'Stranica okrenuta prema gore',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'dokument',
+        'stranica'
     ],
     '📜': [
-        'Scroll',
+        'Svitak',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'papir'
     ],
     '📃': [
-        'Page with Curl',
+        'Savinuta stranica',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'dokument',
+        'savinuto',
+        'stranica'
     ],
     '📓': [
-        'Notebook',
+        'Bilježnica',
         ':notebook:',
         'Black And White Book'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'Bilježnica s ukrasnim omotom',
+        ':notebook_decorative_cover:',
+        'bilježnica',
+        'knjiga',
+        'omot',
+        'ukras'
     ],
     '📕': [
-        'Closed Book',
+        'Zatvorena knjiga',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'knjiga',
+        'obrazovanje',
+        'zatvoreno'
     ],
     '📖': [
-        'Open Book',
+        'Otvorena knjiga',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'beletristika',
+        'čitanje',
+        'knjiga',
+        'knjižnica',
+        'obrazovanje',
+        'otvoreno',
+        'roman',
+        'znanje'
     ],
     '📗': [
-        'Green Book',
+        'Zelena knjiga',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'čitanje',
+        'knjiga',
+        'obrazovanje',
+        'zeleno'
     ],
     '📘': [
-        'Blue Book',
+        'Plava knjiga',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'čitanje',
+        'knjiga',
+        'plavo'
     ],
     '📙': [
-        'Orange Book',
+        'Narančasta knjiga',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'čitanje',
+        'knjiga',
+        'narančasto',
+        'obrazovanje'
     ],
     '📚': [
-        'Books',
+        'Knjige',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'čitanje',
+        'knjiga',
+        'knjižnica',
+        'obrazovanje',
+        'škola',
+        'učenje',
+        'znanje'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Glasačka kutija s glasačkim listićem',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'glasanje',
+        'glasovanje',
+        'kutija'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Kartotečni ladičar',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'datoteka',
+        'ladičar',
+        'ormarić'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'Kartotečna kutija',
+        ':card_file_box:',
+        'datoteka',
+        'kartica',
+        'kutija',
+        'kutija za kartice'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'Spojene spajalice',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'spajalica',
+        'veza'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'Otisci stopala',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'noge',
+        'otisak',
+        'šetnja',
+        'stopala',
+        'tijelo'
     ],
     '👓': [
-        'Glasses',
+        'Naočale',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'odjeća',
+        'oko'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        'Sunčane naočale',
+        ':sunglasses:',
+        'naočale',
+        'oko',
+        'tamno'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Zaštitne naočale',
+        ':goggles:',
+        'naočale za plivanje',
+        'plivanje',
+        'ronjenje',
+        'varenje',
+        'zaštita za oči'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'Laboratorijska kuta',
+        ':lab_coat:',
+        'doktor',
+        'eksperiment',
+        'kuta',
+        'liječnik',
+        'odjeća',
+        'znanstvenik'
     ],
     '👔': [
-        'Necktie',
+        'Kravata',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'košulja',
+        'odjeća',
+        'ozbiljno',
+        'zaposlenik'
     ],
     '👕': [
-        'T-Shirt',
+        'Majica kratkih rukava',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'majica',
+        'majica s ovratnikom',
+        'odjeća'
     ],
     '👖': [
-        'Jeans',
+        'Traperice',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'hlače',
+        'kupnja',
+        'odjeća'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Šal',
+        ':scarf:',
+        'hladnoća',
+        'odjeća',
+        'vrat'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        'Rukavice',
+        ':gloves:',
+        'ruka'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        'Kaput',
+        ':coat:',
+        'hladnoća',
+        'jakna',
+        'odjeća'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Čarape',
+        ':socks:',
+        'najlonke'
     ],
     '👗': [
-        'Dress',
+        'Haljina',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'kupnja',
+        'odjeća'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'odjeća',
+        'udobna odjeća'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'kupaći kostim',
+        'odjeća',
+        'plivanje'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'Jednodijelni kupaći kostim',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'kupaći kostim'
     ],
     '👚': [
-        'Womans Clothes',
+        'Ženska odjeća',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'haljina',
+        'odjeća',
+        'žene'
     ],
     '👛': [
-        'Purse',
+        'Novčanik',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'kupnja',
+        'odjeća',
+        'sitan novac'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'Ručna torbica',
+        ':handbag:',
+        'odjeća',
+        'putna torba',
+        'torba'
     ],
     '👝': [
-        'Clutch Bag',
+        'Torbica',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'odjeća',
+        'torba'
     ],
     '🎒': [
-        'Backpack',
+        'Školski ruksak',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'obrazovanje',
+        'škola',
+        'torba'
     ],
     '👞': [
-        'Mans Shoe',
+        'Muška cipela',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'cipela',
+        'muškarci',
+        'obuća'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Tenisica',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'cipela',
+        'obuća',
+        'sport'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Gojzerica',
+        ':hiking_boot:',
+        'čizma',
+        'kampiranje',
+        'obuća za planinarenje',
+        'planinarenje',
+        'smeđe cipele'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Balerinka',
+        ':flat_shoe:',
+        'cipela s ravnim đonom',
+        'niska cipela',
+        'papuča'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Cipela s visokom potpeticom',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'cipela',
+        'obuća',
+        'potpetica',
+        'žene'
     ],
     '👡': [
-        'Womans Sandal',
+        'Ženska sandala',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'cipela',
+        'obuća',
+        'sandala',
+        'žene'
     ],
     '👢': [
-        'Womans Boots',
+        'Ženska čizma',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'cipela',
+        'čizma',
+        'obuća',
+        'žene'
     ],
     '👑': [
-        'Crown',
+        'Kruna',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +14919,512 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'kralj',
+        'kraljevska obitelj',
+        'kraljica',
+        'odjeća'
     ],
     '👒': [
-        'Hat',
+        'Ženski šešir',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'odjeća',
+        'šešir',
+        'žene'
     ],
     '🎩': [
-        'Top Hat',
+        'Cilindar',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'odjeća',
+        'šešir'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Maturalna kapa',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'diploma',
+        'kapa',
+        'kićanka',
+        'matura',
+        'odjeća',
+        'slavlje'
     ],
     '🧢': [
-        'Billed Cap',
+        'Šilterica',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'kapa',
+        'kapa sa šiltom'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Šljem s bijelim križem',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'kaciga',
+        'kaciga s bijelim križem',
+        'križ',
+        'lice',
+        'pomoć',
+        'prva pomoć',
+        'šljem'
     ],
     '💼': [
-        'Briefcase',
+        'Aktovka',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'ured'
     ],
     '🎖️': [
-        'Military Medal',
+        'Vojno odličje',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'medalja',
+        'slavlje',
+        'vojna medalja',
+        'vojska'
     ],
     '📿': [
-        'Prayer Beads',
+        'Brojanica',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'krunica',
+        'molitva',
+        'odjeća',
+        'ogrlica',
+        'perlice',
+        'religija'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Spomen-traka',
+        ':reminder_ribbo:',
+        'podsjetnik',
+        'slavlje',
+        'spomen',
+        'traka'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Maska za ronjenje',
+        ':diving_mask:',
+        'ronjenje'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Sigurnosni prsluk',
+        ':safety_vest:',
+        'hitni slučaj',
+        'prsluk',
+        'sigurnost',
+        'spašavanje'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'haljina',
+        'odjeća'
     ],
     '🩲': [
-        'Briefs',
+        'Gaćice',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'donje rublje',
+        'kupaći kostim'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Kratke hlače',
+        ':shorts:',
+        'bermude',
+        'donje rublje',
+        'hlače',
+        'hlačice za kupanje',
+        'kupaći'
     ],
     '🛼': [
-        'Roller Skate',
+        'Koturaljka',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'koturaljke',
+        'rolanje',
+        'role',
+        'sport'
     ],
     '🩴': [
-        'Flip Flop',
+        'Japanka',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'japanke',
+        'obuća za plažu',
+        'plaža',
+        'sandale',
+        'sandale za plažu',
+        'zōri'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'Vojni šljem',
+        ':military_helmet:',
+        'kaciga',
+        'rat',
+        'ratnik',
+        'šljem',
+        'vojni',
+        'vojnik',
+        'vojska'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'Baletne papučice',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'balet',
+        'papučice',
+        'ples'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Štaka',
+        ':crutch:',
+        'invaliditet',
+        'ozljeda',
+        'pomagalo za kretanje',
+        'pomoć',
+        'štap'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'Ruka koja maše',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'bok',
+        'hej',
+        'ima li koga',
+        'mahanje',
+        'pozdrav',
+        'ruka',
+        'šaka',
+        'tijelo',
+        'zdravo'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Podignuta ruka s raširenim prstima',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'prst',
+        'rašireno',
+        'šaka',
+        'stop'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Ruka gore',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'dlan',
+        'podignuto',
+        'ruka',
+        'uspravno'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'Podignuta ruka',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'daj pet',
+        'ruka',
+        'šaka'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Vulkanski pozdrav',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'prst',
+        'šaka',
+        'vulkan',
+        'zvjezdane staze'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Znak rukom "u redu"',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'dva prsta',
+        'može',
+        'odlično',
+        'ruka',
+        'šaka',
+        'shvaćam',
+        'u redu'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Ruka sa znakom pobjede',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'mir',
+        'pobjeda',
+        'šaka',
+        'v'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Prekriženi prsti',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'držati',
+        'fige',
+        'palac',
+        'sreća'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Gesta "volim te"',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'ljubav',
+        'ruka',
+        'tri prsta'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Znak rogova',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'prst',
+        'rogovi',
+        'rokaj',
+        'ruka',
+        'šaka'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'Nazovi me',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'poziv',
+        'ruka'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Ruka koja štipa',
+        ':pinching_hand:',
+        'mala količina',
+        'malo',
+        'prsti',
+        'samo malo'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Kažiprst koji pokazuje ulijevo',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'kažiprst',
+        'pokazivanje',
+        'prst',
+        'šaka'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Kažiprst koji pokazuje udesno',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'kažiprst',
+        'pokazivanje',
+        'prst',
+        'ruka',
+        'šaka'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Kažiprst koji pokazuje prema gore',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'gore',
+        'kažiprst',
+        'pokazivanje',
+        'prst',
+        'šaka'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Kažiprst koji pokazuje prema dolje',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'dolje',
+        'kažiprst',
+        'pokazivanje',
+        'prst',
+        'šaka'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Kažiprst pokazuje gore',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'gore',
+        'kažiprst',
+        'pokazivanje',
+        'prst',
+        'šaka'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Srednji prst',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'prst',
+        'ruka',
+        'šaka',
+        'tijelo'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Palac gore',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        'da',
+        'dobro',
+        'fora',
+        'gore',
+        'lijepo',
+        'ludilo',
+        'može',
+        'odlično',
+        'palac',
+        'pozitivno',
+        'ruka',
+        'sviđa mi se'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Palac dolje',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '-1',
+        'dolje',
+        'loše',
+        'ne',
+        'ne sviđa mi se',
+        'palac',
+        'ruka'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Podignuta šaka',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'ruka',
+        'šaka',
+        'stisnuto',
+        'udarac'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Stisnuta šaka',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'ruka',
+        'šaka',
+        'stisnuto',
+        'udarac'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Šaka ulijevo',
+        ':left_fist_bump:',
+        'ruka',
+        'šaka',
+        'ulijevo'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Šaka udesno',
+        ':right_fist:bump:',
+        'ruka',
+        'šaka',
+        'udesno'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Skupljeni prsti',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'gesta rukom',
+        'ispitivanje',
+        'opusti se',
+        'pričekaj',
+        'prsti',
+        'sarkastično',
+        'umukni'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'Ruke koje plješću',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'aplauz',
+        'bravo',
+        'čestitam',
+        'čestitke',
+        'izvrsno',
+        'odlično odrađeno',
+        'pljeskanje',
+        'ruka',
+        'uzbuđenost'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Podignute ruke',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +15433,586 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'bravo',
+        'hura',
+        'podići',
+        'ruka',
+        'slavlje'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Otvorene ruke',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'otvoreno',
+        'ruka',
+        'tijelo',
+        'zagrljaj'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Spojeni dlanovi',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'molitva'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Rukovanje',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'dogovor',
+        'ruka',
+        'sastanak',
+        'stisak ruke'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Sklopljeni dlanovi',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'molitva',
+        'moljenje',
+        'naklon',
+        'ruke',
+        'zahvala'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Ruka koja piše',
+        ':writing_hand:',
+        'pisanje',
+        'ruka',
+        'tijelo'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Ruka okrenuta udesno',
+        ':rightwards_hand:',
+        'desna ruka',
+        'desno',
+        'doseg',
+        'ruka',
+        'stisak ruke',
+        'stisnuti ruku',
+        'udesno'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Ruka okrenuta ulijevo',
+        ':leftwards_hand:',
+        'lijevo',
+        'ruka',
+        'stisak',
+        'stisak ruke',
+        'ulijevo'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Ruka s dlanom okrenutim prema dolje',
+        ':palm_down_hand:',
+        'ispustiti',
+        'pokupiti',
+        'potjerati',
+        'pustiti',
+        'ruka',
+        'uzeti',
+        'zanemariti'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Ruka s dlanom okrenutim prema gore',
+        ':palm_up_hand:',
+        'dođi',
+        'dozivati',
+        'držati',
+        'ne znam',
+        'nuditi',
+        'ponuda',
+        'poziv',
+        'reci mi',
+        'uhvatiti'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Ruka s prekriženim palcem i kažiprstom',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '<3',
+        'ljubav',
+        'novac',
+        'pucketanje prstima',
+        'ruka',
+        'skupo',
+        'srce'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Kažiprst uperen prema gledatelju',
+        ':index_pointing_at_the_viewer:',
+        'hej ti',
+        'pokazivati',
+        'pokazivati prstom',
+        'ruka',
+        'ti',
+        'vi'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Ruke koje tvore srce',
         ':heart_hands:',
-        'Love'
+        'Love',
+        '<3',
+        'ljubav',
+        'ruke',
+        'ruke u obliku srca',
+        'srce'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Stegnuti biceps',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'biceps',
+        'dizač utega',
+        'dizanje utega',
+        'mišić',
+        'mišići',
+        'nabildano',
+        'ruka',
+        'snažno',
+        'teretana',
+        'tijelo'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Noga',
+        ':leg:',
+        'koljeno',
+        'šutirati',
+        'svinuta noga',
+        'udariti nogom'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Stopalo',
+        ':foot:',
+        'korak',
+        'udarac',
+        'zglob'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Uho',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'sluh',
+        'slušanje',
+        'slušati',
+        'tijelo',
+        'uši',
+        'zvuk'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Nos',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'miris',
+        'tijelo'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Uho sa slušnim aparatom',
+        ':ear_with_hearing_aid:',
+        'oštećen sluh',
+        'pomagalo',
+        'slušni aparat'
     ],
     '🧠': [
-        'Brain',
+        'Mozak',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'inteligencija',
+        'pamet'
     ],
     '🦷': [
-        'Tooth',
+        'Zub',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'bijeli zubi',
+        'stomatolog',
+        'zubar'
     ],
     '👀': [
-        'Eyes',
+        'Oči',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'lice',
+        'oko',
+        'tijelo'
     ],
     '👁️': [
-        'Eye',
+        'Oko',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'jedno oko',
+        'tijelo'
     ],
     '👅': [
-        'Tongue Out',
+        'Jezik',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'lizanje',
+        'tijelo'
     ],
     '👄': [
-        'Mouth',
+        'Usta',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'ljubiti',
+        'poljubac',
+        'ruž za usne',
+        'šminka',
+        'tijelo',
+        'usne'
     ],
     '🫦': [
-        'Biting Lip',
+        'Ugriz usne',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'anksiozno',
+        'flert',
+        'koketiranje',
+        'nervozno',
+        'neugodno',
+        'očijukanje',
+        'poljubac',
+        'ruž',
+        'seksi',
+        'strah',
+        'usne',
+        'zabrinuto',
+        'zavođenje'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Anatomsko srce',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomski',
+        'crveno',
+        'kardiologija',
+        'organ',
+        'puls',
+        'srce',
+        'stvarno srce'
     ],
     '🫁': [
-        'Lungs',
+        'Pluća',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'dah',
+        'disanje',
+        'izdisanje',
+        'organ',
+        'udisanje'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Mehanička ruka',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'pomagalo',
+        'proteza'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Mehanička noga',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'pomagalo',
+        'proteza'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Lak za nokte',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'kozmetika',
+        'lak',
+        'manikura',
+        'nokti'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'fotoaparat',
+        'kamera',
+        'slikanje',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Ruka koja gura udesno',
+        ':rightwards_pushing_hand:',
+        'blokiraj',
+        'čekaj',
+        'daj pet',
+        'desno',
+        'guranje',
+        'odbij',
+        'ruka',
+        'stop',
+        'udesno'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Ruka koja gura ulijevo',
+        ':leftwards_pushing_hand:',
+        'čekaj',
+        'daj pet',
+        'guranje',
+        'odbij',
+        'ruka',
+        'stani',
+        'stop',
+        'ulijevo'
+    ],
+    '🫆': [
+        'Otisak prsta',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'detektiv',
+        'forenzika',
+        'identitet',
+        'misterij',
+        'sigurnost',
+        'trag',
+        'zločin'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Hrpica izmeta',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'čudovište',
+        'drek',
+        'drekec',
+        'govance',
+        'izmet',
+        'lice',
+        'smrdljivo',
+        'strip'
     ],
     '💋': [
-        'Kiss Mark',
+        'Otisak usana',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'emocija',
+        'poljubac',
+        'poljupci',
+        'romantika',
+        'spoj',
+        'srce',
+        'trag',
+        'usne'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'Kost',
+        ':bone:',
+        'kosti',
+        'kostur',
+        'pas'
     ],
     '🧳': [
-        'Luggage',
+        'Putna torba',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'kofer',
+        'prtljaga',
+        'putovanje'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'Zatvoreni kišobran',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'kiša',
+        'kišobran',
+        'odjeća',
+        'vrijeme'
     ],
     '☂️': [
-        'Umbrella',
+        'Kišobran',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'kiša',
+        'odjeća',
+        'vrijeme'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'Kišobran s kapima kiše',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'kiša',
+        'kišobran',
+        'odjeća',
+        'vrijeme'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'Konac',
+        ':spool_of_thread:',
+        'igla',
+        'šivaća igla',
+        'šivanje',
+        'uzica'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'Klupko vune',
+        ':ball_of_yarn:',
+        'loptica',
+        'pletivo',
+        'vuna'
     ],
     '💄': [
-        'Lipstick',
+        'Ruž za usne',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'kozmetika',
+        'šminka'
     ],
     '💍': [
-        'Ring',
+        'Prsten',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'brak',
+        'dijamant',
+        'romantika',
+        'vjenčanje',
+        'zaruke'
     ],
     '💎': [
-        'Gem stone',
+        'Dragulj',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'dijamant',
+        'dragi kamen',
+        'romantika'
     ],
     '💥': [
-        'Collision Symbol',
+        'Sudar',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'bum',
+        'eksplozija',
+        'karikatura'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Vrtoglavica',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'karikatura',
+        'sjaj',
+        'zvijeda padalica',
+        'zvijezda',
+        'zvijezde',
+        'zvjezdice'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Kapljice znoja',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'kapljice',
+        'karikatura',
+        'prskanje',
+        'znoj'
     ],
     '💨': [
-        'Dashing Away',
+        'Bježanje',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'dim',
+        'karikatura',
+        'moram ići',
+        'oblak',
+        'otišao',
+        'puštanje vjetra',
+        'trčanje',
+        'vjetar'
     ],
     '🌬️': [
-        'Wind Face',
+        'Lice vjetra',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'lice',
+        'oblak',
+        'puhanje',
+        'vjetar',
+        'vrijeme'
     ],
     '🐾': [
-        'Paw Prints',
+        'Tragovi šapa',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'otisak',
+        'šape',
+        'stopala'
     ],
     '🕸️': [
-        'Spider Web',
+        'Paukova mreža',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'mreža',
+        'pauk'
     ],
     '🦠': [
-        'Microbe',
+        'Mikrob',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +16020,21 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'ameba',
+        'bakterija',
+        'znanost'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        'Buket',
+        ':bouquet_of_flowers:',
+        'biljka',
+        'cvijet',
+        'godišnjica',
+        'romantika'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Globus s prikazom Europe i Afrike',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +16042,31 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'Afrika',
+        'Europa',
+        'globus',
+        'svijet',
+        'Zemlja'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Globus s prikazom Amerika',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'Amerika',
+        'globus',
+        'južna',
+        'sjeverna',
+        'svijet',
+        'Zemlja'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Globus s prikazom Azije i Australije',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,455 +16074,771 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'Australija',
+        'Azija',
+        'globus',
+        'svijet',
+        'Zemlja'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Globus s meridijanima',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'globus',
+        'meridijani',
+        'svijet',
+        'zemlja'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Mlađak',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'mrak',
+        'svemir',
+        'vrijeme'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Polumjesec prve četvrti',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'polumjesec',
+        'prva četvrt',
+        'rastući polumjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Mjesec prve četvrti',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'prva četvrt',
+        'svemir',
+        'vrijeme'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Rastući izbočeni mjesec',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'mjesec prve četvrti',
+        'mjesec rastuće prve četvrti',
+        'rastući',
+        'svemir',
+        'vrijeme'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Puni mjesec',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'mjesec',
+        'puni',
+        'svemir',
+        'uštap',
+        'vrijeme'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Padajući izbočeni mjesec',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'mjesec opadajuće prve četvrti',
+        'mjesec treće četvrti',
+        'opadanje',
+        'padajući mjesec',
+        'svemir'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Mjesec posljednje četvrti',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'četvrt',
+        'mjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Polumjesec posljednje četvrti',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mjesec',
+        'opadanje',
+        'polumjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Polumjesec',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'mjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Mlađak s licem',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'lice',
+        'mjesec',
+        'mladi mjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Puni mjesec s licem',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'lice',
+        'mjesec',
+        'puni',
+        'smajlić',
+        'svemir',
+        'vedro',
+        'vrijeme'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Mjesec prve četvrti s licem',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'četvrt',
+        'lice',
+        'mjesec',
+        'svemir',
+        'vrijeme'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Mjesec posljednje četvrti s licem',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'četvrt',
+        'lice',
+        'mjesec',
+        'snovi',
+        'svemir',
+        'vrijeme'
     ],
     '🌞': [
-        'Sun with Face',
+        'Sunce s licem',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'lice',
+        'sunce',
+        'svemir',
+        'vedro',
+        'vrijeme'
     ],
     '☀️': [
-        'Sun',
+        'Sunce',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'sunčano',
+        'svemir',
+        'vedro',
+        'vrijeme',
+        'zrake'
     ],
     '⭐': [
-        'Star',
+        'Zvijezda',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'astronomija',
+        'bijelo',
+        'zvijezde'
     ],
     '🌟': [
-        'Glowing Star',
+        'Zvijezda koja sjaji',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'iskre',
+        'noć',
+        'pobjeda',
+        'sjaj',
+        'zvijezda'
     ],
     '☁️': [
-        'Cloud',
+        'Oblak',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'vrijeme'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Sunce iza oblaka',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'oblačno',
+        'oblak',
+        'sunce',
+        'vrijeme'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Oblak s grmljavinom i kišom',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'grmljavina',
+        'grom',
+        'kiša',
+        'munja',
+        'oblak',
+        'vrijeme'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Sunce iza malog oblaka',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'oblak',
+        'sunce',
+        'vrijeme'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Sunce iza velikog oblaka',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'oblak',
+        'sunce',
+        'vrijeme'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Sunce iza kišnog oblaka',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'kiša',
+        'oblak',
+        'sunce',
+        'sunce iza oblaka s kišom',
+        'vrijeme'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Oblak s kišom',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'kiša',
+        'oblak',
+        'vrijeme'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Oblak sa snijegom',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'hladno',
+        'kiša',
+        'oblak',
+        'pljusak',
+        'snijeg',
+        'vrijeme'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Oblak s grmljavinom',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'grmljavina',
+        'munja',
+        'oblak',
+        'vrijeme'
     ],
     '🌪️': [
         'Tornado',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'oblak',
+        'pijavica',
+        'vihor',
+        'vrijeme'
     ],
     '🌫️': [
-        'Fog',
+        'Magla',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'oblak',
+        'vrijeme'
     ],
     '🌈': [
-        'Rainbow',
+        'Duga',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'homoseksualno',
+        'kiša',
+        'lezbijski',
+        'lgbt',
+        'lgbtq',
+        'lgbtqia',
+        'pride',
+        'priroda',
+        'vrijeme'
     ],
     '❄️': [
-        'Snowflake',
+        'Snježna pahulja',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'hladno',
+        'pahuljica',
+        'snijeg',
+        'vrijeme'
     ],
     '🌀': [
-        'Cyclone',
+        'Ciklona',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'orkan',
+        'pijavica',
+        'tajfun',
+        'vrijeme',
+        'vrtoglavica'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Visoki napon',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'munja',
+        'napon',
+        'opasnost',
+        'smrt',
+        'struja'
     ],
     '☃️': [
-        'Snowman',
+        'Snjegović',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'hladno',
+        'snijeg',
+        'vrijeme'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Snjegović bez snijega',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'hladno',
+        'snijeg',
+        'snjegović',
+        'vrijeme'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'Komet',
+        ':comet:',
+        'svemir'
     ],
     '🔥': [
-        'Fire',
+        'Vatra',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'alat',
+        'plamen',
+        'požar'
     ],
     '💧': [
-        'Droplet',
+        'Kapljica',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'hladno',
+        'kap',
+        'karikatura',
+        'priroda',
+        'tuga',
+        'voda',
+        'vrijeme',
+        'znoj'
     ],
     '✨': [
-        'Sparkles',
+        'Iskre',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        'čarolija',
+        'iskra',
+        'zvijezda'
+    ],
+    '🫟': [
+        'Mrlja',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'proliti',
+        'prskati',
+        'slikati'
     ],
     '🌊': [
-        'Water Wave',
+        'Vodeni val',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'more',
+        'ocean',
+        'val',
+        'voda',
+        'vrijeme'
     ],
     '🎄': [
-        'Christmas Tree',
+        'Božićno drvce',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'biljka',
+        'božić',
+        'drvo',
+        'slavlje'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Izrezbarena bundeva',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'bundeva',
+        'noć vještica',
+        'slavlje'
     ],
     '🌻': [
-        'Sunflower',
+        'Suncokret',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'biljka',
+        'cvijet',
+        'sunce'
     ],
     '🌼': [
-        'Blossom',
+        'Cvjetanje',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'biljka',
+        'cvijet'
     ],
     '🌷': [
-        'Tulip',
+        'Tulipan',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'biljka',
+        'cvijet',
+        'cvjetanje'
     ],
     '🌹': [
-        'Rose Flower',
+        'Ruža',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'biljka',
+        'cvijet',
+        'valentinovo'
     ],
     '☘️': [
-        'Shamrock',
+        'Djetelina',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'biljka'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Četverolisna djetelina',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        'biljka',
+        'djetelina',
+        'djetelina s četiri lista',
+        'list'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Trešnjin cvijet',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'biljka',
+        'cvijet',
+        'cvjetanje',
+        'proljeće',
+        'trešnja'
     ],
     '💮': [
-        'White Flower',
+        'Bijeli cvijet',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'biljka',
+        'cvijet'
     ],
     '🌺': [
-        'Hibiscus',
+        'Hibiskus',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'biljka',
+        'cvijet'
     ],
     '🏵️': [
-        'Rosette',
+        'Rozeta',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'biljka'
+    ],
+    '🥀': [
+        'Uveo cvijet',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'cvijet',
+        'uveo'
     ],
     '🌱': [
-        'Seedling',
+        'Sadnica',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'biljka',
+        'mlada biljka',
+        'mlado'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Zimzeleno drvo',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'biljka',
+        'božićno drvce',
+        'drvo'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Listopadno drvo',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'biljka',
+        'drvo',
+        'listopadno',
+        'stablo'
+    ],
+    '🪾': [
+        'Stablo bez lišća',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'ogoljeno',
+        'suša',
+        'zima'
     ],
     '🌴': [
-        'Palm Tree',
+        'Palma',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'biljka',
+        'drvo',
+        'plaža'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Drvo tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'drvo',
+        'Japan',
+        'slavlje',
+        'zastava'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Ukras od češera',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'bambus',
+        'biljka',
+        'bor',
+        'japanski',
+        'slavlje'
     ],
     '🌵': [
-        'Cactus',
+        'Kaktus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'biljka',
+        'pustinja'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Klas riže',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'biljka',
+        'klas',
+        'riža',
+        'žitarice'
     ],
     '🌿': [
-        'Herb',
+        'Biljka',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'list'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Javorov list',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'biljka',
+        'javor',
+        'list',
+        'padanje'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Otpali list',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'biljka',
+        'jesen',
+        'list',
+        'padanje'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'List koji treperi na vjetru',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'list',
+        'puhanje',
+        'treperenje',
+        'vjetar'
     ],
     '🪴': [
-        'Potted Plant',
+        'Biljka u tegli',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'biljka',
+        'kuća',
+        'rasti',
+        'ukras',
+        'uzgoj'
     ],
     '🪸': [
-        'Coral',
+        'Koralj',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'crveni koralj',
+        'greben',
+        'klimatske promjene',
+        'more',
+        'ocean'
     ],
     '🪷': [
         'Lotus',
@@ -10578,150 +16846,257 @@ emojis_language[lang][13] = {
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'blagostanje',
+        'budizam',
+        'čistoća',
+        'cvijet',
+        'hinduizam',
+        'Indija',
+        'ljepota',
+        'mir',
+        'Vijetnam'
     ],
     '🪻': [
-        'Hyacinth',
+        'Zumbul',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'biljka',
+        'cvat',
+        'cvijet',
+        'jorgovan',
+        'lavanda',
+        'lila',
+        'ljubičasto',
+        'proljeće',
+        'vučika',
+        'zijevalica'
     ],
     '🫛': [
-        'Pea Pod',
+        'Mahuna graška',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'edamame',
+        'grah',
+        'grah, grašak, edamame, mahuna, mahunarke, povrće, soja',
+        'grašak',
+        'mahuna',
+        'mahunarke',
+        'povrće'
     ],
     '🫚': [
-        'Ginger root',
+        'Đumbir',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'biljka',
+        'korijen',
+        'pivo',
+        'prirodno',
+        'začin',
+        'zdravlje'
     ],
     '🔑': [
-        'Key',
+        'Ključ',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'lokot',
+        'lozinka',
+        'zaporka'
     ],
     '🗝️': [
-        'Old Key',
+        'Starinski ključ',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'brava',
+        'ključ',
+        'starina',
+        'trag',
+        'znak'
     ],
     '🔨': [
-        'Hammer',
+        'Čekić',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'alat',
+        'popravci'
     ],
     '⛏️': [
-        'Pick',
+        'Pijuk',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'alat',
+        'čekić',
+        'rudarstvo'
     ],
     '🪓': [
-        'Axe',
+        'Sjekira',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'alat',
+        'drvo',
+        'sječa',
+        'sjeći'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'Ručna pila',
+        ':carpentry_saw:',
+        'alat',
+        'drvo',
+        'pila',
+        'rezanje',
+        'stolar'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'Odvijač',
+        ':screwdriver:',
+        'alat',
+        'vijak'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'Udica',
+        ':hook:',
+        'kuka',
+        'prodajno mjesto',
+        'uhvatiti',
+        'uloviti',
+        'zakrivljeno'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Odčepljivač',
+        ':plunger:',
+        'kakica',
+        'odčepljivanje',
+        'vakuum',
+        'vodoinstalater',
+        'WC'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'Kanta',
+        ':bucket:',
+        'bačva',
+        'kabao',
+        'vjedro'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Vijak i matica',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'alat',
+        'matica',
+        'vijak'
     ],
     '🗜️': [
-        'Clamp',
+        'Škrip',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'alat',
+        'stezač'
     ],
     '🔒': [
-        'Locked',
+        'Zaključano',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'lokot',
+        'privatno',
+        'zatvoreno'
     ],
     '🔓': [
-        'Unlocked',
+        'Otključano',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'lokot',
+        'otvoreno',
+        'slomljeno'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Zatvoreni lokot s nalivperom',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'lokot',
+        'pero',
+        'privatnost',
+        'tinta'
     ],
     '🔐': [
-        'Locked with Key',
+        'Zatvoreni lokot s ključem',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'ključ',
+        'lokot',
+        'sigurno',
+        'zatvoreno'
     ],
     '🗡️': [
-        'Dagger',
+        'Bodež',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'nož',
+        'oružje'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'Prekriženi mačevi',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mačevi',
+        'oružje',
+        'prekriženo'
     ],
     '🔫': [
-        'Pistol',
+        'Pištolj na vodu',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'alat',
+        'oružje',
+        'pištolj',
+        'ručni pištolj',
+        'voda'
     ],
     '🧰': [
-        'Toolbox',
+        'Kutija za alat',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'alat',
+        'crvena kutija za alat',
+        'crveno',
+        'kutija',
+        'mehaničar'
     ],
     '🧲': [
         'Magnet',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'magnetizam',
+        'megnetizam',
+        'potkova',
+        'privlačenje'
     ],
     '💉': [
-        'Syringe',
+        'Šprica',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +17104,502 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'bolest',
+        'cjepivo',
+        'igla',
+        'injekcija',
+        'medicina'
     ],
     '🧬': [
-        'DNA',
+        'Dnk',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'biologija',
+        'evolucija',
+        'genetika',
+        'geni',
+        'život'
     ],
     '🧪': [
-        'Test Tube',
+        'Epruveta',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'eksperiment',
+        'kemičar',
+        'kemija',
+        'laboratorij',
+        'znanost'
     ],
     '🛏️': [
-        'Bed',
+        'Krevet',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'hotel',
+        'spavanje'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'Kauč i svjetiljka',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'hotel',
+        'kauč',
+        'svjetiljka'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'Stolica',
+        ':chair:',
+        'sjediti',
+        'sjesti'
     ],
     '🚪': [
-        'Door',
+        'Vrata',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        'stražnja vrata'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'Prozor',
+        ':window:',
+        'okvir',
+        'otvaranje',
+        'pogled',
+        'prozirno',
+        'svjež zrak'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'Ljestve',
+        ':ladder:',
+        'penjanje',
+        'prečka',
+        'stuba'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'Zrcalo',
+        ':mirror:',
+        'odraz',
+        'ogledalo',
+        'šminka'
     ],
     '🚽': [
-        'Toilet',
+        'WC školjka',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'kupaonica',
+        'toalet'
     ],
     '🚿': [
-        'Shower',
+        'Tuš',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'voda'
     ],
     '🛁': [
-        'Bathtub',
+        'Kada',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'kupanje'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'Bočica losiona',
+        ':location_bottle:',
+        'krema za sunčanje',
+        'losion',
+        'losion za tijelo',
+        'šampon'
     ],
     '🧷': [
-        'Safety Pin',
+        'Sigurnica',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'pelena',
+        'pribadača',
+        'punk rock',
+        'ziherica'
     ],
     '🧺': [
-        'Basket',
+        'Košara',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'domaćinstvo',
+        'košara za piknik',
+        'košara za rublje',
+        'piknik',
+        'rublje'
     ],
     '🧻': [
-        'Roll of Paper',
+        'Rola papira',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'papirnati ručnici',
+        'toaletni papir'
     ],
     '🧼': [
-        'Bar of Soap',
+        'Sapun',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'čistoća',
+        'kupanje',
+        'pjena',
+        'pranje',
+        'sapunica'
     ],
     '🧽': [
-        'Sponge',
+        'Spužva',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'čišćenje',
+        'porozno',
+        'pranje',
+        'upijanje'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'Vatrogasni aparat',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'gašenje vatre',
+        'požar',
+        'protupožarni aparat'
     ],
     '🚬': [
-        'Cigarette',
+        'Cigareta',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'pušenje'
     ],
     '⚰️': [
-        'Coffin',
+        'Lijes',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'smrt',
+        'vampir'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'Urna',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'pepeo',
+        'pogreb',
+        'smrt'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'Štit',
+        ':shield:',
+        'oružje'
     ],
     '⚙️': [
-        'Gear',
+        'Zupčanik',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'alat'
+    ],
+    '⚒️': [
+        'Čekić i pijuk',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'alat',
+        'čekić',
+        'pijuk'
+    ],
+    '🛠️': [
+        'Čekić i francuski ključ',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'alat',
+        'čekić',
+        'francuski ključ'
+    ],
+    '🔧': [
+        'Francuski ključ',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'alat'
+    ],
+    '📒': [
+        'Računovodstvena knjiga',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'bilježnica'
+    ],
+    '💹': [
+        'Grafikon rastućeg trenda sa znakom jena',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'grafikon',
+        'jen',
+        'novac',
+        'rast',
+        'valuta'
+    ],
+    '✉️': [
+        'Omotnica',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'e-pošta',
+        'pismo'
+    ],
+    '🗒️': [
+        'Spiralni notes',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'bilješka',
+        'blok',
+        'spirala'
     ],
     '⚖️': [
-        'Balance Scale',
+        'Vaga',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'alat',
+        'horoskop',
+        'pravda',
+        'uteg',
+        'zodijak'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        'Lanci',
+        ':chains:',
+        'lanac'
     ],
     '🔗': [
-        'Link',
+        'Karika',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'karike',
+        'veza'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Slomljeni lanac',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'lanac',
+        'lomljenje',
+        'okov',
+        'sloboda',
+        'slomiti'
     ],
     '💀': [
-        'Skull',
+        'Lubanja',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'bajka',
+        'čudovište',
+        'lice',
+        'smrt'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'Lubanja i prekrižene kosti',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'čudovište',
+        'kosti',
+        'lice',
+        'lubanja',
+        'smrt'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Panoramski kotač',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'kotač',
+        'panorama',
+        'zabavni park'
     ],
     '⛽': [
-        'Fuel Pump',
+        'Pumpa za gorivo',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'benzin',
+        'gorivo',
+        'postaja',
+        'pumpa'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Policijska rotirka',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'alarm',
+        'policija',
+        'rotirka',
+        'sirena',
+        'svjetlo',
+        'vozilo'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Vodoravni semafor',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'promet',
+        'raskrižje',
+        'semafor',
+        'signalizacija',
+        'svjetlo'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Okomiti semafor',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'promet',
+        'semafor',
+        'signalizacija',
+        'svjetlo'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'Sidro',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'alat',
+        'brod'
     ],
     '🚧': [
-        'Construction Sign',
+        'Znak radova',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'gradnja',
+        'prepreka',
+        'radovi'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Padobran',
+        ':parachute:',
+        'paraglajd',
+        'paraglajder',
+        'parajedrilica'
     ],
     '💺': [
-        'Seat',
+        'Sjedalo',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'stolica'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Planet s prstenom',
+        ':saturn:',
+        'Saturn'
     ],
     '🎆': [
-        'Fireworks',
+        'Vatromet',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'slavlje',
+        'zabava'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Prskalica',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'iskra',
+        'slavlje',
+        'vatromet'
     ],
     '💷': [
-        'Pound Banknote',
+        'Novčanica sa znakom funte',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'banka',
+        'funta',
+        'novac',
+        'novčanica',
+        'valuta'
     ],
     '💶': [
-        'Euro Banknote',
+        'Novčanica sa znakom eura',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'banka',
+        'euro',
+        'novac',
+        'novčanica',
+        'valuta'
     ],
     '💵': [
-        'Dollar Banknote',
+        'Novčanica sa znakom dolara',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +17607,423 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'banka',
+        'dolar',
+        'novac',
+        'novčanica',
+        'valuta'
     ],
     '💴': [
-        'Yen Banknote',
+        'Novčanica sa znakom jena',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'banka',
+        'jen',
+        'novac',
+        'novčanica',
+        'valuta'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'Šator',
+        ':camping_tent:',
+        'kampiranje'
     ],
     '⛲': [
-        'Fountain',
+        'Fontana',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        'vodoskok'
     ],
     '💰': [
-        'Money Bag',
+        'Vreća s novcem',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'bogatstvo',
+        'dolar',
+        'milijun',
+        'novac',
+        'oklada',
+        'plaća',
+        'plaćanje',
+        'pobjeda',
+        'vreća'
+    ],
+    '🪎': [
+        'Škrinja s blagom',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'blago',
+        'bogatstvo',
+        'dijamanti',
+        'dragocjenost',
+        'dragulj',
+        'nagrada',
+        'novac',
+        'srebro',
+        'zlato'
     ],
     '💸': [
-        'Money with Wings',
+        'Novac s krilima',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'krila',
+        'letjeti',
+        'novac',
+        'novčanica'
     ],
     '🏷️': [
-        'Label Tag',
+        'Oznaka',
         ':label_tag:'
     ],
     '🔖': [
-        'Bookmark',
+        'Knjižna oznaka',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'oznaka'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Kartice knjižnih oznaka',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'jezičak',
+        'knjižna oznaka',
+        'marker',
+        'oznaka'
     ],
     '📯': [
-        'Postal Horn',
+        'Poštanski rog',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'pošta',
+        'rog'
     ],
     '🪁': [
-        'Kite',
+        'Papirnati zmaj',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'igračka',
+        'let'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Jo-jo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'igračka'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Kugla s konfetima',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'konfeti',
+        'kugla',
+        'slavlje',
+        'zabava'
     ],
     '🎉': [
-        'Party Popper',
+        'Ispaljivač konfeta',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'ispaljivač',
+        'konfeti',
+        'rođendan',
+        'slavlje',
+        'uzbuđenje',
+        'zabava'
     ],
     '🎈': [
-        'Balloon',
+        'Balon',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'proslava',
+        'rođendan',
+        'slavlje'
     ],
     '🌡️': [
-        'Thermometer',
+        'Termometar',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'vrijeme'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'Bačva za naftu',
+        ':oil_drum:',
+        'bačva',
+        'nafta'
     ],
     '💣': [
-        'Bomb',
+        'Bomba',
         ':bomb:',
-        'boom'
+        'boom',
+        'eksplozija',
+        'karikatura',
+        'opasno',
+        'uskoro'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'Kuhinjski nož',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'alat',
+        'kuhanje',
+        'nož',
+        'oružje'
     ],
     '🏺': [
-        'Amphora',
+        'Amfora',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'horoskop',
+        'kuhanje',
+        'piće',
+        'vodenjak',
+        'vrč',
+        'zodijak'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        'Karta svijeta',
+        ':world_map:',
+        'karta',
+        'svijet'
     ],
     '🎼': [
-        'Musical Score',
+        'Notno crtovlje',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'crtovlje',
+        'glazba',
+        'nota'
     ],
     '🎬': [
-        'Clapper Board',
+        'Klapa',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'film'
     ],
     '🎻': [
-        'Violin',
+        'Violina',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'glazba',
+        'instrument'
     ],
     '🎺': [
-        'Trumpet',
+        'Truba',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'glazba',
+        'instrument'
+    ],
+    '🪊': [
+        'Trombon',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'glazba',
+        'klizanje',
+        'limeni',
+        'tužno'
     ],
     '🎸': [
-        'Guitar',
+        'Gitara',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'glazba',
+        'instrument'
     ],
     '🎷': [
-        'Saxophone',
+        'Saksofon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'glazba',
+        'instrument',
+        'saks'
     ],
     '🥁': [
-        'Drum',
+        'Bubanj',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'glazba',
+        'palice'
     ],
     '🎹': [
-        'Piano',
+        'Klavijatura',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'glazba',
+        'instrument',
+        'klavir'
     ],
     '🪕': [
-        'Banjo',
-        ':banjo:'
+        'Bendžo',
+        ':banjo:',
+        'glazba',
+        'žičani instrument'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'Harmonika',
+        ':accordion:',
+        'glazba',
+        'instrument',
+        'mala harmonika',
+        'ručna harmonika'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        'Visoki bubanj',
+        ':long_drum:',
+        'bubanj',
+        'instrument',
+        'konga',
+        'ritam',
+        'udarac'
+    ],
+    '🪉': [
+        'Harfa',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'glazba',
+        'kupidon',
+        'ljubav',
+        'orkestar'
+    ],
+    '🫈': [
+        'Dlakavo stvorenje',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'div',
+        'divlji čovjek',
+        'dlakav',
+        'jeti',
+        'kriptid',
+        'šuma'
     ],
     '🎨': [
-        'Artist Palette',
+        'Slikarska paleta',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'muzej',
+        'paleta',
+        'slikarstvo',
+        'umjetnost'
     ],
     '🧩': [
-        'Puzzle Piece',
+        'Slagalica',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'dio slagalice',
+        'komadić',
+        'trag'
     ],
     '🎲': [
-        'Game Die',
+        'Igraća kocka',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'igra',
+        'kocka'
     ],
     '🎭': [
-        'Performing Arts',
+        'Izvedbene umjetnosti',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'izvedba',
+        'kazalište',
+        'maska',
+        'umjetnost'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        'Povećalo nagnuto ulijevo',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'alat',
+        'povećalo',
+        'staklo',
+        'traženje'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        'Povećalo nagnuto udesno',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'alat',
+        'povećalo',
+        'staklo',
+        'traženje'
     ],
     '⌛': [
-        'Hourglass Done',
+        'Pješčani sat',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +18032,12 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'pijesak',
+        'vrijeme'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        'Pješčani sat s pijeskom koji curi',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +18045,413 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'pijesak',
+        'pješčani sat',
+        'vrijeme'
     ],
     '🕐': [
-        'One OClock',
+        'Jedan sat',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '1',
+        '1:00',
+        'jedan',
+        'sat'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        'Jedan i trideset',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        'jedan',
+        'sat',
+        'trideset'
     ],
     '🕑': [
-        'Two OClock',
+        'Dva sata',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '2',
+        '2:00',
+        'dva',
+        'sat'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        'Dva i trideset',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2',
+        '2:30',
+        'dva',
+        'sat',
+        'trideset'
     ],
     '🕒': [
-        'Three OClock',
+        'Tri sata',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '3',
+        '3:00',
+        'sat',
+        'tri'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        'Tri i trideset',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3',
+        '3:30',
+        'sat',
+        'tri',
+        'trideset'
     ],
     '🕓': [
-        'Four OClock',
+        'Četiri sata',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '4',
+        '4:00',
+        'četiri',
+        'sat'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        'Četiri i trideset',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '4',
+        '4:30',
+        'četiri',
+        'sat',
+        'trideset'
     ],
     '🕔': [
-        'Five OClock',
+        'Pet sati',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '5',
+        '5:00',
+        'pet',
+        'sat'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        'Pet i trideset',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '5',
+        '5:30',
+        'pet',
+        'sat',
+        'trideset'
     ],
     '🕕': [
-        'Six OClock',
+        'Šest sati',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '6',
+        '6:00',
+        'sat',
+        'šest'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        'Šest i trideset',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '6',
+        '6:30',
+        'sat',
+        'šest',
+        'trideset'
     ],
     '🕖': [
-        'Seven OClock',
+        'Sedam sati',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '7',
+        '7:00',
+        'sat',
+        'sedam'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        'Sedam i trideset',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '7',
+        '7:30',
+        'sat',
+        'sedam',
+        'trideset'
     ],
     '🕗': [
-        'Eight OClock',
+        'Osam sati',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '8',
+        '8:00',
+        'osam',
+        'sat'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        'Osam i trideset',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '8',
+        '8:30',
+        'osam',
+        'sat',
+        'trideset'
     ],
     '🕘': [
-        'Nine OClock',
+        'Devet sati',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '9',
+        '9:00',
+        'devet',
+        'sat'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        'Devet i trideset',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '9',
+        '9:30',
+        'devet',
+        'sat',
+        'trideset'
     ],
     '🕙': [
-        'Ten OClock',
+        'Deset sati',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10',
+        '10:00',
+        'deset',
+        'sat'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'Deset i trideset',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        'deset',
+        'sat',
+        'trideset'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Jedanaest sati',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '11',
+        '11:00',
+        'jedanaest',
+        'sat'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        'Jedanaest i trideset',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        'jedanaest',
+        'sat',
+        'trideset'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Dvanaest sati',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '12',
+        '12:00',
+        'dvanaest',
+        'sat'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        'Dvanaest i trideset',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12',
+        '12:30',
+        'dvanaest',
+        'sat',
+        'trideset'
     ],
     '♨️': [
-        'Hot Springs',
+        'Termalni izvori',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'izvor',
+        'para',
+        'vruće'
     ],
     '💈': [
-        'Barber Pole',
+        'Stup koji označava brijačnicu',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'brijač',
+        'frizer',
+        'stup'
     ],
     '🎪': [
-        'Circus Tent',
+        'Cirkuski šator',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'cirkus',
+        'šator'
     ],
     '💢': [
-        'Anger Symbol',
+        'Simbol ljutnje',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'bijes',
+        'karikatura',
+        'ljuto'
+    ],
+    '🫯': [
+        'Borba u oblaku',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'borba',
+        'metež',
+        'neslaganje',
+        'rasprava',
+        'sukob',
+        'svađa',
+        'tučnjava'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        'Desni ljuti govorni oblačić',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'bijes',
+        'ljutnja',
+        'oblačić'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Lijevi govorni oblačić',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'dijalog',
+        'govor'
     ],
     '💊': [
-        'Pill',
+        'Pilula',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +18459,109 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'bolest',
+        'doktor',
+        'lijek',
+        'lijekovi',
+        'medicina',
+        'vitamin'
     ],
     '🎎': [
-        'Dolls',
+        'Japanske lutke',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'festival',
+        'japanski',
+        'lutka',
+        'slavlje'
     ],
     '🎏': [
-        'Carp Streamer',
+        'Cjevasti zmaj u obliku ribe',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'riba',
+        'slavlje',
+        'zmaj'
     ],
     '🎐': [
-        'Wind Chime',
+        'Vjetreno zvono',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'slavlje',
+        'vjetar',
+        'zvonjenje',
+        'zvono'
     ],
     '🎀': [
-        'Ribbon Bow',
+        'Mašna',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'slavlje'
     ],
     '🎁': [
-        'Wrapped Gift',
+        'Umotani poklon',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'božić',
+        'dar',
+        'iznenađenje',
+        'kutija',
+        'poklon',
+        'rođendan',
+        'slavlje',
+        'umotano'
     ],
     '🎫': [
-        'Ticket',
+        'Ulaznica',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'ulaz'
     ],
     '🃏': [
-        'Joker',
+        'Džoker',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'igra',
+        'kartanje',
+        'karte'
     ],
     '💡': [
-        'Light Bulb',
+        'Žarulja',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'ideja',
+        'struja',
+        'svjetlo'
     ],
     '🔦': [
-        'Flashlight',
+        'Ručna svjetiljka',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'alat',
+        'lampa',
+        'struja',
+        'svjetlo'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        'Crveni lampion',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +18569,419 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'bar',
+        'crveni papirnati lampion',
+        'crveno',
+        'lampion',
+        'restoran',
+        'svjetlo'
     ],
     '📦': [
-        'Package',
+        'Paket',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'dostava',
+        'kutija',
+        'pošiljka'
     ],
     '📇': [
-        'Index Card',
+        'Kartoteka',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'indeks',
+        'kartice'
     ],
     '🕳️': [
-        'Hole',
+        'Rupa',
         ':hole:',
         ':black:'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        'Oko u oblačiću',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'govor',
+        'oblačić',
+        'oko',
+        'svjedok'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Heraldički ljiljan',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'fleur-de-lis'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Retorta',
+        ':alembic:',
+        'alat',
+        'kemija'
     ],
     '🕯️': [
-        'Candle',
+        'Svijeća',
         ':candle:',
-        ':white:'
+        ':white:',
+        'svjetlo'
     ],
     '🖼️': [
-        'Framed Picture',
+        'Uokvirena slika',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'muzej',
+        'okvir',
+        'slika',
+        'slikarstvo',
+        'umjetnost'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        'Vrećice za kupovinu',
+        ':shopping_bags:',
+        'kupnja',
+        'kupovanje',
+        'shopping',
+        'vrećica'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Kolica za kupnju',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'kolica',
+        'kupnja',
+        'kupovanje'
     ],
     '🎟️': [
-        'Admission Tickets',
+        'Ulaznice',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'ulaz',
+        'ulaznica'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Zvono za recepciju',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'recepcija',
+        'zvono'
     ],
     '🧾': [
-        'Receipt',
+        'Račun',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'dokaz',
+        'dokaz o kupnji',
+        'faktura',
+        'knjigovodstvo',
+        'računovodstvo'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Abakus',
+        ':abacus:',
+        'kalkulator',
+        'računanje'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Petrijeva zdjelica',
+        ':petri_dish:',
+        'bakterije',
+        'biolog',
+        'biologija',
+        'kultura',
+        'laboratorij',
+        'petrijeva posuda'
     ],
     '🧹': [
-        'Broom',
+        'Metla',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'čišćenje',
+        'metenje',
+        'vještica'
     ],
     '🎰': [
-        'Slot Machine',
+        'Jednoruki jack',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'automat',
+        'igra',
+        'igra na sreću',
+        'kasino'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        'Invalidska kolica na ručni pogon',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        'Invalidska kolica na motorni pogon',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'invalidska kolica',
+        'kolica',
+        'pomagalo'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'Diya lampa',
+        ':diya_lamp:',
+        'diya',
+        'lampa',
+        'ulje',
+        'uljna lampa'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Bijeli štap',
+        ':whie_cane:',
+        'pomagalo',
+        'sljepoća',
+        'štap za slijepe'
     ],
     '🩸': [
-        'Drop of Blood',
+        'Kap krvi',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'darivanje krvi',
+        'doniranje krvi',
+        'krv',
+        'krvarenje',
+        'medicina',
+        'menstruacija'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'Flaster',
+        ':adhesive_bandage:',
+        'samoljepivi flaster'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'Stetoskop',
+        ':stethoscope:',
+        'liječnik',
+        'medicina',
+        'srce'
     ],
     '🪶': [
-        'Feather',
+        'Pero',
         ':feather:',
-        'Animal'
+        'Animal',
+        'lagano',
+        'letjeti',
+        'perje',
+        'ptica'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        'Mišolovka',
+        ':mouse_trap:',
+        'klopka',
+        'mamac',
+        'sir',
+        'uhvatiti',
+        'zamka'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Čajnik',
+        ':teapot:',
+        'čaj',
+        'napitak',
+        'piće',
+        'posuda',
+        'topli napitak'
     ],
     '🪨': [
-        'Rock',
+        'Kamen',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'čvrsto',
+        'gromada',
+        'stijena',
+        'teško'
     ],
     '🪵': [
-        'Wood',
+        'Drvo',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'cjepanica',
+        'cjepanice',
+        'drva'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        'Čarobni štapić',
+        ':magin_wand:',
+        'čarobnjak',
+        'magija',
+        'vještica'
     ],
     '🔮': [
-        'Crystal Ball',
+        'Kristalna kugla',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'alat',
+        'kristal',
+        'kugla',
+        'sudbina'
     ],
     '🪅': [
-        'Piñata',
+        'Pinjata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'Meksiko',
+        'rođendan',
+        'slatkiši',
+        'slavlje',
+        'zabava'
     ],
     '🪆': [
-        'Nesting Dolls',
+        'Babuška',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'lutka',
+        'matrjoška',
+        'Rusija',
+        'ruska lutka'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        'Šivaća igla',
+        ':swing_needle:',
+        'igla',
+        'krojenje',
+        'šavovi',
+        'šivanje',
+        'vezenje'
     ],
     '🪢': [
-        'Knot',
+        'Čvor',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'ispreplesti',
+        'užad',
+        'uže',
+        'zapetljano',
+        'zapetljati'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        'Kovanica',
+        ':coin:',
+        'blago',
+        'bogatstvo',
+        'dolar',
+        'euro',
+        'metal',
+        'novac',
+        'srebro',
+        'zlato'
     ],
     '🪃': [
-        'Boomerang',
+        'Bumerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'Australija',
+        'posljedica',
+        'vraćanje'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        'Četkica za zube',
+        ':toothbrush:',
+        'četkanje',
+        'čisto',
+        'dentalna',
+        'higijena',
+        'kupaonica',
+        'zubi'
     ],
     '🪦': [
-        'Headstone',
+        'Nadgrobni spomenik',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'grob',
+        'groblje',
+        'počivao u miru',
+        'rip',
+        'smrt'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Transparent',
+        ':placard:',
+        'demonstracije',
+        'ploča',
+        'prosvjed',
+        'protest',
+        'znak'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Britva',
+        ':razor:',
+        'brijanje',
+        'britvica',
+        'oštro',
+        'žilet'
     ],
     '🫙': [
-        'Jar',
+        'Staklenka',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'ništa',
+        'pohrana',
+        'posuda',
+        'prazno',
+        'umak',
+        'začin'
     ],
     '🛞': [
-        'Wheel',
+        'Kotač',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'automobil',
+        'guma',
+        'krug',
+        'okret',
+        'vozilo'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Kolut za spašavanje',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,7 +18990,14 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'bova',
+        'plivanje',
+        'plutanje',
+        'pojas za spašavanje',
+        'sigurnost',
+        'spašavanje',
+        'spasitelj'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,15 +19012,30 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'amajlija',
+        'Fatima',
+        'Marija',
+        'Mirjam',
+        'ruka',
+        'sreća',
+        'sudbina',
+        'vođenje',
+        'zaštita'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Disko kugla',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'disko',
+        'ogledalo',
+        'ples',
+        'šljokice',
+        'zabava',
+        'zrcalo'
     ],
     '🪫': [
-        'Low Battery',
+        'Baterija s niskom razinom napunjenosti',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +19043,232 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'baterija',
+        'elektronika',
+        'ispražnjeno',
+        'nije napunjeno',
+        'niska razina napunjenosti',
+        'niska razina snage',
+        'potrošena baterija'
     ],
     '🩻': [
-        'X-Ray',
+        'Rendgenska snimka',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'kosti',
+        'kostur',
+        'liječnik',
+        'medicina',
+        'rendgen'
     ],
     '🫧': [
-        'Bubbles',
+        'Mjehurići',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'biser',
+        'čisto',
+        'lebdenje',
+        'mjehurić',
+        'pod vodom',
+        'sapun'
     ],
     '🪪': [
-        'Identification Card',
+        'Osobna iskaznica',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'dokument',
+        'dozvola',
+        'osobna',
+        'sigurnost',
+        'vjerodajnice'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazar perlica',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'nazar',
+        'perlica',
+        'plavo oko',
+        'talisman',
+        'tursko oko',
+        'zlo oko'
     ],
     '🧸': [
-        'Teddy Bear',
+        'Medvjedić',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'igračka',
+        'plišanac',
+        'plišani medvjedić'
     ],
     '🪽': [
-        'Wing',
+        'Krilo',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'anđeoski',
+        'avijacija',
+        'let',
+        'letenje',
+        'mitologija',
+        'nebesko',
+        'nebo',
+        'ptica',
+        'uvis',
+        'visine'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Sklopiva lepeza',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'flert',
+        'hlađenje',
+        'lepeza',
+        'lepršanje',
+        'ples',
+        'sramežljivo',
+        'vruće'
     ],
     '🪮': [
-        'Hair Pick',
+        'Češljić',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afrički',
+        'afro',
+        'češalj',
+        'kosa',
+        'stiliziranje'
     ],
     '🪈': [
-        'Flute',
+        'Flauta',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'blok flauta',
+        'flautist',
+        'frula',
+        'glazba',
+        'glazbalo',
+        'puhački instrument'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Marakasi',
+        ':maracas:',
+        'cha cha',
+        'glazba',
+        'glazbalo',
+        'instrument',
+        'tresti',
+        'udaraljke',
+        'zvečka'
+    ],
+    '🪏': [
+        'Lopata',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'kopati',
+        'motika',
+        'rupa',
+        'saditi',
+        'snijeg',
+        'vrt'
+    ],
+    '🧨': [
+        'Petarda',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'dinamit',
+        'eksploziv',
+        'vatromet'
+    ],
+    '🧧': [
+        'Crvena omotnica',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'dar',
+        'novac',
+        'poklon',
+        'sreća'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'navijanje',
+        'zvuk'
+    ],
+    '🎤': [
+        'Mikrofon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'glazba'
+    ],
+    '🎠': [
+        'Konjić na vrtuljku',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'konj',
+        'vrtuljak',
+        'zabavni park'
     ]
 };

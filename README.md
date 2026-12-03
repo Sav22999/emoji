@@ -50,6 +50,29 @@ Emojis are divided in some sections, to help you find the correct emoji quickly 
 - Skin-tone of emojis
 - Inserting directly on the website (not only copy it): enable this in Settings
 
+## Build (Emoji 4.0)
+
+One source tree builds every package: the shared files (`popup.html`, `css/`, `js/`, `font/`, `img/`) plus the manifest of
+each platform in `platform/<browser>/manifest.json` (Firefox and Thunderbird: Manifest V2; Chrome, Edge and Opera:
+Manifest V3). The root `manifest.json` is the Firefox one, so the folder can be loaded as it is while developing.
+
+```sh
+python3 tools/build.py                    # dist/emoji-<version>-{firefox,chrome,thunderbird}.zip
+python3 tools/build.py --unpacked chrome  # dist/chrome/, to load with "Load unpacked"
+```
+
+The version is set once, in `platform/firefox/manifest.json`.
+
+| Folder / file | What |
+|---|---|
+| `js/popup.js` | the pop-up |
+| `js/core/` | emojis and search (`emoji-data.js`), settings and storage (`settings.js`, same keys as 3.x), interface strings (`strings.js`), what differs between browsers (`platform.js`) |
+| `js/background.js` | the icon chosen in the settings (background page or service worker) |
+| `js/emoji-insert.js` | inserts the emoji into the focused field ("Also insert directly the emoji") |
+| `js/emojis.js`, `js/languages/` | emoji names and keywords (English is the source, the languages come from Crowdin) |
+| `tools/update-emojis.py` | adds new emojis and Unicode CLDR names and keywords to every language |
+| `tools/build-twemoji-font.py` | builds `font/twemoji.ttf` from the Twemoji SVG files (see `font/README.md`) |
+
 ## How to contribute
 
 You can open an `Issue` and there you must describe the feedback, the bug or the new feature you want.

@@ -28,7 +28,13 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Boldog arc',
-        'Mosolygó arc'
+        'Mosolygó arc',
+        'arc',
+        'boldog',
+        'fogak',
+        'nevetés',
+        'szmájli',
+        'vidám'
     ],
     '😃': [
         'Nevető arc nagy szemekkel',
@@ -37,7 +43,18 @@ emojis_language[lang][2] = {
         '::D:',
         'Boldog arc',
         'Mosolygó arc',
-        'Mosolygó arc nyitott szájjal'
+        'Mosolygó arc nyitott szájjal',
+        'arc',
+        'boldog',
+        'fogak',
+        'mosoly',
+        'nagyra nyílt szemmel mosolygó arc',
+        'nevet',
+        'nevetés',
+        'nyitott száj',
+        'nyitott szájjal mosolygó arc',
+        'szmájli',
+        'vidámság'
     ],
     '😄': [
         'Nevető arc mosolygó szemmel',
@@ -46,13 +63,34 @@ emojis_language[lang][2] = {
         'Boldog arc',
         'Mosolygó arc',
         'Mosolygó arc lehunyt szemmel',
-        'Nyitott szájjal és lehunyt szemmel mosolygó arc'
+        'Nyitott szájjal és lehunyt szemmel mosolygó arc',
+        'arc',
+        'boldog',
+        'fogak',
+        'mosoly',
+        'nevet',
+        'nyitott száj',
+        'nyitott szájjal mosolygó arc mosolygó szemmel',
+        'örül',
+        'száj',
+        'szem',
+        'szmájli',
+        'vidám szem'
     ],
     '😁': [
         'Ragyogó arc mosolygó szemmel',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Nevető arc mosolygó szemmel'
+        'Nevető arc mosolygó szemmel',
+        'arc',
+        'boldog',
+        'fogak',
+        'mosoly',
+        'mosolygó szemmel nevető arc',
+        'nevet',
+        'szem',
+        'szmájli',
+        'teli szájjal nevet'
     ],
     '😆': [
         'Vigyorgó hunyorító arc',
@@ -63,20 +101,48 @@ emojis_language[lang][2] = {
         'Mosoly csukott szemekkel',
         'Nevetés',
         'Nevető arc becsukott szemekkel',
-        'Mosolygó arc nyitott szájjal és becsukott szemekkel'
+        'Mosolygó arc nyitott szájjal és becsukott szemekkel',
+        'arc',
+        'boldog',
+        'haha',
+        'kacag',
+        'nyitott száj',
+        'nyitott szájjal és lehunyt szemmel mosolygó arc',
+        'szmájli'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'Nevető arc verejtékkel',
         ':happy_sweat:',
         'Testmozgás',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'arc',
+        'hideg verejték',
+        'ideges',
+        'izgatott',
+        'megúsztam',
+        'mosoly',
+        'nyitott száj',
+        'nyitott szájjal mosolygó arc hideg verejtékkel',
+        'stressz',
+        'szmájli'
     ],
     '🤣': [
-        'ROFL',
+        'Gurul a nevetéstől',
         ':rofl:',
-        'Földön fetrengve röhög'
+        'Földön fetrengve röhög',
+        'arc',
+        'boldog',
+        'fej',
+        'gurul',
+        'kicsordul a könnye a nevetéstől',
+        'könny',
+        'nevet',
+        'nevetés',
+        'nevetséges',
+        'szmájli',
+        'vicces'
     ],
     '😂': [
         'Arc örömkönnyekkel',
@@ -84,14 +150,28 @@ emojis_language[lang][2] = {
         'Nevetés',
         'Sírva nevetés',
         'Nevetés könnyekkel',
-        'LOL'
+        'LOL',
+        'arc',
+        'haha',
+        'könnyek',
+        'öröm',
+        'röhög',
+        'sírva nevet',
+        'sírva nevetős',
+        'szmájli',
+        'vicces'
     ],
     '🙂': [
         'Enyhén mosolygó arc',
         ':smile:',
         '::):',
         'Kicsit boldog',
-        'Minden rendben'
+        'Minden rendben',
+        'arc',
+        'boldog',
+        'finoman mosolygó arc',
+        'mosoly',
+        'szmájli'
     ],
     '🙃': [
         'Fejre fordított arc',
@@ -99,15 +179,22 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Szarkazmus',
         'Butus',
-        'Fejre fordított arc'
+        'arc',
+        'arc fejjel lefelé',
+        'fejjel lefelé',
+        'fejjel lefelé fordult arc',
+        'szmájli'
     ],
     '😉': [
         'Kacsintó arc',
         ':winking:',
         ':;):',
         'Kacsintás',
-        'Kacsintó arc',
-        'Kacsintó arc'
+        'arc',
+        'flörtöl',
+        'húz',
+        'szmájli',
+        'ugrat'
     ],
     '😊': [
         'Mosolygó arc mosolygó szemmel',
@@ -115,19 +202,50 @@ emojis_language[lang][2] = {
         ':^^:',
         'Boldog arc',
         'Mosoly',
-        'Mosolygó arc'
+        'Mosolygó arc',
+        'boldog',
+        'elégdett',
+        'elpirul',
+        'elvörösödik',
+        'örül',
+        'szmájli',
+        'vidám szemek'
     ],
     '😇': [
         'Mosolygó arc glóriával',
         ':smiling_angel:',
         'Angyal',
-        'Glória'
+        'Glória',
+        'áldott',
+        'arc',
+        'ártatlanság',
+        'békés',
+        'dicsfény',
+        'jó',
+        'jóságos',
+        'lélek',
+        'mese',
+        'mosoly',
+        'szmájli'
     ],
     '🥰': [
         'Mosolygó arc szívekkel',
         ':smiling_hearts:',
         'Szerelmes arc',
-        'Mosolygó arc mosolygó szemekkel és három szívvel'
+        'Mosolygó arc mosolygó szemekkel és három szívvel',
+        'arc',
+        'három szív',
+        'i love you',
+        'imád',
+        'imádat',
+        'mosoly',
+        'rajong',
+        'románc',
+        'szerelem',
+        'szerelmes',
+        'szeret',
+        'szeretlek',
+        'szív'
     ],
     '😍': [
         'Mosolygó arc három szívvel',
@@ -137,20 +255,41 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'arc',
+        'mosoly',
+        'mosolygó arc szív alakú szemmel',
+        'szem',
+        'szerelem',
+        'szerelmes',
+        'szívek',
+        'szmájli'
     ],
     '🤩': [
-        'Star-Struck',
+        'Csillagszemű',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'arc',
+        'azta',
+        'csillag',
+        'csillagos szemű',
+        'elbűvölt',
+        'elragadtatott',
+        'fülig ér a szája',
+        'hű',
+        'izgatott',
+        'szemek',
+        'szmájli',
+        'vigyorgó',
+        'vigyorog'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'Csókot dobó arc',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +297,211 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'arc',
+        'csók',
+        'flörtöl',
+        'puszi',
+        'szeret',
+        'szeretlek',
+        'szív',
+        'szmájli'
     ],
     '😗': [
-        'Kissing Face',
+        'Csókoló arc',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'arc',
+        'csók',
+        'flört',
+        'puszi',
+        'randi',
+        'szerelem',
+        'szmájli'
     ],
     '☺️': [
-        'Smiling Face',
+        'Mosolygó arc',
         ':smiling_face:',
         'Boldog arc',
-        'Mosolygó arc',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'arc',
+        'boldog',
+        'mosoly',
+        'nyugodt',
+        'örül',
+        'szmájli'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'Csókoló arc lehunyt szemmel',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        'arc',
+        'behunyt szem',
+        'csók',
+        'csókot dob',
+        'csukott szem',
+        'lehunyt szem',
+        'puszi',
+        'puszit dob',
+        'szmájli'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Csókoló arc mosolygó szemmel',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        'arc',
+        'csók',
+        'puszi',
+        'szem',
+        'szmájli'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Finom ételt élvező arc',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'arc',
+        'fini',
+        'finom',
+        'jóízű',
+        'megnyalja a száját utána',
+        'mosoly',
+        'nyami',
+        'nyelv',
+        'szmájli'
     ],
     '😛': [
-        'Face with Tongue',
+        'Arc kinyújtott nyelvvel',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'arc',
+        'csipkelődik',
+        'csúfolódik',
+        'fantasztikus',
+        'huncutkodik',
+        'kiöltött nyelv',
+        'király',
+        'nyelv',
+        'szmájli'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Arc kinyújtott nyelvvel és kacsintó szemmel',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'arc',
+        'csipkelődik',
+        'csúfolódik',
+        'huncutkodik',
+        'kacsintás',
+        'kiöltött nyelv',
+        'mosoly',
+        'nyelv',
+        'szem',
+        'szmájli',
+        'vicc',
+        'viccelődik'
     ],
     '🤪': [
-        'Zany Face',
+        'Őrült fej',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'bolond',
+        'dilis',
+        'dinnye',
+        'hülye',
+        'kicsi',
+        'lökött',
+        'nagy',
+        'őrült arc',
+        'őrült szemek',
+        'szem',
+        'szmájli',
+        'tökfej'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Arc kilógó nyelvvel és erősen behunyt szemmel',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'arc',
+        'borzasztó',
+        'kiöltött nyelv',
+        'lehunyt szem',
+        'szmájli',
+        'szörnyű íz'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Arc dollárjelekkel',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Gazdag'
+        'Gazdag',
+        'arc',
+        'dollár',
+        'fizetett',
+        'pénz',
+        'száj',
+        'szmájli'
     ],
     '🤗': [
-        'Hugging Face',
+        'Ölelés',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'arc',
+        'kezek',
+        'szmájli'
     ],
     '🤭': [
-        'Oops',
+        'Arc szájra tett kézzel',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'hirtelen ráébred',
+        'hirtelen rájön',
+        'hoppá',
+        'kéz a száj előtt arc',
+        'kuncog',
+        'nevet',
+        'röhög',
+        'rötyög',
+        'szmájli',
+        'titok',
+        'vihog'
     ],
     '🤫': [
-        'Shh',
+        'Csitító arc',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,7 +509,18 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'arc',
+        'csend',
+        'csitt',
+        'csönd',
+        'csöndesen',
+        'csöndre int',
+        'elhallgattat',
+        'halkan',
+        'maradj csendben',
+        'pszt',
+        'szmájli'
     ],
     '🤔': [
         'Micsoda',
@@ -278,10 +530,17 @@ emojis_language[lang][2] = {
         'Gondolkodó fej',
         'Chin Thumb',
         'Gondolkodó',
-        'Throwing Shade'
+        'Throwing Shade',
+        'arc',
+        'elgondolkodó',
+        'gondolkodó arc',
+        'gondolkozik',
+        'megfontol',
+        'szmájli',
+        'tűnődő'
     ],
     '🤐': [
-        'Zip',
+        'Arc összecipzározott szájjal',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +548,255 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'arc',
+        'cipzár',
+        'nem mond el',
+        'száj',
+        'szmájli',
+        'titok'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'Felhúzott szemöldökű arc',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'arc felvont szemöldökkel',
+        'bizalmatlan',
+        'gyanakvó',
+        'helytelenít',
+        'hitetlen',
+        'hitetlenkedő',
+        'hmm',
+        'kételkedő',
+        'kétkedő',
+        'meglepett',
+        'mit',
+        'nem bízik',
+        'nem hiszi el',
+        'szkeptikus',
+        'szmájli',
+        'tessék'
     ],
     '😐': [
-        'Neutral Face',
+        'Semleges arc',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'arc',
+        'flegma',
+        'kifejezéstelen',
+        'közömbös',
+        'meh',
+        'nem nevet',
+        'nem vicces',
+        'pókerarc',
+        'rezzenéstelen',
+        'semleges',
+        'szmájli',
+        'unott'
     ],
     '😑': [
-        'Expressionless Face',
+        'Kifejezéstelen arc',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'arc',
+        'érzéketlen',
+        'flegma',
+        'kifejezéstelen',
+        'meh',
+        'semleges',
+        'szmájli'
     ],
     '😶': [
-        'Face Without Mouth',
+        'Száj nélküli arc',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'arc',
+        'csendes',
+        'csöndes',
+        'kellemetlen',
+        'kifejezéstelen',
+        'néma',
+        'nincs szája',
+        'szmájli'
     ],
     '😏': [
-        'Smirking Face',
+        'Önelégült vigyor',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'arc',
+        'gyanakvó',
+        'önelégült',
+        'szmájli',
+        'viccelsz',
+        'vigyor'
     ],
     '😒': [
-        'Unamused Face',
+        'Unott arc',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'arc',
+        'boldogtalan',
+        'mérges',
+        'szmájli',
+        'szomorú',
+        'unatkozik',
+        'unott'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Szemét forgató arc',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'arc',
+        'bosszús',
+        'forgatja a szemeit',
+        'forgó szemek',
+        'ideges',
+        'mérges',
+        'szemforgatás',
+        'szmájli'
     ],
     '😬': [
-        'Grimacing Face',
+        'Grimaszoló arc',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'arc',
+        'fogorvos',
+        'grimasz',
+        'kellemetlen',
+        'kínos',
+        'mosoly',
+        'mosolyog',
+        'szmájli'
     ],
     '🤥': [
-        'Lying Face',
+        'Hazudó arc',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'arc',
+        'hazudik',
+        'hazudó',
+        'hazudó fej',
+        'hazudós',
+        'hazug',
+        'hosszú orr',
+        'orr',
+        'pinokkió',
+        'szmájli'
     ],
     '😌': [
-        'Relieved Face',
+        'Megkönnyebbült arc',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'arc',
+        'béke',
+        'békés',
+        'megkönnyebbült',
+        'nyugodt',
+        'szmájli'
     ],
     '😔': [
-        'Sorry',
+        'Elgondolkodó arc',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'arc',
+        'borzasztó',
+        'csalódott',
+        'elgondolkodó',
+        'elkeseredett',
+        'rossz',
+        'szmájli',
+        'szomorú',
+        'tűnődő',
+        'unott',
+        'veszít'
     ],
     '😪': [
-        'Sleepy Face',
+        'Álmos arc',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'álmos',
+        'arc',
+        'ásít',
+        'fáradt',
+        'sír',
+        'szmájli',
+        'szomorú'
     ],
     '🤤': [
-        'Saliva',
+        'Nyáladzó fej',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'arc',
+        'fej',
+        'folyik a nyála',
+        'nyál',
+        'nyáladzó',
+        'szmájli'
     ],
     '😴': [
-        'Sleeping Face',
+        'Alvó arc',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'álmos',
+        'alszik',
+        'alvás',
+        'arc',
+        'fáradt',
+        'jó éjszakát',
+        'jó éjt',
+        'lefekvés',
+        'lefekvés ideje',
+        'szmájli',
+        'szundi'
     ],
     '🥱': [
-        'Yawning Face',
+        'Ásító arc',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'álmos',
+        'arc',
+        'ásít',
+        'ásítás',
+        'ásító',
+        'fáradt'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Arc egészségügyi maszkkal',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +804,32 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'arc',
+        'beteg',
+        'betegség',
+        'egészségügyi maszk',
+        'gyógyszer',
+        'maszk',
+        'orvos',
+        'szmájli'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Arc lázmérővel',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'arc',
+        'beteg',
+        'láza van',
+        'lázas',
+        'lázmérő',
+        'szmájli'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Arc bekötött fejjel',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +837,35 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'arc',
+        'beütötte a fejét',
+        'fáj',
+        'fej',
+        'kötés',
+        'sérülés',
+        'szmájli'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Émelygő arc',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'arc',
+        'beteg',
+        'émelygő',
+        'fej',
+        'hányás',
+        'hányingere van',
+        'rosszul van',
+        'szmájli'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Hányó arc',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +874,618 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'arc',
+        'beteg',
+        'hány',
+        'kidobja a taccsot',
+        'köp',
+        'öklendezik',
+        'rosszul van',
+        'szmájli'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Tüsszentő arc',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'arc',
+        'beteg',
+        'fej',
+        'fújja az orrát',
+        'hapci',
+        'meg van fázva',
+        'megfázott',
+        'szmájli',
+        'tüsszent',
+        'tüsszentő'
     ],
     '🥵': [
-        'Hot Face',
+        'Forró arc',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'arc',
+        'forróság',
+        'haldoklik',
+        'hőguta',
+        'hőség',
+        'izzad',
+        'izzadás',
+        'izzadó',
+        'lázas',
+        'liheg',
+        'megsül',
+        'nyelv',
+        'piros arc',
+        'vörös arcú'
     ],
     '🥶': [
-        'Cold Face',
+        'Fagyos arc',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'arc',
+        'befagy',
+        'didereg',
+        'elkékült arc',
+        'fagyás',
+        'fagyoskodik',
+        'fázik',
+        'hideg',
+        'hűvös',
+        'jégcsap',
+        'jégcsapok',
+        'jéghideg',
+        'kék',
+        'megfagy',
+        'mínusz',
+        'vacog'
     ],
     '🥴': [
-        'Woozy Face',
+        'Részeges arc',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'arc',
+        'becsípett',
+        'ferde szemek',
+        'hullámvonalas száj',
+        'ittas',
+        'kába',
+        'kábult',
+        'kapatos',
+        'keresztbeálló szemek',
+        'részeg',
+        'spicces',
+        'szédül'
     ],
     '😵': [
-        'Dizzy Face',
+        'Szédülő arc',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'arc',
+        'beteg',
+        'fáradt',
+        'szédülés',
+        'szmájli'
     ],
     '🤯': [
-        'Exploding Head',
+        'Felrobbanó fej',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'arc',
+        'egyáltalán nem',
+        'elképesztő',
+        'felfoghatatlan',
+        'felrobban',
+        'megdöbbent',
+        'semmiképpen',
+        'sokkolt',
+        'szmájli'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Cowboykalapos fej',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'arc',
+        'boldog',
+        'cowboy kalapos fej',
+        'fej',
+        'kalap',
+        'nevet',
+        'szmájli'
     ],
     '🥳': [
-        'Partying Face',
+        'Bulizó arc',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'arc',
+        'buli',
+        'csákó',
+        'duda',
+        'hurrá',
+        'izgatott',
+        'kalap',
+        'partiarc',
+        'party',
+        'születésnap',
+        'szülinap',
+        'ünnep',
+        'ünneplés'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Mosolygó arc napszemüveggel',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Napszemüveg'
+        'Napszemüveg',
+        'arc',
+        'laza',
+        'menő',
+        'mosoly',
+        'nap',
+        'nyár',
+        'strand',
+        'szmájli'
     ],
     '🤓': [
-        'Nerd Face',
+        'Kockaarc',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'arc',
+        'gépmániás',
+        'kocka'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Arc monoklival',
+        ':face_with_monocle:',
+        'arc félszemüveggel',
+        'gazdag',
+        'kifinomult',
+        'klasszikus',
+        'mérges',
+        'szmájli',
+        'tehetős',
+        'vagyonos'
     ],
     '😕': [
-        'Confused Face',
+        'Zavart arc',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'arc',
+        'bizonytalan',
+        'nem tudom',
+        'sajnálom',
+        'szmájli',
+        'szomorú',
+        'zavart'
     ],
     '😟': [
-        'Worried Face',
+        'Aggódó arc',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'aggodalmas',
+        'aggódik',
+        'arc',
+        'ideges',
+        'izgul',
+        'stresszes',
+        'szmájli',
+        'szomorú'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Kissé komor arc',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'arc',
+        'rosszallás',
+        'szmájli',
+        'szomorú'
     ],
     '☹️': [
-        'Frowning Face',
+        'Rosszalló arc',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'arc',
+        'rosszallás',
+        'szmájli',
+        'szomorú'
     ],
     '😮': [
-        'Wow',
+        'Arc nyitott szájjal',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'arc',
+        'csodálkozás',
+        'csodálkozik',
+        'elképed',
+        'hihetetlen',
+        'megdöbben',
+        'meglepett',
+        'meglepődik',
+        'nyitott száj',
+        'ó',
+        'szmájli',
+        'tátva marad a szája'
     ],
     '😯': [
-        'Hushed Face',
+        'Meglepődött arc',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'arc',
+        'döbbent',
+        'elképedt',
+        'meglepett',
+        'meglepődött',
+        'szmájli',
+        'tátott száj',
+        'tátva maradt a szája'
     ],
     '😲': [
-        'Shocked Face',
+        'Lenyűgözött arc',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'arc',
+        'csodálkozó',
+        'döbbent',
+        'elcsodálkozott',
+        'elképedt',
+        'lenyűgözött',
+        'megdöbbent',
+        'szmájli'
     ],
     '😳': [
-        'Flushed Face',
+        'Elpirult arc',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'arc',
+        'elképedt',
+        'elpirul',
+        'elvörösödik',
+        'hitetlen',
+        'kellemetlen',
+        'kételkedő',
+        'kétkedő',
+        'kidülledt szemek',
+        'kipirult',
+        'melege van',
+        'mi',
+        'okol',
+        'szmájli',
+        'zavarban van'
+    ],
+    '🫪': [
+        'Eltorzult arc',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'aggodalmas',
+        'felpuffadt',
+        'lesokkolt',
+        'meglepődött',
+        'pánikoló',
+        'sebezhető'
     ],
     '🥺': [
-        'Pleading Face',
+        'Esedező arc',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'arc',
+        'bociszemek',
+        'kegyelem',
+        'kerek szem',
+        'kérlek',
+        'kérlek szépen',
+        'kérlelő',
+        'kiskutyaszemek',
+        'könyörgős',
+        'könyörög',
+        'lécci',
+        'légyszi',
+        'megszán',
+        'miért ne',
+        'sóvárog',
+        'szomorú'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Rosszalló arc nyitott szájjal',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'arc',
+        'ijedt',
+        'ijesztő',
+        'meglepett',
+        'nyitott száj',
+        'rosszallás',
+        'szmájli'
     ],
     '😧': [
-        'Anguished Face',
+        'Elkínzott arc',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'arc',
+        'elgyötört',
+        'elkínzott',
+        'fél',
+        'ijedt',
+        'rémült',
+        'riadt',
+        'szmájli'
     ],
     '😨': [
-        'Scared',
+        'Félelemmel teli arc',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'aggódik',
+        'arc',
+        'félelem',
+        'ijedt',
+        'rémült',
+        'szmájli'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Aggódó arc nyitott szájjal és verejtékkel',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'arc',
+        'arc nyitott szájjal és hideg verejtékkel',
+        'hideg verejték',
+        'ideges',
+        'izzad',
+        'kék',
+        'kiveri a víz',
+        'nyitott száj',
+        'rohanás',
+        'szmájli'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Csalódott, de megkönnyebbült arc',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'aggódik',
+        'arc',
+        'boldogtalan',
+        'csalódott',
+        'de megkönnyebbült arc',
+        'huhh',
+        'izzadság',
+        'megkönnyebbült',
+        'szmájli',
+        'szomorú'
     ],
     '😢': [
-        'Crying Face',
+        'Síró arc',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'arc',
+        'boldogtalan',
+        'hiányzik',
+        'könnycsepp',
+        'sírás',
+        'szmájli',
+        'szomorúság'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Zokogó arc',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'arc',
+        'boldogtalan',
+        'könnyek',
+        'sír',
+        'sírás',
+        'szmájli',
+        'szomorúság',
+        'zokogás'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Félelemtől sikoltó arc',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'arc',
+        'félelem',
+        'ijedt',
+        'ijesztő',
+        'munch',
+        'rémület',
+        'sikolt',
+        'sikoly',
+        'szmájli'
     ],
     '😖': [
-        'Confounded Face',
+        'Összezavarodott arc',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'arc',
+        'frusztrált',
+        'mérges',
+        'összezavarodott',
+        'szmájli',
+        'szomorú',
+        'zavart'
     ],
     '😣': [
-        'Persevering Face',
+        'Állhatatos arc',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'állhatatosság',
+        'arc',
+        'fáj a feje',
+        'fejfájás',
+        'koncentrál',
+        'szmájli'
     ],
     '😞': [
-        'Disappointed Face',
+        'Csalódott arc',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'arc',
+        'boldogtalan',
+        'borzasztó',
+        'csalódott',
+        'lehangolt',
+        'levert',
+        'megbukik',
+        'nem sikerül',
+        'okol',
+        'szmájli',
+        'szomorú',
+        'veszít'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Lehangolt arc verejtékkel',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'arc',
+        'arc hideg verejtékkel',
+        'hideg verejték',
+        'ideges',
+        'izzad',
+        'izzadtság',
+        'kiveri a víz',
+        'szmájli',
+        'szomorú',
+        'verejték'
     ],
     '😩': [
-        'Weary Face',
+        'Kimerült arc',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'arc',
+        'boldogtalan',
+        'éhes',
+        'fáradt',
+        'kimerült',
+        'megviselt',
+        'síró',
+        'sírós',
+        'szmájli',
+        'szomorú'
     ],
     '😫': [
-        'Tired Face',
+        'Fáradt arc',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'arc',
+        'fáradtság',
+        'szmájli',
+        'szomorú',
+        'tüsszent'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Orrából gőzt fújtató arc',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'arc',
+        'dühös',
+        'gőz',
+        'győzelem',
+        'mérges',
+        'siker',
+        'szmájli'
     ],
     '😡': [
-        'Pouting Face',
+        'Duzzogó arc',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'arc',
+        'dühös',
+        'duzzog',
+        'ideges',
+        'mérges',
+        'szmájli',
+        'vörös'
     ],
     '😠': [
-        'Angry Face',
+        'Mérges arc',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'arc',
+        'dühös',
+        'mérges',
+        'szmájli'
     ],
     '🤬': [
-        'Swearing',
+        'Arc jelekkel a száján',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1495,237 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'bosszús',
+        'cenzúra',
+        'csúnyán beszél',
+        'dühös',
+        'elátkoz',
+        'gyalázkodik',
+        'káromkodás',
+        'káromkodik',
+        'mérges',
+        'szimbólumok a szájon arc',
+        'szitkozódik',
+        'szmájli'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Mosolygó arc könnycseppel',
+        ':smiling_face_with_tear:',
+        'arc',
+        'büszke',
+        'hálás',
+        'könny',
+        'meghatott',
+        'megkönnyebbült',
+        'mosolyog'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Levegőt kifújó arc',
         ':face_exhaling:',
-        'Sóhaj'
+        'Sóhaj',
+        'arc',
+        'fáradt',
+        'füst',
+        'fütty',
+        'kifúj',
+        'kilégzés',
+        'kimerült',
+        'megkönnyebbülés',
+        'sóhajtás',
+        'suttogás',
+        'zihálás'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Spirálszemű arc',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'arc',
+        'baj',
+        'hipnotizált',
+        'húha',
+        'omg',
+        'spirál',
+        'spirálszemű',
+        'szédül',
+        'szédülő',
+        'zavar',
+        'zavarodott'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Arc a felhőben',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'arc a ködben',
+        'elgondolkodó',
+        'fej a felhők között'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Álcázott arc',
+        ':disguised_face:',
+        'álbajusz',
+        'álca',
+        'arc',
+        'bajusz',
+        'inkognító',
+        'kém',
+        'orr',
+        'szemöldök',
+        'szemüveg'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Elolvadó arc',
+        ':melting_face:',
+        'eloszlik',
+        'eltűnik',
+        'folyékony',
+        'olvad'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Nyitott szemű, száját takaró arc',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'áhítat',
+        'ámulat',
+        'arc',
+        'csend',
+        'elakadt lélegzet',
+        'előtt',
+        'félelem',
+        'hitetlenkedés',
+        'kéz',
+        'meglepetés',
+        'nyitva',
+        'omg',
+        'sokk',
+        'száj',
+        'szemek',
+        'zavar'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Kémlelő szemű arc',
+        ':face_with_peeking_eye:',
+        'bámul',
+        'ijedt',
+        'kukucskál',
+        'megbabonázott',
+        'pillant',
+        'riadt',
+        'szégyenlős'
     ],
     '🫡': [
-        'Saluting Face',
+        'Tisztelgő arc',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'derűs',
+        'igen',
+        'katonák',
+        'oké',
+        'tisztelgés'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Pontozott vonalas arc',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'elrejtőzik',
+        'eltűnik',
+        'introvertált',
+        'láthatatlan',
+        'levert'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Átlós szájú arc',
+        ':face_with_diagonal_mouth:',
+        'bizonytalan',
+        'csalódott',
+        'kétkedő',
+        'meh'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Könnyeivel küszködő arc',
+        ':face_holding_back_tears:',
+        'büszke',
+        'dühös',
+        'ellenáll',
+        'örömteli',
+        'sír',
+        'szomorú'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Rázkódó arc',
+        ':shaking_face:',
+        'arc',
+        'földrengés',
+        'meglepődés',
+        'rázkódó',
+        'rezeg'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Vízszintes fejrázás',
+        ':head_shaking_horizontally:',
+        'fej',
+        'fejcsóválás',
+        'fejrázás',
+        'nem',
+        'vízszintes'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Függőleges fejrázás',
+        ':head_shaking_vertically:',
+        'bólintás',
+        'fej',
+        'függőleges',
+        'igen'
+    ],
+    '🫩': [
+        'Arc táskás szemekkel',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'álmos',
+        'arc',
+        'elnyűtt',
+        'fáradt',
+        'késő',
+        'kifáradt',
+        'kimerült',
+        'szemek',
+        'táskás',
+        'unatkozik'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Mosolygó arc szarvakkal',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'arc',
+        'fantasy',
+        'gonosz',
+        'mese',
+        'mosoly',
+        'ördög',
+        'rosszindulatú',
+        'szarvak'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Mérges arc szarvakkal',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,30 +1733,59 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'arc',
+        'démon',
+        'fantasy',
+        'gonosz',
+        'mese',
+        'ördög',
+        'rossz',
+        'szarvak',
+        'szmájli'
     ],
     '🤡': [
-        'Clown Face',
+        'Bohócfej',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'bohóc',
+        'cirkusz',
+        'fej'
     ],
     '👽': [
-        'Alien',
+        'Földönkívüli',
         ':alien:',
-        'ET'
+        'ET',
+        'idegen',
+        'marslakó',
+        'ufó',
+        'űrlény'
     ],
     '👾': [
-        'Alien Monster',
+        'Földönkívüli szörny',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'fantasy',
+        'földönkívüli',
+        'idegen',
+        'játék',
+        'pixel',
+        'pixeles',
+        'szörny',
+        'szörnyecske',
+        'ufó',
+        'űrlény'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'arc',
+        'robotarc',
+        'szörny'
     ],
     '👹': [
         'Ogre',
@@ -853,216 +1794,372 @@ emojis_language[lang][2] = {
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'arc',
+        'fantasy',
+        'félelmetes',
+        'ijesztő',
+        'japán',
+        'lény',
+        'maszk',
+        'mese',
+        'ördög',
+        'óriás',
+        'szörny'
     ],
     '👻': [
-        'Ghost',
+        'Szellem',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'arc',
+        'fél',
+        'félelmetes',
+        'ijesztő',
+        'kísértet',
+        'lény',
+        'mese',
+        'szörny'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Beszélő fej',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'arc',
+        'beszéd',
+        'beszél',
+        'fej',
+        'sziluett'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Ember sziluettje melltől felfelé',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'árnyék',
+        'ember',
+        'mellszobor',
+        'sziluett'
     ],
     '🫂': [
-        'People Hugging',
+        'Egymást ölelő emberek',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'barátság',
+        'helló',
+        'köszönet',
+        'ölel',
+        'ölelés',
+        'ölelkezés',
+        'ölelkező emberek',
+        'szerelem',
+        'üdv',
+        'viszlát'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Két ember sziluettje melltől felfelé',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'ember',
+        'emberek',
+        'mellszobor',
+        'sziluett'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        'Baba',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'kisbaba',
+        'kisfiú',
+        'kisgyerek',
+        'újszülött'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Gyerek',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'fiatal',
+        'gyermek',
+        'kisgyerek',
+        'kölyök'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Lány',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'copf',
+        'fiatal lány',
+        'kislány',
+        'lányka'
+    ],
+    '👦{{skin_tone}}': [
+        'Fiú',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'kisfiú',
+        'srác'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Felnőtt',
         ':person:',
         'Gender Neutral Adult',
-        'Adult',
-        ':person:'
+        'Adult'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Szakállas ember',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'szakáll',
+        'szakállas'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Felnőtt: vörös haj',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'felnőtt',
+        'vörös haj'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Felnőtt: göndör haj',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'felnőtt',
+        'göndör haj'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Felnőtt: ősz haj',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'felnőtt',
+        'ősz haj'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Felnőtt: kopasz',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'felnőtt',
+        'kopasz'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Szőke hajú ember',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'ember',
+        'férfi',
+        'szőke'
     ],
     '👨{{skin_tone}}': [
-        'Man',
-        ':man:',
         'Férfi',
+        ':man:',
         'Moustache Man',
-        ':man:'
+        'barát',
+        'báty',
+        'férj',
+        'fiú',
+        'haver',
+        'öcs',
+        'társ',
+        'testvér'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Férfi: szakáll',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'férfi',
+        'szakáll'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Férfi: vörös haj',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'barát',
+        'báty',
+        'férfi',
+        'férj',
+        'fiú',
+        'haver',
+        'öcs',
+        'társ',
+        'testvér',
+        'vörös haj'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Férfi: göndör haj',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'barát',
+        'báty',
+        'férfi',
+        'férj',
+        'fiú',
+        'göndör haj',
+        'haver',
+        'öcs',
+        'társ',
+        'testvér'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Férfi: ősz haj',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'barát',
+        'báty',
+        'férfi',
+        'férj',
+        'fiú',
+        'haver',
+        'öcs',
+        'ősz haj',
+        'társ',
+        'testvér'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Férfi: kopasz',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'barát',
+        'báty',
+        'férfi',
+        'férj',
+        'fiú',
+        'haver',
+        'kopasz',
+        'öcs',
+        'társ',
+        'testvér'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Szőke férfi',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'férfi',
+        'szőke'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
-        ':woman:',
         'Nő',
+        ':woman:',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'felnőtt',
+        'hölgy'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Nő: szakáll',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'szakáll'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Nő: vörös haj',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'felnőtt',
+        'hölgy',
+        'nő',
+        'vörös haj'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Nő: göndör haj',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'felnőtt',
+        'göndör haj',
+        'hölgy',
+        'nő'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Nő: ősz haj',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'felnőtt',
+        'hölgy',
+        'nő',
+        'ősz haj'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Nő: kopasz',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'felnőtt',
+        'hölgy',
+        'kopasz',
+        'nő'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Szőke nő',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'szőke'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Idős férfi',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'bácsi',
+        'idős',
+        'kopasz',
+        'nagyapa',
+        'nagypapa',
+        'öreg',
+        'öregember'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Idős nő',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,14 +2167,23 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'anyóka',
+        'idős hölgy',
+        'nagyi',
+        'nagymama',
+        'néni',
+        'öreg néni'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Idősebb felnőtt',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'idős',
+        'nemi szempontból semleges',
+        'öreg'
     ],
     '👼{{skin_tone}}': [
         'Angyalka',
@@ -1085,32 +2191,54 @@ emojis_language[lang][3] = {
         'Angyal',
         'Kerub',
         'Ámor',
-        'Putto'
+        'Putto',
+        'arc',
+        'baba',
+        'babaangyal',
+        'mese'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Mikulás',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'arc',
+        'fej',
+        'karácsony',
+        'télapó',
+        'ünnep',
+        'ünneplés'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Mikulás ruhás anyó',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'anyó',
+        'karácsony',
+        'Mikulás felesége',
+        'ünnep'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Télapó',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'ember',
+        'karácsony',
+        'mikulás',
+        'sapka',
+        'ünnepek'
     ],
     '🤴{{skin_tone}}': [
         'Herceg',
         ':price:',
-        ':man:'
+        ':man:',
+        'király',
+        'királyi',
+        'koronás'
     ],
     '👸{{skin_tone}}': [
         'Hercegnő',
@@ -1118,315 +2246,503 @@ emojis_language[lang][3] = {
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'fantasy',
+        'királykisasszony',
+        'királylány',
+        'királynő',
+        'korona',
+        'mese',
+        'mesehős'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Koronás személy',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'király',
+        'méltóság',
+        'nemes',
+        'uralkodó',
+        'uralkodói'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Turbános férfi',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'férfi',
+        'turbán'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Turbános nő',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'turbán'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Turbános ember',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'ember',
+        'turbán'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Kínai sapkás ember',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'ember',
+        'sapka'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Nő fejkendővel',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'fejkendő',
+        'hidzsáb',
+        'kendő',
+        'mantilla',
+        'ruházat',
+        'tichel'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Szmokingos nő',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'szmoking'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Szmokingos férfi',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'férfi',
+        'szmoking'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Szmokingos ember',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'elegáns',
+        'ember',
+        'férfi',
+        'öltöny',
+        'szmoking',
+        'szmokingos férfi',
+        'vőlegény'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Férfi fátyollal',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Házasság',
-        ':man:'
+        ':man:',
+        'fátyol',
+        'férfi'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Nő fátyollal',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Házasság',
-        ':woman:'
+        ':woman:',
+        'fátyol',
+        'nő'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Ember fátyollal',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Házasság',
-        ':person:'
+        ':person:',
+        'ember',
+        'esküvő',
+        'fátyol',
+        'lakodalom',
+        'menyasszony',
+        'menyasszony fátyollal'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Kisbabát etető férfi',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'apa',
+        'apu',
+        'apuka',
+        'etetés',
+        'férfi',
+        'gondozás',
+        'kisbaba',
+        'újszülött'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Kisbabát etető nő',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'anya',
+        'anyu',
+        'etetés',
+        'gondozás',
+        'kisbaba',
+        'mama',
+        'nő',
+        'újszülött'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Kisbabát etető személy',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'anya',
+        'anyu',
+        'ember',
+        'etetés',
+        'gondozás',
+        'kisbaba',
+        'kisbabát etető ember',
+        'mami',
+        'személy',
+        'szoptatás',
+        'újszülött'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        'Nindzsa',
+        ':ninja:',
+        'ember',
+        'harcos',
+        'ninja',
+        'rejtett',
+        'rejtőzködés'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Terhes férfi',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'has',
+        'puffadt',
+        'teli',
+        'terhes'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Terhes nő',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'terhes',
+        'várandós'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Terhes személy',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'has',
+        'puffadt',
+        'teli',
+        'terhes'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Szoptatás',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'baba',
+        'etet',
+        'kisbaba',
+        'mell',
+        'szoptat'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Férfi szuperhős',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'hős',
+        'hősnő',
+        'jó',
+        'szuperképesség'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Női szuperhős',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'hős',
+        'hősnő',
+        'jó',
+        'nő',
+        'szuperképesség'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Szuperhős',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'hős',
+        'jó',
+        'szupererő',
+        'szuperképesség'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Férfi főgonosz',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'bűnöző',
+        'férfi',
+        'gazember',
+        'gonosz',
+        'szuperképesség'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Női főgonosz',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'bűnöző',
+        'gazember',
+        'gonosz',
+        'nő',
+        'szuperképesség'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Főgonosz',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'bűnöző',
+        'ember',
+        'gazember',
+        'gonosz',
+        'gonosztevő',
+        'rossz',
+        'szupererő',
+        'szupergonosz',
+        'szuperképesség'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Férfi varázsló',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'boszorkánymester',
+        'mágus'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Varázslónő',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'boszorkány'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Varázsló',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'boszorkány',
+        'boszorkánymester',
+        'bűbáj',
+        'férfi boszorkány',
+        'mágia',
+        'mágus',
+        'mese',
+        'varázsige',
+        'varázslás',
+        'varázslat'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Férfi tündér',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Oberon',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Női tündér',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Titánia'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Tündér',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'lepke',
+        'mese',
+        'Oberon',
+        'pillangó',
+        'Puck',
+        'szárny',
+        'Titánia',
+        'tündérmese'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Férfi vámpír',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'Drakula',
+        'élőhalott',
+        'élőholt'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Női vámpír',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'élőhalott',
+        'élőholt'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Vámpír',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'Drakula',
+        'élőhalott',
+        'fogak',
+        'vér'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Férfi sellő',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'Triton'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Sellőlány',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'női sellő'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Sellő',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'hableány',
+        'hablegény',
+        'mese',
+        'óceán',
+        'szirén',
+        'tündérmese'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Férfi tünde',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'mágikus'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Női tünde',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'mágikus'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Tünde',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'fantasy',
+        'kobold',
+        'mágikus',
+        'manó',
+        'mese',
+        'varázslat',
+        'varázslatos'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Férfi dzsinn',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'dzsinn'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Női dzsinn',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'dzsinn'
     ],
     '🧞': [
-        'Person Genie',
+        'Dzsinn',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'Dzsini',
+        'kívánság',
+        'lámpa',
+        'lámpás',
+        'lámpás szelleme',
+        'mese',
+        'olajlámpás',
+        'szellem',
+        'varázslámpás'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Nyomozó',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2752,13 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'detektív',
+        'férfi',
+        'kém'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Nyomozónő',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2768,16 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'detektív',
+        'foglalkozás',
+        'kém',
+        'kémnő',
+        'nő',
+        'nyomozó'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Detektív',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2787,2108 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'foglalkozás',
+        'kém',
+        'kopó',
+        'nyomozó'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Őr',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'férfi'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Női őr',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'medvekucsma',
+        'nő',
+        'őr',
+        'sisak'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Gárdista',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'Buckingham-palota',
+        'London',
+        'őrség',
+        'őrségváltás',
+        'sisak'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Rendőr',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'férfi',
+        'zsaru'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Rendőrnő',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'letartóztat',
+        'nő',
+        'rendőr',
+        'rendőrtiszt',
+        'tiszt',
+        'törvény',
+        'zsaru'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Zsaru',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'foglalkozás',
+        'letartóztat',
+        'rendőr',
+        'rendőrség',
+        'rendőrtiszt',
+        'tiszt',
+        'törvény'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Tűzoltó',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'tűz'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Tűzoltónő',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'nő',
+        'tűz',
+        'tűzoltó'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Tűzoltó / tűzoltónő',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'tűzoltó',
+        'tűzoltóautó'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Pilóta',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'repülő'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Pilótanő',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'nő',
+        'pilóta',
+        'repülő'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Pilóta / pilótanő',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'pilóta',
+        'repülőgép'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Programozó férfi',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'fejlesztő',
+        'feltaláló',
+        'férfi',
+        'foglalkozás',
+        'kódoló',
+        'programozó',
+        'számítógép',
+        'szoftver'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Programozó nő',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'fejlesztő',
+        'feltaláló',
+        'foglalkozás',
+        'kódoló',
+        'nő',
+        'programozó',
+        'számítógép',
+        'szoftver'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Informatikus',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'fejlesztő',
+        'feltaláló',
+        'programozó',
+        'szoftver'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Férfi énekes',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'előadó',
+        'énekes',
+        'férfi',
+        'foglalkozás',
+        'művész',
+        'rock',
+        'színész',
+        'sztár'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Női énekes',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'előadó',
+        'énekes',
+        'foglalkozás',
+        'művész',
+        'nő',
+        'rock',
+        'színész',
+        'sztár'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Énekes',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'előadóművész',
+        'rock',
+        'színés',
+        'sztár'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Férfi művész',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'festő',
+        'festőművész',
+        'foglalkozás',
+        'művész',
+        'paletta'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Női művész',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'festő',
+        'festőnő',
+        'foglalkozás',
+        'művész',
+        'nő',
+        'paletta'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Művész',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'festő',
+        'paletta'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Építőmunkás férfi',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'építkezés',
+        'építőmunkás',
+        'férfi',
+        'munkás'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Építőmunkás nő',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'építkezés',
+        'építőmunkás',
+        'építőmunkásnő',
+        'foglalkozás',
+        'munkás',
+        'nő',
+        'női munkás',
+        'sisak',
+        'védősisak'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Építőmunkás',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'építkezés',
+        'férfi',
+        'foglalkozás',
+        'munkás',
+        'sisak',
+        'védősisak'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Űrhajós',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'rakéta',
+        'űr',
+        'űrutazás'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Űrhajósnő',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'asztronauta',
+        'foglalkozás',
+        'nő',
+        'rakéta',
+        'űr',
+        'űrhajós'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Űrhajós / űrhajósnő',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'rakéta',
+        'űrhajós'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Férfi tudós',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'biológus',
+        'férfi',
+        'fizikus',
+        'foglalkozás',
+        'kémikus',
+        'matematikus',
+        'tudós'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Női tudós',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'fizikus',
+        'foglalkozás',
+        'kémikus',
+        'matematikus',
+        'nő',
+        'tudós'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Tudás',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biológus',
+        'fizikus',
+        'mérnök',
+        'tudós',
+        'vegyész'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Férfi irodista',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'alkalmazott',
+        'férfi',
+        'foglalkozás',
+        'irodai'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Női irodista',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'alkalmazott',
+        'foglalkozás',
+        'irodai',
+        'női'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Irodai dolgozó',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'építész',
+        'értelmiségi',
+        'menedzser',
+        'üzletember'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Férfi munkás',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'dolgozó',
+        'férfi',
+        'foglalkozás',
+        'forraszt',
+        'gyári',
+        'munkás',
+        'összeszerel',
+        'szerel'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Női munkás',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'dolgozó',
+        'foglalkozás',
+        'forraszt',
+        'gyári',
+        'munkás',
+        'nő',
+        'összeszerel',
+        'szerel'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Munkás',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'dolgozó',
+        'gyári'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Szerelő',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'villanyszerelő',
+        'vízszerelő'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Szerelőnő',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'nő',
+        'szerelő',
+        'villanyszerelő',
+        'vízszerelő'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Szerelő / szerelőnő',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'szaki',
+        'szerelő',
+        'villanyszerelő',
+        'vízvezeték-szerelő'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Szakács',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'séf'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Szakácsnő',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'nő',
+        'séf'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Szakács / szakácsnő',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'séf',
+        'szakács'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Gazda',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'farmer',
+        'férfi',
+        'foglalkozás',
+        'földműves',
+        'kertész'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Női gazda',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'farmer',
+        'foglalkozás',
+        'földműves',
+        'gazda',
+        'kertész',
+        'nő'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Gazda / női gazda',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'földműves',
+        'gazda',
+        'növénytermesztő'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Bíró',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'igazság',
+        'mérleg',
+        'törvény'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Bírónő',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'bíró',
+        'igazság',
+        'mérleg',
+        'nő',
+        'törvény'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Bíró / bírónő',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'bíró',
+        'mérleg'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Tanár',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'foglalkozás',
+        'oktató',
+        'professzor'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Tanárnő',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'foglalkozás',
+        'nő',
+        'oktató',
+        'professzorasszony',
+        'tanár',
+        'tanítónő'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Tanár / tanárnő',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'oktató',
+        'professzor',
+        'tanár'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Férfi tanuló',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'diák',
+        'diplomaosztó',
+        'diplomázik',
+        'egyetemista',
+        'férfi',
+        'foglalkozás',
+        'tanuló'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Női tanuló',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'diák',
+        'diplomaosztó',
+        'diplomázik',
+        'egyetemista',
+        'nő',
+        'tanuló'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Diák',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'végzős'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Doktor',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'ápoló',
+        'egészségügy',
+        'foglalkozás',
+        'orvos',
+        'terapeuta'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Doktornő',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'ápolónő',
+        'egészségügy',
+        'foglalkozás',
+        'nővér',
+        'orvos',
+        'terapeuta'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Egészségügyi dolgozó',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'ápolónő',
+        'egészségügy',
+        'orvos',
+        'terapeuta'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Vállrándító férfi',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'érdektelenség',
+        'férfi',
+        'kétség',
+        'közömbös',
+        'nekem mindegy',
+        'nem érdekel',
+        'nem tudom',
+        'vállrándítás'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Vállrándító nő',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'érdektelenség',
+        'kétség',
+        'közömbös',
+        'nekem mindegy',
+        'nem érdekel',
+        'nem tudom',
+        'nő',
+        'vállrándítás'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Vállrándítás',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'közömbös',
+        'nem érdekel',
+        'rándít',
+        'váll'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Arcát a kezébe temető férfi',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'arc',
+        'elkeseredés',
+        'férfi',
+        'fogja a fejét',
+        'hitetlenség',
+        'kézbe temetett arc'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Arcát a kezébe temető nő',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'arc',
+        'elkeseredés',
+        'fogja a fejét',
+        'hitetlenség',
+        'kézbe temetett arc',
+        'nő'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Kézbe temetett arc',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'arc',
+        'elkeseredés',
+        'kéz',
+        'nem hiszem el'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Meghajló férfi',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'bocsánat',
+        'bocsánatkérés',
+        'férfi',
+        'meghajlás',
+        'meghajló',
+        'sajnálat'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Meghajló nő',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'bocsánat',
+        'bocsánatkérés',
+        'elnézést',
+        'meditáció',
+        'meditál',
+        'meghajlás',
+        'meghajló',
+        'meghajol',
+        'nő',
+        'sajnálat',
+        'sajnálom'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Meghajló ember',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'bocsánat',
+        'bocsánatkérés',
+        'elnézést',
+        'meditáció',
+        'meditál',
+        'meghajlás',
+        'meghajol',
+        'sajnálat',
+        'sajnálom'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Siket férfi',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'siket'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Siket nő',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'siket'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Siket ember',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'fül',
+        'hall',
+        'hallássérült',
+        'nagyothalló',
+        'siket'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Vidáman intő férfi',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'én tudom',
+        'felemeli a kezét',
+        'férfi',
+        'gesztus',
+        'intés',
+        'jelentkezik',
+        'kézmozdulat',
+        'vidám'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Vidáman intő nő',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'gesztus',
+        'intés',
+        'kézmozdulat',
+        'nő',
+        'vidám'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Vidáman intő ember',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'boldog',
+        'én tudom',
+        'felemeli a kezét',
+        'integet',
+        'intés',
+        'jelentkezik',
+        'kézmozdulat',
+        'vidám'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Nyitott tenyerű férfi',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'információ',
+        'nyitott tenyér',
+        'segítség'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Nyitott tenyerű nő',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'információ',
+        'nő',
+        'nyitott tenyér',
+        'segítség'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Ember az információs pultnál',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'borravaló',
+        'ember',
+        'kéz',
+        'mindegy',
+        'nyitott tenyér',
+        'pletyka',
+        'szarkasztikus',
+        'szarkazmus',
+        'szemtelen'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Beleegyezést mutató férfi',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'beleegyezés',
+        'férfi',
+        'gesztus',
+        'kézmozdulat',
+        'ok',
+        'oké',
+        'rendben',
+        'tornázik'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Beleegyezést mutató nő',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'beleegyezés',
+        'gesztus',
+        'kézmozdulat',
+        'nő',
+        'oké'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Beleegyezés mutatása',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'kézjel',
+        'ok',
+        'oké',
+        'rendben',
+        'tornázik'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Tiltást mutató férfi',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'gesztus',
+        'kézmozdulat',
+        'ki van zárva',
+        'kizárt',
+        'nem',
+        'szó sem lehet róla',
+        'tilos',
+        'tiltás'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Tiltást mutató nő',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'gesztus',
+        'kézmozdulat',
+        'nő',
+        'tilos',
+        'tiltás'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Tiltás mutatása',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'kézjel',
+        'ki van zárva',
+        'kizárt',
+        'nem',
+        'nem szabad',
+        'szó sem lehet róla',
+        'tilos',
+        'tiltást mutató nő',
+        'tiltott'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Duzzogó férfi',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'duzzogás',
+        'duzzogó',
+        'férfi',
+        'gesztus',
+        'mérges'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Duzzogó nő',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'duzzogás',
+        'duzzogó',
+        'gesztus',
+        'nő'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Duzzogó ember',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'biggyeszt',
+        'duzzogás',
+        'duzzogó lány',
+        'duzzogó nő',
+        'grimasz',
+        'lebiggyeszt',
+        'lebiggyesztett ajak',
+        'mérges'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Rosszalló férfi',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'csüggedt',
+        'elégedetlen',
+        'férfi',
+        'gesztus',
+        'homlokát ráncolja',
+        'mérges',
+        'rosszallás',
+        'rosszalló',
+        'rosszkedvű',
+        'szemöldökét ráncolja',
+        'szomorú'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Rosszalló nő',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'gesztus',
+        'nő',
+        'rosszallás',
+        'rosszalló'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Rosszalló ember',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'csüggedt',
+        'homlokát ráncolja',
+        'mérges',
+        'rosszallás',
+        'rosszalló tekintet',
+        'rosszkedvű',
+        'szemöldökét ráncolja',
+        'szomorú'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Férfi zombi',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'élőhalott',
+        'élőholt',
+        'sétáló halott'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Női zombi',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'élőhalott',
+        'élőholt',
+        'sétáló halott'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombi',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'csontváz',
+        'élőhalott',
+        'élőholt',
+        'félelmetes',
+        'horror',
+        'ijesztő',
+        'sétáló halott'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Sétáló férfi',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Sétáló nő',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'gyalog',
+        'gyalogol',
+        'gyalogos',
+        'megy',
+        'nő',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Gyalogos',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'férfi',
+        'gyaloglás',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Sétáló férfi: jobbra néző',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'jobbra',
+        'néző',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Sétáló nő: jobbra néző',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'gyalog',
+        'gyalogol',
+        'gyalogos',
+        'jobbra',
+        'megy',
+        'néző',
+        'nő',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Gyalogos: jobbra néző',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'férfi',
+        'gyaloglás',
+        'gyalogos',
+        'jobbra',
+        'néző',
+        'séta',
+        'sétáló',
+        'túra'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Álló férfi',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'áll',
+        'férfi'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Álló nő',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'áll',
+        'nő'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Álló ember',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'áll',
+        'álló'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Térdelő férfi',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'térdel'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Térdelő nő',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'térdel'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Térdelő ember',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'térdel',
+        'térdelő'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Térdelő férfi: jobbra néző',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'jobbra',
+        'néző',
+        'térdel',
+        'térdelő férfi'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Térdelő nő: jobbra néző',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'jobbra',
+        'néző',
+        'nő',
+        'térdel',
+        'térdelő nő'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Térdelő ember: jobbra néző',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'jobbra',
+        'néző',
+        'térdel',
+        'térdelő',
+        'térdelő ember'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Férfi fehér bottal',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'látássérült',
+        'vak'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Nő fehér bottal',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'nő',
+        'vak'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Ember fehér bottal',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'vak'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Férfi fehér bottal: jobbra néző',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'férfi fehér bottal',
+        'jobbra',
+        'látássérült',
+        'néző',
+        'vak'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Nő fehér bottal: jobbra néző',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'jobbra',
+        'néző',
+        'nő',
+        'nő fehér bottal',
+        'vak'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Ember fehér bottal: jobbra néző',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'ember fehér bottal',
+        'jobbra',
+        'néző',
+        'vak'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Férfi motoros kerekesszékben',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'tolószék'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Nő motoros kerekesszékben',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'nő',
+        'tolószék'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Ember motoros kerekesszékben',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'kerekesszék'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Férfi motoros kerekesszékben: jobbra néző',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'férfi motoros kerekesszékben',
+        'jobbra',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'néző',
+        'tolószék'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Nő motoros kerekesszékben: jobbra néző',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'jobbra',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'néző',
+        'nő',
+        'nő motoros kerekesszékben',
+        'tolószék'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Ember motoros kerekesszékben: jobbra néző',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'ember motoros kerekesszékben',
+        'jobbra',
+        'kerekesszék',
+        'néző'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Férfi kézi hajtású kerekesszékben',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'mozgássérült',
+        'tolószék'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Nő kézi hajtású kerekesszékben',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'nő',
+        'tolószék'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Kerekesszékes ember',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'kerekesszék'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Férfi kézi hajtású kerekesszékben: jobbra néző',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'akadálymentesség',
+        'férfi',
+        'férfi kézi hajtású kerekesszékben',
+        'jobbra',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'mozgássérült',
+        'néző',
+        'tolószék'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Nő kézi hajtású kerekesszékben: jobbra néző',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'akadálymentesség',
+        'jobbra',
+        'kerekesszék',
+        'mozgáskorlátozott',
+        'néző',
+        'nő',
+        'nő kézi hajtású kerekesszékben',
+        'tolószék'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Kerekesszékes ember: jobbra néző',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'akadálymentesség',
+        'jobbra',
+        'kerekesszék',
+        'kerekesszékes ember',
+        'néző'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Bulizó férfiak',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'buil',
+        'buli',
+        'férfi',
+        'férfiak',
+        'ikrek',
+        'nyuszifül',
+        'parti',
+        'partizik',
+        'party',
+        'táncol',
+        'táncos'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Bulizó nők',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'buil',
+        'nő',
+        'nők',
+        'nyuszifül',
+        'parti',
+        'táncos'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Bulizó emberek',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'buli',
+        'lányok',
+        'nő',
+        'nyuszi',
+        'nyuszifül',
+        'parti'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Öltönyös, lebegő ember',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'lebegő ember',
+        'öltöny',
+        'öltönyös',
+        'üzletember'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Férfi a gőzfürdőben',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'gőzfürdő',
+        'szauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Nő a gőzfürdőben',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'gőzfürdő',
+        'szauna'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Ember a gőzfürdőben',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'gőz',
+        'gőzfürdő',
+        'gőzszoba',
+        'nő szaunázik',
+        'szauna',
+        'szaunázás',
+        'szaunázik'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'Kézen fogva álló férfi és nő',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'barátok',
+        'férfi',
+        'fiú',
+        'kéz a kézben',
+        'lány',
+        'nő',
+        'pár',
+        'randevú',
+        'randi',
+        'szerelem',
+        'szerelmesek'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'Kézen fogva álló férfiak',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'barátok',
+        'barátság',
+        'báty',
+        'férfiak',
+        'fiúk',
+        'ikrek',
+        'kézen fogva',
+        'öcs',
+        'pár',
+        'randevú',
+        'randi',
+        'testvérek'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'Kézen fogva álló nők',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'barátnők',
+        'barátok',
+        'barátság',
+        'gyerekek',
+        'húg',
+        'kézen fogva',
+        'kislányok',
+        'lányok',
+        'legjobb barátnők',
+        'nők',
+        'nővér',
+        'pár',
+        'randevú',
+        'randi',
+        'szövetség',
+        'testvérek'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'Egymás kezét fogó emberek',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'fogás',
+        'kéz',
+        'kézenfogva',
+        'pár'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Család: felnőtt, felnőtt, gyerek',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'család',
+        'felnőtt',
+        'gyerek'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Család: férfi, nő és fiú',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Család: férfi, nő és lány',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Család: férfi, férfi és fiú',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Család: férfi, férfi és lány',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Család: nő, nő és fiú',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Család: nő, nő és lány',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'család',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Család: felnőtt, felnőtt, gyerek, gyerek',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'család',
+        'felnőtt',
+        'gyerek'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Család: férfi, nő, lány és fiú',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Család: férfi, nő, fiú és fiú',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Család: férfi, nő, lány és lány',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Család: férfi, férfi, lány és fiú',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek',
+        'lány'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Család: férfi, férfi, fiú és fiú',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Család: férfi, férfi, lány és lány',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Család: nő, nő, lány és fiú',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Család: nő, nő, fiú és fiú',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Család: nő, nő, lány és lány',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'család',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Család: felnőtt, gyerek',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'család',
+        'felnőtt',
+        'gyerek'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Család: férfi és fiú',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Család: férfi és lány',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Család: nő és lány',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'család',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Család: férfi, lány és lány',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'gyerek',
+        'lány'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Család: felnőtt, gyerek, gyerek',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'család',
+        'felnőtt',
+        'gyerek'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Család: férfi, fiú és fiú',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Család: férfi, lány és fiú',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'család',
+        'férfi',
+        'fiú',
+        'gyerek',
+        'lány'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Család: nő és fiú',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Család: nő, fiú és fiú',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'nő'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Család: nő, lány és fiú',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'család',
+        'fiú',
+        'gyerek',
+        'lány',
+        'nő'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Család: nő, lány és lány',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'család',
+        'gyerek',
+        'lány',
+        'nő'
+    ],
+    '👪': [
+        'Család',
+        ':family:',
+        'Families',
+        'child',
+        'gyerek'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Pár szívvel',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'csók',
+        'évforduló',
+        'pár',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Pár szívvel: nő és férfi',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'csók',
+        'évforduló',
+        'férfi',
+        'nő',
+        'pár',
+        'pár szívvel',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Pár szívvel: férfi és férfi',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'csók',
+        'évforduló',
+        'férfi',
+        'pár',
+        'pár szívvel',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Pár szívvel: nő és nő',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'csók',
+        'évforduló',
+        'nő',
+        'pár',
+        'pár szívvel',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Csók',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'barát',
+        'barátnő',
+        'évforduló',
+        'pár',
+        'randevú',
+        'randi',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Csók: nő és férfi',
+        ':man_and_woman_kissing:',
+        'barát',
+        'barátnő',
+        'csók',
+        'évforduló',
+        'férfi',
+        'nő',
+        'pár',
+        'randevú',
+        'randi',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Csók: férfi és férfi',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'barát',
+        'barátnő',
+        'csók',
+        'évforduló',
+        'férfi',
+        'pár',
+        'randevú',
+        'randi',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Csók: nő és nő',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'barát',
+        'barátnő',
+        'csók',
+        'évforduló',
+        'nő',
+        'pár',
+        'randevú',
+        'randi',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Férfi arcmasszázson',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'arc',
+        'arcmasszázs',
+        'enyhít',
+        'fejfájás',
+        'férfi',
+        'feszültség',
+        'kozmetika',
+        'masszázs',
+        'masszíroz',
+        'relaxáció',
+        'relaxál',
+        'szalon',
+        'szépségszalon'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Nő arcmasszázson',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'arc',
+        'masszázs',
+        'nő'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Arcmasszázs',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'arc',
+        'fejfájás',
+        'feszültség',
+        'kozmetika',
+        'masszázs',
+        'masszíroz',
+        'relaxáció',
+        'relaxál',
+        'szalon',
+        'szépségszalon'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Férfi fodrásznál',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'fodrász',
+        'fodrászat',
+        'haj',
+        'hajnyírás',
+        'hajvágás'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Nő fodrásznál',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'fodrász',
+        'fodrászat',
+        'haj',
+        'hajvágás',
+        'nő'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Hajvágás',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'fodrász',
+        'fodrászat',
+        'haj',
+        'hajnyírás',
+        'nő fodrásznál',
+        'szépségápolás'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Ember az ágyban',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'ágy',
+        'álmos',
+        'alszik',
+        'alvás',
+        'szálloda'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Fürdő ember',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,19 +4899,34 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'fürdés',
+        'fürdik',
+        'fürdőkád'
     ],
     '🧌': [
         'Troll',
-        ':troll:'
+        ':troll:',
+        'képzelet',
+        'szörny',
+        'tündérmese'
     ],
     '👺': [
-        'Goblin',
+        'Kobold',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'álarc',
+        'arc',
+        'fantasy',
+        'japán',
+        'lény',
+        'maszk',
+        'mérges',
+        'mese',
+        'szörny'
     ]
 };
 /*animals*/
@@ -2629,7 +4939,16 @@ emojis_language[lang][4] = {
         'Boldog macska',
         'Mosolygó macska',
         'Vidám macskafej',
-        'Nyitott szájjal nevető macska'
+        'Nyitott szájjal nevető macska',
+        'állat',
+        'arc',
+        'cica',
+        'macska',
+        'mosoly',
+        'mosolygó macskaarc nyitott szájjal',
+        'nevető macska',
+        'nyitott',
+        'száj'
     ],
     '😸': [
         'Vigyorgó macska mosolygós szemekkel',
@@ -2637,14 +4956,35 @@ emojis_language[lang][4] = {
         '::D:',
         'Vigyorgó macska',
         'Boldog macska',
-        'Vigyorgó macskafej'
+        'Vigyorgó macskafej',
+        'állat',
+        'arc',
+        'cica',
+        'macska',
+        'mosoly',
+        'mosolygó',
+        'nevetés',
+        'nevető macska mosolygó szemmel',
+        'nevető macskaarc mosolygó szemmel',
+        'szem'
     ],
     '😹': [
         'Macska örömkönnyekkel',
         ':laughing_cat:',
         '::):',
         'Boldog könnyező macska',
-        'Nevető macska'
+        'Nevető macska',
+        'állat',
+        'arc',
+        'cica',
+        'kicsordul a könnye',
+        'könny',
+        'macska',
+        'macskaarc örömkönnyekkel',
+        'mosoly',
+        'nevet',
+        'örömkönny',
+        'szmájli'
     ],
     '😻': [
         'Mosolygó macska szív alakú szemekkel',
@@ -2652,43 +4992,99 @@ emojis_language[lang][4] = {
         ':*.*:',
         'Macska szív alakú szemekkel',
         'Szerelmes macska',
-        'Mosolygó macskafej szív alakú szemekkel'
+        'Mosolygó macskafej szív alakú szemekkel',
+        'állat',
+        'arc',
+        'cica',
+        'macska',
+        'mosoly',
+        'mosolygó macska szív alakú szemmel',
+        'mosolygó macskaarc szív alakú szemmel',
+        'szerelem',
+        'szív',
+        'szmájli'
     ],
     '😼': [
         'Fanyar mosolyú macska',
         ':cat_with_wry_smile:',
         'Fanyargó macska',
         'Fanyargó macskafej',
-        'Macskafej fanyar mosollyal'
+        'Macskafej fanyar mosollyal',
+        'arc',
+        'cica',
+        'fanyar',
+        'irónia',
+        'ironikus',
+        'macska',
+        'macska fanyar mosollyal',
+        'macskaarc fanyar mosollyal',
+        'mosoly',
+        'szmájli'
     ],
     '😽': [
         'Csókoló macska',
         ':kissing_cat:',
         '::*:',
         'Csókoló macskafej',
-        'Csukott szemű csókoló macskafej'
+        'Csukott szemű csókoló macskafej',
+        'arc',
+        'cica',
+        'csók',
+        'csókoló',
+        'csókoló macskaarc lehunyt szemmel',
+        'csukott szem',
+        'macska',
+        'puszi',
+        'szmájli'
     ],
     '🙀': [
         'Ijedt macska',
         ':weary_cat:',
         '::O:',
-        'Ijedt macska',
         'Sikoltó macska',
         'Félelemtől sikoltó macskafej',
-        'Ijedt macskafej'
+        'Ijedt macskafej',
+        'állat',
+        'arc',
+        'fáradt',
+        'hűha',
+        'ijedt',
+        'kimerült',
+        'kimerült macskaarc',
+        'macska',
+        'meglepett',
+        'ó'
     ],
     '😿': [
         'Síró macska',
         ':crying_cat:',
         '::(:',
         'Szomorú macska',
-        'Síró macskafej'
+        'Síró macskafej',
+        'arc',
+        'cica',
+        'könny',
+        'macska',
+        'sírás',
+        'síró',
+        'síró macskaarc',
+        'szmájli',
+        'szomorú'
     ],
     '😾': [
         'Duzzogó macska',
         ':pouting_cat:',
         'Morcos macska',
-        'Duzzogó macskafej'
+        'Duzzogó macskafej',
+        'állat',
+        'arc',
+        'cica',
+        'duzzogás',
+        'duzzogó',
+        'duzzogó macskaarc',
+        'macska',
+        'mérges',
+        'szmájli'
     ],
     '🙈': [
         'Nem látó majom',
@@ -2697,7 +5093,18 @@ emojis_language[lang][4] = {
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Szemét takaró majom'
+        'Szemét takaró majom',
+        'állat',
+        'bújócska',
+        'elbújik',
+        'elfelejt',
+        'ijedt',
+        'nem',
+        'nem figyelek',
+        'nem lát semmit',
+        'nem láttam semmit',
+        'tilos',
+        'zavarban van'
     ],
     '🙉': [
         'Nem halló majom',
@@ -2706,7 +5113,16 @@ emojis_language[lang][4] = {
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Fülét befogó majom'
+        'Fülét befogó majom',
+        'állat',
+        'fül',
+        'hall',
+        'nem',
+        'nem figyel',
+        'nem hall semmit',
+        'nem hallottam semmit',
+        'tilos',
+        'titok'
     ],
     '🙊': [
         'Nem beszélő majom',
@@ -2716,43 +5132,74 @@ emojis_language[lang][4] = {
         ':monkey:',
         'Iwazaru',
         'Száját befogó majom',
-        'Nem beszél'
+        'Nem beszél',
+        'állat',
+        'bocsánat',
+        'elnézést',
+        'elszóltam magam',
+        'hoppá',
+        'nem',
+        'nem szól semmit',
+        'nem szólok semmit',
+        'tilos',
+        'titok'
     ],
     '🐵': [
         'Majom arc',
         ':monkey_face:',
         'Majom',
-        'Majomfej'
+        'Majomfej',
+        'állat',
+        'fej'
     ],
     '🐒': [
         'Majom',
         ':monkey:',
-        'Pimasz majom'
+        'Pimasz majom',
+        'állat',
+        'banán'
     ],
     '🦍': [
         'Gorilla',
-        ':gorilla:'
+        ':gorilla:',
+        'állat'
     ],
     '🐶': [
         'Kutyafej',
         ':dog_face:',
         'Kutya',
-        'Kölyökkutya'
+        'Kölyökkutya',
+        'állat',
+        'fej',
+        'kedvenc',
+        'kisállat',
+        'kiskutya'
     ],
     '🐕': [
         'Kutya',
         ':dog:',
         'Kutyus',
-        'Akita Inu'
+        'Akita Inu',
+        'állat',
+        'háziállat',
+        'kisállat'
     ],
     '🦮': [
         'Vakvezető kutya',
         ':seeing_eye_dog:',
-        'Vezető kutya'
+        'Vezető kutya',
+        'akadálymentesség',
+        'vak',
+        'vakvezető'
     ],
     '🐕‍🦺': [
         'Szolgálati kutya',
-        ':service_dog:'
+        ':service_dog:',
+        'akadálymentesség',
+        'kutya',
+        'segítő',
+        'segítőkutya',
+        'segítség'
     ],
     '🐩': [
         'Uszkár',
@@ -2760,474 +5207,771 @@ emojis_language[lang][4] = {
         'Kutya',
         'Törpe uszkár',
         'Normál uszkár',
-        'Toy uszkár'
+        'Toy uszkár',
+        'állat',
+        'háziállat',
+        'kedvenc',
+        'kisállat',
+        'pudli'
     ],
     '🐺': [
         'Farkas',
         ':wolf:',
         'Farkasfej',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'állat',
+        'fej'
     ],
     '🦊': [
         'Róka',
         ':fox:',
         'Rókafej',
-        ':orange:'
+        ':orange:',
+        'állat',
+        'fej'
     ],
     '🦝': [
         'Mosómedve',
-        ':raccoon:'
+        ':raccoon:',
+        'állat',
+        'kíváncsi',
+        'mosómaci',
+        'ravasz'
     ],
     '🐱': [
         'Macskafej',
         ':cat_face:',
         ':3',
         'Cica',
-        'Cicus'
+        'Cicus',
+        'állat',
+        'fej',
+        'kedvenc',
+        'kisállat',
+        'macska'
     ],
     '🐈': [
         'Macska',
         ':cat:',
         'Házi macska',
         'Cica',
-        'Házi macska'
+        'állat',
+        'kedvenc',
+        'kisállat'
     ],
     '🐈‍⬛': [
         'Fekete macska',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'állat',
+        'balszerencse',
+        'fekete',
+        'halloween',
+        'macska',
+        'nyávog'
     ],
     '🦁': [
         'Oroszlán',
         ':lion:',
-        'Oroszlánfej'
+        'Oroszlánfej',
+        'állat',
+        'állatöv',
+        'csillagjegy',
+        'fej'
     ],
     '🐯': [
         'Tigrisfej',
         ':tiger_face:',
-        'Aranyos tigris'
+        'Aranyos tigris',
+        'állat',
+        'fej',
+        'nagymacska',
+        'ragadozó',
+        'tigris'
     ],
     '🐅': [
         'Tigris',
         ':tiger:',
-        'Bengáli tigris'
+        'Bengáli tigris',
+        'állat',
+        'nagymacska',
+        'ragadozó'
     ],
     '🐆': [
         'Leopárd',
         ':leopard:',
         'Afrikai leopárd',
-        'Jaguár'
+        'Jaguár',
+        'állat',
+        'nagymacska',
+        'párduc',
+        'ragadozó'
     ],
     '🐴': [
         'Lófej',
         ':horse_face:',
-        'Lófej'
+        'állat',
+        'farm',
+        'fej',
+        'ló'
     ],
     '🐎': [
         'Ló',
         ':horse:',
         'Vágtató ló',
-        'Versenyló'
+        'Versenyló',
+        'állat',
+        'derbi',
+        'fogadás',
+        'lovaglás',
+        'lovassport',
+        'lóverseny',
+        'lovi',
+        'sport',
+        'sportfogadás',
+        'versenyzés'
     ],
     '🦄': [
         'Unikornis',
         ':unicorn:',
-        'Unikornisfej'
+        'Unikornisfej',
+        'egyszarvú',
+        'fej'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebrafej',
         ':white:',
-        ':black:'
+        ':black:',
+        'állat',
+        'csíkos'
     ],
     '🦌': [
         'Szarvas',
         ':deer:',
         'Őz',
         'Jávorszarvas',
-        'Szarvas'
+        'agancs',
+        'állat'
     ],
     '🐮': [
         'Tehénfej',
         ':cow_face:',
         'Tehén',
-        'Boldog tehén'
+        'Boldog tehén',
+        'állat',
+        'fej',
+        'tej'
     ],
     '🐂': [
         'Ökör',
         ':ox:',
         'Bika',
-        'Bika',
         'Marha',
-        'Bivaly'
+        'Bivaly',
+        'állat',
+        'állatöv',
+        'csillagjegy'
     ],
     '🐃': [
         'Vízibivaly',
         ':water_buffalo:',
         'Bölény',
-        'Háziasított vízibivaly'
+        'Háziasított vízibivaly',
+        'állat',
+        'víz',
+        'vízibölény'
     ],
     '🐄': [
         'Tehén',
         ':cow:',
-        'Fejőstehén'
+        'Fejőstehén',
+        'állat',
+        'tej'
     ],
     '🐷': [
         'Malacfej',
         ':pig_fase:',
         'Disznó',
-        'Malacfej',
-        ':pink:'
+        ':pink:',
+        'állat',
+        'disznófej',
+        'fej',
+        'malac'
     ],
     '🐖': [
         'Disznó',
         ':pig:',
         'Sertés',
         'Koca',
-        ':pink:'
+        ':pink:',
+        'állat',
+        'kövér',
+        'malac'
     ],
     '🐗': [
         'Vaddisznó',
         ':boar:',
         'Varacskosdisznó',
         'Vadkan',
-        'Vaddisznó'
+        'állat',
+        'disznó'
     ],
     '🐽': [
         'Malac orr',
-        ':pig_nose:'
+        ':pig_nose:',
+        'disznó',
+        'disznóorr',
+        'malac',
+        'malacorr',
+        'orr'
     ],
     '🐏': [
         'Kos',
         ':ram:',
-        'Birka'
+        'Birka',
+        'állat',
+        'állatöv',
+        'csillagjegy'
     ],
     '🐑': [
         'Anyajuh',
         ':ewe:',
         'Bárány',
-        'Birka'
+        'Birka',
+        'állat',
+        'gyapjú',
+        'juh'
     ],
     '🐐': [
         'Kecske',
-        ':goat:'
+        ':goat:',
+        'állat',
+        'állatöv',
+        'bak',
+        'bakkecske',
+        'csillagjegy',
+        'sajt'
     ],
     '🐪': [
         'Teve',
         ':camel:',
         'Arab teve',
         'Dromedár',
-        'Egypúpú teve'
+        'Egypúpú teve',
+        'állat',
+        'púposteve',
+        'sivatag'
     ],
     '🐫': [
         'Kétpúpú teve',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Ázsiai teve',
-        'Baktriai teve'
+        'Baktriai teve',
+        'állat',
+        'púp',
+        'púposteve',
+        'sivatag',
+        'teve'
     ],
     '🦙': [
         'Láma',
         ':llama:',
-        'Alpaka'
+        'Alpaka',
+        'állat',
+        'guanako',
+        'guanakó',
+        'gyapjas',
+        'gyapjú',
+        'vicuña'
     ],
     '🦒': [
         'Zsiráf',
         ':giraffe:',
-        'Zsiráffej'
+        'Zsiráffej',
+        'állat',
+        'foltos'
     ],
     '🐘': [
         'Elefánt',
-        ':elephant:'
+        ':elephant:',
+        'állat'
     ],
     '🦏': [
         'Orrszarvú',
         ':rhinoceros:',
-        'Rinocérosz'
+        'Rinocérosz',
+        'állat'
     ],
     '🦛': [
         'Víziló',
         ':hippopotamus:',
-        'Víziló'
+        'állat'
     ],
     '🐭': [
         'Egérfej',
         ':mouse_face:',
-        'Egér'
+        'Egér',
+        'állat',
+        'fej'
     ],
     '🐁': [
         'Egér',
         ':mouse:',
         'Házi egér',
         'Rágcsáló',
-        'Egerek'
+        'Egerek',
+        'állat'
     ],
     '🐀': [
         'Patkány',
         ':rat:',
-        'Rágcsáló'
+        'Rágcsáló',
+        'állat'
     ],
     '🐹': [
         'Hörcsög',
         ':hamster:',
-        'Hörcsögfej'
+        'Hörcsögfej',
+        'állat',
+        'fej',
+        'kedvenc',
+        'kisállat'
     ],
     '🐰': [
         'Nyúlfej',
         ':rabbit_face:',
-        'Húsvéti nyúl'
+        'Húsvéti nyúl',
+        'állat',
+        'fej',
+        'kedvenc',
+        'kisállat',
+        'nyúl',
+        'nyuszi'
     ],
     '🐇': [
         'Nyúl',
         'Nyuszi',
         ':rabbit:',
-        'Tapsi füles'
+        'Tapsi füles',
+        'állat',
+        'háziállat',
+        'kedvenc',
+        'kisállat'
     ],
     '🐿️': [
         'Mókus',
         ':chipmunk:',
-        'Mókus'
+        'állat',
+        'mogyoró'
     ],
     '🦔': [
         'Sündisznó',
-        ':hedgehog:'
+        ':hedgehog:',
+        'állat',
+        'tüskés'
     ],
     '🦇': [
         'Denevér',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'állat',
+        'drakula',
+        'vámpír'
     ],
     '🐻': [
         'Medve',
         ':bear:',
         'Medvefej',
         'Plüssmackó',
-        ':brown:'
+        ':brown:',
+        'állat',
+        'fej',
+        'maci'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Koalafej'
+        'Koalafej',
+        'állat',
+        'fej',
+        'koalamaci',
+        'maci',
+        'medve'
     ],
     '🐼': [
-        'Panda',
+        'Pandafej',
         ':panda:',
-        'Pandafej'
+        'állat',
+        'fej',
+        'maci',
+        'panda',
+        'pandamaci'
     ],
     '🦘': [
         'Kenguru',
         ':kangaroo:',
-        'Kenguru'
+        'állat',
+        'Ausztrália',
+        'erszényes',
+        'kengu',
+        'ugrás',
+        'ugrik'
     ],
     '🦡': [
         'Borz',
-        ':badger:'
+        ':badger:',
+        'állat',
+        'méhészborz'
     ],
     '🦃': [
         'Pulyka',
         ':turkey:',
         'Hálaadás napi pulyka',
-        'Vad pulyka'
+        'Vad pulyka',
+        'állat',
+        'hálaadás',
+        'madár',
+        'mérges',
+        'szárnyas'
     ],
     '🐔': [
         'Csirke',
         ':chicken:',
-        'Tyúk'
+        'Tyúk',
+        'állat',
+        'madár'
     ],
     '🐓': [
         'Kakas',
         ':cock:',
-        'Kakas',
-        'Kakas'
+        'állat',
+        'madár'
     ],
     '🐣': [
         'Kikelő csibe',
         ':hatching_chick:',
         'Csibe',
-        'Kikelő csibe',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'állat',
+        'kikel',
+        'kikelés',
+        'kikelő kiscsibe',
+        'kiscsibe',
+        'kiscsirke',
+        'madár',
+        'naposcsibe',
+        'tojás'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Tojás',
+        ':egg:',
+        'étel'
     ],
     '🐤': [
         'Csibe',
         ':baby_chick:',
         'Sárga madár',
-        ':yellow:'
+        ':yellow:',
+        'állat',
+        'kiscsibe',
+        'madár',
+        'naposcsibe'
     ],
     '🐥': [
         'Szembe néző csibe',
         ':front_baby_chick:',
         'Csibe',
         'Álló csibe',
-        ':yellow:'
+        ':yellow:',
+        'állat',
+        'előre néző kiscsibe',
+        'kiscsibe',
+        'madár',
+        'naposcsibe'
     ],
     '🐦': [
         'Madár',
-        ':bird:'
+        ':bird:',
+        'állat'
     ],
     '🐧': [
         'Pingvin',
-        ':penguin:'
+        ':penguin:',
+        'állat',
+        'madár'
     ],
     '🕊️': [
         'Galamb',
         ':Dove:',
         'Békegalamb',
-        ':white:'
+        ':white:',
+        'állat',
+        'béke',
+        'madár',
+        'olajág'
     ],
     '🦅': [
         'Sas',
         ':Eagle:',
-        'Kopasz sas'
+        'Kopasz sas',
+        'állat',
+        'madár'
     ],
     '🦆': [
         'Kacsa',
-        ':Duck:'
+        ':Duck:',
+        'állat',
+        'madár'
     ],
     '🦢': [
         'Hattyú',
         ':swan:',
-        ':white:'
+        ':white:',
+        'állat',
+        'fiatal hattyú',
+        'madár',
+        'rút kiskacsa'
     ],
     '🦉': [
         'Bagoly',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'állat',
+        'bölcs',
+        'madár'
     ],
     '🦚': [
         'Páva',
-        ':peacock:'
+        ':peacock:',
+        'állat',
+        'büszke',
+        'hivalkodó',
+        'madár',
+        'pávakakas',
+        'pávatyúk',
+        'szép madár',
+        'színes',
+        'színpompás'
     ],
     '🦜': [
         'Papagáj',
-        ':parrot:'
+        ':parrot:',
+        'állat',
+        'beszél',
+        'kalóz',
+        'lóri',
+        'madár'
     ],
     '🐸': [
         'Béka',
         ':frog:',
         'Varangy',
         'Békafej',
-        ':green:'
+        ':green:',
+        'állat',
+        'fej'
     ],
     '🐊': [
         'Krokodil',
         ':crocodile:',
         'Alligátor',
         'Kroki',
-        ':green:'
+        ':green:',
+        'állat'
     ],
     '🐢': [
         'Teknős',
         ':turtle:',
         'Teknősbéka',
-        ':green:'
+        ':green:',
+        'állat',
+        'teknőc'
     ],
     '🦎': [
         'Gyík',
         ':lizard:',
         'Gekkó',
-        ':green:'
+        ':green:',
+        'állat',
+        'hüllő'
     ],
     '🐍': [
         'Kígyó',
         ':snake:',
-        'Kígyó'
+        'állat',
+        'állatöv',
+        'csillagjegy',
+        'zodiákus'
     ],
     '🐲': [
         'Sárkányfej',
         ':dragon_face:',
-        'Sárkányfej'
+        'állat',
+        'fantasy',
+        'fej',
+        'mese',
+        'sárkány',
+        'tündérmese'
     ],
     '🐉': [
         'Sárkány',
-        ':dragon:'
+        ':dragon:',
+        'állat',
+        'mese'
     ],
     '🦕': [
         'Szauropoda',
         ':sauropod:',
         'Brachioszaurusz',
         'Brontoszaurusz',
-        'Dinoszaurusz'
+        'Dinoszaurusz',
+        'állat',
+        'brachiosaurus',
+        'brontosaurus',
+        'dínó',
+        'diplodocus',
+        'kihalt',
+        'őslény',
+        'sauropoda'
     ],
     '🦖': [
-        'T-rex',
+        'T. rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannoszaurusz Rex'
+        'Tyrannoszaurusz Rex',
+        'állat',
+        'dínó',
+        'dinoszaurusz',
+        'kihalt',
+        'őslény',
+        'T-rex',
+        'T.-rex',
+        'Tyrannosaurus',
+        'Tyrannosaurus rex'
     ],
     '🐳': [
         'Fröcskölő bálna',
         ':spouting_whale:',
-        'Cuki bálna'
+        'Cuki bálna',
+        'állat',
+        'bálna',
+        'fej',
+        'fröcskölés'
     ],
     '🐋': [
         'Bálna',
-        ':whale:'
+        ':whale:',
+        'állat',
+        'óceán',
+        'tengerpart'
     ],
     '🐬': [
         'Delfin',
-        ':dolphin:'
+        ':dolphin:',
+        'állat',
+        'flipper',
+        'óceán',
+        'tengerpart'
+    ],
+    '🫍': [
+        'Kardszárnyú delfin',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'bálna',
+        'óceán',
+        'tengeri állat'
     ],
     '🐟': [
         'Hal',
         ':fish:',
-        'Édesvízi hal'
+        'Édesvízi hal',
+        'állat',
+        'állatöv',
+        'csillagjegy',
+        'étel',
+        'halak',
+        'halászat',
+        'halászik',
+        'horoszkóp'
     ],
     '🐠': [
         'Trópusi hal',
         ':tropical_fish:',
         'Hal',
-        'Sárga-kék hal'
+        'Sárga-kék hal',
+        'állat',
+        'díszhal',
+        'trópusi'
     ],
     '🐡': [
         'Gömbhal',
         ':blowfish:',
         'Fugu',
-        'Gömbhal'
+        'állat',
+        'hal'
     ],
     '🦈': [
         'Cápa',
         ':shark:',
-        'Nagy fehér cápa'
+        'Nagy fehér cápa',
+        'állat',
+        'hal'
     ],
     '🐙': [
         'Polip',
-        ':octopus:'
+        ':octopus:',
+        'állat',
+        'óceán',
+        'oktopusz'
     ],
     '🐚': [
         'Csigahéj',
         ':spiral_shell:',
         'Kagylóhéj',
-        'Kagyló'
+        'Kagyló',
+        'spirális',
+        'tengeri csiga',
+        'tengerpart'
     ],
     '🐌': [
         'Csiga',
         ':snail:',
-        'Csiga',
-        'Éti csiga'
+        'Éti csiga',
+        'állat',
+        'lassú'
     ],
     '🦋': [
         'Lepke',
-        ':butterfly:'
+        ':butterfly:',
+        'állat',
+        'pillangó',
+        'rovar',
+        'szép'
     ],
     '🐛': [
         'Bogár',
         ':bug:',
         'Hernyó',
-        'Rovar'
+        'Rovar',
+        'állat',
+        'kukac',
+        'százlábú'
     ],
     '🐜': [
         'Hangya',
         ':ant:',
         'Bogár',
-        'Rovar'
+        'Rovar',
+        'állat',
+        'kert'
     ],
     '🐝': [
         'Háziméh',
@@ -3235,410 +5979,706 @@ emojis_language[lang][4] = {
         'Méh',
         'Poszméh',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'állat',
+        'darázs',
+        'dongó',
+        'méhecske',
+        'rovar',
+        'tavasz',
+        'természet'
     ],
     '🐞': [
         'Katicabogár',
         ':lady_beetle:',
         'Katica',
-        'Katicabogár',
-        'Bogár'
+        'Bogár',
+        'állat',
+        'rovar'
     ],
     '🦗': [
         'Tücsök',
         ':cricket:',
-        'Szöcske'
+        'Szöcske',
+        'állat',
+        'bogár',
+        'ciripel',
+        'rovar',
+        'ugrik'
     ],
     '🕷️': [
         'Pók',
-        ':spider:'
+        ':spider:',
+        'állat',
+        'rovar'
     ],
     '🦂': [
         'Skorpió',
-        ':scorpion:'
+        ':scorpion:',
+        'állat',
+        'állatöv',
+        'csillagjegy'
     ],
     '🦟': [
         'Szúnyog',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'betegség',
+        'csípés',
+        'láz',
+        'malária',
+        'rovar',
+        'vírus'
     ],
     '🦀': [
         'Rák',
         ':crab:',
-        ':red:'
+        ':red:',
+        'állatöv',
+        'csillagjegy'
     ],
     '🦞': [
         'Homár',
-        ':lobster:'
+        ':lobster:',
+        'állat',
+        'ollók',
+        'rák',
+        'rákleves',
+        'tenger gyümölcsei',
+        'tengeri étel'
     ],
     '🦐': [
         'Garnélarák',
         ':shrimp:',
-        'Garnélarák'
+        'étel',
+        'kicsi',
+        'rák',
+        'tengeri'
     ],
     '🦑': [
         'Tintahal',
-        ':squid:'
+        ':squid:',
+        'állat',
+        'étel'
     ],
     '🦧': [
         'Orángután',
-        ':orangutan:'
+        ':orangutan:',
+        'állat',
+        'emberszabású majom',
+        'majom',
+        'orangután'
     ],
     '🦥': [
         'Lajhár',
-        ':sloth:'
+        ':sloth:',
+        'lassú',
+        'lusta'
     ],
     '🦦': [
         'Vidra',
-        ':otter:'
+        ':otter:',
+        'halászó',
+        'játékos'
     ],
     '🦨': [
         'Borz',
-        ':skunk:'
+        ':skunk:',
+        'büdös',
+        'bűz',
+        'bűzborz',
+        'bűzös borz',
+        'bűzösborz'
     ],
     '🦬': [
         'Bölény',
-        ':bison:'
+        ':bison:',
+        'állat',
+        'csorda'
     ],
     '🦣': [
         'Mammut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'állat',
+        'gyapjas',
+        'kihalt',
+        'mamut',
+        'nagy',
+        'ormányos'
     ],
     '🦫': [
         'Hód',
-        ':beaver:'
+        ':beaver:',
+        'állat',
+        'fog',
+        'gát'
     ],
     '🐻‍❄️': [
         'Jegesmedve',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'fehér',
+        'medve',
+        'sarkvidék'
     ],
     '🦤': [
         'Dodó',
-        ':dodo:'
+        ':dodo:',
+        'állat',
+        'kihalt',
+        'madár',
+        'Mauritius',
+        'nagy'
     ],
     '🦭': [
         'Fóka',
-        ':seal:'
+        ':seal:',
+        'állat',
+        'oroszlánfóka',
+        'tenger'
     ],
     '🪲': [
         'Bogár',
-        ':beetle:'
+        ':beetle:',
+        'állat',
+        'cserebogár',
+        'rovar'
     ],
     '🪳': [
         'Csótány',
-        ':cockroach:'
+        ':cockroach:',
+        'állat',
+        'kártevő',
+        'rovar',
+        'svábbogár',
+        'undi',
+        'undorító'
     ],
     '🪰': [
         'Légy',
-        ':fly:'
+        ':fly:',
+        'állat',
+        'betegség',
+        'féreg',
+        'kártevő',
+        'rohadás',
+        'rovar'
     ],
     '🪱': [
         'Giliszta',
-        ':worm:'
+        ':worm:',
+        'állat',
+        'féreg',
+        'földigiliszta',
+        'gyűrűs féreg',
+        'gyűrűsféreg',
+        'kukac',
+        'parazita'
     ],
     '🦩': [
         'Flamingó',
-        ':flamingo:'
+        ':flamingo:',
+        'színpompás',
+        'trópusi'
     ],
     '🪹': [
-        'Empty Nest',
+        'Üres fészek',
         ':empty_nest:',
         'Birds',
-        'Főoldal'
+        'Főoldal',
+        'fészek',
+        'fészekrakás'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Fészek tojásokkal',
         ':nest_with_eggs:',
         'Birds',
-        'Főoldal'
+        'Főoldal',
+        'fészek',
+        'fészekrakás',
+        'tojások'
     ],
     '🫏': [
-        'Donkey',
+        'Szamár',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'állat',
+        'csacsi',
+        'emlős',
+        'makacs',
+        'öszvér'
     ],
     '🫎': [
-        'Moose',
+        'Jávorszarvas',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'agancs',
+        'állat',
+        'emlős'
     ],
     '🪿': [
-        'Goose',
+        'Liba',
         ':goose:',
-        ':white:'
+        ':white:',
+        'bolondos',
+        'gágog',
+        'madár',
+        'szárnyas'
     ],
     '🪼': [
-        'Jellyfish',
+        'Medúza',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'csíp',
+        'gerinctelen',
+        'jaj',
+        'kocsonyás',
+        'szúrószerv',
+        'tengeri'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Fekete madár',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'fekete',
+        'holló',
+        'madár',
+        'varjú',
+        'vetési varjú'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Főnix',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'fantasy',
+        'feltámad',
+        'halhatatlan',
+        'reinkarnáció',
+        'tűzmadár',
+        'újjászületés'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Nyíllal átlőtt szív',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'Ámor nyila',
+        'Cupido',
+        'nyíl',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Szív szalaggal',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Ajándék doboz',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'ajándék',
+        'csók',
+        'puszi',
+        'szalag',
+        'szerelem',
+        'szív',
+        'valentin-nap'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Ragyogó szív',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'csillog',
+        'izgatott',
+        'ragyogás',
+        'szív'
     ],
     '💗': [
-        'Growing Heart',
+        'Növekvő szív',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'idegesség',
+        'izgalom',
+        'szív',
+        'szívdobogás'
     ],
     '💓': [
-        'Beating Heart',
+        'Dobogó szív',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'érted dobog a szívem',
+        'szerelem',
+        'szív',
+        'szívdobogás'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Forgó szívek',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'évforduló',
+        'forgás',
+        'szerelem',
+        'szeretlek',
+        'szív'
     ],
     '💕': [
-        'Two Hearts',
+        'Két szív',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'évforduló',
+        'randevú',
+        'randi',
+        'szerelem',
+        'szerelmes szívek',
+        'szeretlek',
+        'szív',
+        'szívek'
     ],
     '💟': [
-        'Heart Decoration',
+        'Szív formájú dekoráció',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'dekoráció',
+        'dísz',
+        'fehér szív',
+        'lila szív',
+        'szív'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Nagy szív alakú felkiáltójel',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'írásjel',
+        'központozás',
+        'szív'
     ],
     '💔': [
-        'Broken Heart',
+        'Összetört szív',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'egyedül',
+        'megszakad a szíve',
+        'összetört',
+        'szakít',
+        'szakítani',
+        'szív',
+        'szomorú'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Gyógyuló szív',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'egészségesebb',
+        'felépülő',
+        'gyógyuló',
+        'javuló',
+        'jól van',
+        'meggyógyuló'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Lángoló szív',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'égő',
+        'lángoló',
+        'szerelem',
+        'szív',
+        'vágy'
     ],
     '❤️': [
-        'I Love You',
+        'Vörös szív',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'piros',
+        'szerelem',
+        'szeretlek',
+        'szív'
     ],
     '🧡': [
-        'Orange Heart',
+        'Narancssárga szív',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'narancssárga',
+        'szív, narancssárga szív, narancssárga'
     ],
     '💛': [
-        'Yellow Heart',
+        'Sárga szív',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'sárga',
+        'szív'
     ],
     '💚': [
-        'Green Heart',
+        'Zöld szív',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'szív',
+        'zöld'
     ],
     '💙': [
-        'Blue Heart',
+        'Kék szív',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'kék',
+        'szív'
     ],
     '💜': [
-        'Purple Heart',
+        'Lila szív',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'lila',
+        'szív'
     ],
     '🖤': [
-        'Black Heart',
+        'Fekete szív',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'fekete',
+        'gonosz',
+        'rossz',
+        'szív'
     ],
     '🤍': [
-        'White Heart',
+        'Fehér szív',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'fehér',
+        'szív'
     ],
     '🤎': [
-        'Brown Heart',
+        'Barna szív',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'barna',
+        'szív'
     ],
     '🩷': [
-        'Pink Heart',
+        'Rózsaszín szív',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'cuki',
+        'rózsaszín',
+        'szerelem',
+        'szív',
+        'tetszik'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Világoskék szív',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'cián',
+        'pávakék',
+        'szív',
+        'világoskék'
     ],
     '🩶': [
-        'Grey Heart',
+        'Szürke szív',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ezüst',
+        'pala',
+        'szív',
+        'szürke'
     ],
     '💯': [
-        'Hundred Points',
+        'Száz pont',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'a+',
+        'aha',
+        'egyértelműen',
+        'egyetértés',
+        'hűséges',
+        'IGAZ',
+        'igazság',
+        'megtartás',
+        'mindenképpen',
+        'mutatás',
+        'remek',
+        'száz',
+        'találat',
+        'teljes',
+        'tökéletes'
     ],
     '💬': [
-        'Speech Balloon',
+        'Szövegbuborék',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'beszéd',
+        'buborék',
+        'gépel',
+        'képregény',
+        'párbeszéd',
+        'sms',
+        'üzenet'
     ],
     '💭': [
-        'Thought Balloon',
+        'Gondolatbuborék',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'álmodozik',
+        'álom',
+        'buborék',
+        'felhő',
+        'gondol',
+        'gondolat',
+        'gondolkozik',
+        'képregény',
+        'ötlet'
     ],
     '💤': [
-        'Zzz',
+        'Alvás',
         ':zzz:',
         'Bedtime',
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'álmos',
+        'alszik',
+        'éjszaka',
+        'fáradt',
+        'jó éjszakát',
+        'képregény',
+        'zzz'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Pikk szín',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'francia kártya',
+        'játék',
+        'kártya',
+        'pikk',
+        'szín'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Kőr szín',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'francia kártya',
+        'játék',
+        'kőr',
+        'szín',
+        'szív'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Káró szín',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'francia kártya',
+        'játék',
+        'káró',
+        'piros rombusz',
+        'rombusz',
+        'szín'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Treff szín',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'francia kártya',
+        'játék',
+        'szín',
+        'treff'
     ],
     '🏧': [
-        'ATM Sign',
+        'ATM-jel',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'automata',
+        'bank',
+        'bankautomata',
+        'készpénz',
+        'kiadó',
+        'pénzfelvétel'
     ],
     '🎧': [
-        'Headphone',
+        'Fülhallgató',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'zenehallgatás'
     ],
     '🎵': [
-        'Musical Note',
+        'Hangjegy',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'dallam',
+        'hang',
+        'zene'
     ],
     '🎶': [
         'Hangjegyek',
@@ -3646,7 +6686,8 @@ emojis_language[lang][5] = {
         'Zene',
         'Zenei hangok',
         'Éneklés',
-        'Több hangjegy'
+        'Több hangjegy',
+        'hangjegy'
     ],
     '🔔': [
         'Harang',
@@ -3654,56 +6695,93 @@ emojis_language[lang][5] = {
         'Liberty Bell',
         'Csengő',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'szünet',
+        'templom'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Áthúzott harang',
         ':bell_with_slash:',
         'Értesítések',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'csengő',
+        'harang',
+        'nem',
+        'nem csörög',
+        'néma',
+        'némítás',
+        'némított',
+        'tilos',
+        'tiltott'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Hangszóró',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'hangerő'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Bekapcsolt hangszóró',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'hang',
+        'hangerő',
+        'hangszóró',
+        'közepes'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Hangos hangszóró',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'hangos',
+        'hangszóró',
+        'nagy hangerő',
+        'zene'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Elnémított hangszóró',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'csendes',
+        'hangerő',
+        'hangszóró',
+        'néma',
+        'némított'
     ],
     '📢': [
-        'Loudspeaker',
+        'Hangosbeszélő',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'hangos',
+        'kikiált',
+        'közhírré tesz',
+        'közlemények',
+        'megafon'
     ],
     '⛔': [
-        'No Entry',
+        'Behajtani tilos',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'behajtás',
+        'forgalom',
+        'közlekedési tábla',
+        'KRESZ-tábla',
+        'nincs behajtás',
+        'tilos',
+        'tiltott'
     ],
     '🚫': [
-        'Prohibited',
+        'Tilos',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +6789,1047 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'behajtani tilos',
+        'behajtás',
+        'frogalom',
+        'közlekedési tábla',
+        'KRESZ-tábla',
+        'nincs behajtás',
+        'tábla',
+        'tiltott'
     ],
     '🚳': [
-        'No Bicycles',
+        'Kerékpározni tilos',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bicikli',
+        'kerékpár',
+        'tilos',
+        'tiltott'
     ],
     '🚭': [
-        'No Smoking',
+        'Dohányozni tilos',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'cigaretta',
+        'dohányzás',
+        'tilos',
+        'tiltott'
     ],
     '🚯': [
-        'No Littering',
+        'Szemetelni tilos',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'szemét',
+        'szemetelés',
+        'tilos',
+        'tiltott'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Nem ivóvíz',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'ivás',
+        'ivóvíz',
+        'nem',
+        'nem iható',
+        'tilos',
+        'tiltott',
+        'víz'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Nem gyalogos zóna',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'gyalog',
+        'gyalogos',
+        'tilos',
+        'tiltott'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        '18 év alatt tilos',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        '18-as karika',
+        'kiskorú',
+        'korhatár',
+        'szám',
+        'tilos',
+        'tiltás',
+        'tiltott',
+        'tizennyolc'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Mobiltelefon használata tilos',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'mobil',
+        'mobiltelefon',
+        'telefon',
+        'tilos',
+        'tiltott'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioaktív',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'jel',
+        'nukleáris veszély',
+        'sugárzás',
+        'veszély'
     ],
     '☣️': [
-        'Biohazard',
+        'Biológiai veszély',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'biológiai',
+        'jel',
+        'veszély'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Felfelé mutató nyíl',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'égtáj',
+        'észak',
+        'felfelé',
+        'gomb',
+        'irány',
+        'nyíl'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Jobbra felfelé mutató nyíl',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'égtáj',
+        'északkelet',
+        'felfelé',
+        'irány',
+        'nyíl'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Jobbra mutató nyíl',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'égtáj',
+        'irány',
+        'jobbra',
+        'kelet',
+        'nyíl'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Jobbra lefelé mutató nyíl',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'délkelet',
+        'égtáj',
+        'irány',
+        'nyíl'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Lefelé mutató nyíl',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'dél',
+        'égtáj',
+        'irány',
+        'lefelé',
+        'nyíl'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Balra lefelé mutató nyíl',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'délnyugat',
+        'égtáj',
+        'irány',
+        'nyíl'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Balra mutató nyíl',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'balra',
+        'égtáj',
+        'irány',
+        'nyíl',
+        'nyugat'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Balra felfelé mutató nyíl',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'égtáj',
+        'északnyugat',
+        'irány',
+        'nyíl'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Fel-le mutató nyíl',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'kétirányú nyíl',
+        'nyíl'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Balra-jobbra mutató nyíl',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'kétirányú nyíl',
+        'nyíl'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Balra görbülő jobb nyíl',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'nyíl'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Jobbra görbülő bal nyíl',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'nyíl'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Felfelé görbülő jobb nyíl',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'nyíl'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Lefelé görbülő jobb nyíl',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'lefelé',
+        'nyíl'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Óramutató járásával megegyező irányú függőleges nyilak',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'frissítés gomb',
+        'nyíl',
+        'óramutató járásával megegyező',
+        'újratöltés'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Óramutató járásával ellentétes irányú nyilak gombja',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'csavar',
+        'frissítés',
+        'frissítés gomb',
+        'megint',
+        'nyíl',
+        'óramutató járásával ellentétes',
+        'teker',
+        'újból'
     ],
     '🔙': [
-        'Back Arrow',
+        'Vissza nyíl',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'nyíl',
+        'visszafelé'
     ],
     '🔚': [
-        'End Arrow',
+        'Vége nyíl',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'nyíl',
+        'vége'
     ],
     '🔛': [
-        'On! Arrow',
+        'Bekapcsolva nyíl',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'bekapcsolva',
+        'jelzés',
+        'nyíl'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Hamarosan nyíl',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'hamarosan',
+        'jön',
+        'nyíl',
+        'pill.'
     ],
     '🔝': [
-        'Top Arrow',
+        'Csúcsra nyíl',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'felfelé',
+        'nyíl'
     ],
     '🛐': [
-        'Place of Worship',
+        'Imahely',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'ima',
+        'imád',
+        'imádkozik',
+        'vallás'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Atom szimbólum',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateista',
+        'atom'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindu',
+        'vallás'
     ],
     '✡️': [
-        'Star of David',
+        'Dávid-csillag',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'csillag',
+        'Dávid',
+        'Izrael',
+        'vallás',
+        'zsidó'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Dharma-kerék',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'buddha',
+        'buddhista',
+        'buddhizmus',
+        'kerék',
+        'vallás'
     ],
     '☯️': [
-        'Yin Yang',
+        'Jin-jang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'jang',
+        'jin',
+        'tao',
+        'taoizmus',
+        'vallás'
     ],
     '✝️': [
-        'Latin Cross',
+        'Latin kereszt',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'kereszt',
+        'kereszténység',
+        'vallás'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Ortodox kereszt',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'kereszt',
+        'keresztény',
+        'kereszténység',
+        'vallás'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Csillag és félhold',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'iszlám',
+        'muszlim',
+        'vallás'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Békejel',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'béke',
+        'békés',
+        'szimbólum'
     ],
     '🕎': [
-        'Menorah',
+        'Menóra',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'gyertyatartó',
+        'hanuka',
+        'judaizmus',
+        'vallás',
+        'zsidó'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Hatágú csillag ponttal',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'csillag',
+        'judaizmus',
+        'szerencse',
+        'vallás',
+        'zsidó'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'szikh',
+        'vallás'
+    ],
+    '⏸️': [
+        'Szüneteltetés gomb',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'dupla vonal',
+        'függőleges',
+        'gomb',
+        'szünet'
+    ],
+    '⏺️': [
+        'Felvétel gomb',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'felvétel',
+        'gomb',
+        'kör'
     ],
     '♈': [
         'Kos',
         ':aries:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'kos csillagjegy'
     ],
     '♉': [
         'Bika',
         ':taurus:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'bika csillagjegy'
     ],
     '♊': [
         'Ikrek',
         ':gemini:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'ikrek csillagjegy'
     ],
     '♋': [
         'Rák',
         ':cancer:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'csillagjegy'
     ],
     '♌': [
         'Oroszlán',
         ':leo:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'oroszlán csillagjegy'
     ],
     '♍': [
         'Szűz',
         ':virgo:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'szűz csillagjegy'
     ],
     '♎': [
         'Mérleg',
         ':libra:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'mérleg csillagjegy'
     ],
     '♏': [
         'Skorpió',
         ':scorpio:',
         ':zodiac:',
-        'Skorpió',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'skorpió csillagjegy'
     ],
     '♐': [
         'Nyilas',
         ':sagittarius:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'nyilas csillagjegy'
     ],
     '♑': [
         'Bak',
         ':capricorn:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'bak csillagjegy'
     ],
     '♒': [
         'Vízöntő',
         ':aquarius:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'vízöntő csillagjegy'
     ],
     '♓': [
         'Halak',
         ':pisces:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'halak csillagjegy'
     ],
     '⛎': [
         'Kígyótartó',
         ':ophiuchus:',
         ':zodiac:',
         'Horoszkóp',
-        ':purple:'
+        ':purple:',
+        'csillagjegy',
+        'kígyó'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Következő szám gomb',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'következő jelenet',
+        'következő szám',
+        'nyíl'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Legutóbbi szám gomb',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'előző jelenet',
+        'előző szám',
+        'nyíl'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Lejátszás vagy szünet gomb',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'lejátszás',
+        'szüneteltetés'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Véletlenszerű lejátszás gomb',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'egymást keresztező nyilak',
+        'nyíl',
+        'nyilak'
     ],
     '🔁': [
-        'Repeat Button',
+        'Ismétlés gomb',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'ismétlés',
+        'megint',
+        'nyíl',
+        'nyilak',
+        'óra járásának megfelelően',
+        'újból',
+        'újra'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Egy szám ismétlése gomb',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'ismétlés egyszer',
+        'még egyszer',
+        'nyíl',
+        'nyilak',
+        'óra járásának irányában',
+        'óra járásának megegyezően',
+        'óra járásának megfelelően',
+        'újra'
     ],
     '▶️': [
-        'Play Button',
+        'Lejátszás gomb',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'jobbra nyíl',
+        'lejátszás',
+        'nyíl'
     ],
     '◀️': [
-        'Reverse Button',
+        'Visszajátszás gomb',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'balra nyíl',
+        'gomb',
+        'háromszög',
+        'nyíl',
+        'vissza'
     ],
     '🔼': [
-        'Upwards Button',
+        'Felfelé gomb',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'nyíl',
+        'piros'
     ],
     '🔽': [
-        'Downwards Button',
+        'Lefelé gomb',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'lefelé',
+        'nyíl',
+        'piros'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Előretekerés gomb',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dupla nyíl',
+        'előre',
+        'gyors tekerés'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Visszatekerés gomb',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dupla nyíl',
+        'gyors tekerés',
+        'vissza'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Gyors felfelé gomb',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dupla',
+        'gomb',
+        'nyíl'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Gyors lefelé gomb',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'lefelé',
+        'nyíl',
+        'piros'
     ],
     '⏹️': [
-        'Stop Button',
+        'Leállítás gomb',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'leállítás',
+        'négyzet'
     ],
     '⏏️': [
-        'Eject Button',
+        'Lemez kiadása gomb',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'gomb',
+        'kiadás'
     ],
     '🎦': [
-        'Cinema',
+        'Mozi',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'kamera'
     ],
     '📶': [
-        'Antenna Bars',
+        'Antennasávok',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'antenna',
+        'mobil',
+        'mobiltelefon',
+        'térerő'
     ],
     '✖️': [
-        'Multiply',
+        'Szorzás',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'jel',
+        'mégse',
+        'vastag szorzásjel',
+        'x'
     ],
     '➕': [
-        'Plus',
+        'Plusz',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'jel',
+        'matek',
+        'matematika',
+        'meg',
+        'pluszjel',
+        'vastag pluszjel'
     ],
     '➖': [
-        'Minus',
+        'Mínusz',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'gondolatjel',
+        'jel',
+        'kivonás jel',
+        'matematika',
+        'vastag mínuszjel'
     ],
     '➗': [
-        'Divide',
+        'Osztás',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'jel',
+        'matematika',
+        'vastag osztásjel'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Vastag egyenlőségjel',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'egyenlőség',
+        'egyenlőségjel',
+        'matematika'
     ],
     '♾️': [
-        'Infinity',
+        'Végtelen',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'korlátlan',
+        'örökké',
+        'univerzális'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Dupla felkiáltójel',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        'felkiáltás',
+        'felkiáltójel',
+        'írásjel',
+        'központozás'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Felkiáltójel kérdőjellel',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        'felkiáltás',
+        'írásjel',
+        'kérdés',
+        'kérdőjel',
+        'központozás'
     ],
     '❓': [
-        'Question Mark',
+        'Piros kérdőjel',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        'írásjel',
+        'kérdés',
+        'kérdőjel',
+        'központozás'
     ],
     '❔': [
-        'White Question Mark',
+        'Fehér kérdőjel',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '?',
+        'fehér',
+        'írásjel',
+        'kérdés',
+        'kérdőjel',
+        'központozás'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Piros felkiáltójel',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        'felkiáltás',
+        'felkiáltójel',
+        'írásjel',
+        'központozás'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Fehér felkiáltójel',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '!',
+        'fehér',
+        'felkiáltás',
+        'felkiáltójel',
+        'írásjel',
+        'központozás'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Nagy, vastag kör',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'alakzat',
+        'kör',
+        'nagy',
+        'o',
+        'piros kör',
+        'vastag kör'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Jelölőnégyzet pipával',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        'kész',
+        'kipipál',
+        'négyzet',
+        'pipa',
+        'szavazás'
     ],
     '✔️': [
-        'Check Mark',
+        'Vastag pipa',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        'jel',
+        'kész',
+        'pipa'
     ],
     '❌': [
-        'Cross Mark',
+        'Áthúzásjel',
         ':cross_mark:',
         'Kereszt',
         'X',
-        ':red:'
+        ':red:',
+        'jel',
+        'mégse',
+        'szorzás'
     ],
     '✅': [
-        'Check Mark Button',
+        'Vastag fehér pipa',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        'jel',
+        'kész',
+        'pipa'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Áthúzásjel gomb',
         ':cross_mark_button:',
         'Kereszt',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        'bekeretezett',
+        'jel',
+        'négyzet',
+        'szoroz',
+        'szorzás'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Gombfej: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +7837,308 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'gombfej'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Gombfej: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'gombfej'
     ],
     '0️⃣': [
-        'Number 0',
+        'Gombfej: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'gombfej',
+        'nulla'
     ],
     '1️⃣': [
-        'Number 1',
+        'Gombfej: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'egy',
+        'gombfej'
     ],
     '2️⃣': [
-        'Number 2',
+        'Gombfej: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'gombfej',
+        'kettő'
     ],
     '3️⃣': [
-        'Number 3',
+        'Gombfej: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'gombfej',
+        'három'
     ],
     '4️⃣': [
-        'Number 4',
+        'Gombfej: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'gombfej',
+        'négy'
     ],
     '5️⃣': [
-        'Number 5',
+        'Gombfej: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'gombfej',
+        'öt'
     ],
     '6️⃣': [
-        'Number 6',
+        'Gombfej: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'gombfej',
+        'hat'
     ],
     '7️⃣': [
-        'Number 7',
+        'Gombfej: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'gombfej',
+        'hét'
     ],
     '8️⃣': [
-        'Number 8',
+        'Gombfej: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'gombfej',
+        'nyolc'
     ],
     '9️⃣': [
-        'Number 9',
+        'Gombfej: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'gombfej',
+        'kilenc'
     ],
     '🔟': [
-        'Number 10',
+        'Gombfej: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'gombfej'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Latin nagybetűs bevitel',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'betűk',
+        'bevitel',
+        'latin',
+        'nagybetűs'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Latin kisbetűs bevitel',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'betűk',
+        'bevitel',
+        'kisbetűs',
+        'latin'
     ],
     '🔢': [
-        'Input Numbers',
+        'Számbevitel',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'bevitel',
+        'számok'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Szimbólumok bevitele',
         ':input_symbols:',
         'Szimbólumok',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        'bevitel',
+        'szimbólum'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Latin betűk bevitele',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'betűk',
+        'bevitel',
+        'gomb',
+        'latin'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'A gomb (vércsoport)',
         ':a_blood:',
         'Blood Type A',
         'A betű',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'a',
+        'gomb',
+        'vércsoport',
+        'vértípus'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'AB gomb (vércsoport)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'ab',
+        'ab gomb',
+        'vércsoport',
+        'vértípus'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'B gomb (vércsoport)',
         ':b_blood:',
         'B betű',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'gomb',
+        'vércsoport',
+        'vértípus'
     ],
     '🆑': [
-        'CL Button',
+        'CL gomb',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'bekeretezett „cl” rövidítés',
+        'cl',
+        'gomb'
     ],
     '🆒': [
-        'Cool Button',
+        'COOL gomb',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'bekeretezett „cool” szó',
+        'cool',
+        'gomb',
+        'laza'
     ],
     '🆓': [
-        'Free Button',
+        'FREE gomb',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'bekeretezett „free” szó',
+        'ingyen',
+        'ingyenes',
+        'szabad'
     ],
     'ℹ️': [
-        'Information',
+        'Információforrás',
         ':info_button:',
         'Információ',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'i',
+        'tájékoztatás'
     ],
     '🆔': [
-        'ID Button',
+        'ID gomb',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'azonosítás',
+        'bekeretezett „id” rövidítés',
+        'identitás'
     ],
     '🆕': [
-        'New Button',
+        'NEW gomb',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'bekeretezett „new” szó',
+        'gomb',
+        'új'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        '0 gomb (vércsoport)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'O betű',
-        ':red:'
+        ':red:',
+        'gomb',
+        'vércsoport',
+        'vértípus'
     ],
     '🆗': [
-        'OK Button',
+        'OK gomb',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'bekeretezett „ok” szó',
+        'rendben'
     ],
     '🅿️': [
-        'P Button',
+        'P gomb',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'P betű',
-        ':blue:'
+        ':blue:',
+        'parkolás',
+        'parkoló'
     ],
     '🆘': [
-        'SOS Button',
+        'SOS gomb',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +8146,432 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Súgó',
-        ':red:'
+        ':red:',
+        'gomb',
+        'segélykérés',
+        'segítség'
     ],
     '🆙': [
-        'Up! Button',
+        'UP! gomb',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        '„up!” gomb',
+        'fel',
+        'jel'
     ],
     '🆚': [
-        'Vs Button',
+        'VS gomb',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'bekeretezett „vs” rövidítés',
+        'ellen',
+        'ellenfél',
+        'kontra',
+        'szemben',
+        'versus',
+        'vs'
     ],
     '🆖': [
-        'NG Button',
+        'NG gomb',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'bekeretezett „ng” rövidítés',
+        'gomb',
+        'ng'
     ],
     '🔴': [
-        'Red Circle',
+        'Piros kör',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'alakzat',
+        'kör',
+        'piros'
     ],
     '🟠': [
-        'Orange Circle',
+        'Narancssárga kör',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'kör',
+        'narancssárga'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Sárga kör',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'kör',
+        'sárga'
     ],
     '🟢': [
-        'Green Circle',
+        'Zöld kör',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'kör',
+        'zöld'
     ],
     '🔵': [
-        'Blue Circle',
+        'Kék kör',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'alakzat',
+        'kék',
+        'kör'
     ],
     '🟣': [
-        'Purple Circle',
+        'Lila kör',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'kör',
+        'lila'
     ],
     '🟤': [
-        'Brown Circle',
+        'Barna kör',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'barna',
+        'kör'
     ],
     '⚫': [
-        'Black Circle',
+        'Fekete kör',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'alakzat',
+        'geometriai',
+        'kör'
     ],
     '⚪': [
-        'White Circle',
+        'Fehér kör',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'alakzat',
+        'kör'
     ],
     '🟥': [
-        'Red Square',
+        'Vörös négyzet',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'négyzet',
+        'piros',
+        'vörös'
     ],
     '🟧': [
-        'Orange Square',
+        'Narancssárga négyzet',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'narancssárga',
+        'négyzet'
     ],
     '🟨': [
-        'Yellow Square',
+        'Sárga négyzet',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'négyzet',
+        'sárga'
     ],
     '🟩': [
-        'Green Square',
+        'Zöld négyzet',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'négyzet',
+        'zöld'
     ],
     '🟦': [
-        'Blue Square',
+        'Kék négyzet',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'kék',
+        'négyzet'
     ],
     '🟪': [
-        'Purple Square',
+        'Lila négyzet',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'lila',
+        'négyzet'
     ],
     '🟫': [
-        'Brown Square',
+        'Barna négyzet',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'barna',
+        'négyzet'
     ],
     '⬛': [
-        'Black Large Square',
+        'Nagy fekete négyzet',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'alakzat',
+        'geometria',
+        'négyzet'
     ],
     '⬜': [
-        'White Large Square',
+        'Nagy fehér négyzet',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'geometria',
+        'négyzet'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Közepes fekete négyzet',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'fekete négyzet',
+        'geometria',
+        'négyzet'
     ],
     '◻️': [
-        'White Medium Square',
+        'Közepes fehér négyzet',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'alakzat',
+        'geometria',
+        'négyzet'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Kis-közepes fekete négyzet',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'alakzat',
+        'fekete',
+        'geometria',
+        'négyzet'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Kis-közepes fehér négyzet',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'alakzat',
+        'geometria',
+        'négyzet'
     ],
     '▪️': [
-        'Black Small Square',
+        'Kis fekete négyzet',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'alakzat',
+        'fekete négyzet',
+        'geometria',
+        'négyzet'
     ],
     '▫️': [
-        'White Small Square',
+        'Kis fehér négyzet',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'alakzat',
+        'geometria',
+        'négyzet'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Rombusz ponttal',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'alakzat',
+        'geometriai',
+        'gyémánt ponttal',
+        'képregény',
+        'rombusz'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Nagy narancssárga rombusz',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'alakzat',
+        'geometria',
+        'narancs',
+        'rombusz'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Nagy kék rombusz',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'alakzat',
+        'geometria',
+        'kék',
+        'rombusz'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Kis narancssárga rombusz',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'alakzat',
+        'geometria',
+        'narancs',
+        'rombusz'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Kis kék rombusz',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'alakzat',
+        'geometria',
+        'kék',
+        'rombusz'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Fölfelé mutató piros háromszög',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'alakzat',
+        'felfelé',
+        'felfelé mutató piros háromszög',
+        'geometriai alakzat',
+        'háromszög',
+        'piros'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Lefelé mutató piros háromszög',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'alakzat',
+        'geometriai',
+        'háromszög',
+        'lefelé',
+        'piros'
     ],
     '🔳': [
-        'White Square Button',
+        'Fehér, négyzet alakú gomb',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'alakzat',
+        'bekeretezett',
+        'fehér',
+        'geometriai',
+        'gomb',
+        'négyzet',
+        'négyzet alakú gomb'
     ],
     '🔲': [
-        'Black Square Button',
+        'Fekete, négyzet alakú gomb',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'fekete',
+        'gomb',
+        'négyzet',
+        'négyzet alakú gomb'
     ],
     '©️': [
-        'Copyright',
+        'Copyright (szerzői jog által védett)',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        'szerzői jog',
+        'védett'
     ],
     '®️': [
-        'Registered',
+        'Registered (bejegyzett)',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        'bejegyzett',
+        'védjegy'
     ],
     '™️': [
-        'Trade Mark',
+        'Védjegy',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'bejegyzett védjegy',
+        'tm'
     ],
     '🛅': [
-        'Left Luggage',
+        'Csomagmegőrző',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'csomag',
+        'megőrzés',
+        'poggyász',
+        'poggyászmegőrző'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Poggyászfelvétel',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'csomag',
+        'felvétel',
+        'poggyász',
+        'repülő',
+        'utazás'
     ],
     '🛃': [
-        'Customs',
+        'Vám',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'ellenőrzés',
+        'poggyász átvizsgálása',
+        'vizsgálat'
     ],
     '🛂': [
-        'Passport Control',
+        'Útlevél-ellenőrzés',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'ellenőrzés',
+        'utazás',
+        'útlevél'
     ],
     '🛜': [
-        'Wireless',
+        'Vezeték nélküli',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'hálózat',
+        'hotspot',
+        'internet',
+        'kapcsolat',
+        'okostelefon',
+        'router',
+        'számítógép',
+        'szélessávú',
+        'wlan'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Ivóvíz',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'fogyasztható víz',
+        'iható',
+        'víz'
     ],
     '🇦': [
         'A betű',
@@ -5061,38 +8733,59 @@ emojis_language[lang][5] = {
         'Szerelmes levél',
         ':love_letter:',
         'Levél szívecskével',
-        'Szerelmes üzenet'
+        'Szerelmes üzenet',
+        'levél',
+        'romantika',
+        'szerelem',
+        'szív'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Szemét a kukában szimbólum',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'környezettudatosság',
+        'szemét',
+        'szemetes'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Kerekesszék',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'akadálymentesség',
+        'mozgássérült',
+        'rokkant'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Férfimosdó',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'férfi mosdó',
+        'férfiak',
+        'mosdó',
+        'toalett',
+        'vécé',
+        'wc'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Női mosdó',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'mosdó',
+        'nők',
+        'toalett',
+        'vécé',
+        'wc'
     ],
     '🚻': [
         'Mosdó',
@@ -5100,286 +8793,449 @@ emojis_language[lang][5] = {
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'toalett',
+        'vécé',
+        'WC'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Baba szimbólum',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'kisbaba',
+        'pelenkázó'
     ],
     '🚾': [
-        'Water Closet',
+        'Toalett',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'mellékhelyiség',
+        'mosdó',
+        'vécé'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Figyelmeztetés',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'figyelem'
     ],
     '🚸': [
-        'Children Crossing',
+        'Átkelő gyermekek',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'gyalogos-átkelőhely',
+        'gyalogosok',
+        'gyermekek',
+        'iskola',
+        'közlekedési tábla',
+        'KRESZ-tábla'
     ],
     '🔅': [
         'Alacsony fényerő szimbólum',
         ':low_brightness_symbol:',
         'Sötétítés gomb',
-        'Fényerő csökkentése'
+        'Fényerő csökkentése',
+        'fényerő',
+        'sötétítés'
     ],
     '🔆': [
         'Nagy fényerősség szimbólum',
         ':high_brightness_symbol:',
         'Fényerő növelése',
-        'Fényerő gomb'
+        'Fényerő gomb',
+        'fényerő',
+        'világosítás',
+        'világosítás gomb'
     ],
     '📳': [
-        'Vibration Mode',
+        'Rezgő mód',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'mobil',
+        'mobiltelefon',
+        'rádiótelefon',
+        'rezgés',
+        'telefon',
+        'tiltott'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Mobiltelefon kikapcsolva',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'kikapcsolva',
+        'mobil',
+        'mobiltelefon',
+        'rádiótelefon',
+        'telefon',
+        'tiltott'
     ],
     '〰️': [
-        'Wave',
+        'Hullámos gondolatjel',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'gondolatjel',
+        'hullám',
+        'hullámos',
+        'központozás',
+        'víz'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Pénzváltás',
+        ':currency_exchange:',
+        'átváltás',
+        'bank',
+        'pénz',
+        'pénzváltó',
+        'valuta'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Vastag dollárjel',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'dollár',
+        'fizet',
+        'pénz',
+        'pénznem'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Újrahasznosítás szimbólum',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'újra',
+        'újrahasznosítás'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Háromágú szigony',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'embléma',
+        'hajó',
+        'horgony',
+        'jel',
+        'szigony',
+        'vasmacska'
     ],
     '📛': [
-        'Name Badge',
+        'Kitűző',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'jelvény',
+        'név',
+        'névjegytábla'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'A kezdő japán szimbóluma',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'japán',
+        'kezdő',
+        'levél',
+        'sárga',
+        'zöld'
     ],
     '➰': [
-        'Curly Loop',
+        'Hurok',
         ':curly_loop:',
         'Curling Loop',
         'Loop'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Dupla hurok',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'dupla',
+        'hurok'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Részelválasztó',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'jel',
+        'rész',
+        'választó'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Nyolcágú csillag',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        'csillag'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Nyolcas csillag',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        'csillag',
+        'nyolcágú csillag'
     ],
     '❇️': [
-        'Sparkle',
+        'Szikra',
         ':sparkle:',
         ':green:'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'Bekarikázott M betű',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metró',
-        ':blue:'
+        ':blue:',
+        'kör',
+        'm'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Japán „itt” gomb',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        '„itt”',
+        'bekeretezett „itt” katakana',
+        'japán',
+        'katakana'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Japán „szervizdíj” gomb',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        '„szervizdíj”',
+        '„szervízköltség”',
+        'bekeretezett „szervízköltség” katakana',
+        'japán',
+        'katakana'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Japán „havi összeg” gomb',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '„havi összeg”',
+        'bekeretezett „havi összeg” képírásjel',
+        'gomb',
+        'havi összeg',
+        'japán',
+        'képírásjel'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Japán „nem ingyenes” gomb',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        '„nem ingyenes”',
+        'bekeretezett „nem díjmentes” képírásjel',
+        'fizetős',
+        'gomb',
+        'japán',
+        'képírásjel',
+        'nem díjmentes'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Japán „foglalt” gomb',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '„foglalt”',
+        'bekeretezett „foglalt” képírásjel',
+        'foglalt',
+        'japán',
+        'képírásjel'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Japán „alkalmi vétel” gomb',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        '„alkalmi vétel”',
+        'alku',
+        'bekarikázott „alku” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Japán „engedmény” gomb',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        '„engedmény”',
+        'bekeretezett „engedmény” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Japán „ingyenes” gomb',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        '“díjmentes”',
+        '„ingyenes”',
+        'bekeretezett “díjmentes” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Japán „tiltott” gomb',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        '„tiltott”',
+        'bekeretezett „tiltás” képírásjel',
+        'japán',
+        'képírásjel',
+        'tilos'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Japán „elfogadás” gomb',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        '„elfogadás”',
+        '„elfogadható”',
+        'bekarikázott „elfogadás” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Japán „alkalmazás” gomb',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        '„alkalmazás”',
+        'bekeretezett „alkalmazás” képírásjel',
+        'gomb',
+        'japán',
+        'képírásjel'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Japán „minimális pontszám” gomb',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        '„minimális pontszám”',
+        'bekeretezett „megfelelt” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Japán „megüresedés” gomb',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        '„megüresedés”',
+        'bekeretezett „üres” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Japán „gratuláció” gomb',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        '„gratuláció”',
+        'bekarikázott „gratuláció” képírásjel',
+        'gratuláció',
+        'gratulálok',
+        'japán',
+        'képírásjel'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Japán „titok” gomb',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '„titok”',
+        'bekarikázott „titok” képírásjel',
+        'japán',
+        'képírásjel',
+        'titok'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Japán „működik” gomb',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        '„működik”',
+        'bekeretezett „működik” képírásjel',
+        'gomb',
+        'japán',
+        'képírásjel',
+        'nyitva'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Japán „megtelt” gomb',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        '„megtelt”',
+        'bekeretezett „teli” képírásjel',
+        'japán',
+        'képírásjel'
     ],
     '🔘': [
         'Rádiógomb',
-        ':radio_button:'
+        ':radio_button:',
+        'gomb',
+        'választó',
+        'választógomb'
     ],
     '🛑': [
         'Stop tábla',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'nyolcszög',
+        'stop',
+        'stoptábla'
     ],
     '⚕️': [
         'Orvosi szimbólum',
@@ -5387,29 +9243,46 @@ emojis_language[lang][5] = {
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'Aszklépiosz',
+        'bot',
+        'gyógyszer',
+        'gyógyszertár',
+        'kígyó',
+        'orvos',
+        'orvoslás',
+        'patika'
     ],
     '🛗': [
         'Felvonó',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'akadálymentesítés'
     ],
     '⚧️': [
         'Transzgender szimbólum',
-        ':transgender_sign:'
+        ':transgender_sign:',
+        'transznemű',
+        'transznemű szimbólum'
     ],
     '♂️': [
         'Férfi jel',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'férfi',
+        'férfi nem jelképe',
+        'nem'
     ],
     '♀️': [
         'Nő jel',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'nem',
+        'női',
+        'női nem jelképe'
     ]
 };
 /*food and drinks*/
@@ -5418,52 +9291,89 @@ emojis_language[lang][6] = {
         'Szőlőszemek',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'szőlő'
     ],
     '🍈': [
         'Dinnye',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'sárgadinnye'
     ],
     '🍉': [
         'Görögdinnye',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'dinnye',
+        'étel',
+        'gyümölcs',
+        'növény'
     ],
     '🍊': [
         'Mandarin',
         ':tangerine:',
-        'Mandarin',
-        ':orange:'
+        ':orange:',
+        'c-vitamin',
+        'gyümölcs',
+        'narancs',
+        'nektarin',
+        'növény'
     ],
     '🍋': [
         'Citrom',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'citrusféle',
+        'étel',
+        'gyümölcs',
+        'keserű',
+        'növény'
     ],
     '🍌': [
         'Banán',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'gyümölcs',
+        'kálium'
     ],
     '🍍': [
         'Ananász',
-        ':pineapple:'
+        ':pineapple:',
+        'étel',
+        'gyümölcs',
+        'növény'
     ],
     '🥭': [
         'Mangó',
-        ':mango:'
+        ':mango:',
+        'déligyümölcs',
+        'étel',
+        'gyümölcs',
+        'trópusi'
     ],
     '🍎': [
         'Piros alma',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'alma',
+        'egészség',
+        'érett',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'piros'
     ],
     '🍏': [
         'Zöldalma',
@@ -5471,11 +9381,20 @@ emojis_language[lang][6] = {
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'alma',
+        'egészség',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'zöld'
     ],
     '🍐': [
         'Körte',
-        ':pear:'
+        ':pear:',
+        'étel',
+        'gyümölcs',
+        'növény'
     ],
     '🍑': [
         'Barack',
@@ -5483,19 +9402,31 @@ emojis_language[lang][6] = {
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'őszibarack'
     ],
     '🍒': [
         'Cseresznye',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'étel',
+        'gyümölcs',
+        'meggy',
+        'növény'
     ],
     '🍓': [
         'Eper',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'étel',
+        'gyümölcs',
+        'növény',
+        'szamóca'
     ],
     '🥝': [
         'Kiwi gyümölcs',
@@ -5503,22 +9434,36 @@ emojis_language[lang][6] = {
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'étel',
+        'gyümölcs',
+        'kivi'
     ],
     '🍅': [
         'Paradicsom',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'étel',
+        'növény',
+        'zöldség'
     ],
     '🥥': [
         'Kókusz',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'étel',
+        'gyümölcs',
+        'kókuszdió',
+        'növény',
+        'pálma',
+        'piña colada'
     ],
     '🥑': [
         'Avokádó',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'étel',
+        'gyümölcs'
     ],
     '🍆': [
         'Padlizsán',
@@ -5527,18 +9472,27 @@ emojis_language[lang][6] = {
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'étel',
+        'növény',
+        'zöldség'
     ],
     '🥔': [
         'Burgonya',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'étel',
+        'krumpli',
+        'zöldség'
     ],
     '🥕': [
         'Répa',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'étel',
+        'sárgarépa',
+        'zöldség'
     ],
     '🌽': [
         'Kukoricacső',
@@ -5546,21 +9500,36 @@ emojis_language[lang][6] = {
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'cső',
+        'csöves kukorica',
+        'étel',
+        'kukorica',
+        'növény'
     ],
     '🌶️': [
         'Csípős paprika',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'csípős',
+        'erős',
+        'erőspaprika',
+        'étel',
+        'növény',
+        'paprika'
     ],
     '🥒': [
         'Uborka',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'étel',
+        'kígyóuborka',
+        'kovászosuborka',
+        'zöldség'
     ],
     '🥬': [
         'Bordáskel',
@@ -5570,85 +9539,172 @@ emojis_language[lang][6] = {
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'burger',
+        'fodros kel',
+        'hamburger',
+        'káposzta',
+        'kel',
+        'kelkáposzta',
+        'kínai kel',
+        'leveles zöldség',
+        'saláta',
+        'zöldség'
     ],
     '🥦': [
         'Brokkoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'étel',
+        'vadkáposzta',
+        'zöldség'
     ],
     '🍋‍🟩': [
         'Lime',
         ':lime:',
-        ':green:'
+        ':green:',
+        'citrus',
+        'friss',
+        'gyümölcs',
+        'koktél',
+        'lé',
+        'margarita',
+        'mojito',
+        'salsa',
+        'tequila',
+        'trópusi',
+        'zöld'
+    ],
+    '🫜': [
+        'Gyökérzöldség',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'cékla',
+        'étel',
+        'fehérrépa',
+        'gyökér',
+        'kert',
+        'retek',
+        'saláta',
+        'vegetáriánus',
+        'zöldség'
     ],
     '🍄': [
         'Gomba',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'növény'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Barna gomba',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'étel',
+        'gomba',
+        'portobello',
+        'szarvasgomba',
+        'természet',
+        'vega',
+        'vegán',
+        'vegetariánus'
     ],
     '🥜': [
         'Mogyoró',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'allergia',
+        'étel',
+        'földimogyoró'
     ],
     '🌰': [
         'Gesztenye',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'étel',
+        'mogyoró',
+        'növény'
     ],
     '🍞': [
         'Kenyér',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'étel',
+        'vekni'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'étel',
+        'francia',
+        'kifli',
+        'péksütemény',
+        'péksüti',
+        'reggeli'
     ],
     '🥖': [
         'Bagett',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'étel',
+        'francia',
+        'kenyér'
     ],
     '🥨': [
         'Perec',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'csavart',
+        'perec, étel, csavart'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'kenyér',
+        'pékáru',
+        'pékség',
+        'reggeli',
+        'szendvics',
+        'vajkrém',
+        'zsemle'
     ],
     '🥞': [
         'Palacsinták',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'étel',
+        'palacsinta'
     ],
     '🧀': [
         'Sajtdarab',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'ementáli',
+        'étel',
+        'lyukas sajt',
+        'sajt'
     ],
     '🍖': [
         'Csontos hús',
@@ -5656,33 +9712,59 @@ emojis_language[lang][6] = {
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'csont',
+        'étel',
+        'hús'
     ],
     '🍗': [
         'Szárnyas comb',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'baromfi',
+        'comb',
+        'csirke',
+        'csirkecomb',
+        'csontos',
+        'étel',
+        'hús',
+        'kacsacomb',
+        'libacomb'
     ],
     '🥩': [
         'Szelet hús',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'bárányszelet',
+        'étel',
+        'hús',
+        'húsdarab',
+        'hússzelet',
+        'nyers hús',
+        'sertésszelet'
     ],
     '🥓': [
-        'Bacon',
+        'Szalonna',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'bacon',
+        'étel',
+        'hús'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'étel',
+        'gyorskaja',
+        'hambi',
+        'sajtburger'
     ],
     '🍟': [
         'Sült krumpli',
@@ -5690,34 +9772,54 @@ emojis_language[lang][6] = {
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'étel',
+        'gyorsétel',
+        'gyorskaja',
+        'hasábburgonya',
+        'krumpli',
+        'sültkrumpli'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'étel',
+        'pepperoni',
+        'sajtos',
+        'szelet'
     ],
     '🌭': [
-        'Hot Dog',
+        'Hot dog',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'étel',
+        'kifli',
+        'kolbász',
+        'mustár',
+        'virsli'
     ],
     '🥪': [
         'Szendvics',
-        ':sandwich:'
+        ':sandwich:',
+        'kenyér'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'étel',
+        'mexikói'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'étel',
+        'mexikói'
     ],
     '🥙': [
         'Pita',
@@ -5725,71 +9827,123 @@ emojis_language[lang][6] = {
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'étel',
+        'falafel',
+        'gírosz',
+        'gyros',
+        'kebab',
+        'töltött'
     ],
     '🍳': [
         'Főzés',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'étel',
+        'reggeli',
+        'serpenyő',
+        'sütés-főzés',
+        'tojás',
+        'tükörtojás'
     ],
     '🥘': [
         'Serpenyős étel',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'étel',
+        'serpenyő'
     ],
     '🍲': [
         'Egy tál étel',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'ebéd',
+        'ennivaló',
+        'étel',
+        'tál'
     ],
     '🥣': [
         'Tál kanállal',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'ebéd',
+        'étel',
+        'gabonapehely',
+        'leves',
+        'paradicsomleves',
+        'reggeli',
+        'rizskása',
+        'tál'
     ],
     '🥗': [
         'Zöld saláta',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'étel',
+        'saláta',
+        'zöld',
+        'zöldsaláta'
     ],
     '🍿': [
-        'Popcorn',
+        'Pattogatott kukorica',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'étel',
+        'kukorica',
+        'mozi'
     ],
     '🧂': [
         'Só',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'dühös',
+        'fűszer',
+        'íz',
+        'sós',
+        'sószóró'
     ],
     '🥫': [
         'Konzerv',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'étel'
     ],
     '🍱': [
         'Bentó doboz',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'bento',
+        'doboz',
+        'étel',
+        'ételdoboz',
+        'japán ételdoboz'
     ],
     '🍘': [
         'Rizskeksz',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'étel',
+        'japán',
+        'keksz',
+        'rizs'
     ],
     '🍙': [
         'Rizsgolyó',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'étel',
+        'golyó',
+        'japán',
+        'rizs'
     ],
     '🍚': [
         'Főtt rizs',
@@ -5797,154 +9951,297 @@ emojis_language[lang][6] = {
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'étel',
+        'főzött',
+        'rizs'
     ],
     '🍛': [
         'Currrys rizs',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'currys rizs',
+        'étel',
+        'rizs'
     ],
     '🍜': [
         'Gőzölgő tál',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'étel',
+        'evőpálcika',
+        'forró',
+        'gőzölög',
+        'tál',
+        'tészta'
     ],
     '🍝': [
         'Spagetti',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'étel',
+        'makaróni',
+        'milánói',
+        'olasz étel',
+        'tészta'
     ],
     '🍠': [
         'Sült édesburgonya',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'burgonya',
+        'édesburgonya',
+        'étel',
+        'krumpli'
     ],
     '🍢': [
         'Oden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'étel',
+        'grillezés',
+        'japán kebab',
+        'nyárs',
+        'saslik'
     ],
     '🍣': [
-        'Sushi',
+        'Szusi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'étel',
+        'japán'
     ],
     '🍤': [
         'Sült garnélarák',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'étel',
+        'garnélarák',
+        'rák',
+        'sült',
+        'tenger gyümölcsei'
     ],
     '🍥': [
         'Csavart haltorta',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'csavart',
+        'étel',
+        'hal',
+        'haltorta',
+        'japán',
+        'torta'
     ],
     '🥮': [
         'Holdsütemény',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'fesztivál',
+        'ősz',
+        'őszközép',
+        'yuèbǐng'
     ],
     '🍡': [
         'Dango',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'desszert',
+        'édesség',
+        'étel',
+        'gombóc',
+        'japán',
+        'nyárs',
+        'pálca'
     ],
     '🥟': [
         'Gombóc',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'batyu',
+        'étel',
+        'gyoza',
+        'japán',
+        'jiaozi',
+        'kínai',
+        'tészta',
+        'töltött'
     ],
     '🥠': [
         'Szerencsesüti',
-        ':fortune_cookie:'
+        ':fortune_cookie:',
+        'desszert',
+        'édesség',
+        'étel',
+        'jóslás',
+        'jóslat'
     ],
     '🥡': [
         'Elviteles doboz',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'doboz',
+        'elviteles papírdoboz',
+        'elvitelre',
+        'étel',
+        'étel házhozszállítás',
+        'evőpálcika',
+        'kínai',
+        'pálcika'
     ],
     '🍦': [
         'Lágy jégkrém',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'desszert',
+        'édesség',
+        'étel',
+        'fagyi',
+        'fagylalt',
+        'gépi fagylalt',
+        'lágyfagylalt',
+        'tölcséres fagylalt'
     ],
     '🍧': [
         'Fagylalt öntettel',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'desszert',
+        'édesség',
+        'étel',
+        'fagyi',
+        'fagylalt',
+        'öntet'
     ],
     '🍨': [
         'Jégkrém',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'desszert',
+        'édesség',
+        'étel',
+        'fagyi',
+        'fagylalt',
+        'fagylaltkehely'
     ],
     '🍩': [
         'Fánk',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'desszert',
+        'édesség',
+        'étel'
     ],
     '🍪': [
         'Süti',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'desszert',
+        'édesség',
+        'étel',
+        'keksz',
+        'sütemény'
     ],
     '🎂': [
         'Születésnapi torta',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'desszert',
+        'édesség',
+        'étel',
+        'sütemény',
+        'süti',
+        'születésnap',
+        'szülinap',
+        'torta'
     ],
     '🍰': [
         'Tortaszelet',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'desszert',
+        'édesség',
+        'étel',
+        'gyümölcstorta',
+        'sütemény',
+        'süti',
+        'szelet',
+        'torta'
     ],
     '🧁': [
         'Cupcake',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'cukor',
+        'desszert',
+        'édesség',
+        'finomság',
+        'pékáru',
+        'pékség'
     ],
     '🥧': [
         'Pite',
-        ':pie:'
+        ':pie:',
+        'almáspite',
+        'desszert',
+        'édesség',
+        'étel',
+        'gyümölcsös',
+        'sütemény',
+        'süti',
+        'tészta',
+        'töltelék',
+        'töltött'
     ],
     '🍫': [
         'Táblás csoki',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'csoki',
+        'csokoládé',
+        'desszert',
+        'édesség',
+        'tábla csoki',
+        'táblás csokoládé'
     ],
     '🍬': [
         'Cukorka',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'bonbon',
+        'desszert',
+        'édesség'
     ],
     '🍭': [
         'Nyalóka',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'cukorka',
+        'desszert',
+        'édesség'
     ],
     '🍮': [
         'Puding',
@@ -5952,25 +10249,41 @@ emojis_language[lang][6] = {
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'desszert',
+        'édesség',
+        'étel'
     ],
     '🍯': [
         'Mézes csupor',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'bödön',
+        'csupor',
+        'édes',
+        'méz',
+        'mézes bödön'
     ],
     '🍼': [
         'Cumisüveg',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'baba',
+        'cumi',
+        'ital',
+        'tej',
+        'újszülött'
     ],
     '🥛': [
         'Egy pohár tej',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'ital',
+        'pohár',
+        'tej'
     ],
     '☕': [
         'Forró ital',
@@ -5978,7 +10291,14 @@ emojis_language[lang][6] = {
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'forró',
+        'gőzölgő',
+        'ital',
+        'kávé',
+        'koffein',
+        'reggel',
+        'reggeli ital'
     ],
     '🍵': [
         'Fül nélküli teáscsésze',
@@ -5986,60 +10306,116 @@ emojis_language[lang][6] = {
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'csésze',
+        'ital',
+        'tea',
+        'teáscsésze'
     ],
     '🍶': [
         'Szaké',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'alkohol',
+        'bár',
+        'csésze',
+        'ital',
+        'japán',
+        'üveg'
     ],
     '🍾': [
         'Palack kiugró dugóval',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'bár',
+        'dugó',
+        'ital',
+        'kiugrik',
+        'kupak',
+        'pezsgő',
+        'pezsgőt pukkaszt',
+        'születésnap',
+        'ünneplés',
+        'üveg kiugró dugóval'
     ],
     '🍷': [
         'Borospohár',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'alkohol',
+        'bár',
+        'bor',
+        'étterem',
+        'ital',
+        'pohár',
+        'vörösbor'
     ],
     '🍸': [
         'Koktélos pohár',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'alkohol',
+        'bár',
+        'ital',
+        'koktél',
+        'pohár'
     ],
     '🍹': [
         'Trópusi ital',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'alkohol',
+        'bár',
+        'ital',
+        'koktél',
+        'trópusi'
     ],
     '🍺': [
         'Sörös korsó',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'alkohol',
+        'bár',
+        'ital',
+        'korsó',
+        'sör',
+        'söröskorsó'
     ],
     '🍻': [
         'Összekoccanó söröskorsók',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'alkohol',
+        'bár',
+        'ital',
+        'koccintás',
+        'korsó',
+        'sör',
+        'söröskorsó'
     ],
     '🥂': [
         'Koccintó poharak',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'ivás',
+        'koccint',
+        'koccintás',
+        'koccintó',
+        'pohár',
+        'ünneplés'
     ],
     '🥃': [
         'Feles pohár',
@@ -6048,7 +10424,14 @@ emojis_language[lang][6] = {
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'alkohol',
+        'feles',
+        'ital',
+        'pia',
+        'pohár',
+        'szeszes ital',
+        'tömény'
     ],
     '🥤': [
         'Pohár szívószállal',
@@ -6056,11 +10439,25 @@ emojis_language[lang][6] = {
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'dzsúz',
+        'ital',
+        'ivólé',
+        'papírpohár',
+        'pohár',
+        'szénsavas ital',
+        'szívószál',
+        'szóda',
+        'üdítő',
+        'üdítőital'
     ],
     '🥢': [
         'Evőpálcika',
-        ':chopsticks:'
+        ':chopsticks:',
+        'evés',
+        'evőpálcikák',
+        'hashi',
+        'pálcika'
     ],
     '🍽️': [
         'Kés villa tányérral',
@@ -6068,7 +10465,12 @@ emojis_language[lang][6] = {
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kés',
+        'kés és villa tányérral',
+        'tálalás',
+        'tányér',
+        'villa'
     ],
     '🍴': [
         'Villa és kés',
@@ -6077,99 +10479,187 @@ emojis_language[lang][6] = {
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ebéd',
+        'ebédszünet',
+        'éhes',
+        'evőeszköz',
+        'kaja',
+        'kés',
+        'kés és villa',
+        'tálalás',
+        'vacsora',
+        'villa'
     ],
     '🥄': [
         'Kanál',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'eszik',
+        'evés',
+        'evőeszköz'
     ],
     '🧄': [
         'Fokhagyma',
-        ':garlic:'
+        ':garlic:',
+        'ízesítés'
     ],
     '🧅': [
         'Hagyma',
-        ':onion:'
+        ':onion:',
+        'ízesítés',
+        'vöröshagyma'
     ],
     '🧇': [
         'Goffri',
-        ':waffle:'
+        ':waffle:',
+        'gofri',
+        'gofrisütő',
+        'határozatlan',
+        'vas',
+        'waffle'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'csicseriborsó',
+        'húsgolyó'
     ],
     '🧈': [
         'Vaj',
-        ':butter:'
+        ':butter:',
+        'tejtermék'
     ],
     '🦪': [
         'Osztriga',
-        ':oyster:'
+        ':oyster:',
+        'búvárkodás',
+        'gyöngy'
     ],
     '🧃': [
         'Üditős doboz',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'édes',
+        'gyümölcslé',
+        'gyümölcsleves doboz',
+        'italos doboz',
+        'ivólé',
+        'juice',
+        'szívószál'
     ],
     '🧉': [
         'Mate tea',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'ital',
+        'maté'
     ],
     '🫒': [
         'Oliva',
         ':olive:',
-        ':green:'
+        ':green:',
+        'étel',
+        'növény',
+        'olajág',
+        'olajbogyó',
+        'olíva',
+        'olívabogyó',
+        'olívaolaj'
     ],
     '🫐': [
         'Áfonya',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'bogyó',
+        'bogyós gyümölcs',
+        'étel',
+        'fekete áfonya',
+        'gyümölcs'
     ],
     '🫑': [
         'Kaliforniai paprika',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'paprika',
+        'pritamin',
+        'pritaminpaprika',
+        'zöldség'
     ],
     '🫓': [
         'Lepény',
-        ':flatbread:'
+        ':flatbread:',
+        'étel',
+        'kenyér',
+        'lapos kenyér',
+        'laposkenyér',
+        'lepénykenyér',
+        'naan',
+        'pita'
     ],
     '🫔': [
         'Tamale',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'étel',
+        'felcsavart',
+        'mexikói'
     ],
     '🫕': [
         'Fondü',
-        ':fondue:'
+        ':fondue:',
+        'csokoládé',
+        'étel',
+        'lábas',
+        'olvasztott',
+        'sajt',
+        'sí',
+        'svájci'
     ],
     '🧋': [
-        'Bubble tea',
+        'Buborékos tea',
         ':boba:',
-        'Boba'
+        'Boba',
+        'bubble tea',
+        'buborék',
+        'étel',
+        'gyöngy',
+        'ital',
+        'tajvan',
+        'tea',
+        'tej'
     ],
     '🧊': [
         'Jégkocka',
-        ':ice_cube:'
+        ':ice_cube:',
+        'hideg',
+        'jég',
+        'jéghegy'
     ],
     '🫘': [
-        'Beans',
+        'Bab',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'étel',
+        'hüvelyes növény',
+        'vese',
+        'vesebab',
+        'vörösbab'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Ömlő folyadék',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'ital',
+        'kiönt',
+        'pohár',
+        'üres'
     ]
 };
 /*flags*/
@@ -6181,7 +10671,14 @@ emojis_language[lang][7] = {
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'autóverseny',
+        'cél',
+        'Forma-1',
+        'kockás',
+        'sport',
+        'versenyzés',
+        'zászló'
     ],
     '🚩': [
         'Háromszögletű zászló',
@@ -6189,24 +10686,48 @@ emojis_language[lang][7] = {
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'építkezés',
+        'golf',
+        'háromszög alakú zászló',
+        'piros zászló',
+        'posta',
+        'zászló',
+        'zászlórúd'
     ],
     '🎌': [
         'Keresztbe rakott zászlók',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'japán',
+        'keresztbe tett',
+        'keresztbe tett zászlók',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés',
+        'zászlók'
     ],
     '🏴': [
         'Fekete zászló',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'halál',
+        'lengő',
+        'lengő fekete zászló',
+        'zászló'
     ],
     '🏳️': [
         'Fehér zászló',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'fegyverszünet',
+        'leng',
+        'lengő',
+        'lengő fehér zászló',
+        'megadás',
+        'zászló'
     ],
     '🏳️‍🌈': [
         'Szivárványos zászló',
@@ -6218,7 +10739,25 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'aszexuális',
+        'biszexuális',
+        'büszke',
+        'büszkeség',
+        'homoszexuális',
+        'interszexuális',
+        'kérdéses',
+        'kíváncsi',
+        'leszbikus',
+        'LMBT',
+        'meleg',
+        'omniszexuális',
+        'pánszexuális',
+        'szivárvány',
+        'szivárványszínű',
+        'transznemű',
+        'transzszexuális',
+        'zászló'
     ],
     '🏳️‍⚧️': [
         'Transzgender zászló',
@@ -6226,7 +10765,9 @@ emojis_language[lang][7] = {
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'transznemű',
+        'zászló'
     ],
     '🏴‍☠️': [
         'Kalóz zászló',
@@ -6235,421 +10776,504 @@ emojis_language[lang][7] = {
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'fosztogató',
+        'kalóz',
+        'kalózzászló',
+        'kincs'
     ],
     '🇺🇳': [
         'Egyesült Nemzetek zászlója',
         ':un:',
-        'Zászló: Egyesült Nemzetek'
+        'Zászló: Egyesült Nemzetek',
+        'zászló'
     ],
     '🇪🇺': [
         'Európai Unió zászlója',
         ':eu:',
         'Zászló: Európai Unió',
-        'EU-s zászló'
+        'EU-s zászló',
+        'zászló'
     ],
     '🇦🇨': [
         'Szent Ilona-sziget zászlója',
-        ':ac:'
+        ':ac:',
+        'zászló'
     ],
     '🇦🇩': [
         'Andorra zászlója',
         ':ad:',
-        'Andorrai zászló'
+        'Andorrai zászló',
+        'zászló'
     ],
     '🇦🇪': [
         'Egyesült Arab Emírségek zászlója',
         ':ae:',
         'Emirátus zászlója',
-        'UAE zászló'
+        'UAE zászló',
+        'zászló'
     ],
     '🇦🇫': [
         'Afganisztán zászlója',
         ':af:',
-        'Afgán zászló'
+        'Afgán zászló',
+        'zászló'
     ],
     '🇦🇬': [
         'Antigua és Barbuda zászlója',
-        ':ag:'
+        ':ag:',
+        'zászló'
     ],
     '🇦🇮': [
         'Anguilla zászlója',
         ':ai:',
-        'Anguillai zászló'
+        'Anguillai zászló',
+        'zászló'
     ],
     '🇦🇱': [
         'Albánia zászlója',
         ':al:',
-        'Albán zászló'
+        'Albán zászló',
+        'zászló'
     ],
     '🇦🇲': [
         'Örményország szálója',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'zászló'
     ],
     '🇦🇴': [
         'Angola zászlója',
         ':ao:',
-        'Angolai zászló'
+        'Angolai zászló',
+        'zászló'
     ],
     '🇦🇶': [
         'Antarktisz zászlója',
         ':aq:',
-        'Antarktiszi zászló'
+        'Antarktiszi zászló',
+        'zászló'
     ],
     '🇦🇷': [
         'Argentína zászlója',
         ':ar:',
-        'Argentínai zászló'
+        'Argentínai zászló',
+        'zászló'
     ],
     '🇦🇸': [
         'Amerikai Szamoa zászlója',
         ':as:',
-        'Amerakai Szamoai zászló'
+        'Amerakai Szamoai zászló',
+        'zászló'
     ],
     '🇦🇹': [
         'Ausztria zászlója',
         ':at:',
-        'Osztrák zászló'
+        'Osztrák zászló',
+        'zászló'
     ],
     '🇦🇺': [
         'Ausztrália zászlója',
         ':au:',
         'Ausztrál zászló',
-        'Ausztráliai zászló'
+        'Ausztráliai zászló',
+        'zászló'
     ],
     '🇦🇼': [
         'Aruba zászlója',
         ':aw:',
-        'Arubai zászló'
+        'Arubai zászló',
+        'zászló'
     ],
     '🇦🇽': [
         'Åland-szigetek zászlója',
         ':ax:',
-        'Åland-szigeteki zászló'
+        'Åland-szigeteki zászló',
+        'zászló'
     ],
     '🇦🇿': [
         'Azerbajdzsán zászlója',
         ':az:',
-        'Azerbajdzsáni zászló'
+        'Azerbajdzsáni zászló',
+        'zászló'
     ],
     '🇧🇦': [
         'Bosznia-Hercegovina zászlója',
-        ':ba:'
+        ':ba:',
+        'zászló'
     ],
     '🇧🇧': [
         'Barbados zászlója',
         ':bb:',
         'Barbadosi zászló',
-        'Bajan zászló'
+        'Bajan zászló',
+        'zászló'
     ],
     '🇧🇩': [
         'Banglades zászlója',
         ':bd:',
-        'Bangladesi zászló'
+        'Bangladesi zászló',
+        'zászló'
     ],
     '🇧🇪': [
         'Belgium zászlója',
         ':be:',
-        'Belga zászló'
+        'Belga zászló',
+        'zászló'
     ],
     '🇧🇫': [
         'Burkina Faso zászlója',
         ':bf:',
-        'Burkinai zászló'
+        'Burkinai zászló',
+        'zászló'
     ],
     '🇧🇬': [
         'Bulgária zászlója',
         ':bg:',
-        'Bolgár zászló'
+        'Bolgár zászló',
+        'zászló'
     ],
     '🇧🇭': [
         'Bahrein zászlója',
         ':bh:',
         'Bahreini zászló',
-        'Bahreini zászló'
+        'zászló'
     ],
     '🇧🇮': [
         'Burundi zászlója',
         ':bi:',
-        'Burundi zászló'
+        'Burundi zászló',
+        'zászló'
     ],
     '🇧🇯': [
         'Benin zászlója',
         ':bj:',
-        'Benini zászló'
+        'Benini zászló',
+        'zászló'
     ],
     '🇧🇱': [
         'Saint Barthélemy zászlója',
         ':bl:',
-        'Saint Barthélemy zászló'
+        'Saint Barthélemy zászló',
+        'zászló'
     ],
     '🇧🇲': [
         'Bermuda zászlója',
         ':bm:',
-        'Bermudai zászló'
+        'Bermudai zászló',
+        'zászló'
     ],
     '🇧🇳': [
         'Brunei zászlója',
         ':bn:',
-        'Brunei zászló'
+        'Brunei zászló',
+        'zászló'
     ],
     '🇧🇴': [
         'Bolívia zászlója',
         ':bo:',
-        'Bolíviai zászló'
+        'Bolíviai zászló',
+        'zászló'
     ],
     '🇧🇶': [
         'Karibi Hollandia zászlója',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'zászló'
     ],
     '🇧🇷': [
         'Brazília zászlója',
         ':br:',
-        'Brazil zászló'
+        'Brazil zászló',
+        'zászló'
     ],
     '🇧🇸': [
         'Bahama-szigetek zászlója',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'zászló'
     ],
     '🇧🇹': [
         'Bután zászlója',
         ':bt:',
-        'Butáni zászló'
+        'Butáni zászló',
+        'zászló'
     ],
     '🇧🇻': [
         'Bouvet-sziget zászlója',
         ':bv:',
-        'Bouvet-szigeti zászló'
+        'Bouvet-szigeti zászló',
+        'zászló'
     ],
     '🇧🇼': [
         'Botswna zászlója',
         ':bw:',
-        'Botswanai zászló'
+        'Botswanai zászló',
+        'zászló'
     ],
     '🇧🇾': [
         'Fehéroroszország zászlója',
         ':by:',
-        'Fehérorosz zászló'
+        'Fehérorosz zászló',
+        'zászló'
     ],
     '🇧🇿': [
         'Belize zászlója',
         ':bz:',
-        'Belizei zászló'
+        'Belizei zászló',
+        'zászló'
     ],
     '🇨🇦': [
         'Kanada zászlója',
         'Kanadai zászló',
-        ':ca:'
+        ':ca:',
+        'zászló'
     ],
     '🇨🇨': [
         'Kókusz (Keeling)-szigetek zászlója',
-        ':cc:'
+        ':cc:',
+        'zászló'
     ],
     '🇨🇩': [
         'Kongói Demokratikus Köztársaság zászlója',
-        ':cd:'
+        ':cd:',
+        'zászló'
     ],
     '🇨🇫': [
         'Közép-Afrika zászlója',
         ':cf:',
-        'Közép-Afrikai zászló'
+        'Közép-Afrikai zászló',
+        'zászló'
     ],
     '🇨🇬': [
         'Kongói Köztársaság zászlója',
-        ':cg:'
+        ':cg:',
+        'zászló'
     ],
     '🇨🇭': [
         'Svájc zászlója',
         ':ch:',
         'Vöröskereszt',
-        'Svájci zászló'
+        'Svájci zászló',
+        'zászló'
     ],
     '🇨🇮': [
         'Elefántcsontpart zászlója',
         ':ci:',
-        'Elefántcsontparti zászló'
+        'Elefántcsontparti zászló',
+        'zászló'
     ],
     '🇨🇰': [
         'Cook-szigetek zászlója',
         ':ck:',
-        'Cook-szigeteki zászló'
+        'Cook-szigeteki zászló',
+        'zászló'
     ],
     '🇨🇱': [
         'Chile zászlója',
         ':cl:',
-        'Chilei zászló'
+        'Chilei zászló',
+        'zászló'
     ],
     '🇨🇲': [
         'Kamerun zászlója',
         ':cm:',
-        'Kameruni zászló'
+        'Kameruni zászló',
+        'zászló'
     ],
     '🇨🇳': [
         'Kína zászlója',
         ':cn:',
-        'Kínai zászló'
+        'Kínai zászló',
+        'zászló'
     ],
     '🇨🇴': [
         'Kolumbia zászlója',
         ':co:',
-        'Kolumbiai zászló'
+        'Kolumbiai zászló',
+        'zászló'
     ],
     '🇨🇵': [
         'Clipperton-sziget zászlója',
         ':cp:',
-        'Clipperton-szigeti zászló'
+        'Clipperton-szigeti zászló',
+        'zászló'
     ],
     '🇨🇷': [
         'Costa Rica zászlója',
         ':cr:',
-        'Costa Ricai zászló'
+        'Costa Ricai zászló',
+        'zászló'
     ],
     '🇨🇺': [
         'Kuba zászlója',
         ':cu:',
-        'Kubai zászló'
+        'Kubai zászló',
+        'zászló'
     ],
     '🇨🇻': [
         'Zöld-foki Köztársaság zászlója',
         ':cv:',
-        'Zöld-foki Köztársasági zászló'
+        'Zöld-foki Köztársasági zászló',
+        'zászló'
     ],
     '🇨🇼': [
         'Curacao zászlója',
         ':cw:',
-        'Curacaoi zászló'
+        'Curacaoi zászló',
+        'zászló'
     ],
     '🇨🇽': [
         'Karácsony-sziget zászlója',
         ':cx:',
-        'Karácsony-szigeti zászló'
+        'Karácsony-szigeti zászló',
+        'zászló'
     ],
     '🇨🇾': [
         'Ciprus zászlója',
         ':cy:',
-        'Ciprusi zászló'
+        'Ciprusi zászló',
+        'zászló'
     ],
     '🇨🇿': [
         'Csehország zászlója',
         ':cz:',
-        'Cseh zászló'
+        'Cseh zászló',
+        'zászló'
     ],
     '🇩🇪': [
         'Németország zászlója',
         ':de:',
         'Német zászló',
-        'Német zászló'
+        'zászló'
     ],
     '🇩🇬': [
         'Diego Garcia zászlója',
         ':dg:',
-        'Diego Garciai zászló'
+        'Diego Garciai zászló',
+        'zászló'
     ],
     '🇩🇯': [
         'Dzsibuti zászlója',
         ':dj:',
         'Dzsibuti zászló',
-        'Dzsibuti zászló'
+        'zászló'
     ],
     '🇩🇰': [
         'Dánia zászlója',
         ':dk:',
-        'Dán zászló'
+        'Dán zászló',
+        'zászló'
     ],
     '🇩🇲': [
         'Dominikai Közösség zászlója',
-        ':dm:'
+        ':dm:',
+        'zászló'
     ],
     '🇩🇴': [
         'Dominikai Köztársaság zászlója',
         ':do:',
         'Dominikai Közt. zászlója',
-        'Dominikai zászló'
+        'Dominikai zászló',
+        'zászló'
     ],
     '🇩🇿': [
         'Algéria zászlója',
         ':dz:',
-        'Algériai zászló'
+        'Algériai zászló',
+        'zászló'
     ],
     '🇪🇦': [
         'Ceuta és Melilla zászlója',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Ceuta és Melillai zászló'
+        'Ceuta és Melillai zászló',
+        'zászló'
     ],
     '🇪🇨': [
         'Ecuador zászlója',
         ':ec:',
-        'Ecuadori zászló'
+        'Ecuadori zászló',
+        'zászló'
     ],
     '🇪🇪': [
         'Észtország zászlója',
         ':ee:',
-        'Észt zászló'
+        'Észt zászló',
+        'zászló'
     ],
     '🇪🇬': [
         'Egyiptom zászlója',
         ':eg:',
-        'Egyiptomi zászló'
+        'Egyiptomi zászló',
+        'zászló'
     ],
     '🇪🇭': [
         'Nyugat-Szahara zászlója',
         ':eh:',
-        'Nyugat-Szaharai zászló'
+        'Nyugat-Szaharai zászló',
+        'zászló'
     ],
     '🇪🇷': [
         'Eritrea zászlója',
         ':er:',
-        'Eritreai zászló'
+        'Eritreai zászló',
+        'zászló'
     ],
     '🇪🇹': [
         'Etiópia zászlója',
         ':et:',
-        'Etióp zászló'
+        'Etióp zászló',
+        'zászló'
     ],
     '🇪🇸': [
         'Spanyolország zászlója',
         ':es:',
-        'Spanyol zászló'
+        'Spanyol zászló',
+        'zászló'
     ],
     '🇫🇮': [
         'Finnország zászlója',
         ':fi:',
-        'Finn zászló'
+        'Finn zászló',
+        'zászló'
     ],
     '🇫🇯': [
         'Fidzsi zászlója',
         ':fj:',
-        'Fidzsi zászló'
+        'Fidzsi zászló',
+        'zászló'
     ],
     '🇫🇰': [
         'Falkland-szigetek zászlója',
         ':fk:',
-        'Falkland zászló'
+        'Falkland zászló',
+        'zászló'
     ],
     '🇫🇲': [
         'Mikronézia zászlója',
         ':fm:',
-        'Mikronéz zászló'
+        'Mikronéz zászló',
+        'zászló'
     ],
     '🇫🇴': [
         'Feröer zászlója',
         ':fo:',
-        'Feröer zászló'
+        'Feröer zászló',
+        'zászló'
     ],
     '🇫🇷': [
         'Franciaország zászlója',
         ':fr:',
-        'Francia zászló'
+        'Francia zászló',
+        'zászló'
     ],
     '🇬🇦': [
         'Gabon zászlója',
         ':ga:',
-        'Gabon zászló'
+        'Gabon zászló',
+        'zászló'
     ],
     '🇬🇧': [
         'Nagy-Britannia zászlója',
@@ -6657,1289 +11281,1840 @@ emojis_language[lang][7] = {
         'Brit zászló',
         'Egyesült Királyság',
         'Union Jack',
-        'UK'
+        'UK',
+        'zászló'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Zászló: Anglia',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'zászló'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Zászló: Wales',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'zászló'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Zászló: Skócia',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'zászló'
     ],
     '🇬🇩': [
         'Grenada zászlója',
         ':gd:',
-        'Grenadai zászló'
+        'Grenadai zászló',
+        'zászló'
     ],
     '🇬🇪': [
         'Grúzia zászlója',
         ':ge:',
-        'Grúz zászló'
+        'Grúz zászló',
+        'zászló'
     ],
     '🇬🇫': [
         'Francia Guyana zászlója',
         ':gf:',
-        'Francia Guyanai zászló'
+        'Francia Guyanai zászló',
+        'zászló'
     ],
     '🇬🇬': [
         'Guernsey Bailiffség zászlója',
         ':gg:',
-        'Guernsey Bailiffségi zászló'
+        'Guernsey Bailiffségi zászló',
+        'zászló'
     ],
     '🇬🇭': [
         'Gána zászlója',
         ':gh:',
-        'Gánai zászló'
+        'Gánai zászló',
+        'zászló'
     ],
     '🇬🇮': [
         'Gibraltár zászlója',
         ':gi:',
-        'Gibraltári zászló'
+        'Gibraltári zászló',
+        'zászló'
     ],
     '🇬🇱': [
         'Grönland zászlója',
         ':gl:',
-        'Grönlandi zászló'
+        'Grönlandi zászló',
+        'zászló'
     ],
     '🇬🇲': [
         'Gambia zászlója',
         ':gm:',
-        'Gambiai zászló'
+        'Gambiai zászló',
+        'zászló'
     ],
     '🇬🇳': [
         'Guinea zászlója',
         ':gn:',
-        'Guineai zászló'
+        'Guineai zászló',
+        'zászló'
     ],
     '🇬🇵': [
         'Guadeloupe zászlója',
         ':gp:',
-        'Guadeloupei zászló'
+        'Guadeloupei zászló',
+        'zászló'
     ],
     '🇬🇶': [
         'Egyenlítői-Guinea zászlója',
         ':gq:',
         'Egyenlítői-Guineai zászló',
-        'Equatoguineai zászló'
+        'Equatoguineai zászló',
+        'zászló'
     ],
     '🇬🇷': [
         'Görögország zászlója',
         ':gr:',
-        'Görög zászló'
+        'Görög zászló',
+        'zászló'
     ],
     '🇬🇸': [
         'Déli-Georgia és Déli-Sandwich-szigetek zászlója',
-        ':gs:'
+        ':gs:',
+        'zászló'
     ],
     '🇬🇹': [
         'Guatemala zászlója',
         ':gt:',
-        'Guatemalai zászló'
+        'Guatemalai zászló',
+        'zászló'
     ],
     '🇬🇺': [
         'Guam zászlója',
         ':gu:',
         'Guami zászló',
-        'Chamorro zászló'
+        'Chamorro zászló',
+        'zászló'
     ],
     '🇬🇼': [
         'Bissau-Guinea zászlója',
         ':gw:',
-        'Bissau-Guineai zászló'
+        'Bissau-Guineai zászló',
+        'zászló'
     ],
     '🇬🇾': [
         'Guyana zászlója',
         ':gy:',
-        'Guayanai zászló'
+        'Guayanai zászló',
+        'zászló'
     ],
     '🇭🇰': [
         'Hongkong zászló',
         ':hk:',
-        'Hongkongi zászló'
+        'Hongkongi zászló',
+        'zászló'
     ],
     '🇭🇲': [
         'Heard-sziget és McDonald-szigetek zászlója',
         ':hm:',
-        'Heard-sziget és McDonald-szigeteki zászló'
+        'Heard-sziget és McDonald-szigeteki zászló',
+        'zászló'
     ],
     '🇭🇳': [
         'Honduras zászlója',
         ':hn:',
-        'Hondurasi zászló'
+        'Hondurasi zászló',
+        'zászló'
     ],
     '🇭🇷': [
         'Horvátország zászlója',
         ':hr:',
-        'Horvát zászló'
+        'Horvát zászló',
+        'zászló'
     ],
     '🇭🇹': [
         'Haiti zászlója',
         ':ht:',
-        'Haiti zászló'
+        'Haiti zászló',
+        'zászló'
     ],
     '🇭🇺': [
         'Magyarország zászlója',
         ':hu:',
-        'Magyar zászló'
+        'Magyar zászló',
+        'zászló'
     ],
     '🇮🇨': [
         'Kanári-szigetek zászlója',
-        ':ic:'
+        ':ic:',
+        'zászló'
     ],
     '🇮🇩': [
         'Indonézia zászlója',
         ':id:',
-        'Indonéz zászló'
+        'Indonéz zászló',
+        'zászló'
     ],
     '🇮🇪': [
         'Írország zászlója',
         ':ie:',
-        'Ír zászló'
+        'Ír zászló',
+        'zászló'
     ],
     '🇮🇱': [
         'Izrael zászlója',
         ':il:',
-        'Izraeli zászló'
+        'Izraeli zászló',
+        'zászló'
     ],
     '🇮🇲': [
         'Man-sziget zászlója',
         ':im:',
-        'Man-szigeti zászló'
+        'Man-szigeti zászló',
+        'zászló'
     ],
     '🇮🇳': [
         'India zászlója',
         ':in:',
-        'Indiai zászló'
+        'Indiai zászló',
+        'zászló'
     ],
     '🇮🇴': [
         'Brit Indiai-óceáni Terület zászlója',
         ':io:',
-        'Brit Indiai-óceáni Területi zászló'
+        'Brit Indiai-óceáni Területi zászló',
+        'zászló'
     ],
     '🇮🇶': [
         'Irak zászlója',
         ':iq:',
-        'Iraki zászló'
+        'Iraki zászló',
+        'zászló'
     ],
     '🇮🇷': [
         'Irán zászlója',
         ':ir:',
-        'Iráni zászló'
+        'Iráni zászló',
+        'zászló'
     ],
     '🇮🇸': [
         'Izland zászlója',
         ':is:',
-        'Izlandi zászlója'
+        'Izlandi zászlója',
+        'zászló'
     ],
     '🇮🇹': [
         'Olaszország zászlója',
         ':it:',
-        'Olasz zászló'
+        'Olasz zászló',
+        'zászló'
     ],
     '🇯🇪': [
         'Jersey zászlója',
         ':je:',
-        'Jersey-i zászló'
+        'Jersey-i zászló',
+        'zászló'
     ],
     '🇯🇲': [
         'Jamaica zászlója',
         ':jm:',
-        'Jamaicai zászló'
+        'Jamaicai zászló',
+        'zászló'
     ],
     '🇯🇴': [
         'Jordánia zászlója',
         ':jo:',
-        'Jordániai zászló'
+        'Jordániai zászló',
+        'zászló'
     ],
     '🇯🇵': [
         'Japán zászlója',
         ':jp:',
-        'Japán zászló'
+        'Japán zászló',
+        'zászló'
     ],
     '🇰🇪': [
         'Kenya zászlója',
         ':ke:',
-        'Kenyai zászló'
+        'Kenyai zászló',
+        'zászló'
     ],
     '🇰🇬': [
         'Kirgizisztán zászlója',
         ':kg:',
-        'Kirgizisztáni zászló'
+        'Kirgizisztáni zászló',
+        'zászló'
     ],
     '🇰🇭': [
         'Kambodzsa zászlója',
         ':kh:',
-        'Kambodzsai zászló'
+        'Kambodzsai zászló',
+        'zászló'
     ],
     '🇰🇮': [
         'Kiribati zászlója',
         ':ki:',
-        'Kiribati-i zászló'
+        'Kiribati-i zászló',
+        'zászló'
     ],
     '🇰🇲': [
         'Comore-szigetek zászlója',
         ':km:',
-        'Comorei zászló'
+        'Comorei zászló',
+        'zászló'
     ],
     '🇰🇳': [
         'Saint Kitts és Nevis zászlója',
-        ':kn:'
+        ':kn:',
+        'zászló'
     ],
     '🇰🇵': [
         'Észak-Korea zászlója',
         ':kp:',
-        'Észak-Koreai zászló'
+        'Észak-Koreai zászló',
+        'zászló'
     ],
     '🇰🇷': [
         'Dél-Korea zászlója',
         ':kr:',
-        'Dél-Koreai zászló'
+        'Dél-Koreai zászló',
+        'zászló'
     ],
     '🇰🇼': [
         'Kuvait zászlója',
         ':kw:',
-        'Kuvaiti zászló'
+        'Kuvaiti zászló',
+        'zászló'
     ],
     '🇰🇾': [
         'Kajmán-szigetek zászlója',
         ':ky:',
-        'Kajmán-szigeteki zászló'
+        'Kajmán-szigeteki zászló',
+        'zászló'
     ],
     '🇰🇿': [
         'Kazahsztán zászlója',
         ':kz:',
         'Kazahsztáni zászló',
-        'Kazah zászló'
+        'Kazah zászló',
+        'zászló'
     ],
     '🇱🇦': [
         'Laosz zászlója',
         ':la:',
         'Laoszi zászló',
-        'Lao zászló'
+        'Lao zászló',
+        'zászló'
     ],
     '🇱🇧': [
         'Libanon zászlója',
         ':lb:',
-        'Libanoni zászló'
+        'Libanoni zászló',
+        'zászló'
     ],
     '🇱🇨': [
         'Saint Luca zászlója',
-        ':lc:'
+        ':lc:',
+        'zászló'
     ],
     '🇱🇮': [
         'Liechtenstein zászlója',
         ':lt:',
-        'Liechtensteini zászló'
+        'Liechtensteini zászló',
+        'zászló'
     ],
     '🇱🇰': [
         'Sri Lanka zászlója',
         ':lk:',
-        'Sri Lankai zászló'
+        'Sri Lankai zászló',
+        'zászló'
     ],
     '🇱🇷': [
         'Libéria zászlója',
         ':lr:',
-        'Libériai zászló'
+        'Libériai zászló',
+        'zászló'
     ],
     '🇱🇸': [
         'Lesotho zászlója',
         ':ls:',
-        'Lesothoi zászló'
+        'Lesothoi zászló',
+        'zászló'
     ],
     '🇱🇹': [
         'Litvánia zászlója',
         ':lt:',
-        'Litván zászló'
+        'Litván zászló',
+        'zászló'
     ],
     '🇱🇺': [
         'Luxembourg zászlója',
         ':lu:',
-        'Luxembourgi zászló'
+        'Luxembourgi zászló',
+        'zászló'
     ],
     '🇱🇻': [
         'Lettország zászlója',
         ':lv:',
-        'Lett zászló'
+        'Lett zászló',
+        'zászló'
     ],
     '🇱🇾': [
         'Líbia zászlója',
         ':ly:',
-        'Líbiai zászló'
+        'Líbiai zászló',
+        'zászló'
     ],
     '🇲🇦': [
         'Marokkó zászlója',
         ':ma:',
-        'Marokkói zászló'
+        'Marokkói zászló',
+        'zászló'
     ],
     '🇲🇨': [
         'Monaco zászlója',
         ':mc:',
-        'Monacoi zászló'
+        'Monacoi zászló',
+        'zászló'
     ],
     '🇲🇩': [
         'Moldova zászlója',
         ':md:',
-        'Moldáv zászló'
+        'Moldáv zászló',
+        'zászló'
     ],
     '🇲🇪': [
         'Montenegro zászlója',
         ':me:',
-        'Montenegroi zászló'
+        'Montenegroi zászló',
+        'zászló'
     ],
     '🇲🇫': [
         'Saint Martin zászlója',
         ':mf:',
-        'Saint Martini zászló'
+        'Saint Martini zászló',
+        'zászló'
     ],
     '🇲🇬': [
         'Madagszkár zászlója',
         ':mg:',
-        'Madagaszkári zászló'
+        'Madagaszkári zászló',
+        'zászló'
     ],
     '🇲🇭': [
         'Marshall-szigetek zászlója',
         ':mh:',
-        'Marshall-szigeteki zászló'
+        'Marshall-szigeteki zászló',
+        'zászló'
     ],
     '🇲🇰': [
         'Macedónia zászlója',
         ':mk:',
-        'Macedóniai zászló'
+        'Macedóniai zászló',
+        'zászló'
     ],
     '🇲🇱': [
         'Mali zászlója',
         ':ml:',
-        'Mali-i zászló'
+        'Mali-i zászló',
+        'zászló'
     ],
     '🇲🇲': [
         'Mianmar (Burma) zászlója',
         ':mm:',
         'Mianmari zászló',
         'Burma zászlója',
-        'Burmai zászló'
+        'Burmai zászló',
+        'zászló'
     ],
     '🇲🇳': [
         'Mongólia zászlója',
         ':mn:',
-        'Mongol zászló'
+        'Mongol zászló',
+        'zászló'
     ],
     '🇲🇴': [
         'Makaó zászlója',
         ':mo:',
-        'Makaói zászló'
+        'Makaói zászló',
+        'zászló'
     ],
     '🇲🇵': [
         'Északi-Mariana-szigetek zászlója',
         ':mp:',
-        'Mikronéziai zászló'
+        'Mikronéziai zászló',
+        'zászló'
     ],
     '🇲🇶': [
         'Martinique zászlója',
         ':mq:',
         'Martinique kígyós zászlója',
-        'Martiniquei zászló'
+        'Martiniquei zászló',
+        'zászló'
     ],
     '🇲🇷': [
         'Mauritánia zászlója',
         ':mr:',
-        'Mauritániai zászló'
+        'Mauritániai zászló',
+        'zászló'
     ],
     '🇲🇸': [
         'Montserrat zászlója',
         ':ms:',
-        'Montserrati zászló'
+        'Montserrati zászló',
+        'zászló'
     ],
     '🇲🇹': [
         'Málta zászlója',
         ':mt:',
-        'Máltai zászló'
+        'Máltai zászló',
+        'zászló'
     ],
     '🇲🇺': [
         'Mauritius zászlója',
         ':mu:',
-        'Mauritiusi zászló'
+        'Mauritiusi zászló',
+        'zászló'
     ],
     '🇲🇻': [
         'Maldív-szigetek zászlója',
         ':mv:',
-        'Maldív zászló'
+        'Maldív zászló',
+        'zászló'
     ],
     '🇲🇼': [
         'Malawi zászlója',
         ':mw:',
-        'Malawi-i zászló'
+        'Malawi-i zászló',
+        'zászló'
     ],
     '🇲🇽': [
         'Mexikó zászlója',
         ':mx:',
-        'Mexikói zászló'
+        'Mexikói zászló',
+        'zászló'
     ],
     '🇲🇾': [
         'Malajzia zászlója',
         ':my:',
-        'Malajziai zászló'
+        'Malajziai zászló',
+        'zászló'
     ],
     '🇲🇿': [
         'Mozambik zászlója',
         ':mz:',
-        'Mozambiki zászló'
+        'Mozambiki zászló',
+        'zászló'
     ],
     '🇳🇦': [
         'Namíbia zászlója',
         ':na:',
-        'Namíb zászló'
+        'Namíb zászló',
+        'zászló'
     ],
     '🇳🇨': [
         'Új-Kaledónia zászlója',
         ':nc:',
-        'Új-Kaledóniai zászló'
+        'Új-Kaledóniai zászló',
+        'zászló'
     ],
     '🇳🇪': [
         'Niger zászlója',
         ':ne:',
-        'Nigeri zászló'
+        'Nigeri zászló',
+        'zászló'
     ],
     '🇳🇫': [
         'Norfolk-sziget zászlója',
         ':nf:',
-        'Norfolk-szigeti zászló'
+        'Norfolk-szigeti zászló',
+        'zászló'
     ],
     '🇳🇬': [
         'Nigéria zászlója',
         ':ng:',
-        'Nigériai zászló'
+        'Nigériai zászló',
+        'zászló'
     ],
     '🇳🇮': [
         'Nicaragua zászlója',
         ':ni:',
-        'Nicaraguai zászló'
+        'Nicaraguai zászló',
+        'zászló'
     ],
     '🇳🇱': [
         'Hollandia zászlója',
         ':nl:',
         'Holland zászló',
-        'Holland'
+        'Holland',
+        'zászló'
     ],
     '🇳🇴': [
         'Norvégia zászlója',
         ':no:',
-        'Norvég zászló'
+        'Norvég zászló',
+        'zászló'
     ],
     '🇳🇵': [
         'Nepál zászlója',
         ':np:',
-        'Nepáli zászló'
+        'Nepáli zászló',
+        'zászló'
     ],
     '🇳🇷': [
         'Nauru zászlója',
         ':nr:',
-        'Naurui zászló'
+        'Naurui zászló',
+        'zászló'
     ],
     '🇳🇺': [
         'Niue zászlója',
         ':nu:',
-        'Niuei zászló'
+        'Niuei zászló',
+        'zászló'
     ],
     '🇳🇿': [
         'Új-Zéland zászlója',
         ':nz:',
-        'Kiwi zászló'
+        'Kiwi zászló',
+        'zászló'
     ],
     '🇴🇲': [
         'Omán zászlója',
         ':om:',
-        'Ománi zászló'
+        'Ománi zászló',
+        'zászló'
     ],
     '🇵🇦': [
         'Panama zászlója',
         ':pa:',
-        'Panamai zászló'
+        'Panamai zászló',
+        'zászló'
     ],
     '🇵🇪': [
         'Peru zászlója',
         ':pe:',
-        'Perui zászló'
+        'Perui zászló',
+        'zászló'
     ],
     '🇵🇫': [
         'Francia Polinézia zászlója',
         ':pf:',
-        'Francia Polinéziai zászló'
+        'Francia Polinéziai zászló',
+        'zászló'
     ],
     '🇵🇬': [
         'Pápua Új-Guinea zászlója',
         ':pg:',
         'PNG zászló',
-        'Pápua Új-Guineai zászló'
+        'Pápua Új-Guineai zászló',
+        'zászló'
     ],
     '🇵🇭': [
         'Fülöp-szigetek zászlója',
-        ':ph:'
+        ':ph:',
+        'zászló'
     ],
     '🇵🇰': [
         'Pakisztán zászlója',
         ':pk:',
-        'Pakisztáni zászló'
+        'Pakisztáni zászló',
+        'zászló'
     ],
     '🇵🇱': [
         'Lengyelország zászlója',
         ':pl:',
-        'Lengyel zászló'
+        'Lengyel zászló',
+        'zászló'
     ],
     '🇵🇲': [
         'Saint Pierre és Miquelon zászlója',
-        ':pm:'
+        ':pm:',
+        'zászló'
     ],
     '🇵🇳': [
         'Pitcairn-szigetek zászlója',
-        ':pn:'
+        ':pn:',
+        'zászló'
     ],
     '🇵🇷': [
         'Puerto Rico zászlója',
         ':pr:',
-        'Puerto Ricoi zászló'
+        'Puerto Ricoi zászló',
+        'zászló'
     ],
     '🇵🇸': [
         'Palesztin Területek zászlója',
         ':ps:',
-        'Palesztina'
+        'Palesztina',
+        'zászló'
     ],
     '🇵🇹': [
         'Portugália zászlója',
         ':pt:',
-        'Portugál zászló'
+        'Portugál zászló',
+        'zászló'
     ],
     '🇵🇼': [
         'Palau zászlója',
         ':pw:',
-        'Palaui zászló'
+        'Palaui zászló',
+        'zászló'
     ],
     '🇵🇾': [
         'Paraguay zászlója',
         ':py:',
-        'Paraguayi zászló'
+        'Paraguayi zászló',
+        'zászló'
     ],
     '🇶🇦': [
         'Katar zászlója',
         ':qa:',
-        'Katari zászló'
+        'Katari zászló',
+        'zászló'
     ],
     '🇷🇪': [
         'Réunion zászlója',
         ':re:',
-        'Réunioni zászló'
+        'Réunioni zászló',
+        'zászló'
     ],
     '🇷🇴': [
         'Románia zászlója',
         ':ro:',
-        'Román zászló'
+        'Román zászló',
+        'zászló'
     ],
     '🇷🇸': [
         'Szerbia zászlója',
         ':rs:',
-        'Szerb zászló'
+        'Szerb zászló',
+        'zászló'
     ],
     '🇷🇺': [
         'Oroszország zászlója',
         ':ru:',
-        'Orosz zászló'
+        'Orosz zászló',
+        'zászló'
     ],
     '🇷🇼': [
         'Ruanda zászlója',
         ':rw:',
-        'Ruandai zászló'
+        'Ruandai zászló',
+        'zászló'
     ],
     '🇸🇦': [
         'Szaúd-Arábia zászlója',
         ':sa:',
-        'Szaúd-Arábiai zászló'
+        'Szaúd-Arábiai zászló',
+        'zászló'
     ],
     '🇸🇧': [
         'Salamon-szigetek zászlója',
         ':sb:',
-        'Salamon-szigeteki zászló'
+        'Salamon-szigeteki zászló',
+        'zászló'
     ],
     '🇸🇨': [
         'Seychelle-szigetek zászlója',
         ':sc:',
-        'Seychellei zászló'
+        'Seychellei zászló',
+        'zászló'
     ],
     '🇸🇩': [
         'Szudán zászlója',
         ':sd:',
-        'Szudáni zászló'
+        'Szudáni zászló',
+        'zászló'
     ],
     '🇸🇪': [
         'Svédország zászlója',
         ':se:',
-        'Svéd zászló'
+        'Svéd zászló',
+        'zászló'
     ],
     '🇸🇬': [
         'Szingapúr zászlója',
         ':sg:',
-        'Szingapúri zászló'
+        'Szingapúri zászló',
+        'zászló'
     ],
     '🇸🇭': [
         'Szent Ilona zászlója',
-        ':sh:'
+        ':sh:',
+        'zászló'
     ],
     '🇸🇮': [
         'Szlovénia zászlója',
         ':si:',
-        'Szlovén zászló'
+        'Szlovén zászló',
+        'zászló'
     ],
     '🇸🇯': [
         'Svalbars és Jan Mayen zászlója',
-        ':sj:'
+        ':sj:',
+        'zászló'
     ],
     '🇸🇰': [
         'Szlovákia zászlója',
         ':sk:',
         'Szlovák zászló',
-        'Szlovákiai zászló'
+        'Szlovákiai zászló',
+        'zászló'
+    ],
+    '🇨🇶': [
+        'Zászló: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'zászló'
     ],
     '🇸🇱': [
         'Sierra Leone zászlója',
         ':sl:',
-        'Sierra Leonei zászló'
+        'Sierra Leonei zászló',
+        'zászló'
     ],
     '🇸🇲': [
         'San Marino zászlója',
         ':sm:',
-        'San Marinoi zászló'
+        'San Marinoi zászló',
+        'zászló'
     ],
     '🇸🇳': [
         'Szengál zászlója',
         ':sn:',
-        'Szenegáli zászló'
+        'Szenegáli zászló',
+        'zászló'
     ],
     '🇸🇴': [
         'Szomália zászlója',
         ':so:',
-        'Szomáliai zászló'
+        'Szomáliai zászló',
+        'zászló'
     ],
     '🇸🇷': [
         'Suriname zászlója',
         ':sr:',
-        'Surinamei zászló'
+        'Surinamei zászló',
+        'zászló'
     ],
     '🇸🇸': [
         'Dél-Szudán zászlója',
         ':ss:',
-        'Dél-Szudáni zászló'
+        'Dél-Szudáni zászló',
+        'zászló'
     ],
     '🇸🇹': [
         'São Tomé és Príncipe zászlója',
-        ':st:'
+        ':st:',
+        'zászló'
     ],
     '🇸🇻': [
         'El Salvador zászlója',
         ':sv:',
-        'El Salvadori zászló'
+        'El Salvadori zászló',
+        'zászló'
     ],
     '🇸🇽': [
         'Sint Maarten zászlója',
-        ':sx:'
+        ':sx:',
+        'zászló'
     ],
     '🇸🇾': [
         'Szíria zászlója',
         ':sy:',
-        'Szíriai zászló'
+        'Szíriai zászló',
+        'zászló'
     ],
     '🇸🇿': [
         'Szváziföld zászlója',
         ':sz:',
-        'Szváziföldi zászló'
+        'Szváziföldi zászló',
+        'zászló'
     ],
     '🇹🇦': [
         'Tristan Da Cunha zászlója',
-        ':ta:'
+        ':ta:',
+        'zászló'
     ],
     '🇹🇨': [
         'Turks- és Caicos-szigetek zászlója',
-        ':tc:'
+        ':tc:',
+        'zászló'
     ],
     '🇹🇩': [
         'Csád zászlója',
         ':td:',
-        'Csádi zászló'
+        'Csádi zászló',
+        'zászló'
     ],
     '🇹🇫': [
         'Francia déli területek zászlója',
         ':tf:',
-        'Francia déli területeki zászló'
+        'Francia déli területeki zászló',
+        'zászló'
     ],
     '🇹🇬': [
         'Togo zászlója',
         ':tg:',
-        'Togoi zászló'
+        'Togoi zászló',
+        'zászló'
     ],
     '🇹🇭': [
         'Thaiföld zászlója',
         ':th:',
-        'Thai zászló'
+        'Thai zászló',
+        'zászló'
     ],
     '🇹🇯': [
         'Tádzsikisztán zászlója',
         ':tj:',
-        'Tádzsik zászló'
+        'Tádzsik zászló',
+        'zászló'
     ],
     '🇹🇰': [
         'Tokelau-szigetek zászlója',
         ':tk:',
-        'Tokelaui zászló'
+        'Tokelaui zászló',
+        'zászló'
     ],
     '🇹🇱': [
         'Kelet-Timor zászlója',
         ':tl:',
         'Timor-Lestei zászló',
-        'Kelet-Timori zászló'
+        'Kelet-Timori zászló',
+        'zászló'
     ],
     '🇹🇲': [
         'Türkmenisztán zászlója',
         ':tm:',
-        'Türkmén zászló'
+        'Türkmén zászló',
+        'zászló'
     ],
     '🇹🇳': [
         'Tunézia zászlója',
         ':tn:',
-        'Tunéziai zászló'
+        'Tunéziai zászló',
+        'zászló'
     ],
     '🇹🇴': [
         'Tonga zászlója',
         ':to:',
-        'Tongai zászló'
+        'Tongai zászló',
+        'zászló'
     ],
     '🇹🇷': [
         'Törökország zászlója',
         ':tr:',
-        'Török zászló'
+        'Török zászló',
+        'zászló'
     ],
     '🇹🇹': [
         'Trinidad és Tobago zászlója',
-        ':tt:'
+        ':tt:',
+        'zászló'
     ],
     '🇹🇻': [
         'Tuvalu zászlója',
         ':tv:',
-        'Tuvalui zászló'
+        'Tuvalui zászló',
+        'zászló'
     ],
     '🇹🇼': [
         'Tajvan zászlója',
         ':tw:',
-        'Tajvani zászló'
+        'Tajvani zászló',
+        'zászló'
     ],
     '🇹🇿': [
         'Tanzánia zászlója',
         ':tz:',
-        'Tanzániai zászló'
+        'Tanzániai zászló',
+        'zászló'
     ],
     '🇺🇦': [
         'Ukrajna zászlója',
         ':ua:',
-        'Ukrajnai zászló'
+        'Ukrajnai zászló',
+        'zászló'
     ],
     '🇺🇬': [
         'Uganda zászlója',
         ':ug:',
-        'Ugandai zászló'
+        'Ugandai zászló',
+        'zászló'
     ],
     '🇺🇲': [
         'Baker-sziget zászlója',
-        ':um:'
+        ':um:',
+        'zászló'
     ],
     '🇺🇸': [
         'Egyesült Államok zászlója',
         ':us:',
         'Amerikai zászló',
-        'USA zászlója'
+        'USA zászlója',
+        'zászló'
     ],
     '🇺🇾': [
         'Uruguay zászlója',
         ':uy:',
-        'Uruguayi zászló'
+        'Uruguayi zászló',
+        'zászló'
     ],
     '🇺🇿': [
         'Üzbegisztán zászlója',
         ':uz:',
         'Üzbegisztáni zászló',
-        'Üzbég zászló'
+        'Üzbég zászló',
+        'zászló'
     ],
     '🇻🇦': [
         'Apostoli Szentszék zászlója',
         ':va:',
-        'Vatikáni zászló'
+        'Vatikáni zászló',
+        'zászló'
     ],
     '🇻🇨': [
         'Saint Vincent és Grenadina-szigetek zászlója',
-        ':vc:'
+        ':vc:',
+        'zászló'
     ],
     '🇻🇪': [
         'Venezuela zászlója',
         ':ve:',
-        'Venezuelai zászló'
+        'Venezuelai zászló',
+        'zászló'
     ],
     '🇻🇬': [
         'Brit Virgin-szigetek zászlója',
         ':vg:',
-        'Brit Virgin-szigeteki zászló'
+        'Brit Virgin-szigeteki zászló',
+        'zászló'
     ],
     '🇻🇮': [
         'Amerikai Virgin-szigetek zászlója',
         ':vi:',
-        'Amerikai Virgin-szigeteki zászló'
+        'Amerikai Virgin-szigeteki zászló',
+        'zászló'
     ],
     '🇻🇳': [
         'Vietnám zászlója',
         ':vn:',
-        'Vietnámi zászló'
+        'Vietnámi zászló',
+        'zászló'
     ],
     '🇻🇺': [
         'Vanuatu zászlója',
         ':vu:',
-        'Ni-Vanuatui zászló'
+        'Ni-Vanuatui zászló',
+        'zászló'
     ],
     '🇼🇫': [
         'Wallis és Futuna zászlója',
-        ':wf:'
+        ':wf:',
+        'zászló'
     ],
     '🇼🇸': [
         'Szamoa zászlója',
         ':ws:',
-        'Szamoai zászló'
+        'Szamoai zászló',
+        'zászló'
     ],
     '🇽🇰': [
         'Koszovó zászlója',
         ':xk:',
-        'Koszovói zászló'
+        'Koszovói zászló',
+        'zászló'
     ],
     '🇾🇪': [
         'Jemen zászlója',
         ':ye:',
-        'Jemeni zászló'
+        'Jemeni zászló',
+        'zászló'
     ],
     '🇾🇹': [
         'Mayotte zászlója',
         ':yt:',
-        'Mayottei zászló'
+        'Mayottei zászló',
+        'zászló'
     ],
     '🇿🇦': [
         'Dél-Afrikai Köztársaság zászlója',
         ':za:',
-        'Dél-Afrikai zászló'
+        'Dél-Afrikai zászló',
+        'zászló'
     ],
     '🇿🇲': [
         'Zambia zászlója',
         ':zm:',
-        'Zambiai zászló'
+        'Zambiai zászló',
+        'zászló'
     ],
     '🇿🇼': [
         'Zimbabwe zászlója',
         ':zw:',
         'Zimbabwei zászló',
-        'Zim zászló'
+        'Zim zászló',
+        'zászló'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Mászó férfi',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'mászó'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Mászó nő',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'mászó'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Mászó ember',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'hegy',
+        'hegymászás',
+        'mászás',
+        'mászó',
+        'megmászik',
+        'sziklamászás',
+        'sziklamászó'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'Lóverseny',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'ló',
+        'lovaglás',
+        'lovi',
+        'sport',
+        'versenyló',
+        'zsoké'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Síelő',
+        ':skier:',
+        'ski',
+        'snow',
+        'hó',
+        'síel',
+        'síelés',
+        'téli sportok'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Snowboardozó',
+        ':snowboarder:',
+        'hó',
+        'hódeszka',
+        'snowboard',
+        'téli sportok'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Golfozó férfi',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'golf'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Golfozó nő',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'golf',
+        'golfozik',
+        'nő',
+        'sport'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Golfozó',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'golf',
+        'golflabda',
+        'golfozik',
+        'golfütő',
+        'labda',
+        'sport',
+        'tee'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Szörföző férfi',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'szörf'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Szörföző nő',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'hullám',
+        'hullámlovaglás',
+        'hullámlovas',
+        'nő',
+        'sport',
+        'szörf',
+        'szörfözik',
+        'vízisport'
+    ],
+    '🛶': [
+        'Kenu',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'csónak',
+        'evezés',
+        'evezőlapát',
+        'közlekedés',
+        'lapát',
+        'sport'
+    ],
+    '🛹': [
+        'Gördeszka',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'deszka',
+        'deszkás',
+        'kerék',
+        'kerekek'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Szörföző',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'hullám',
+        'sport',
+        'szörf',
+        'szörfös',
+        'szörfözik',
+        'vízi sport'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Evező férfi',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'csónak',
+        'evezés',
+        'férfi'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Evező nő',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'csónak',
+        'evezés',
+        'hajó',
+        'kenu',
+        'kenuzik',
+        'nő',
+        'sport'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Evező ember',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'csónak',
+        'evez',
+        'evezés',
+        'evező',
+        'hajó',
+        'kenu',
+        'tutaj',
+        'vízi jármű'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Úszó férfi',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'férfi',
+        'úszás',
+        'úszó'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Úszó nő',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'női úszó',
+        'sport',
+        'úszás',
+        'úszik',
+        'úszó'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Úszó',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'sport',
+        'triatlon',
+        'úszás',
+        'úszik'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Férfi labdával',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'férfi',
+        'labda'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Nő labdával',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'játékos',
+        'kosaras',
+        'kosarazik',
+        'kosárlabda',
+        'kosárlabdázik',
+        'labda',
+        'nő',
+        'pattogtat',
+        'sport'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Ember labdával',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'kosarazik',
+        'kosarazó',
+        'kosárlabda',
+        'kosárlabdázik',
+        'kosárlabdázó',
+        'labda',
+        'pattogtat',
+        'sport',
+        'sportoló'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Súlyemelő férfi',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'férfi',
+        'súly',
+        'súlyemelő'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Súlyemelő nő',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'edzés',
+        'nő',
+        'sport',
+        'súly',
+        'súlyemelő'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Súlyemelő',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'edzés',
+        'sport',
+        'sportoló',
+        'súly',
+        'súlyemelés',
+        'súlyzó'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Kerékpáros férfi',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'bicaj',
+        'bicajos',
+        'férfi',
+        'kerékpár',
+        'kerékpáros'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Kerékpáros nő',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'bicaj',
+        'bicajos',
+        'bicikli',
+        'biciklis',
+        'biciklista',
+        'kerékpár',
+        'kerékpáros',
+        'nő',
+        'sport',
+        'teker'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Kerékpáros',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'bicikli',
+        'biciklis',
+        'biciklista',
+        'biciklizik',
+        'kerékpár',
+        'kerékpározik',
+        'sport',
+        'sportoló',
+        'teker'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Hegyikerékpáros férfi',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'bicaj',
+        'bicajos',
+        'férfi',
+        'hegy',
+        'kerékpár',
+        'kerékpáros'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Hegyikerékpáros nő',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'bicaj',
+        'bicajos',
+        'bicikli',
+        'biciklis',
+        'hegy',
+        'kerékpár',
+        'kerékpáros',
+        'mountain bike',
+        'nő',
+        'sport',
+        'teker'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Hegyikerékpáros',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'bicikli',
+        'biciklis',
+        'biciklista',
+        'hegy',
+        'kerékpár',
+        'mountain bike',
+        'sport',
+        'sportoló'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Cigánykerekező férfi',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'cigánykerék',
+        'férfi',
+        'sport',
+        'torna',
+        'tornász',
+        'tornázik'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Cigánykerekező nő',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'cigánykerék',
+        'nő',
+        'sport',
+        'torna',
+        'tornász',
+        'tornásznő',
+        'tornázik'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Cigánykerék',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'sport',
+        'sportoló',
+        'torna'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Birkózó férfiak',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'birkozás',
+        'birkozó',
+        'férfi',
+        'férfi birkózás',
+        'harc',
+        'sport'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Birkózó nők',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'birkozás',
+        'birkozó',
+        'harc',
+        'nő',
+        'női birkózás',
+        'sport'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Birkózók',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'birkózás',
+        'birkózó',
+        'harc',
+        'sport',
+        'sportoló'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Vízilabdázó férfi',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'póló',
+        'sport',
+        'vízilabda',
+        'vízisport'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Vízilabdázó nő',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'póló',
+        'sport',
+        'vízilabda',
+        'vízilabdás'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Vízilabda',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'póló',
+        'sport',
+        'víz'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Kézilabdázó férfi',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'kézilabda',
+        'kézilabdás',
+        'kézilabdázik',
+        'sport'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Kézilabdázó nő',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'dob',
+        'kézilabda',
+        'labda',
+        'nő',
+        'sport'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Kézilabda',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'dob',
+        'labda',
+        'sport',
+        'sportoló'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Zsonglőr férfi',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'egyensúly',
+        'egyszerre',
+        'férfi',
+        'több feladat',
+        'zsonglőr'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Zsonglőr nő',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'egyensúly',
+        'egyszerre',
+        'nő',
+        'női zsonglőr',
+        'több feladat',
+        'zsonglőr'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Zsonglőr',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'egyensúly',
+        'egyszerre',
+        'kézügyesség',
+        'multitask',
+        'ügyes',
+        'zsonglőrködik'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Férfi lótuszülésben',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'jóga',
+        'meditáció'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Nő lótuszülésben',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'jóga',
+        'meditáció'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Ember lótuszülésben',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'jóga',
+        'jógázik',
+        'lótuszülés',
+        'meditáció',
+        'meditál',
+        'nő lótuszülésben',
+        'relaxáció',
+        'relaxál'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Futó férfi',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'fut',
+        'futás',
+        'maraton',
+        'verseny'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Futó nő',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'fut',
+        'futás',
+        'futó',
+        'futónő',
+        'gyors',
+        'gyorsaság',
+        'maraton',
+        'nő',
+        'női futó',
+        'sebesség',
+        'siet',
+        'sport',
+        'verseny'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Futó',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'fut',
+        'futás',
+        'gyors',
+        'maraton',
+        'siet',
+        'sport'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Futó férfi: jobbra néző',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'fut',
+        'futás',
+        'futó férfi',
+        'jobbra',
+        'maraton',
+        'néző',
+        'verseny'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Balett-táncos',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'balett',
+        'táncos'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Futó nő: jobbra néző',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'fut',
+        'futás',
+        'futó',
+        'futónő',
+        'gyors',
+        'gyorsaság',
+        'jobbra',
+        'maraton',
+        'néző',
+        'nő',
+        'női futó',
+        'sebesség',
+        'siet',
+        'sport',
+        'verseny'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Futó: jobbra néző',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'fut',
+        'futás',
+        'futó',
+        'gyors',
+        'jobbra',
+        'maraton',
+        'néző',
+        'siet',
+        'sport'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Táncoló férfi',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'férfi',
+        'flamenco',
+        'salsa',
+        'tánc',
+        'táncol',
+        'táncos',
+        'tangó'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Táncoló nő',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'nő',
+        'salsa',
+        'tánc',
+        'táncol',
+        'táncoló',
+        'táncos',
+        'táncosnő',
+        'tangó'
     ],
     '🤺': [
-        'Person Fencing',
+        'Vívó',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'kard',
+        'sport',
+        'sportoló',
+        'vív',
+        'vívás'
     ],
     '🏆': [
         'Trófea',
@@ -7947,255 +13122,432 @@ emojis_language[lang][8] = {
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'díj',
+        'győzelem',
+        'győzni',
+        'győztes',
+        'kupa',
+        'sport',
+        'verseny'
     ],
     '🏅': [
         'Sport érem',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'aranyérem',
+        'érem',
+        'győztes',
+        'medál',
+        'sportérem'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Aranyérem',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'arany',
+        'első',
+        'érem',
+        'medál'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Ezüstérem',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'érem',
+        'ezüst',
+        'második'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Bronzérem',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronz',
+        'érem',
+        'harmadik',
+        'medál'
     ],
     '⚽': [
-        'Football',
+        'Foci',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'focilabda',
+        'futball',
+        'labda',
+        'labdarúgás',
+        'sport'
     ],
     '⚾': [
         'Baseball',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'baseball-labda',
+        'labda',
+        'sport'
     ],
     '🥎': [
         'Softball',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'baseball',
+        'kar alatti dobás',
+        'kesztyű',
+        'labda',
+        'sport',
+        'sportok'
     ],
     '🏀': [
-        'Basketball',
+        'Kosárlabda',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'kosár',
+        'labda',
+        'sport'
     ],
     '🏐': [
         'Röplabda',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'játék',
+        'labda',
+        'röpi',
+        'sport'
     ],
     '🏈': [
-        'American Football',
+        'Amerikai foci',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'amerikai foci, sport, Super Bowl',
+        'amerikai futball',
+        'amerikaifoci-labda',
+        'labda'
     ],
     '🏉': [
-        'Rugby Football',
+        'Rögbi',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'labda',
+        'rögbilabda',
+        'sport'
     ],
     '🎾': [
-        'Tennis',
+        'Tenisz',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'labda',
+        'sport',
+        'teniszlabda'
     ],
     '🥏': [
-        'Flying Disk',
+        'Frizbi',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'korong',
+        'repül',
+        'ultimate'
     ],
     '🎳': [
         'Bowling',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'golyó',
+        'játék',
+        'sport'
     ],
     '🏏': [
         'Tücsök',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'játék',
+        'krikett',
+        'labda',
+        'sport',
+        'ütő'
     ],
     '🏑': [
-        'Field Hockey',
+        'Gyeplabda',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'bot',
+        'hoki',
+        'játék',
+        'labda',
+        'sport',
+        'ütő'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Hokiütő és korong',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'hoki',
+        'jéghoki',
+        'jégkorong',
+        'korong',
+        'labda',
+        'sport',
+        'ütő'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'bot',
+        'gól',
+        'kapu',
+        'labda',
+        'labdajáték',
+        'sport',
+        'ütő'
     ],
     '🏓': [
-        'Ping Pong',
+        'Pingpong',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'asztalitenisz',
+        'labda',
+        'sport',
+        'ütő'
     ],
     '🏸': [
-        'Badminton',
+        'Tollaslabda',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'játék',
+        'labda',
+        'sport',
+        'tollas',
+        'ütő'
     ],
     '🥊': [
         'Boxkesztyű',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boksz',
+        'bokszkesztyű',
+        'box',
+        'kesztyű',
+        'sport'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Karateruha',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'cselgáncs',
+        'dzsúdó',
+        'egyenruha',
+        'harcművészet',
+        'ruha',
+        'sport',
+        'taekwondo'
     ],
     '⛳': [
         'Zászló lyukban',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'golf',
+        'lyuk',
+        'sport',
+        'zászló a lyuknál'
     ],
     '⛸️': [
         'Jégkorcsolya',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'jég',
+        'korcsolya',
+        'korcsolyázik',
+        'kori',
+        'sport',
+        'téli sport'
     ],
     '🎣': [
-        'Fishing',
+        'Horgászbot',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'bot',
+        'hal',
+        'hobbi',
+        'horgászik',
+        'horogra akadt',
+        'pecabot',
+        'pecázik',
+        'sport',
+        'szabadidő'
     ],
     '🎽': [
-        'Running Shirt',
+        'Futómez',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'atlétika',
+        'futás',
+        'mez',
+        'trikó'
     ],
     '🎿': [
         'Sílécek',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'hó',
+        'síel',
+        'síelés',
+        'sport',
+        'téli sportok'
     ],
     '🛷': [
         'Szánkó',
-        ':sled:'
+        ':sled:',
+        'szán',
+        'szán, szánkó, szánkózás, szánkózik, tobogán, lesiklás, hó, sport'
     ],
     '🥌': [
         'Curling kő',
-        ':curling_stone:'
+        ':curling_stone:',
+        'csapatjáték',
+        'csúszókorong',
+        'curling',
+        'curlingkő',
+        'játék',
+        'jégteke',
+        'kő',
+        'sport',
+        'téli sport'
     ],
     '🎯': [
         'Telitalálat',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'cél',
+        'céltábla',
+        'játék',
+        'szórakozás',
+        'találat'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Biliárd',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8-as',
+        'biliárdgolyó',
+        'golyó',
+        'játék'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Videojáték',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'játék',
+        'kontroller',
+        'konzol',
+        'szórakozás'
     ],
     '♟️': [
         'Sötét gyalog',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'feláldozható',
+        'gyalog',
+        'paraszt',
+        'sakk'
     ],
     '🏹': [
         'Íj és nyíl',
         ':arch:',
-        'Arch'
+        'Arch',
+        'fegyver',
+        'íj',
+        'nyíl',
+        'nyilas',
+        'sport'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Kapu',
+        ':goal_net:',
+        'háló',
+        'sport'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Madzsong vörös sárkány',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'játék',
+        'kínai',
+        'madzsong',
+        'vörös'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Virágos kártyajáték',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'japán',
+        'játék',
+        'kártya',
+        'virág'
     ]
 };
 /*travel and places*/
@@ -8204,379 +13556,802 @@ emojis_language[lang][9] = {
         'Gőzmozdony',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'gőz',
+        'jármű',
+        'játékmozdony',
+        'játékvasút',
+        'közlekedés',
+        'mozdony',
+        'utazás',
+        'vasút',
+        'vonat'
     ],
     '🚃': [
-        'Railway Car',
+        'Vasúti kocsi',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'elektromos',
+        'kocsi',
+        'közlekedés',
+        'vasút',
+        'villamos',
+        'vonat'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Gyorsvasút',
+        ':high_speed_train:',
+        'gyorsvonat',
+        'jármű',
+        'közlekedés',
+        'személyszállítás',
+        'vasút'
     ],
     '🚅': [
-        'Bullet Train',
+        'Golyóorrú gyorsvasút',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'golyóorrú',
+        'gyorsvonat',
+        'jármű',
+        'közlekedés',
+        'nagysebességű',
+        'sebes',
+        'személyszállítás',
+        'vasút',
+        'vonat'
     ],
     '🚆': [
         'Vonat',
-        ':train:'
+        ':train:',
+        'jármű',
+        'közlekedés',
+        'vasút'
     ],
     '🚇': [
         'Földalatti',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        'jármű',
+        'közlekedés',
+        'metró',
+        'utazás'
     ],
     '🚈': [
-        'Light Rail',
+        'Hév',
         ':light_rail:',
-        'Train'
+        'Train',
+        'jármű',
+        'közlekedés',
+        'metró',
+        'vasút'
     ],
     '🚊': [
         'Villamos',
-        ':tram:'
+        ':tram:',
+        'hév',
+        'jármű',
+        'közlekedés',
+        'közlekedési eszköz',
+        'metró',
+        'nagyvárosi közlekedés',
+        'személyszállítás'
     ],
     '🚝': [
-        'Monorail',
+        'Egysínű vasút',
         ':monorail:',
-        'Train'
+        'Train',
+        'jármű',
+        'közlekedés',
+        'közlekedési eszköz',
+        'személyszállítás',
+        'vasút',
+        'vonat'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Hegyi vasút',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'jármű',
+        'kocsi',
+        'közlekedés',
+        'vasút'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Villamoskocsi',
+        ':tram_car:',
+        'jármű',
+        'kocsi',
+        'közlekedés',
+        'villamos'
     ],
     '🚌': [
         'Busz',
         ':bus:',
-        'Coach'
+        'Coach',
+        'jármű',
+        'közlekedés'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Érkező busz',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'busz',
+        'érkezés',
+        'jármű',
+        'közlekedés'
     ],
     '🚎': [
-        'Trolleybus',
+        'Trolibusz',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'busz',
+        'jármű',
+        'közlekedés',
+        'troli'
     ],
     '🚐': [
-        'Minibus',
+        'Mikrobusz',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'busz',
+        'jármű',
+        'kisbusz',
+        'közlekedés',
+        'minibusz',
+        'teherautó',
+        'vezet'
     ],
     '🚑': [
         'Mentőautó',
-        ':ambulance:'
+        ':ambulance:',
+        'jármű',
+        'közlekedés',
+        'mentő'
     ],
     '🚒': [
-        'Fire Engine',
+        'Tűzoltóautó',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'jármű',
+        'közlekedés',
+        'tűz',
+        'tűzoltó',
+        'tűzoltóság'
     ],
     '🚓': [
-        'Police Car',
+        'Rendőrautó',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'autó',
+        'jármű',
+        'járőrautó',
+        'közlekedés',
+        'rendőr',
+        'rendőrség'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Érkező rendőrautó',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'autó',
+        'érkező',
+        'jármű',
+        'járőrautó',
+        'közlekedés',
+        'rendőrautó',
+        'rendőrség'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'autó',
+        'jármű',
+        'közlekedés',
+        'személyszállítás'
     ],
     '🚖': [
-        'Taxi',
+        'Érkező taxi',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'érkező',
+        'jármű',
+        'közlekedés',
+        'személyszállítás',
+        'taxi'
     ],
     '🚗': [
-        'Automobile',
+        'Autó',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'jármű',
+        'kocsi',
+        'közlekedés',
+        'vezet',
+        'vezetés'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Érkező autó',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'autó',
+        'érkező',
+        'jármű',
+        'kocsi',
+        'közlekedés',
+        'vezet'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Teherautó',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'autó',
+        'jármű',
+        'költözés',
+        'költöztetés',
+        'közlekedés',
+        'szállítás',
+        'teherfuvarozás'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Billenős teherautó',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'autó',
+        'fuvar',
+        'fuvaroz',
+        'jármű',
+        'kamion',
+        'költözik',
+        'költöztetés',
+        'közlekedés',
+        'szállít',
+        'szállítás',
+        'teherautó',
+        'teherfuvarozás',
+        'vezet'
     ],
     '🚜': [
         'Traktor',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'jármű'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Kisteherautó',
+        ':pickup_truck:',
+        'autó',
+        'furgon',
+        'kocsi',
+        'pick-up',
+        'pickup',
+        'szállítás'
     ],
     '🏎️': [
         'Versenyautó',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'autó',
+        'Forma-1',
+        'közlekedés',
+        'verseny',
+        'versenyzés'
     ],
     '🏍️': [
         'Motor',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'közlekedési eszköz',
+        'motorkerékpár',
+        'sport',
+        'verseny',
+        'versenyzés'
     ],
     '🛵': [
         'Robogó',
         ':motor_scooter:',
         'Vespa',
         'Motor',
-        'Motor Bike'
+        'Motor Bike',
+        'jármű',
+        'közlekedés'
     ],
     '🛺': [
         'Motoros riksa',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'riksa'
     ],
     '🚲': [
         'Bicikli',
         ':bike:',
-        'Bike'
+        'Bike',
+        'biciklis',
+        'biciklizik',
+        'jármű',
+        'kerékpár',
+        'kerékpáros',
+        'kerékpározik',
+        'közlekedés',
+        'spinning',
+        'sport',
+        'teker',
+        'tekerés'
     ],
     '🛴': [
         'Roller',
-        ':kick_scooter:'
+        ':kick_scooter:',
+        'közlekedés'
     ],
     '⛵': [
         'Vitorláshajó',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'hajó',
+        'jacht',
+        'közlekedés',
+        'tenger',
+        'vitorlás',
+        'vitorlázik',
+        'vízi jármű'
     ],
     '🚤': [
         'Motorcsónak',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'csónak',
+        'hajó',
+        'kishajó',
+        'közlekedés',
+        'motoros siklócsónak',
+        'vízi jármű'
     ],
     '🛳️': [
         'Utasszállító hajó',
-        ':passenger_ship:'
+        ':passenger_ship:',
+        'csónak',
+        'hajó',
+        'jármű',
+        'közlekedés',
+        'utasszállítás',
+        'vízi jármű'
     ],
     '⛴️': [
         'Komp',
-        ':ferry:'
+        ':ferry:',
+        'hajó',
+        'közlekedés',
+        'utasszállítás'
     ],
     '🛥️': [
         'Motorcsónak',
-        ':motor_boat:'
+        ':motor_boat:',
+        'csónak',
+        'hajó',
+        'jacht',
+        'közlekedés',
+        'utasszállítás'
     ],
     '🚢': [
         'Óceánjáró hajó',
-        ':cruise_ship:'
+        ':cruise_ship:',
+        'hajó',
+        'közlekedés',
+        'óceánjáró',
+        'utasszállítás',
+        'utazás',
+        'vízi jármű'
     ],
     '✈️': [
         'Repülő',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'közlekedés',
+        'légi jármű',
+        'repül',
+        'repülőgép',
+        'utazás'
+    ],
+    '🌁': [
+        'Ködös',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'időjárás',
+        'köd'
+    ],
+    '🌉': [
+        'Híd éjszaka',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'éjszaka',
+        'híd'
+    ],
+    '🚙': [
+        'Szabadidőautó',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'autó',
+        'jármű',
+        'közlekedés',
+        'lakókocsi',
+        'szabadidő-autó',
+        'terepjáró',
+        'utcai terepjáró',
+        'városi terepjáró',
+        'vezet'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Kisrepülő',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'közlekedés',
+        'légi jármű',
+        'repülő',
+        'repülőgép',
+        'személyszállítás'
     ],
     '🚁': [
         'Helikopter',
-        ':helicopter:'
+        ':helicopter:',
+        'jármű',
+        'közlekedés',
+        'légi jármű',
+        'utazás'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Függővasút',
+        ':suspension_railway:',
+        'függő',
+        'jármű',
+        'közlekedés',
+        'vasút'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Hegyi felvonó',
+        ':mountain_cableway:',
+        'hegyi',
+        'jármű',
+        'kábelvasút',
+        'közlekedés',
+        'sílift'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Kötélpályás felvonó',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'jármű',
+        'kábelvasút',
+        'kötélpálya',
+        'közlekedés',
+        'levegő'
     ],
     '🛰️': [
         'Műhold',
-        ':satellite:'
+        ':satellite:',
+        'jármű',
+        'szatelit',
+        'szatellit',
+        'űr'
     ],
     '🚀': [
         'Rakéta',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'jármű',
+        'közlekedés',
+        'űr',
+        'űrutazás'
     ],
     '🛸': [
         'Repülő csészealj',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'földönkívüli',
+        'idegenek',
+        'marslakó',
+        'ufó'
     ],
     '🚉': [
         'Vasútállomás',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'állomás',
+        'jármű',
+        'közlekedés',
+        'vasút',
+        'vonat'
     ],
     '🚏': [
         'Buszmegálló',
-        ':bus_stop:'
+        ':bus_stop:',
+        'busz',
+        'megálló'
     ],
     '🛣️': [
         'Autópálya',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'autóút',
+        'főút',
+        'országút',
+        'pálya',
+        'út'
     ],
     '🛤️': [
         'Vasúti sínek',
-        ':railway_track:'
+        ':railway_track:',
+        'sín',
+        'vágány',
+        'vasút',
+        'vasúti sín',
+        'vonat'
     ],
     '🛫': [
         'Repülőgép indulás',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'felszállás',
+        'indulás',
+        'jármű',
+        'közlekedés',
+        'légi jármű',
+        'repülő',
+        'repülőgép',
+        'repülőgép indulása',
+        'utasfelvétel'
     ],
     '🛬': [
         'Repülőgép érkezés',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'érkezés',
+        'közlekedés',
+        'légi jármű',
+        'leszállás',
+        'repülőgép',
+        'repülőgép érkezése'
     ],
     '🗾': [
         'Japán térképe',
-        ':map_of_japan:'
+        ':map_of_japan:',
+        'földrajz',
+        'Japán',
+        'térkép'
     ],
     '⛰️': [
         'Hegy',
-        ':mountain:'
+        ':mountain:',
+        'hegység'
+    ],
+    '🛘': [
+        'Földcsuszamlás',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'földrengés',
+        'hegy',
+        'katasztrófa',
+        'lavina',
+        'sárlavina',
+        'sziklák',
+        'veszély'
     ],
     '🏔️': [
         'Hófödte hegycsúcs',
-        ':snow_capped_mountain:'
+        ':snow_capped_mountain:',
+        'hegy',
+        'hegy hótakaróval',
+        'hideg',
+        'hó'
     ],
     '🌋': [
         'Vulkán',
-        ':volcano:'
+        ':volcano:',
+        'katasztrófa',
+        'kitörés',
+        'természet',
+        'tűzhányó',
+        'vulkánkitörés'
     ],
     '🗻': [
         'Fuji hegy',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'fudzsi',
+        'Fudzsi-hegy',
+        'hegy'
     ],
     '🏕️': [
         'Kemping',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        'kempingezés',
+        'sátor',
+        'sátorozás'
     ],
     '🏖️': [
         'Tengerpart napernyővel',
-        ':beach_with_umbrella:'
+        ':beach_with_umbrella:',
+        'homok',
+        'napernyő',
+        'strand',
+        'strand napernyővel',
+        'tengerpart'
     ],
     '🏜️': [
         'Sivatag',
-        ':desert:'
+        ':desert:',
+        'kaktusz'
     ],
     '🏝️': [
         'Trópusi sziget',
-        ':desert_island:'
+        ':desert_island:',
+        'lakatlan sziget',
+        'pálmafa',
+        'sivatag',
+        'sziget'
     ],
     '🏞️': [
         'Nemzeti park',
-        ':national_park:'
+        ':national_park:',
+        'park',
+        'védett terület'
     ],
     '🏟️': [
         'Stadion',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        'sportlétesítmény'
     ],
     '🏛️': [
         'Ókori épület',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'épület',
+        'klasszikus',
+        'múzeum',
+        'régi'
     ],
     '🏗️': [
         'Építkezés',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'daru',
+        'építés'
+    ],
+    '🧱': [
+        'Tégla',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'agyag',
+        'fal',
+        'habarcs',
+        'malter',
+        'téglafal',
+        'téglák'
     ],
     '🏘️': [
         'Házak épületek',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'családi ház',
+        'épület',
+        'ház',
+        'lakóházak'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Elhagyatott ház',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'elhagyatott',
+        'épület',
+        'ház',
+        'romos'
     ],
     '🏠': [
         'Főoldal',
         ':home:',
-        'House Building'
+        'House Building',
+        'családi ház',
+        'épület',
+        'ház',
+        'hétvégi ház',
+        'lak',
+        'lakóház',
+        'otthon',
+        'vidéki ház'
     ],
     '🏡': [
         'Kertes ház',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'családi ház',
+        'épület',
+        'ház',
+        'ház kerttel',
+        'hétvégi ház',
+        'kert',
+        'lak',
+        'nyaraló',
+        'otthon',
+        'vidéki ház'
     ],
     '🏢': [
-        'Office Building',
+        'Irodaépület',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'épület',
+        'iroda',
+        'munka',
+        'munkahely'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Japán postahivatal',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'épület',
+        'japán',
+        'posta'
     ],
     '🏤': [
         'Postahivatal',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'épület',
+        'európai',
+        'posta'
     ],
     '🏥': [
         'Kórház',
@@ -8586,7 +14361,11 @@ emojis_language[lang][9] = {
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'doktor',
+        'épület',
+        'gyógyítás',
+        'orvos'
     ],
     '🏦': [
         'Bank',
@@ -8594,38 +14373,51 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'épület'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'épület'
     ],
     '🏩': [
-        'Love Hotel',
+        'Szálló szerelmeseknek',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'épület',
+        'love hotel',
+        'szálloda',
+        'szerelmi fészek'
     ],
     '🏪': [
-        'Convenience Store',
+        'Kisbolt',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'bolt',
+        'éjjel-nappali',
+        'épület',
+        'non-stop'
     ],
     '🏫': [
         'Iskola',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'épület'
     ],
     '🏬': [
         'Bevásárló központ',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'áruház',
+        'boltok',
+        'épület'
     ],
     '🏭': [
         'Gyár',
@@ -8633,117 +14425,214 @@ emojis_language[lang][9] = {
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'épület'
     ],
     '🏯': [
         'Japán kastély',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'épület',
+        'japán',
+        'kastély'
     ],
     '🏰': [
         'Európai kastély',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'épület',
+        'európai',
+        'kastély',
+        'vár'
     ],
     '💒': [
         'Templom szívekkel',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'épület',
+        'esküvő',
+        'kápolna',
+        'romantika'
     ],
     '🗼': [
         'Tokyo torony',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'tokió',
+        'tokiói torony',
+        'torony'
     ],
     '🗽': [
         'Szabadság-szobor',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'szabadság',
+        'szobor'
     ],
     '⛪': [
         'Templom',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'épület',
+        'kereszt',
+        'keresztény',
+        'vallás'
     ],
     '🕌': [
         'Mecset',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'iszlám',
+        'mohamedán',
+        'muszlim',
+        'vallás'
     ],
     '🛕': [
         'Hindu templom',
-        ':hindu_temple:'
+        ':hindu_temple:',
+        'hindu',
+        'templom'
     ],
     '🕍': [
         'Zsinagóga',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'judaizmus',
+        'szentély',
+        'templom',
+        'vallás',
+        'zsidó'
     ],
     '⛩️': [
         'Sintó szentély',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'japán',
+        'sintó',
+        'szentély',
+        'vallás'
     ],
     '🕋': [
         'Kába kő',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'fekete',
+        'iszlám',
+        'kába',
+        'kő',
+        'kocka',
+        'mohamedán',
+        'muszlim',
+        'vallás'
     ],
     '🏙️': [
         'Városi látkép',
-        ':cityscape:'
+        ':cityscape:',
+        'éjszaka',
+        'épületek',
+        'város',
+        'városkép'
     ],
     '⛱️': [
         'Napernyő a földben',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'ernyő',
+        'ernyő a földön',
+        'eső',
+        'időjárás',
+        'nap',
+        'napernyő',
+        'nyár',
+        'strand'
     ],
     '🌄': [
         'Napkelte a hegyek fölött',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'hajnal',
+        'hegyek',
+        'hegyek mögött felkelő nap',
+        'nap',
+        'napfelkelte',
+        'napkelte',
+        'reggel'
     ],
     '🌅': [
         'Napkelte',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'felkelő nap',
+        'hajnal',
+        'nap',
+        'napfelkelte',
+        'reggel'
     ],
     '🌆': [
         'Városi látkép alkonyatkor',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'alkonyat',
+        'épület',
+        'este',
+        'nap',
+        'naplemente',
+        'napnyugta',
+        'város',
+        'városkép',
+        'városkép alkonyatkor'
     ],
     '🌇': [
         'Naplemente épületek mögött',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'alkonyat',
+        'épületek',
+        'lemenő nap',
+        'nap',
+        'naplemente',
+        'város'
     ],
     '🌃': [
         'Csillagos este',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'csillag',
+        'derült idő',
+        'éjszaka',
+        'éjszaka csillagokkal',
+        'épület',
+        'város'
     ],
     '🗿': [
         'Moai',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'arc',
+        'japán',
+        'kő',
+        'kőarc',
+        'szobor'
     ],
     '🌠': [
         'Hullócsillag',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'csillag',
+        'csillaghullás',
+        'ég'
     ],
     '🌌': [
         'Tejút',
@@ -8752,31 +14641,49 @@ emojis_language[lang][9] = {
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'csillagrendszer',
+        'Tejútrendszer',
+        'űr',
+        'világűr'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Holdünnep',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'hold',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🛖': [
         'Kunyhó',
-        ':hut:'
+        ':hut:',
+        'ház',
+        'jurta',
+        'lak',
+        'otthon'
     ],
     '🎢': [
         'Hullámvasút',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'hullámnvasút',
+        'játék',
+        'vidámpark'
     ],
     '🛝': [
-        'Playground Slide',
+        'Játszótéri csúszda',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'csúszda',
+        'játék',
+        'vidámpark'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
@@ -8785,49 +14692,80 @@ emojis_language[lang][10] = {
         'Karóra',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'idő',
+        'óra'
     ],
     '⏰': [
         'Ébresztőóra',
-        ':alarm_clock:'
+        ':alarm_clock:',
+        'ébresztés',
+        'idő',
+        'óra',
+        'vekker'
     ],
     '⏱️': [
         'Stopperóra',
-        ':stopwatch:'
+        ':stopwatch:',
+        'óra',
+        'stopper'
     ],
     '⏲️': [
         'Időzítő',
-        ':timer_clock:'
+        ':timer_clock:',
+        'óra',
+        'visszaszámlálás',
+        'visszaszámláló óra'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Régies óra',
+        ':mantelpiece_clock:',
+        'óra'
     ],
     '🧭': [
         'Iránytű',
-        ':compass:'
+        ':compass:',
+        'irány',
+        'mágneses',
+        'navigáció',
+        'tájékozódás'
     ],
     '🕹️': [
         'Joystick',
-        ':joystick:'
+        ':joystick:',
+        'játék',
+        'videojáték'
     ],
     '🎙️': [
         'Stúdió mikrofon',
-        ':studio_microphone:'
+        ':studio_microphone:',
+        'mikrofon',
+        'stúdió',
+        'stúdiómikrofon',
+        'zene'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Csúszka',
+        ':level_slider:',
+        'hangerő',
+        'zene'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Vezérlőgombok',
+        ':control_knobs:',
+        'gombok',
+        'irányítás',
+        'kontroller',
+        'poti',
+        'potméter',
+        'zene'
     ],
     '📻': [
         'Rádió',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'rádiókészülék'
     ],
     '📱': [
         'Mobiltelefon',
@@ -8835,27 +14773,40 @@ emojis_language[lang][10] = {
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'kommunikáció',
+        'mobil',
+        'rádiótelefon',
+        'telefon'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Mobiltelefon nyíllal',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'hívás',
+        'kommunikáció, hívásfogadás',
+        'mobil',
+        'mobiltelefon',
+        'nyíl',
+        'rádiótelefon',
+        'telefon'
     ],
     '☎️': [
-        'Black Telephone',
+        'Telefon',
         ':rotary_phone:',
         'Rotary Phone',
         ':red:'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Telefonkagyló',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'kagyló',
+        'telefon'
     ],
     '📟': [
         'Személyhívó',
@@ -8867,20 +14818,26 @@ emojis_language[lang][10] = {
         'Fax gép',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'faxkészülék'
     ],
     '🔋': [
         'Elem',
         ':battery:',
         'AA Battery',
-        'Phone Battery'
+        'Phone Battery',
+        'akkumulátor'
     ],
     '🔌': [
-        'Electric Plug',
+        'Elektromos dugó',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'dugó',
+        'elektronika',
+        'hálózati csatlakozó',
+        'villamosság'
     ],
     '💻': [
         'Laptop',
@@ -8891,7 +14848,9 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'munka',
+        'számítógép'
     ],
     '🖥️': [
         'Asztali számítógép',
@@ -8899,26 +14858,35 @@ emojis_language[lang][10] = {
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'asztali',
+        'monitor',
+        'számítógép'
     ],
     '🖨️': [
         'Nyomtató',
         ':printer:',
-        'Device'
+        'Device',
+        'számítógép'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Billentyűzet',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'számítógép'
     ],
     '🖱️': [
         'Számítógépes egér',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'egér',
+        'számítógép'
     ],
     '🖲️': [
         'Trackball',
-        ':trackball:'
+        ':trackball:',
+        'hanyattegér, egér',
+        'számítógép'
     ],
     '💽': [
         'Számítógépes lemez',
@@ -8927,59 +14895,108 @@ emojis_language[lang][10] = {
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'lemez',
+        'minidisk',
+        'optikai',
+        'számítógép'
     ],
     '💾': [
         'Floppy lemez',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'floppy',
+        'floppylemez',
+        'hajlékonylemez',
+        'lemez',
+        'számítógép'
     ],
     '💿': [
         'Optikai lemez',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'blu-ray',
+        'dvd',
+        'lemez',
+        'optikai',
+        'számítógép'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'blu-ray',
+        'cd',
+        'lemez',
+        'optikai',
+        'számítógép',
+        'zene'
     ],
     '🎥': [
-        'Movie Camera',
+        'Kamera',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'felvétel',
+        'felvevő',
+        'film',
+        'mozi'
     ],
     '🎞️': [
         'Filmszalag',
-        ':film_frames:'
+        ':film_frames:',
+        'film',
+        'filmkockák',
+        'filmtekercs',
+        'kocka',
+        'kockák',
+        'mozi'
     ],
     '📽️': [
         'Vetítőgép',
-        ':film_projector:'
+        ':film_projector:',
+        'film',
+        'filmvetítő',
+        'mozi',
+        'vetítő',
+        'videó'
     ],
     '📺': [
         'Televízió',
         ':tv:',
-        'TV'
+        'TV',
+        'tévé',
+        'tévékészülék'
     ],
     '📷': [
         'Digitális fényképezőgép',
-        ':digital_camera:'
+        ':digital_camera:',
+        'fényképezőgép',
+        'fotó',
+        'kamera',
+        'utazás'
     ],
     '📸': [
         'Fényképezőgép vakuval',
-        ':camera_flash:'
+        ':camera_flash:',
+        'fényképező vakuval',
+        'fényképezőgép',
+        'kamera',
+        'vaku',
+        'videó'
     ],
     '📹': [
         'Kamera',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'videó',
+        'videók',
+        'videokamera'
     ],
     '📼': [
         'Videokazetta',
@@ -8987,7 +15004,10 @@ emojis_language[lang][10] = {
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'kazetta',
+        'szalag',
+        'videó'
     ],
     '💳': [
         'Bankkártya',
@@ -8997,297 +15017,581 @@ emojis_language[lang][10] = {
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'bank',
+        'fizet',
+        'hitelkártya',
+        'kártya'
     ],
     '📧': [
-        'E-Mail',
+        'E-mail',
         ':email:',
-        'Email'
+        'Email',
+        'levél'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Beérkező boríték',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'beérkező',
+        'bejövő',
+        'boríték',
+        'e-mail',
+        'fogadás',
+        'kézbesíteni',
+        'küldött',
+        'levél',
+        'posta'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Boríték nyíllal',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'boríték',
+        'e-mail',
+        'elküldött',
+        'kimenő',
+        'levél',
+        'nyíl',
+        'posta'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Kimenő tálca',
+        ':outbox_tray:',
+        'doboz',
+        'e-mail',
+        'elküldött',
+        'email',
+        'kimenő',
+        'levél',
+        'posta',
+        'tálca'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Beérkező tálca',
+        ':inbox_tray:',
+        'beérkező',
+        'doboz',
+        'e-mail',
+        'email',
+        'fogadás',
+        'levél',
+        'posta',
+        'tálca'
     ],
     '📮': [
         'Postaláda',
-        ':postbox:'
+        ':postbox:',
+        'doboz',
+        'levél',
+        'levelesláda'
     ],
     '📁': [
         'Fájl mappa',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'fájl',
+        'fájlmappa',
+        'mappa'
     ],
     '📂': [
         'Nyitott fájl mappa',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'dosszié',
+        'fájl',
+        'mappa',
+        'nyitott',
+        'nyitott fájlmappa'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Kartotékelválasztók',
+        ':card_index_dividers:',
+        'elválasztók',
+        'kartoték',
+        'katalógus'
     ],
     '📅': [
         'Naptár',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'dátum'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Spirálos naptár',
+        ':spiral_calendar_pad:',
+        'naptár',
+        'spirál',
+        'tömb'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Fali naptár',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'falinaptár',
+        'naptár'
     ],
     '📈': [
-        'Chart Increasing',
+        'Növekvő diagram',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'adat',
+        'diagram',
+        'emelkedés',
+        'emelkedő',
+        'felfelé',
+        'gráf',
+        'növekedés',
+        'trend'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Csökkenő diagram',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'adat',
+        'csökkenés',
+        'diagram',
+        'esik',
+        'gráf',
+        'lefelé',
+        'negatív',
+        'trend'
     ],
     '📊': [
         'Oszlopdiagram',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'ábra',
+        'adat',
+        'diagram',
+        'grafikon',
+        'oszlop',
+        'sáv'
     ],
     '📌': [
         'Térképtű',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'irodaszer',
+        'iskola',
+        'rajzszög'
     ],
     '📋': [
         'Vágólap',
-        ':clipboard:'
+        ':clipboard:',
+        'írótábla',
+        'jegyzetek'
     ],
     '📍': [
-        'Round Pushpin',
+        'Kerek rajzszög',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'cím',
+        'helyzet',
+        'kitűz',
+        'rajzszög',
+        'térkép'
     ],
     '📎': [
         'Gemkapocs',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'irodaszer',
+        'papírkapocs'
     ],
     '📏': [
         'Egyenes vonalzó',
-        ':straight_ruler:'
+        ':straight_ruler:',
+        'egyenes',
+        'felszerelés',
+        'iskola',
+        'matek',
+        'matematika',
+        'mérés',
+        'vonalzó'
     ],
     '📐': [
         'Derékszögű vonalzó',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'derékszögű',
+        'háromszög',
+        'háromszögvonalzó',
+        'matek',
+        'matematika',
+        'szög',
+        'vonalzó'
     ],
     '✂️': [
         'Olló',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'eszköz',
+        'papírvágó olló',
+        'vág'
     ],
     '✏️': [
         'Ceruza',
         ':pencil:',
-        'Lead Pencil'
+        'Lead Pencil',
+        'írószer',
+        'iskola'
     ],
     '✒️': [
-        'Black Nib',
+        'Fekete tollhegy',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'fekete toll',
+        'írószer',
+        'toll',
+        'tollhegy',
+        'töltőtoll'
     ],
     '🖋️': [
         'Töltőtoll',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'írószer',
+        'toll'
     ],
     '🖊️': [
         'Toll',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'golyóstoll',
+        'írószer'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Ecset',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'festés',
+        'írószer',
+        'toll',
+        'töltőtoll'
     ],
     '🖍️': [
         'Zsírkréta',
         ':crayon:',
-        'Lower Left Crayon'
+        'Lower Left Crayon',
+        'rajz'
     ],
     '📝': [
-        'Memo',
+        'Feljegyzés',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'ceruza',
+        'jegyzet',
+        'lap',
+        'üzenet'
     ],
     '🗑️': [
         'Kuka',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        'papírkosár',
+        'szemeteskosár'
     ],
     '📡': [
         'Műholdas antenna',
-        ':satellite_antenna:'
+        ':satellite_antenna:',
+        'antenna',
+        'műhold',
+        'parabola antenna',
+        'parabolaantenna',
+        'tányér'
     ],
     '🔭': [
         'Teleszkóp',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'csillagászat',
+        'eszköz',
+        'felszerelés',
+        'távcső'
     ],
     '🔬': [
         'Mikroszkóp',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'biológia',
+        'eszköz',
+        'felszerelés',
+        'kísérlet',
+        'laboratórium',
+        'tudomány'
     ],
     '📭': [
         'Nyitott postaláda fekvő zászlóval',
-        ':open_mailbox_lowered:'
+        ':open_mailbox_lowered:',
+        'leengedett',
+        'levél',
+        'levelesláda',
+        'nyitott',
+        'nyitott levelesláda leengedett zászlóval',
+        'posta',
+        'postaláda',
+        'postás'
     ],
     '📬': [
         'Nyitott postaláda álló zászlóval',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'felemelt',
+        'levél',
+        'levelesláda',
+        'nyitott',
+        'nyitott levelesláda felemelt zászlóval',
+        'postaláda',
+        'postás'
     ],
     '📪': [
         'Csukott postaláda fekvő zászlóval',
-        ':closed_mailbox_lowered:'
+        ':closed_mailbox_lowered:',
+        'csukott',
+        'csukott levelesláda leengedett zászlóval',
+        'leengedett',
+        'levél',
+        'levelesláda',
+        'posta',
+        'postaláda',
+        'zárt'
     ],
     '📫': [
         'Csukott postaláda álló zászlóval',
-        ':closed_mailbox_raised:'
+        ':closed_mailbox_raised:',
+        'csukott',
+        'csukott levelesláda felemelt zászlóval',
+        'levél',
+        'levelesláda',
+        'postaláda'
     ],
     '📰': [
         'Újság',
-        ':newspaper:'
+        ':newspaper:',
+        'hírek',
+        'újságos'
     ],
     '🗞️': [
         'Újság tekercs',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'feltekert',
+        'papír',
+        'újság'
     ],
     '📄': [
         'Álló lap',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'dokumentum',
+        'felfelé néző oldal',
+        'lap',
+        'oldal'
     ],
     '📜': [
         'Tekercs',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'papír',
+        'papírtekercs',
+        'pergamen'
     ],
     '📃': [
-        'Page with Curl',
+        'Kunkorodó lap',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'csavarodik',
+        'csavarodó',
+        'dokumentum',
+        'kunkorodik',
+        'lap',
+        'oldal'
     ],
     '📓': [
         'Notesz',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        'füzet',
+        'jegyzetek',
+        'jegyzetfüzet'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'Jegyzetfüzet díszkötésben',
+        ':notebook_decorative_cover:',
+        'borító',
+        'díszes',
+        'díszkötés',
+        'egyetem',
+        'füzet',
+        'iskola',
+        'jegyzet',
+        'jegyzetfüzet',
+        'könyv',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'tanul',
+        'tanulás'
     ],
     '📕': [
-        'Closed Book',
+        'Becsukott könyv',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'csukott',
+        'egyetem',
+        'iskola',
+        'könyv',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'piros könyv',
+        'tanul',
+        'tanulás',
+        'tudás'
     ],
     '📖': [
         'Nyitott könyv',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'iskola',
+        'könyv',
+        'könyvtár',
+        'nyitott',
+        'oktatás',
+        'olvas',
+        'tanul',
+        'tudás'
     ],
     '📗': [
         'Zöld könyv',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'iskola',
+        'könyv',
+        'könyvtár',
+        'kötet',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'regény',
+        'tanul',
+        'tanulás',
+        'zöld'
     ],
     '📘': [
-        'Blue Book',
+        'Kék könyv',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'egyetem',
+        'iskola',
+        'kék',
+        'könyv',
+        'könyvtár',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'tanul',
+        'tanulás'
     ],
     '📙': [
-        'Orange Book',
+        'Narancssárga könyv',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'egyetem',
+        'iskola',
+        'könyv',
+        'könyvtár',
+        'narancssárga',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'tanul',
+        'tanulás'
     ],
     '📚': [
-        'Books',
+        'Könyvek',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'iskola',
+        'könyv',
+        'könyvtár',
+        'oktatás',
+        'olvas',
+        'olvasás',
+        'regény',
+        'tanul',
+        'tanulás',
+        'tanulmányok',
+        'tudás'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Urna szavazólappal',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'doboz',
+        'szavazás',
+        'urna'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Iratszekrény',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'akták',
+        'iratok',
+        'irattár',
+        'iroda',
+        'szekrény'
     ],
     '🗃️': [
         'Kartoték doboz',
-        ':card_file_box:'
+        ':card_file_box:',
+        'akták',
+        'doboz',
+        'kartoték',
+        'kartotékdoboz'
     ],
     '🖇️': [
         'Összefűzött gemkapcsok',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gemkapcsok',
+        'kapcsolódás',
+        'összekapcsolt gemkapcsok'
     ]
 };
 /*clothes and accessories*/
@@ -9296,163 +15600,310 @@ emojis_language[lang][11] = {
         'Lábnyomok',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'lábnyom',
+        'mezítláb',
+        'nyom',
+        'nyomok',
+        'úton'
     ],
     '👓': [
         'Szemüveg',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'kiegészítő',
+        'szem',
+        'viselet'
     ],
     '🕶️': [
         'Napszemüveg',
-        ':sunglasses:'
+        ':sunglasses:',
+        'kiegészítő',
+        'sötét',
+        'szem',
+        'szemüveg'
     ],
     '🥽': [
         'Védőszemüveg',
-        ':goggles:'
+        ':goggles:',
+        'búvár',
+        'búvárszemüveg',
+        'hegeszt',
+        'hegesztés',
+        'hegesztőszemüveg',
+        'merülés',
+        'szemüveg',
+        'szemvédelem',
+        'szemvédő',
+        'úszás'
     ],
     '🥼': [
         'Laboratóriumi köpeny',
-        ':lab_coat:'
+        ':lab_coat:',
+        'doktor',
+        'dr',
+        'fehér köpeny',
+        'kísérlet',
+        'köpeny',
+        'laborköpeny',
+        'orvos',
+        'orvosi köpeny',
+        'ruha',
+        'tudós'
     ],
     '👔': [
         'Nyakkendő',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'elegancia',
+        'hivatalos',
+        'ing',
+        'ing nyakkendővel',
+        'komoly',
+        'ruházat'
     ],
     '👕': [
         'Póló',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'alkalmi',
+        'gallér',
+        'galléros póló',
+        'ing',
+        'kék póló',
+        'ruha',
+        'ruházat'
     ],
     '👖': [
         'Farmer',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'farmernadrág',
+        'nadrág',
+        'ruha',
+        'ruházat',
+        'vásárlás'
     ],
     '🧣': [
         'Sál',
-        ':scarf:'
+        ':scarf:',
+        'hideg',
+        'nyak',
+        'ruházat'
     ],
     '🧤': [
         'Kesztyű',
-        ':gloves:'
+        ':gloves:',
+        'kesztyű, kék kesztyű, kéz',
+        'kéz'
     ],
     '🧥': [
         'Kabát',
-        ':coat:'
+        ':coat:',
+        'dzseki',
+        'hideg',
+        'ruházat',
+        'télikabát'
     ],
     '🧦': [
         'Zokni',
-        ':socks:'
+        ':socks:',
+        'harisnya'
     ],
     '👗': [
-        'Dress',
+        'Ruha',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'ruházat',
+        'vásárlás'
     ],
     '👘': [
-        'Kimono',
+        'Kimonó',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'japán',
+        'ruha',
+        'ruházat'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'fürdő',
+        'fürdőruha',
+        'medence',
+        'ruha',
+        'ruházat',
+        'úszás'
     ],
     '🩱': [
         'Egyrészes fürdőruha',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'fürdőruha'
     ],
     '👚': [
-        'Womans Clothes',
+        'Női ruha',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'blúz',
+        'ing',
+        'nők',
+        'ruha',
+        'ruházat'
     ],
     '👛': [
-        'Purse',
+        'Pénztárca',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'kiegészítő',
+        'női pénztárca',
+        'pénz',
+        'vásárlás'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'Női táska',
+        ':handbag:',
+        'kézitáska',
+        'kiegészítő',
+        'táska',
+        'vásárlás'
     ],
     '👝': [
-        'Clutch Bag',
+        'Táska',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'kézitáska',
+        'kiegészítő',
+        'pénztárca',
+        'retikül'
     ],
     '🎒': [
-        'Backpack',
+        'Iskolatáska',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'hátizsák',
+        'iskola',
+        'kiegészítő',
+        'táska'
     ],
     '👞': [
-        'Mans Shoe',
+        'Férfi cipő',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'cipő',
+        'férfi',
+        'ruha',
+        'ruházat',
+        'vásárlás'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Futócipő',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'atlétika',
+        'cipő',
+        'edzőcipő',
+        'futás',
+        'ruha',
+        'ruházat',
+        'sportcipő',
+        'tornacipő'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Túrabakancs',
+        ':hiking_boot:',
+        'bakancs',
+        'barna cipő',
+        'cipő',
+        'erdő',
+        'hátizsákos túra',
+        'hegymászás',
+        'kemping',
+        'szabad levegő',
+        'túra',
+        'túrázás',
+        'vadon'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Lapos sarkú cipő',
+        ':flat_shoe:',
+        'balenira',
+        'balerina',
+        'balerinacipő',
+        'balettcipő',
+        'belebújós cipő',
+        'kényelmes',
+        'mamusz',
+        'mokaszin',
+        'papucs'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Magas sarkú cipő',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'cipő',
+        'divat',
+        'kiegészítő',
+        'magas sarkú',
+        'magassarkú',
+        'nők',
+        'ruha',
+        'ruházat',
+        'sarok',
+        'vásárlás'
     ],
     '👡': [
-        'Womans Sandal',
+        'Női szandál',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'cipő',
+        'kiegészítő',
+        'nők',
+        'ruha',
+        'ruházat',
+        'szandál'
     ],
     '👢': [
-        'Womans Boots',
+        'Női csizma',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'csizma',
+        'kiegészítő',
+        'lábbeli',
+        'nők',
+        'ruha',
+        'ruházat'
     ],
     '👑': [
         'Korona',
@@ -9463,51 +15914,88 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'fejdísz',
+        'kiegészítő',
+        'király',
+        'királynő',
+        'királyság',
+        'középkori'
     ],
     '👒': [
         'Kalap',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'női kalap',
+        'nők',
+        'ruha',
+        'ruházat'
     ],
     '🎩': [
-        'Top Hat',
+        'Cilinder',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'bűvész',
+        'elegáns',
+        'kalap',
+        'ruha',
+        'ruházat'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Diplomaosztón használt kalap',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'diplomaosztó',
+        'diplomázás',
+        'diplomázik',
+        'egyetem',
+        'kalap',
+        'oktatás',
+        'ruha',
+        'ruházat',
+        'ünneplés'
     ],
     '🧢': [
-        'Billed Cap',
+        'Sildes sapka',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'baseball sapka',
+        'baseballsapka',
+        'kiegészítő',
+        'ruházat',
+        'sapka'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Sisak vörös kereszttel',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'elsősegély',
+        'kereszt',
+        'ment',
+        'segítség',
+        'sisak',
+        'védősisak',
+        'vöröskereszt'
     ],
     '💼': [
-        'Briefcase',
+        'Aktatáska',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'iroda'
     ],
     '🎖️': [
         'Katonai érem',
@@ -9515,251 +16003,469 @@ emojis_language[lang][11] = {
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'érem',
+        'katonai',
+        'kitüntetés',
+        'medál',
+        'megemlékezés'
     ],
     '📿': [
-        'Prayer Beads',
+        'Imafüzér',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'gyöngyök',
+        'ima',
+        'nyaklánc',
+        'rózsafüzér',
+        'vallás'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Emlékező szalag',
+        ':reminder_ribbo:',
+        'emlékezés',
+        'megemlékezés',
+        'sárga szalag',
+        'szalag'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Búvármaszk',
+        ':diving_mask:',
+        'búvár',
+        'búvárkodás',
+        'búvárszemüveg',
+        'merülés',
+        'szabadtüdős merülés'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Mentőmellény',
+        ':safety_vest:',
+        'biztonság',
+        'láthatósági mellény',
+        'mellény',
+        'mentő',
+        'vészhelyzet'
     ],
     '🥻': [
-        'Sari',
+        'Szári',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'indiai ruha',
+        'ruha',
+        'ruházat'
     ],
     '🩲': [
-        'Briefs',
+        'Fürdőnadrág',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'alsó',
+        'alsónadrág',
+        'egyrészes',
+        'fürdőgatya'
     ],
     '🩳': [
         'Rövidnadrág',
-        ':shorts:'
+        ':shorts:',
+        'alsó',
+        'fürdőgatya',
+        'fürdőnadrág',
+        'gatya'
     ],
     '🛼': [
         'Görkorcsolya',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'görkori',
+        'kori',
+        'sport'
     ],
     '🩴': [
-        'Flip flop',
+        'Tangapapucs',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'flip-flop',
+        'lábbeli',
+        'lábujjközes papucs',
+        'papucs',
+        'strandpapucs',
+        'szandál'
     ],
     '🪖': [
         'Katonai sisak',
-        ':military_helmet:'
+        ':military_helmet:',
+        'hadsereg',
+        'harcos',
+        'katona',
+        'katonaság',
+        'sisak'
     ],
     '🩰': [
         'Balettcipő',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'balett',
+        'tánc'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Mankó',
+        ':crutch:',
+        'bot',
+        'fogyatékosság',
+        'mozgássegítő',
+        'sérülés',
+        'sétapálca'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'Integető kéz',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'integet',
+        'integetés',
+        'kéz',
+        'szia',
+        'viszlát'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Felemelt kéz szétálló ujjakkal',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'állj',
+        'kéz',
+        'ne tovább',
+        'stop',
+        'szétálló',
+        'test',
+        'ujj'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Kézfej',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'felemelt',
+        'kéz'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'Felemelt kéz',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'állj',
+        'fel',
+        'kéz',
+        'ne tovább',
+        'pacsi',
+        'tenyér',
+        'test'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Star trek-üdvözlet',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'kéz',
+        'test',
+        'ujj',
+        'vulcan'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Ok jel',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'kéz',
+        'oké',
+        'perfekt',
+        'rendben',
+        'szuper',
+        'test',
+        'ujj'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Győzelmi jelet mutató kéz',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'béke',
+        'betű',
+        'győzelem',
+        'jel',
+        'kéz',
+        'kézjel',
+        'test',
+        'ujj',
+        'v'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Keresztezett ujjak',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'drukkolok',
+        'keresztezett',
+        'kéz',
+        'sok szerencsét',
+        'szerencse',
+        'szorítok',
+        'ujj'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Szeretlek kézmozdulat',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        '3 ujj',
+        'három ujj',
+        'kéz',
+        'szeretlek',
+        'szeretlek jel'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Metálvilla',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'kéz',
+        'metál',
+        'ördögvilla',
+        'rock',
+        'rock & roll',
+        'szarvak',
+        'ujj'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        '„hívj fel” kézjel',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'hívás',
+        'kéz'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Csippentő kéz',
+        ':pinching_hand:',
+        'kicsi',
+        'kicsit',
+        'kis összeg',
+        'ujjak'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Kéz balra mutató ujjal',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'kéz',
+        'kézfej',
+        'mutat',
+        'mutatóujj',
+        'tenyér',
+        'test',
+        'ujj'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Kéz jobbra mutató ujjal',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'arra',
+        'kéz',
+        'kézfej',
+        'mutatóujj',
+        'tenyér',
+        'test',
+        'ujj'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Tenyér felfelé mutató ujjal',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'felfelé',
+        'kéz',
+        'kézfej',
+        'kézfej felfelé mutató ujjal',
+        'mutat',
+        'mutatóujj',
+        'tenyér',
+        'test',
+        'ujj'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Tenyér lefelé mutató ujjal',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'kéz',
+        'kézfej',
+        'kézfej lefelé mutató ujjal',
+        'lefelé',
+        'mutat',
+        'mutatóujj',
+        'tenyér',
+        'test',
+        'ujj'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Kéz felfelé mutató ujjal',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'felfelé',
+        'kéz',
+        'mutat',
+        'mutatóujj',
+        'test',
+        'ujj'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Középső ujj',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'kéz',
+        'test',
+        'ujj'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Felfelé mutató hüvelykujj',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        'cool',
+        'hüvelykujj',
+        'hüvelykujj felfelé',
+        'jó',
+        'kéz',
+        'megbeszéltük',
+        'ok',
+        'oké',
+        'rendben',
+        'test',
+        'ujj'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Lefelé mutató hüvelykujj',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        'elvetés',
+        'hüvelykujj lefelé',
+        'kéz',
+        'nem',
+        'rossz',
+        'test'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Felemelt ököl',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'felemelt',
+        'kéz',
+        'ököl',
+        'ökölbe szorított kéz',
+        'test',
+        'ütés'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Ütésre emelt ököl',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'egyetért',
+        'egyetértek',
+        'felemelt',
+        'haver',
+        'kéz',
+        'ököl',
+        'tesó',
+        'test',
+        'ütés'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Balra néző ököl',
+        ':left_fist_bump:',
+        'bal szélső',
+        'kéz',
+        'ököl'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Jobbra néző ököl',
+        ':right_fist:bump:',
+        'jobb szélső',
+        'kéz',
+        'ököl'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Összecsippentett ujjak',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'gúnyos',
+        'kéz',
+        'kézmozdulat',
+        'kihallgatás',
+        'mi van',
+        'micsoda',
+        'mit akarsz',
+        'összecsippentett',
+        'türelem',
+        'ujjak',
+        'várj'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'Tapsoló kéz',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'gratulál',
+        'kéz',
+        'szép munka volt',
+        'taps',
+        'tapsol',
+        'test'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Kezét felemelő ember',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,207 +16474,434 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'felemelt kezek',
+        'hurrá',
+        'kéz',
+        'test',
+        'ünneplés',
+        'vidámság'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Széttárt kéz',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'kéz',
+        'kitárva',
+        'test'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Felfelé fordított tenyerek',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'ima',
+        'imádkozik',
+        'imádság',
+        'kér',
+        'kéz',
+        'kezek',
+        'koldul',
+        'könyörgés',
+        'könyörög',
+        'köszönet',
+        'tenyér',
+        'tenyérrel felfelé',
+        'tölcsér',
+        'tölcsért formáz'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Kézfogás',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'alku',
+        'alkut köt',
+        'kéz',
+        'kezet ráz',
+        'megállapodás',
+        'megegyezés',
+        'találkozás',
+        'üdvözlés'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Összetett kéz',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'ima',
+        'imádkozik',
+        'kér',
+        'kérés',
+        'kérlek',
+        'kéz',
+        'könyörög',
+        'köszi',
+        'köszönet',
+        'köszönöm'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Író kéz',
+        ':writing_hand:',
+        'írás',
+        'kéz',
+        'test'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Jobbra néző kéz',
+        ':rightwards_hand:',
+        'jobb',
+        'jobbra néző',
+        'kéz'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Balra néző kéz',
+        ':leftwards_hand:',
+        'bal',
+        'balra néző',
+        'kéz'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Lefelé néző kéz',
+        ':palm_down_hand:',
+        'elejt',
+        'hess',
+        'mellőz'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Felfelé néző kéz',
+        ':palm_up_hand:',
+        'elkap',
+        'felajánl',
+        'hív',
+        'int'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Keresztezett mutató- és hüvelykujjú kéz',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'csettint',
+        'drága',
+        'pénz',
+        'szeretet',
+        'szív'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Felhasználóra mutató ujj',
+        ':index_pointing_at_the_viewer:',
+        'mutat',
+        'te'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Szívet formázó kezek',
         ':heart_hands:',
-        'Love'
+        'Love',
+        'szeretet',
+        'szív'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Befeszített bicepsz',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'bicepsz',
+        'edzés',
+        'edzőterem',
+        'erős',
+        'izom',
+        'kar',
+        'karizom',
+        'képregény',
+        'kéz',
+        'test'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Lábszár',
+        ':leg:',
+        'behajlított láb',
+        'comb',
+        'láb',
+        'lábfej',
+        'rúg',
+        'rúgás',
+        'térd',
+        'végtag'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Lábfej',
+        ':foot:',
+        'boka',
+        'dobogás',
+        'láb',
+        'rúg',
+        'rúgás',
+        'tapos',
+        'tipor',
+        'topog',
+        'toporog'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Fül',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'fej',
+        'hall',
+        'hallás',
+        'hallgat',
+        'test',
+        'testrész'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Orr',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'fej',
+        'szag',
+        'szaglás',
+        'szagol',
+        'test',
+        'testrész'
     ],
     '🦻{{skin_tone}}': [
         'Fül hallókészülékkel',
-        ':ear_with_hearing_aid:'
+        ':ear_with_hearing_aid:',
+        'akadálymentesség',
+        'hallássérült',
+        'nagyothalló'
     ],
     '🧠': [
-        'Brain',
+        'Agy',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'intelligens',
+        'okos'
     ],
     '🦷': [
-        'Tooth',
+        'Fog',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'fehér',
+        'fogak',
+        'fogász',
+        'fogorvos'
     ],
     '👀': [
-        'Eyes',
+        'Szemek',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'arc',
+        'les',
+        'néz',
+        'szem',
+        'test',
+        'testrész'
     ],
     '👁️': [
-        'Eye',
+        'Szem',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'test',
+        'testrész'
     ],
     '👅': [
-        'Tongue Out',
+        'Nyelv',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'kinyújtja a nyelvét',
+        'nyal',
+        'test',
+        'testrész'
     ],
     '👄': [
-        'Mouth',
+        'Száj',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'ajkak',
+        'rúzs',
+        'test',
+        'testrész'
     ],
     '🫦': [
-        'Biting Lip',
+        'Ajkába harapó száj',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'aggódó',
+        'félelem',
+        'flört',
+        'ideges',
+        'kényelmetlen',
+        'nyugtalan'
     ],
     '🫀': [
         'Anatómiai szív',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatómia',
+        'kardiológia',
+        'középpont',
+        'piros',
+        'pulzus',
+        'szerv',
+        'szív',
+        'szívdobogás',
+        'szívverés'
     ],
     '🫁': [
         'Tüdő',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'belégzés',
+        'kilégzés',
+        'légzés',
+        'lélegzet',
+        'levegő',
+        'oxigén',
+        'szerv'
     ],
     '🦾': [
         'Mechanikus kar',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'akadálymentesség',
+        'prosztetikus kar',
+        'protézis'
     ],
     '🦿': [
         'Mechanikus láb',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'akadálymentesség',
+        'prosztetikus láb',
+        'protézis'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Körömlakk',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'kéz',
+        'kifestés',
+        'körmös',
+        'köröm',
+        'körömápolás',
+        'körömfestés',
+        'lakk',
+        'lakkoz',
+        'manikűr',
+        'testrész'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        'Szelfi',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'fényképező',
+        'kamera',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Jobbra toló kéz',
+        ':rightwards_pushing_hand:',
+        'elutasít',
+        'jobbra',
+        'pacsi',
+        'stop',
+        'tol',
+        'vár'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Balra toló kéz',
+        ':leftwards_pushing_hand:',
+        'balra',
+        'elutasít',
+        'pacsi',
+        'stop',
+        'tol',
+        'vár'
+    ],
+    '🫆': [
+        'Ujjlenyomat',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'biztonság',
+        'bűncselekmény',
+        'lenyomat',
+        'nyom',
+        'nyomozó',
+        'nyomravezető jel',
+        'rejtély',
+        'személyazonosság',
+        'törvényszék'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Kakihalom',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'arc',
+        'büdi',
+        'büdös',
+        'kaka',
+        'kaki',
+        'kakiarc',
+        'képregény'
     ],
     '💋': [
         'Csók',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'ajkak',
+        'csóknyom',
+        'romantika',
+        'rúzs',
+        'rúzsfolt',
+        'rúzsnyom',
+        'szenvedély'
     ],
     '🦴': [
         'Csont',
-        ':bone:'
+        ':bone:',
+        'csontok',
+        'csontváz',
+        'kutya'
     ],
     '🧳': [
         'Poggyász',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'bőrönd',
+        'csomag',
+        'csomagolás',
+        'gurulós',
+        'utazás'
     ],
     '🌂': [
         'Csukott esernyő',
@@ -9976,40 +16909,85 @@ emojis_language[lang][13] = {
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'becsukott esernyő',
+        'ernyő',
+        'esernyő',
+        'eső',
+        'időjárás',
+        'kiegészítő'
     ],
     '☂️': [
         'Esernyő',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'eső',
+        'időjárás',
+        'kiegészítő'
     ],
     '☔': [
         'Esernyő esőcseppekkel',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'csepp',
+        'ernyő',
+        'esernyő',
+        'eső',
+        'időjárás',
+        'kiegészítő'
     ],
     '🧵': [
         'Cérnaorsó',
-        ':spool_of_thread:'
+        ':spool_of_thread:',
+        'cérna',
+        'fonal',
+        'madzag',
+        'orsó',
+        'tű',
+        'varrás'
     ],
     '🧶': [
         'Fonal gombolyag',
-        ':ball_of_yarn:'
+        ':ball_of_yarn:',
+        'fonal',
+        'fonál',
+        'gombolyag',
+        'horgol',
+        'horgolás',
+        'köt',
+        'kötés',
+        'kötöget'
     ],
     '💄': [
         'Rúzs',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'ajakrúzs',
+        'kozmetikum',
+        'randevú',
+        'randi',
+        'smink',
+        'szépségápolás'
     ],
     '💍': [
         'Gyűrű',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'ékszer',
+        'eljegyez',
+        'eljegyzési gyűrű',
+        'gyémánt',
+        'házasság',
+        'jegyben jár',
+        'jegyes',
+        'lánykérés',
+        'megkéri a kezét',
+        'romantika'
     ],
     '💎': [
         'Drágakő',
@@ -10018,64 +16996,110 @@ emojis_language[lang][13] = {
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'ékkő',
+        'ékszer',
+        'eljegyzés',
+        'érték',
+        'értékes',
+        'esküvő',
+        'gyémánt',
+        'romantika'
     ],
     '💥': [
-        'Collision Symbol',
+        'Ütközés',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'bumm',
+        'csattanás',
+        'képregény',
+        'robbanás'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Szédülés',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'csillag',
+        'csillagokat lát',
+        'fényes',
+        'hullócsillag',
+        'képregény'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Izzadságcseppek',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'csepp',
+        'cseppek',
+        'csobbanás',
+        'edzés',
+        'fröccsenés',
+        'izzadság',
+        'képregény',
+        'víz'
     ],
     '💨': [
-        'Dashing Away',
+        'Rohanás',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'elillan',
+        'ereget',
+        'ereszt',
+        'felhő',
+        'füst',
+        'futás',
+        'gyors',
+        'képregény',
+        'puki',
+        'pukizik',
+        'púzik',
+        'szellent'
     ],
     '🌬️': [
-        'Wind Face',
+        'Szélarc',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'arc',
+        'fúj',
+        'időjárás',
+        'szél',
+        'szeles'
     ],
     '🐾': [
-        'Paw Prints',
+        'Mancsnyomok',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'lábak',
+        'lábnyomok'
     ],
     '🕸️': [
         'Pókháló',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'háló',
+        'pók'
     ],
     '🦠': [
         'Mikroba',
@@ -10086,14 +17110,27 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'amőba',
+        'baktérium',
+        'mikróba',
+        'tudomány',
+        'vírus'
     ],
     '💐': [
         'Virágcsokor',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'csokor',
+        'évforduló',
+        'növény',
+        'randevú',
+        'randi',
+        'romantika',
+        'születésnap',
+        'virág'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Európát és Afrikát mutató földgömb',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +17138,30 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'Afrika',
+        'Európa',
+        'föld',
+        'földgömb',
+        'világ'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Amerikát mutató földgömb',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'Amerika',
+        'föld',
+        'földgömb',
+        'földrajz',
+        'világ'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Ázsiát és Ausztráliát mutató földgömb',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,197 +17169,356 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'Ausztrália',
+        'Ázsia',
+        'föld',
+        'földgömb',
+        'földrajz',
+        'világ'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Földgömb délkörökkel',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'délkörök',
+        'föld',
+        'földgömb',
+        'földrajz',
+        'világ'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Újhold',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'sötétség',
+        'űr'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Növő, sarló alakú hold',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'kifli',
+        'növő',
+        'növő, kifli alakú hold',
+        'sarló',
+        'sarló alakú hold',
+        'űr'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Első negyedben lévő hold',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'negyed'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Növő domború hold',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'domború',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'űr'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Telihold',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'űr'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Fogyó domború hold',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'domború',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'homorú'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Utolsó negyedben lévő hold',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'utolsó negyed'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Fogyó, sarló alakú hold',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ég',
+        'fogyó',
+        'fogyó, kifli alakú hold',
+        'hold',
+        'holdfázisok',
+        'kifli',
+        'kifli alakú hold',
+        'sarló',
+        'sarló alakú hold'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Növekvő hold',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'kifli',
+        'kifli alakú hold',
+        'sarló'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Újhold arccal',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arc',
+        'ég',
+        'hold',
+        'holdfázisok',
+        'új hold arccal',
+        'újhold'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Telihold arccal',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'arc',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'telihold'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Első negyedben lévő hold arccal',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'arc',
+        'ég',
+        'éjszaka',
+        'első negyed',
+        'hold',
+        'holdfázisok'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Utolsó negyedben lévő hold arccal',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'arc',
+        'ég',
+        'éjszaka',
+        'hold',
+        'holdfázisok',
+        'utolsó negyed'
     ],
     '🌞': [
-        'Sun with Face',
+        'Nap arccal',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'arc',
+        'égitest',
+        'hőség',
+        'időjárás',
+        'nap',
+        'napfény',
+        'napos',
+        'strand'
     ],
     '☀️': [
-        'Sun',
+        'Nap',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'fényes sugarak',
+        'időjárás',
+        'napos',
+        'napsugarak'
     ],
     '⭐': [
-        'Star',
+        'Csillag',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'közepes fehér csillag'
     ],
     '🌟': [
-        'Glowing Star',
+        'Fénylő csillag',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'csillag',
+        'csillog',
+        'csillogás',
+        'éjszaka',
+        'fény',
+        'fényes'
     ],
     '☁️': [
-        'Cloud',
+        'Felhő',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'felhős',
+        'időjárás'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Nap egy felhő mögött',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'felhő',
+        'felhős',
+        'időjárás',
+        'nap'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Felhő villámmal és esővel',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'eső',
+        'felhő',
+        'felhőszakadás',
+        'időjárás',
+        'mennydörgés',
+        'villámlás'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Nap egy kis felhő mögött',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'felhő',
+        'időjárás',
+        'nap',
+        'napos'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Nap egy nagy felhő mögött',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'felhő',
+        'felhős',
+        'időjárás',
+        'nap'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Nap a felhő mögött esővel',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'eső',
+        'felhő',
+        'időjárás',
+        'nap'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Felhő esővel',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'esik',
+        'eső',
+        'esőfelhő',
+        'felhő',
+        'felhőszakadás',
+        'időjárás'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Felhő hóval',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'felhő',
+        'havazik',
+        'hideg',
+        'hó',
+        'időjárás'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Felhő villámmal',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'felhő',
+        'időjárás',
+        'villám',
+        'villámlik'
     ],
     '🌪️': [
         'Tornádó',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'felhő',
+        'forgószél',
+        'hurrikán',
+        'időjárás',
+        'szél'
     ],
     '🌫️': [
         'Köd',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'felhő',
+        'időjárás'
     ],
     '🌈': [
         'Szivárvány',
@@ -10320,14 +17526,39 @@ emojis_language[lang][13] = {
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'aszexuális',
+        'biszexuális',
+        'büszke',
+        'büszkeség',
+        'eső',
+        'homoszexuális',
+        'időjárás',
+        'interszexuális',
+        'kérdéses',
+        'kíváncsi',
+        'leszbikus',
+        'LGBT',
+        'LMBT',
+        'meleg',
+        'omniszexuális',
+        'pánszexuális',
+        'természet',
+        'transznemű',
+        'transzszexuális'
     ],
     '❄️': [
         'Hópihe',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'hideg',
+        'hó',
+        'hópehely',
+        'időjárás',
+        'tél',
+        'zúzmara'
     ],
     '🌀': [
         'Ciklon',
@@ -10335,33 +17566,53 @@ emojis_language[lang][13] = {
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'hurrikán',
+        'időjárás',
+        'tájfun'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Magasfeszültség',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'nagyfeszültség',
+        'veszély',
+        'vihar',
+        'villám',
+        'villámlás'
     ],
     '☃️': [
         'Hóember',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'hideg',
+        'hó',
+        'hóesés',
+        'időjárás',
+        'tél'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Hóember hó nélkül',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'hideg',
+        'hó',
+        'hóember',
+        'időjárás',
+        'tél'
     ],
     '☄️': [
         'Üstökös',
-        ':comet:'
+        ':comet:',
+        'meteor',
+        'űr'
     ],
     '🔥': [
         'Tűz',
@@ -10370,189 +17621,366 @@ emojis_language[lang][13] = {
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'ég',
+        'felgyullad',
+        'forró',
+        'gyúlékony',
+        'gyullad',
+        'láng',
+        'meleg',
+        'perzsel'
     ],
     '💧': [
         'Csepp',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'hideg',
+        'időjárás',
+        'izzadság',
+        'képregény',
+        'könny',
+        'könnycsepp',
+        'szomorú',
+        'vicces',
+        'víz'
     ],
     '✨': [
-        'Sparkles',
+        'Szikrák',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        'csillag',
+        'csillog',
+        'szikra',
+        'varázslat'
+    ],
+    '🫟': [
+        'Fröccsenés',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'csepp',
+        'festék',
+        'folt',
+        'folyadék',
+        'kiömlik',
+        'rendetlenség',
+        'tinta'
     ],
     '🌊': [
-        'Water Wave',
+        'Vízhullám',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'hullám',
+        'hullám a vízen',
+        'időjárás',
+        'óceán',
+        'tenger',
+        'víz'
     ],
     '🎄': [
         'Karácsonyfa',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'fa',
+        'fenyő',
+        'fenyőfa',
+        'karácsony',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎃': [
         'Töklámpás',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'töklámpa',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🌻': [
         'Napraforgó',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'nap',
+        'növény',
+        'virág'
     ],
     '🌼': [
-        'Blossom',
+        'Virágzás',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'növény',
+        'virág'
     ],
     '🌷': [
         'Tulipán',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'növény',
+        'virág'
     ],
     '🌹': [
         'Rózsa virág',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'növény',
+        'romantika',
+        'rózsa',
+        'szenvedély',
+        'szerelem',
+        'szerelmes',
+        'virág',
+        'vörös rózsa'
     ],
     '☘️': [
-        'Shamrock',
+        'Lóhere',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'növény'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Négylevelű lóhere',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        'lóhere',
+        'négylevelű',
+        'növény',
+        'szerencse',
+        'szerencsés'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Cseresznyevirág',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'cseresznye',
+        'növény',
+        'virág'
     ],
     '💮': [
-        'White Flower',
+        'Fehér virág',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'növény',
+        'virág'
     ],
     '🌺': [
-        'Hibiscus',
+        'Hibiszkusz',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'növény',
+        'virág'
     ],
     '🏵️': [
-        'Rosette',
+        'Rozetta',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'növény',
+        'virág'
+    ],
+    '🥀': [
+        'Hervadt virág',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'hervadt',
+        'rózsa',
+        'virág'
     ],
     '🌱': [
-        'Seedling',
+        'Palánta',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'hajtás',
+        'kihajt',
+        'növény'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Örökzöld',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'fa',
+        'fenyő',
+        'fenyőfa',
+        'karácsonyfa',
+        'növény'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Lombhullató fa',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'erdő',
+        'fa',
+        'lombhullató',
+        'növény',
+        'zöld'
+    ],
+    '🪾': [
+        'Levél nélküli fa',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'ágak',
+        'csupasz',
+        'fa',
+        'faanyag',
+        'halott',
+        'kiszáradt',
+        'levél nélküli',
+        'tél',
+        'terméketlen',
+        'törzs'
     ],
     '🌴': [
         'Pálmafa',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'fa',
+        'növény',
+        'pálma',
+        'strand',
+        'tengerpart'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Tanabata ünnepi fa',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'fa',
+        'japán',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Fenyődekoráció',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'bambusz',
+        'fenyő',
+        'japán',
+        'növény',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🌵': [
         'Kaktusz',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'növény',
+        'sivatag',
+        'szárazság',
+        'természet'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Rizs',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'gabona',
+        'gabonaféle',
+        'növény'
     ],
     '🌿': [
-        'Herb',
+        'Gyógynövény',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'levél',
+        'növény'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Juharlevél',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'falevél',
+        'juhar',
+        'levél',
+        'növény',
+        'ősz'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Lehullott levél',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'avar',
+        'falevél',
+        'lehullott',
+        'levél',
+        'növény',
+        'ősz'
     ],
     '🍃': [
         'Szél fújta levél',
@@ -10560,100 +17988,179 @@ emojis_language[lang][13] = {
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'hulló',
+        'lebegő',
+        'levél',
+        'növény',
+        'szél',
+        'szélfútta levél'
     ],
     '🪴': [
         'Cserepes növény',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'cserepes virág',
+        'gondozás',
+        'hasztalan',
+        'növény',
+        'szoba',
+        'szobanövény',
+        'unalmas'
     ],
     '🪸': [
-        'Coral',
+        'Korall',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'korallzátony',
+        'óceán',
+        'zátony'
     ],
     '🪷': [
-        'Lotus',
+        'Lótusz',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'buddhizmus',
+        'hinduizmus',
+        'India',
+        'lótuszvirág',
+        'tisztaság',
+        'Vietnam',
+        'virág'
     ],
     '🪻': [
-        'Hyacinth',
+        'Jácint',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'búzavirág',
+        'csillagfürt',
+        'levendula',
+        'tátika',
+        'virág'
     ],
     '🫛': [
-        'Pea Pod',
+        'Borsóhüvely',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'bab',
+        'borsó',
+        'edamame',
+        'hüvely',
+        'hüvelyes',
+        'zöldség'
     ],
     '🫚': [
-        'Ginger root',
+        'Gyömbérgyökér',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'fűszer',
+        'gyökér',
+        'gyömbér',
+        'sör'
     ],
     '🔑': [
         'Kulcs',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'jelszó'
     ],
     '🗝️': [
         'Öreg kulcs',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'kulcs',
+        'régi kulcs',
+        'zár'
     ],
     '🔨': [
-        'Hammer',
+        'Kalapács',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'javít',
+        'szerel',
+        'szerszám'
     ],
     '⛏️': [
-        'Pick',
+        'Csákány',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'bányász',
+        'bányászat',
+        'szerszám'
     ],
     '🪓': [
         'Fejsze',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'balta',
+        'fa',
+        'favágás',
+        'szekerce',
+        'vágás'
     ],
     '🪚': [
         'Fűrész',
-        ':carpentry_saw:'
+        ':carpentry_saw:',
+        'ács',
+        'asztalos',
+        'fa',
+        'rókafarkú',
+        'szerszám',
+        'vágás'
     ],
     '🪛': [
         'Csavarhúzó',
-        ':screwdriver:'
+        ':screwdriver:',
+        'ezermester',
+        'laposfejű',
+        'szerszám'
     ],
     '🪝': [
         'Horog',
-        ':hook:'
+        ':hook:',
+        'csapda',
+        'fogás',
+        'kampó'
     ],
     '🪠': [
         'Wc pumpa',
-        ':plunger:'
+        ':plunger:',
+        'dugulás',
+        'kaki',
+        'pumpa',
+        'vécé',
+        'vécépumpa',
+        'vízvezeték-szerelő',
+        'wc',
+        'WC-pumpa'
     ],
     '🪣': [
         'Vödör',
-        ':bucket:'
+        ':bucket:',
+        'felmosó',
+        'felmosóvödör'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Csavar és anya',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'anya',
+        'csavar',
+        'szerel',
+        'szerszám'
     ],
     '🗜️': [
         'Szorító',
@@ -10662,44 +18169,72 @@ emojis_language[lang][13] = {
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'satu',
+        'szerszám'
     ],
     '🔒': [
         'Zárt',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'lakat',
+        'zárva'
     ],
     '🔓': [
         'Nyitott',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'kinyitás',
+        'lakat',
+        'nyitott lakat',
+        'nyitva'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Lakat tollal',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'adatvédelem',
+        'tinta',
+        'toll',
+        'töltőtoll',
+        'zár'
     ],
     '🔐': [
         'Kulccsal zárva',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'biztonságos',
+        'kulcs',
+        'lakat',
+        'zár',
+        'zárt',
+        'zárt lakat kulccsal',
+        'zárva'
     ],
     '🗡️': [
         'Tőr',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'fegyver',
+        'kés',
+        'szúrás'
     ],
     '⚔️': [
         'Keresztbe tett kardok',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'fegyver',
+        'kardok',
+        'keresztbe tett',
+        'keresztezett',
+        'lovag'
     ],
     '🔫': [
         'Pisztoly',
@@ -10708,17 +18243,38 @@ emojis_language[lang][13] = {
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'fegyver',
+        'játékpisztoly',
+        'kézifegyver',
+        'vízipisztoly'
     ],
     '🧰': [
         'Szerszámos láda',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'barkácsolás',
+        'doboz',
+        'láda',
+        'piros doboz',
+        'szerelő',
+        'szerszám',
+        'szerszámok',
+        'szerszámos doboz',
+        'szerszámosláda'
     ],
     '🧲': [
         'Mágnes',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'mágneses',
+        'negatív',
+        'patkó',
+        'patkómágnes',
+        'pozitív',
+        'vonz',
+        'vonzás',
+        'vonzódás'
     ],
     '💉': [
         'Fecskendő',
@@ -10729,33 +18285,64 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'eszköz',
+        'injekciós tű',
+        'orvos',
+        'véradás',
+        'vérvétel'
     ],
     '🧬': [
         'DNS',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'biológia',
+        'biológus',
+        'élet',
+        'evolúció',
+        'fejlődés',
+        'gén',
+        'gének',
+        'genetika',
+        'tudomány'
     ],
     '🧪': [
         'Kémcső',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'kémia',
+        'kísérlet',
+        'labor',
+        'laboratórium',
+        'tudomány',
+        'vegyész',
+        'vegyészet',
+        'vegyi anyag',
+        'vegyipar'
     ],
     '🛏️': [
         'Ágy',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'alvás',
+        'hotel',
+        'szálloda'
     ],
     '🛋️': [
         'Kanapé és lámpa',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'kanapé',
+        'lámpa',
+        'szálloda'
     ],
     '🪑': [
         'Szék',
-        ':chair:'
+        ':chair:',
+        'ül',
+        'ülés'
     ],
     '🚪': [
         'Ajtó',
@@ -10765,15 +18352,26 @@ emojis_language[lang][13] = {
     ],
     '🪟': [
         'Ablak',
-        ':window:'
+        ':window:',
+        'átlátszó',
+        'friss levegő',
+        'keret',
+        'kilátás',
+        'nyílás'
     ],
     '🪜': [
         'Létra',
-        ':ladder:'
+        ':ladder:',
+        'fok',
+        'létrafok',
+        'mászás'
     ],
     '🪞': [
         'Tükör',
-        ':mirror:'
+        ':mirror:',
+        'smink',
+        'tükröződés',
+        'visszaverődés'
     ],
     '🚽': [
         'Toalett',
@@ -10782,78 +18380,138 @@ emojis_language[lang][13] = {
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'mosdó',
+        'vécé'
     ],
     '🚿': [
         'Zuhany',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'víz',
+        'vízsugár',
+        'zuhanyzik',
+        'zuhanyzó'
     ],
     '🛁': [
         'Fürdőkád',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'fürdés'
     ],
     '🧴': [
         'Krémes flakon',
-        ':location_bottle:'
+        ':location_bottle:',
+        'hidratáló',
+        'krém',
+        'naptej',
+        'napvédő krém',
+        'sampon',
+        'testápoló'
     ],
     '🧷': [
         'Biztosítótű',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'biztostű',
+        'pelenka',
+        'punk rock'
     ],
     '🧺': [
         'Kosár',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'gazdálkodás',
+        'mosás',
+        'növénytermesztés',
+        'piknik',
+        'szennyes',
+        'tanya'
     ],
     '🧻': [
         'Papírtekercs',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'papír',
+        'papírhenger',
+        'papírtörlő',
+        'papírtörölköző',
+        'vécépapír',
+        'WC',
+        'WC-papír'
     ],
     '🧼': [
         'Szappan',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'buborék',
+        'darab',
+        'fürdés',
+        'szappanhab',
+        'szappantartó',
+        'tiszta',
+        'tisztálkodás',
+        'tisztaság',
+        'zuhany'
     ],
     '🧽': [
         'Szivacs',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'felszív',
+        'lyukacsos',
+        'nedvszívó',
+        'porózus',
+        'takarít',
+        'tisztít',
+        'tisztítás'
     ],
     '🧯': [
         'Tűzoltó készülék',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'elfojt',
+        'elolt',
+        'tűz',
+        'tüzet olt',
+        'tűzoltó'
     ],
     '🚬': [
         'Cigaretta',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'cigi',
+        'dohányzás'
     ],
     '⚰️': [
         'Koporsó',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'halál',
+        'temetés',
+        'vámpír'
     ],
     '⚱️': [
         'Urna',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'halál',
+        'halotti urna',
+        'hamvak',
+        'hamvasztás',
+        'temetés'
     ],
     '🛡️': [
         'Pajzs',
-        ':shield:'
+        ':shield:',
+        'fegyver'
     ],
     '⚙️': [
         'Fogaskerék',
@@ -10861,16 +18519,127 @@ emojis_language[lang][13] = {
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'beállítások',
+        'szerszám'
+    ],
+    '⚒️': [
+        'Kalapács és csákány',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'csákány',
+        'kalapács',
+        'szerszám'
+    ],
+    '🛠️': [
+        'Kalapács és csavarkulcs',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'csavarkulcs',
+        'javít',
+        'kalapács',
+        'szerel',
+        'szerszám',
+        'villáskulcs'
+    ],
+    '🔧': [
+        'Csavarkulcs',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'szerel',
+        'szerszám',
+        'villáskulcs'
+    ],
+    '📒': [
+        'Főkönyv',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'füzet',
+        'jegyzetfüzet',
+        'könyv',
+        'notesz',
+        'spirálos füzet'
+    ],
+    '💹': [
+        'Növekvő jendiagram',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'diagram',
+        'emelkedés',
+        'felfelé',
+        'jen',
+        'növekedés',
+        'pénz',
+        'pénznem',
+        'piac',
+        'valuta'
+    ],
+    '✉️': [
+        'Boríték',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'levél',
+        'üzenet'
+    ],
+    '🗒️': [
+        'Spirálfüzet',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'jegyzetfüzet',
+        'jegyzettömb',
+        'notesz',
+        'spirál',
+        'tömb',
+        'üzenet'
     ],
     '⚖️': [
         'Mérleg',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'eszköz',
+        'felszerelés',
+        'igazság',
+        'jog',
+        'kétkarú mérleg',
+        'súly',
+        'tömeg'
     ],
     '⛓️': [
         'Láncok',
-        ':chains:'
+        ':chains:',
+        'lánc',
+        'láncszemek'
     ],
     '🔗': [
         'Láncszem',
@@ -10879,17 +18648,23 @@ emojis_language[lang][13] = {
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kapocs'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Elszakadt lánc',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bilincs',
+        'elszakít',
+        'lánc',
+        'szabadság',
+        'szakítás'
     ],
     '💀': [
         'Koponya',
@@ -10897,19 +18672,36 @@ emojis_language[lang][13] = {
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'csont',
+        'halál',
+        'halálfej',
+        'halott',
+        'szörny'
     ],
     '☠️': [
         'Koponya és csontok',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'arc',
+        'csont',
+        'csontok',
+        'halál',
+        'halálfej',
+        'kalóz',
+        'koponya',
+        'koponya csontokkal'
     ],
     '🎡': [
         'Óriás kerék',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'játék',
+        'kerék',
+        'óriáskerék',
+        'vidámpark'
     ],
     '⛽': [
         'Benzinkút',
@@ -10917,67 +18709,111 @@ emojis_language[lang][13] = {
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'benzin',
+        'dízel',
+        'kút',
+        'tank',
+        'tankol',
+        'tankolás',
+        'töltőállomás',
+        'üzemanyag'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Rendőrautó villogója',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'autó',
+        'forgó',
+        'jármű',
+        'lámpa',
+        'mentő',
+        'rendőr',
+        'riaszt',
+        'sziréna',
+        'tűzoltó',
+        'vészhelyzet',
+        'villogó'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Vízszintes közlekedési lámpa',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'kereszteződés',
+        'közlekedési',
+        'lámpa'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Függőleges közlekedési lámpa',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'kereszteződés',
+        'közlekedési',
+        'lámpa'
     ],
     '⚓': [
         'Tengerészeti minta horgony',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'hajózás',
+        'horgony',
+        'kikötés',
+        'lehorgonyoz',
+        'vasmacska'
     ],
     '🚧': [
         'Építkezés jelzés',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'közlekedés',
+        'sorompó',
+        'útépítés'
     ],
     '🪂': [
         'Ejtőernyő',
-        ':parachute:'
+        ':parachute:',
+        'siklóernyő'
     ],
     '💺': [
         'Ülés',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'szék'
     ],
     '🪐': [
         'Szaturnusz',
-        ':saturn:'
+        ':saturn:',
+        'bolygó',
+        'gyűrűs bolygó'
     ],
     '🎆': [
         'Tűzijáték',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Csillagszóró',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'tűzijáték',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '💷': [
         'Font bankjegyek',
@@ -10987,7 +18823,17 @@ emojis_language[lang][13] = {
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'bank',
+        'bankjegy',
+        'bankó',
+        'font',
+        'gazdag',
+        'készpénz',
+        'papírpénz',
+        'pénz',
+        'pénznem',
+        'valuta'
     ],
     '💶': [
         'Euro bankjegy',
@@ -10996,7 +18842,16 @@ emojis_language[lang][13] = {
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'bank',
+        'bankjegy',
+        'bankó',
+        'euró',
+        'gazdag',
+        'papírpénz',
+        'pénz',
+        'pénznem',
+        'valuta'
     ],
     '💵': [
         'Dollár bankjegy',
@@ -11007,7 +18862,16 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'bank',
+        'bankjegy',
+        'bankó',
+        'dollár',
+        'köteg',
+        'papírpénz',
+        'pénz',
+        'pénznem',
+        'valuta'
     ],
     '💴': [
         'Yen bankjegy',
@@ -11017,11 +18881,23 @@ emojis_language[lang][13] = {
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'bank',
+        'bankjegy',
+        'bankó',
+        'jen',
+        'köteg',
+        'papírpénz',
+        'pénz',
+        'pénznem',
+        'valuta'
     ],
     '⛺': [
         'Kemping sátor',
-        ':camping_tent:'
+        ':camping_tent:',
+        'kempingezés',
+        'sátor',
+        'szállás'
     ],
     '⛲': [
         'Szökőkút',
@@ -11035,17 +18911,61 @@ emojis_language[lang][13] = {
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'bank',
+        'dollár',
+        'drága',
+        'fizet',
+        'gazdag',
+        'nyer',
+        'pénz',
+        'pénzeszsák',
+        'zsák'
+    ],
+    '🪎': [
+        'Kincsesláda',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'arany',
+        'drágakő',
+        'ékszerek',
+        'érték',
+        'ezüst',
+        'gazdagság',
+        'jutalom',
+        'pénz',
+        'zsákmány'
     ],
     '💸': [
         'Pénz szárnyakkal',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'bank',
+        'bankjegy',
+        'bankó',
+        'dollár',
+        'fizet',
+        'készpénz',
+        'kifizet',
+        'papírpénz',
+        'pénz',
+        'repülés',
+        'szárnyak'
     ],
     '🏷️': [
         'Cédula',
-        ':label_tag:'
+        ':label_tag:',
+        'árcédula',
+        'címke'
     ],
     '🔖': [
         'Könyvjelző',
@@ -11054,82 +18974,147 @@ emojis_language[lang][13] = {
         'Tag'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Könyvjelzők',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'fülek',
+        'jelzés',
+        'könyvjelző'
     ],
     '📯': [
         'Postakürt',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'kürt',
+        'posta',
+        'postai'
     ],
     '🪁': [
         'Sárkány',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'papírsárkány',
+        'repül',
+        'sárkányrepülő',
+        'szárnyal'
     ],
     '🪀': [
         'Jojó',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'játék',
+        'jojózik'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Konfetti',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'buli',
+        'parti',
+        'party',
+        'születésnap',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎉': [
-        'Party Popper',
+        'Partikellékek',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'buli',
+        'bulizik',
+        'konfetti',
+        'partizik',
+        'party',
+        'szerpentin',
+        'szilveszter',
+        'születésnap',
+        'ünnep',
+        'ünnepel',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎈': [
         'Lufi',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'léggömb',
+        'lufi, születésnap, ünnepel',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🌡️': [
         'Hőmérő',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'időjárás'
     ],
     '🛢️': [
         'Olajos hordó',
-        ':oil_drum:'
+        ':oil_drum:',
+        'hordó',
+        'olaj',
+        'olajoshordó'
     ],
     '💣': [
         'Bomba',
         ':bomb:',
-        'boom'
+        'boom',
+        'képregény',
+        'robban',
+        'robbanás',
+        'veszélyes'
     ],
     '🔪': [
         'Konyhakés',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'eszköz',
+        'fegyver',
+        'felszerelés',
+        'főzés',
+        'kés',
+        'konyha',
+        'séf',
+        'szakács'
     ],
     '🏺': [
         'Amfóra',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'amfora',
+        'antik váza',
+        'edény',
+        'váza',
+        'vízöntő'
     ],
     '🗺️': [
         'Világtérkép',
-        ':world_map:'
+        ':world_map:',
+        'föld',
+        'térkép',
+        'világ'
     ],
     '🎼': [
-        'Musical Score',
+        'Zenei kotta',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'G-kulcs',
+        'hangjegy',
+        'kotta',
+        'violinkulcs',
+        'zene'
     ],
     '🎬': [
         'Csapó',
@@ -11137,74 +19122,176 @@ emojis_language[lang][13] = {
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'film',
+        'filmfelvétel',
+        'filmforgatás',
+        'forgatás',
+        'mozi'
     ],
     '🎻': [
         'Hegedű',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'hangszer',
+        'zene'
     ],
     '🎺': [
         'Trombita',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'hangszer',
+        'zene'
+    ],
+    '🪊': [
+        'Harsona',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'hangszer',
+        'rézfúvós',
+        'szomorú',
+        'zene'
     ],
     '🎸': [
         'Gitár',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'elektromos gitár',
+        'hangszer',
+        'zene'
     ],
     '🎷': [
         'Szaxofon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'hangszer',
+        'szaxi',
+        'zene'
     ],
     '🥁': [
         'Dob',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'dobol',
+        'dobverő',
+        'hangszer',
+        'zene'
     ],
     '🎹': [
         'Zongora',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'billentyűzet',
+        'hangszer',
+        'szintetizátor',
+        'zene',
+        'zenei billentyűzet'
     ],
     '🪕': [
         'Bendzsó',
-        ':banjo:'
+        ':banjo:',
+        'húros',
+        'zene'
     ],
     '🪗': [
         'Harmonika',
-        ':accordion:'
+        ':accordion:',
+        'hangszer',
+        'tangóharmonika',
+        'zene'
     ],
     '🪘': [
         'Hosszú dob',
-        ':long_drum:'
+        ':long_drum:',
+        'dob',
+        'hangszer',
+        'konga',
+        'ritmus',
+        'ütem'
+    ],
+    '🪉': [
+        'Hárfa',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'Ámor',
+        'hangszer',
+        'szerelem',
+        'zene',
+        'zenekar'
+    ],
+    '🫈': [
+        'Szőrös lény',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'erdő',
+        'jeti',
+        'nagyláb',
+        'óriás',
+        'vadember'
     ],
     '🎨': [
         'Festő paletta',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'festészet',
+        'festő',
+        'festőpaletta',
+        'galéria',
+        'hobbi',
+        'kreatív',
+        'művészet',
+        'múzeum',
+        'paletta',
+        'színes'
     ],
     '🧩': [
         'Puzzle darab',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'darab',
+        'illeszkedik',
+        'illeszkedő',
+        'kirakó',
+        'nyom',
+        'összekapcsolódó',
+        'puzzle'
     ],
     '🎲': [
         'Dobókocka',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'játék',
+        'kocka',
+        'társas',
+        'társasjáték'
     ],
     '🎭': [
         'Előadóművészet',
@@ -11214,7 +19301,16 @@ emojis_language[lang][13] = {
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'előadás',
+        'előadóművészetek',
+        'játék',
+        'kikapcsolódás',
+        'maszkok',
+        'művészet',
+        'színész',
+        'színház',
+        'szórakozás'
     ],
     '🔍': [
         'Balra mutató nagyító',
@@ -11224,7 +19320,11 @@ emojis_language[lang][13] = {
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'keresés',
+        'lencse',
+        'nagyító',
+        'nyomozó'
     ],
     '🔎': [
         'Jobbra mutató nagyító',
@@ -11234,7 +19334,10 @@ emojis_language[lang][13] = {
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'keresés',
+        'lencse',
+        'nagyító'
     ],
     '⌛': [
         'Kiürült homokóra',
@@ -11246,7 +19349,13 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'homok',
+        'homokóra',
+        'idő',
+        'lejárt homokóra',
+        'letelt',
+        'óra'
     ],
     '⏳': [
         'Fogyó homokóra',
@@ -11257,16 +19366,31 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'homok',
+        'homokóra',
+        'homokóra csordogáló homokkal',
+        'idő',
+        'lejár',
+        'letelik',
+        'nem lejárt homokóra',
+        'telik',
+        'várakozás'
     ],
     '🕐': [
-        'One OClock',
+        'Egy óra',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Idő'
+        'Idő',
+        '00',
+        '1',
+        '1:00',
+        'egész óra',
+        'egy',
+        'óra'
     ],
     '🕜': [
         'Fél kettőt mutató számlap',
@@ -11274,16 +19398,29 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Idő'
+        'Idő',
+        '1',
+        '1:30',
+        '30',
+        'egy',
+        'fél kettő',
+        'harminc',
+        'óra'
     ],
     '🕑': [
-        'Two OClock',
+        'Két óra',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Idő'
+        'Idő',
+        '00',
+        '2',
+        '2:00',
+        'egész óra',
+        'kettő',
+        'óra'
     ],
     '🕝': [
         'Fél hármat mutató számlap',
@@ -11291,16 +19428,30 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Idő'
+        'Idő',
+        '2',
+        '2:30',
+        '30',
+        'fél három',
+        'harminc',
+        'kettő',
+        'óra'
     ],
     '🕒': [
-        'Three OClock',
+        'Három óra',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '3',
+        '3:00',
+        'egész óra',
+        'három',
+        'idő',
+        'óra'
     ],
     '🕞': [
         'Fél négyet mutató számlap',
@@ -11308,16 +19459,31 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3',
+        '3:30',
+        '30',
+        'fél négy',
+        'harminc',
+        'három',
+        'idő',
+        'óra'
     ],
     '🕓': [
-        'Four OClock',
+        'Négy óra',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '4',
+        '4:00',
+        'egész óra',
+        'idő',
+        'négy',
+        'óra'
     ],
     '🕟': [
         'Fél ötöt mutató számlap',
@@ -11325,16 +19491,31 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '4',
+        '4:30',
+        'fél öt',
+        'harminc',
+        'idő',
+        'négy',
+        'óra'
     ],
     '🕔': [
-        'Five OClock',
+        'Öt óra',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '5',
+        '5:00',
+        'egész óra',
+        'idő',
+        'óra',
+        'öt'
     ],
     '🕠': [
         'Fél hatot mutató számlap',
@@ -11342,16 +19523,31 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '5',
+        '5:30',
+        'fél hat',
+        'harminc',
+        'idő',
+        'óra',
+        'öt'
     ],
     '🕕': [
-        'Six OClock',
+        'Hat óra',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '6',
+        '6:00',
+        'egész óra',
+        'hat',
+        'idő',
+        'óra'
     ],
     '🕡': [
         'Fél hetet mutató számlap',
@@ -11359,16 +19555,30 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '6',
+        '6:30',
+        'fél hét',
+        'harminc',
+        'hat',
+        'idő',
+        'óra'
     ],
     '🕖': [
-        'Seven OClock',
+        'Hét óra',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '7',
+        '7:00',
+        'egész óra',
+        'hét',
+        'óra'
     ],
     '🕢': [
         'Fél nyolcat mutató számlap',
@@ -11376,16 +19586,31 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '7',
+        '7:30',
+        'fél nyolc',
+        'harminc',
+        'hét',
+        'idő',
+        'óra'
     ],
     '🕗': [
-        'Eight OClock',
+        'Nyolc óra',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '8',
+        '8:00',
+        'egész óra',
+        'idő',
+        'nyolc',
+        'óra'
     ],
     '🕣': [
         'Fél kilencet mutató számlap',
@@ -11393,16 +19618,30 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '8',
+        '8:30',
+        'fél kilenc',
+        'harminc',
+        'idő',
+        'nyolc',
+        'óra'
     ],
     '🕘': [
-        'Nine OClock',
+        'Kilenc óra',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '9',
+        '9:00',
+        'egész óra',
+        'kilenc',
+        'óra'
     ],
     '🕤': [
         'Fél tízet mutató számlap',
@@ -11410,16 +19649,31 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '9',
+        '9:30',
+        'fél tíz',
+        'harminc',
+        'idő',
+        'kilenc',
+        'óra'
     ],
     '🕙': [
-        'Ten OClock',
+        'Tíz óra',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10',
+        '10:00',
+        'egész óra',
+        'idő',
+        'óra',
+        'tíz'
     ],
     '🕥': [
         'Fél tizenegyet mutató számlap',
@@ -11427,16 +19681,30 @@ emojis_language[lang][13] = {
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        '30',
+        'fél tizenegy',
+        'harminc',
+        'idő',
+        'óra',
+        'tíz'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Tizenegy óra',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '11',
+        '11:00',
+        'egész óra',
+        'óra',
+        'tizenegy'
     ],
     '🕦': [
         'Fél tizenkettőt mutató számlap',
@@ -11444,16 +19712,32 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        '30',
+        'fél tizenkettő',
+        'harminc',
+        'idő',
+        'óra',
+        'tizenegy'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Tizenkét óra',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '12',
+        '12:00',
+        'dél',
+        'egész óra',
+        'éjfél',
+        'óra',
+        'tizenkettő'
     ],
     '🕧': [
         'Fél egyet mutató számlap',
@@ -11461,14 +19745,27 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12',
+        '12:30',
+        '30',
+        'fél egy',
+        'harminc',
+        'idő',
+        'óra',
+        'tizenkettő'
     ],
     '♨️': [
         'Termálforrás',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'forrás',
+        'forró',
+        'gőz',
+        'gőzölgő',
+        'hőforrás'
     ],
     '💈': [
         'Borbély oszlop',
@@ -11477,20 +19774,49 @@ emojis_language[lang][13] = {
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'borbély',
+        'cégér',
+        'fodrász',
+        'fodrászcégér',
+        'hajvágás'
     ],
     '🎪': [
         'Cirkuszi sátor',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'cirkusz',
+        'cirkuszsátor',
+        'sátor'
     ],
     '💢': [
         'Düh szimbólum',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'a düh szimbóluma',
+        'dühös',
+        'képregény',
+        'mérges'
+    ],
+    '🫯': [
+        'Verekedésfelhő',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'birkózás',
+        'csetepaté',
+        'dulakodás',
+        'egyet nem értés',
+        'verekedés',
+        'vita'
     ],
     '🗯️': [
         'Jobbra mutató dühös szövegbuborék',
@@ -11498,12 +19824,21 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'buborék',
+        'dühös',
+        'jobbra nyíló szövegbuborék',
+        'mérges',
+        'szövegbuborék'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Balra nyíló szövegbuborék',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'beszéd',
+        'buborék',
+        'párbeszéd',
+        'szövegbuborék'
     ],
     '💊': [
         'Pirula',
@@ -11514,35 +19849,70 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'betegség',
+        'doktor',
+        'gyógyszer',
+        'kapszula',
+        'orvos',
+        'tabletta',
+        'vitamin'
     ],
     '🎎': [
         'Babák',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'baba',
+        'figura',
+        'japán',
+        'japán babák',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎏': [
         'Rizspapír pontyok',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'hal',
+        'lobogó',
+        'ponty',
+        'rizspapír',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎐': [
         'Szélhárfa',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'csengő',
+        'harang',
+        'harangjáték',
+        'szél',
+        'szélcsengő',
+        'szélharang',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎀': [
         'Szalag masni',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'masni',
+        'szalag',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎁': [
         'Becsomagolt ajándék',
@@ -11552,31 +19922,55 @@ emojis_language[lang][13] = {
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'ajándék',
+        'becsomagolt',
+        'doboz',
+        'karácsony',
+        'meglepetés',
+        'születésnap',
+        'ünnep',
+        'ünnepi hangulat',
+        'ünneplés'
     ],
     '🎫': [
         'Jegy',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'belépő',
+        'belépőjegy'
     ],
     '🃏': [
-        'Joker',
+        'Dzsóker',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'francia kártya',
+        'játék',
+        'joker',
+        'kártya'
     ],
     '💡': [
         'Izzó',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'fény',
+        'képregény',
+        'ötlet',
+        'világítás',
+        'villanykörte'
     ],
     '🔦': [
         'Zseblámpa',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'elektronikus',
+        'elemlámpa',
+        'fény',
+        'világítás'
     ],
     '🏮': [
         'Vörös papírlampion',
@@ -11587,21 +19981,36 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'bár',
+        'étterem',
+        'fény',
+        'japán',
+        'lámpa',
+        'lámpás',
+        'piros',
+        'piros papírlámpa'
     ],
     '📦': [
         'Csomag',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'doboz',
+        'szállítás'
     ],
     '📇': [
         'Kartoték',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'forgó',
+        'kártya',
+        'névjegykártya',
+        'névjegykártyatartó',
+        'tartó'
     ],
     '🕳️': [
         'Lyuk',
@@ -11613,49 +20022,87 @@ emojis_language[lang][13] = {
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'párbeszéd',
+        'szem',
+        'szem szövegbuborékban',
+        'szövegbuborék',
+        'tanú'
     ],
     '⚜️': [
         'Bourbon-liliom',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'Anjou',
+        'Anjou-liliom',
+        'liliom',
+        'lovag',
+        'lovagok'
     ],
     '⚗️': [
         'Lombik',
-        ':alembic:'
+        ':alembic:',
+        'eszköz',
+        'felszerelés',
+        'kémia'
     ],
     '🕯️': [
         'Gyertya',
         ':candle:',
-        ':white:'
+        ':white:',
+        'világítás'
     ],
     '🖼️': [
         'Keretezett kép',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'bekeretezett kép',
+        'festmény',
+        'galéria',
+        'kép',
+        'kép kerettel',
+        'keret',
+        'műalkotás',
+        'művészet',
+        'múzeum'
     ],
     '🛍️': [
         'Bevásárlószatyrok',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'bevásárlótáska',
+        'bevásárlótáskák',
+        'táska',
+        'vásárlás'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Bevásárlókocsi',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'bevásárlás',
+        'bevásárló',
+        'élelmiszer áruház',
+        'kocsi',
+        'közért',
+        'shopping',
+        'szupermarket',
+        'vásárlás'
     ],
     '🎟️': [
         'Belépőjegyek',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'belépő',
+        'belépőjegy',
+        'jegy'
     ],
     '🛎️': [
         'Londiner csengő',
@@ -11663,21 +20110,41 @@ emojis_language[lang][13] = {
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'csengő',
+        'londinerhívó csengő',
+        'szálloda'
     ],
     '🧾': [
         'Nyugta',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'bizonyíték',
+        'bizonylat',
+        'könyvelés',
+        'pénzügyek',
+        'számla',
+        'számvitel'
     ],
     '🧮': [
         'Abakusz',
-        ':abacus:'
+        ':abacus:',
+        'számítás',
+        'számolás',
+        'számológép'
     ],
     '🧫': [
         'Petri csésze',
-        ':petri_dish:'
+        ':petri_dish:',
+        'baktérium',
+        'biológia',
+        'biológus',
+        'labor',
+        'laboratórium',
+        'petri-csésze',
+        'tenyészet',
+        'tenyésztés'
     ],
     '🧹': [
         'Seprű',
@@ -11686,7 +20153,14 @@ emojis_language[lang][13] = {
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'boszorkány',
+        'seper',
+        'sepreget',
+        'seprés',
+        'söpör',
+        'takarítás',
+        'tisztítás'
     ],
     '🎰': [
         'Nyerőgép',
@@ -11694,7 +20168,12 @@ emojis_language[lang][13] = {
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'félkarú rabló',
+        'játékgép',
+        'pénzbedobós',
+        'szerencsejáték',
+        'szerencsejátékot űz'
     ],
     '🦽': [
         'Kerekesszék',
@@ -11703,7 +20182,11 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'akadálymentesség',
+        'kézi hajtású kerekesszék',
+        'tolókocsi',
+        'tolószék'
     ],
     '🦼': [
         'Elektromos kerekesszék',
@@ -11712,56 +20195,107 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'akadálymentesség',
+        'kerekesszék',
+        'motoros kerekesszék'
     ],
     '🪔': [
         'Diya lámpa',
-        ':diya_lamp:'
+        ':diya_lamp:',
+        'diya',
+        'lámpa',
+        'olaj',
+        'olajlámpa'
     ],
     '🦯': [
         'Fehér bot',
-        ':whie_cane:'
+        ':whie_cane:',
+        'akadálymentesség',
+        'vak'
     ],
     '🩸': [
         'Vércsepp',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'gyógyszer',
+        'menstruáció',
+        'seb',
+        'sebesülés',
+        'sérülés',
+        'véradás',
+        'vérvétel',
+        'vérzés'
     ],
     '🩹': [
         'Sebtapasz',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'kötszer',
+        'ragtapasz',
+        'seb',
+        'tapasz'
     ],
     '🩺': [
         'Sztetoszkóp',
-        ':stethoscope:'
+        ':stethoscope:',
+        'gyógyszer',
+        'orvos',
+        'szív',
+        'szívhang'
     ],
     '🪶': [
         'Toll',
         ':feather:',
-        'Animal'
+        'Animal',
+        'madár',
+        'madártoll',
+        'repülés',
+        'tollazat'
     ],
     '🪤': [
         'Egércsapda',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'csalétek',
+        'csali',
+        'csapda',
+        'egérfogó',
+        'sajt'
     ],
     '🫖': [
         'Teáskanna',
-        ':teapot:'
+        ':teapot:',
+        'bögre',
+        'ital',
+        'kanna',
+        'tea'
     ],
     '🪨': [
         'Szikla',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kemény',
+        'kő',
+        'kőszikla',
+        'nehéz'
     ],
     '🪵': [
         'Fa',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'faanyag',
+        'farönk',
+        'rönk'
     ],
     '🪄': [
         'Varázspálca',
-        ':magin_wand:'
+        ':magin_wand:',
+        'boszi',
+        'boszorkány',
+        'mágus',
+        'pálca',
+        'varázslat',
+        'varázsló'
     ],
     '🔮': [
         'Kristálygömb',
@@ -11770,69 +20304,142 @@ emojis_language[lang][13] = {
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'gömb',
+        'jós',
+        'jóslás',
+        'jósnő',
+        'jövendő',
+        'jövendőmondás',
+        'jövő',
+        'mese'
     ],
     '🪅': [
-        'Piñata',
+        'Pinyáta',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'buli',
+        'cukor',
+        'édesség',
+        'mexikó',
+        'ünnepség'
     ],
     '🪆': [
         'Kiszedhető babák',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'baba',
+        'bábuska',
+        'egymásba rakható',
+        'matrjoska',
+        'orosz'
     ],
     '🪡': [
         'Varrótű',
-        ':swing_needle:'
+        ':swing_needle:',
+        'cérna',
+        'hímzés',
+        'öltés',
+        'szabászat',
+        'tű',
+        'varrás',
+        'varrat'
     ],
     '🪢': [
         'Csomó',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'hurok',
+        'kötél',
+        'madzag',
+        'tengerészcsomó',
+        'zsineg'
     ],
     '🪙': [
         'Érme',
-        ':coin:'
+        ':coin:',
+        'arany',
+        'dollár',
+        'euró',
+        'ezüst',
+        'fém',
+        'kincs',
+        'pénz'
     ],
     '🪃': [
         'Bumeráng',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'ausztrália',
+        'fegyver',
+        'visszajön',
+        'visszarepül'
     ],
     '🪥': [
         'Fogkefe',
-        ':toothbrush:'
+        ':toothbrush:',
+        'fogak',
+        'fogászat',
+        'fogmosás',
+        'fürdőszoba',
+        'higiénia',
+        'kefe',
+        'tisztítás'
     ],
     '🪦': [
         'Sírkő',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'fejfa',
+        'halál',
+        'rip',
+        'sír',
+        'temető'
     ],
     '🪧': [
         'Transzparens',
-        ':placard:'
+        ':placard:',
+        'demonstráció',
+        'sztrájk',
+        'tábla',
+        'tüntetés'
     ],
     '🪒': [
         'Borotva',
-        ':razor:'
+        ':razor:',
+        'borotvál',
+        'borotválkozik',
+        'éles',
+        'leborotvál',
+        'megborotválkozik'
     ],
     '🫙': [
         'Köcsög',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'befőttesüveg',
+        'fűszer',
+        'szósz',
+        'tárolás',
+        'tároló',
+        'üres'
     ],
     '🛞': [
-        'Wheel',
+        'Kerék',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'abroncs',
+        'felni',
+        'fordul',
+        'gumiabroncs',
+        'kör'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Mentőöv',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +20448,14 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'biztonság',
+        'életmentő',
+        'lebeg',
+        'megment'
     ],
     '🪬': [
-        'Hamsa',
+        'Hamsza',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +20467,26 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'amulett',
+        'Fatima',
+        'kéz',
+        'Mária',
+        'Mirjam',
+        'védelem'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Tükörgömb',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'buli',
+        'csillám',
+        'diszkó',
+        'diszkógömb',
+        'tánc'
     ],
     '🪫': [
-        'Low Battery',
+        'Alacsony töltöttség',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,37 +20494,67 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'akkumulátor',
+        'alacsony',
+        'elektronikus',
+        'energiaszint',
+        'lemerült',
+        'töltöttség'
     ],
     '🩻': [
-        'X-Ray',
+        'Röntgen',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'csontok',
+        'csontváz',
+        'orvos',
+        'orvosi',
+        'röntgenkép'
     ],
     '🫧': [
-        'Bubbles',
+        'Buborékok',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'böfi',
+        'szappan',
+        'szappanbuborékok',
+        'tiszta',
+        'víz alatti'
     ],
     '🪪': [
-        'Identification Card',
+        'Személyi igazolvány',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'azonosító',
+        'biztonság',
+        'engedély',
+        'hitelesítő adatok',
+        'igazolvány'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazar amulett',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'amulett',
+        'bűbáj',
+        'gonoszűző',
+        'gyöngy',
+        'kék',
+        'nazar',
+        'rontás',
+        'szem',
+        'talizmán'
     ],
     '🧸': [
         'Plüssmackó',
@@ -11911,40 +20563,172 @@ emojis_language[lang][13] = {
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'játék',
+        'játékmackó',
+        'játszótárs',
+        'mackó',
+        'medve',
+        'plüss',
+        'plüssmaci',
+        'tömött'
     ],
     '🪽': [
-        'Wing',
+        'Szárny',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'angyal',
+        'angyalszárny',
+        'madár',
+        'mitológia',
+        'repül',
+        'repülés'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Összecsukható kézi legyező',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'félénk',
+        'forróság',
+        'hűtés',
+        'legyez',
+        'legyező',
+        'tánc'
     ],
     '🪮': [
-        'Hair Pick',
+        'Hosszú fogú fésű',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'fésű',
+        'fogú',
+        'haj',
+        'hosszú'
     ],
     '🪈': [
-        'Flute',
+        'Fuvola',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'blockflöte',
+        'fafúvós',
+        'fife',
+        'furulya',
+        'zene'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Rumbatök',
+        ':maracas:',
+        'csörgő',
+        'hangszer',
+        'ráz',
+        'ütőhangszer',
+        'zene'
+    ],
+    '🪏': [
+        'Ásó',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'ás',
+        'elás',
+        'hó',
+        'kert',
+        'lapát',
+        'lyuk',
+        'ültet'
+    ],
+    '🧨': [
+        'Petárda',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'dinamit',
+        'fény',
+        'pukkan',
+        'robban',
+        'robbanószer',
+        'szikra',
+        'tűz',
+        'tüzijáték',
+        'tűzijáték'
+    ],
+    '🧧': [
+        'Piros boríték',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'ajándék',
+        'hong bao',
+        'lai see',
+        'pénz',
+        'szerencse',
+        'szerencsehozó'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'hangosbeszélő',
+        'szurkolás'
+    ],
+    '🎤': [
+        'Mikrofon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'hangjegyek',
+        'zene'
+    ],
+    '🎠': [
+        'Ló a körhintáról',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'játék',
+        'körhinta',
+        'szórakozás',
+        'vidámpark'
     ]
 };

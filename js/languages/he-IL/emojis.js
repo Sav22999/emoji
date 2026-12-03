@@ -1,5 +1,5 @@
 // descriptions took from Emojipedia.org
-lang = 'en';
+lang = 'he';
 //use i18n language code of the browser, more details: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n/LanguageCode
 titles_language[lang] = {
     '🔍': 'Results',
@@ -23,39 +23,58 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        'חיוך רחב',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        'חיוך',
+        'מחייך',
+        'פרצוף',
+        'שמח'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        'פרצוף עם חיוך רחב ועיניים גדולות',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        'חיוך',
+        'פה מחייך',
+        'פנים מחייכות',
+        'פרצוף שמח'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        'פרצוף מחייך עם פה פתוח ועיניים מחייכות',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        'חחח',
+        'חיוך',
+        'פנים מחייכות',
+        'צוחק',
+        'שמח'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        'פרצוף זורח עם עיניים מחייכות',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        'זורח',
+        'חיוך',
+        'מרוצה',
+        'עיניים',
+        'פנים מחייכות',
+        'פרצוף'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        'פרצוף מחייך בפה פתוח ועיניים עצומות',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +82,165 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        'חחח',
+        'חיוך',
+        'מחייך',
+        'עיניים עצומות',
+        'פרצוף מחייך',
+        'צוחק',
+        'צחוק'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'פרצוף מחייך עם טיפת זיעה',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'זיעה',
+        'טיפת זיעה',
+        'מחייך',
+        'מתוח',
+        'פרצוף מחייך'
     ],
     '🤣': [
-        'ROFL',
+        'מתגלגל על הרצפה מרוב צחוק',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'בוכה',
+        'דמעות',
+        'חחח',
+        'מצחיק',
+        'מתגלגל',
+        'מתפקע מצחוק',
+        'פרצוף',
+        'צוחק',
+        'צחוק'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        'פרצוף עם דמעות שמחה',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        'דמעות',
+        'חחח',
+        'מצחיק',
+        'מתפקע מצחוק',
+        'פרצוף',
+        'צחוק',
+        'שמח',
+        'שמחה'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        'פרצוף עם חיוך קטן',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        'חיוך',
+        'נחמד',
+        'פנים מחייכות',
+        'פרצוף',
+        'פרצוף עם חיוך קל'
     ],
     '🙃': [
-        'Upside-Down Face',
+        'פרצוף הפוך',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        'הפוך',
+        'פרצוף',
+        'פרצוף הפוך מחייך'
     ],
     '😉': [
-        'Winking Face',
+        'פרצוף קורץ',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        'פרצוף',
+        'קורץ',
+        'קריצה'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        'פרצוף מחייך עם עיניים מחייכות',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        'חיוך',
+        'מסמיק',
+        'נבוך',
+        'שמח'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        'פרצוף מחייך עם הילת מלאך',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        'מחייך',
+        'מלאך',
+        'פני מלאך',
+        'פרצוף',
+        'תמים'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        'פרצוף מחייך עם לבבות',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        'הערצה',
+        'לבבות',
+        'לבבות מסביב לפרצוף מחייך',
+        'מאוהב',
+        'מעריץ',
+        'מת עליך'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        'פרצוף מחייך עם עיני לבבות',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'אהבה',
+        'חולה עליך',
+        'חיוך',
+        'לבבות',
+        'מאוהב',
+        'מחייך',
+        'עיניים',
+        'פרצוף'
     ],
     '🤩': [
-        'Star-Struck',
+        'פרצוף עם עיני כוכבים',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'ואו',
+        'כוכבים',
+        'להט״ב',
+        'מחייך',
+        'נלהב',
+        'עיניים',
+        'פרצוף',
+        'שמח'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'פרצוף מפריח נשיקה',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +248,178 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'מנשק',
+        'נשיקה',
+        'פרצוף'
     ],
     '😗': [
-        'Kissing Face',
+        'פרצוף מנשק',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'אהבה',
+        'מנשק',
+        'נשיקה',
+        'פוצי מוצי',
+        'פרצוף'
     ],
     '☺️': [
-        'Smiling Face',
+        'פרצוף מחייך',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'חיוך',
+        'מחייך',
+        'מסופק',
+        'פרצוף',
+        'רגוע'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'פרצוף מנשק עם עיניים סגורות',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        'אוהב',
+        'מנשק',
+        'נשיקה',
+        'נשיקה עם עיניים סגורות',
+        'סגורות',
+        'עיניים',
+        'פרצוף'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'פרצוף מנשק עם עיניים מחייכות',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        'אהבה',
+        'אוהב',
+        'אוהבת',
+        'חיוך',
+        'מנשק',
+        'נשיקה עם עיניים מחייכות',
+        'עיניים',
+        'פרצוף'
     ],
     '😋': [
-        'Face Savoring Food',
+        'פרצוף של הנאה מאוכל טעים',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'אוכל טעים',
+        'טעים',
+        'יאמי',
+        'מוציא לשון',
+        'מחייך'
     ],
     '😛': [
-        'Face with Tongue',
+        'פרצוף מוציא לשון',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'דווקא',
+        'לשון',
+        'מחייך',
+        'משרבב לשון',
+        'פרצוף'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'פרצוף מוציא לשון וקורץ',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'לשון',
+        'מחייך',
+        'פרצוף',
+        'קורץ',
+        'שובב'
     ],
     '🤪': [
-        'Zany Face',
+        'פרצוף משוגע',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'מוזר',
+        'משוגע',
+        'עין',
+        'עיניים',
+        'פסיכי'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'פרצוף מוציא לשון ועוצם עיניים בחוזקה',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'לועג',
+        'לשון',
+        'מגעיל',
+        'מוציא לשון',
+        'מחייך',
+        'עיניים עצומות',
+        'פרצוף'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'פרצוף עם סימני דולר בעיניים ובלשון',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'דולר',
+        'כסף',
+        'לשון',
+        'משכורת',
+        'סימני דולר',
+        'פרצוף',
+        'תאב בצע'
     ],
     '🤗': [
-        'Hugging Face',
+        'פרצוף מחבק',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'חיבוק',
+        'ידיים',
+        'מחייך',
+        'פרצוף'
     ],
     '🤭': [
-        'Oops',
+        'פרצוף עם יד על הפה',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'אוי',
+        'אופס',
+        'טעות'
     ],
     '🤫': [
-        'Shh',
+        'פרצוף עושה סימן לשקט',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +427,28 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'הס',
+        'סוד',
+        'שקט',
+        'ששש'
     ],
     '🤔': [
-        'What',
+        'פרצוף חושב',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        'חושב',
+        'מהרהר',
+        'פרצוף',
+        'תוהה'
     ],
     '🤐': [
-        'Zip',
+        'פרצוף עם פה סגור ברוכסן',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +456,207 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'אין מילים',
+        'לשתוק',
+        'סגור',
+        'פה',
+        'פרצוף',
+        'רוכסן',
+        'ריצ׳רץ׳',
+        'שותק',
+        'שקט'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'פרצוף עם גבות מורמות',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'לא מאמין',
+        'מטיל ספק',
+        'ספקן',
+        'פקפקן',
+        'פרצוף'
     ],
     '😐': [
-        'Neutral Face',
+        'פרצוף חסר הבעה',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'חסר הבעה',
+        'לא מצחיק',
+        'לא משנה',
+        'פרצוף'
     ],
     '😑': [
-        'Expressionless Face',
+        'פרצוף חסר הבעה ועיניים סגורות',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'חסר הבעה',
+        'פרצוף'
     ],
     '😶': [
-        'Face Without Mouth',
+        'פרצוף ללא פה',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'פה',
+        'פרצוף',
+        'פרצוף בלי פה',
+        'שותק',
+        'שקט'
     ],
     '😏': [
-        'Smirking Face',
+        'פרצוף זחוח',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'אחלה',
+        'בוס',
+        'זחוח',
+        'משוויץ',
+        'סנוב',
+        'עף על עצמו',
+        'פרצוף'
     ],
     '😒': [
-        'Unamused Face',
+        'פרצוף לא מתרשם',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'לא משועשע',
+        'לא מתרשם',
+        'פרצוף',
+        'פרצוף מקנא',
+        'פרצוף משועמם'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'פרצוף מגלגל עיניים',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'גלגול עיניים',
+        'למעלה',
+        'מגלגל',
+        'עיניים',
+        'פרצוף'
     ],
     '😬': [
-        'Grimacing Face',
+        'פרצוף חושף שיניים',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'חושף שיניים',
+        'מבוכה',
+        'מוטרד',
+        'פרצוף',
+        'שיניים',
+        'שיניים חשוקות'
     ],
     '🤥': [
-        'Lying Face',
+        'פרצוף עם אף פינוקיו',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'אף ארוך',
+        'פינוקיו',
+        'שקר',
+        'שקרן'
     ],
     '😌': [
-        'Relieved Face',
+        'פרצוף של אנחת רווחה',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'הקלה',
+        'מחייך',
+        'נחת',
+        'סיפוק',
+        'עיניים',
+        'עצומות',
+        'רגוע'
     ],
     '😔': [
-        'Sorry',
+        'פרצוף מהורהר',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'מאוכזב',
+        'מהורהר',
+        'עיניים עצומות',
+        'עצוב',
+        'פרצוף'
     ],
     '😪': [
-        'Sleepy Face',
+        'פרצוף ישנוני',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'בוכה',
+        'ישנוני',
+        'מנוזל',
+        'מצונן',
+        'עצוב',
+        'פרצוף'
     ],
     '🤤': [
-        'Saliva',
+        'פרצוף מזיל ריר',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'מזיל',
+        'מרייר',
+        'פרצוף',
+        'ריר'
     ],
     '😴': [
-        'Sleeping Face',
+        'פרצוף ישן',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'ישן',
+        'ישנה',
+        'לילה טוב',
+        'נוחר',
+        'עייף',
+        'פרצוף',
+        'שינה'
     ],
     '🥱': [
-        'Yawning Face',
+        'פרצוף מפהק',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'לילה טוב',
+        'לישון',
+        'עייף',
+        'עייפות',
+        'פיהוק',
+        'שעמום'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'פרצוף עם מסיכת מנתח',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +664,31 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'זיהום אוויר',
+        'חולה',
+        'מגיפה',
+        'מגפה',
+        'מנתח',
+        'מסיכה',
+        'עשן',
+        'קורונה'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'פרצוף עם מדחום',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'חולה',
+        'חום',
+        'מדחום',
+        'מדידת חום',
+        'פרצוף'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'פרצוף עם תחבושת ראש',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +696,32 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'חבול',
+        'כואב',
+        'פצוע',
+        'פציעה',
+        'פרצוף',
+        'תחבושת על הראש'
     ],
     '🤢': [
-        'Nauseated Face',
+        'פרצוף סובל מבחילה',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'איכסה',
+        'בחילה',
+        'הקאה',
+        'להקיא',
+        'מגעיל',
+        'פרצוף'
     ],
     '🤮': [
-        'Face Vomiting',
+        'פרצוף מקיא',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +730,478 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'בחילה',
+        'הקאה',
+        'להקיא'
     ],
     '🤧': [
-        'Sneezing Face',
+        'פרצוף מקנח אף',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'אף',
+        'אפצ׳י',
+        'חולה',
+        'מצונן',
+        'מקנח',
+        'מתעטש',
+        'פרצוף'
     ],
     '🥵': [
-        'Hot Face',
+        'מת מחום',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'חולה',
+        'מותש',
+        'מזיע',
+        'מכת חום',
+        'פרצוף אדום'
     ],
     '🥶': [
-        'Cold Face',
+        'למות מקור',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'מת מקור',
+        'פרצוף',
+        'קופא',
+        'קפוא',
+        'קר',
+        'קרח'
     ],
     '🥴': [
-        'Woozy Face',
+        'שיכור',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'מבולבל',
+        'מסוחרר',
+        'מעוך',
+        'סחרחורת',
+        'פרצוף'
     ],
     '😵': [
-        'Dizzy Face',
+        'פרצוף עם סחרחורת',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'מסוחרר',
+        'פרצוף'
     ],
     '🤯': [
-        'Exploding Head',
+        'ראש מתפוצץ',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'המום',
+        'פרצוף מתפוצץ',
+        'שוק'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'פרצוף עם כובע בוקרים',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'בוקרים',
+        'כובע',
+        'פרצוף',
+        'קאובוי'
     ],
     '🥳': [
-        'Partying Face',
+        'חגיגה',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'יום הולדת',
+        'מזל טוב',
+        'מסיבה',
+        'פרצוף חוגג'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'פרצוף מחייך עם משקפי שמש',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'חיוך',
+        'מגניב',
+        'מחייך',
+        'משקפיים',
+        'פרצוף',
+        'שמח',
+        'שמש'
     ],
     '🤓': [
-        'Nerd Face',
+        'פרצוף של חנון',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'אבו ארבע',
+        'חכם',
+        'חנון',
+        'מומחה',
+        'מחייך',
+        'משקפופר',
+        'משקפיים',
+        'פרצוף עם משקפיים'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'פרצוף עם מונוקל',
+        ':face_with_monocle:',
+        'כבד',
+        'משעמם',
+        'פרצוף'
     ],
     '😕': [
-        'Confused Face',
+        'פרצוף מבולבל',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'לא יודע',
+        'מבולבל',
+        'מבלבל',
+        'סתם',
+        'עצוב',
+        'פרצוף'
     ],
     '😟': [
-        'Worried Face',
+        'פרצוף מודאג',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'לחוץ',
+        'מה יהיה',
+        'מודאג',
+        'מתוח',
+        'פרצוף'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'פרצוף עם מבט עצוב',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'באסה',
+        'מבט עצוב',
+        'עצוב',
+        'פרצוף'
     ],
     '☹️': [
-        'Frowning Face',
+        'פרצוף עצוב',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'עצוב',
+        'פרצוף'
     ],
     '😮': [
-        'Wow',
+        'פרצוף עם פה פתוח',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'הפתעה',
+        'וואו',
+        'מופתע',
+        'פה',
+        'פרצוף'
     ],
     '😯': [
-        'Hushed Face',
+        'פרצוף מופתע',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'המום',
+        'ואו',
+        'מה?',
+        'מופתע',
+        'פרצוף'
     ],
     '😲': [
-        'Shocked Face',
+        'פרצוף נדהם',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'המום',
+        'נדהם',
+        'פה',
+        'פה פעור',
+        'פרצוף',
+        'פתוח'
     ],
     '😳': [
-        'Flushed Face',
+        'פרצוף נדהם וסמוק',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'הלם',
+        'מסמיק',
+        'נדהם',
+        'עיניים',
+        'שוק',
+        'תדהמה'
+    ],
+    '🫪': [
+        'פרצוף מעוות',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'המום',
+        'חרדה',
+        'מופתע',
+        'נפוח',
+        'פאניקה',
+        'פגיע'
     ],
     '🥺': [
-        'Pleading Face',
+        'מתחנן',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'בבקשה',
+        'למה',
+        'עיניים מתחננות',
+        'עצוב',
+        'פרצוף מתחנן',
+        'רחמים'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'פרצוף עצוב עם פה פתוח',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'הלם',
+        'עצוב',
+        'פה',
+        'פרצוף',
+        'שוק'
     ],
     '😧': [
-        'Anguished Face',
+        'פרצוף מיוסר',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'הלם',
+        'ואו',
+        'מטורף',
+        'מיוסר',
+        'מפוחד',
+        'פוחד',
+        'פרצוף'
     ],
     '😨': [
-        'Scared',
+        'פרצוף מפוחד',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'לחוץ',
+        'מפוחד',
+        'מפחד',
+        'פוחד',
+        'פרצוף'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'פרצוף מפחד עם זיעה קרה',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'זיעה קרה',
+        'מפוחד',
+        'מפחד',
+        'פרצוף'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'פרצוף מאוכזב עם דמעה',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'דמעה',
+        'כמעט',
+        'מאוכזב',
+        'עצוב',
+        'פרצוף'
     ],
     '😢': [
-        'Crying Face',
+        'פרצוף בוכה',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'בוכה',
+        'דמעה',
+        'מבואס',
+        'מתגעגע',
+        'עצוב',
+        'פרצוף'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'פרצוף בוכה בקול',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'בוכה',
+        'בקול',
+        'דמעות',
+        'פרצוף'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'פרצוף צורח בפחד',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'אימה',
+        'בהלה',
+        'מונק',
+        'פחד',
+        'פרצוף',
+        'צועק',
+        'צורח'
     ],
     '😖': [
-        'Confounded Face',
+        'פרצוף מתוסכל',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'כועס',
+        'מתוסכל',
+        'עצבן',
+        'פרצוף'
     ],
     '😣': [
-        'Persevering Face',
+        'פרצוף סובל',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'כאב',
+        'להתרכז',
+        'סובל',
+        'פרצוף'
     ],
     '😞': [
-        'Disappointed Face',
+        'פרצוף מאוכזב',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'באסה',
+        'מאוכזב',
+        'מבאס',
+        'עצוב',
+        'פרצוף'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'פרצוף עם זיעה קרה',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'באסה',
+        'זיעה קרה',
+        'טיפה',
+        'מבואס',
+        'עצוב',
+        'פרצוף'
     ],
     '😩': [
-        'Weary Face',
+        'פרצוף מותש',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'באסה',
+        'בוכה',
+        'מבאס',
+        'מותש',
+        'עייף',
+        'עצוב',
+        'פרצוף'
     ],
     '😫': [
-        'Tired Face',
+        'פרצוף עייף',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'מפהק',
+        'עייף',
+        'עצוב',
+        'פרצוף'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'פרצוף עם קיטור יוצא מהאף',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'אף',
+        'זועם',
+        'כועס',
+        'פרצוף',
+        'קיטור'
     ],
     '😡': [
-        'Pouting Face',
+        'פרצוף זועף',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'זועם',
+        'זועף',
+        'כועס',
+        'פרצוף'
     ],
     '😠': [
-        'Angry Face',
+        'פרצוף כועס',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'זועם',
+        'זועף',
+        'כועס',
+        'פרצוף'
     ],
     '🤬': [
-        'Swearing',
+        'פרצוף עם סמלים על הפה',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1211,227 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'כועס',
+        'מעוצבן',
+        'מקלל',
+        'סמלים על הפה',
+        'קללות'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'פרצוף מחייך עם דמעה',
+        ':smiling_face_with_tear:',
+        'גאווה',
+        'דומע',
+        'דמעה',
+        'חיוך עם דמעה',
+        'מחייך',
+        'מרגש',
+        'מתרגש'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'פרצוף נושף',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'בלי אוויר',
+        'משתנק',
+        'משתעל',
+        'מתנשם',
+        'מתנשף',
+        'נושף',
+        'נחנק',
+        'שיעול'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'פרצוף עם עיני ספירלה',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'בחילה',
+        'בלבול',
+        'בלבלה',
+        'בצרה',
+        'היפנוזה',
+        'חלחלה',
+        'מבולבל',
+        'מסוחרר',
+        'סחרחורת',
+        'פרצוף'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'פרצוף בעננים',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'בעננים',
+        'בערפל',
+        'חולמני',
+        'מפוזר',
+        'ראש בעננים'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'פרצוף עם תחפושת',
+        ':disguised_face:',
+        'גבות',
+        'הסוואה',
+        'מסיכה',
+        'מצחיק',
+        'משקפיים',
+        'פרצוף',
+        'שפם',
+        'תחפושת'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'פרצוף נמס',
+        ':melting_face:',
+        'איזה חום',
+        'חם',
+        'מזיע',
+        'מתמוסס',
+        'נוזל',
+        'נמס',
+        'נעלם'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'פרצוף עם יד על הפה ועיניים פעורות',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'omg',
+        'הפתעה',
+        'חוסר אמון',
+        'חרדה',
+        'יראה',
+        'מביך',
+        'מפחד',
+        'פרצוף המום',
+        'שוק',
+        'תדהמה'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'פרצוף מציץ עם יד על העיניים',
+        ':face_with_peeking_eye:',
+        'בושה',
+        'הצצה',
+        'מתבייש',
+        'נבוך',
+        'פרצוף מסמיק',
+        'שקוע במשהו'
     ],
     '🫡': [
-        'Saluting Face',
+        'פרצוף מצדיע',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'בהצלחה',
+        'דרך צלחה',
+        'הצדעה',
+        'חם כאן',
+        'כן המפקד/ת',
+        'צבא'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'פרצוף עם קו מקווקו',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'בלתי נראה',
+        'דיכאון',
+        'מדוכא',
+        'מופנם',
+        'מחבוא',
+        'מסתתר',
+        'נחבא אל הכלים',
+        'נעלם',
+        'פרצוף מיואש'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'פרצוף מעקם את הפה',
+        ':face_with_diagonal_mouth:',
+        'ככה ככה',
+        'לא בטוח',
+        'מאוכזב',
+        'מבולבל',
+        'מה',
+        'מתוסכל',
+        'ספקן'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'פרצוף עם דמעות',
+        ':face_holding_back_tears:',
+        'בכי',
+        'גאווה',
+        'התנגדות',
+        'התרגשות',
+        'כעס',
+        'נחת',
+        'עצוב',
+        'פרצוף עם דמעות בעיניים',
+        'שמחה'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'פרצוף רועד',
+        ':shaking_face:',
+        'מופתע',
+        'מטורף',
+        'פאניקה',
+        'פרצוף',
+        'רוטט',
+        'רועד',
+        'רטט',
+        'רעידות',
+        'רעידת אדמה'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'מנענע ראש מצד לצד',
+        ':head_shaking_horizontally:',
+        'לא',
+        'מנענע'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'מנענע ראש מלמעלה למטה',
+        ':head_shaking_vertically:',
+        'כן',
+        'נד'
+    ],
+    '🫩': [
+        'פרצוף עם שקיות מתחת לעיניים',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'ישנוני',
+        'עייף',
+        'פרצוף',
+        'שקיות',
+        'תשוש'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'פרצוף מחייך עם קרניים',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'אגדות',
+        'חיוך מרושע',
+        'חיוך עם קרניים',
+        'פרצוף',
+        'קרניים',
+        'שד',
+        'שטן'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'פרצוף כועס עם קרניים',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1439,446 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'זדוני',
+        'זועף',
+        'כועס',
+        'פרצוף',
+        'קרניים',
+        'שטן'
     ],
     '🤡': [
-        'Clown Face',
+        'פרצוף ליצן',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'ליצן',
+        'פרצוף'
     ],
     '👽': [
-        'Alien',
+        'חייזר',
         ':alien:',
-        'ET'
+        'ET',
+        'חוצן',
+        'חלל',
+        'יצור',
+        'עב״מ',
+        'פרצוף'
     ],
     '👾': [
-        'Alien Monster',
+        'מפלצת חייזרית',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'חוצן',
+        'חייזר',
+        'חלל',
+        'משחק מחשב',
+        'עב״ם'
     ],
     '🤖': [
-        'Robot',
+        'רובוט',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'פרצוף',
+        'פרצוף של רובוט'
     ],
     '👹': [
-        'Ogre',
+        'מפלצת',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'אדום',
+        'יצור',
+        'מפחיד',
+        'עוג',
+        'פרצוף',
+        'קרניים'
     ],
     '👻': [
-        'Ghost',
+        'רוח רפאים',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'יצור',
+        'לשון',
+        'מוות',
+        'מחייך',
+        'פרצוף'
     ],
     '🗣️': [
-        'Speaking Head',
+        'צללית ראש מדבר',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'דיבור',
+        'מדבר',
+        'פרצוף',
+        'צללית',
+        'ראש',
+        'שיעול'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'צללית ראש וחזה',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'חזה',
+        'צל',
+        'צללית',
+        'ראש'
     ],
     '🫂': [
-        'People Hugging',
+        'אנשים מתחבקים',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'אהבה',
+        'חיבוק',
+        'ניחום',
+        'פרידה',
+        'תודה'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'שתי צלליות ראש וחזה',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'חברים',
+        'חזה',
+        'צללית',
+        'ראש'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        'תינוק',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'פעוט',
+        'קטן'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'ילד',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'א-בינארי',
+        'ילדה',
+        'צעיר'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'בת',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'ילדה',
+        'נערה',
+        'פעוטה',
+        'צעירה'
+    ],
+    '👦{{skin_tone}}': [
+        'בן',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'ילד',
+        'ינוקא',
+        'נער',
+        'פעוט',
+        'צעיר'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'אדם',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        'בגיר',
+        'ללא מגדר',
+        'מבוגר',
+        'מגדר נייטרלי'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'אדם מזוקן',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'אדם',
+        'גבר',
+        'היפסטר',
+        'זקן',
+        'מזוקן'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'אדם: שיער ג׳ינג׳י',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'אדם',
+        'בגיר',
+        'ללא מגדר',
+        'מבוגר',
+        'מגדר נייטרלי',
+        'שיער ג׳ינג׳י'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'אדם: שיער מתולתל',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'אדם',
+        'בגיר',
+        'ללא מגדר',
+        'מבוגר',
+        'מגדר נייטרלי',
+        'שיער מתולתל'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'אדם: שיער לבן',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'אדם',
+        'בגיר',
+        'ללא מגדר',
+        'מבוגר',
+        'מגדר נייטרלי',
+        'שיער לבן'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'אדם: קירח',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'אדם',
+        'בגיר',
+        'ללא מגדר',
+        'מבוגר',
+        'מגדר נייטרלי',
+        'קירח'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'אדם עם שיער בלונדיני',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'אדם',
+        'איש',
+        'בלונד',
+        'בלונדיני',
+        'בלורית',
+        'גבר',
+        'פנים'
     ],
     '👨{{skin_tone}}': [
-        'Man',
+        'איש',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        'בחור',
+        'בן אדם',
+        'גבר',
+        'חבר',
+        'נער'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'גבר עם זקן',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'גבר',
+        'גבר: זקן',
+        'זקן'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'איש: שיער ג׳ינג׳י',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'איש',
+        'בחור',
+        'בן אדם',
+        'גבר',
+        'חבר',
+        'נער',
+        'שיער ג׳ינג׳י'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'איש: שיער מתולתל',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'איש',
+        'בחור',
+        'בן אדם',
+        'גבר',
+        'חבר',
+        'נער',
+        'שיער מתולתל'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'איש: שיער לבן',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'איש',
+        'בחור',
+        'בן אדם',
+        'גבר',
+        'חבר',
+        'נער',
+        'שיער לבן'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'איש: קירח',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'איש',
+        'בחור',
+        'בן אדם',
+        'גבר',
+        'חבר',
+        'נער',
+        'קירח'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'בלונדיני',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        'אישה',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'בחורה',
+        'בלונדינית',
+        'בת',
+        'נערה',
+        'עלמה',
+        'תספורת'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'אישה עם זקן',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה: זקן',
+        'זקן'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'אישה: שיער ג׳ינג׳י',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בחורה',
+        'בלונדינית',
+        'בת',
+        'נערה',
+        'עלמה',
+        'שיער ג׳ינג׳י',
+        'תספורת'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'אישה: שיער מתולתל',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בחורה',
+        'בלונדינית',
+        'בת',
+        'נערה',
+        'עלמה',
+        'שיער מתולתל',
+        'תספורת'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'אישה: שיער לבן',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בחורה',
+        'בלונדינית',
+        'בת',
+        'נערה',
+        'עלמה',
+        'שיער לבן',
+        'תספורת'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'אישה: קירח',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בחורה',
+        'בלונדינית',
+        'בת',
+        'נערה',
+        'עלמה',
+        'קירח',
+        'תספורת'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'בלונדינית',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'אישה'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'איש זקן',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'בן',
+        'גבר',
+        'זקן',
+        'מבוגר'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'אישה זקנה',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +1886,574 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'בת',
+        'גברת',
+        'זקנה',
+        'מבוגרת',
+        'סבתא'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'איש מבוגר',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'זקן',
+        'זקנה',
+        'מבוגר',
+        'מבוגרת',
+        'מגדר נייטרלי'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'מלאך תינוק',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'אגדה',
+        'מלאך',
+        'פנטסיה',
+        'תינוק'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'סנטה קלאוס',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'חג המולד',
+        'כריסמס',
+        'מתנות',
+        'סנטה'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'גב׳ סנטה',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'גב’ קלאוס',
+        'גברת',
+        'חג המולד',
+        'סנטה'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'קלאוס',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'איש',
+        'אישה',
+        'גב׳ סנטה',
+        'גב’ קלאוס',
+        'חג המולד',
+        'כריסמס',
+        'סנטה',
+        'קריסמס'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'נסיך עם כתר',
         ':price:',
-        ':man:'
+        ':man:',
+        'כתר',
+        'מלך',
+        'נסיך'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'נסיכה',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'אגדה',
+        'כתר',
+        'מלכה'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'פרצוף עם כתר',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'אציל',
+        'מלך',
+        'מלכה',
+        'מלכותי',
+        'נסיך',
+        'נסיכה'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'גבר עם טורבן',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'טורבן'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'אישה עם טורבן',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'טורבן'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'אדם עם טורבן',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אדם חובש טורבן',
+        'איש',
+        'גבר',
+        'חובש טורבן',
+        'טורבן'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'אדם עם כובע סיני',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'כובע',
+        'סיני'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'אישה עם רעלה',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'חג׳אב',
+        'חיג׳אב',
+        'צעיף',
+        'רעלה'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'אישה בטוקסידו',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אשה',
+        'חליפה',
+        'טוקסידו'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'גבר בטוקסידו',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'איש',
+        'גבר',
+        'חליפה',
+        'טוקסידו'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'איש בטוקסידו',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'אדם',
+        'איש',
+        'חליפה',
+        'חליפת ערב',
+        'חתן',
+        'טוקסידו',
+        'פורמלי'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'איש עם הינומה',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'איש',
+        'איש בהינומה',
+        'הינומה'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'אישה עם הינומה',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה בהינומה',
+        'הינומה'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'כלה עם הינומה',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'הינומה',
+        'חתונה',
+        'כלה'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'איש מניק תינוק',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'איש מניק',
+        'הנקה',
+        'תינוק'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'אישה מניקה תינוק',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אמא',
+        'הנקה',
+        'מניקה',
+        'תינוק'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'הנקה של תינוק',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'אבא',
+        'איש',
+        'אישה',
+        'בקבוק',
+        'האכלה',
+        'הנקה',
+        'חלב',
+        'תינוק'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        'נינג׳ה',
+        ':ninja:',
+        'אומנויות לחימה',
+        'לוחם'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'איש עם בטן היריון',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'בטן',
+        'גבר',
+        'היריון',
+        'כרס',
+        'נפוח',
+        'שמן'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'אישה בהיריון',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'היריון',
+        'הרה',
+        'הריונית'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'בהריון',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'אישה בהיריון',
+        'בטן',
+        'היריון',
+        'הריון',
+        'כרס',
+        'נפוח',
+        'נפוחה',
+        'שמן'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'אישה מניקה',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'אמהות',
+        'הנקה',
+        'חלב אם',
+        'מיניקה',
+        'מניקה',
+        'תינוק'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'סופרמן',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'גיבור',
+        'גיבור על'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'סופרוומן',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'גיבורה',
+        'גיבורת על'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'גיבור על',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'גיבורה',
+        'גיבורת על',
+        'טוב',
+        'כוחות על'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'רשע בעל כוחות על',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'כוחות הרשע',
+        'כוחות על',
+        'נבל',
+        'פושע',
+        'רשע'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'מרשעת על',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'כוחות הרשע',
+        'מרשעת',
+        'פושעת'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'נבל על',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'כוחות הרשע',
+        'נבל',
+        'פושע',
+        'רשע'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'קוסם עם זקן',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'כישוף',
+        'מכשף',
+        'קוסם',
+        'קסם'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'קוסמת',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'כישוף',
+        'מכשפה',
+        'קסם'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'קוסם',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אשף',
+        'כישוף',
+        'מכשף',
+        'משחק תפקידים',
+        'פנטזיה',
+        'קסם'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'פיה בן',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'אוברון',
+        'פוק'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'פיה בת',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'טיטניה',
+        'טינקרבל'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'פיה',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'אגדה',
+        'טיטניה',
+        'טינקרבל',
+        'כנפיים',
+        'מיתוס',
+        'פנטזיה',
+        'שדונת'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'ערפד בן',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'דרקולה'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'ערפדית',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'באפי',
+        'דרוסילה'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'ערפד',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'אדם ערפד',
+        'דם',
+        'דרקולה',
+        'האלווין',
+        'חי מת',
+        'ניבים',
+        'על טבעי',
+        'שיניים',
+        'תחפושת'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'בן ים',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'טריטון'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'בת הים',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'סירונית'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'בתולת ים',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'בת הים',
+        'בת ים',
+        'ים'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'אלף בן',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'יצור קסום'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'אלפית',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'יצור קסום'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'אלף',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'אדם שדון',
+        'יצור קסום',
+        'מיסטי',
+        'מיתוס',
+        'פולקלור',
+        'פנטזיה',
+        'שדון'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'דמון',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'אשמדאי',
+        'ג׳יני',
+        'שד',
+        'שדון'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'שדה',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'ג׳יני',
+        'שדונית'
     ],
     '🧞': [
-        'Person Genie',
+        'שד',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'ג׳ין',
+        'ג׳יני',
+        'משאלה',
+        'משאלות',
+        'שדון'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'חוקר פרטי',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2463,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'איש',
+        'בלש',
+        'גבר',
+        'מרגל'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'חוקרת פרטית',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2480,13 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בלשית',
+        'מרגלת'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'בלש',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2496,2241 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'מרגל'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'מאבטח',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'שומר'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'שומרת',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'ארמון באקינגהאם',
+        'לונדון',
+        'מאבטחת',
+        'משמר המלכה'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'שומר',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'אבטחה',
+        'אנגליה',
+        'ארמון בקינגהאם',
+        'באקינגהאם',
+        'לונדון',
+        'מאבטח',
+        'משמר המלכה',
+        'שמירה'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'קצין משטרה',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'משטרה',
+        'שוטר'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'קצינת משטרה',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'חוק',
+        'מעצר',
+        'משטרה',
+        'צו מעצר',
+        'שוטרת',
+        'שוטרת סמויה'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'שוטר',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'אדם',
+        'זימון לבית משפט',
+        'חוק',
+        'חוק וסדר',
+        'מעצר',
+        'משטרה',
+        'סוכן חשאי',
+        'קצין משטרה'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'לוחם אש',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'כבאי',
+        'כיבוי',
+        'מכבי אש'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'לוחמת אש',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'כבאית',
+        'כיבוי',
+        'מכבי אש'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'לוחם/ת אש',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'כבאות',
+        'כבאי',
+        'כבאית',
+        'כיבוי',
+        'לוחם אש',
+        'לוחמת אש',
+        'מכבי אש'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'טייס',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'גבר',
+        'מטוס'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'טייסת',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'מטוס'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'טייס/ת',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'טייס',
+        'טייסת',
+        'טיסה',
+        'מטוס'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'טכנולוג',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'הייטק',
+        'חוקר',
+        'מפתח',
+        'מתכנת',
+        'תוכנה'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'טכנולוגית',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'חוקרת',
+        'מפתחת',
+        'מתכנתת',
+        'תוכנה'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'טכנולוג/ית',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'טכנולוג',
+        'טכנולוגית',
+        'ממציא',
+        'מפתח',
+        'מפתחת',
+        'מתכנת',
+        'מתכנתת'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'זמר',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'איש',
+        'בדרן',
+        'גבר',
+        'כוכב',
+        'רוק',
+        'שחקן'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'זמרת',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בדרנית',
+        'כוכבת',
+        'רוק',
+        'שחקנית'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'זמר/ת',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'אומן',
+        'אמן',
+        'אמנית',
+        'זמר',
+        'זמרת',
+        'שחקן',
+        'שחקנית'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'אמן',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'צבעים',
+        'צייר'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'אמנית',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'מקצוע',
+        'צבעים',
+        'ציירת'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'אומן/ית',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'אומן',
+        'אומנות',
+        'אומנית',
+        'אמן',
+        'אמנות',
+        'אמנית',
+        'צבעים'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'בנאי',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'איש',
+        'בניין',
+        'גבר',
+        'פועל'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'פועלת בניין',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בניין',
+        'מהנדסת',
+        'פועלת'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'פועל בניין',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'איש',
+        'בטיחות',
+        'מהנדס',
+        'עובד בבניין',
+        'עובד בניין',
+        'פועל',
+        'קסדה'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'אסטרונאוט',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'חלל',
+        'חללית',
+        'משימת חלל'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'אסטרונאוטית',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'חלל',
+        'חללית'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'אסטרונאוט/ית',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'אסטרונאוט',
+        'אסטרונאוטית',
+        'חלל',
+        'חללית'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'מדען',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'איש',
+        'ביולוג',
+        'גבר',
+        'כימאי',
+        'מהנדס',
+        'מעבדה',
+        'ניסוי',
+        'פיזיקאי'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'מדענית',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'ביולוגית',
+        'כימאית',
+        'מהנדסת',
+        'מקצוע',
+        'ניסוי',
+        'פיזיקאית'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'מדען/ית',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'ביולוג',
+        'ביולוגית',
+        'מדען',
+        'מדענית',
+        'מהנדס',
+        'מהנדסת'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'עובד משרד',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'אדריכל',
+        'איש עסקים',
+        'גבר',
+        'מנהל',
+        'משרד',
+        'פקיד',
+        'צווארון לבן'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'עובדת משרד',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'אדריכלית',
+        'אישה',
+        'אשת עסקים',
+        'מנהלת',
+        'משרד',
+        'פקידה',
+        'צווארון לבן'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'עובד/ת משרד',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'אדריכל',
+        'אדריכלית',
+        'מנהל',
+        'מנהלת',
+        'עבודה משרדית',
+        'עסק',
+        'צווארון לבן'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'פועל',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'מפעיל',
+        'עובד מפעל',
+        'עובד תעשייה'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'פועלת',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'מפעילה',
+        'מפעל',
+        'מרכיבה',
+        'עובדת',
+        'עובדת תעשייה'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'פועל/ת',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'בית חרושת',
+        'מפעל',
+        'פועל',
+        'פועלת',
+        'תעשייה'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'מכונאי',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'אינסטלטור',
+        'איש',
+        'איש מקצוע',
+        'גבר',
+        'חשמלאי',
+        'טכנאי',
+        'שיפוצניק',
+        'שרברב'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'מכונאית',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'אינסטלטורית',
+        'אישה',
+        'אשת מקצוע',
+        'חשמלאית',
+        'טכנאית',
+        'שרברבית'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'מכונאי/ת',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'אינסטלטור',
+        'אינסטלטורית',
+        'חשמלאי',
+        'חשמלאית',
+        'מכונאי',
+        'מכונאית',
+        'שרברב'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'טבח',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'אדם',
+        'גבר',
+        'מבשל',
+        'מקצוע',
+        'שף'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'טבחית',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'מבשלת',
+        'שפית'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'טבח/ית',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'טבח',
+        'טבחית',
+        'שף',
+        'שפית'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'חקלאי',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'גנן',
+        'חוואי'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'חקלאית',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'גננית',
+        'חוואית',
+        'עובדת משק'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'חקלאי/ת',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'גנן',
+        'גננת',
+        'חווה',
+        'חקלאות',
+        'חקלאי',
+        'חקלאית'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'שופט',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'בית משפט',
+        'גבר',
+        'מאזניים',
+        'משפט',
+        'צדק'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'שופטת',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'בית משפט',
+        'מאזניים',
+        'משפט',
+        'צדק'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'שופט/ת',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'מאזני הצדק',
+        'מאזניים',
+        'משפט',
+        'משפטים',
+        'שופט',
+        'שופטת'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'מורה',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'איש',
+        'בן',
+        'גבר',
+        'מנחה',
+        'מרצה',
+        'פרופסור'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'מוֹרָה',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'מורה',
+        'מנחה',
+        'מקצוע',
+        'מרצה',
+        'פרופסורית'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'מצוות המורים',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'מדריך',
+        'מדריכה',
+        'מורה',
+        'מלמדת',
+        'מרצה',
+        'עוזר הוראה',
+        'צוות הוראה'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'סטודנט',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'אוניברסיטה',
+        'איש',
+        'גבר',
+        'הצטיינות',
+        'לימודים',
+        'מכללה',
+        'מצטיין',
+        'תלמיד'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'סטודנטית',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'אוניברסיטה',
+        'אישה',
+        'בוגרת',
+        'בת',
+        'מכללה',
+        'תלמידה'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'סטודנט/ית',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'בוגר',
+        'בוגרת',
+        'סטודנט',
+        'סטודנטית'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'רופא',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'אדם',
+        'אח',
+        'איש',
+        'דוקטור',
+        'מטפל',
+        'שירותי בריאות'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'רופאה',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אחות',
+        'אישה',
+        'מטפלת',
+        'שירותי בריאות'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'עובד בשירותי הבריאות',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'אח',
+        'דוקטור',
+        'מטפל',
+        'רופא',
+        'תרפיסט'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'גבר מושך בכתפיו',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'אולי',
+        'אין לי מושג',
+        'איש',
+        'גבר',
+        'לא אכפת לי',
+        'לא בטוח',
+        'לא יודע',
+        'מושך בכתפיים',
+        'נראה לי',
+        'ספק'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'אישה מושכת בכתפיה',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'אין לי מושג',
+        'אישה',
+        'לא אכפת לי',
+        'לא בטוחה',
+        'לא יודעת',
+        'לא משנה לי',
+        'מושכת בכתפיים',
+        'ספק'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'מישהי מושכת בכתפיה',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'אדישה',
+        'אולי',
+        'אין לי מושג',
+        'אני מנחשת',
+        'לא יודעת',
+        'לא משנה',
+        'תעזבו אותי'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'גבר מתוסכל',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'אוי לא',
+        'אין מצב',
+        'איש',
+        'גבר',
+        'לא מאמין',
+        'לא עוד פעם',
+        'נו באמת',
+        'תסכול'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'אישה מתוסכלת',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אוי לא',
+        'אין מצב',
+        'אישה',
+        'בהלם',
+        'לא מאמינה',
+        'לא עוד פעם',
+        'נו באמת',
+        'תסכול'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'אישה עם יד על הפנים',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'אוי לא',
+        'אישה',
+        'הלם',
+        'זועמת',
+        'זעזוע',
+        'כועסת',
+        'לא יכול להיות',
+        'לא מאמינה'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'גבר משתחווה',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'התנצלות',
+        'טובה',
+        'מצטער',
+        'משתחווה',
+        'סליחה'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'אישה משתחווה',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'התנצלות',
+        'טובה',
+        'מצטערת',
+        'משתחווה',
+        'מתנצלת',
+        'סליחה'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'אדם משתחווה',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'אדם קד קידה',
+        'התנצלות',
+        'מדיטציה',
+        'משתחווה',
+        'מתנצל',
+        'סליחה',
+        'קד קידה',
+        'קידה',
+        'רחמים'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'איש כבד שמיעה',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'חירש',
+        'כבד שמיעה',
+        'לקוי שמיעה',
+        'לקות שמיעה',
+        'נגישות'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'אישה כבדת שמיעה',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'חירשת',
+        'כבדת שמיעה',
+        'לקוי שמיעה',
+        'לקות שמיעה',
+        'נגישות'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'כבד שמיעה',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'חירש',
+        'לקוי שמיעה',
+        'לקות שמיעה',
+        'נגישות'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'גבר מרים את היד',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'היי',
+        'מצביע',
+        'מרים יד',
+        'שאלה',
+        'שלום'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'אישה מנופפת בידה',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה מרימה את היד',
+        'מצביעה'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'אישה מרימה את היד',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אני יודעת',
+        'אני יכולה לעזור',
+        'היי',
+        'הרמת יד',
+        'יד מורמת',
+        'שאלה',
+        'שלום',
+        'שמחה'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'איש בדלפק מידע או מבקש טיפ',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'גבר מבקש טיפ',
+        'חצוף',
+        'מבקש נדבה',
+        'ציני',
+        'שובב'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'אישה מבקשת טיפ',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'חוצפה',
+        'טיפ',
+        'יד',
+        'מידע',
+        'עזרה'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'אדם בדלפק מידע או מבקש טיפ',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'אישה',
+        'ברצינות',
+        'חוצפה',
+        'טיפ',
+        'יד',
+        'לא משנה',
+        'עזרה',
+        'צינית',
+        'רכילות'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'גבר עם הידיים על הראש',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'אימון',
+        'איש',
+        'גבר',
+        'ידיים על הראש'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'אישה עם ידיים על הראש',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה עם הידיים על הראש',
+        'בסדר',
+        'ידיים על הראש',
+        'כן'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'אישה עם הידיים על הראש',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אדם מסמן',
+        'אימון',
+        'אישה',
+        'התעמלות',
+        'ידיים על הראש',
+        'תנועת ידיים'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'גבר מסמן ״לא״',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'איש',
+        'אסור',
+        'גבר',
+        'לא',
+        'לא בסדר',
+        'מסמן ״לא״ עם הידיים'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'אישה מסמנת ״לא״',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אסור',
+        'לא',
+        'לא בסדר',
+        'מסמנת ״לא״'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'אישה מסמנת ״לא בסדר״',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אין סיכוי',
+        'אישה מסמנת ׳לא׳',
+        'אסור',
+        'לא',
+        'מסמן',
+        'סימן ידיים',
+        'עושה לא'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'גבר מבואס',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'אוף',
+        'איש',
+        'גבר',
+        'מחמיץ פנים',
+        'מעקם את האף'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'אישה מבואסת',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'אוף',
+        'אישה',
+        'מחמיצה פנים',
+        'מעקמת את האף'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'אישה זועפת',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אישה',
+        'זועפת',
+        'כועסת',
+        'כעס',
+        'מבט זועף',
+        'מדוכאת',
+        'פנים זועפות'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'גבר מדוכדך',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'זועף',
+        'כועס',
+        'מדוכא',
+        'עצוב'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'אישה מדוכדכת',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'זועפת',
+        'מדוכאת',
+        'עצובה'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'אישה לא מרוצה',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'אישה מוטרדת',
+        'הבעת פנים',
+        'זועמת',
+        'זועפת',
+        'כועסת',
+        'כעוסה',
+        'לא מרוצה',
+        'מאוכזבת',
+        'עצובה'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'זומבי גבר',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'מת מהלך'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'זומבי אישה',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'מתה מהלכת'
     ],
     '🧟': [
-        'Person Zombie',
+        'זומבי',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'האלווין',
+        'מפחיד',
+        'מת מהלך'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'גבר הולך',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'הולך',
+        'הליכה'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'אישה הולכת',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'הולכת',
+        'הליכה',
+        'צעידה'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'איש הולך',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'הולך',
+        'הליכה',
+        'טיול',
+        'טיול רגלי',
+        'משוטט',
+        'צעידה'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'גבר הולך: פונה ימינה',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'הולך',
+        'הליכה',
+        'ימינה',
+        'פונה'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'אישה הולכת: פונה ימינה',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'אישה',
+        'הולכת',
+        'הליכה',
+        'ימינה',
+        'פונה',
+        'צעידה'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'איש הולך: פונה ימינה',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'איש הולך',
+        'הולך',
+        'הליכה',
+        'טיול',
+        'טיול רגלי',
+        'ימינה',
+        'משוטט',
+        'פונה',
+        'צעידה'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'איש עומד',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'עומד',
+        'עמידה'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'אישה עומדת',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'עומדת',
+        'עמידה'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'אדם עומד',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'עומד',
+        'עמידה'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'איש כורע ברך',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'כורע ברך',
+        'לכרוע ברך'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'אישה כורעת ברך',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'כורעת ברך'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'אדם כורע ברך',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'כריעה',
+        'כריעת ברך',
+        'לכרוע ברך'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'איש כורע ברך: פונה ימינה',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'איש',
+        'איש כורע ברך',
+        'גבר',
+        'ימינה',
+        'כורע ברך',
+        'לכרוע ברך',
+        'פונה'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'אישה כורעת ברך: פונה ימינה',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה כורעת ברך',
+        'ימינה',
+        'כורעת ברך',
+        'פונה'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'אדם כורע ברך: פונה ימינה',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'אדם כורע ברך',
+        'ימינה',
+        'כריעה',
+        'כריעת ברך',
+        'לכרוע ברך',
+        'פונה'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'איש עם מקל נחייה',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'לקוי ראייה',
+        'נגישות',
+        'עיוור'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'אישה עם מקל נחייה',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'לקויית ראייה',
+        'נגישות',
+        'עיוורת'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'אדם עם מקל נחייה',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'לקוי ראייה',
+        'נגישות',
+        'עיוור'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'איש עם מקל נחייה: פונה ימינה',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'איש עם מקל נחייה',
+        'ימינה',
+        'לקוי ראייה',
+        'נגישות',
+        'עיוור',
+        'פונה'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'אישה עם מקל נחייה: פונה ימינה',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'אישה עם מקל נחייה',
+        'ימינה',
+        'לקויית ראייה',
+        'נגישות',
+        'עיוורת',
+        'פונה'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'אדם עם מקל נחייה: פונה ימינה',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'אדם עם מקל נחייה',
+        'ימינה',
+        'לקוי ראייה',
+        'נגישות',
+        'עיוור',
+        'פונה'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'איש בכסא גלגלים ממונע',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'אישה בכסא גלגלים ממונע',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'אדם בכסא גלגלים ממונע',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'איש בכסא גלגלים ממונע: פונה ימינה',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'איש',
+        'איש בכסא גלגלים ממונע',
+        'גבר',
+        'ימינה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'אישה בכסא גלגלים ממונע: פונה ימינה',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה בכסא גלגלים ממונע',
+        'ימינה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'אדם בכסא גלגלים ממונע: פונה ימינה',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'אדם בכסא גלגלים ממונע',
+        'ימינה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'איש בכסא גלגלים ידני',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'כיסא גלגלים',
+        'כסא גלגלים',
+        'כסא גלגלים ידני',
+        'נגישות',
+        'נכה'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'אישה בכסא גלגלים ידני',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'אדם בכסא גלגלים ידני',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'איש בכסא גלגלים ידני: פונה ימינה',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'ימינה',
+        'כיסא גלגלים',
+        'כסא גלגלים',
+        'כסא גלגלים ידני',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'אישה בכסא גלגלים ידני: פונה ימינה',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה בכסא גלגלים ידני',
+        'ימינה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'אדם בכסא גלגלים ידני: פונה ימינה',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'אדם בכסא גלגלים ידני',
+        'ימינה',
+        'כסא גלגלים',
+        'נגישות',
+        'נכה',
+        'פונה'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'גברים עם אוזני ארנב רוקדים',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'אוזני ארנב',
+        'איש',
+        'בנים חוגגים',
+        'בנים רוקדים עם אוזני ארנב',
+        'גבר',
+        'מסיבה',
+        'רקדן'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'נשים עם אוזני ארנב',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בנות חוגגות',
+        'חגיגה',
+        'מסיבה',
+        'נשים רוקדות עם אוזני ארנב',
+        'תחפושת'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'נשים עם אוזני ארנב רוקדות',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'אוזני ארנב',
+        'אוזני שפן',
+        'אישה',
+        'ארנבות',
+        'מסיבה',
+        'רוקדות',
+        'רקדניות',
+        'שפנפנות',
+        'תאומות'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'אדם בחליפת עסקים מרחף',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'אדם',
+        'איש עסקים',
+        'חליפה',
+        'מרחף בחליפת עסקים'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'גבר בסאונה',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'סאונה',
+        'ספא'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'אישה בסאונה',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'סאונה',
+        'ספא'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'מישהי בסאונה',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אישה בסאונה',
+        'סאונה',
+        'ספא',
+        'פינוק',
+        'פינוק בספא',
+        'רגיעה'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'איש ואישה מחזיקים ידיים',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'איש',
+        'אישה',
+        'זוג',
+        'ידיים',
+        'מחזיקים ידיים'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'שני גברים מחזיקים ידיים',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'אהבה',
+        'גברים',
+        'גיי',
+        'זוג',
+        'חברים',
+        'ידיים',
+        'מחזיקים ידיים'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'שתי נשים מחזיקות ידיים',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'אחיות',
+        'זוג',
+        'זוג בנות',
+        'חברות',
+        'ידיים',
+        'לסביות',
+        'מחזיקות ידיים',
+        'נשים'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'אנשים מחזיקים ידיים',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'זוג',
+        'יד',
+        'ידיים',
+        'מחזיקים ידיים',
+        'תאומים'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'משפחה: הורה, הורה, ילד',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'הורה',
+        'ילד',
+        'ילדה',
+        'מבוגר',
+        'מבוגרת',
+        'משפחה: הורה'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'משפחה: איש, אישה, בן',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'אבא',
+        'איש',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'משפחה: איש, אישה, בת',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'אבא',
+        'איש',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'משפחה: איש, איש, בן',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'משפחה: איש, איש, בת',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'משפחה: אישה, אישה, בן',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'משפחה: אישה, אישה, בת',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'משפחה: הורה, הורה, ילד, ילד',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'הורה',
+        'ילד',
+        'ילדה',
+        'מבוגר',
+        'משפחה: הורה'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'משפחה: איש, אישה, בת, בן',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'אבא',
+        'איש',
+        'אישה',
+        'אמא',
+        'בן',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'משפחה: איש, אישה, בן, בן',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'אבא',
+        'איש',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'משפחה: איש, אישה, בת, בת',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'אבא',
+        'איש',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'משפחה: איש, איש, בת, בן',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'משפחה: איש, איש, בן, בן',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'משפחה: איש, איש, בת, בת',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'משפחה: אישה, אישה, בת, בן',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'משפחה: אישה, אישה, בן, בן',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'משפחה: אישה, אישה, בת, בת',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'משפחה: הורה, ילד',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'ילד',
+        'ילדה',
+        'מבוגרת',
+        'משפחה: הורה',
+        'משפחה: מבוגר'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'משפחה: איש, בן',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'משפחה: איש, בת',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'משפחה: אישה, בת',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'משפחה: איש, בת, בת',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'משפחה: מבוגר, מבוגרת, ילד, ילדה',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'ילד',
+        'ילדה',
+        'מבוגרת',
+        'משפחה: מבוגר'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'משפחה: איש, בן, בן',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'משפחה: איש, בת, בן',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'אבא',
+        'איש',
+        'אמא',
+        'בן',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'משפחה: אישה, בן',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'משפחה: אישה, בן, בן',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'משפחה: אישה, בת, בן',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בן',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'משפחה: אישה, בת, בת',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'אבא',
+        'אישה',
+        'אמא',
+        'בת',
+        'הורים',
+        'ילד',
+        'ילדה',
+        'משפחה'
+    ],
+    '👪': [
+        'משפחה',
+        ':family:',
+        'Families',
+        'child',
+        'אבא',
+        'אמא',
+        'הורים',
+        'ילד',
+        'ילדה'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'זוג עם לב',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'אהבה',
+        'זוג',
+        'לב',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'זוג עם לב: אישה, איש',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'אהבה',
+        'איש',
+        'אישה',
+        'זוג',
+        'זוג עם לב',
+        'לב',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'זוג עם לב: איש, איש',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'אהבה',
+        'איש',
+        'זוג',
+        'זוג עם לב',
+        'לב',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'זוג עם לב: אישה, אישה',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'אהבה',
+        'אישה',
+        'זוג',
+        'זוג עם לב',
+        'לב',
+        'רומנטי',
+        'רומנטיקה'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'נשיקה',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'אהבה',
+        'ולנטיין',
+        'זוג',
+        'טו באב',
+        'לב',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'נשיקה: אישה, איש',
+        ':man_and_woman_kissing:',
+        'אהבה',
+        'איש',
+        'אישה',
+        'ולנטיין',
+        'זוג',
+        'טו באב',
+        'לב',
+        'נשיקה',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'נשיקה: איש, איש',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'אהבה',
+        'איש',
+        'ולנטיין',
+        'זוג',
+        'טו באב',
+        'לב',
+        'נשיקה',
+        'רומנטי',
+        'רומנטיקה'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'נשיקה: אישה, אישה',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'אהבה',
+        'אישה',
+        'ולנטיין',
+        'זוג',
+        'טו באב',
+        'לב',
+        'נשיקה',
+        'רומנטי',
+        'רומנטיקה'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'גבר מקבל עיסוי פנים',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'מסאג׳',
+        'עיסוי',
+        'פנים'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'אישה מקבלת עיסוי פנים',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'עיסוי',
+        'פנים'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'עיסוי פנים',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'טיפול',
+        'מכון יופי',
+        'מסאז׳',
+        'סלון יופי',
+        'ספא',
+        'עיסוי',
+        'פנים',
+        'רגיעה',
+        'תרפיה'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'גבר מסתפר',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'גבר',
+        'מספרה',
+        'תספורת'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'אישה מסתפרת',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'תספורת'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'תספורת',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'אישה',
+        'אישה מסתפרת',
+        'טיפוח',
+        'יופי',
+        'מספרה',
+        'סלון יופי',
+        'ספר',
+        'שיער',
+        'תסרוקת'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'אדם במיטה',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'חרופ',
+        'ישן',
+        'לילה',
+        'לילה טוב',
+        'לישון',
+        'מיטה',
+        'מלון',
+        'עייפות',
+        'שינה'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'אדם באמבטיה',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,1106 +4741,1778 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'אמבטיה',
+        'מקלחת'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'טרול',
+        ':troll:',
+        'אגדה',
+        'יצור',
+        'מפלצת',
+        'פנטזיה'
     ],
     '👺': [
-        'Goblin',
+        'גובלין',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'אדום',
+        'יצור',
+        'מפחיד',
+        'מפלצת',
+        'פרצוף',
+        'קרניים'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'חתול מחייך',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'חתול',
+        'מחייך',
+        'פה',
+        'פרצוף',
+        'פרצוף של חתול מחייך עם פה פתוח'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'חתול מחייך עם עיניים מחייכות',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'חיוך גדול',
+        'חתול',
+        'מחייך',
+        'עיניים',
+        'פה',
+        'פרצוף'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'חתול עם דמעות שמחה',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'דמעות',
+        'חתול',
+        'מחייך',
+        'מצחיק',
+        'פרצוף',
+        'קורע מצחוק',
+        'שמחה'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'חתול מחייך עם עיניים בצורת לב',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'אהבה',
+        'חתול',
+        'לבבות',
+        'מחייך',
+        'עיניים',
+        'עיניים בצורת לב',
+        'פרצוף'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'חתול עם חיוך עקום',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'זועם',
+        'חיוך עקום',
+        'חתול',
+        'פרצוף'
     ],
     '😽': [
-        'Kissing Cat',
+        'חתול מנשק',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'חתול',
+        'מנשק',
+        'עיניים סגורות',
+        'פרצוף',
+        'פרצוף של חתול מנשק עם עיניים סגורות'
     ],
     '🙀': [
-        'Weary Cat',
+        'חתול פוחד',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'בעתה',
+        'חתול',
+        'מפחד',
+        'פחד',
+        'פרצוף'
     ],
     '😿': [
-        'Crying Cat',
+        'חתול בוכה',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'בוכה',
+        'דמעה',
+        'חתול',
+        'עצוב',
+        'פרצוף'
     ],
     '😾': [
-        'Pouting Cat',
+        'חתול זועף',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'זועף',
+        'חתול',
+        'כועס',
+        'פרצוף',
+        'פרצוף של חתול זועף'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'לא ראיתי',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'אסור',
+        'מכסה עיניים',
+        'פרצוף',
+        'קוף'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'לא שמעתי',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'אסור',
+        'מכסה אוזניים',
+        'פרצוף',
+        'קוף'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'לא דיברתי',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'אסור',
+        'מכסה פה',
+        'פרצוף',
+        'קוף'
     ],
     '🐵': [
-        'Monkey Face',
+        'פני קוף',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'בעל חיים',
+        'פנים',
+        'קוף'
     ],
     '🐒': [
-        'Monkey',
+        'קוף',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'בעל חיים',
+        'קופיף'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'גורילה',
+        ':gorilla:',
+        'בעל חיים'
     ],
     '🐶': [
-        'Dog Face',
+        'פני כלב',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'חיית מחמד',
+        'כלב',
+        'כלבלב',
+        'פנים'
     ],
     '🐕': [
-        'Dog',
+        'כלב',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'חיית מחמד'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'כלב נחייה',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'נגישות',
+        'נחייה',
+        'עיוורים'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'כלב שירות',
+        ':service_dog:',
+        'כלב',
+        'נגישות',
+        'נחייה',
+        'עיוורים',
+        'שירות'
     ],
     '🐩': [
-        'Poodle',
+        'פודל',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'בעל חיים',
+        'חיית מחמד',
+        'כלב'
     ],
     '🐺': [
-        'Wolf',
+        'זאב',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'בעל חיים',
+        'פנים'
     ],
     '🦊': [
-        'Fox',
+        'שועל',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'פני שועל',
+        'פנים'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'רקון',
+        ':raccoon:',
+        'בעל חיים',
+        'דביבון',
+        'סקרן',
+        'ערמומי'
     ],
     '🐱': [
-        'Cat Face',
+        'פני חתול',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'חיית מחמד',
+        'חתול',
+        'חתלתול',
+        'פנים'
     ],
     '🐈': [
-        'Cat',
+        'חתול',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'בעל חיים',
+        'חיית מחמד'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'חתול שחור',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'חתול',
+        'חתלתול',
+        'מיאו',
+        'שחור'
     ],
     '🦁': [
-        'Lion',
+        'אריה',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'בעל חיים',
+        'ספארי',
+        'פני אריה',
+        'פנים',
+        'פרצוף אריה'
     ],
     '🐯': [
-        'Tiger Face',
+        'פני טיגריס',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'חמוד',
+        'טיגריס',
+        'טייגר',
+        'פנים'
     ],
     '🐅': [
-        'Tiger',
+        'טיגריס',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'בעל חיים',
+        'טורף',
+        'טייגר',
+        'יונק'
     ],
     '🐆': [
-        'Leopard',
+        'נמר',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'בעל חיים',
+        'ברדלס',
+        'טורף'
     ],
     '🐴': [
-        'Horse Face',
+        'פני סוס',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'בעל חיים',
+        'סוס',
+        'פנים'
     ],
     '🐎': [
-        'Horse',
+        'סוס',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'דוהר',
+        'מרוצי סוסים',
+        'סוס מרוץ'
     ],
     '🦄': [
-        'Unicorn',
+        'חד קרן',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'פני חד קרן',
+        'פני חד-קרן',
+        'פנים'
     ],
     '🦓': [
-        'Zebra',
+        'זברה',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'בעל חיים',
+        'פסים'
     ],
     '🦌': [
-        'Deer',
+        'אייל',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'איילים',
+        'איל',
+        'בעל חיים'
     ],
     '🐮': [
-        'Cow Face',
+        'פני פרה',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'בעל חיים',
+        'חווה',
+        'חלב',
+        'פנים',
+        'פרה'
     ],
     '🐂': [
-        'Ox',
+        'שור',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'בעל חיים',
+        'בקר',
+        'פר'
     ],
     '🐃': [
-        'Water Buffalo',
+        'תאו המים',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'באפלו',
+        'בעל חיים',
+        'מים',
+        'תאו'
     ],
     '🐄': [
-        'Cow',
+        'פרה',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'בעל חיים',
+        'חווה',
+        'רפת'
     ],
     '🐷': [
-        'Pig Face',
+        'פני חזיר',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'בעל חיים',
+        'חזיר',
+        'פנים'
     ],
     '🐖': [
-        'Pig',
+        'חזיר',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'בעל חיים',
+        'חזירה'
     ],
     '🐗': [
-        'Boar',
+        'חזיר בר',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'בעל חיים',
+        'חזיר'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'אף חזיר',
+        ':pig_nose:',
+        'אף',
+        'חזיר'
     ],
     '🐏': [
-        'Ram',
+        'אַיִל',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'אייל',
+        'איל',
+        'גלגל המזלות',
+        'טלה',
+        'כבש',
+        'מזל טלה'
     ],
     '🐑': [
-        'Ewe',
+        'כבשה',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'בעל חיים',
+        'כבש'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'תיש',
+        ':goat:',
+        'בעל חיים',
+        'גדי',
+        'עז',
+        'צאן'
     ],
     '🐪': [
-        'Camel',
+        'גמל',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'דבשת',
+        'מדבר'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'גמל דו-דבשתי',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'גמל',
+        'דבשת',
+        'דו-דבשתי',
+        'מדבר'
     ],
     '🦙': [
-        'Llama',
+        'למה',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'אלפקה',
+        'בעל חיים',
+        'גואניקו',
+        'צמר'
     ],
     '🦒': [
-        'Giraffe',
+        'ג׳ירף',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'בעל חיים',
+        'בעלי חיים',
+        'ג׳ירפה',
+        'נקודות'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'פיל',
+        ':elephant:',
+        'בעל חיים'
     ],
     '🦏': [
-        'Rhinoceros',
+        'קרנף',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'בעל חיים'
     ],
     '🦛': [
-        'Hippopotamus',
+        'היפופוטם',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'בעל חיים',
+        'היפו'
     ],
     '🐭': [
-        'Mouse Face',
+        'פני עכבר',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'בעל חיים',
+        'עכבר',
+        'פנים'
     ],
     '🐁': [
-        'Mouse',
+        'עכבר',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'בעל חיים'
     ],
     '🐀': [
-        'Rat',
+        'חולדה',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'עכבר',
+        'עכברוש'
     ],
     '🐹': [
-        'Hamster',
+        'אוגר',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'בעל חיים',
+        'חיית מחמד',
+        'פני אוגר',
+        'פנים'
     ],
     '🐰': [
-        'Rabbit Face',
+        'פני ארנב',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'ארנב',
+        'בעל חיים',
+        'חיית מחמד',
+        'פנים',
+        'שפן',
+        'שפנפן'
     ],
     '🐇': [
-        'Rabbit',
+        'ארנב',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'ארנבון',
+        'ארנבת',
+        'בעל חיים',
+        'שפן'
     ],
     '🐿️': [
-        'Chipmunk',
+        'סנאי',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'בעל חיים'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'קיפוד',
+        ':hedgehog:',
+        'קוצים',
+        'קוצני'
     ],
     '🦇': [
-        'Bat',
+        'עטלף',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'בעל חיים',
+        'מעופף',
+        'ערפד'
     ],
     '🐻': [
-        'Bear',
+        'דוב',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'בעל חיים',
+        'דב',
+        'דובי',
+        'פני דוב',
+        'פנים'
     ],
     '🐨': [
-        'Koala',
+        'קואלה',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'אוסטרליה',
+        'בעל חיים',
+        'חיית כיס',
+        'פנים',
+        'קוואלה'
     ],
     '🐼': [
-        'Panda',
+        'פנדה',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'בעל חיים',
+        'פני פנדה',
+        'פנים'
     ],
     '🦘': [
-        'Kangaroo',
+        'קנגורו',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'אוסטרליה',
+        'בעל חיים',
+        'חיית כיס',
+        'קפיצות'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'גירית',
+        ':badger:',
+        'בעל חיים',
+        'גירית הדבש',
+        'סמוריים'
     ],
     '🦃': [
-        'Turkey',
+        'תרנגול הודו',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'בעל חיים',
+        'עוף'
     ],
     '🐔': [
-        'Chicken',
+        'תרנגולת',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'בעל חיים',
+        'עוף',
+        'ציפור',
+        'תרנגול'
     ],
     '🐓': [
-        'Cock',
+        'תרנגול',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'בעל חיים',
+        'עוף',
+        'ציפור'
     ],
     '🐣': [
-        'Hatching Chick',
+        'אפרוח בוקע',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'אפרוח',
+        'בוקע',
+        'ביצה'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'ביצה',
+        ':egg:',
+        'אוכל',
+        'ביצה קשה',
+        'מזון'
     ],
     '🐤': [
-        'Baby Chick',
+        'אפרוח',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'בעל חיים',
+        'גוזל',
+        'ציפור'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'אפרוח מלפנים',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'אפרוח',
+        'גוזל'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'ציפור',
+        ':bird:',
+        'אפרוח',
+        'בעל חיים',
+        'גוזל'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'פינגווין',
+        ':penguin:',
+        'בעל חיים',
+        'ציפור'
     ],
     '🕊️': [
-        'Dove',
+        'יונה',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'עלה זית',
+        'שלום'
     ],
     '🦅': [
-        'Eagle',
+        'נשר',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'בעל חיים',
+        'עוף דורס',
+        'ציפור'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'ברווז',
+        ':Duck:',
+        'בעל חיים',
+        'עוף'
     ],
     '🦢': [
-        'Swan',
+        'ברבור',
         ':swan:',
-        ':white:'
+        ':white:',
+        'בעל חיים',
+        'הברווזון המכוער',
+        'עופות מים',
+        'ציפור'
     ],
     '🦉': [
-        'Owl',
+        'ינשוף',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'בעל חיים',
+        'דורס לילה',
+        'דורסי לילה',
+        'חוכמה',
+        'ציפור'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'טווס',
+        ':peacock:',
+        'בעל חיים',
+        'גאוותן',
+        'צבעוני',
+        'ציפור',
+        'ראוותני'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'תוכי',
+        ':parrot:',
+        'בעל חיים',
+        'ג׳ונגל',
+        'ציפור',
+        'ציפור מדברת'
     ],
     '🐸': [
-        'Frog',
+        'פני צפרדע',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'פנים',
+        'צפרדע'
     ],
     '🐊': [
-        'Crocodile',
+        'תנין',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'אליגטור',
+        'קרוקודיל',
+        'תמסח'
     ],
     '🐢': [
-        'Turtle',
+        'צב',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'בעל חיים',
+        'שלחופה'
     ],
     '🦎': [
-        'Lizard',
+        'לטאה',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'בעל חיים',
+        'זוחל'
     ],
     '🐍': [
-        'Snake',
+        'נחש',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'ארסי',
+        'בעל חיים',
+        'זוחל',
+        'קוברה'
     ],
     '🐲': [
-        'Dragon Face',
+        'פני דרקון',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'אגדה',
+        'אגדי',
+        'בעל חיים',
+        'דרקון',
+        'סין',
+        'סיני',
+        'פרצוף דרקון'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'דרקון',
+        ':dragon:',
+        'אגדה',
+        'אגדי',
+        'משחקי הכס',
+        'סיני'
     ],
     '🦕': [
-        'Sauropod',
+        'סרופוד',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'ברונטוזאורוס',
+        'ברכיוזאורוס',
+        'דינוזאור',
+        'דיפלודוקוס'
     ],
     '🦖': [
-        'T-Rex',
+        'טי-רקס',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'דינוזאור',
+        'טי רקס',
+        'טירנוזאורוס-רקס'
     ],
     '🐳': [
-        'Spouting Whale',
+        'לווייתן מתיז סילון מים',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'בעל חיים',
+        'לווייתן',
+        'מים',
+        'מתיז',
+        'סילון'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'לוויתן',
+        ':whale:',
+        'בעל חיים',
+        'לווייתן'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'דולפין',
+        ':dolphin:',
+        'פליפר',
+        'קופץ'
+    ],
+    '🫍': [
+        'אורקה',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'אוקיינוס ​​',
+        'ימי',
+        'לוויתן'
     ],
     '🐟': [
-        'Fish',
+        'דג',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'גלגל המזלות',
+        'מזל דגים'
     ],
     '🐠': [
-        'Tropical Fish',
+        'דג טרופי',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'דג',
+        'דגים',
+        'טרופי'
     ],
     '🐡': [
-        'Blowfish',
+        'אבו נפחא',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'בעל חיים',
+        'דג',
+        'קוצים'
     ],
     '🦈': [
-        'Shark',
+        'כריש',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'דג'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'תמנון',
+        ':octopus:',
+        'אוקטופוס',
+        'בעל חיים'
     ],
     '🐚': [
-        'Spiral Shell',
+        'צדף מסולסל',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'מסולסל',
+        'צדף',
+        'קונכיה'
     ],
     '🐌': [
-        'Snail',
+        'חלזון',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'בעל חיים',
+        'ברלה',
+        'חילזון',
+        'שבלול'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'פרפר',
+        ':butterfly:',
+        'בעל חיים',
+        'חרק',
+        'יופי',
+        'מעופף'
     ],
     '🐛': [
-        'Bug',
+        'זחל',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'חרק',
+        'תולעת'
     ],
     '🐜': [
-        'Ant',
+        'נמלה',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'בעל חיים',
+        'חרק'
     ],
     '🐝': [
-        'Honeybee',
+        'דבורה',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'בעל חיים',
+        'דבש',
+        'חרק',
+        'צרעה'
     ],
     '🐞': [
-        'Lady Beetle',
+        'פרת משה רבנו',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'באגים',
+        'בעל חיים',
+        'חיפושית',
+        'משה רבנו'
     ],
     '🦗': [
-        'Cricket',
+        'צרצר',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'חגב',
+        'חרק'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'עכביש',
+        ':spider:',
+        'בעל חיים',
+        'חרק'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'עקרב',
+        ':scorpion:',
+        'ארסי',
+        'בעל חיים',
+        'מזל עקרב',
+        'צהוב',
+        'שחור'
     ],
     '🦟': [
-        'Mosquito',
+        'יתוש',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'בעל חיים',
+        'וירוס',
+        'חרק',
+        'מחלות',
+        'מלריה'
     ],
     '🦀': [
-        'Crab',
+        'סרטן',
         ':crab:',
-        ':red:'
+        ':red:',
+        'בעל חיים',
+        'גלגל המזלות',
+        'מזל סרטן'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'לובסטר',
+        ':lobster:',
+        'בעל חיים',
+        'מאכלי ים',
+        'מרק סרטנים',
+        'סרטנים'
     ],
     '🦐': [
-        'Shrimp',
+        'שרימפ',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'בעל חיים',
+        'חסילון',
+        'פירות ים'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'דיונון',
+        ':squid:',
+        'בעל חיים',
+        'פירות ים',
+        'קלמרי',
+        'תמנון'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'אורנגאוטן',
+        ':orangutan:',
+        'אורנג-אוטן',
+        'אורנג-אוטנג',
+        'בעל חיים',
+        'קוף'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'עצלן',
+        ':sloth:',
+        'איטי'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'לוטרה',
+        ':otter:',
+        'כלב נהר',
+        'שעשוע'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'בואש',
+        ':skunk:',
+        'מסריח',
+        'סירחון'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'ביזון',
+        ':bison:',
+        'בופאלו',
+        'בעל חיים',
+        'בפאלו',
+        'חיה',
+        'עדר',
+        'תאו'
     ],
     '🦣': [
-        'Mammoth',
+        'ממותה',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'בעל חיים',
+        'חט',
+        'נכחד',
+        'ענק',
+        'פרה היסטורי',
+        'צמרי'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'בונה',
+        ':beaver:',
+        'בעל חיים',
+        'סכר',
+        'סכרים'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'דוב קוטב',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'ארקטי',
+        'דוב',
+        'לבן',
+        'קוטב'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        'ציפור דודו',
+        ':dodo:',
+        'דודו',
+        'זן נכחד',
+        'מאוריציוס',
+        'ציפור גדולה'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'כלב ים',
+        ':seal:',
+        'אריה ים'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'חיפושית',
+        ':beetle:',
+        'בעל חיים',
+        'חרק'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'תיקן',
+        ':cockroach:',
+        'איכס',
+        'בעל חיים',
+        'ג׳וק',
+        'חרק',
+        'מקק'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'זבוב',
+        ':fly:',
+        'זבוב הבית',
+        'זבוב הסוס',
+        'טסה טסה',
+        'מחלות',
+        'צה-צה'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'תולעת',
+        ':worm:',
+        'בעל חיים',
+        'טפיל',
+        'שלשול',
+        'תולעים',
+        'תולעת פרקים'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        'פלמינגו',
+        ':flamingo:',
+        'בעל חיים',
+        'ורוד',
+        'טרופי',
+        'עוף מים',
+        'צבעוני'
     ],
     '🪹': [
-        'Empty Nest',
+        'קן ריק',
         ':empty_nest:',
         'Birds',
-        'Home'
+        'Home',
+        'בית',
+        'בית ריק',
+        'ציפורים',
+        'קינון',
+        'קן'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'קן עם ביצים',
         ':nest_with_eggs:',
         'Birds',
-        'Home'
+        'Home',
+        'ביצים',
+        'גוזלים',
+        'ציפורים',
+        'קינון',
+        'קן לציפור'
     ],
     '🫏': [
-        'Donkey',
+        'חמור',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'אתון',
+        'בועט',
+        'בעל חיים',
+        'חיה',
+        'עקשנות'
     ],
     '🫎': [
-        'Moose',
+        'אייל קורא',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'אייל',
+        'בעל חיים',
+        'חיה',
+        'מוס',
+        'קרניים'
     ],
     '🪿': [
-        'Goose',
+        'אווז',
         ':goose:',
-        ':white:'
+        ':white:',
+        'טפשות',
+        'עוף',
+        'ציפור'
     ],
     '🪼': [
-        'Jellyfish',
+        'מדוזה',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'אאוץ׳',
+        'אוקיאנוס',
+        'אקווריום',
+        'בעל חיים',
+        'ג׳לי',
+        'ים',
+        'כוויה',
+        'עקיצה'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'ציפור שחורה',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'בעל חיים',
+        'מקור',
+        'עורב',
+        'עורבני',
+        'ציפור',
+        'קרקור',
+        'שחור'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'עוף החול',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'התחדשות',
+        'חירום',
+        'להשתנות',
+        'לידה מחדש',
+        'נצחי',
+        'פנטזיה',
+        'פניקס',
+        'ציפור האש',
+        'תפארת'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'לב עם חץ',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'ולנטיין',
+        'חץ',
+        'יום האהבה',
+        'לב',
+        'רומנטיקה'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'לב עם סרט מתנה',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'ולנטיין',
+        'חג האהבה',
+        'ט״ו באב',
+        'לב',
+        'מתנה',
+        'סרט'
     ],
     '💖': [
-        'Sparkling Heart',
+        'לב מנצנץ',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'לב',
+        'מנצנץ'
     ],
     '💗': [
-        'Growing Heart',
+        'לב גדל',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'גדל',
+        'לב',
+        'מתרגש',
+        'מתרחב'
     ],
     '💓': [
-        'Beating Heart',
+        'לב פועם',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'לב',
+        'פועם',
+        'פעימות'
     ],
     '💞': [
-        'Revolving Hearts',
+        'לבבות נעים במעגל',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'לבבות',
+        'לבבות מסתובבים',
+        'מעגל'
     ],
     '💕': [
-        'Two Hearts',
+        'שני לבבות',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'אוהבת',
+        'לבבות'
     ],
     '💟': [
-        'Heart Decoration',
+        'לב בריבוע ורוד',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'לב'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'סימן קריאה בצורת לב',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'אהבה',
+        'לב',
+        'סימן קריאה'
     ],
     '💔': [
-        'Broken Heart',
+        'לב שבור',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'אכזבה',
+        'לב',
+        'שבור'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'לב שמשתקם',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'בריא יותר',
+        'מחלים',
+        'משתפר',
+        'נרפא'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'לב בלהבות',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'לב',
+        'עולה באש',
+        'שורף',
+        'תשוקה'
     ],
     '❤️': [
-        'I Love You',
+        'לב אדום',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'אדום',
+        'לב'
     ],
     '🧡': [
-        'Orange Heart',
+        'לב כתום',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'כתום'
     ],
     '💛': [
-        'Yellow Heart',
+        'לב צהוב',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'לב',
+        'צהוב'
     ],
     '💚': [
-        'Green Heart',
+        'לב ירוק',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'לב'
     ],
     '💙': [
-        'Blue Heart',
+        'לב כחול',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'לב'
     ],
     '💜': [
-        'Purple Heart',
+        'לב סגול',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'לב',
+        'סגול'
     ],
     '🖤': [
-        'Black Heart',
+        'לב שחור',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'אפל',
+        'כישוף',
+        'לב',
+        'מאגיה',
+        'שחור',
+        'שחורה'
     ],
     '🤍': [
-        'White Heart',
+        'לב לבן',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'לב',
+        'לבן'
     ],
     '🤎': [
-        'Brown Heart',
+        'לב חום',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'חום',
+        'לב'
     ],
     '🩷': [
-        'Pink Heart',
+        'לב ורוד',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'אהבה',
+        'אהבתי',
+        'ורוד',
+        'חמוד',
+        'לב',
+        'רגש'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'לב תכלת',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'אהבה',
+        'חמוד',
+        'ירוק-כחול',
+        'כחול בהיר',
+        'לב',
+        'ציאן',
+        'רגש'
     ],
     '🩶': [
-        'Grey Heart',
+        'לב אפור',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אהבה',
+        'אפור',
+        'כסוף',
+        'לב',
+        'רגש'
     ],
     '💯': [
-        'Hundred Points',
+        'ציון 100',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'לגמרי',
+        'מבחן',
+        'מעולה',
+        'מצויין',
+        'ניקוד',
+        'ציון'
     ],
     '💬': [
-        'Speech Balloon',
+        'בועת דיבור',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'בועה',
+        'בלון',
+        'דו-שיח',
+        'דיאלוג',
+        'שיחה'
     ],
     '💭': [
-        'Thought Balloon',
+        'בועת מחשבה',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'בועה',
+        'מחשבה',
+        'רעיון'
     ],
     '💤': [
-        'Zzz',
+        'סימן נחירה',
         ':zzz:',
         'Bedtime',
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'zzz',
+        'ישן',
+        'ישנה',
+        'לילה',
+        'לישון',
+        'נוחר',
+        'נחירה',
+        'נחירות',
+        'שינה'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'קלף עלה',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'משחק',
+        'עלה',
+        'קלף',
+        'קלפים'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'קלף לב',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'אהבה',
+        'לב',
+        'משחק',
+        'קלף'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'קלף יהלום',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'יהלום',
+        'משחק',
+        'קלף'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'קלף תלתן',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'משחק',
+        'קלף',
+        'קלפים',
+        'תלתן'
     ],
     '🏧': [
-        'ATM Sign',
+        'שלט כספומט',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'בנק',
+        'כסף',
+        'כספומט',
+        'למשוך כסף',
+        'מזומן'
     ],
     '🎧': [
-        'Headphone',
+        'אוזניה',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'אוזניות',
+        'אוזנייה',
+        'אזניות',
+        'מוזיקה'
     ],
     '🎵': [
-        'Musical Note',
+        'תו מוזיקלי',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'מוזיקה',
+        'תו',
+        'תווים'
     ],
     '🎶': [
-        'Musical Notes',
+        'תווים מוזיקליים',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'מוזיקה',
+        'מוסיקה',
+        'תווים'
     ],
     '🔔': [
-        'Bell',
+        'פעמון',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'הפסקה',
+        'צליל',
+        'צלצול'
     ],
     '🔕': [
-        'Bell with Slash',
+        'פעמון מושתק',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'מושתק',
+        'פעמון',
+        'שקט'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'ווליום נמוך',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'ווליום נמוך של הרמקול',
+        'נמוך'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'ווליום בינוני',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'בינוני',
+        'ווליום בינוני של הרמקול'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'ווליום חזק',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'ווליום',
+        'חזק',
+        'רמקול'
     ],
     '🔇': [
-        'Muted Speaker',
+        'רמקול מושתק',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'השתקה',
+        'ווליום',
+        'להשתיק',
+        'מושתק',
+        'קול מושתק',
+        'רמקול',
+        'שקט'
     ],
     '📢': [
-        'Loudspeaker',
+        'מגפון',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'דובר',
+        'הודעה',
+        'הפגנה',
+        'חזק',
+        'כרוז'
     ],
     '⛔': [
-        'No Entry',
+        'אין כניסה',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'אסור',
+        'לא',
+        'תמרור'
     ],
     '🚫': [
-        'Prohibited',
+        'אסור',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +6520,1078 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'אין כניסה',
+        'איסור',
+        'לא'
     ],
     '🚳': [
-        'No Bicycles',
+        'אין כניסה לאופניים',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'אופניים',
+        'אין כניסה',
+        'איסור',
+        'אסור'
     ],
     '🚭': [
-        'No Smoking',
+        'אסור לעשן',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'איסור',
+        'אסור',
+        'לא לעשן',
+        'עישון'
     ],
     '🚯': [
-        'No Littering',
+        'אין להשליך פסולת',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'איסור',
+        'אסור',
+        'אסור להשליך פסולת',
+        'לא ללכלך',
+        'פסולת'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'אין לשתות את המים',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'אסור לשתות',
+        'ברז',
+        'זיהום',
+        'לא לשתות',
+        'מזוהם',
+        'מים'
     ],
     '🚷': [
-        'No Pedestrians',
+        'אין כניסה להולכי רגל',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'אין כניסה',
+        'איסור',
+        'אסור',
+        'הולך רגל',
+        'הולכי רגל'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        'מגיל שמונה-עשרה בלבד',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'איסור',
+        'אסור',
+        'הגבלת גיל',
+        'לא',
+        'שמונה עשרה'
     ],
     '📵': [
-        'No Mobile Phones',
+        'אין להשתמש במכשירים ניידים',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'אין להשתמש במכשירים סלולריים',
+        'איסור',
+        'אסור',
+        'בלי טלפונים',
+        'טלפון',
+        'לסגור את הטלפון',
+        'נייד',
+        'סלולרי'
     ],
     '☢️': [
-        'Radioactive',
+        'רדיואקטיבי',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'אזהרה',
+        'גרעיני',
+        'זיהום',
+        'מסוכן',
+        'סכנה'
     ],
     '☣️': [
-        'Biohazard',
+        'סכנה ביולוגית',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'אזהרה',
+        'ביולוגי',
+        'זיהום',
+        'מסוכן',
+        'סכנה',
+        'שלט'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'חץ למעלה',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כיוון',
+        'למעלה',
+        'צפון'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'חץ למעלה וימינה',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כיוון',
+        'צפון-מזרח'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'חץ ימינה',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'ימינה',
+        'כיוון',
+        'מזרח'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'חץ למטה וימינה',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'דרום-מזרח',
+        'חץ',
+        'חץ מטה וימינה',
+        'ימינה',
+        'כיוון',
+        'למטה'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'חץ למטה',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'דרום',
+        'חץ',
+        'כיוון',
+        'למטה'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'חץ למטה ושמאלה',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'דרום-מערב',
+        'חץ',
+        'כיוון',
+        'למטה',
+        'שמאלה'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'חץ שמאלה',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כיוון',
+        'מערב',
+        'שמאלה'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'חץ למעלה ושמאלה',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כיוון',
+        'למעלה',
+        'צפון-מערב',
+        'שמאלה'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'חץ מעלה ומטה',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'למטה',
+        'למעלה'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'חץ שמאלה וימינה',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'חץ ימינה ושמאלה',
+        'ימינה',
+        'לשני הכיוונים',
+        'שמאלה'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'חץ ימינה מתעקל שמאלה',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'מתעקל',
+        'פרסה',
+        'שמאלה'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'חץ שמאלה מתעקל ימינה',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'חץ'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'חץ ימינה מתעקל מעלה',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'למעלה',
+        'מתעקל'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'חץ ימינה מתעקל מטה',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'למטה',
+        'מתעקל'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'חצים אנכיים מתעקלים בכיוון השעון',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'חצים',
+        'טעינה מחדש',
+        'מעגל'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'לחצן חצים נגד כיוון השעון',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'אחורה',
+        'חץ',
+        'לחצן',
+        'נגד כיוון השעון'
     ],
     '🔙': [
-        'Back Arrow',
+        'חץ אחורה',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'אחורה',
+        'חזרה',
+        'חץ',
+        'לאחור'
     ],
     '🔚': [
-        'End Arrow',
+        'חץ לסוף',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'חץ',
+        'סוף'
     ],
     '🔛': [
-        'On! Arrow',
+        'חץ פועל!',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'חץ',
+        'פועל'
     ],
     '🔜': [
-        'Soon Arrow',
+        'חץ בקרוב',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'בקרוב',
+        'חץ'
     ],
     '🔝': [
-        'Top Arrow',
+        'חץ מעלה',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'הטופ',
+        'הכי טוב',
+        'חץ',
+        'למעלה'
     ],
     '🛐': [
-        'Place of Worship',
+        'בית תפילה',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'דת',
+        'תפילה'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'סמל האטום',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'אטום',
+        'אתאיזם',
+        'אתאיסט',
+        'גרעיני',
+        'כור',
+        'סמל אטום'
     ],
     '🕉️': [
-        'Om Symbol',
+        'אום',
         ':om_symbol:',
         'Om',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'דת',
+        'הינדו',
+        'הינדי'
     ],
     '✡️': [
-        'Star of David',
+        'מגן דוד',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'דוד',
+        'דת',
+        'יהדות',
+        'יהודי'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'גלגל הדהרמה',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'בודהיזם',
+        'בודהיסט',
+        'גלגל',
+        'דהרמה',
+        'דת'
     ],
     '☯️': [
-        'Yin Yang',
+        'יין-יאנג',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'דאו',
+        'דאואיזם',
+        'דאואיסט',
+        'דת',
+        'טאו',
+        'יין ויאנג'
     ],
     '✝️': [
-        'Latin Cross',
+        'צלב',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'דת',
+        'נוצרי',
+        'נצרות'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'צלב אורתודוכסי',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'אורתודוכסי',
+        'דת',
+        'נוצרי',
+        'נצרות',
+        'צלב'
     ],
     '☪️': [
-        'Star and Crescent',
+        'כוכב וסהר',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'איסלם',
+        'דת',
+        'כוכב',
+        'מוסלמי',
+        'סהר'
     ],
     '☮️': [
-        'Peace Symbol',
+        'סמל השלום',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'peace',
+        'היפי',
+        'היפים',
+        'שלום'
     ],
     '🕎': [
-        'Menorah',
+        'חנוכיה',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'דת',
+        'חנוכה',
+        'יהדות',
+        'מנורה'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'מגן דוד עם נקודה באמצע',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'דת',
+        'יהדות',
+        'יהודי',
+        'מגן דוד'
     ],
     '🪯': [
-        'Khanda',
+        'סמל סיקי',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'אמונה',
+        'דת',
+        'סיקים',
+        'סמל',
+        'קהלסה',
+        'קהנדה'
+    ],
+    '⏸️': [
+        'לחצן השהייה',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'הפסק',
+        'השהה',
+        'השהייה',
+        'עצור'
+    ],
+    '⏺️': [
+        'לחצן הקלטה',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'הקלט',
+        'הקלטה',
+        'עיגול'
     ],
     '♈': [
-        'Aries',
+        'מזל טלה',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'טלה',
+        'מזל'
     ],
     '♉': [
-        'Taurus',
+        'מזל שור',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל',
+        'שור'
     ],
     '♊': [
-        'Gemini',
+        'מזל תאומים',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל',
+        'תאומים'
     ],
     '♋': [
-        'Cancer',
+        'מזל סרטן',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל',
+        'סרטן'
     ],
     '♌': [
-        'Leo',
+        'מזל אריה',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'אריה',
+        'גלגל המזלות',
+        'מזל'
     ],
     '♍': [
-        'Virgo',
+        'מזל בתולה',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'בתולה',
+        'גלגל המזלות',
+        'מזל'
     ],
     '♎': [
-        'Libra',
+        'מזל מאזניים',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מאזניים',
+        'מזל',
+        'משפט',
+        'צדק'
     ],
     '♏': [
-        'Scorpio',
+        'מזל עקרב',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל',
+        'עקרב'
     ],
     '♐': [
-        'Sagittarius',
+        'מזל קשת',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל',
+        'קשת'
     ],
     '♑': [
-        'Capricorn',
+        'מזל גדי',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גדי',
+        'גלגל המזלות',
+        'מזל'
     ],
     '♒': [
-        'Aquarius',
+        'מזל דלי',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'דלי',
+        'מזל',
+        'מים'
     ],
     '♓': [
-        'Pisces',
+        'מזל דגים',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'דגים',
+        'מזל'
     ],
     '⛎': [
-        'Ophiuchus',
+        'נושא הנחש',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'גלגל המזלות',
+        'מזל'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'לחצן מעבר לשיר הבא',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'דילוג',
+        'השיר הבא',
+        'חץ',
+        'מעבר'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'לחצן מעבר לשיר הקודם',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'דילוג',
+        'השיר הקודם',
+        'חץ',
+        'מעבר'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'לחצן הפעלה/השהייה',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'השהה',
+        'השהייה',
+        'חץ'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'סמל השמעה אקראית',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'חצים',
+        'ערבוב'
     ],
     '🔁': [
-        'Repeat Button',
+        'סמל השמעה חוזרת',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'בכיוון השעון',
+        'חזרה',
+        'חצים'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'סמל חזרה על שיר אחד',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'חזרה',
+        'חצים',
+        'פעם אחת'
     ],
     '▶️': [
-        'Play Button',
+        'לחצן השמעה',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'הפעלה',
+        'השמעה',
+        'חץ'
     ],
     '◀️': [
-        'Reverse Button',
+        'לחצן השמעה לאחור',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'השמעה',
+        'חץ',
+        'לאחור',
+        'משולש'
     ],
     '🔼': [
-        'Upwards Button',
+        'לחצן מעלה',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'למעלה'
     ],
     '🔽': [
-        'Downwards Button',
+        'לחצן מטה',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'למטה'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'לחצן הרצה קדימה',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'הרצה',
+        'חץ',
+        'מהר',
+        'קדימה'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'לחצן הרצה לאחור',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'אחורה',
+        'הרצה',
+        'חץ',
+        'מהר'
     ],
     '⏫': [
-        'Fast Up Button',
+        'לחצן מעלה במהירות',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כפול'
     ],
     '⏬': [
-        'Fast Down Button',
+        'לחצן מטה במהירות',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'חץ',
+        'כפול'
     ],
     '⏹️': [
-        'Stop Button',
+        'לחצן עצירה',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'הפסקה',
+        'לעצור',
+        'עצירה',
+        'ריבוע'
     ],
     '⏏️': [
-        'Eject Button',
+        'לחצן הוצאה',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'הוצאה',
+        'חץ',
+        'להוציא'
     ],
     '🎦': [
-        'Cinema',
+        'קולנוע',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'מסרטה',
+        'סרט',
+        'צילום'
     ],
     '📶': [
-        'Antenna Bars',
+        'סמל עצמת קליטה',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'אות',
+        'אנטנה',
+        'טלפון',
+        'נייד',
+        'סלולרי',
+        'קליטה'
     ],
     '✖️': [
-        'Multiply',
+        'סימן כפל',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        'איקס עבה',
+        'ביטול',
+        'כפול X',
+        'פסילה'
     ],
     '➕': [
-        'Plus',
+        'סימן חיבור',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        'חשבון',
+        'מתמטיקה',
+        'פלוס'
     ],
     '➖': [
-        'Minus',
+        'סימן חיסור',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        'חשבון',
+        'מינוס',
+        'מתמטיקה'
     ],
     '➗': [
-        'Divide',
+        'סימן חילוק',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        'חילוק',
+        'חלקי',
+        'חשבון',
+        'מתמטיקה',
+        'סימן חילוק עבה'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'סימן שווה עבה',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'אלגברה',
+        'חשבון',
+        'מתמטיקה',
+        'שווה',
+        'שני קווים מקבילים'
     ],
     '♾️': [
-        'Infinity',
+        'אינסוף',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'אוניברסלי',
+        'אין-סוף',
+        'בלתי מוגבל'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'סימן קריאה כפול',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        'הדגשה',
+        'כפול',
+        'סימן קריאה',
+        'פיסוק'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'סימן שאלה וסימן קריאה',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        'הדגשה',
+        'סימן קריאה',
+        'סימן שאלה',
+        'פיסוק',
+        'שאלה'
     ],
     '❓': [
-        'Question Mark',
+        'סימן שאלה אדום',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        'למה',
+        'מדוע',
+        'סימן שאלה',
+        'שאלה'
     ],
     '❔': [
-        'White Question Mark',
+        'סימן שאלה לבן',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        'סימן שאלה',
+        'שאלה'
     ],
     '❗': [
-        'Exclamation Mark',
+        'סימן קריאה אדום',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        'הדגשה',
+        'סימן קריאה'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'סימן קריאה לבן',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        'הדגשה',
+        'סימן קריאה'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'עיגול אדום חלול',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        '0',
+        'אדום',
+        'גדול',
+        'חישוק',
+        'עיגול'
     ],
     '☑️': [
-        'Check Box with Check',
+        'סימן אישור בתוך משבצת',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        'וי',
+        'לסמן',
+        'סימון',
+        'סימן ביקורת בתוך משבצת',
+        'סימן וי',
+        'קלפי',
+        'תיבה',
+        'תיבת קלפי עם סימן ביקורת'
     ],
     '✔️': [
-        'Check Mark',
+        'סימן אישור ירוק',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        'אישור',
+        'לסמן',
+        'סימן V',
+        'סימן בחירה',
+        'סימן ביקורת',
+        'סימן וי'
     ],
     '❌': [
-        'Cross Mark',
+        'איקס אדום',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        'איקס',
+        'אסור',
+        'ביטול',
+        'כפל',
+        'לא',
+        'נפסל',
+        'סימון',
+        'פסול'
     ],
     '✅': [
-        'Check Mark Button',
+        'סימן אישור',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        'אישור',
+        'בחירה',
+        'וי',
+        'כפתור אישור',
+        'לחצן אישור',
+        'סימן ביקורת'
     ],
     '❎': [
-        'Cross Mark Button',
+        'סימן איקס',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        'איקס',
+        'כפתור סימן איקס',
+        'לחצן עם איקס',
+        'לסמן',
+        'ריבוע'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'מקש: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +7599,312 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'מקש'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'מקש: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'מקש'
     ],
     '0️⃣': [
-        'Number 0',
+        'מקש: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'אפס',
+        'מקש'
     ],
     '1️⃣': [
-        'Number 1',
+        'מקש: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'אחת',
+        'מקש'
     ],
     '2️⃣': [
-        'Number 2',
+        'מקש: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'מקש',
+        'שתיים'
     ],
     '3️⃣': [
-        'Number 3',
+        'מקש: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'מקש',
+        'שלוש'
     ],
     '4️⃣': [
-        'Number 4',
+        'מקש: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'ארבע',
+        'מקש'
     ],
     '5️⃣': [
-        'Number 5',
+        'מקש: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'חמש',
+        'מקש'
     ],
     '6️⃣': [
-        'Number 6',
+        'מקש: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'מקש',
+        'שש'
     ],
     '7️⃣': [
-        'Number 7',
+        'מקש: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'מקש',
+        'שבע'
     ],
     '8️⃣': [
-        'Number 8',
+        'מקש: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'מקש',
+        'שמונה'
     ],
     '9️⃣': [
-        'Number 9',
+        'מקש: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'מקש',
+        'תשע'
     ],
     '🔟': [
-        'Number 10',
+        'מקש: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'מקש'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'לחצן אותיות גדולות',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'אותיות',
+        'גדולות',
+        'לטינית',
+        'מקשים',
+        'קלט',
+        'רישיות'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'לחצן אותיות קטנות',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'אותיות',
+        'הזנה',
+        'לטינית',
+        'קטנות',
+        'קלט'
     ],
     '🔢': [
-        'Input Numbers',
+        'לחצן מספרים',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'הזנה',
+        'לוח ספרות',
+        'מספרים',
+        'מקשים',
+        'ספרות',
+        'קלט'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'לחצן סמלים',
         ':input_symbols:',
         'Symbols',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        'הזנה',
+        'סימנים',
+        'סמלים',
+        'קלט'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'לחצן אותיות לטיניות',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'הזנה',
+        'לחצן',
+        'לטינית',
+        'מקש',
+        'קלט'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'לחצן A (סוג דם)',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'a',
+        'סוג דם'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'לחצן AB (סוג דם)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'ab',
+        'סוג דם'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'לחצן B (סוג דם)',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'סוג דם'
     ],
     '🆑': [
-        'CL Button',
+        'לחצן CL',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'cl',
+        'מחיקה',
+        'מחק'
     ],
     '🆒': [
-        'Cool Button',
+        'לחצן cool',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'cool',
+        'מגניב'
     ],
     '🆓': [
-        'Free Button',
+        'לחצן free',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'חופשי',
+        'חינם'
     ],
     'ℹ️': [
-        'Information',
+        'סמל מידע',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'מודיעין',
+        'מידע'
     ],
     '🆔': [
-        'ID Button',
+        'לחצן ID',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'זהות',
+        'זיהוי',
+        'מזהה',
+        'תעודת זהות'
     ],
     '🆕': [
-        'New Button',
+        'לחצן NEW',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'הוספה',
+        'חדש',
+        'לחצן'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'לחצן O (סוג דם)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'o',
+        'סוג דם'
     ],
     '🆗': [
-        'OK Button',
+        'לחצן OK',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'אוקיי',
+        'אישור',
+        'בסדר',
+        'טוב'
     ],
     '🅿️': [
-        'P Button',
+        'לחצן P',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'P',
+        'חניה',
+        'חניון',
+        'חנייה'
     ],
     '🆘': [
-        'SOS Button',
+        'לחצן SOS',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +7912,438 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        'אס או אס',
+        'הצילו',
+        'לחצן',
+        'מצוקה',
+        'עזרה'
     ],
     '🆙': [
-        'Up! Button',
+        'לחצן up!',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'למעלה',
+        'מעלה'
     ],
     '🆚': [
-        'Vs Button',
+        'לחצן VS',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'לעומת',
+        'מול',
+        'נגד'
     ],
     '🆖': [
-        'NG Button',
+        'לחצן NG',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'ng'
     ],
     '🔴': [
-        'Red Circle',
+        'עיגול אדום',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'אדום',
+        'יפן',
+        'עיגול',
+        'צורה'
     ],
     '🟠': [
-        'Orange Circle',
+        'עיגול כתום',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'כתום',
+        'מעגל',
+        'עיגול'
     ],
     '🟡': [
-        'Yellow Circle',
+        'עיגול צהוב',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'מעגל',
+        'עיגול',
+        'צהוב'
     ],
     '🟢': [
-        'Green Circle',
+        'עיגול ירוק',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'מעגל',
+        'עיגול'
     ],
     '🔵': [
-        'Blue Circle',
+        'עיגול כחול',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'עיגול',
+        'צורה'
     ],
     '🟣': [
-        'Purple Circle',
+        'עיגול סגול',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'מעגל',
+        'סגול',
+        'עיגול'
     ],
     '🟤': [
-        'Brown Circle',
+        'עיגול חום',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'חום',
+        'מעגל',
+        'עיגול'
     ],
     '⚫': [
-        'Black Circle',
+        'עיגול שחור',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'חור שחור',
+        'עיגול',
+        'צורה',
+        'שחור'
     ],
     '⚪': [
-        'White Circle',
+        'עיגול לבן',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'לבן',
+        'עיגול',
+        'צורה'
     ],
     '🟥': [
-        'Red Square',
+        'ריבוע אדום',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'אדום',
+        'מרובע',
+        'ריבוע'
     ],
     '🟧': [
-        'Orange Square',
+        'ריבוע כתום',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'כתום',
+        'מרובע',
+        'ריבוע'
     ],
     '🟨': [
-        'Yellow Square',
+        'ריבוע צהוב',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'מרובע',
+        'צהוב',
+        'ריבוע'
     ],
     '🟩': [
-        'Green Square',
+        'ריבוע ירוק',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'מרובע',
+        'ריבוע'
     ],
     '🟦': [
-        'Blue Square',
+        'ריבוע כחול',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'מרובע',
+        'ריבוע'
     ],
     '🟪': [
-        'Purple Square',
+        'ריבוע סגול',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'מרובע',
+        'סגול',
+        'ריבוע'
     ],
     '🟫': [
-        'Brown Square',
+        'ריבוע חום',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'חום',
+        'מרובע',
+        'ריבוע'
     ],
     '⬛': [
-        'Black Large Square',
+        'ריבוע גדול שחור',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'צורה',
+        'ריבוע',
+        'שחור'
     ],
     '⬜': [
-        'White Large Square',
+        'ריבוע גדול לבן',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'לבן',
+        'צורה',
+        'ריבוע'
     ],
     '◼️': [
-        'Black Medium Square',
+        'ריבוע שחור בינוני',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'צורה',
+        'ריבוע',
+        'שחור'
     ],
     '◻️': [
-        'White Medium Square',
+        'ריבוע לבן בינוני',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'לבן',
+        'צורה',
+        'ריבוע'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'ריבוע בינוני-קטן שחור',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'צורה',
+        'ריבוע',
+        'שחור'
     ],
     '◽': [
-        'White Medium Small Square',
+        'ריבוע בינוני-קטן לבן',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'לבן',
+        'צורה',
+        'ריבוע',
+        'ריבוע אפור'
     ],
     '▪️': [
-        'Black Small Square',
+        'ריבוע שחור קטן',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'צורה',
+        'ריבוע',
+        'שחור'
     ],
     '▫️': [
-        'White Small Square',
+        'ריבוע לבן קטן',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'לבן',
+        'צורה',
+        'ריבוע'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'מעוין כחול עם נקודה',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'גאומטריה',
+        'יהלום',
+        'כחול',
+        'מעויין',
+        'מעוין',
+        'צורה'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'מעוין כתום גדול',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'כתום',
+        'מעויין',
+        'מעוין',
+        'צורה'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'מעוין כחול גדול',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'מעוין',
+        'צורה'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'מעוין כתום קטן',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'כתום',
+        'מעויין',
+        'מעוין',
+        'צורה'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'מעוין כחול קטן',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'מעויין',
+        'מעוין',
+        'צורה'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'משולש אדום כלפי מעלה',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'אדום',
+        'למעלה',
+        'משולש',
+        'צורה'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'משולש אדום כלפי מטה',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'אדום',
+        'למטה',
+        'משולש',
+        'צורה'
     ],
     '🔳': [
-        'White Square Button',
+        'לחצן ריבוע לבן',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'לחצן',
+        'מסגרת',
+        'צורה',
+        'ריבוע',
+        'ריבוע לבן'
     ],
     '🔲': [
-        'Black Square Button',
+        'לחצן ריבוע שחור',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'לחצן',
+        'מסגרת',
+        'צורה',
+        'ריבוע',
+        'ריבוע שחור'
     ],
     '©️': [
-        'Copyright',
+        'זכויות יוצרים',
         ':copyright:',
         ':c:',
         'Copyright Sign'
     ],
     '®️': [
-        'Registered',
+        'סימן רשום',
         ':registered:',
         ':r:',
         'Registered Sign'
     ],
     '™️': [
-        'Trade Mark',
+        'סימן מסחרי',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'tm',
+        'זכויות',
+        'סימן'
     ],
     '🛅': [
-        'Left Luggage',
+        'שלט אחסון כבודה',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'אחסון',
+        'כבודה',
+        'מזוודות',
+        'תיקים'
     ],
     '🛄': [
-        'Baggage Claim',
+        'שלט איסוף כבודה',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'איסוף',
+        'כבודה',
+        'מזוודות',
+        'מטוס',
+        'מטען',
+        'נסיעה'
     ],
     '🛃': [
-        'Customs',
+        'שלט עמדת מכס',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'בדיקה',
+        'ביקורת גבולות',
+        'בית המכס',
+        'דלפק מכס',
+        'מכס'
     ],
     '🛂': [
-        'Passport Control',
+        'שלט עמדת דרכונים',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'ביקורת גבולות',
+        'דלפק דרכונים',
+        'דרכון',
+        'דרכונים'
     ],
     '🛜': [
-        'Wireless',
+        'אלחוטי',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'אינטרנט',
+        'וויפי',
+        'חיבור',
+        'מודם',
+        'מחשב',
+        'נתב',
+        'פס רחב',
+        'ראוטר',
+        'רשת'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'שלט מי שתייה',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'ברז',
+        'מים',
+        'שתייה'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +8502,1797 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'מכתב אהבה',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'אהבה',
+        'דואר',
+        'לב',
+        'מכתב',
+        'מכתב חתום בלב',
+        'רומנטיקה'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'שלט פסולת לפח',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'זבל',
+        'פח',
+        'פסולת'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'שלט לנכים בלבד',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'גישה',
+        'לנכים בלבד',
+        'נגיש',
+        'נכה',
+        'נכים'
     ],
     '🚹': [
-        'Mens Symbol',
+        'שלט שירותי גברים',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'WC',
+        'גברים',
+        'ציבוריים',
+        'שירותי גברים',
+        'שירותים'
     ],
     '🚺': [
-        'Womens Symbol',
+        'שלט שירותי נשים',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'בית שימוש',
+        'נוחיות',
+        'נשים',
+        'ציבוריים',
+        'שירותי נשים',
+        'שירותים'
     ],
     '🚻': [
-        'Restroom',
+        'שלט שירותים',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'WC',
+        'נוחיות',
+        'ציבוריים',
+        'שירותים'
     ],
     '🚼': [
-        'Baby Symbol',
+        'סמל של תינוק',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'החתלה',
+        'להחליף חיתול',
+        'תינוק'
     ],
     '🚾': [
-        'Water Closet',
+        'שלט WC',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'בית שימוש',
+        'נוחיות',
+        'ציבוריים',
+        'שירותים'
     ],
     '⚠️': [
-        'Warning Sign',
+        'שלט אזהרה',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'אזהרה',
+        'זהירות',
+        'סכנה'
     ],
     '🚸': [
-        'Children Crossing',
+        'ילדים חוצים',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'הולכי רגל',
+        'זהירות בדרכים',
+        'חוצים',
+        'ילדים',
+        'כביש',
+        'מעבר חצייה'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'לחצן עמעום תאורה',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'בהירות',
+        'עמעום תאורה'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'כפתור הגברת עוצמת תאורה',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'בהירות',
+        'עצמת תאורה'
     ],
     '📳': [
-        'Vibration Mode',
+        'מצב רטט',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'מושתק',
+        'נייד',
+        'סלולרי',
+        'רטט'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'נייד כבוי',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'כבוי',
+        'לכבות',
+        'לכבות טלפונים',
+        'נייד',
+        'סלולרי'
     ],
     '〰️': [
-        'Wave',
+        'קו גלי',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'גלי',
+        'סימני פיסוק',
+        'קו מפריד'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'המרת מטבעות',
+        ':currency_exchange:',
+        'בנק',
+        'המרה',
+        'כסף',
+        'מטבעות'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'סימן דולר',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'דולר',
+        'כסף',
+        'לשלם',
+        'מטבע'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'סמל מיחזור',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'אקולוגיה',
+        'מחזור',
+        'מיחזור',
+        'סביבה'
     ],
     '🔱': [
-        'Trident Emblem',
+        'סמל קילשון',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'סמל',
+        'ספינה',
+        'עוגן',
+        'קילשון',
+        'קלשון',
+        'שיבה',
+        'שיווה'
     ],
     '📛': [
-        'Name Badge',
+        'תג שם',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'שם',
+        'תג'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'סמל יפני לרמת מתחילים',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'יפני',
+        'מתחיל',
+        'עלה',
+        'שברון'
     ],
     '➰': [
-        'Curly Loop',
+        'לולאה',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'תלתל'
     ],
     '➿': [
-        'Double Curly Loop',
+        'לולאה כפולה',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'כפולה',
+        'לולאה',
+        'תלתל'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'סמל יפני מתחום המוזיקה',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'מוזיקה',
+        'סימון',
+        'תחילת שיר'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'כוכבית עם שמונה פינות',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        'אסטריסק',
+        'כוכבית',
+        'לחצן כוכבית'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'כוכב עם שמונה פינות',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        'כוכב'
     ],
     '❇️': [
-        'Sparkle',
+        'נוצץ',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        'כוכב',
+        'כוכבית',
+        'נצנוץ'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'M בעיגול',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'האות אם',
+        'עיגול'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'לחצן ״כאן״ ביפנית',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        '״כאן״',
+        'יפנית',
+        'קטאקאנה'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'לחצן ״דמי שירות״ ביפנית',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        '״דמי שירות״',
+        'חיוב',
+        'יפנית',
+        'קטאקאנה'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'לחצן ״כמות חודשית״ ביפנית',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '״כמות חודשית״',
+        'יפנית',
+        'לוגו'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'לחצן ״לא בחינם״ ביפנית',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        '״לא בחינם״',
+        'יפנית',
+        'לוגו'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'לחצן ״מקום שמור״ ביפנית',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '״מקום שמור״',
+        'יפנית',
+        'לוגו'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'לחצן ״דיל״ ביפנית',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        '״דיל״',
+        'יפנית',
+        'לוגו'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'לחצן ״הנחה״ ביפנית',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        '״הנחה״',
+        'יפנית',
+        'לוגו',
+        'מבצע'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'לחצן ״חינם״ ביפנית',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        'יפנית',
+        'לוגו'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'לחצן ״אסור״ ביפנית',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'אסור',
+        'יפנית',
+        'לוגו'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'לחצן ״מותר״ ביפנית',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        'יפנית',
+        'לוגו',
+        'מותר'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'לחצן ״הגשת בקשה״ ביפנית',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        'יפנית',
+        'לוגו',
+        'לחצן ״הגשת בקשה״ ביפנית“'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'לחצן ״ציון עובר״ ביפנית',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        'יפנית',
+        'לוגו',
+        'לחצן ״ציון עובר״ ביפנית“'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'לחצן ״יש מקום״ ביפנית',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        'יפנית',
+        'לוגו',
+        'לחצן ״יש מקום פנוי״ ביפנית“'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'לחצן ״בשעה טובה״ ביפנית',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'יפנית',
+        'לוגו'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'לחצן ״סוד״ ביפנית',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '״סוד״',
+        'יפנית',
+        'לוגו'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'לחצן ״פתוח״ ביפנית',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        'יפנית',
+        'לוגו'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'לחצן ״אין מקום״ ביפנית',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        'יפנית',
+        'לוגו'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'לחצן רדיו',
+        ':radio_button:',
+        'לחצן',
+        'עיגול',
+        'צורה',
+        'רדיו'
     ],
     '🛑': [
-        'Stop Sign',
+        'תמרור עצור',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'מתומן אדום',
+        'עצור',
+        'תמרור'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'סמל הרפואה',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'אל הרפואה במיתולוגיה היוונית והרומית',
+        'אסקלפיוס',
+        'רפואה'
     ],
     '🛗': [
-        'Elevator',
+        'מעלית',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'בניין גבוה',
+        'לעלות',
+        'נגישות'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'סמל לטרנסג׳נדר',
+        ':transgender_sign:',
+        'טרנסג׳נדר'
     ],
     '♂️': [
-        'Male Sign',
+        'סמל גבר',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'איש',
+        'גבר',
+        'גברים'
     ],
     '♀️': [
-        'Female Sign',
+        'סמל אישה',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'אישה',
+        'נשים'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'ענבים',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'פרי',
+        'קיץ'
     ],
     '🍈': [
-        'Melon',
+        'מלון',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'פרי',
+        'קיץ'
     ],
     '🍉': [
-        'Watermelon',
+        'אבטיח',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'פרי',
+        'קיץ'
     ],
     '🍊': [
-        'Tangerine',
+        'קלמנטינה',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'חורף',
+        'פרי',
+        'פרי הדר',
+        'תפוז'
     ],
     '🍋': [
-        'Lemon',
+        'לימון',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'פרי',
+        'פרי הדר'
     ],
     '🍌': [
-        'Banana',
+        'בננה',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'פרי'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'אננס',
+        ':pineapple:',
+        'טרופי',
+        'פרי'
     ],
     '🥭': [
-        'Mango',
-        ':mango:'
+        'מנגו',
+        ':mango:',
+        'טרופי',
+        'פרי'
     ],
     '🍎': [
-        'Red Apple',
+        'תפוח אדום',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'אדום',
+        'אוכל',
+        'מזון',
+        'פרי',
+        'תפוח'
     ],
     '🍏': [
-        'Green Apple',
+        'תפוח ירוק',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'פרי',
+        'תפוח'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'אגס',
+        ':pear:',
+        'פרי'
     ],
     '🍑': [
-        'Peach',
+        'אפרסק',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'פרי'
     ],
     '🍒': [
-        'Cherries',
+        'דובדבנים',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'דובדבן',
+        'פרי'
     ],
     '🍓': [
-        'Strawberry',
+        'תות שדה',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'פרי',
+        'תות'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'קיווי',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'אוכל',
+        'פרי'
     ],
     '🍅': [
-        'Tomato',
+        'עגבנייה',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'ירק',
+        'עגבניה',
+        'פרי'
     ],
     '🥥': [
-        'Coconut',
+        'קוקוס',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'דקל',
+        'פינה קולדה'
     ],
     '🥑': [
-        'Avocado',
+        'אבוקדו',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'אוכל',
+        'מאכל',
+        'פרי'
     ],
     '🍆': [
-        'Eggplant',
+        'חציל',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'ירק'
     ],
     '🥔': [
-        'Potato',
+        'תפוח אדמה',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'אוכל',
+        'ארוחה',
+        'מזון',
+        'תוספת',
+        'תפו״א',
+        'תפוד'
     ],
     '🥕': [
-        'Carrot',
+        'גזר',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'ירק',
+        'סלט'
     ],
     '🌽': [
-        'Ear of Corn',
+        'קלח תירס',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'ירק',
+        'תירס'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'פלפל חריף',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'חריף',
+        'ירק',
+        'סחוג',
+        'פלפל',
+        'צ׳ילי'
     ],
     '🥒': [
-        'Cucumber',
+        'מלפפון',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'ירק',
+        'סלט'
     ],
     '🥬': [
-        'Leafy Green',
+        'עלים ירוקים',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'באק צ׳וי',
+        'באק-צ׳וי',
+        'חסה',
+        'ירוקים',
+        'כרוב',
+        'מנגולד',
+        'קייל'
     ],
     '🥦': [
-        'Broccoli',
+        'ברוקולי',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'ירק'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'ליים',
         ':lime:',
-        ':green:'
+        ':green:',
+        'חמוץ',
+        'טקילה',
+        'טרופי',
+        'מוחיטו',
+        'מיץ',
+        'מרגריטה',
+        'פרי',
+        'פרי הדר',
+        'קוקטייל'
+    ],
+    '🫜': [
+        'ירק שורש',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'גינה',
+        'ירק',
+        'סלק',
+        'שורש'
     ],
     '🍄': [
-        'Mushroom',
+        'פטריה',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'ירק'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'פטרייה חומה',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'אוכל',
+        'טבע',
+        'טבעונות',
+        'ירקות',
+        'פורטובלו',
+        'פטריה',
+        'פטריות',
+        'שיטקי',
+        'תוספת לפיצה'
     ],
     '🥜': [
-        'Peanuts',
+        'בוטנים',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'בוטן',
+        'נשנוש',
+        'פיצוחים'
     ],
     '🌰': [
-        'Chestnut',
+        'ערמון',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'ערמונים'
     ],
     '🍞': [
-        'Bread',
+        'לחם',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'אוכל',
+        'כיכר',
+        'מזון'
     ],
     '🥐': [
-        'Croissant',
+        'קרואסון',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'מאפה',
+        'צרפתי',
+        'קוראסון',
+        'קורסון'
     ],
     '🥖': [
-        'Baguette Bread',
+        'באגט',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'בגט',
+        'לחם',
+        'צרפתי'
     ],
     '🥨': [
-        'Pretzel',
+        'בייגלה',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'פרצל',
+        'צורת 8'
     ],
     '🥯': [
-        'Bagel',
+        'בייגל',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'ארוחת בוקר',
+        'לחם',
+        'מאפה'
     ],
     '🥞': [
-        'Pancakes',
+        'פנקייקס',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'חביתיות',
+        'חביתית',
+        'חם',
+        'פנקייק',
+        'קרפ'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'חריץ גבינה',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'גבינה'
     ],
     '🍖': [
-        'Meat on Bone',
+        'בשר על עצם',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'בשר',
+        'עצם'
     ],
     '🍗': [
-        'Poultry Leg',
+        'שוק',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'כרעיים',
+        'עוף',
+        'פולקע'
     ],
     '🥩': [
-        'Cut of Meat',
+        'נתח בשר',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'אומצה',
+        'בשר אדום',
+        'סטייק',
+        'צלע כבש'
     ],
     '🥓': [
-        'Bacon',
+        'בייקון',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'חזיר',
+        'טרף',
+        'לא כשר',
+        'קותלי חזיר'
     ],
     '🍔': [
-        'Hamburger',
+        'המבורגר',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'בשר',
+        'לחמניה'
     ],
     '🍟': [
-        'French Fries',
+        'צ׳יפס',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'טוגנים',
+        'ציפס'
     ],
     '🍕': [
-        'Pizza',
+        'פיצה',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'משולש'
     ],
     '🌭': [
-        'Hot Dog',
+        'נקניקייה בלחמניה',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'לחמניה',
+        'נקניקיה',
+        'נקניקייה'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'סנדביץ׳',
+        ':sandwich:',
+        'כריך'
     ],
     '🌮': [
-        'Taco',
-        ':taco:'
+        'טאקו',
+        ':taco:',
+        'מקסיקני'
     ],
     '🌯': [
-        'Burrito',
+        'בוריטו',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'לאפה',
+        'מקסיקני',
+        'שווארמה'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'פיתה עם פלאפל',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'אוכל רחוב',
+        'לאפה',
+        'פיתה',
+        'פלאפל',
+        'שווארמה'
     ],
     '🍳': [
-        'Cooking',
+        'בישול',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'אוכל',
+        'ארוחת בוקר',
+        'ביצת עין',
+        'חביתה',
+        'טיגון',
+        'מזון'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'תבשיל קדרה',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'קאסרול',
+        'קדרה',
+        'תבשיל'
     ],
     '🍲': [
-        'Pot of Food',
+        'סיר אוכל',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'אדים',
+        'אוכל',
+        'מרק',
+        'נזיד',
+        'סיר'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'קערה עם כף',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'ארוחת בוקר',
+        'דגני בוקר',
+        'דייסה'
     ],
     '🥗': [
-        'Green Salad',
+        'סלט ירקות',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'סלט',
+        'סלט בריאות',
+        'סלט ירוק'
     ],
     '🍿': [
-        'Popcorn',
+        'פופקורן',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'סרט',
+        'קולנוע'
     ],
     '🧂': [
-        'Salt',
+        'מלח',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'תבלין',
+        'תבלינים'
     ],
     '🥫': [
-        'Canned Food',
+        'שימורים',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'פחית שימורים',
+        'קופסת שימורים'
     ],
     '🍱': [
-        'Bento Box',
+        'חמגשית עם אוכל',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'אוכל',
+        'בנטו',
+        'חמגשית',
+        'סושי',
+        'קופסה'
     ],
     '🍘': [
-        'Rice Cracker',
+        'פריכית אורז',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'אורז',
+        'פריכיות'
     ],
     '🍙': [
-        'Rice Ball',
+        'כדור אורז',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'אורז',
+        'יפני',
+        'כדור'
     ],
     '🍚': [
-        'Cooked Rice',
+        'אורז מבושל',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'אוכל',
+        'אורז',
+        'מבושל',
+        'מזון',
+        'קערת אורז'
     ],
     '🍛': [
-        'Curry Rice',
+        'אורז קארי',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'אורז',
+        'קארי'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'קערה מהבילה',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'אוכל',
+        'אטריות',
+        'מוקפץ',
+        'נודלס',
+        'סיני',
+        'ראמן',
+        'תאילנדי'
     ],
     '🍝': [
-        'Spaghetti',
+        'ספגטי',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'מקרוני',
+        'פסטה'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'בטטה צלויה',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'בטטה',
+        'צלויה',
+        'תפו״א',
+        'תפוח אדמה'
     ],
     '🍢': [
-        'Oden',
+        'שיפוד',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'אוכל',
+        'מנגל',
+        'על האש',
+        'קבב'
     ],
     '🍣': [
-        'Sushi',
+        'סושי',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'אוכל',
+        'יפני'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'שרימפ מטוגן',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'טמפורה',
+        'מטוגן',
+        'פירות ים',
+        'שרימפס'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'עוגיית אורז עם עיטור',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'מאפה',
+        'עוגייה',
+        'עיטור',
+        'קישוט'
     ],
     '🥮': [
-        'Moon Cake',
+        'עוגת ירח סינית',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'חג סיני',
+        'סין',
+        'פסטיבל אמצע הסתיו'
     ],
     '🍡': [
-        'Dango',
+        'שיפוד כופתאות',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'יפני',
+        'מתוק',
+        'קינוח',
+        'שיפוד'
     ],
     '🥟': [
-        'Dumpling',
+        'דים-סאם',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'גיוזה',
+        'דים סאם',
+        'כופתאות',
+        'מומו',
+        'פירוגי'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'עוגיית מזל',
+        ':fortune_cookie:',
+        'מזל',
+        'עוגיה',
+        'עוגייה סינית'
     ],
     '🥡': [
-        'Takeout Box',
+        'קופסת משלוח',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'טייק-אוויי',
+        'משלוח',
+        'ערימת צדפות'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'גלידה בגביע',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'גביע',
+        'גלידה',
+        'גלידה אמריקאית',
+        'מתוק'
     ],
     '🍧': [
-        'Shaved Ice',
+        'קערית ברד',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'ברד',
+        'ממותק',
+        'קינוח',
+        'קרח'
     ],
     '🍨': [
-        'Ice Cream',
+        'גלידה',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'מתוק',
+        'קינוח',
+        'קיץ',
+        'קר'
     ],
     '🍩': [
-        'Doughnut',
+        'סופגניה',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'דונט',
+        'מאפה',
+        'מתוק'
     ],
     '🍪': [
-        'Cookie',
+        'עוגיה',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'מאפה',
+        'מתוק',
+        'שבבי שוקולד',
+        'שוקולד צ׳יפס'
     ],
     '🎂': [
-        'Birthday Cake',
+        'עוגת יום הולדת',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'חגיגה',
+        'יום הולדת',
+        'מאפה',
+        'מזל טוב',
+        'מסיבה',
+        'עוגה'
     ],
     '🍰': [
-        'Shortcake',
+        'פרוסת עוגה',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'מאפה',
+        'מתוק',
+        'עוגה',
+        'פרוסה',
+        'קינוח'
     ],
     '🧁': [
-        'Cupcake',
+        'קפקייק',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'מאפה',
+        'מאפין',
+        'מתוק',
+        'עוגה',
+        'עוגה אישית'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'פשטידה',
+        ':pie:',
+        'מאפה',
+        'פאי'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'חפיסת שוקולד',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'חטיף',
+        'מתוק',
+        'שוקולד'
     ],
     '🍬': [
-        'Candy',
+        'סוכריה',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'ממתק',
+        'מתוק',
+        'קינוח'
     ],
     '🍭': [
-        'Lollipop',
+        'סוכריה על מקל',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'ממתק',
+        'מקל',
+        'מתוק',
+        'סוכריה'
     ],
     '🍮': [
-        'Custard',
+        'פודינג',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'מתוק',
+        'קינוח'
     ],
     '🍯': [
-        'Honey Pot',
+        'צנצנת דבש',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'דבש',
+        'כד דבש',
+        'מתוק'
     ],
     '🍼': [
-        'Baby Bottle',
+        'בקבוק של תינוק',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'בקבוק',
+        'חלב',
+        'תינוק',
+        'תמ״ל'
     ],
     '🥛': [
-        'Glass of Milk',
+        'כוס חלב',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'חלב',
+        'כוס'
     ],
     '☕': [
-        'Hot Beverage',
+        'משקה חם',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'הפוך',
+        'חם',
+        'משקה',
+        'ספל',
+        'קפה',
+        'תה'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'ספל תה בלי ידית',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'חם',
+        'משקה',
+        'ספל',
+        'תה',
+        'תה ירוק'
     ],
     '🍶': [
-        'Sake',
+        'סאקה',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'אלכוהול',
+        'בר',
+        'יפן',
+        'משקה'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'בקבוק שמפניה עם פקק עף',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'אלכוהול',
+        'בקבוק',
+        'בר',
+        'הרמת כוסית',
+        'מסיבה',
+        'משקה',
+        'פקק',
+        'שמפניה'
     ],
     '🍷': [
-        'Wine Glass',
+        'כוס יין',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'אלכוהול',
+        'בר',
+        'הרמת כוסית',
+        'יין',
+        'יין אדום',
+        'כוס',
+        'קידוש'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'כוס קוקטייל',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'אלכוהול',
+        'בר',
+        'מרטיני',
+        'משקה',
+        'קוקטייל'
     ],
     '🍹': [
-        'Tropical Drink',
+        'קוקטייל טרופי',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'אלכוהול',
+        'בר',
+        'טרופי',
+        'מרגריטה',
+        'משקה',
+        'קוקטייל'
     ],
     '🍺': [
-        'Beer Mug',
+        'כוס בירה',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'אלכוהול',
+        'בירה',
+        'בר',
+        'כוס',
+        'משקה'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'השקת כוסות בירה',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'אלכוהול',
+        'בירה',
+        'בר',
+        'כוס',
+        'לחיים',
+        'משקה'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'השקת כוסות לחיים',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'הרמת כוסית',
+        'השקה',
+        'חוגגים',
+        'יין',
+        'כוסות',
+        'לחיים',
+        'משקה',
+        'שמפניה'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'כוס ויסקי',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'אלכוהול',
+        'ויסקי',
+        'כוס',
+        'כוסית',
+        'משקה חריף'
     ],
     '🥤': [
-        'Cup with Straw',
+        'כוס עם קש',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'כוס חד-פעמית',
+        'מיץ',
+        'סודה'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'מקלות אכילה',
+        ':chopsticks:',
+        'מקלות',
+        'סיני',
+        'סיניים',
+        'צ׳ופסטיק'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'סכין ומזלג עם צלחת',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אוכל',
+        'ארוחה',
+        'מזלג',
+        'סכו״ם',
+        'סכין',
+        'צלחת'
     ],
     '🍴': [
-        'Fork and Knife',
+        'סכין ומזלג',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אוכל',
+        'ארוחה',
+        'מזלג',
+        'סכו״ם',
+        'סכין'
     ],
     '🥄': [
-        'Spoon',
+        'כפית',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'כלי שולחן',
+        'סכו״ם'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'שום',
+        ':garlic:',
+        'תבלין'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'בצל',
+        ':onion:',
+        'תבלין'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'וופל',
+        ':waffle:',
+        'אפיפית',
+        'ופל',
+        'ופל בלגי'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        'פלאפל',
+        ':falafel:',
+        'אוכל רחוב',
+        'חומוס',
+        'כדורים'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'חמאה',
+        ':butter:',
+        'מוצרי חלב',
+        'מרגרינה'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'צדפה',
+        ':oyster:',
+        'אויסטר',
+        'חלזונות',
+        'פירות ים',
+        'צדפות',
+        'שבלולים'
     ],
     '🧃': [
-        'Beverage Box',
+        'קופסת מיץ',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'משקאות',
+        'קופסת משקה'
     ],
     '🧉': [
-        'Mate Drink',
+        'מאטה',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'משקאות',
+        'קפאין'
     ],
     '🫒': [
-        'Olive',
+        'זית',
         ':olive:',
-        ':green:'
+        ':green:',
+        'זיתים',
+        'עלה זית',
+        'שלום'
     ],
     '🫐': [
-        'Blueberries',
+        'אוכמניות',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'פירות',
+        'פירות יער',
+        'פרי יער'
     ],
     '🫑': [
-        'Bell Pepper',
+        'פלפל אדום',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'גמבה',
+        'ירק',
+        'פלפל',
+        'פלפל ירוק'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'פיתה',
+        ':flatbread:',
+        'אוכל',
+        'ארפה',
+        'לאפה',
+        'לוואשי',
+        'לחם',
+        'מאפה',
+        'נאן'
     ],
     '🫔': [
-        'Tamale',
+        'טמלה',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'אוכל',
+        'מקסיקני',
+        'ראפ'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        'פונדו',
+        ':fondue:',
+        'אוכל',
+        'גבינות',
+        'סיר',
+        'שוקולד'
     ],
     '🧋': [
-        'Bubble Tea',
+        'באבל טי',
         ':boba:',
-        'Boba'
+        'Boba',
+        'אייס קפה',
+        'בועות',
+        'חלב',
+        'טאיוואן',
+        'משקה',
+        'תה'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'קוביית קרח',
+        ':ice_cube:',
+        'קר',
+        'קרח'
     ],
     '🫘': [
-        'Beans',
+        'שעועית',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'אוכל',
+        'קטניות'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'מוזגים משקה',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'כוס',
+        'כוס נופלת',
+        'מזיגה',
+        'משקה',
+        'משקה נשפך',
+        'שתייה'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'דגל מירוצים',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'דגל',
+        'התחלה',
+        'מירוץ',
+        'מירוצים',
+        'סיום'
     ],
     '🚩': [
-        'Triangular Flag',
+        'דגל משולש אדום',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'אדום',
+        'דגל',
+        'משולש'
     ],
     '🎌': [
-        'Crossed Flags',
+        'דגלים מוצלבים',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'דגלים',
+        'יפן',
+        'מוצלבים'
     ],
     '🏴': [
-        'Black Flag',
+        'דגל שחור',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'דגל',
+        'מתנפנף',
+        'שחור'
     ],
     '🏳️': [
-        'White Flag',
+        'דגל לבן',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'דגל',
+        'כניעה',
+        'לבן',
+        'מתנפנף',
+        'נכנע'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'דגל בצבעי הקשת',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,2672 +10301,4020 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'ביסקסואלים',
+        'גאווה',
+        'גייז',
+        'דגל',
+        'דגל הגאווה',
+        'טרנסג׳נדר',
+        'טרנסקסואלים',
+        'להט״ב',
+        'לסביות'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'דגל טרנסג׳נדר',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'דגל',
+        'טרנסג׳נדר'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'דגל פירטים',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'מטמון',
+        'פיראטים',
+        'שודדי ים',
+        'תיבת אוצר'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'דגל: האומות המאוחדות',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'דגל'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'דגל: האיחוד האירופי',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'דגל'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'דגל: האי אסנשן',
+        ':ac:',
+        'דגל'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'דגל: אנדורה',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'דגל'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'דגל: איחוד האמירויות הערביות',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'דגל'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'דגל: אפגניסטן',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'דגל'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'דגל: אנטיגואה וברבודה',
+        ':ag:',
+        'דגל'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'דגל: אנגווילה',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'דגל'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'דגל: אלבניה',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'דגל'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'דגל: ארמניה',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'דגל'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'דגל: אנגולה',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'דגל'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'דגל: אנטארקטיקה',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'דגל'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'דגל: ארגנטינה',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'דגל'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'דגל: סמואה האמריקנית',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'דגל'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'דגל: אוסטריה',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'דגל'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'דגל: אוסטרליה',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'דגל'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'דגל: ארובה',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'דגל'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'דגל: איי אולנד',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'דגל'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'דגל: אזרבייג׳ן',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'דגל'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'דגל: בוסניה והרצגובינה',
+        ':ba:',
+        'דגל'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'דגל: ברבדוס',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'דגל'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'דגל: בנגלדש',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'דגל'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'דגל: בלגיה',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'דגל'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'דגל: בורקינה פאסו',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'דגל'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'דגל: בולגריה',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'דגל'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'דגל: בחריין',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'דגל'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'דגל: בורונדי',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'דגל'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'דגל: בנין',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'דגל'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'דגל: סנט ברתולומיאו',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'דגל'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'דגל: ברמודה',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'דגל'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'דגל: ברוניי',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'דגל'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'דגל: בוליביה',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'דגל'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'דגל: האיים הקריביים ההולנדיים',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'דגל'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'דגל: ברזיל',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'דגל'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'דגל: איי בהאמה',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'דגל'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'דגל: בהוטן',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'דגל'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'דגל: האי בובה',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'דגל'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'דגל: בוטסואנה',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'דגל'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'דגל: בלארוס',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'דגל'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'דגל: בליז',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'דגל'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'דגל: קנדה',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'דגל'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'דגל: איי קוקוס (קילינג)',
+        ':cc:',
+        'דגל'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'דגל: קונגו - קינשאסה',
+        ':cd:',
+        'דגל'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'דגל: הרפובליקה המרכז-אפריקאית',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'דגל'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'דגל: קונגו - ברזאויל',
+        ':cg:',
+        'דגל'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'דגל: שווייץ',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'דגל'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'דגל: חוף השנהב',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'דגל'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'דגל: איי קוק',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'דגל'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'דגל: צ׳ילה',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'דגל'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'דגל: קמרון',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'דגל'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'דגל: סין',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'דגל'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'דגל: קולומביה',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'דגל'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'דגל: האי קליפרטון',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'דגל'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'דגל: קוסטה ריקה',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'דגל'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'דגל: קובה',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'דגל'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'דגל: כף ורדה',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'דגל'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'דגל: קוראסאו',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'דגל'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'דגל: אי חג המולד',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'דגל'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'דגל: קפריסין',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'דגל'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'דגל: צ׳כיה',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'דגל'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'דגל: גרמניה',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'דגל'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'דגל: דייגו גרסיה',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'דגל'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'דגל: ג׳יבוטי',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'דגל'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'דגל: דנמרק',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'דגל'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'דגל: דומיניקה',
+        ':dm:',
+        'דגל'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'דגל: הרפובליקה הדומיניקנית',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'דגל'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'דגל: אלג׳יריה',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'דגל'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'דגל: סאוטה ומלייה',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'דגל'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'דגל: אקוודור',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'דגל'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'דגל: אסטוניה',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'דגל'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'דגל: מצרים',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'דגל'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'דגל: סהרה המערבית',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'דגל'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'דגל: אריתריאה',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'דגל'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'דגל: אתיופיה',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'דגל'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'דגל: ספרד',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'דגל'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'דגל: פינלנד',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'דגל'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'דגל: פיג׳י',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'דגל'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'דגל: איי פוקלנד',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'דגל'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'דגל: מיקרונזיה',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'דגל'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'דגל: איי פארו',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'דגל'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'דגל: צרפת',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'דגל'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'דגל: גבון',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'דגל'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'דגל: בריטניה',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'דגל'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'דגל: אנגליה',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'דגל'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'דגל: ויילס',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'דגל'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'דגל: סקוטלנד',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'דגל'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'דגל: גרנדה',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'דגל'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'דגל: גאורגיה',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'דגל'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'דגל: גיאנה הצרפתית',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'דגל'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'דגל: גרנזי',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'דגל'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'דגל: גאנה',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'דגל'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'דגל: גיברלטר',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'דגל'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'דגל: גרינלנד',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'דגל'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'דגל: גמביה',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'דגל'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'דגל: גינאה',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'דגל'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'דגל: גוואדלופ',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'דגל'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'דגל: גינאה המשוונית',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'דגל'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'דגל: יוון',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'דגל'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'דגל: ג׳ורג׳יה הדרומית ואיי סנדוויץ׳ הדרומיים',
+        ':gs:',
+        'דגל'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'דגל: גואטמלה',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'דגל'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'דגל: גואם',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'דגל'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'דגל: גינאה-ביסאו',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'דגל'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'דגל: גיאנה',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'דגל'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'דגל: הונג קונג (אזור מנהלי מיוחד של סין)',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'דגל'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'דגל: איי הרד ומקדונלד',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'דגל'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'דגל: הונדורס',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'דגל'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'דגל: קרואטיה',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'דגל'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'דגל: האיטי',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'דגל'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'דגל: הונגריה',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'דגל'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'דגל: האיים הקנריים',
+        ':ic:',
+        'דגל'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'דגל: אינדונזיה',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'דגל'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'דגל: אירלנד',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'דגל'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'דגל: ישראל',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'דגל'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'דגל: האי מאן',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'דגל'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'דגל: הודו',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'דגל'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'דגל: הטריטוריה הבריטית באוקיינוס ההודי',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'דגל'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'דגל: עיראק',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'דגל'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'דגל: איראן',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'דגל'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'דגל: איסלנד',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'דגל'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'דגל: איטליה',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'דגל'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'דגל: ג׳רזי',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'דגל'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'דגל: ג׳מייקה',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'דגל'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'דגל: ירדן',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'דגל'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'דגל: יפן',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'דגל'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'דגל: קניה',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'דגל'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'דגל: קירגיזסטן',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'דגל'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'דגל: קמבודיה',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'דגל'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'דגל: קיריבאטי',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'דגל'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'דגל: קומורו',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'דגל'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'דגל: סנט קיטס ונוויס',
+        ':kn:',
+        'דגל'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'דגל: קוריאה הצפונית',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'דגל'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'דגל: קוריאה הדרומית',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'דגל'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'דגל: כווית',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'דגל'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'דגל: איי קיימן',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'דגל'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'דגל: קזחסטן',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'דגל'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'דגל: לאוס',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'דגל'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'דגל: לבנון',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'דגל'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'דגל: סנט לוסיה',
+        ':lc:',
+        'דגל'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'דגל: ליכטנשטיין',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'דגל'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'דגל: סרי לנקה',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'דגל'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'דגל: ליבריה',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'דגל'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'דגל: לסוטו',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'דגל'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'דגל: ליטא',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'דגל'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'דגל: לוקסמבורג',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'דגל'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'דגל: לטביה',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'דגל'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'דגל: לוב',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'דגל'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'דגל: מרוקו',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'דגל'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'דגל: מונקו',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'דגל'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'דגל: מולדובה',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'דגל'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'דגל: מונטנגרו',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'דגל'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'דגל: סן מרטן',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'דגל'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'דגל: מדגסקר',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'דגל'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'דגל: איי מרשל',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'דגל'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'דגל: מקדוניה הצפונית',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'דגל'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'דגל: מאלי',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'דגל'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'דגל: מיאנמר (בורמה)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'דגל'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'דגל: מונגוליה',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'דגל'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'דגל: מקאו (אזור מנהלי מיוחד של סין)',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'דגל'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'דגל: איי מריאנה הצפוניים',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'דגל'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'דגל: מרטיניק',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'דגל'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'דגל: מאוריטניה',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'דגל'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'דגל: מונסראט',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'דגל'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'דגל: מלטה',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'דגל'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'דגל: מאוריציוס',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'דגל'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'דגל: האיים המלדיביים',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'דגל'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'דגל: מלאווי',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'דגל'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'דגל: מקסיקו',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'דגל'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'דגל: מלזיה',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'דגל'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'דגל: מוזמביק',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'דגל'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'דגל: נמיביה',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'דגל'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'דגל: קלדוניה החדשה',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'דגל'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'דגל: ניז׳ר',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'דגל'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'דגל: האי נורפוק',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'דגל'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'דגל: ניגריה',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'דגל'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'דגל: ניקרגואה',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'דגל'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'דגל: הולנד',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'דגל'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'דגל: נורווגיה',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'דגל'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'דגל: נפאל',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'דגל'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'דגל: נאורו',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'דגל'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'דגל: ניווה',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'דגל'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'דגל: ניו זילנד',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'דגל'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'דגל: עומאן',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'דגל'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'דגל: פנמה',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'דגל'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'דגל: פרו',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'דגל'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'דגל: פולינזיה הצרפתית',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'דגל'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'דגל: פפואה גינאה החדשה',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'דגל'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'דגל: הפיליפינים',
+        ':ph:',
+        'דגל'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'דגל: פקיסטן',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'דגל'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'דגל: פולין',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'דגל'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'דגל: סנט פייר ומיקלון',
+        ':pm:',
+        'דגל'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'דגל: איי פיטקרן',
+        ':pn:',
+        'דגל'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'דגל: פוארטו ריקו',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'דגל'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'דגל: השטחים הפלסטיניים',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'דגל'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'דגל: פורטוגל',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'דגל'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'דגל: פלאו',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'דגל'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'דגל: פרגוואי',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'דגל'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'דגל: קטאר',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'דגל'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'דגל: ראוניון',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'דגל'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'דגל: רומניה',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'דגל'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'דגל: סרביה',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'דגל'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'דגל: רוסיה',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'דגל'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'דגל: רואנדה',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'דגל'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'דגל: ערב הסעודית',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'דגל'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'דגל: איי שלמה',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'דגל'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'דגל: איי סיישל',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'דגל'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'דגל: סודן',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'דגל'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'דגל: שוודיה',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'דגל'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'דגל: סינגפור',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'דגל'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'דגל: סנט הלנה',
+        ':sh:',
+        'דגל'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'דגל: סלובניה',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'דגל'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'דגל: סבאלברד ויאן מאיין',
+        ':sj:',
+        'דגל'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'דגל: סלובקיה',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'דגל'
+    ],
+    '🇨🇶': [
+        'דגל: סרק',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'דגל'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'דגל: סיירה לאון',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'דגל'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'דגל: סן מרינו',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'דגל'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'דגל: סנגל',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'דגל'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'דגל: סומליה',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'דגל'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'דגל: סורינאם',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'דגל'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'דגל: דרום סודן',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'דגל'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'דגל: סאו טומה ופרינסיפה',
+        ':st:',
+        'דגל'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'דגל: אל סלבדור',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'דגל'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'דגל: סנט מארטן',
+        ':sx:',
+        'דגל'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'דגל: סוריה',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'דגל'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'דגל: אסוואטיני',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'דגל'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'דגל: טריסטן דה קונה',
+        ':ta:',
+        'דגל'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'דגל: איי טרקס וקייקוס',
+        ':tc:',
+        'דגל'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'דגל: צ׳אד',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'דגל'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'דגל: הטריטוריות הדרומיות של צרפת',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'דגל'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'דגל: טוגו',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'דגל'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'דגל: תאילנד',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'דגל'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'דגל: טג׳יקיסטן',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'דגל'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'דגל: טוקלאו',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'דגל'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'דגל: טימור-לסטה',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'דגל'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'דגל: טורקמניסטן',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'דגל'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'דגל: תוניסיה',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'דגל'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'דגל: טונגה',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'דגל'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'דגל: טורקיה',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'דגל'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'דגל: טרינידד וטובגו',
+        ':tt:',
+        'דגל'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'דגל: טובאלו',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'דגל'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'דגל: טייוואן',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'דגל'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'דגל: טנזניה',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'דגל'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'דגל: אוקראינה',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'דגל'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'דגל: אוגנדה',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'דגל'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'דגל: האיים המרוחקים הקטנים של ארה״ב',
+        ':um:',
+        'דגל'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'דגל: ארצות הברית',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'דגל'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'דגל: אורוגוואי',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'דגל'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'דגל: אוזבקיסטן',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'דגל'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'דגל: הוותיקן',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'דגל'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'דגל: סנט וינסנט והגרנדינים',
+        ':vc:',
+        'דגל'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'דגל: ונצואלה',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'דגל'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'דגל: איי הבתולה הבריטיים',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'דגל'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'דגל: איי הבתולה של ארצות הברית',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'דגל'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'דגל: וייטנאם',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'דגל'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'דגל: ונואטו',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'דגל'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'דגל: איי ווליס ופוטונה',
+        ':wf:',
+        'דגל'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'דגל: סמואה',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'דגל'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'דגל: קוסובו',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'דגל'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'דגל: תימן',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'דגל'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'דגל: מאיוט',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'דגל'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'דגל: דרום אפריקה',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'דגל'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'דגל: זמביה',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'דגל'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'דגל: זימבבואה',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'דגל'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'איש מטפס',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'טיפוס',
+        'מטפס'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'אישה מטפסת',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'טיפוס',
+        'מטפסת'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'מישהו מטפס',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'אדם',
+        'הר',
+        'טיפוס',
+        'טיפוס הרים',
+        'טיפוס סלעים',
+        'טיפוס על הר',
+        'מטפס',
+        'מטפסת'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'מירוצי סוסים',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'מירוץ',
+        'מרוץ סוסים',
+        'מרוצי סוסים',
+        'סוס',
+        'פרש',
+        'רוכב'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'גולש סקי',
+        ':skier:',
+        'ski',
+        'snow',
+        'גולש',
+        'ספורט',
+        'סקי',
+        'שלג'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'גולש סנובורד',
+        ':snowboarder:',
+        'גולש',
+        'סנובורד',
+        'ספורט',
+        'סקי',
+        'שלג'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'גבר משחק גולף',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'גולף'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'אישה משחקת גולף',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'גולף'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'שחקן גולף',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'גולף',
+        'הנפה',
+        'ירוק',
+        'מחבט',
+        'מסלול גולף',
+        'משחק',
+        'נושא כלים',
+        'ספורט',
+        'שחקן'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'גבר גולש',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'גלישה'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'אישה גולשת',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'גלים',
+        'גלישה',
+        'ים',
+        'לגלוש',
+        'ספורט'
+    ],
+    '🛶': [
+        'קאנו',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'חתירה',
+        'לחתור',
+        'סירה'
+    ],
+    '🛹': [
+        'סקייטבורד',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'גלגשת',
+        'סקטבורד'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'גולש גלים',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'אדם גולש על גלשן',
+        'גולש',
+        'גלים',
+        'גלישה',
+        'גלישת גלים',
+        'גלשן',
+        'חוף',
+        'ים',
+        'ספורט'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'גבר חותר בסירה',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'חתירה',
+        'סירה'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'אישה חותרת בסירה',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'חתירה',
+        'סירה',
+        'סירת משוטים'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'סירת משוטים',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'אגם',
+        'אדם בסירה',
+        'אדם חותר בסירת משוטים',
+        'דייג',
+        'חתירה',
+        'ים',
+        'משוטים',
+        'נהר',
+        'סירה',
+        'שייט'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'גבר שוחה',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'שוחה',
+        'שחייה',
+        'שחיין'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'אישה שוחה',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בריכה',
+        'לשחות',
+        'שוחה',
+        'שחיה',
+        'שחייה',
+        'שחיינית'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'שחיין',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'אדם שוחה',
+        'בריכה',
+        'גבר שוחה',
+        'טריאתלון',
+        'ים',
+        'סגנון חופשי',
+        'שוחה',
+        'שחייה'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'גבר מקפיץ כדור',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'כדור'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'אישה מקפיצה כדור',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'כדור',
+        'כדורסל',
+        'כדורסלנית',
+        'מכדררת'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'הקפצת כדור',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'ילד מכדרר כדורסל',
+        'ילד מקפיץ כדור',
+        'כדור',
+        'כדורסל',
+        'מקפיץ כדור',
+        'ספורט'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'גבר מרים משקולות',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'משקולות'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'אישה מרימה משקולות',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'מרימת משקולות',
+        'משקולות',
+        'מתעמלת'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'מרים משקולות',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'אימון',
+        'בודי בילדר',
+        'כושר',
+        'מרים',
+        'משקולות',
+        'משקולת',
+        'משקל',
+        'פיתוח גוף'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'גבר רוכב על אופניים',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'אופניים',
+        'איש',
+        'גבר',
+        'רוכב אופניים',
+        'רכיבה על אופניים'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'אישה רוכבת על אופניים',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'אופניים',
+        'אישה',
+        'ספורט',
+        'רוכבת אופניים',
+        'רכיבה על אופניים'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'רוכב אופניים',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אדם רוכב על אופניים',
+        'אופניים',
+        'ספורט',
+        'רוכב על אופניים',
+        'רכיבה',
+        'רכיבה על אופניים',
+        'רכיבת אופניים'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'גבר רוכב על אופני הרים',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'אופניים',
+        'איש',
+        'גבר',
+        'הרים',
+        'רוכב אופניים'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'אישה רוכבת על אופני הרים',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אופניים',
+        'אישה',
+        'הרים',
+        'רוכבת אופניים'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'רוכב אופני הרים',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'אדם',
+        'אופני הרים',
+        'אופניים',
+        'ספורט',
+        'ספורטאי',
+        'רוכב אופניים',
+        'רכיבה',
+        'רכיבה על אופני הרים',
+        'רכיבה על אופניים'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'גבר מבצע גלגלון',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'גבר',
+        'גלגלון',
+        'התעמלות',
+        'ילד עושה גלגלון',
+        'ספורט',
+        'פעילות',
+        'שמחה'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'אישה מבצעת גלגלון',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אקרובטיקה',
+        'גלגלון',
+        'התעמלות',
+        'ילדה עושה גלגלון',
+        'ספורט',
+        'עמידת ידיים',
+        'פעילות',
+        'שמחה'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'גלגלון',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'גלגול',
+        'הנאה',
+        'התעמלות',
+        'ילדה עושה גלגלון',
+        'ספורט',
+        'פעילות גופנית',
+        'שמחה'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'גברים מתאבקים',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'אדם',
+        'גברים',
+        'דו-קרב',
+        'היאבקות',
+        'התאבקות',
+        'זירת אגרוף',
+        'זירת התאבקות',
+        'טורניר היאבקות',
+        'קרב'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'נשים מתאבקות',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'האבקות',
+        'היאבקות',
+        'התאבקות',
+        'זירה',
+        'טורניר התאבקות',
+        'נשים',
+        'נשים בזירת התאגרפות',
+        'קרב'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'מתאבקים',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'גברים בזירת היאבקות',
+        'היאבקות',
+        'זירה',
+        'טורניר היאבקות',
+        'מתאבק',
+        'ספורט',
+        'קרב'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'גבר משחק כדור-מים',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'בריכה',
+        'גבר',
+        'כדור מים',
+        'ספורט מים',
+        'פולו מים'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'אישה משחקת כדור-מים',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'בריכה',
+        'כדור מים',
+        'כדור-מים',
+        'כדורמים',
+        'ספורט מים',
+        'פולו מים',
+        'שחייה'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'כדורמים',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'אדם משחק כדור-מים',
+        'בריכה',
+        'כדור מים',
+        'כדור-מים',
+        'ספורט',
+        'ספורט במים',
+        'ספורט מים',
+        'פולו מים',
+        'שחייה'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'גבר משחק כדוריד',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'גבר',
+        'גבר משחק כדור יד',
+        'כדור יד',
+        'כדוריד',
+        'ספורטאי'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'אישה משחקת כדור יד',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'אדם',
+        'אישה',
+        'כדור',
+        'כדור יד',
+        'כדור-יד',
+        'כדוריד',
+        'ספורט',
+        'ספורטאית',
+        'תפיסת כדור'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'כדוריד',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'אדם',
+        'הדיפת כדור',
+        'הטלת כדור',
+        'זריקת כדור',
+        'כדור',
+        'כדור יד',
+        'משחק כדור',
+        'ספורט',
+        'ספורטאי'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'גבר עושה ג׳גלינג',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איזון',
+        'איש',
+        'ג׳אגלינג',
+        'ג׳גלינג',
+        'גבר מלהטט',
+        'זריקת כדורים באוויר',
+        'להטוטנות',
+        'מולטי-טסקינג',
+        'עומס',
+        'ריבוי משימות'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'אישה עושה ג׳גלינג',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה מלהטטת',
+        'ג׳גלינג',
+        'להטוטנות',
+        'מולטי-טסקינג',
+        'עומס',
+        'ריבוי משימות'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'להטוטן',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'אדם עושה ג׳גלינג',
+        'איזון',
+        'ג׳גלינג',
+        'זריקת כדורים באוויר',
+        'להטוט',
+        'מולטי-טסק',
+        'מולטיטסקינג',
+        'מיומנות',
+        'ריבוי משימות'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'איש בתנוחת לוטוס',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'יוגה',
+        'לוטוס',
+        'מדיטציה'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'אישה בתנוחת לוטוס',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'יוגה',
+        'לוטוס',
+        'מדיטציה'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'מישהי בתנוחת לוטוס',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'אישה משלבת רגליים',
+        'זן',
+        'יוגה',
+        'ישיבת לוטוס',
+        'ישיבת מדיטציה',
+        'לוטוס',
+        'מדיטציה',
+        'מנוחה',
+        'רגליים משולבות',
+        'שילוב רגליים'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'גבר רץ',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'ממהר',
+        'מרוץ',
+        'מרתון',
+        'ריצה'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'אישה רצה',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'ממהרת',
+        'מרוץ',
+        'מרתון',
+        'ריצה'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'רץ',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'אדם רץ',
+        'איש רץ',
+        'במהירות',
+        'לרוץ',
+        'מהר',
+        'מרוץ',
+        'מרתון',
+        'ריצה',
+        'תנועה'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'גבר רץ: פונה ימינה',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'איש',
+        'גבר',
+        'גבר רץ',
+        'ימינה',
+        'ממהר',
+        'מרוץ',
+        'מרתון',
+        'פונה',
+        'ריצה'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'רקדן בלט',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'בלט',
+        'מחול',
+        'ריקוד',
+        'רקדנית'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'אישה רצה: פונה ימינה',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'אישה',
+        'אישה רצה',
+        'ימינה',
+        'ממהרת',
+        'מרוץ',
+        'מרתון',
+        'פונה',
+        'ריצה'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'רץ: פונה ימינה',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'אדם רץ',
+        'איש רץ',
+        'במהירות',
+        'ימינה',
+        'לרוץ',
+        'מהר',
+        'מרוץ',
+        'מרתון',
+        'פונה',
+        'ריצה',
+        'רץ',
+        'תנועה'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'איש רוקד',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'אדם',
+        'איש',
+        'דיסקו',
+        'סלסה',
+        'פלמנקו',
+        'רוקד',
+        'ריקוד',
+        'רקדן'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'רקדנית',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'אישה רוקדת',
+        'טנגו',
+        'לרקוד',
+        'מסיבה',
+        'סלסה',
+        'פלמנקו',
+        'רוקדת'
     ],
     '🤺': [
-        'Person Fencing',
+        'סייף',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'דקירה',
+        'סיף',
+        'ספורט'
     ],
     '🏆': [
-        'Trophy',
+        'גביע',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'אלוף',
+        'מקום ראשון',
+        'ניצחון',
+        'ספורט'
     ],
     '🏅': [
-        'Sports Medal',
+        'מדליית ספורט',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'מדליה',
+        'ניצחון',
+        'ספורט'
     ],
     '🥇': [
-        '1st Place Medal',
+        'מדליית זהב',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'הצטיינות',
+        'מקום ראשון'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'מדליית כסף',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'מקום שני'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'מדליית ארד',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'מקום שלישי'
     ],
     '⚽': [
-        'Football',
+        'כדורגל',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'כדור',
+        'ספורט'
     ],
     '⚾': [
-        'Baseball',
+        'כדור בסיס',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'בייסבול',
+        'כדור',
+        'ספורט'
     ],
     '🥎': [
-        'Softball',
+        'סופטבול',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'בייסבול',
+        'כדור',
+        'כפפה'
     ],
     '🏀': [
-        'Basketball',
+        'כדור סל',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'כדור',
+        'כדורסל',
+        'ספורט'
     ],
     '🏐': [
-        'Volleyball',
+        'כדורעף',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'כדור',
+        'משחק',
+        'ספורט'
     ],
     '🏈': [
-        'American Football',
+        'פוטבול אמריקאי',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'אמריקאי',
+        'כדור',
+        'ספורט',
+        'פוטבול'
     ],
     '🏉': [
-        'Rugby Football',
+        'כדור רוגבי',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'כדור',
+        'ספורט',
+        'רוגבי'
     ],
     '🎾': [
-        'Tennis',
+        'כדור טניס',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'טניס',
+        'כדור',
+        'מחבט',
+        'ספורט'
     ],
     '🥏': [
-        'Flying Disk',
+        'פריזבי',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'דיסק',
+        'צלחת מעופפת'
     ],
     '🎳': [
-        'Bowling',
+        'כדור באולינג',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'באולינג',
+        'כדור',
+        'כדורת',
+        'משחק',
+        'פינים'
     ],
     '🏏': [
-        'Cricket',
+        'קריקט',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'כדור',
+        'מחבט',
+        'משחק',
+        'ספורט'
     ],
     '🏑': [
-        'Field Hockey',
+        'הוקי שדה',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'הוקי',
+        'מחבט',
+        'ספורט',
+        'שדה'
     ],
     '🏒': [
-        'Ice Hockey',
+        'מקל ודיסקית של הוקי קרח',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'הוקי',
+        'מחבט',
+        'ספורט',
+        'קרח'
     ],
     '🥍': [
-        'Lacrosse',
+        'לקרוס',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'כדור',
+        'מקל',
+        'משחק רשת'
     ],
     '🏓': [
-        'Ping Pong',
+        'פינג פונג',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'טניס שולחן',
+        'כדור',
+        'מחבט',
+        'משחק'
     ],
     '🏸': [
-        'Badminton',
+        'בדמינטון',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'כדור נוצה',
+        'מחבט',
+        'רקטה'
     ],
     '🥊': [
-        'Boxing Glove',
+        'כפפת אגרוף',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'אגרוף',
+        'איגרוף',
+        'בוקס',
+        'כפפה'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'חליפת אומנויות לחימה',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'אמנויות לחימה',
+        'ג’ודו',
+        'חגורה שחורה',
+        'חליפה',
+        'טקוואנדו',
+        'ספורט',
+        'קראטה'
     ],
     '⛳': [
-        'Flag in Hole',
+        'דגל גולף',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'גולף',
+        'גומה',
+        'דגל',
+        'משחק'
     ],
     '⛸️': [
-        'Ice Skate',
+        'נעל החלקה על קרח',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'החלקה',
+        'נעל',
+        'קרח'
     ],
     '🎣': [
-        'Fishing',
+        'חכת דיג',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'דג',
+        'דיג',
+        'דייג',
+        'חכה'
     ],
     '🎽': [
-        'Running Shirt',
+        'חולצת ריצה',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'ג׳וגינג',
+        'חולצה',
+        'ספורט',
+        'ריצה'
     ],
     '🎿': [
-        'Skis',
+        'מגלשי סקי',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'מגלשיים',
+        'ספורט',
+        'סקי',
+        'שלג'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'מִזְחֶלֶת',
+        ':sled:',
+        'מזחלת',
+        'שלג'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'אבן קרלינג',
+        ':curling_stone:',
+        'אבן',
+        'משחק'
     ],
     '🎯': [
-        'Direct Hit',
+        'פגיעה בול',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'בול',
+        'בול פגיעה',
+        'חץ',
+        'מטרה',
+        'משחק',
+        'קליעה'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'כדור ביליארד',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        'ביליארד',
+        'כדור',
+        'משחק',
+        'סנוקר'
     ],
     '🎮': [
-        'Video Game Controller',
+        'משחק וידאו',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'ג׳ויסטיק',
+        'וידאו',
+        'מחשב',
+        'משחק',
+        'קונסולה',
+        'שלט משחק'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'פיון בשחמט',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'פיון',
+        'רגלי',
+        'שח',
+        'שחמט'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'חץ וקשת',
         ':arch:',
-        'Arch'
+        'Arch',
+        'גלגל המזלות',
+        'חץ',
+        'כלי נשק',
+        'קשת'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'שער כדורגל',
+        ':goal_net:',
+        'גול',
+        'מטרה',
+        'שער רשת'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'דרקון אדום מה-ג׳ונג',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'אדום',
+        'דרקון',
+        'דרקון אדום במה-ג׳ונג',
+        'מה-ג׳ונג',
+        'משחק'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'קלפי פרחים',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'יפני',
+        'משחק',
+        'קלף'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'קטר',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'מנוע',
+        'קיטור',
+        'רכבת',
+        'תחבורה'
     ],
     '🚃': [
-        'Railway Car',
+        'קרון רכבת',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'חשמלית',
+        'טרוליבוס',
+        'מכונית',
+        'נסיעה',
+        'רכבת'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'רכבת מהירה',
+        ':high_speed_train:',
+        'מהירות גבוהה',
+        'רכבת',
+        'שינקנסן'
     ],
     '🚅': [
-        'Bullet Train',
+        'רכבת מהירה עם חרטום בצורת קליע',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'מהירה',
+        'מהירות',
+        'רכבת',
+        'תחבורה'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'רכבת',
+        ':train:',
+        'פסי רכבת',
+        'תחבורה',
+        'תחבורה ציבורית'
     ],
     '🚇': [
-        'Underground',
+        'רכבת תחתית',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        'מטרו',
+        'סאבוויי',
+        'תחבורה'
     ],
     '🚈': [
-        'Light Rail',
+        'רכבת קלה',
         ':light_rail:',
-        'Train'
+        'Train',
+        'חדפס',
+        'קלה',
+        'רכבת',
+        'תחבורה'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'חשמלית',
+        ':tram:',
+        'רכבת',
+        'תחבורה'
     ],
     '🚝': [
-        'Monorail',
+        'רכבת עילית',
         ':monorail:',
-        'Train'
+        'Train',
+        'עילית',
+        'רכבת',
+        'תחבורה'
     ],
     '🚞': [
-        'Mountain Railway',
+        'רכבת בהרים',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'הרים',
+        'רכבת',
+        'רכבת הררית',
+        'תחבורה'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'קרון חשמלית',
+        ':tram_car:',
+        'חשמלית',
+        'קרון',
+        'רכבת',
+        'תחבורה'
     ],
     '🚌': [
-        'Bus',
+        'אוטובוס',
         ':bus:',
-        'Coach'
+        'Coach',
+        'כלי תחבורה',
+        'תחבורה',
+        'תחבורה ציבורית'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'אוטובוס מלפנים',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'אוטובוס',
+        'כלי תחבורה',
+        'תחבורה',
+        'תחבורה ציבורית'
     ],
     '🚎': [
-        'Trolleybus',
+        'אוטובוס חשמלי',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'אוטובוס',
+        'חשמלי',
+        'טראם',
+        'טרולי',
+        'תחבורה'
     ],
     '🚐': [
-        'Minibus',
+        'מיניבוס',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'ואן',
+        'כלי תחבורה',
+        'מונית שירות',
+        'תחבורה'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'אמבולנס',
+        ':ambulance:',
+        'הצלה',
+        'חירום',
+        'מגן דוד אדום',
+        'מד״א'
     ],
     '🚒': [
-        'Fire Engine',
+        'כבאית',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'הצלה',
+        'חירום',
+        'כיבוי אש',
+        'מכבי אש',
+        'שריפה'
     ],
     '🚓': [
-        'Police Car',
+        'ניידת משטרה',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'חירום',
+        'משטרה',
+        'ניידת',
+        'פשע'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'ניידת משטרה מלפנים',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'הצלה',
+        'חירום',
+        'משטרה',
+        'ניידת',
+        'פשע',
+        'רכב חירום'
     ],
     '🚕': [
-        'Taxi',
+        'מונית',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'טקסי',
+        'כלי תחבורה',
+        'תחבורה',
+        'תחבורה ציבורית'
     ],
     '🚖': [
-        'Taxi',
+        'מונית מלפנים',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'מונית',
+        'תחבורה'
     ],
     '🚗': [
-        'Automobile',
+        'מכונית',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'אוטו',
+        'ניסע',
+        'רכב',
+        'תחבורה'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'מכונית מלפנים',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'אוטו',
+        'מכונית',
+        'מכונית מקדימה',
+        'רכב',
+        'תחבורה'
     ],
     '🚚': [
-        'Delivery Truck',
+        'משאית',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'ואן',
+        'משלוח',
+        'רכב מסחרי',
+        'תחבורה'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'משאית מפרקית',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'העברות',
+        'טנדר',
+        'מובילים',
+        'משאית',
+        'משאית קטנה',
+        'סמי'
     ],
     '🚜': [
-        'Tractor',
+        'טרקטור',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'כלי רכב'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'טנדר',
+        ':pickup_truck:',
+        'אוטו',
+        'כלי רכב',
+        'מכונית',
+        'משאית קטנה',
+        'צעצוע',
+        'תחבורה'
     ],
     '🏎️': [
-        'Racing Car',
+        'מכונית מירוץ',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'מירוץ',
+        'מכונית',
+        'מרוץ',
+        'פורמולה'
     ],
     '🏍️': [
-        'Motorbike',
+        'אופנוע',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'דו גלגלי',
+        'דו-גלגלי',
+        'כלי רכב',
+        'תחרות'
     ],
     '🛵': [
-        'Motor Scooter',
+        'קטנוע',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'וספה'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'ריקשה ממונעת',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'אוטו ריקשה',
+        'טוק טוק',
+        'טוק-טוק'
     ],
     '🚲': [
-        'Bicycle',
+        'אופניים',
         ':bike:',
-        'Bike'
+        'Bike',
+        'אפניים',
+        'דו גלגלי',
+        'כלי רכב'
     ],
     '🛴': [
-        'Kick Scooter',
+        'קורקינט',
         ':kick_scooter:'
     ],
     '⛵': [
-        'Sailboat',
+        'סירת מפרש',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'יאכטה',
+        'ים',
+        'מפרש',
+        'מפרשית',
+        'סירה'
     ],
     '🚤': [
-        'Speedboat',
+        'סירת מירוץ',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'הפלגה',
+        'ים',
+        'מירוץ',
+        'סירה'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'ספינת נוסעים',
+        ':passenger_ship:',
+        'נוסעים',
+        'ספינה',
+        'קרוז',
+        'שיט',
+        'שיט תענוגות'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'מעבורת',
+        ':ferry:',
+        'אוניה',
+        'אונייה',
+        'אניה',
+        'נוסעים',
+        'ספינה'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'סירת מנוע',
+        ':motor_boat:',
+        'יאכטה',
+        'מנוע',
+        'סירה',
+        'סירת פאר',
+        'קרוז'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'ספינה',
+        ':cruise_ship:',
+        'אוניה',
+        'אונייה',
+        'כלי שיט',
+        'קרוז',
+        'שיט תענוגות'
     ],
     '✈️': [
-        'Airplane',
+        'מטוס',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'אווירון',
+        'ג׳מבו',
+        'טיסה'
+    ],
+    '🌁': [
+        'מזג אוויר ערפילי',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'מזג אוויר',
+        'ערפל'
+    ],
+    '🌉': [
+        'גשר בלילה',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'גשר',
+        'לילה',
+        'עיר'
+    ],
+    '🚙': [
+        'ג׳יפ',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        '4 על 4',
+        '4*4',
+        'רכב',
+        'תחבורה'
     ],
     '🛩️': [
-        'Small Airplane',
+        'מטוס קטן',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'טיסה',
+        'מטוס קל'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'מסוק',
+        ':helicopter:',
+        'הליקופטר',
+        'כלי תעופה'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'רכבל',
+        ':suspension_railway:',
+        'כבל',
+        'כלי רכב',
+        'כלי תחבורה',
+        'תלוי'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'קרון רכבל',
+        ':mountain_cableway:',
+        'סקי',
+        'רכבל'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'קרון רכבל קטן',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'רכבל'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'לוויין',
+        ':satellite:',
+        'חלל'
     ],
     '🚀': [
-        'Rocket',
+        'טיל',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'חלל',
+        'רקטה'
     ],
     '🛸': [
-        'Flying Saucer',
+        'צלחת מעופפת',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'חוצן',
+        'חוצנים',
+        'חייזרים',
+        'עב״מ'
     ],
     '🚉': [
-        'Train Station',
+        'תחנה',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'רכבת',
+        'תחבורה',
+        'תחנת רכבת'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'תחנת אוטובוס',
+        ':bus_stop:',
+        'אוטובוס',
+        'תחבורה',
+        'תחנה',
+        'תמרור'
     ],
     '🛣️': [
-        'Motorway',
+        'כביש מהיר',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'אוטוסטרדה',
+        'בינעירוני',
+        'כביש',
+        'מהיר'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'מסילת רכבת',
+        ':railway_track:',
+        'מסילה',
+        'רכבת'
     ],
     '🛫': [
-        'Airplane Departure',
+        'מטוס ממריא',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'המראה',
+        'המראות',
+        'המראנו',
+        'חופשה',
+        'מטוס',
+        'ממריא'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'מטוס נוחת',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'אווירון',
+        'בנחיתה',
+        'מטוס',
+        'נוחת',
+        'נוחתים',
+        'נחיתה'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'מפת יפן',
+        ':map_of_japan:',
+        'יפן',
+        'מפה'
     ],
     '⛰️': [
-        'Mountain',
-        ':mountain:'
+        'הר',
+        ':mountain:',
+        'גבוה'
+    ],
+    '🛘': [
+        'מפולת',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'אסון',
+        'הר',
+        'מפולת בוץ',
+        'מפולת שלגים',
+        'סכנה',
+        'סלעים',
+        'רעידת אדמה'
     ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'הר עם פסגה מושלגת',
+        ':snow_capped_mountain:',
+        'גבוה',
+        'הר',
+        'פסגות',
+        'קר',
+        'שלג'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'הר געש',
+        ':volcano:',
+        'התפרצות',
+        'לבה'
     ],
     '🗻': [
-        'Mount Fuji',
+        'הר פוג׳י',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'הר געש',
+        'יפן',
+        'פוג׳י'
     ],
     '🏕️': [
-        'Camping',
+        'מחנאות',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        'אוהל',
+        'טיול',
+        'מחנה',
+        'קמפינג'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'חוף עם שמשיה',
+        ':beach_with_umbrella:',
+        'חוף',
+        'חופשה',
+        'ים',
+        'קיץ',
+        'שמשיה'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'מדבר',
+        ':desert:',
+        'חם',
+        'יבש',
+        'צחיח',
+        'קקטוס'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'אי בודד',
+        ':desert_island:',
+        'דקל',
+        'הישרדות',
+        'חופש',
+        'ים'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'שמורת טבע',
+        ':national_park:',
+        'טבע',
+        'טיול',
+        'פארק'
     ],
     '🏟️': [
-        'Stadium',
+        'איצטדיון',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        'אצטדיון',
+        'ספורט'
     ],
     '🏛️': [
-        'Classical Building',
+        'מבנה קלאסי',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'אקרופוליס',
+        'ארכיאולוגיה',
+        'בניין',
+        'העת העתיקה',
+        'יוון העתיקה',
+        'מבנה',
+        'קלאסי'
     ],
     '🏗️': [
-        'Building Construction',
+        'עבודות בניין',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'בנייה',
+        'בניין',
+        'מנוף',
+        'עבודות',
+        'עגורן'
+    ],
+    '🧱': [
+        'לבנה',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'בלוקים',
+        'בריק',
+        'חומה',
+        'לבנים',
+        'מלט',
+        'קירות'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'בתים',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'בית',
+        'מבנים',
+        'שכונה'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'בית מוזנח',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'ישן',
+        'מוזנח',
+        'נטוש'
     ],
     '🏠': [
-        'Home',
+        'בית',
         ':home:',
-        'House Building'
+        'House Building',
+        'בית פרטי',
+        'בניין',
+        'וילה',
+        'מבנה',
+        'צמוד קרקע',
+        'קוטג׳'
     ],
     '🏡': [
-        'House With Garden',
+        'בית עם גינה',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'בית',
+        'בית פרטי',
+        'גינה',
+        'וילה',
+        'צמוד קרקע',
+        'קוטג׳'
     ],
     '🏢': [
-        'Office Building',
+        'בניין משרדים',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'בניין',
+        'משרדים'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'בית דואר ביפן',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'בניין',
+        'דואר יפן',
+        'יפן'
     ],
     '🏤': [
-        'Post Office',
+        'בית דואר',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'בניין',
+        'דואר',
+        'סניף דואר'
     ],
     '🏥': [
-        'Hospital',
+        'בית חולים',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'רופא',
+        'רפואה'
     ],
     '🏦': [
-        'Bank',
+        'בנק',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'בניין'
     ],
     '🏨': [
-        'Hotel',
+        'בית מלון',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'מלון',
+        'מלונאות',
+        'מלונות'
     ],
     '🏩': [
-        'Love Hotel',
+        'מלון אהבה',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'אהבה',
+        'בית מלון',
+        'מלון'
     ],
     '🏪': [
-        'Convenience Store',
+        'חנות נוחות',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24 שעות',
+        'חנות',
+        'מכולת',
+        'פיצוציה'
     ],
     '🏫': [
-        'School',
+        'בית ספר',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'בניין',
+        'לימודים',
+        'מבנה'
     ],
     '🏬': [
-        'Department Store',
+        'כלבו',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'חנות',
+        'סופר',
+        'קניון',
+        'קניות'
     ],
     '🏭': [
-        'Factory',
+        'מפעל',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'בית חרושת',
+        'ייצור',
+        'עבודה',
+        'תעשייה'
     ],
     '🏯': [
-        'Japanese Castle',
+        'טירה יפנית',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'אחוזה יפנית',
+        'ארמון',
+        'טירה',
+        'יפן'
     ],
     '🏰': [
-        'European Castle',
+        'טירה',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'ארמון',
+        'טירה אירופית'
     ],
     '💒': [
-        'Church Heart',
+        'חתונה',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'אהבה',
+        'אולם',
+        'אירוע',
+        'רומנטיקה'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'מגדל טוקיו',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'טוקיו',
+        'מגדל'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'פסל החירות',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'אמריקה',
+        'ניו יורק',
+        'ניו-יורק'
     ],
     '⛪': [
-        'Church Building',
+        'כנסייה',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'דת',
+        'נוצרי',
+        'נצרות'
     ],
     '🕌': [
-        'Mosque',
+        'מסגד',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'איסלם',
+        'דת',
+        'מוסלמי'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'מקדש הינדי',
+        ':hindu_temple:',
+        'דת',
+        'הודו',
+        'הינדואיזם',
+        'מקדש'
     ],
     '🕍': [
-        'Synagogue',
+        'בית כנסת',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'דת',
+        'יהדות',
+        'יהודי'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'מקדש שינטו',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'דת',
+        'יפן',
+        'מקדש',
+        'שינטו'
     ],
     '🕋': [
-        'Kaaba',
+        'כעבה',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'איסלם',
+        'דת',
+        'חאג׳',
+        'מוסלמי',
+        'מכה'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'נוף עירוני',
+        ':cityscape:',
+        'בניינים',
+        'גורדי שחקים',
+        'מבנים',
+        'מגדלים',
+        'עיר'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'שמשיה',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'חוף',
+        'ים',
+        'צל',
+        'קיץ'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'זריחה בהרים',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'בוקר',
+        'הרים',
+        'זריחה',
+        'נוף'
     ],
     '🌅': [
-        'Sunrise',
+        'זריחה',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'בוקר',
+        'ים',
+        'שמש'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'נוף עירוני בשעת בין-ערביים',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'בין-ערביים',
+        'בניינים',
+        'גורדי שחקים',
+        'מגדלים',
+        'עיר',
+        'שקיעה'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'שקיעה',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'בניינים',
+        'גורדי שחקים',
+        'מגדלים',
+        'עיר',
+        'ערב',
+        'שמש'
     ],
     '🌃': [
-        'Night with Stars',
+        'לילה עם כוכבים',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'בניינים',
+        'גורדי שחקים',
+        'לילה',
+        'עיר'
     ],
     '🗿': [
-        'Moai',
+        'פסל מאיי הפסחא',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'איי הפסחא',
+        'פנים',
+        'פסל',
+        'פרה היסטורי',
+        'פרצוף'
     ],
     '🌠': [
-        'Shooting Star',
+        'כוכב שביט',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'חלל',
+        'כוכב',
+        'כוכב נופל',
+        'שביט'
     ],
     '🌌': [
-        'Milky Way',
+        'שביל החלב',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'אסטרונומיה',
+        'חלל',
+        'כוכבים',
+        'שמיים'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'טקס ירח',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'חג',
+        'חגיגה',
+        'טקס',
+        'יפני',
+        'ירח'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        'בקתה',
+        ':hut:',
+        'ביקתה',
+        'ביתן עגול',
+        'יורט',
+        'צריף'
     ],
     '🎢': [
-        'Roller Coaster',
+        'רכבת הרים',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'לונה פארק'
     ],
     '🛝': [
-        'Playground Slide',
+        'מגלשה',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'גן משחקים',
+        'גן שעשועים',
+        'מגלשות',
+        'משחקי ילדים'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'שעון יד',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'יד',
+        'שעון'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'שעון מעורר',
+        ':alarm_clock:',
+        'מעורר',
+        'שעון'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'שעון עצר',
+        ':stopwatch:',
+        'סטופר',
+        'עצר',
+        'שעון'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'טיימר',
+        ':timer_clock:',
+        'בישול',
+        'זמן קצוב',
+        'שעון'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'שעון דקורטיבי',
+        ':mantelpiece_clock:',
+        'דקורטיבי',
+        'שעון'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'מצפן',
+        ':compass:',
+        'התמצאות',
+        'כיוון',
+        'מגנטי',
+        'ניווט',
+        'צפון'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'ג׳ויסטיק',
+        ':joystick:',
+        'מחשב',
+        'משחק',
+        'משחקי וידאו'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'מיקרופון אולפן',
+        ':studio_microphone:',
+        'אולפן',
+        'הקלטה',
+        'מוזיקה',
+        'מיקרופון',
+        'שירה'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'מחוון עוצמת קול',
+        ':level_slider:',
+        'מחוון',
+        'סאונד',
+        'סליידר',
+        'עוצמה',
+        'צליל',
+        'קול',
+        'רמה'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'כפתורי עוצמת קול',
+        ':control_knobs:',
+        'ווליום',
+        'כפתורים',
+        'מוזיקה',
+        'מוסיקה',
+        'סינתי',
+        'עוצמת קול',
+        'שליטה'
     ],
     '📻': [
-        'Radio',
+        'רדיו',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'מוזיקה',
+        'מוסיקה'
     ],
     '📱': [
-        'Mobile Phone',
+        'טלפון נייד',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'טלפון',
+        'נייד',
+        'סלולרי'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'טלפון נייד עם חץ',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'חץ',
+        'טלפון',
+        'נייד',
+        'סלולרי',
+        'שיחה נכנסת'
     ],
     '☎️': [
-        'Black Telephone',
+        'טלפון רגיל',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        'דבר איתי',
+        'דברי איתי',
+        'טלפון',
+        'לחייג',
+        'לצלצל',
+        'שיחה'
     ],
     '📞': [
-        'Telephone Receiver',
+        'שפופרת טלפון',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'אפרכסת',
+        'בשיחה',
+        'טלפון',
+        'שיחה',
+        'שפופרת'
     ],
     '📟': [
-        'Pager',
+        'איתורית',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'ביפר',
+        'זימונית'
     ],
     '📠': [
-        'Fax Machine',
+        'מכשיר פקס',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'פקס',
+        'פקסימיליה'
     ],
     '🔋': [
-        'Battery',
+        'סוללה',
         ':battery:',
         'AA Battery',
-        'Phone Battery'
+        'Phone Battery',
+        'בטריה',
+        'טעינה',
+        'לטעון',
+        'מצבר'
     ],
     '🔌': [
-        'Electric Plug',
+        'תקע חשמלי',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'חשמל',
+        'מתח',
+        'תקע'
     ],
     '💻': [
-        'Laptop',
+        'מחשב נייד',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +14322,909 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'אישי',
+        'לפטופ',
+        'מחשב',
+        'נייד',
+        'פי סי'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'מחשב שולחני',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'מחשב',
+        'מסך',
+        'נייח'
     ],
     '🖨️': [
-        'Printer',
+        'מדפסת',
         ':printer:',
-        'Device'
+        'Device',
+        'מחשב'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'מקלדת',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'לוח מקשים',
+        'מחשב'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'עכבר למחשב',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'מחשב',
+        'עכבר'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'גלגלת עכבר',
+        ':trackball:',
+        'גלגלת',
+        'מחשב',
+        'עכבר'
     ],
     '💽': [
-        'Computer Disk',
+        'דיסק',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'אופטי',
+        'דיסק קשיח',
+        'מחשב',
+        'מינידיסק',
+        'תקליטור'
     ],
     '💾': [
-        'Floppy Disk',
+        'דיסקט',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'מחשב',
+        'פלופי'
     ],
     '💿': [
-        'Optical Disk',
+        'דיסק אופטי',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'אופטי',
+        'דיסק',
+        'מחשב',
+        'תקליטור'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'אופטי',
+        'דיסק',
+        'מחשב',
+        'תקליטור'
     ],
     '🎥': [
-        'Movie Camera',
+        'מצלמת קולנוע',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'מסרטה',
+        'מצלמה',
+        'סרט',
+        'פילם',
+        'צילום',
+        'קולנוע'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'פילם',
+        ':film_frames:',
+        'סרט',
+        'צילום',
+        'קולנוע'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'מקרן קולנוע',
+        ':film_projector:',
+        'וידאו',
+        'מסרטה',
+        'מקרן',
+        'סרט',
+        'קולנוע'
     ],
     '📺': [
-        'Television',
+        'טלוויזיה',
         ':tv:',
-        'TV'
+        'TV',
+        'וידאו',
+        'מסך'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'מצלמה',
+        ':digital_camera:',
+        'וידאו',
+        'מצלמת כיס',
+        'צילום'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'מצלמה עם פלאש',
+        ':camera_flash:',
+        'הבזק',
+        'לצלם',
+        'מבזק',
+        'מצלמה',
+        'פלאש',
+        'צילום'
     ],
     '📹': [
-        'Video Camera',
+        'מצלמת וידאו',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'וידאו',
+        'מצלמה',
+        'צילום'
     ],
     '📼': [
-        'Videocassette',
+        'קלטת וידאו',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'וידאו',
+        'קלטת',
+        'קסטה'
     ],
     '💳': [
-        'Credit Card',
+        'כרטיס אשראי',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'אשראי',
+        'כסף',
+        'כרטיס',
+        'תשלום'
     ],
     '📧': [
-        'E-Mail',
+        'אימייל',
         ':email:',
-        'Email'
+        'Email',
+        'דוא״ל',
+        'דואר',
+        'דואר אלקטרוני',
+        'מכתב',
+        'מעטפה'
     ],
     '📨': [
-        'Incoming Envelope',
+        'מעטפה נכנסת',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'אימייל',
+        'דוא״ל נכנס',
+        'דואר',
+        'מכתב',
+        'מעטפה',
+        'נכנס',
+        'קבלה'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'מעטפה עם חץ',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'אימייל',
+        'דוא״ל',
+        'דואר אלקטרוני',
+        'חץ',
+        'מכתב',
+        'מעטפה',
+        'נשלח'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'מגש דואר יוצא',
+        ':outbox_tray:',
+        'דואר',
+        'יוצא',
+        'מגש',
+        'מכתב',
+        'נשלח',
+        'תיבה'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'מגש דואר נכנס',
+        ':inbox_tray:',
+        'דואר',
+        'מגש',
+        'מכתב',
+        'נכנס',
+        'קבלה',
+        'תיבה'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'תיבת דואר',
+        ':postbox:',
+        'דואר',
+        'מכתב'
     ],
     '📁': [
-        'File Folder',
+        'תיקיית מסמכים',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'מסמכים',
+        'תיקייה'
     ],
     '📂': [
-        'Open File Folder',
+        'תיקיית מסמכים פתוחה',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'מסמכים',
+        'פתוחה',
+        'תיקיה',
+        'תיקייה'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'כרטסת עם חוצצים',
+        ':card_index_dividers:',
+        'חוצצים',
+        'כרטיסיות',
+        'כרטסת'
     ],
     '📅': [
-        'Calendar',
+        'לוח שנה',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'יומן',
+        'תאריך'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'לוח שנה עם ספירלה',
+        ':spiral_calendar_pad:',
+        'לוח שנה',
+        'ספירלה'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'לוח שנה לתלישת דפים',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'יומן',
+        'לוח שנה',
+        'תאריך'
     ],
     '📈': [
-        'Chart Increasing',
+        'גרף עולה',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'גידול',
+        'גרף',
+        'למעלה',
+        'מגמה',
+        'נתונים',
+        'עולה',
+        'תרשים'
     ],
     '📉': [
-        'Chart Decreasing',
+        'גרף יורד',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'גרף',
+        'יורד',
+        'ירידה',
+        'מגמה',
+        'תרשים'
     ],
     '📊': [
-        'Bar Chart',
+        'תרשים עמודות',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'גרף',
+        'נתונים',
+        'עמודות',
+        'תרשים'
     ],
     '📌': [
-        'Pushpin',
+        'נעץ',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'סיכה'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'לוח כתיבה',
+        ':clipboard:',
+        'כתיבה',
+        'לוח',
+        'משימות',
+        'רשימה'
     ],
     '📍': [
-        'Round Pushpin',
+        'סיכה',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'מיקום',
+        'נעץ'
     ],
     '📎': [
-        'Paperclip',
+        'אטב נייר',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'מהדק'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'סרגל',
+        ':straight_ruler:',
+        'ישר',
+        'למדוד',
+        'מדידה'
     ],
     '📐': [
-        'Triangular Ruler',
+        'סרגל משולש',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'הנדסה',
+        'משולש',
+        'סרגל'
     ],
     '✂️': [
-        'Scissors',
+        'מספריים',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'גזירה',
+        'יצירה',
+        'לגזור'
     ],
     '✏️': [
-        'Pencil',
+        'עיפרון',
         ':pencil:',
-        'Lead Pencil'
+        'Lead Pencil',
+        'כלי כתיבה',
+        'לכתוב',
+        'עפרון',
+        'עפרונות'
     ],
     '✒️': [
-        'Black Nib',
+        'עט ציפורן שחור',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'דיו',
+        'עט',
+        'עט נובע',
+        'ציפורן'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'עט נובע',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'נובע',
+        'עט'
     ],
     '🖊️': [
-        'Pen',
+        'עט',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'כדורי'
     ],
     '🖌️': [
-        'Paintbrush',
+        'מכחול',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'ציור'
     ],
     '🖍️': [
-        'Crayon',
+        'צבע פנדה',
         ':crayon:',
-        'Lower Left Crayon'
+        'Lower Left Crayon',
+        'פנדה',
+        'צבע',
+        'ציור',
+        'קריון'
     ],
     '📝': [
-        'Memo',
+        'פתק תזכורת',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'עיפרון'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'סל ניירות',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        'אשפה',
+        'סל',
+        'פח'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'צלחת לוויין',
+        ':satellite_antenna:',
+        'אנטנה',
+        'לוויין',
+        'צלחת',
+        'תקשורת'
     ],
     '🔭': [
-        'Telescope',
+        'טלסקופ',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'כוכבים',
+        'מדע',
+        'מחקר',
+        'מצפה כוכבים',
+        'צפייה'
     ],
     '🔬': [
-        'Microscope',
+        'מיקרוסקופ',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'מדע',
+        'מחקר'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'תיבת דואר פתוחה עם דגלון למטה',
+        ':open_mailbox_lowered:',
+        'דואר',
+        'פתוחה',
+        'תיבת דואר'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'תיבת דואר פתוחה עם דגלון למעלה',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'דואר',
+        'פתוחה',
+        'תיבת דואר'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'תיבת דואר סגורה עם דגלון למטה',
+        ':closed_mailbox_lowered:',
+        'דואר',
+        'סגורה',
+        'תיבת דואר'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'תיבת דואר סגורה עם דגלון למעלה',
+        ':closed_mailbox_raised:',
+        'דואר',
+        'סגורה',
+        'תיבת דואר'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'עיתון',
+        ':newspaper:',
+        'חדשות',
+        'תקשורת'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'עיתון מגולגל',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'חדשות',
+        'מגולגל',
+        'עיתון'
     ],
     '📄': [
-        'Page Facing Up',
+        'דף עם הפנים כלפי מעלה',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'דף',
+        'דף כתוב',
+        'מסמך',
+        'נייר'
     ],
     '📜': [
-        'Scroll',
+        'מגילה',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'נייר',
+        'קלף'
     ],
     '📃': [
-        'Page with Curl',
+        'דף עם קצה מגולגל',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'דף',
+        'מגולגל',
+        'מסמך',
+        'נייר'
     ],
     '📓': [
-        'Notebook',
+        'מחברת',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        'יומן',
+        'ספרון'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'מחברת עם כריכה מעוטרת',
+        ':notebook_decorative_cover:',
+        'יומן',
+        'כריכה',
+        'כתיבה',
+        'מחברת',
+        'ספר'
     ],
     '📕': [
-        'Closed Book',
+        'ספר סגור',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'לימודים',
+        'סגור',
+        'ספר'
     ],
     '📖': [
-        'Open Book',
+        'ספר פתוח',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'ספר',
+        'פתוח',
+        'קורא'
     ],
     '📗': [
-        'Green Book',
+        'ספר ירוק',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'ספר'
     ],
     '📘': [
-        'Blue Book',
+        'ספר כחול',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'כחול',
+        'ספר'
     ],
     '📙': [
-        'Orange Book',
+        'ספר כתום',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'כתום',
+        'לקרוא',
+        'ספר',
+        'ספריה',
+        'קריאה'
     ],
     '📚': [
-        'Books',
+        'ספרים',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'לימודים',
+        'ספר',
+        'קריאה'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'קלפי עם פתק הצבעה',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'בחירות',
+        'הצבעה',
+        'פתק',
+        'קלפי'
     ],
     '🗄️': [
-        'File Cabinet',
+        'מגירות מסמכים',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'ארון',
+        'מגירות',
+        'מסמכים',
+        'תיוק'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'קופסת תיוק כרטיסיות',
+        ':card_file_box:',
+        'כרטיסיות',
+        'קופסה',
+        'תיוק'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'אטבי נייר מחוברים',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אטבי נייר',
+        'מהדקים',
+        'מחוברים'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'טביעות רגל',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'כפות רגליים',
+        'עקבות'
     ],
     '👓': [
-        'Glasses',
+        'משקפיים',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'עיניים'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        'משקפי שמש',
+        ':sunglasses:',
+        'משקפיים',
+        'שמש'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'משקפי שחייה',
+        ':goggles:',
+        'משקפי מגן',
+        'משקפיים',
+        'משקפת',
+        'סקי'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'חלוק מעבדה',
+        ':lab_coat:',
+        'חוקר',
+        'מדען',
+        'רופא'
     ],
     '👔': [
-        'Necktie',
+        'חולצה עם עניבה',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'בגד',
+        'חולצה',
+        'מחויט',
+        'עניבה',
+        'עסקי'
     ],
     '👕': [
-        'T-Shirt',
+        'חולצת טי',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'בגד',
+        'חולצה',
+        'חולצת טריקו',
+        'טי שירט',
+        'טי-שירט',
+        'קצרה'
     ],
     '👖': [
-        'Jeans',
+        'מכנסי ג׳ינס',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'בגד',
+        'ג׳ינס',
+        'מכנסיים'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'צעיף',
+        ':scarf:',
+        'חורף',
+        'צוואר'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        'כפפות',
+        ':gloves:',
+        'יד',
+        'כפפה'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        'מעיל',
+        ':coat:',
+        'ג׳קט',
+        'ז׳קט',
+        'חורף',
+        'קר'
     ],
     '🧦': [
-        'Socks',
+        'גרביים',
         ':socks:'
     ],
     '👗': [
-        'Dress',
+        'שמלה',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'בגד',
+        'חגיגית',
+        'יפה'
     ],
     '👘': [
-        'Kimono',
+        'קימונו',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'בגד',
+        'יפן',
+        'יפני',
+        'מסורתי'
     ],
     '👙': [
-        'Bikini',
+        'ביקיני',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'בגד',
+        'ים',
+        'קיץ'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'בגד ים שלם',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'בגד ים',
+        'בגד רחצה',
+        'ים',
+        'שחייה',
+        'שלם'
     ],
     '👚': [
-        'Womans Clothes',
+        'חולצת אישה',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'אישה',
+        'בגד',
+        'חולצה'
     ],
     '👛': [
-        'Purse',
+        'ארנק',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'כסף',
+        'מטבעות'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'תיק יד',
+        ':handbag:',
+        'אקססוריז',
+        'ארנק',
+        'ביגוד'
     ],
     '👝': [
-        'Clutch Bag',
+        'תיק ערב',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'אקססוריז',
+        'פאוץ׳',
+        'תיק',
+        'תיק קלאץ׳'
     ],
     '🎒': [
-        'Backpack',
+        'ילקוט',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'בית ספר',
+        'לימודים',
+        'תיק',
+        'תיק גב'
     ],
     '👞': [
-        'Mans Shoe',
+        'נעל של גבר',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'גבר',
+        'נעל'
     ],
     '👟': [
-        'Athletic Shoe',
+        'נעל ריצה',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'אצן',
+        'נעל',
+        'סניקרס',
+        'ספורט',
+        'ריצה'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'נעלי הליכה',
+        ':hiking_boot:',
+        'הליכה',
+        'טיול',
+        'טרק',
+        'מחנאות',
+        'נעליים',
+        'נעליים גבוהות'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'נעל שטוחה',
+        ':flat_shoe:',
+        'נעלי בובה',
+        'נעלי בלט',
+        'נעלי סירה'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'נעל עקב גבוה',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'אופנה',
+        'אישה',
+        'נעל',
+        'עקב'
     ],
     '👡': [
-        'Womans Sandal',
+        'סנדל של אישה',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'אישה',
+        'סנדל',
+        'עקב',
+        'קיץ'
     ],
     '👢': [
-        'Womans Boots',
+        'מגף של אישה',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'אישה',
+        'חורף',
+        'מגף',
+        'נעליים',
+        'קניות'
     ],
     '👑': [
-        'Crown',
+        'כתר',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +15232,537 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'מלך',
+        'מלכה'
     ],
     '👒': [
-        'Hat',
+        'כובע של אישה',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'אישה',
+        'כובע',
+        'קיץ',
+        'קיצי'
     ],
     '🎩': [
-        'Top Hat',
+        'מגבעת צילינדר',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'ביגוד',
+        'גבר',
+        'כובע',
+        'מגבעת',
+        'מהודר',
+        'צילינדר',
+        'קוסם'
     ],
     '🎓': [
-        'Graduation Cap',
+        'כובע סיום לימודים',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'אוניברסיטה',
+        'אקדמיה',
+        'דיפלומה',
+        'כובע',
+        'תעודה'
     ],
     '🧢': [
-        'Billed Cap',
+        'כובע מצחייה',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'בייסבול',
+        'כובע',
+        'מצחיה'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'קסדה עם צלב לבן',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'בטיחות',
+        'קסדה',
+        'קסדת בטיחות'
     ],
     '💼': [
-        'Briefcase',
+        'תיק מסמכים',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'מזוודה',
+        'מסמכים',
+        'עסקים',
+        'תיק'
     ],
     '🎖️': [
-        'Military Medal',
+        'מדליה צבאית',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'גבורה',
+        'גיבור',
+        'מדליה',
+        'עיטור',
+        'צבא'
     ],
     '📿': [
-        'Prayer Beads',
+        'מחרוזת תפילה',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'דת',
+        'מחרוזת',
+        'מסבחה',
+        'סביחה',
+        'שרשרת',
+        'תפילה'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'סרט הזדהות',
+        ':reminder_ribbo:',
+        'זיכרון'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'מסיכת צלילה',
+        ':diving_mask:',
+        'לצלול',
+        'צלילה',
+        'שנורקל'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'אפוד בטיחות',
+        ':safety_vest:',
+        'אפוד',
+        'בטיחות',
+        'חירום',
+        'חליפת הצלה'
     ],
     '🥻': [
-        'Sari',
+        'סארי',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'בגד',
+        'הודו'
     ],
     '🩲': [
-        'Briefs',
+        'תחתונים',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'בגד ים',
+        'בגד רחצה',
+        'הלבשה תחתונה',
+        'תחתון'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'מכנסיים קצרים',
+        ':shorts:',
+        'בגד ים',
+        'בגד רחצה',
+        'הלבשה תחתונה',
+        'מכנס קצר',
+        'תחתונים'
     ],
     '🛼': [
-        'Roller Skate',
+        'גלגיליות',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'החלקה',
+        'סקטים'
     ],
     '🩴': [
-        'Flip Flop',
+        'כפכפי אצבע',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'כפכפים',
+        'נעלי אצבע',
+        'קיץ'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'קסדה צבאית',
+        ':military_helmet:',
+        'חייל',
+        'חיילים',
+        'צבא',
+        'צה״ל',
+        'קסדה',
+        'קפלס״ט',
+        'קפלסט'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'נעלי בלט',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'בלט',
+        'בלרינה',
+        'נעליים',
+        'ריקוד'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'קביים',
+        ':crutch:',
+        'מגבלה',
+        'מקל',
+        'נכות',
+        'עזרה',
+        'פצוע',
+        'פציעה',
+        'צליעה',
+        'קב'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'יד מנופפת',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'ביי',
+        'היי',
+        'יד',
+        'כיף',
+        'להתראות',
+        'מנופפת',
+        'שלום'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'כף יד פתוחה מורמת',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'חמסה',
+        'יד',
+        'כיף',
+        'מורמת',
+        'עצור',
+        'פתוחה'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'גב יד פרוש',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'אהלן',
+        'גב יד',
+        'חמסה',
+        'כיף',
+        'כלפי מעלה',
+        'עצור',
+        'שלום'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'כף יד מורמת',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'חמסה',
+        'יד',
+        'כיף',
+        'מורמת',
+        'עצור'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'הצדעה וולקנית',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'אצבעות',
+        'ברכת וולקנים',
+        'ברכת כהנים',
+        'וולקן',
+        'וולקנים',
+        'יד',
+        'ספוק'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'יד מסמנת שהכל בסדר',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'ok',
+        'אוקיי',
+        'אחלה',
+        'אישור',
+        'בסדר',
+        'הבנתי',
+        'יד',
+        'מעולה',
+        'סבבה',
+        'צביטה'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'אצבעות מסמנות ניצחון',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'אצבעות',
+        'וי',
+        'יד',
+        'ניצחון',
+        'פיס'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'יד מחזיקה אצבעות',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'אצבעות',
+        'בהצלחה',
+        'מחזיק'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'בוהן, אצבע וזרת מורמות',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'אהבה',
+        'אצבע וזרת מורמות',
+        'בוהן',
+        'יד',
+        'רוק אנד רול'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'יד מסמנת קרניים',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'אצבע מורה',
+        'אצבעות',
+        'זרת',
+        'יד',
+        'יד מסמנת קרניים באצבע מורה ובזרת',
+        'מטאל',
+        'קרניים',
+        'רוק אנד רול',
+        'רוק-אנ׳-רול'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'יד מסמנת ’תתקשר אליי’',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'יד',
+        'לגלוש',
+        'תתקשר',
+        'תתקשר אליי'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'יד צובטת',
+        ':pinching_hand:',
+        'בכמות קטנה',
+        'טיפונת',
+        'מעט',
+        'צביטה',
+        'קטן',
+        'קצת',
+        'תנועת צביטה'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'גב יד מצביעה שמאלה',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'אצבע',
+        'יד',
+        'להצביע',
+        'מצביעה',
+        'צד שמאל',
+        'שמאלה'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'גב יד מצביעה ימינה',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'אצבע',
+        'יד',
+        'ימינה',
+        'להצביע',
+        'מצביעה',
+        'צד ימין'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'גב יד מצביעה למעלה',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'אצבע',
+        'יד',
+        'להצביע',
+        'למעלה',
+        'מצביעה',
+        'מקום ראשון'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'גב יד מצביעה למטה',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'אצבע',
+        'יד',
+        'כאן',
+        'להצביע',
+        'למטה',
+        'מצביעה'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'יד מצביעה למעלה',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'אצבע',
+        'הכי טוב',
+        'יד',
+        'להצביע',
+        'למעלה',
+        'מצביעה',
+        'מקום ראשון'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'אצבע משולשת',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
         'Reversed Hand with Middle Finger Extended'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'אגודל למעלה',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        'אגודל',
+        'אהבתי',
+        'אישור',
+        'טוב',
+        'כן',
+        'לייק',
+        'למעלה',
+        'מעולה',
+        'מצוין',
+        'סבבה'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'אגודל למטה',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        'בוז',
+        'לא אהבתי',
+        'לא טוב',
+        'למטה',
+        'ממש לא',
+        'נגד',
+        'רע'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'אגרוף מורם',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'אגרוף',
+        'אלימות',
+        'התנגדות',
+        'טוק טוק',
+        'כוח',
+        'כח',
+        'מכה'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'מכת אגרוף',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'אגרוף',
+        'אלימות',
+        'בוקס',
+        'כוח',
+        'כועס',
+        'מכה'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'יד קמוצה שמאלה',
+        ':left_fist_bump:',
+        'אגרוף',
+        'בוקס',
+        'שמאלה'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'יד קמוצה ימינה',
+        ':right_fist:bump:',
+        'אגרוף',
+        'בוקס',
+        'ימינה'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'יד מסמנת רק רגע',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'אצבעות',
+        'כף יד',
+        'סבלנות',
+        'רגע',
+        'רק רגע',
+        'תיכף'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'מחיאות כפיים',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'הדרן',
+        'ידיים',
+        'כל הכבוד',
+        'כפיים'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'כפות ידיים מורמות',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +15771,559 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'ברכה',
+        'הידד',
+        'כפות ידיים',
+        'נחת',
+        'סימן',
+        'שמחה'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'כפות ידיים פתוחות',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'חיבוק',
+        'ידיים פתוחות',
+        'קבלה'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'כפות ידיים מוצמדות ופונות כלפי מעלה',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'דועא',
+        'כפות ידיים במחוות תפילה',
+        'תפילה'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'לחיצת יד',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'הסכם',
+        'עסקה',
+        'פגישה'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'כפות ידיים מוצמדות',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'בבקשה',
+        'כפות ידיים',
+        'מתחנן',
+        'נמסטה',
+        'נמסקר',
+        'סימן ידיים',
+        'תודה',
+        'תפילה'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'יד כותבת',
+        ':writing_hand:',
+        'יד',
+        'כותבת',
+        'כתב יד',
+        'כתיבה',
+        'לכתוב'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'יד פונה ימינה',
+        ':rightwards_hand:',
+        'יד',
+        'ימינה',
+        'לחיצת יד',
+        'נעים להכיר'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'יד פונה שמאלה',
+        ':leftwards_hand:',
+        'יד',
+        'לחיצת יד',
+        'נעים להכיר',
+        'שמאלה'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'כף יד פונה למטה',
+        ':palm_down_hand:',
+        'לא משנה',
+        'להפיל',
+        'לך מפה',
+        'עזרה',
+        'קישטה'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'כף יד פונה למעלה',
+        ':palm_up_hand:',
+        'בוא הנה',
+        'בקשה',
+        'הושטת יד',
+        'הצעה',
+        'לתפוס',
+        'תפיסה'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'קליק באצבעות',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'אהבה',
+        'אצבעות',
+        'יאללה',
+        'יקר',
+        'כסף',
+        'לצרוד'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'אצבע מצביעה',
+        ':index_pointing_at_the_viewer:',
+        'אצבע',
+        'את',
+        'אתה',
+        'הצבעה עליך',
+        'להצביע',
+        'מצביע'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'סימן לב עם הידיים',
         ':heart_hands:',
-        'Love'
+        'Love',
+        'אהבה',
+        'אוהבים',
+        'ידיים לב',
+        'לב'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'יד עושה שריר',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'זרוע',
+        'חזק',
+        'יד',
+        'כוח',
+        'כושר',
+        'לעשות שריר',
+        'שריר'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'רגל',
+        ':leg:',
+        'איבר',
+        'בעיטה',
+        'גפיים'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'כף רגל',
+        ':foot:',
+        'בעיטה',
+        'רגל'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'אוזן',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'הקשבה',
+        'כולי אוזן',
+        'להקשיב',
+        'לשמוע',
+        'צליל'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'אף',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'להריח',
+        'ריח'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'אוזן עם מכשיר שמיעה',
+        ':ear_with_hearing_aid:',
+        'אובדן שמיעה',
+        'מכשיר שמיעה',
+        'נגישות',
+        'קשיי שמיעה'
     ],
     '🧠': [
-        'Brain',
+        'מוח',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'אינטליגנציה',
+        'שכל'
     ],
     '🦷': [
-        'Tooth',
+        'שן',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'רופא שיניים',
+        'שיניים'
     ],
     '👀': [
-        'Eyes',
+        'עיניים',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'חיפוש',
+        'להסתכל',
+        'לחפש',
+        'לצפות',
+        'לראות',
+        'מחפש'
     ],
     '👁️': [
-        'Eye',
+        'עין',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'גוף האדם',
+        'להסתכל',
+        'לצפות',
+        'לראות'
     ],
     '👅': [
-        'Tongue Out',
+        'לשון',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'גוף האדם',
+        'ליקוק',
+        'ללקק',
+        'לק'
     ],
     '👄': [
-        'Mouth',
+        'פה',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'ליפסטיק',
+        'נשיקה',
+        'שפתיים'
     ],
     '🫦': [
-        'Biting Lip',
+        'לנשוך שפתיים',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'דואג',
+        'חרדה',
+        'לא נוח',
+        'לפלרטט',
+        'סקסי',
+        'עצבים',
+        'עצבנות',
+        'פה'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'לב',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'דופק',
+        'מרכז',
+        'פעימות לב'
     ],
     '🫁': [
-        'Lungs',
+        'ריאות',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'מערכת הנשימה',
+        'נשימה',
+        'ריאה'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'זרוע מכנית',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'נגישות',
+        'פרוטזה',
+        'תותב',
+        'תותבת'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'רגל מכנית',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'נגישות',
+        'פרוטזה',
+        'תותב',
+        'תותבת'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'מריחת לק',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'טיפוח',
+        'לק',
+        'מניקור',
+        'מריחת לק על ציפורניים',
+        'ציפורניים',
+        'קוסמטיקה'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        'יד מצלמת סלפי',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'טלפון',
+        'מצלמה',
+        'סלפי',
+        'צילום',
+        'שיחת וידאו'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'יד דוחפת ימינה',
+        ':rightwards_pushing_hand:',
+        'דחיפה',
+        'חסימה',
+        'יד',
+        'כיף',
+        'לך מפה',
+        'סירוב',
+        'עד כאן'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'יד דוחפת שמאלה',
+        ':leftwards_pushing_hand:',
+        'דחיפה',
+        'חסימה',
+        'יד',
+        'כיף',
+        'לדחוף',
+        'לחכות',
+        'לך מפה',
+        'לסרב',
+        'סירוב',
+        'עד כאן',
+        'עצור'
+    ],
+    '🫆': [
+        'טביעת אצבע',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'אבטחה',
+        'זהות',
+        'זיהוי',
+        'זיהוי פלילי',
+        'טביעות אצבע'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'גוש קקי',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'מגעיל',
+        'מסריח',
+        'צואה',
+        'קקי'
     ],
     '💋': [
-        'Kiss Mark',
+        'סימן נשיקה',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'אהבה',
+        'נשיקה',
+        'שפתיים'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'עצם',
+        ':bone:',
+        'כלב',
+        'עצמות',
+        'שלד'
     ],
     '🧳': [
-        'Luggage',
+        'מזוודה',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'כבודה',
+        'מזוודות',
+        'מטען',
+        'נסיעות'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'מטריה סגורה',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'גשם',
+        'חורף',
+        'מטריה'
     ],
     '☂️': [
-        'Umbrella',
+        'מטריה',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'גשם',
+        'חורף',
+        'מטרייה'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'מטריה עם טיפות גשם',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'גשם',
+        'חורף',
+        'מטריה'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'חוט',
+        ':spool_of_thread:',
+        'מחט',
+        'סליל',
+        'תפירה'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'צמר',
+        ':ball_of_yarn:',
+        'כדור צמר',
+        'סריגה',
+        'קרושה'
     ],
     '💄': [
-        'Lipstick',
+        'שפתון',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'איפור',
+        'אישה',
+        'טיפוח',
+        'יופי',
+        'קוסמטיקה'
     ],
     '💍': [
-        'Ring',
+        'טבעת',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'אירוסין',
+        'חתונה',
+        'יהלום',
+        'נישואין',
+        'רומנטיקה',
+        'תכשיט'
     ],
     '💎': [
-        'Gem stone',
+        'יהלום',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'רומנטיקה',
+        'תכשיט'
     ],
     '💥': [
-        'Collision Symbol',
+        'פיצוץ',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'בום',
+        'פצצה'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'כוכב נע במעגל',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'כוכב',
+        'כוכב במעגל',
+        'סחרחורת',
+        'קומיקס'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'טיפות זיעה',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'זיעה',
+        'טיפה',
+        'טיפות',
+        'מים'
     ],
     '💨': [
-        'Dashing Away',
+        'ענן בתנועה מהירה',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'מהר',
+        'ענן',
+        'ענן עשן',
+        'פלוץ',
+        'רוח',
+        'ריצה'
     ],
     '🌬️': [
-        'Wind Face',
+        'פני רוח נושבת',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'נושבת',
+        'פנים',
+        'רוח'
     ],
     '🐾': [
-        'Paw Prints',
+        'טביעות רגל של חיה',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'טביעות רגל',
+        'כפות רגל',
+        'עקבות'
     ],
     '🕸️': [
-        'Spider Web',
+        'קורי עכביש',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'עכביש',
+        'קורים'
     ],
     '🦠': [
-        'Microbe',
+        'מיקרוב',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +16331,23 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'אמבה',
+        'וירוס',
+        'חיידק',
+        'מיקרואורגניזם'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        'זר פרחים',
+        ':bouquet_of_flowers:',
+        'זר',
+        'מזל טוב',
+        'פרחים',
+        'רומנטי',
+        'רומנטיקה'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'גלובוס עם אירופה ואפריקה',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +16355,29 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'אירופה',
+        'אפריקה',
+        'גלובוס',
+        'כדור הארץ',
+        'עולם'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'גלובוס עם אמריקה',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'אמריקה',
+        'גלובוס',
+        'כדור הארץ',
+        'עולם'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'גלובוס עם אסיה ואוסטרליה',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,606 +16385,1002 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'אוסטרליה',
+        'אסיה',
+        'גלובוס',
+        'כדור הארץ'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'גלובוס עם קווי אורך ורוחב',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'גלובוס',
+        'כדור הארץ',
+        'קווי אורך',
+        'קווי רוחב'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'ירח חדש',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'חושך',
+        'חלל',
+        'חשוך',
+        'ירח',
+        'מולד'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'סהר ירח מתמלא',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'חלל',
+        'ירח',
+        'סהר'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'חצי ירח מתמלא',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ירח',
+        'ירח רבעון ראשון',
+        'רבעון',
+        'שבוע ראשון'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'ירח כמעט מלא',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'חלל',
+        'ירח'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'ירח מלא',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'חלל',
+        'ירח',
+        'מילוא',
+        'שמיים'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'ירח מתחיל להתרוקן',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'חלל',
+        'ירח',
+        'סהר'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'חצי ירח מתרוקן',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'חצי ירח',
+        'ירח',
+        'ירח רבעון אחרון',
+        'רבעון',
+        'שבוע אחרון'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'סהר ירח מתרוקן',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'חלל',
+        'ירח',
+        'סהר'
     ],
     '🌙': [
-        'Crescent Moon',
+        'סהר',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ירח'
     ],
     '🌚': [
-        'New Moon with Face',
+        'פני ירח חדש',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ירח',
+        'פנים'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'פני ירח מלא',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'ירח',
+        'מלא',
+        'פנים'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'פני סהר מתמלא',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'ירח',
+        'סהר',
+        'פנים'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'פני סהר מתרוקן',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'ירח',
+        'סהר',
+        'פנים'
     ],
     '🌞': [
-        'Sun with Face',
+        'פני שמש',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'חם',
+        'חמה',
+        'פנים',
+        'קיץ',
+        'שמש'
     ],
     '☀️': [
-        'Sun',
+        'שמש',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'אור',
+        'חום',
+        'חם',
+        'קיץ'
     ],
     '⭐': [
-        'Star',
+        'כוכב',
         ':star:',
         'White Medium Star',
         ':yellow:'
     ],
     '🌟': [
-        'Glowing Star',
+        'כוכב זוהר',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'זוהר',
+        'כוכב',
+        'מנצנץ'
     ],
     '☁️': [
-        'Cloud',
+        'ענן',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'מזג אוויר',
+        'מעונן'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'שמש מאחורי ענן',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'מעונן',
+        'ענן',
+        'שמש'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'ענן עם ברק וגשם',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'ברק',
+        'גשם',
+        'חורף',
+        'סופה',
+        'ענן'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'שמש מאחורי ענן קטן',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'מזג אוויר',
+        'מעונן',
+        'ענן',
+        'שמש'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'שמש מאחורי ענן גדול',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'מעונן',
+        'ענן',
+        'שמש'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'שמש מאחורי ענן עם גשם',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'גשם',
+        'חורף',
+        'מעונן חלקית',
+        'ענן',
+        'שמש'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'ענן עם גשם',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'גשום',
+        'גשם',
+        'חורף',
+        'ענן'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'ענן עם שלג',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'חורף',
+        'ענן',
+        'שלג'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'ענן עם ברק',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'ברק',
+        'חורף',
+        'ענן'
     ],
     '🌪️': [
-        'Tornado',
+        'טורנדו',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'סופה',
+        'סערה',
+        'רוח'
     ],
     '🌫️': [
-        'Fog',
+        'ערפל',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'מזג אוויר',
+        'מעונן',
+        'ענן'
     ],
     '🌈': [
-        'Rainbow',
+        'קשת בענן',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'בי',
+        'גאווה',
+        'גיי',
+        'גשם',
+        'טרנס',
+        'להט״ב',
+        'לסבית',
+        'קשת'
     ],
     '❄️': [
-        'Snowflake',
+        'פתית שלג',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'חורף',
+        'פתית',
+        'שלג'
     ],
     '🌀': [
-        'Cyclone',
+        'הוריקן',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'מסתובב',
+        'מסתלסל',
+        'ספירלה',
+        'ציקלון'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'ברק',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'חשמל',
+        'מתח גבוה',
+        'סכנה'
     ],
     '☃️': [
-        'Snowman',
+        'איש שלג',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'חורף',
+        'שלג'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'איש שלג בלי שלג',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'איש שלג',
+        'חורף'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'שביט',
+        ':comet:',
+        'חלל',
+        'כוכב שביט',
+        'מטאור'
     ],
     '🔥': [
-        'Fire',
+        'אש',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'דליקה',
+        'להבה',
+        'שלהבת',
+        'שריפה'
     ],
     '💧': [
-        'Droplet',
+        'טיפה',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'דמעה',
+        'מזג אוויר',
+        'מזג האוויר',
+        'מים',
+        'קור',
+        'קר'
     ],
     '✨': [
-        'Sparkles',
+        'נצנוץ',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        'כוכב',
+        'כוכבים',
+        'נצנוצים'
+    ],
+    '🫟': [
+        'כתם',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'התזה',
+        'נשפך',
+        'צבע',
+        'רבב'
     ],
     '🌊': [
-        'Water Wave',
+        'גל',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'ים',
+        'סערה'
     ],
     '🎄': [
-        'Christmas Tree',
+        'עץ אשוח מקושט',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'אשוח',
+        'חג המולד',
+        'כריסמס',
+        'מקושט'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'מנורת דלעת',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'אור',
+        'דלעת',
+        'האלווין',
+        'ליל כל הקדושים',
+        'מנורה'
     ],
     '🌻': [
-        'Sunflower',
+        'חמניה',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'אור',
+        'פרח',
+        'שמש'
     ],
     '🌼': [
-        'Blossom',
+        'פריחה',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'אביב',
+        'חרצית',
+        'פרח',
+        'שינן'
     ],
     '🌷': [
-        'Tulip',
+        'צבעוני',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'הולנד',
+        'טוליפ',
+        'פרח'
     ],
     '🌹': [
-        'Rose Flower',
+        'ורד',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'פרח',
+        'רומנטי',
+        'רומנטיקה',
+        'שושנה'
     ],
     '☘️': [
-        'Shamrock',
+        'תלתן',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'אירלנד',
+        'עלה',
+        'צמח'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'תלתן ארבעה עלים',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        'אירלנד',
+        'מזל',
+        'עלה',
+        'צמח',
+        'תלתן'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'פריחת דובדבן',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'דובדבן',
+        'פרח',
+        'פריחה',
+        'פריחת הדובדבן'
     ],
     '💮': [
-        'White Flower',
+        'פרח לבן',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'עיטור',
+        'פרח'
     ],
     '🌺': [
-        'Hibiscus',
+        'היביסקוס',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'פרח'
     ],
     '🏵️': [
-        'Rosette',
+        'פרח צהוב',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'פרח',
+        'צהוב'
+    ],
+    '🥀': [
+        'פרח נובל',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'נגמרה האהבה',
+        'נובל',
+        'פרח',
+        'קומל',
+        'קמל'
     ],
     '🌱': [
-        'Seedling',
+        'נבט',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'צמח',
+        'שתיל'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'עץ ירוק-עד',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'אשוח',
+        'ירוק-עד',
+        'עץ',
+        'עץ חג המולד',
+        'צמח'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'עץ נשיר',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'ירוק',
+        'משיר',
+        'עץ',
+        'צל',
+        'צמח'
+    ],
+    '🪾': [
+        'עץ בלי עלים',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'בלי עלים',
+        'בצורת',
+        'חורף',
+        'עץ'
     ],
     '🌴': [
-        'Palm Tree',
+        'עץ דקל',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'טרופי',
+        'עץ',
+        'צמח'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'קישוט חג יפני',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'חג',
+        'חגיגה',
+        'יפני',
+        'קישוט'
     ],
     '🎍': [
-        'Pine Decoration',
+        'קישוט אצטרובלים',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'אצטרובלים',
+        'במבוק',
+        'יפני',
+        'קישוט'
     ],
     '🌵': [
-        'Cactus',
+        'קקטוס',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'מדבר',
+        'צבר',
+        'צמח',
+        'קוצים',
+        'קוצני',
+        'קישקשתא'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'שיבולי אורז',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'אורז',
+        'צמח',
+        'שיבולים'
     ],
     '🌿': [
-        'Herb',
+        'צמח תבלין',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'גבעול',
+        'עלה',
+        'ענף',
+        'צמח'
     ],
     '🍁': [
-        'Maple Leaf',
+        'עלה מייפל',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'מייפל',
+        'סירופ',
+        'סתיו',
+        'עלים נושרים',
+        'פנקייק',
+        'קנדה',
+        'שלכת'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'עלי שלכת',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'סתיו',
+        'עלים',
+        'צמח',
+        'שלכת'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'עלה עף ברוח',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'סתיו',
+        'עלה נידף',
+        'עלים',
+        'עלים עפים ברוח',
+        'צמח',
+        'רוח',
+        'שלכת'
     ],
     '🪴': [
-        'Potted Plant',
+        'צמח בעציץ',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'משעמם',
+        'סוקולנט',
+        'עציץ',
+        'עציץ לבית',
+        'צמח'
     ],
     '🪸': [
-        'Coral',
+        'אלמוג',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'אוקיינוס',
+        'ים',
+        'שונית אלמוגים',
+        'שינוי אקלים'
     ],
     '🪷': [
-        'Lotus',
+        'לוטוס',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'בודהיזם',
+        'הודו',
+        'הינדואיזם',
+        'פרח',
+        'שלווה'
     ],
     '🪻': [
-        'Hyacinth',
+        'יקינתון',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'זר פרחים',
+        'לבנדר',
+        'סגול',
+        'עמוד',
+        'פרח',
+        'פריחה',
+        'צמח',
+        'שיח',
+        'תפרחת'
     ],
     '🫛': [
-        'Pea Pod',
+        'אפונה',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'אדממה',
+        'ירקות',
+        'צמח',
+        'קטניות',
+        'שעועית'
     ],
     '🫚': [
-        'Ginger root',
+        'שורש ג׳ינג׳ר',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'אוכל',
+        'בירה',
+        'ג׳ינג׳ר',
+        'זנגוויל',
+        'משקה',
+        'שורש',
+        'תבלין'
     ],
     '🔑': [
-        'Key',
+        'מפתח',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'לנעול',
+        'סיסמה',
+        'רמז'
     ],
     '🗝️': [
-        'Old Key',
+        'מפתח ישן',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'ישן',
+        'לנעול',
+        'מנעול',
+        'מפתח',
+        'רמז'
     ],
     '🔨': [
-        'Hammer',
+        'פטיש',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'בנייה',
+        'כלי עבודה'
     ],
     '⛏️': [
-        'Pick',
+        'מכוש',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'חופר',
+        'חפירה',
+        'כלי עבודה',
+        'לחפור'
     ],
     '🪓': [
-        'Axe',
+        'גרזן',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'לבקע',
+        'לחתוך',
+        'לקצוץ',
+        'עץ'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'מסור',
+        ':carpentry_saw:',
+        'כלי עבודה',
+        'מנסר',
+        'מסור ידני',
+        'נגר',
+        'נגרייה',
+        'ניסור'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'מברג',
+        ':screwdriver:',
+        'הברגה',
+        'כלי עבודה'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'קרס',
+        ':hook:',
+        'אנקול',
+        'וו'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'פומפה',
+        ':plunger:',
+        'אינסטלטור',
+        'סתום',
+        'סתימה',
+        'פמפמת',
+        'פתיחת סתימות',
+        'שירותים',
+        'שרברב'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'דלי',
+        ':bucket:',
+        'מיכל',
+        'ספונג׳ה'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'בורג ואום',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אום',
+        'בורג',
+        'הרכבה'
     ],
     '🗜️': [
-        'Clamp',
+        'מלחציים',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'כלי עבודה'
     ],
     '🔒': [
-        'Locked',
+        'מנעול',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'לסגור',
+        'סגור'
     ],
     '🔓': [
-        'Unlocked',
+        'מנעול פתוח',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'לסגור',
+        'מנעול',
+        'פתוח'
     ],
     '🔏': [
-        'Locked with Pen',
+        'מנעול עם עט',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'מנעול',
+        'סגור',
+        'עט',
+        'פרטיות'
     ],
     '🔐': [
-        'Locked with Key',
+        'מנעול סגור עם מפתח',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'מאובטח',
+        'מנעול',
+        'מפתח',
+        'נעול עם מפתח',
+        'סגור'
     ],
     '🗡️': [
-        'Dagger',
+        'פגיון',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'חרב',
+        'כלי נשק',
+        'סכין'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'חרבות מוצלבות',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'חרבות',
+        'כלי נשק',
+        'מוצלבות'
     ],
     '🔫': [
-        'Pistol',
+        'אקדח מים',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'אקדח',
+        'ירי',
+        'יריות',
+        'ירייה',
+        'כלי נשק',
+        'נשק'
     ],
     '🧰': [
-        'Toolbox',
+        'ארגז כלים',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'ארגז',
+        'כלי עבודה',
+        'כלים',
+        'תיבה',
+        'תיקונים'
     ],
     '🧲': [
-        'Magnet',
+        'מגנט',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'מגנוט',
+        'מגנטי',
+        'משיכה',
+        'פרסה'
     ],
     '💉': [
-        'Syringe',
+        'מזרק',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +17388,522 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'זריקה',
+        'חולה',
+        'חיסון',
+        'מחט',
+        'תרופה'
     ],
     '🧬': [
-        'DNA',
+        'די אנ איי',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'DNA',
+        'אבולוציה',
+        'ביולוגיה',
+        'גנטיקה',
+        'גנים',
+        'חיים'
     ],
     '🧪': [
-        'Test Tube',
+        'מבחנה',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'כימיה',
+        'מדע',
+        'מעבדה',
+        'ניסויים'
     ],
     '🛏️': [
-        'Bed',
+        'מיטה',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'לינה',
+        'לישון',
+        'מלון'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'ספה ומנורה',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'מלון',
+        'מנורה',
+        'סלון',
+        'ספה'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'כיסא',
+        ':chair:',
+        'ישיבה',
+        'כסא',
+        'לשבת'
     ],
     '🚪': [
-        'Door',
+        'דלת',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        'פתח'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'חלון',
+        ':window:',
+        'מסגרת',
+        'פתח'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'סולם',
+        ':ladder:',
+        'טיפוס',
+        'לטפס',
+        'עלייה'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'מראה',
+        ':mirror:',
+        'בבואה',
+        'השתקפות',
+        'ראי'
     ],
     '🚽': [
-        'Toilet',
+        'אסלה',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'בית שימוש',
+        'נוחיות',
+        'שירותים'
     ],
     '🚿': [
-        'Shower',
+        'מקלחת',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'ברז',
+        'דוש',
+        'מים'
     ],
     '🛁': [
-        'Bathtub',
+        'אמבטיה',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'מקלחת'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'קרם לחות',
+        ':location_bottle:',
+        'לחות',
+        'קרם',
+        'קרם הגנה',
+        'שמפו',
+        'תחליב'
     ],
     '🧷': [
-        'Safety Pin',
+        'סיכת ביטחון',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'חיתול',
+        'סיכה',
+        'פאנק רוק'
     ],
     '🧺': [
-        'Basket',
+        'סל',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'כביסה',
+        'פיקניק'
     ],
     '🧻': [
-        'Roll of Paper',
+        'גליל נייר',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'בית שימוש',
+        'מגבות נייר',
+        'נייר טואלט',
+        'שירותים'
     ],
     '🧼': [
-        'Bar of Soap',
+        'סבון',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'להתרחץ',
+        'לרחוץ',
+        'סבון גוף',
+        'ספוג'
     ],
     '🧽': [
-        'Sponge',
+        'ספוג',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'לנקות',
+        'לספוג',
+        'לרחוץ',
+        'מקלחת',
+        'נקבובי'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'מטף אש',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'אש',
+        'כיבוי',
+        'לכבות אש',
+        'מטף כיבוי'
     ],
     '🚬': [
-        'Cigarette',
+        'סיגריה דולקת',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'דולקת',
+        'סיגריה',
+        'עישון'
     ],
     '⚰️': [
-        'Coffin',
+        'ארון קבורה',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'לוויה',
+        'מוות',
+        'ערפד'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'כד אפר',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'לוויה',
+        'מוות'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'מגן',
+        ':shield:',
+        'אביר',
+        'כלי נשק'
     ],
     '⚙️': [
-        'Gear',
+        'גלגל שיניים',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'מנגנון'
+    ],
+    '⚒️': [
+        'פטיש ומכוש',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'בנייה',
+        'חפירה',
+        'כלי עבודה',
+        'מכוש',
+        'עבודה',
+        'פטיש'
+    ],
+    '🛠️': [
+        'פטיש ומפתח ברגים',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'כלי עבודה',
+        'כלים',
+        'מפתח ברגים',
+        'עבודה',
+        'פטיש'
+    ],
+    '🔧': [
+        'מפתח ברגים',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'כלי עבודה',
+        'תיקון'
+    ],
+    '📒': [
+        'יומן',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'מחברת'
+    ],
+    '💹': [
+        'גרף עולה עם סימן ין',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'גרף',
+        'יואן',
+        'ין',
+        'יפן',
+        'כלכלה',
+        'כסף',
+        'סין',
+        'עולה',
+        'צמיחה'
+    ],
+    '✉️': [
+        'מעטפה',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'אימייל',
+        'דוא״ל',
+        'דואר',
+        'דואר אלקטרוני',
+        'מכתב'
+    ],
+    '🗒️': [
+        'פנקס עם ספירלה',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'ספירלה',
+        'פנקס'
     ],
     '⚖️': [
-        'Balance Scale',
+        'מאזניים',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'בית משפט',
+        'גלגל המזלות',
+        'משפט',
+        'משקל',
+        'צדק'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        'שרשראות',
+        ':chains:',
+        'שלשלאות',
+        'שרשרת'
     ],
     '🔗': [
-        'Link',
+        'חוליות משולבות',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'חוליות',
+        'קישור',
+        'שילוב',
+        'שרשרת'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'שרשרת שבורה',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'חירות',
+        'קטיעה',
+        'שבירה',
+        'שלשלאות',
+        'שרשרת'
     ],
     '💀': [
-        'Skull',
+        'גולגולת',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'מוות',
+        'מפחיד',
+        'פרצוף',
+        'שלד'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'סמל פיראטים',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'גולגולת',
+        'מוות',
+        'מסוכן',
+        'מפחיד',
+        'שלד'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'גלגל ענק',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'לונה פארק',
+        'פארק שעשועים'
     ],
     '⛽': [
-        'Fuel Pump',
+        'משאבת דלק',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'דלק',
+        'תדלוק',
+        'תחנת דלק'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'פנס של ניידת משטרה',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'אורות משטרה',
+        'חירום',
+        'פנס משטרה',
+        'צ׳קלקה',
+        'קוז׳אק'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'רמזור אופקי',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'רמזור'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'רמזור אנכי',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'רמזור',
+        'תנועה'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'עוגן',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'אוניה',
+        'אונייה',
+        'ספינה'
     ],
     '🚧': [
-        'Construction Sign',
+        'מחסום עבודות בכביש',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'כביש חסום',
+        'מחסום',
+        'עבודות',
+        'עבודות בכביש'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'מצנח',
+        ':parachute:',
+        'גלישה',
+        'גלשן אוויר',
+        'צניחה',
+        'רחיפה'
     ],
     '💺': [
-        'Seat',
+        'מושב',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'כיסא'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'כוכב לכת עם טבעות',
+        ':saturn:',
+        'כוכב לכת',
+        'כוכבים',
+        'שבתאי'
     ],
     '🎆': [
-        'Fireworks',
+        'זיקוקים',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'זיקוקין',
+        'חגיגה',
+        'יום העצמאות'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'זיקוק על מקל',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'זיקוקי דינור',
+        'זיקוקים',
+        'חגיגה'
     ],
     '💷': [
-        'Pound Banknote',
+        'שטר לירה שטרלינג',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'כסף',
+        'לירה שטרלינג',
+        'מטבע',
+        'סטפה',
+        'פאונד',
+        'שטר'
     ],
     '💶': [
-        'Euro Banknote',
+        'שטר אירו',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'אירו',
+        'טחון',
+        'כסף',
+        'מטבע',
+        'עשיר',
+        'שטר'
     ],
     '💵': [
-        'Dollar Banknote',
+        'שטר דולר',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +17911,455 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'דולר',
+        'כסף',
+        'מטבע',
+        'שטר'
     ],
     '💴': [
-        'Yen Banknote',
+        'שטר ין',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'ין',
+        'כסף',
+        'מטבע',
+        'שטר'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'אוהל',
+        ':camping_tent:',
+        'מחנה',
+        'קמפינג'
     ],
     '⛲': [
-        'Fountain',
+        'מזרקה',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        'מים'
     ],
     '💰': [
-        'Money Bag',
+        'שק כסף',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'בנק',
+        'דולר',
+        'זכיתי',
+        'טחון',
+        'כסף',
+        'לשלם',
+        'מליין',
+        'עשיר',
+        'שק'
+    ],
+    '🪎': [
+        'תיבת אוצר',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'אבן חן',
+        'זהב',
+        'חפצי ערך',
+        'כסף',
+        'עושר',
+        'פרס',
+        'שלל',
+        'תכשיטים'
     ],
     '💸': [
-        'Money with Wings',
+        'כסף עם כנפיים',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'דולר',
+        'כנפיים',
+        'כסף',
+        'עף'
     ],
     '🏷️': [
-        'Label Tag',
-        ':label_tag:'
+        'תווית',
+        ':label_tag:',
+        'סימון',
+        'תג',
+        'תוויות',
+        'תיוג'
     ],
     '🔖': [
-        'Bookmark',
+        'סימנייה',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'סימון'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'תוויות סימניה',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'דפים',
+        'מסמכים',
+        'ניירות',
+        'סימון',
+        'סימניה',
+        'סימניות',
+        'תוויות'
     ],
     '📯': [
-        'Postal Horn',
+        'קרן דואר',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'דואר',
+        'חצוצרה',
+        'קרן'
     ],
     '🪁': [
-        'Kite',
+        'עפיפון',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'להעיף',
+        'מתעופף',
+        'מתרומם'
     ],
     '🪀': [
-        'Yo-Yo',
+        'יו-יו',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'יויו',
+        'עולה ויורד',
+        'צעצוע'
     ],
     '🎊': [
-        'Confetti Ball',
+        'כדור קונפטי',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'חגיגה',
+        'מסיבה',
+        'קונפטי'
     ],
     '🎉': [
-        'Party Popper',
+        'פצצת קונפטי',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'חגיגה',
+        'מסיבה',
+        'קונפטי'
     ],
     '🎈': [
-        'Balloon',
+        'בלון',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'חגיגה',
+        'יום הולדת',
+        'לחגוג',
+        'מסיבה'
     ],
     '🌡️': [
-        'Thermometer',
+        'מדחום',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'מזג אוויר',
+        'תרמומטר'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'חבית נפט',
+        ':oil_drum:',
+        'חבית',
+        'נפט'
     ],
     '💣': [
-        'Bomb',
+        'פצצה',
         ':bomb:',
-        'boom'
+        'boom',
+        'בום',
+        'קומיקס',
+        'רימון'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'סכין מטבח',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'בישול',
+        'כלי נשק',
+        'סכין',
+        'שף'
     ],
     '🏺': [
-        'Amphora',
+        'כד עתיק',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'ארכאולוגיה',
+        'ארכיאולוגיה',
+        'יין',
+        'כד',
+        'משקה',
+        'עתיק',
+        'עתיקות'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        'מפת העולם',
+        ':world_map:',
+        'מפה',
+        'עולם'
     ],
     '🎼': [
-        'Musical Score',
+        'מפתח סול',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'מוזיקה',
+        'מוסיקה',
+        'תווים'
     ],
     '🎬': [
-        'Clapper Board',
+        'קלאפר',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'סרט',
+        'צילום',
+        'קולנוע'
     ],
     '🎻': [
-        'Violin',
+        'כינור',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'כלי נגינה',
+        'מוזיקה',
+        'מוסיקה'
     ],
     '🎺': [
-        'Trumpet',
+        'חצוצרה',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'כלי נגינה',
+        'מוזיקה',
+        'מוסיקה'
+    ],
+    '🪊': [
+        'טרומבון',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'ג׳אז',
+        'כלי נגינה',
+        'כלי נשיפה ממתכת',
+        'מוזיקה',
+        'סלייד',
+        'עצוב'
     ],
     '🎸': [
-        'Guitar',
+        'גיטרה',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'חשמלית',
+        'כלי נגינה',
+        'מוזיקה',
+        'מוסיקה',
+        'רוק'
     ],
     '🎷': [
-        'Saxophone',
+        'סקסופון',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'כלי נגינה',
+        'מוזיקה',
+        'מוסיקה'
     ],
     '🥁': [
-        'Drum',
+        'תוף',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'מוזיקה',
+        'מוסיקה',
+        'מקלות תיפוף',
+        'סנר',
+        'קצב'
     ],
     '🎹': [
-        'Piano',
+        'קלידים',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'אורגן',
+        'כלי נגינה',
+        'מוזיקה',
+        'פסנתר'
     ],
     '🪕': [
-        'Banjo',
-        ':banjo:'
+        'בנג׳ו',
+        ':banjo:',
+        'כלי מיתר',
+        'כלי מיתרים',
+        'כלי נגינה',
+        'מוזיקה',
+        'מוסיקה'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'אקורדיון',
+        ':accordion:',
+        'אקורדיאון',
+        'מוסיקה',
+        'קונצרטינה'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        'תוף גבוה',
+        ':long_drum:',
+        'לתופף',
+        'מתופף',
+        'קונגה',
+        'קצב',
+        'תוף',
+        'תופים',
+        'תיפוף'
+    ],
+    '🪉': [
+        'נבל',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'אהבה',
+        'מוזיקה',
+        'פריטה',
+        'קופידון'
+    ],
+    '🫈': [
+        'יצור שעיר',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'ביגפוט',
+        'יטי',
+        'ענק',
+        'שיער',
+        'שעיר'
     ],
     '🎨': [
-        'Artist Palette',
+        'פלטת צבעים',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'אמן',
+        'אמנות',
+        'מוזיאון',
+        'צבעים',
+        'ציור'
     ],
     '🧩': [
-        'Puzzle Piece',
+        'חלק בפאזל',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'התאמה',
+        'חתיכה מהפאזל',
+        'פאזל',
+        'קשר',
+        'רמז'
     ],
     '🎲': [
-        'Game Die',
+        'קוביית משחק',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'מהמר',
+        'מזל',
+        'משחק',
+        'קובייה'
     ],
     '🎭': [
-        'Performing Arts',
+        'אמנויות הבמה',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'במה',
+        'דרמה',
+        'מסיכות',
+        'משחק',
+        'פורים',
+        'תיאטרון'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        'זכוכית מגדלת נוטה שמאלה',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'בלש',
+        'זכוכית',
+        'חיפוש',
+        'מגדלת',
+        'שרלוק'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        'זכוכית מגדלת נוטה ימינה',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'בלש',
+        'זכוכית',
+        'חוקר',
+        'חיפוש',
+        'מגדלת'
     ],
     '⌛': [
-        'Hourglass Done',
+        'שעון חול',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +18368,11 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'זמן'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        'חול זורם בשעון חול',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +18380,380 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'זורם',
+        'חול',
+        'שעון'
     ],
     '🕐': [
-        'One OClock',
+        'אחת',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '01:00',
+        '13:00',
+        'אחת בצהריים',
+        'אחת לפנות בוקר'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        'אחת וחצי',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '01:30',
+        '13:30',
+        'שעון'
     ],
     '🕑': [
-        'Two OClock',
+        'שתיים',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '02:00',
+        '14:00',
+        'שתיים בצהריים',
+        'שתיים לפנות בוקר'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        'שתיים וחצי',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '02:30',
+        '14:30',
+        'שתיים וחצי בצהריים',
+        'שתיים וחצי לפנות בוקר'
     ],
     '🕒': [
-        'Three OClock',
+        'שלוש',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '03:00',
+        '15:00',
+        'שלוש בצהריים',
+        'שלוש לפנות בוקר'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        'שלוש וחצי',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '03:30',
+        '15:30',
+        'שלוש וחצי בצהריים',
+        'שלוש וחצי לפנות בוקר'
     ],
     '🕓': [
-        'Four OClock',
+        'ארבע',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '04:00',
+        '16:00',
+        'ארבע אחר הצהריים',
+        'ארבע לפנות בוקר'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        'ארבע וחצי',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '04:30',
+        '16:30',
+        'ארבע וחצי אחר הצהריים',
+        'ארבע וחצי לפנות בוקר'
     ],
     '🕔': [
-        'Five OClock',
+        'חמש',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '05:00',
+        '17:00',
+        'חמש אחר הצהריים',
+        'חמש לפנות בוקר'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        'חמש וחצי',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '05:30',
+        '17:30'
     ],
     '🕕': [
-        'Six OClock',
+        'שש',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '06:00',
+        '18:00',
+        'שש בבוקר',
+        'שש בערב'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        'שש וחצי',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '06:30',
+        '18:30'
     ],
     '🕖': [
-        'Seven OClock',
+        'שבע',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '07:00',
+        '19:00',
+        'שבע בבוקר',
+        'שבע בערב'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        'שבע וחצי',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '07:30',
+        '19:30'
     ],
     '🕗': [
-        'Eight OClock',
+        'שמונה',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '08:00',
+        '20:00',
+        'שמונה בבוקר',
+        'שמונה בערב'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        'שמונה וחצי',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '08:30',
+        '20:30'
     ],
     '🕘': [
-        'Nine OClock',
+        'תשע',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '09:00',
+        '21:00',
+        'תשע בבוקר',
+        'תשע בערב'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        'תשע וחצי',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '09:30',
+        '21:30'
     ],
     '🕙': [
-        'Ten OClock',
+        'עשר',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10:00',
+        '22:00'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'עשר וחצי',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10:30',
+        '22:30'
     ],
     '🕚': [
-        'Eleven OClock',
+        'אחת-עשרה',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:00',
+        '23:00',
+        'אחת עשרה בבוקר',
+        'אחת עשרה בערב'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        'אחת-עשרה וחצי',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:30',
+        '23:30',
+        'אחת עשרה בבוקר',
+        'אחת עשרה בלילה'
     ],
     '🕛': [
-        'Twelve OClock',
+        'שתיים-עשרה',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12:00',
+        '24:00',
+        'חצות',
+        'צהריים',
+        'שתים עשרה'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        'שתיים-עשרה וחצי',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00:30',
+        '12:30',
+        'שתים עשרה וחצי בלילה',
+        'שתים עשרה וחצי בצהריים'
     ],
     '♨️': [
-        'Hot Springs',
+        'מעיינות חמים',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'אדים',
+        'חם',
+        'מעיינות',
+        'קיטור'
     ],
     '💈': [
-        'Barber Pole',
+        'עמוד מספרה',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'מספרה',
+        'תספורת'
     ],
     '🎪': [
-        'Circus Tent',
+        'אוהל קרקס',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'אוהל',
+        'קרקס'
     ],
     '💢': [
-        'Anger Symbol',
+        'סמל כעס',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'כעס',
+        'פיצוץ'
+    ],
+    '🫯': [
+        'ענן קרב',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'דיון',
+        'היאבקות',
+        'ויכוח',
+        'חילוקי דעות',
+        'מהומה',
+        'קטטה',
+        'קרב'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        'בועת דיבור כועס מימין',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'בועה',
+        'דו-שיח',
+        'דיאלוג',
+        'דיבור',
+        'כועס',
+        'ענן'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'בועת דיבור משמאל',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'בועה',
+        'דו-שיח',
+        'דיאלוג',
+        'דיבור',
+        'ענן'
     ],
     '💊': [
-        'Pill',
+        'כדור',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +18761,109 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'חולה',
+        'כמוסה',
+        'רופא',
+        'תרופה'
     ],
     '🎎': [
-        'Dolls',
+        'בובות יפניות',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'בובות',
+        'חג',
+        'יפני',
+        'פסטיבל'
     ],
     '🎏': [
-        'Carp Streamer',
+        'דגלים בצורת דגי קוי',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'דגל',
+        'חג',
+        'חגיגה',
+        'יפני',
+        'קוי'
     ],
     '🎐': [
-        'Wind Chime',
+        'פעמון רוח',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'חג',
+        'חגיגה',
+        'יפני',
+        'פעמון',
+        'רוח'
     ],
     '🎀': [
-        'Ribbon Bow',
+        'סרט מתנה',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'חגיגה',
+        'מסיבה',
+        'מתנה',
+        'סרט'
     ],
     '🎁': [
-        'Wrapped Gift',
+        'קופסת מתנה',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'אריזה',
+        'יום הולדת',
+        'מסיבה',
+        'מתנה',
+        'עטוף',
+        'קופסה',
+        'שי'
     ],
     '🎫': [
-        'Ticket',
+        'כרטיס',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'כניסה'
     ],
     '🃏': [
-        'Joker',
+        'ג׳וקר',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'משחק',
+        'קלף'
     ],
     '💡': [
-        'Light Bulb',
+        'נורה',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'אור',
+        'חשמל',
+        'רעיון'
     ],
     '🔦': [
-        'Flashlight',
+        'פנס',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'אור',
+        'תאורה'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        'פנס נייר אדום',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +18871,420 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'אדום',
+        'יפני',
+        'נייר',
+        'סיני',
+        'פנס'
     ],
     '📦': [
-        'Package',
+        'חבילה',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'אריזה',
+        'מעבר',
+        'משלוח',
+        'צרור'
     ],
     '📇': [
-        'Index Card',
+        'כרטסת',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'כרטיסיות',
+        'רולודקס'
     ],
     '🕳️': [
-        'Hole',
+        'חור',
         ':hole:',
-        ':black:'
+        ':black:',
+        'בור'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        'עין בבועת דיבור',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'בועת דיבור',
+        'עד',
+        'עין'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'שושן צחור',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'חבצלת',
+        'מלוכה',
+        'פלר דה ליס'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'מבחנת כימיה',
+        ':alembic:',
+        'כימיה',
+        'מבחנה',
+        'מעבדה',
+        'ניסוי'
     ],
     '🕯️': [
-        'Candle',
+        'נר',
         ':candle:',
-        ':white:'
+        ':white:',
+        'אור',
+        'להבה'
     ],
     '🖼️': [
-        'Framed Picture',
+        'מסגרת עם תמונה',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'אמנות',
+        'מוזיאון',
+        'מסגרת',
+        'ציור',
+        'תמונה'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        'שקיות קניות',
+        ':shopping_bags:',
+        'קניות',
+        'שופינג',
+        'שקיות'
     ],
     '🛒': [
-        'Shopping Cart',
+        'עגלת קניות',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'מכולת',
+        'סופרמרקט',
+        'סל קניות',
+        'עגלה',
+        'קניות'
     ],
     '🎟️': [
-        'Admission Tickets',
+        'כרטיס כניסה',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'כניסה',
+        'כרטיס'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'פעמון קבלה',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'מלון',
+        'פעמון',
+        'קבלה'
     ],
     '🧾': [
-        'Receipt',
+        'קבלה',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'הוכחה',
+        'הנהלת חשבונות',
+        'חשבונית',
+        'ראיית חשבון'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'חשבונייה',
+        ':abacus:',
+        'אבקוס',
+        'חישוב',
+        'חשבון',
+        'חשבוניה'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'צלחת פטרי',
+        ':petri_dish:',
+        'ביולוגיה',
+        'חיידקים',
+        'מעבדה',
+        'ניסויים',
+        'תרבית'
     ],
     '🧹': [
-        'Broom',
+        'מטאטא',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'לטאטא',
+        'לנקות',
+        'מכשפה'
     ],
     '🎰': [
-        'Slot Machine',
+        'מכונת מזל',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'הימורים',
+        'מהמר',
+        'מזל',
+        'משחק',
+        'קזינו'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        'כסא גלגלים ידני',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'כיסא גלגלים',
+        'כסא גלגלים',
+        'נגישות'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        'כסא גלגלים ממונע',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'כיסא גלגלים',
+        'כסא גלגלים',
+        'נגישות'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'מנורת דייה',
+        ':diya_lamp:',
+        'דייה',
+        'הודו',
+        'מנורה',
+        'מנורת שמן'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'מקל נחייה',
+        ':whie_cane:',
+        'נגישות',
+        'עיוור'
     ],
     '🩸': [
-        'Drop of Blood',
+        'טיפת דם',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'דם',
+        'רפואה',
+        'תרומת דם'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'פלסטר',
+        ':adhesive_bandage:',
+        'חבישה',
+        'פצע'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'סטתוסקופ',
+        ':stethoscope:',
+        'מַסְכֵּת',
+        'רופא'
     ],
     '🪶': [
-        'Feather',
+        'נוצה',
         ':feather:',
-        'Animal'
+        'Animal',
+        'לעוף',
+        'נוצות',
+        'ציפורים'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        'מלכודת עכברים',
+        ':mouse_trap:',
+        'להפיל בפח',
+        'מלכודת',
+        'פח'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'קנקן תה',
+        ':teapot:',
+        'משקה חם',
+        'קנקן',
+        'תה'
     ],
     '🪨': [
-        'Rock',
+        'סלע',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אבן',
+        'בולדר',
+        'סלעים',
+        'קשה'
     ],
     '🪵': [
-        'Wood',
+        'בול עץ',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'בולי עץ',
+        'גזע עץ',
+        'עץ',
+        'עצים',
+        'עצים לאח'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        'שרביט קסמים',
+        ':magin_wand:',
+        'מכשף',
+        'מכשפה',
+        'קוסם',
+        'קוסמים',
+        'קסם',
+        'קסמים',
+        'שרביט'
     ],
     '🔮': [
-        'Crystal Ball',
+        'כדור בדולח',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'מזל',
+        'נבואה',
+        'ניבוי',
+        'עתידות',
+        'קריסטל',
+        'ראיית הנולד'
     ],
     '🪅': [
-        'Piñata',
+        'פיניאטה',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'חגיגה',
+        'מסיבה',
+        'פינייטה'
     ],
     '🪆': [
-        'Nesting Dolls',
+        'בבושקה',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'בובה',
+        'בובות בבושקה',
+        'מטריושקה',
+        'רוסית'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        'מחט',
+        ':swing_needle:',
+        'לרקום',
+        'לתפור',
+        'רקמה',
+        'תפירה'
     ],
     '🪢': [
-        'Knot',
+        'קשר',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'חבל',
+        'לקשור',
+        'עניבה',
+        'קשירה'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        'מטבע',
+        ':coin:',
+        'אוצר',
+        'זהב',
+        'כסף',
+        'מטבעות'
     ],
     '🪃': [
-        'Boomerang',
+        'בומרנג',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'אוסטרליה',
+        'חרב פיפיות',
+        'לחזור כבומרנג'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        'מברשת שיניים',
+        ':toothbrush:',
+        'דנטלי',
+        'היגיינת הפה',
+        'לצחצח',
+        'מברשת',
+        'צחצוח',
+        'שיניים'
     ],
     '🪦': [
-        'Headstone',
+        'מצבה',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'אזכרה',
+        'בית עלמין',
+        'בית קברות',
+        'מוות',
+        'מציבה',
+        'קבורה',
+        'קבר'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'כרזה',
+        ':placard:',
+        'הודעה',
+        'הפגנה',
+        'מודעה',
+        'פלקט',
+        'שלט'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'סכין גילוח',
+        ':razor:',
+        'גילוח',
+        'חד',
+        'להתגלח',
+        'סכין',
+        'תער'
     ],
     '🫙': [
-        'Jar',
+        'צנצנת',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'אחסון',
+        'מיכל',
+        'ריק'
     ],
     '🛞': [
-        'Wheel',
+        'גלגל',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'אוטו',
+        'מכונית',
+        'מעגל',
+        'סיבוב',
+        'עיגול',
+        'צמיג',
+        'רכב'
     ],
     '🛟': [
-        'Ring Buoy',
+        'גלגל הצלה',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +19293,15 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'בטיחות',
+        'גלגל',
+        'הצילו',
+        'הצלה',
+        'מצוף'
     ],
     '🪬': [
-        'Hamsa',
+        'חמסה',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +19313,27 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'הגנה',
+        'כף יד',
+        'מזל',
+        'סמל',
+        'עין הרע',
+        'קמע'
     ],
     '🪩': [
-        'Mirror Ball',
+        'כדור מראה',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'בילויים',
+        'דיסקו',
+        'כדור דיסקו',
+        'מסיבות',
+        'נצנצים',
+        'ריקודים'
     ],
     '🪫': [
-        'Low Battery',
+        'סוללה נמוכה',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +19341,242 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'אנרגיה',
+        'בטריה',
+        'חשמל',
+        'מעט אנרגיה',
+        'מרוקן',
+        'סוללה'
     ],
     '🩻': [
-        'X-Ray',
+        'רנטגן',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'בדיקה',
+        'עצמות',
+        'קרינה',
+        'קרני רנטגן',
+        'רופא',
+        'רופאה',
+        'שיקוף',
+        'שלד'
     ],
     '🫧': [
-        'Bubbles',
+        'בועות',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'גיהוק',
+        'מתחת למים',
+        'נקי',
+        'סבון',
+        'פנינים',
+        'צדפה',
+        'קונכייה',
+        'תת-ימי'
     ],
     '🪪': [
-        'Identification Card',
+        'תעודת זהות',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'אבטחה',
+        'דרכון',
+        'זיהוי',
+        'כרטיס',
+        'רישיון',
+        'רשמי',
+        'ת״ז',
+        'תעודה מזהה',
+        'תעודת זהות ביומטרית'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'קמע',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'אבן טובה',
+        'מזל',
+        'נגד עין הרע'
     ],
     '🧸': [
-        'Teddy Bear',
+        'דובי',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'בובה',
+        'דובון',
+        'ילדים',
+        'צעצוע'
     ],
     '🪽': [
-        'Wing',
+        'כנף',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'טיסה',
+        'כנפיים',
+        'מיתולוגיה',
+        'מלאכים',
+        'עופות',
+        'ציפורים',
+        'תעופה'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'מניפת יד מתקפלת',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'חם',
+        'לפלרטט',
+        'לקרר',
+        'לרקוד',
+        'מאוורר',
+        'מניפה',
+        'מניפת יד',
+        'קירור'
     ],
     '🪮': [
-        'Hair Pick',
+        'מסרק שיער',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'אפרו',
+        'טיפוח',
+        'מסרק',
+        'סידור שיער',
+        'שיער',
+        'תלתלים'
     ],
     '🪈': [
-        'Flute',
+        'חליל',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'חליל עץ',
+        'חלילית',
+        'כלי נשיפה',
+        'מוזיקה',
+        'נגינה'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'מאראקס',
+        ':maracas:',
+        'חגיגה',
+        'כלי הקשה',
+        'לטינית',
+        'מוזיקה',
+        'מסיבה',
+        'מרקה',
+        'נגינה',
+        'צ׳ה צ׳ה',
+        'ריקוד',
+        'תיפוף'
+    ],
+    '🪏': [
+        'מעדר',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'את',
+        'חפירה',
+        'לחפור'
+    ],
+    '🧨': [
+        'זיקוקין די נור',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'דינמיט',
+        'זיקוקים',
+        'חזיז'
+    ],
+    '🧧': [
+        'מעטפה אדומה',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'כסף',
+        'מזל טוב',
+        'מתנה',
+        'סין'
+    ],
+    '📣': [
+        'מגפון בלי ידית',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'כרוז',
+        'מגפון',
+        'עידוד'
+    ],
+    '🎤': [
+        'מיקרופון',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'הקלטה',
+        'לשיר',
+        'מוזיקה',
+        'קריוקי',
+        'שירה'
+    ],
+    '🎠': [
+        'סוס בקרוסלה',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'לונה פארק',
+        'סוס',
+        'פארק שעשועים',
+        'קרוסלה'
     ]
 };

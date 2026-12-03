@@ -1,5 +1,5 @@
 function releaseNotes(release) {
-    release_notes_text = "";
+    let release_notes_text = "";
     switch (release) {
         case "3.9":
         case "3.9.1":
@@ -185,6 +185,20 @@ function releaseNotes(release) {
             release_notes_text = "<ul>";
             release_notes_text += "<li>Added egg 🥚</li>";
             release_notes_text += "</ul>";
+            break;
+        case "4.0":
+            release_notes_text = "<p><strong>A brand-new Emoji {{emoji}}🎉{{/emoji}}</strong></p>";
+            release_notes_text += "<ul>";
+            release_notes_text += "<li>New look, with light, dark or system theme</li>";
+            release_notes_text += "<li>All the emojis up to Emoji 17.0 {{emoji}}🫍 🪊 🪎 🫪{{/emoji}}, also in the Twemoji style, and Noto Color Emoji with Emoji 18.0</li>";
+            release_notes_text += "<li>Better search: the best matches first, and many more keywords in every language</li>";
+            release_notes_text += "<li>Names of the emojis in your language for Catalan, Croatian, Hebrew, Korean, Turkish, Vietnamese and more</li>";
+            release_notes_text += "<li>More emojis with skin tones (couples, ninja, people wrestling…): right-click an emoji with the dot</li>";
+            release_notes_text += "<li>Most used emojis sorted by how often you use them</li>";
+            release_notes_text += "<li>Inserting directly keeps the formatting of the text and works in more editors, with fewer permissions</li>";
+            release_notes_text += "<li>Faster: the pop-up loads only your language</li>";
+            release_notes_text += "</ul>";
+            release_notes_text += "<p>Discover the new website: <a href='https://www.emojiaddon.com' class='close-popup'>emojiaddon.com</a></p>";
             break;
     }
     return release_notes_text;

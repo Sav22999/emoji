@@ -1,0 +1,37 @@
+{
+  "name": "Emoji",
+  "version": "4.0",
+  "author": "Saverio Morelli (Sav22999)",
+  "description": "Search every emoji by keyword, colour or gender and copy or insert it with one click. Customise the experience in Settings.",
+  "homepage_url": "https://www.emojiaddon.com",
+  "icons": {
+    "16": "img/icon-dark-16.png",
+    "24": "img/icon-dark-24.png",
+    "48": "img/icon-dark-48.png",
+    "96": "img/icon-dark-96.png",
+    "128": "img/icon-dark-128.png"
+  },
+  "manifest_version": 3,
+  "minimum_chrome_version": "102",
+  "action": {
+    "default_icon": {
+      "16": "img/icon-light-16.png",
+      "24": "img/icon-light-24.png",
+      "48": "img/icon-light-48.png",
+      "96": "img/icon-light-96.png"
+    },
+    "default_title": "Emoji",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "_execute_action": {}
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  }
+}

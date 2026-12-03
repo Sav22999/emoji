@@ -23,39 +23,74 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        'Cara molt somrient',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        'alegre',
+        'animada',
+        'animat',
+        'cara',
+        'dents',
+        'feliç',
+        'rialla',
+        'somrient',
+        'somriure',
+        'ulls'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        'Cara molt somrient amb els ulls ben oberts',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        'boca oberta',
+        'cara',
+        'dents',
+        'feliç',
+        'genial',
+        'sí!',
+        'somriure',
+        'somriure obert'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        'Cara amb rialla i els ulls somrients',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        'boca',
+        'boca oberta',
+        'cara',
+        'feliç',
+        'rialla',
+        'riure',
+        'somriure',
+        'ull'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        'Cara molt somrient amb els ulls alegres',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        'cara',
+        'dents',
+        'feliç',
+        'gran somriure',
+        'simpàtic',
+        'simpàtica',
+        'somrient',
+        'ull',
+        'ulls'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        'Cara somrient amb els ulls tancats fortament',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +98,216 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        'boca',
+        'cara',
+        'feliç',
+        'ha ha ha!',
+        'oberta',
+        'petar-se de riure',
+        'satisfet',
+        'somrient',
+        'somriure',
+        'ulls tancats'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'Cara somrient amb una gota de suor',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'cara',
+        'emocionada',
+        'emocionat',
+        'estrès',
+        'estressada',
+        'estressat',
+        'nerviós',
+        'nerviosa',
+        'obert',
+        'somriure',
+        'suor',
+        'suor freda'
     ],
     '🤣': [
-        'ROFL',
+        'Cara que es peta de riure',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'cara',
+        'divertit',
+        'ha ha ha',
+        'hilarant',
+        'llàgrima',
+        'molt de riure',
+        'mort de riure',
+        'partir-se',
+        'petar-se de riure',
+        'pixar-se',
+        'plorar de riure',
+        'riure'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        'Cara amb llàgrimes d’alegria',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        'alegria',
+        'cara',
+        'divertida',
+        'divertit',
+        'feliç',
+        'llàgrimes',
+        'molt de riure',
+        'mort de riure',
+        'plorant',
+        'riure'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        'Cara que somriu una mica',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        'cara',
+        'feliç',
+        'somrient',
+        'somriure',
+        'somriure tímid'
     ],
     '🙃': [
-        'Upside-Down Face',
+        'Cara de cap per avall',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        'cara',
+        'ha ha ha',
+        'revés',
+        'somriure'
     ],
     '😉': [
-        'Winking Face',
+        'Cara que pica l’ullet',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        'cara',
+        'flirteig',
+        'picar l’ullet',
+        'provocar',
+        'sexy',
+        'trencacors',
+        'ullet',
+        'ullets'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        'Cara somrient amb els ulls alegres',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        'cara',
+        'content',
+        'contenta',
+        'galtes vermelles',
+        'rubor',
+        'satisfet',
+        'satisfeta',
+        'somrient',
+        'somriure',
+        'ull'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        'Cara somrient amb aurèola',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        'angelet',
+        'aurèola',
+        'Bíblia',
+        'conte de fades',
+        'fantasia',
+        'innocent',
+        'pacífic',
+        'pacífica',
+        'sant',
+        'santa',
+        'somrient'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        'Cara somrient amb 3 cors',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        'amor',
+        'aventura',
+        'cara',
+        'cara somrient amb cors',
+        'cor',
+        'cors',
+        'enamorada',
+        'enamorament',
+        'enamorat',
+        'estimar moltíssim',
+        'somriure',
+        't’estimo'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        'Cara somrient amb ulls en forma de cor',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'amor',
+        'amorós',
+        'amorosa',
+        'aventura',
+        'cara',
+        'cor',
+        'cors',
+        'cors als ulls',
+        'enamorada',
+        'enamorat',
+        'romàntic',
+        'romàntica',
+        'sentiments',
+        'somriure',
+        't’estimo',
+        'tendra',
+        'tendre',
+        'ulls',
+        'ulls en forma de cor'
     ],
     '🤩': [
-        'Star-Struck',
+        'Cara amb estrelles als ulls',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'apa!',
+        'cara',
+        'emocionada',
+        'emocionat',
+        'estrella',
+        'somrient',
+        'somriure',
+        'ulls',
+        'ulls amb estrelles'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'Cara que llança un petó',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +315,233 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'adorables',
+        'amor',
+        'aventura amorosa',
+        'bon dia',
+        'bona nit',
+        'cara',
+        'cor',
+        'et trobo a faltar',
+        'flirteig',
+        'muac',
+        'petó',
+        'petonejar-se',
+        'petons i abraçades',
+        't’estimo'
     ],
     '😗': [
-        'Kissing Face',
+        'Cara que fa un petó',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'amor',
+        'cara',
+        'cita',
+        'flirteig',
+        'petó',
+        'petonejar-se',
+        'petons',
+        'petons i abraçades',
+        't’estimo'
     ],
     '☺️': [
-        'Smiling Face',
+        'Cara somrient',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'cara',
+        'feliç',
+        'relaxada',
+        'relaxat',
+        'somrient',
+        'somriure'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'Cara que fa un petó amb els ulls tancats',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        'cara',
+        'cita',
+        'flirteig',
+        'petó',
+        'petonejar-se',
+        'petons',
+        'rubor',
+        't’estimo',
+        'ulls tancats'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Cara que fa un petó amb els ulls alegres',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        'amor',
+        'cara',
+        'cita',
+        'flirteig',
+        'nit',
+        'petó',
+        'petons',
+        'somriure',
+        't’estimo',
+        'ull',
+        'ulls alegres',
+        'ulls tancats'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Cara que assaboreix menjar',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'afamada',
+        'afamat',
+        'assaborir',
+        'cara',
+        'cara d’assaborir un menjar deliciós',
+        'deliciós',
+        'deliciosa',
+        'gustós',
+        'gustosa',
+        'llengua',
+        'llépol',
+        'menjar',
+        'nyam',
+        'somrient',
+        'somriure'
     ],
     '😛': [
-        'Face with Tongue',
+        'Cara que fa llengotes',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'cara',
+        'dolç',
+        'dolça',
+        'excel·lent',
+        'festa',
+        'genial',
+        'guai',
+        'llengota',
+        'llengua',
+        'llengua fora'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Cara que fa llengotes i pica l’ullet',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'cara',
+        'diversió',
+        'divertida',
+        'divertit',
+        'estrafolari',
+        'estrafolària',
+        'festa',
+        'llengota',
+        'llengua',
+        'ull',
+        'ullet'
     ],
     '🤪': [
-        'Zany Face',
+        'Cara de bogeria',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'boig',
+        'boja',
+        'ull',
+        'ull gran',
+        'ull petit',
+        'ulls'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Cara amb els ulls tancats i la llengua fora',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'cara',
+        'cara que fa llengotes i amb els ulls tancats',
+        'Déu meu',
+        'ecs',
+        'el que sigui',
+        'fastigós',
+        'horrible',
+        'llengota',
+        'llengua',
+        'només es viu una vegada',
+        'sabor',
+        'ull',
+        'ulls tancats'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Cara de diners',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'boca',
+        'cara',
+        'diners',
+        'llengua',
+        'pagat',
+        'ulls'
     ],
     '🤗': [
-        'Hugging Face',
+        'Cara amb abraçada',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'abraçada',
+        'abraçant',
+        'cara',
+        'mans'
     ],
     '🤭': [
-        'Oops',
+        'Cara amb la mà sobre la boca',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'adonar-se sobtadament',
+        'ai!',
+        'riure ximplet',
+        'secret',
+        'sorpresa',
+        'tapant-se la boca',
+        'tenir el riure ximplet',
+        'ups',
+        'xoc'
     ],
     '🤫': [
-        'Shh',
+        'Cara que demana silenci',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +549,36 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'callar',
+        'psit',
+        'pst',
+        'silenci'
     ],
     '🤔': [
-        'What',
+        'Cara pensativa',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        'barbeta',
+        'cara',
+        'considerar',
+        'curiós',
+        'curiosa',
+        'mentó',
+        'mmm',
+        'pensant',
+        'pensatiu',
+        'pensativa',
+        'reflexionant',
+        'reflexionar'
     ],
     '🤐': [
-        'Zip',
+        'Cara amb cremallera a la boca',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +586,288 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'boca',
+        'boca tancada',
+        'callada',
+        'callat',
+        'cara',
+        'cremallera',
+        'mantenir la boca tancada',
+        'secret',
+        'silenci'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'Cara amb una cella aixecada',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'desaprovació',
+        'desconfiada',
+        'desconfiat',
+        'escèptic',
+        'escèptica',
+        'escepticisme',
+        'incredulitat',
+        'sorpresa'
     ],
     '😐': [
-        'Neutral Face',
+        'Cara neutra',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'bé',
+        'cara',
+        'cara seriosa',
+        'en blanc',
+        'gelós',
+        'gelosa',
+        'inexpressiu',
+        'inexpressiva',
+        'infeliç',
+        'neutral',
+        'no és divertit',
+        'no és per riure',
+        'no impressiona'
     ],
     '😑': [
-        'Expressionless Face',
+        'Cara inexpressiva',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'bàsic',
+        'bàsica',
+        'cara',
+        'cara de pòquer',
+        'Déu meu',
+        'dolent',
+        'dolenta',
+        'gelós',
+        'gelosa',
+        'incòmoda',
+        'incòmode',
+        'inexpressió',
+        'inexpressiu',
+        'inexpressiva',
+        'infeliç',
+        'mort',
+        'morta',
+        'no',
+        'oh!',
+        'què coi'
     ],
     '😶': [
-        'Face Without Mouth',
+        'Cara sense boca',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'callada',
+        'callat',
+        'cara',
+        'en blanc',
+        'inexpressiu',
+        'inexpressiva',
+        'secret',
+        'sense boca',
+        'sense paraules',
+        'silenci',
+        'silenciós',
+        'silenciosa'
     ],
     '😏': [
-        'Smirking Face',
+        'Cara somrient amb superioritat',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'broma',
+        'cap',
+        'cara',
+        'cara que somriu amb superioritat',
+        'celles',
+        'fatxenda',
+        'flirteig',
+        'mirada impúdica',
+        'murri',
+        'múrria',
+        'riure per sota el nas',
+        'somriure astut',
+        'somriure de manera afectada',
+        'superioritat'
     ],
     '😒': [
-        'Unamused Face',
+        'Cara de desaprovació',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'avorrida',
+        'avorriment',
+        'avorrit',
+        'cara',
+        'desaprovació',
+        'emprenyada',
+        'emprenyat',
+        'estrany',
+        'estranya',
+        'gelós',
+        'gelosa',
+        'infeliç',
+        'negació amb el cap',
+        'no és divertit',
+        'que coi'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Cara amb els ulls en blanc',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'cara',
+        'el que sigui',
+        'en blanc',
+        'ulls',
+        'ulls en blanc'
     ],
     '😬': [
-        'Grimacing Face',
+        'Cara que fa una ganyota amb les dents',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'cara',
+        'dentista',
+        'dents',
+        'estrany',
+        'ganyota',
+        'res',
+        'somrient'
     ],
     '🤥': [
-        'Lying Face',
+        'Cara de mentider',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'cara',
+        'mentider',
+        'nas',
+        'Pinotxo'
     ],
     '😌': [
-        'Relieved Face',
+        'Cara d’alleujament',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'alleugerida',
+        'alleugerit',
+        'alleujada',
+        'alleujament',
+        'alleujat',
+        'calma',
+        'cara',
+        'zen'
     ],
     '😔': [
-        'Sorry',
+        'Cara desanimada',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'abatuda',
+        'avorrida',
+        'avorrit',
+        'cara',
+        'decebuda',
+        'decebut',
+        'desanimada',
+        'desanimat',
+        'pensatiu',
+        'pensativa',
+        'perduda',
+        'perdut',
+        'que malament',
+        'trist',
+        'trista'
     ],
     '😪': [
-        'Sleepy Face',
+        'Cara de son',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'cansada',
+        'cansat',
+        'cara',
+        'dormint',
+        'dormir',
+        'plorant',
+        'son',
+        'trist',
+        'trista'
     ],
     '🤤': [
-        'Saliva',
+        'Cara que baveja',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'bava',
+        'bavejant',
+        'cara'
     ],
     '😴': [
-        'Sleeping Face',
+        'Cara de dormir',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'badall',
+        'badallar',
+        'becaina',
+        'bona nit',
+        'cansada',
+        'cansat',
+        'cara',
+        'cara de son',
+        'dormint',
+        'dormir',
+        'el que sigui',
+        'hora de dormir',
+        'llit',
+        'son',
+        'zz'
     ],
     '🥱': [
-        'Yawning Face',
+        'Cara que badalla',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'adormida',
+        'adormit',
+        'avorriment',
+        'badall',
+        'becaina',
+        'bona nit',
+        'cansada',
+        'cansament',
+        'cansat',
+        'cara',
+        'zzz'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Cara amb mascareta',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +875,40 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'cara',
+        'cara amb màscara',
+        'dentista',
+        'dermatòleg',
+        'dermatòloga',
+        'doctor',
+        'doctora',
+        'Dr.',
+        'Dra.',
+        'gèrmens',
+        'malalt',
+        'malalta',
+        'malaltia',
+        'màscara',
+        'mascareta',
+        'medecina',
+        'refredat'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Cara amb termòmetre',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'cara',
+        'malalt',
+        'malalta',
+        'malaltia',
+        'termòmetre'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Cara amb el cap embenat',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +916,34 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'ai',
+        'bena',
+        'cap embenat',
+        'cara',
+        'ferida',
+        'ferit',
+        'lesió'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Cara de nàusees',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'cara',
+        'mareig',
+        'marejada',
+        'marejat',
+        'nàusea',
+        'repugnant',
+        'vomitar'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Cara que vomita',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +952,683 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'cara',
+        'fastigós',
+        'marejada',
+        'marejat',
+        'repugnant',
+        'vòmit',
+        'vomitar'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Cara que esternuda',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'cara',
+        'constipat',
+        'esternudant',
+        'esternut',
+        'febre',
+        'malalt',
+        'malalta',
+        'mocs',
+        'salut'
     ],
     '🥵': [
-        'Hot Face',
+        'Cara de calor',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'calor',
+        'cara vermella',
+        'cop de calor',
+        'febre',
+        'febril',
+        'fogots',
+        'insolació',
+        'suada',
+        'suat',
+        'suor'
     ],
     '🥶': [
-        'Cold Face',
+        'Cara de fred',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'blava',
+        'cara blava',
+        'caramell',
+        'caramells',
+        'congelació',
+        'dents fredes',
+        'fred',
+        'gel',
+        'gelada',
+        'gelat',
+        'glaçada',
+        'glaçat'
     ],
     '🥴': [
-        'Woozy Face',
+        'Cara de mareig',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'beguda',
+        'begut',
+        'boca ondulada',
+        'embriac',
+        'embriaga',
+        'intoxicada',
+        'intoxicat',
+        'mareig',
+        'marejada',
+        'marejat',
+        'ulls desiguals'
     ],
     '😵': [
-        'Dizzy Face',
+        'Cara marejada',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'cansada',
+        'cansat',
+        'cara',
+        'malalt',
+        'malalta',
+        'marejada',
+        'marejat',
+        'mort',
+        'morta'
     ],
     '🤯': [
-        'Exploding Head',
+        'Cap que explota',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'estupefacta',
+        'estupefacte',
+        'explotar',
+        'impossible',
+        'impressionada',
+        'impressionat',
+        'sorprès',
+        'sorpresa'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Cara amb barret de vaquer',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'barret',
+        'cara',
+        'vaquer',
+        'vaquera'
     ],
     '🥳': [
-        'Partying Face',
+        'Cara festiva',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'aniversari',
+        'barret',
+        'celebració',
+        'celebrar',
+        'emocionada',
+        'emocionat',
+        'espanta-sogres',
+        'festa',
+        'hurra',
+        'per molts anys'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Cara somrient amb ulleres de sol',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'cara',
+        'estil',
+        'fatxenda',
+        'genial',
+        'impressionant',
+        'platja',
+        'relaxada',
+        'relaxat',
+        'sí',
+        'sol',
+        'somriure',
+        'ulleres',
+        'victòria'
     ],
     '🤓': [
-        'Nerd Face',
+        'Cara de setciències',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'aplicada',
+        'aplicat',
+        'cara',
+        'estudiar',
+        'estudiós',
+        'estudiosa',
+        'intel·ligent',
+        'rata de biblioteca',
+        'setciències',
+        'ulleres'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Cara amb monocle',
+        ':face_with_monocle:',
+        'amb classe',
+        'estirada',
+        'estirat',
+        'monocle',
+        'ric',
+        'rica'
     ],
     '😕': [
-        'Confused Face',
+        'Cara de confusió',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'arrufada',
+        'cara',
+        'confós',
+        'confosa',
+        'confusió',
+        'ho sento',
+        'm’és igual',
+        'ni idea',
+        'no ho sé',
+        'trist',
+        'trista',
+        'um um'
     ],
     '😟': [
-        'Worried Face',
+        'Cara de preocupació',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'cara',
+        'estrès',
+        'nerviós',
+        'nerviosa',
+        'nervis',
+        'preocupació',
+        'preocupada',
+        'preocupat',
+        'sorprès',
+        'sorpresa'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Cara una mica arrufada',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'cara',
+        'emmurriada',
+        'emmurriat',
+        'empipada',
+        'empipat',
+        'trist',
+        'trista'
     ],
     '☹️': [
-        'Frowning Face',
+        'Cara arrufada',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'cara',
+        'emmurriada',
+        'emmurriat',
+        'empipada',
+        'empipat',
+        'enfadada',
+        'enfadat',
+        'trist',
+        'trista'
     ],
     '😮': [
-        'Wow',
+        'Cara amb la boca oberta',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'apa!',
+        'boca',
+        'bocabadada',
+        'bocabadat',
+        'cara',
+        'estupefacta',
+        'estupefacte',
+        'increïble',
+        'no et crec',
+        'oberta',
+        'sorprès',
+        'sorpresa'
     ],
     '😯': [
-        'Hushed Face',
+        'Cara de sorpresa',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'atònit',
+        'atònita',
+        'cara',
+        'Déu meu',
+        'èpic',
+        'oh!',
+        'sorprès',
+        'sorpresa'
     ],
     '😲': [
-        'Shocked Face',
+        'Cara estupefacta',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'cara',
+        'Déu meu!',
+        'escandalitzada',
+        'escandalitzat',
+        'estupefacta',
+        'estupefacte',
+        'I ara!',
+        'que coi!',
+        'totalment'
     ],
     '😳': [
-        'Flushed Face',
+        'Cara enrojolada',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'apa!',
+        'avergonyida',
+        'avergonyit',
+        'cara',
+        'culpa',
+        'enrojolada',
+        'galtes vermelles',
+        'impressionada',
+        'impressionat',
+        'incòmoda',
+        'incòmode',
+        'incredulitat',
+        'vergonya'
+    ],
+    '🫪': [
+        'Cara distorsionada',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'ansietat',
+        'inflamat',
+        'pànic',
+        'sorprès',
+        'xoc'
     ],
     '🥺': [
-        'Pleading Face',
+        'Cara de súplica',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'cara',
+        'compassió',
+        'per què no',
+        'pietat',
+        'si us plau',
+        'sispli',
+        'súplica',
+        'suplicar',
+        'trist',
+        'trista',
+        'ulls de cadell',
+        'ulls grans'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Cara emmurriada amb la boca oberta',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'agafar per sorpresa',
+        'apa!',
+        'arrufada',
+        'boca',
+        'cara',
+        'emmurriada',
+        'esgarrifada',
+        'esgarrifat',
+        'espantada',
+        'espantat',
+        'oberta',
+        'què',
+        'sorpresa'
     ],
     '😧': [
-        'Anguished Face',
+        'Cara d’angoixa',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'angoixa',
+        'angoixada',
+        'angoixat',
+        'cara',
+        'espantada',
+        'espantat',
+        'estressada',
+        'estressat',
+        'infeliç',
+        'sorpresa'
     ],
     '😨': [
-        'Scared',
+        'Cara de por',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'atemorida',
+        'atemorit',
+        'espantada',
+        'espantat',
+        'por',
+        'preocupada',
+        'preocupat'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Cara amb la boca oberta i suor freda',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'boca',
+        'boca oberta',
+        'cara',
+        'espantada',
+        'espantat',
+        'nerviós',
+        'nerviosa',
+        'nervis',
+        'suor',
+        'suor freda'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Cara de decepció, però alleujada',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'alleujament',
+        'cara',
+        'cara de decepció',
+        'complicada',
+        'complicat',
+        'decebuda',
+        'decebut',
+        'decepció',
+        'preocupada',
+        'preocupat',
+        'suor',
+        'uf'
     ],
     '😢': [
-        'Crying Face',
+        'Cara que plora',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'cara',
+        'infeliç',
+        'llàgrimes',
+        'plorant',
+        'plorar',
+        'sentiments',
+        'terrible',
+        'trist',
+        'trista',
+        'trobar a faltar'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Cara que plora desconsoladament',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'bramar',
+        'cara',
+        'infeliç',
+        'llàgrima',
+        'llàgrimes de desconsol',
+        'plorant',
+        'plorar',
+        'sanglot'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Cara que crida de por',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'cara',
+        'crit de por',
+        'espantada',
+        'espantat',
+        'Munch',
+        'pànic',
+        'por',
+        'sorprès',
+        'sorpresa',
+        'temorós',
+        'temorosa',
+        'terror'
     ],
     '😖': [
-        'Confounded Face',
+        'Cara de frustració',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'cara',
+        'confós',
+        'confosa',
+        'encongir-se',
+        'frustració',
+        'frustrada',
+        'frustrat',
+        'furiós',
+        'furiosa',
+        'molest',
+        'molesta',
+        'sentiments',
+        'torbada',
+        'torbat',
+        'trist',
+        'trista'
     ],
     '😣': [
-        'Persevering Face',
+        'Cara de perseverança',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'cara',
+        'centrar-se',
+        'concentració',
+        'concentrar-se',
+        'mal de cap',
+        'perseverança',
+        'perseverar'
     ],
     '😞': [
-        'Disappointed Face',
+        'Cara de decepció',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'abatuda',
+        'abatut',
+        'cara',
+        'culpa',
+        'decebuda',
+        'decebut',
+        'decepció',
+        'fracàs',
+        'infeliç',
+        'perdedor',
+        'perdedora',
+        'terrible',
+        'trist',
+        'trista'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Cara amb suor freda',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'cara',
+        'espantada',
+        'espantat',
+        'mal de cap',
+        'nerviós',
+        'nerviosa',
+        'sentiments',
+        'suor',
+        'suor freda',
+        'trist',
+        'trista',
+        'uf'
     ],
     '😩': [
-        'Weary Face',
+        'Cara d’esgotament',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'afamada',
+        'afamat',
+        'cansada',
+        'cansat',
+        'cara',
+        'esgotada',
+        'esgotament',
+        'esgotat',
+        'fracàs',
+        'infeliç',
+        'no',
+        'plorant',
+        'sentiments',
+        'somnolent',
+        'somnolenta',
+        'trist',
+        'trista'
     ],
     '😫': [
-        'Tired Face',
+        'Cara de cansament',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'becaina',
+        'cansada',
+        'cansament',
+        'cansat',
+        'cara',
+        'sentiments',
+        'trist',
+        'trista'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Cara que treu fum del nas',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'cara',
+        'enfadada',
+        'enfadat',
+        'enrabiada',
+        'enrabiat',
+        'fum',
+        'fúria',
+        'furiós',
+        'furiosa',
+        'infeliç',
+        'ira',
+        'nas',
+        'sentiments'
     ],
     '😡': [
-        'Pouting Face',
+        'Cara enutjada',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'cara',
+        'cara vermella',
+        'enutjada',
+        'enutjat',
+        'furiós',
+        'furiosa',
+        'ira',
+        'irritant',
+        'ràbia',
+        'sentiments',
+        'vermell'
     ],
     '😠': [
-        'Angry Face',
+        'Cara enfadada',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'cara',
+        'culpa',
+        'empipada',
+        'empipat',
+        'enfadada',
+        'enfadat',
+        'frustrada',
+        'frustrat',
+        'furiós',
+        'furiosa',
+        'infeliç',
+        'ira'
     ],
     '🤬': [
-        'Swearing',
+        'Cara amb símbols a la boca',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1638,250 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'censurar',
+        'emprenyada',
+        'emprenyat',
+        'furiós',
+        'furiosa',
+        'insults',
+        'maledicció',
+        'paraulotes',
+        'renecs'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Cara somrient amb una llàgrima',
+        ':smiling_face_with_tear:',
+        'agraïment',
+        'alleujament',
+        'cara',
+        'emoció',
+        'llàgrima',
+        'orgull',
+        'smiley',
+        'somriure'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Cara que exhala',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'alleujament',
+        'exhalar',
+        'exhaust',
+        'xiulet',
+        'xiuxiueig'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Cara amb ulls d’espiral',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'confós',
+        'confosa',
+        'Déu meu',
+        'espiral',
+        'hipnosi',
+        'mareig',
+        'marejada',
+        'marejat',
+        'ostres',
+        'problema',
+        'vaja'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Cara entre núvols',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'cap als núvols',
+        'distracció',
+        'distret'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Cara disfressada',
+        ':disguised_face:',
+        'bigoti',
+        'cara',
+        'celles',
+        'disfressa',
+        'incògnit',
+        'mostatxo',
+        'nas',
+        'persona',
+        'ulleres'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Cara que es desfà',
+        ':melting_face:',
+        'acalorada',
+        'acalorat',
+        'calor',
+        'desaparèixer',
+        'desfer-se',
+        'dissoldre’s',
+        'fondre’s',
+        'haha',
+        'líquid',
+        'sarcasme',
+        'vergonya'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Cara amb ulls oberts i mà sobre la boca',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'al·lucinar',
+        'callar',
+        'cara amb els ulls oberts i la mà sobre la boca',
+        'estupefacció',
+        'incredulitat',
+        'increïble',
+        'por',
+        'sorpresa',
+        'vergonya'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Cara tapada que espia amb un ull',
+        ':face_with_peeking_eye:',
+        'amagar-se',
+        'espiar',
+        'fascinació',
+        'mirada',
+        'mirar',
+        'por',
+        'timidesa',
+        'vergonya'
     ],
     '🫡': [
-        'Saluting Face',
+        'Cara que saluda',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'bona sort',
+        'exèrcit',
+        'ordre',
+        'respecte',
+        'salutació',
+        'sí',
+        'sí, senyor',
+        'sí, senyora',
+        'val'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Cara amb línia de punts',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'amagar-se',
+        'depressió',
+        'desaparèixer',
+        'introversió',
+        'invisible',
+        'm’és igual'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Cara amb la boca en diagonal',
+        ':face_with_diagonal_mouth:',
+        'cara d’escepticisme',
+        'cara d’inseguretat',
+        'cara de decepció',
+        'confós',
+        'confusió',
+        'decebut',
+        'dubte',
+        'dubtós',
+        'escèptic',
+        'frustració',
+        'frustrat',
+        'insegur',
+        'm’és igual',
+        'meh'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Cara que s’aguanta les llàgrimes',
+        ':face_holding_back_tears:',
+        'admiració',
+        'agraït',
+        'avergonyit',
+        'dolor',
+        'emoció',
+        'enuig',
+        'gratitud',
+        'llàgrimes d’alegria',
+        'oh',
+        'orgull',
+        'resistir',
+        'sentiments',
+        'si us plau'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Cara que tremola',
+        ':shaking_face:',
+        'cara',
+        'caram',
+        'pànic',
+        'sorpresa',
+        'terratrèmol',
+        'tremolar',
+        'tremolor',
+        'vibració',
+        'vibrar',
+        'xoc'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Cap que tremola horitzontalment',
+        ':head_shaking_horizontally:',
+        'negació',
+        'no',
+        'tremolar',
+        'tremolor'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Cap que tremola verticalment',
+        ':head_shaking_vertically:',
+        'afirmació',
+        'sí',
+        'tremolar',
+        'tremolor'
+    ],
+    '🫩': [
+        'Cara ullerosa',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'cansament',
+        'cara que fa ulleres',
+        'esgotament',
+        'son'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Cara somrient amb banyes',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'banyes',
+        'cara',
+        'conte de fades',
+        'dimoni',
+        'fantasia',
+        'foscor',
+        'malvat',
+        'somriure'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Cara enfadada amb banyes',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,76 +1889,161 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'cara',
+        'conte de fades',
+        'diable',
+        'dimoni',
+        'dimoniet',
+        'entremaliada',
+        'entremaliat',
+        'fantasia',
+        'malvada',
+        'malvat',
+        'trapella'
     ],
     '🤡': [
-        'Clown Face',
+        'Cara de pallasso',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'cara',
+        'pallassa',
+        'pallasso'
     ],
     '👽': [
-        'Alien',
+        'Alienígena',
         ':alien:',
-        'ET'
+        'ET',
+        'cara',
+        'conte de fades',
+        'criatura',
+        'espai',
+        'extraterrestre',
+        'fantasia',
+        'monstre',
+        'ovni'
     ],
     '👾': [
-        'Alien Monster',
+        'Monstre alienígena',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'àlien',
+        'alienígena',
+        'conte de fades',
+        'extraterrestre',
+        'fantasia',
+        'invasors de l’espai',
+        'joc',
+        'jocs',
+        'jugador',
+        'monstre',
+        'ovni',
+        'pixelat'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'cara',
+        'cara de robot',
+        'monstre'
     ],
     '👹': [
-        'Ogre',
+        'Ogre japonès',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'cara',
+        'conte',
+        'conte de fades',
+        'criatura',
+        'dimoni',
+        'esgarrifós',
+        'fantasia',
+        'japonès',
+        'màscara',
+        'monstre',
+        'ogre'
     ],
     '👻': [
-        'Ghost',
+        'Fantasma',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'agitada',
+        'agitat',
+        'aparició',
+        'buu',
+        'cara',
+        'cara de fantasma',
+        'conte',
+        'conte de fades',
+        'criatura',
+        'esgarrifós',
+        'fantasia',
+        'monstre',
+        'ximple'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Persona que parla',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'cap',
+        'cap que parla',
+        'parlant',
+        'parlar',
+        'persona',
+        'silueta',
+        'silueta que parla'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Silueta d’un bust',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'bust',
+        'misteriós',
+        'misteriosa',
+        'ombra',
+        'silueta'
     ],
     '🫂': [
-        'People Hugging',
+        'Persones que s’abracen',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'abraçada',
+        'adeu',
+        'amistat',
+        'amor',
+        'gràcies',
+        'hola'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Silueta de bustos',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'amic',
+        'amics',
+        'bustos',
+        'persones',
+        'siluetes',
+        'tothom'
     ]
 };
 /*people*/
@@ -899,170 +2052,306 @@ emojis_language[lang][3] = {
         'Nadó',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'bebè',
+        'bebès',
+        'embarassada',
+        'jove',
+        'nounat'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Criatura',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'gènere neutre',
+        'infant',
+        'jove',
+        'nen'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Noia',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'filla',
+        'jove',
+        'nena',
+        'trenes',
+        'ulls brillants'
+    ],
+    '👦{{skin_tone}}': [
+        'Noi',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'jove',
+        'nen'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Persona',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        'gènere neutre'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Persona: barba',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'barba',
+        'barbut',
+        'bigoti',
+        'bigotut',
+        'persona',
+        'persona amb barba'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Persona: cabells vermells',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'adult',
+        'cabells vermells',
+        'gènere neutre',
+        'persona'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Persona: cabells arrissats',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'adult',
+        'cabells arrissats',
+        'gènere neutre',
+        'persona'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Persona: cabells blancs',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'adult',
+        'cabells blancs',
+        'gènere neutre',
+        'persona'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Persona: calvície',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'adult',
+        'calvície',
+        'gènere neutre',
+        'persona'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Persona: cabells rossos',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'cabells',
+        'cabells curts rossos',
+        'cabells rossos',
+        'cara',
+        'home',
+        'persona',
+        'persona amb cabells curts i rossos',
+        'persona amb cabells rossos',
+        'persona amb els cabells rossos',
+        'persona rossa',
+        'ros'
     ],
     '👨{{skin_tone}}': [
-        'Man',
-        ':man:',
         'Home',
+        ':man:',
         'Moustache Man',
-        ':man:'
+        'amic',
+        'masculí',
+        'noi',
+        'xicot'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Home: barba',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'barba',
+        'home'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Home: cabells vermells',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'amic',
+        'cabells vermells',
+        'home',
+        'masculí',
+        'noi',
+        'xicot'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Home: cabells arrissats',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'amic',
+        'cabells arrissats',
+        'home',
+        'masculí',
+        'noi',
+        'xicot'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Home: cabells blancs',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'amic',
+        'cabells blancs',
+        'home',
+        'masculí',
+        'noi',
+        'xicot'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Home: calvície',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'amic',
+        'calvície',
+        'home',
+        'masculí',
+        'noi',
+        'xicot'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Home: cabell ros',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'cabell',
+        'home',
+        'ros'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
-        ':woman:',
         'Dona',
+        ':woman:',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'adulta',
+        'castanya',
+        'femení',
+        'senyora',
+        'tall de cabells'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Dona: barba',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'barba',
+        'dona'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Dona: cabells vermells',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'adulta',
+        'cabells vermells',
+        'castanya',
+        'dona',
+        'femení',
+        'senyora',
+        'tall de cabells'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Dona: cabells arrissats',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'adulta',
+        'cabells arrissats',
+        'castanya',
+        'dona',
+        'femení',
+        'senyora',
+        'tall de cabells'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Dona: cabells blancs',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'adulta',
+        'cabells blancs',
+        'castanya',
+        'dona',
+        'femení',
+        'senyora',
+        'tall de cabells'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Dona: calvície',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'adulta',
+        'calvície',
+        'castanya',
+        'dona',
+        'femení',
+        'senyora',
+        'tall de cabells'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Dona: cabell ros',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'cabell',
+        'dona',
+        'rossa'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Home gran',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'ancià',
+        'avi',
+        'calb',
+        'gran',
+        'home',
+        'iaio',
+        'perdent cabell',
+        'savi',
+        'vell'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Dona gran',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +2359,642 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'anciana',
+        'àvia',
+        'cabell gris',
+        'dona',
+        'gran',
+        'iaia',
+        'monyo',
+        'sàvia',
+        'vella'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Persona gran',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'adult',
+        'gènere neutre',
+        'gran',
+        'persona',
+        'persona anciana'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Angelet',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'ales',
+        'àngel',
+        'bebè',
+        'conte de fades',
+        'església',
+        'fantasia'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Pare Noel',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'celebració',
+        'conte de fades',
+        'fantasia',
+        'Nadal',
+        'Noel',
+        'pare',
+        'Santa Claus'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Mare Noel',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'àvia',
+        'còfia',
+        'mare',
+        'Nadal',
+        'Noel',
+        'senyora'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Noel',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'festes',
+        'Nadal',
+        'persona',
+        'santa claus'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Príncep',
         ':price:',
-        ':man:'
+        ':man:',
+        'reial',
+        'reialesa'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'Princesa',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'conte',
+        'conte de fades',
+        'corona',
+        'fades',
+        'fantasia',
+        'reial',
+        'reialesa',
+        'reina'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Persona amb corona',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'monarca',
+        'noble',
+        'noblesa',
+        'rei',
+        'reial',
+        'reialesa',
+        'reina'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Home amb turbant',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'home',
+        'masculí',
+        'turbant'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Dona amb turbant',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'turbant'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Persona amb turbant',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'home',
+        'home amb turbant',
+        'persona',
+        'turbant'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Home amb barret xinès',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'barret',
+        'gorra',
+        'guapimao',
+        'home',
+        'xinès'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Dona amb el cap cobert',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'cap cobert',
+        'dona amb mocador de cap',
+        'mantellina',
+        'mocador de cap'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Dona amb esmòquing',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'esmòquing'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Home amb esmòquing',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'esmòquing',
+        'home'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Persona amb esmòquing',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'elegant',
+        'esmòquing',
+        'formal',
+        'home',
+        'nuvi',
+        'persona'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Home amb vel',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'home',
+        'vel'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Dona amb vel',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'vel'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Persona amb vel',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'casament',
+        'núvia',
+        'núvia amb vel',
+        'persona',
+        'vel'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Home que alleta un bebè',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'alimentar',
+        'alletar',
+        'amor',
+        'bebè',
+        'biberó',
+        'home',
+        'pare'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Dona que alleta un bebè',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'alimentar',
+        'alletar',
+        'amor',
+        'bebè',
+        'biberó',
+        'dona',
+        'mama',
+        'mare'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Persona que alleta un bebè',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'alimentar',
+        'alletar',
+        'bebè',
+        'biberó',
+        'dona',
+        'home',
+        'persona'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'assassí',
+        'guerrer',
+        'lluitador',
+        'ocult',
+        'persona',
+        'sigil·lós'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Home embarassat',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'embaràs',
+        'embarassat',
+        'menjar massa',
+        'panxa',
+        'prenyat'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Dona embarassada',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'embaràs',
+        'embarassada',
+        'prenyada'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Persona embarassada',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'embaràs',
+        'embarassada',
+        'embarassat',
+        'menjar massa',
+        'panxa',
+        'prenyada',
+        'prenyat'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Dona que alleta',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'alletar',
+        'lactància',
+        'lactant',
+        'nadó',
+        'pit'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Home superheroi',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'bo',
+        'heroi',
+        'home',
+        'superpoder'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Dona superheroïna',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'bo',
+        'dona',
+        'heroïna',
+        'superpoder'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Superheroi',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'bé',
+        'bo',
+        'heroi',
+        'heroïna',
+        'persona',
+        'persona amb superpoders',
+        'superheroïna',
+        'superman',
+        'superpoder',
+        'superpoders'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Home superdolent',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'criminal',
+        'dolent',
+        'home',
+        'malvat',
+        'superpoder'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Dona superdolenta',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'criminal',
+        'dolenta',
+        'dona',
+        'malvada',
+        'superpoder'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Superdolent',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'criminal',
+        'dolent',
+        'malvat',
+        'persona',
+        'persona dolenta',
+        'persona malvada',
+        'superpoder',
+        'superpoders'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Home mag',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'bruixot',
+        'fetiller'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Dona maga',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'bruixa',
+        'fetillera'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Mag',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'barret de punta',
+        'bruixa',
+        'bruixot',
+        'conjur',
+        'encantament',
+        'fantasia',
+        'fetiller',
+        'fetillera',
+        'personatge',
+        'personatge fantàstic',
+        'sortilegi'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Home fada',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Oberó',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Dona fada',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Titània'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Fada',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'ales',
+        'conte',
+        'conte de fades',
+        'fantasia',
+        'follet',
+        'mitologia',
+        'Oberó',
+        'personatge',
+        'personatge fantàstic',
+        'Puck',
+        'Titània'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Home vampir',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'Dràcula',
+        'mort vivent'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Dona vampir',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'morta vivent',
+        'vampiressa'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Vampir',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'dents',
+        'disfressa',
+        'Dràcula',
+        'esgarrifós',
+        'fantasia',
+        'halloween',
+        'mort vivent',
+        'morta vivent',
+        'personatge',
+        'personatge fantàstic',
+        'sang',
+        'supernatural',
+        'ullals',
+        'xuclar la sang'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Home sirena',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'conte de fades',
+        'criatura',
+        'criatura del mar',
+        'fantasia',
+        'folklore',
+        'mar',
+        'mitologia',
+        'neptú',
+        'personatge fantàstic',
+        'posidó',
+        'trident',
+        'tritó'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Sirena',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'cant de sirena',
+        'conte de fades',
+        'criatura',
+        'criatura del mar',
+        'fantasia',
+        'folklore',
+        'mar',
+        'mitologia',
+        'personatge fantàstic',
+        'trident'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Persona sirena',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'cant de sirena',
+        'conte de fades',
+        'criatura',
+        'criatura del mar',
+        'fantasia',
+        'folklore',
+        'mitologia',
+        'personatge',
+        'personatge fantàstic',
+        'sirena',
+        'trident',
+        'tritó'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Home elf',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'màgic',
+        'màgica'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Dona elfa',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'màgic',
+        'màgica'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Elf',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'el senyor dels anells',
+        'encantament',
+        'fantasia',
+        'folklore',
+        'màgic',
+        'mitologia',
+        'orelles de punta',
+        'personatge',
+        'personatge fantàstic'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Home geni',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'geni'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Dona geni',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'geni'
     ],
     '🧞': [
-        'Person Genie',
+        'Geni',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'desitjos',
+        'fantasia',
+        'fregar la llàntia',
+        'geni blau',
+        'geni de la llàntia',
+        'personatge',
+        'personatge fantàstic'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Detectiu home',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +3004,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'detectiu',
+        'espia',
+        'home',
+        'investigador'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Detectiu dona',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +3021,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'detectiu',
+        'dona',
+        'espia',
+        'investigadora'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Detectiu',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +3038,2415 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'espia',
+        'home',
+        'investigador'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Home guarda',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'guarda',
+        'home',
+        'masculí'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Dona guarda',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'casc',
+        'dona',
+        'femení',
+        'guarda',
+        'londres',
+        'palau de buckingham'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Guarda',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'barret',
+        'Londres',
+        'palau de Buckingham'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Agent de policia home',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'agent',
+        'home',
+        'masculí',
+        'policia'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Agent de policia dona',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'agent',
+        'agent de policia',
+        'arrest',
+        'detenir',
+        'dona',
+        'femení',
+        'gorra de policia',
+        'persona',
+        'poli',
+        'policia'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Agent de policia',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'agent',
+        'detenir',
+        'gorra de policia',
+        'home',
+        'persona',
+        'poli',
+        'policia',
+        'seguretat'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Home bomber',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'bomber',
+        'camió de bombers',
+        'home',
+        'masculí'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Bombera',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'camió de bombers',
+        'dona',
+        'femení'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Bomber',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'bombera',
+        'camió de bombers'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Home pilot',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'avió',
+        'home',
+        'masculí',
+        'pilot'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Dona pilot',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'avió',
+        'dona',
+        'femení',
+        'pilot'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Pilot',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'avió'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Home tecnòleg',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'codificador',
+        'desenvolupador',
+        'home',
+        'inventor',
+        'ordinador',
+        'programador',
+        'programari',
+        'tecnòleg'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Tecnòloga',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'codificadora',
+        'desenvolupadora',
+        'dona',
+        'inventora',
+        'ordinador',
+        'programadora',
+        'programari'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Tecnòleg',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'desenvolupador',
+        'inventor',
+        'programador'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Cantant home',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'actor',
+        'artista',
+        'cantant',
+        'estrella',
+        'estrella del rock',
+        'presentador'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Cantant dona',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'actriu',
+        'artista',
+        'cantant',
+        'dona',
+        'estrella',
+        'estrella del rock',
+        'presentadora'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Cantant',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'actor',
+        'estrella',
+        'presentador'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Artista home',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'artista',
+        'home',
+        'masculí',
+        'paleta',
+        'pintor'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Artista dona',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'artista',
+        'dona',
+        'femení',
+        'paleta',
+        'pintora'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Artista',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'paleta'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Home paleta',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'construcció',
+        'home',
+        'masculí',
+        'treballador'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Dona paleta',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'casc',
+        'casc de protecció',
+        'casc de seguretat',
+        'construcció',
+        'dona',
+        'feina',
+        'femení',
+        'obra',
+        'paleta',
+        'treballadora',
+        'treballadora de la construcció'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Treballador de la construcció',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'casc',
+        'casc de protecció',
+        'casc de seguretat',
+        'construcció',
+        'feina',
+        'home',
+        'obra',
+        'paleta',
+        'persona',
+        'treballador'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Home astronauta',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'astronauta',
+        'coet',
+        'espai',
+        'home'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Dona astronauta',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'astronauta',
+        'coet',
+        'dona',
+        'espai'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Astronauta',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'coet'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Home científic',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'biòleg',
+        'científic',
+        'enginyer',
+        'físic',
+        'home',
+        'matemàtic',
+        'químic'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Científica',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'biòloga',
+        'enginyera',
+        'física',
+        'matemàtica',
+        'química'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Científic',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biòleg',
+        'enginyer',
+        'físic',
+        'químic'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Home treballador d’oficina',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'arquitecte',
+        'director',
+        'gerent',
+        'negoci',
+        'oficina',
+        'oficinista',
+        'treballador d’oficina'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Treballadora d’oficina',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'arquitecta',
+        'directora',
+        'dona',
+        'gerent',
+        'negoci',
+        'oficina',
+        'oficinista'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Treballador d’oficina',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'arquitecte',
+        'negoci',
+        'oficina'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Home operari',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'fàbrica',
+        'industrial',
+        'muntatge',
+        'operari',
+        'treballador'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Operària',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'fàbrica',
+        'industrial',
+        'muntatge',
+        'treballadora'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Operari',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'fàbrica',
+        'industrial',
+        'treballador'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Home mecànic',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'comerciant',
+        'electricista',
+        'home',
+        'lampista',
+        'masculí',
+        'mecànic',
+        'operari'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Mecànica',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'comerciant',
+        'dona',
+        'electricista',
+        'femení',
+        'lampista',
+        'operària'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Mecànic',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'electricista',
+        'lampista'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Home cuiner',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'cuiner',
+        'home',
+        'masculí',
+        'xef'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Cuinera',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'xef'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Cuiner',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'xef'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Home pagès',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'agricultor',
+        'granger',
+        'home',
+        'jardiner',
+        'llaurador',
+        'masculí',
+        'pagès',
+        'ramader',
+        'rural'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Agricultora',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'grangera',
+        'jardinera',
+        'llauradora',
+        'pagesa',
+        'ramadera',
+        'rural'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Agricultor',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'granger',
+        'jardiner',
+        'llaurador',
+        'pagès',
+        'ramader',
+        'rural'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Home jutge',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'balança',
+        'home',
+        'justícia',
+        'jutge',
+        'masculí'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Jutgessa',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'balança',
+        'dona',
+        'femení',
+        'justícia'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Jutge',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'balança'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Home professor',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'home',
+        'instructor',
+        'masculí',
+        'mestre',
+        'professor'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Professora',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'instructora',
+        'mestra'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Professor',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instructor',
+        'mestre'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Noi estudiant',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'estudiant',
+        'graduació',
+        'graduat',
+        'home',
+        'masculí'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Noia estudiant',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'estudiant',
+        'femení',
+        'graduació',
+        'graduada'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Estudiant',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'graduat'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Home professional de la salut',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'assistència sanitària',
+        'doctor',
+        'home',
+        'infermer',
+        'metge',
+        'salut',
+        'terapeuta'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Dona professional de la salut',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'assistència sanitària',
+        'doctora',
+        'dona',
+        'infermera',
+        'metgessa',
+        'professional de la salut',
+        'salut',
+        'terapeuta'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Professional de la salut',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'doctor',
+        'infermer',
+        'salut',
+        'terapeuta'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Home que arronsa les espatlles',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'dubte',
+        'encongir-se d’espatlles',
+        'home',
+        'ignorància',
+        'indiferència',
+        'ni idea',
+        'no ho sé',
+        'noi',
+        'noi que arronsa les espatlles',
+        'persona',
+        'persona que arronsa les espatlles',
+        'potser'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Dona que arronsa les espatlles',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'cara',
+        'dona',
+        'dubte',
+        'encongir les espatlles',
+        'ignorància',
+        'indiferència',
+        'ni idea',
+        'no ho sé',
+        'noia',
+        'noia que arronsa les espatlles',
+        'persona',
+        'persona que arronsa les espatlles',
+        'potser'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Persona que arronsa les espatlles',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'arronsar',
+        'desconeixement',
+        'dubte',
+        'espatlles',
+        'ignorància',
+        'indiferència',
+        'ni idea',
+        'no ho sé',
+        'persona',
+        'persona arronsant les espatlles',
+        'persona dubtant',
+        'persona que dubta'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Home amb la mà a la cara',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'cara',
+        'exasperació',
+        'home',
+        'incredulitat',
+        'mà',
+        'mà a la cara',
+        'persona'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Dona amb la mà a la cara',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'cara',
+        'dona',
+        'exasperació',
+        'incredulitat',
+        'mà',
+        'mà a la cara',
+        'perplexitat',
+        'persona'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Persona amb la mà a la cara',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'cara',
+        'exasperació',
+        'frustració',
+        'incredulitat',
+        'mà a la cara',
+        'persona',
+        'vergonya'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Home capcot',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'disculpa',
+        'gest',
+        'home',
+        'reverència'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Dona capcota',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'disculpa',
+        'dona',
+        'gest',
+        'meditació',
+        'meditar',
+        'perdó',
+        'reverència'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Persona capcota',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'capbaix',
+        'capcot',
+        'demanar perdó',
+        'disculpa',
+        'gest',
+        'inclinació',
+        'meditació',
+        'meditar',
+        'perdó',
+        'persona',
+        'persona capbaixa',
+        'persona fent una reverència',
+        'persona inclinant-se',
+        'reverència'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Home sord',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'home',
+        'sord'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Dona sorda',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'sorda'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Persona sorda',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'accessibilitat',
+        'oïda',
+        'sentir',
+        'sord',
+        'sorda'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Home amb la mà aixecada',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'gest',
+        'ho sé',
+        'home',
+        'jo',
+        'mà',
+        'mans',
+        'masculí',
+        'persona amb la mà aixecada',
+        'pregunta'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Dona amb la mà aixecada',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'gest',
+        'mà'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Persona amb la mà aixecada',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'dona que aixeca la mà',
+        'gest',
+        'ho sé',
+        'jo',
+        'mà',
+        'mà aixecada',
+        'noia que aixeca la mà',
+        'persona',
+        'persona contenta que aixeca la mà',
+        'persona que aixeca la mà',
+        'pregunta',
+        'somriure'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Home amb mà inclinada cap amunt',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'ajuda',
+        'home',
+        'inclinant',
+        'informació',
+        'mà',
+        'moviment del cabell',
+        'sarcasme',
+        'sarcàstic',
+        'xafarderia'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Dona amb mà inclinada cap amunt',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'ajuda',
+        'dona',
+        'informació',
+        'mà'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Persona amb mà inclinada cap amunt',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'ajuda',
+        'és igual',
+        'flexió',
+        'informació',
+        'mà',
+        'moviment dels cabells',
+        'persona',
+        'persona amb la mà inclinada cap amunt',
+        'sarcasme',
+        'sarcàstica',
+        'xafarderia'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Home amb gest d’aprovació',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'acord',
+        'd’acord',
+        'Déu meu',
+        'exercici',
+        'gest',
+        'mà',
+        'mans al cap',
+        'OK'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Dona amb gest d’aprovació',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'acord',
+        'gest',
+        'mà',
+        'OK'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Gest d’aprovació',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'aprovació',
+        'braços amunt',
+        'cara',
+        'd’acord',
+        'exercici',
+        'mans al cap',
+        'persona',
+        'persona amb els braços amunt',
+        'persona amb les mans amunt',
+        'persona fent el gest d’aprovació'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Home amb gest de negació',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'gest',
+        'home',
+        'mà',
+        'no',
+        'prohibit'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Dona amb gest de negació',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'gest',
+        'mà',
+        'prohibit'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Gest de negació',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'barrar el pas',
+        'braços',
+        'dona',
+        'dona fent el gest de negació',
+        'gest',
+        'mà',
+        'negació',
+        'no',
+        'persona',
+        'persona fent el gest de negació',
+        'prohibit'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Home enutjat',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'enuig',
+        'gest',
+        'home',
+        'home fent morros',
+        'masculí'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Dona enutjada',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'enuig',
+        'femení',
+        'gest'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Persona enutjada',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'arrufar les celles',
+        'cara d’enfadada',
+        'dona',
+        'dona empipada',
+        'enfadada',
+        'enuig',
+        'ganyota',
+        'gest',
+        'morros',
+        'persona'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Home emmurriat',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'arrufar',
+        'arrufat',
+        'celles',
+        'disgustat',
+        'gest',
+        'masculí'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Dona emmurriada',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'arrufar',
+        'celles',
+        'femení',
+        'gest'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Persona emmurriada',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'afectada',
+        'cara trista',
+        'disgustada',
+        'dona emmurriada',
+        'emmurriament',
+        'gest',
+        'molesta',
+        'persona',
+        'persona arrufada',
+        'trista'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Home zombi',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'mort vivent'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Dona zombi',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'morta vivent'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombi',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'esgarrifós',
+        'halloween',
+        'horror',
+        'mort',
+        'mort vivent',
+        'por',
+        'terror',
+        'terrorífic',
+        'walking dead'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Home que camina',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'caminada',
+        'home',
+        'home caminant',
+        'masculí',
+        'passejada'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Dona que camina',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'caminada',
+        'caminar',
+        'deambular',
+        'dona',
+        'dona caminant',
+        'femení',
+        'gambada',
+        'passejada',
+        'passejar xino-xano',
+        'vianant'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Persona que camina',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'caminada',
+        'caminar',
+        'home',
+        'home que camina',
+        'noi',
+        'passeig',
+        'passejada',
+        'passejar',
+        'passejar xino-xano',
+        'persona',
+        'persona caminant',
+        'vianant'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Home que camina: que mira a la dreta',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'a',
+        'caminada',
+        'dreta',
+        'home',
+        'home caminant',
+        'home que camina',
+        'la',
+        'masculí',
+        'mira',
+        'passejada',
+        'que'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Dona que camina: que mira a la dreta',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'a',
+        'caminada',
+        'caminar',
+        'deambular',
+        'dona',
+        'dona caminant',
+        'dona que camina',
+        'dreta',
+        'femení',
+        'gambada',
+        'la',
+        'mira',
+        'passejada',
+        'passejar xino-xano',
+        'que',
+        'vianant'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Persona que camina: que mira a la dreta',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'a',
+        'caminada',
+        'caminar',
+        'dreta',
+        'home',
+        'home que camina',
+        'la',
+        'mira',
+        'noi',
+        'passeig',
+        'passejada',
+        'passejar',
+        'passejar xino-xano',
+        'persona',
+        'persona caminant',
+        'persona que camina',
+        'que',
+        'vianant'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Home dret',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'dempeus',
+        'dret',
+        'home'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Dona dreta',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'dempeus',
+        'dona',
+        'dreta'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Persona dreta',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'dempeus',
+        'dret',
+        'dreta'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Home agenollat',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'agenollat',
+        'de genolls',
+        'home'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Dona agenollada',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'agenollada',
+        'de genolls',
+        'dona'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Persona agenollada',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'agenollada',
+        'agenollat',
+        'de genolls',
+        'genoll',
+        'genolls'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Home agenollat: que mira a la dreta',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'a',
+        'agenollat',
+        'de genolls',
+        'dreta',
+        'home',
+        'la',
+        'mira',
+        'que'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Dona agenollada: que mira a la dreta',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'a',
+        'agenollada',
+        'de genolls',
+        'dona',
+        'dreta',
+        'la',
+        'mira',
+        'que'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Persona agenollada: que mira a la dreta',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'a',
+        'agenollada',
+        'agenollat',
+        'de genolls',
+        'dreta',
+        'genoll',
+        'genolls',
+        'la',
+        'mira',
+        'persona agenollada',
+        'que'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Home amb un bastó per a invidents',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'accessibilitat',
+        'cec',
+        'home',
+        'home amb un bastó per a cecs',
+        'invident'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Dona amb un bastó per a invidents',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'accessibilitat',
+        'cega',
+        'dona',
+        'invident'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Persona amb un bastó per a invidents',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'accessibilitat',
+        'invident'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Home amb un bastó per a invidents: que mira a la dreta',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'a',
+        'accessibilitat',
+        'cec',
+        'dreta',
+        'home',
+        'home amb un bastó per a cecs',
+        'home amb un bastó per a invidents',
+        'invident',
+        'la',
+        'mira',
+        'que'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Dona amb un bastó per a invidents: que mira a la dreta',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'a',
+        'accessibilitat',
+        'cega',
+        'dona',
+        'dona amb un bastó per a invidents',
+        'dreta',
+        'invident',
+        'la',
+        'mira',
+        'que'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Persona amb un bastó per a invidents: que mira a la dreta',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'a',
+        'accessibilitat',
+        'dreta',
+        'invident',
+        'la',
+        'mira',
+        'persona amb un bastó per a invidents',
+        'que'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Home amb una cadira de rodes elèctrica',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'accessibilitat',
+        'cadira de rodes',
+        'home',
+        'home amb una cadira de rodes amb motor',
+        'home amb una cadira de rodes motoritzada'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Dona amb una cadira de rodes elèctrica',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accessibilitat',
+        'cadira de rodes',
+        'dona',
+        'dona amb una cadira de rodes amb motor',
+        'dona amb una cadira de rodes motoritzada'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Persona amb una cadira de rodes elèctrica',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'accessibilitat',
+        'cadira de rodes amb motor',
+        'cadira de rodes elèctrica',
+        'persona amb una cadira de rodes amb motor'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Home amb una cadira de rodes elèctrica: que mira a la dreta',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes',
+        'dreta',
+        'home',
+        'home amb una cadira de rodes amb motor',
+        'home amb una cadira de rodes elèctrica',
+        'home amb una cadira de rodes motoritzada',
+        'la',
+        'mira',
+        'que'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Dona amb una cadira de rodes elèctrica: que mira a la dreta',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes',
+        'dona',
+        'dona amb una cadira de rodes amb motor',
+        'dona amb una cadira de rodes elèctrica',
+        'dona amb una cadira de rodes motoritzada',
+        'dreta',
+        'la',
+        'mira',
+        'que'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Persona amb una cadira de rodes elèctrica: que mira a la dreta',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes amb motor',
+        'cadira de rodes elèctrica',
+        'dreta',
+        'la',
+        'mira',
+        'persona amb una cadira de rodes amb motor',
+        'persona amb una cadira de rodes elèctrica',
+        'que'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Home amb una cadira de rodes manual',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'accessibilitat',
+        'cadira de rodes',
+        'home'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Dona amb una cadira de rodes manual',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accessibilitat',
+        'cadira de rodes',
+        'dona'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Persona amb una cadira de rodes manual',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'accessibilitat',
+        'cadira de rodes manual'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Home amb una cadira de rodes manual: que mira a la dreta',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes',
+        'dreta',
+        'home',
+        'home amb una cadira de rodes manual',
+        'la',
+        'mira',
+        'que'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Dona amb una cadira de rodes manual: que mira a la dreta',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes',
+        'dona',
+        'dona amb una cadira de rodes manual',
+        'dreta',
+        'la',
+        'mira',
+        'que'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Persona amb una cadira de rodes manual: que mira a la dreta',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'a',
+        'accessibilitat',
+        'cadira de rodes manual',
+        'dreta',
+        'la',
+        'mira',
+        'persona amb una cadira de rodes manual',
+        'que'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Homes que ballen disfressats',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'ballarí',
+        'ballarins amb orelles de conill',
+        'conillet',
+        'dos homes idèntics',
+        'festa',
+        'homes',
+        'millor amic'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Dones que ballen disfressades',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'ballarina',
+        'ballarines amb orelles de conill',
+        'conilleta',
+        'festa'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Persones que ballen disfressades',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'amigues',
+        'ballarines',
+        'bessones',
+        'conillet',
+        'conilletes',
+        'dansaires',
+        'dobles',
+        'dones',
+        'dones idèntiques',
+        'dues dones',
+        'dues noies',
+        'festa',
+        'germanes',
+        'noies idèntiques',
+        'orelles de conill',
+        'orelletes de conill',
+        'parella',
+        'persones'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Home de negocis que levita',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'home',
+        'home amb vestit de negocis que levita',
+        'levitar',
+        'negocis',
+        'vestit'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Home a la sauna',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'sauna',
+        'vapor'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Dona a la sauna',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'sauna',
+        'vapor'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Persona a la sauna',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'bany de vapor',
+        'persona',
+        'persona en un bany de vapor',
+        'persona en una sauna',
+        'relaxació',
+        'sauna',
+        'spa',
+        'vapor'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'Home i dona que s’agafen de la mà',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'agafar-se de la mà',
+        'amics',
+        'amigues',
+        'cita',
+        'dona',
+        'enamorats',
+        'flirteig',
+        'home',
+        'mans agafades',
+        'parella',
+        'tothom'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'Homes que s’agafen de la mà',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'agafar-se de la mà',
+        'amic',
+        'amics',
+        'bessons',
+        'cita',
+        'els millors amics',
+        'enamorats',
+        'gai',
+        'Gèmini',
+        'home',
+        'lgbt',
+        'lgbtq',
+        'lgbtqia',
+        'mà',
+        'mans agafades',
+        'nois',
+        'parella',
+        'queer'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'Dones que s’agafen de la mà',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'agafar-se de la mà',
+        'amigues',
+        'amistat',
+        'cita',
+        'dones',
+        'gai',
+        'germana',
+        'germanes',
+        'lesbiana',
+        'lgbt',
+        'lgbtq',
+        'lgbtqia',
+        'mans agafades',
+        'millor amiga',
+        'millors amigues',
+        'noies',
+        'parella',
+        'parella de dones',
+        'queer'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'Persones que s’agafen de la mà',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'agafar',
+        'agafar-se de la mà',
+        'mà',
+        'mans agafades',
+        'parella',
+        'persona'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Família: adult, adult, infant',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'adult',
+        'família',
+        'infant'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Família: home, dona i noi',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Família: home, dona i noia',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Família: home, home i noi',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Família: home, home i noia',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Família: dona, dona i noi',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Família: dona, dona i noia',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Família: adult, adult, infant, infant',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'adult',
+        'família',
+        'infant',
+        'infants'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Família: home, dona, noia i noi',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'noia',
+        'pare'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Família: home, dona, noi i noi',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Família: home, dona, noia i noia',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Família: home, home, noia i noi',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'noia',
+        'pare'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Família: home, home, noi i noi',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Família: home, home, noia i noia',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Família: dona, dona, noia i noi',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'noia',
+        'pare'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Família: dona, dona, noi i noi',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Família: dona, dona, noia i noia',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Família: adult, infant',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'adult',
+        'família',
+        'infant'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Família: home i noi',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Família: home i noia',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Família: dona i noia',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Família: home, noia i noia',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Família: adult, infant, infant',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'adult',
+        'família',
+        'infant'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Família: home, noi i noi',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Família: home, noia i noi',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'criatura',
+        'família',
+        'fill',
+        'filla',
+        'home',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'noia',
+        'pare'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Família: dona i noi',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Família: dona, noi i noi',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'pare'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Família: dona, noia i noi',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noi',
+        'noia',
+        'pare'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Família: dona, noia i noia',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'criatura',
+        'dona',
+        'família',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'noia',
+        'pare'
+    ],
+    '👪': [
+        'Família',
+        ':family:',
+        'Families',
+        'child',
+        'criatura',
+        'fill',
+        'filla',
+        'mare',
+        'nen',
+        'nena',
+        'pare'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Parella amb un cor',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'amor',
+        'aniversari',
+        'aventura amorosa',
+        'cor',
+        'parella',
+        'petó',
+        'romàntic'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Parella amb un cor: dona i home',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'amor',
+        'aniversari',
+        'aventura amorosa',
+        'cor',
+        'dona',
+        'home',
+        'parella',
+        'parella amb un cor',
+        'petó',
+        'romàntic'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Parella amb un cor: home i home',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'amor',
+        'aniversari',
+        'aventura amorosa',
+        'cor',
+        'home',
+        'parella',
+        'parella amb un cor',
+        'petó',
+        'romàntic'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Parella amb un cor: dona i dona',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'amor',
+        'aniversari',
+        'aventura amorosa',
+        'cor',
+        'dona',
+        'parella',
+        'parella amb un cor',
+        'petó',
+        'romàntic'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Petó',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'amor',
+        'aniversari',
+        'aventura',
+        'cita',
+        'cor',
+        'parella',
+        'romàntic'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Petó: dona i home',
+        ':man_and_woman_kissing:',
+        'amor',
+        'aniversari',
+        'aventura',
+        'cita',
+        'cor',
+        'dona',
+        'home',
+        'parella',
+        'petó',
+        'romàntic'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Petó: home i home',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'amor',
+        'aniversari',
+        'aventura',
+        'cita',
+        'cor',
+        'home',
+        'parella',
+        'petó',
+        'romàntic'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Petó: dona i dona',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'amor',
+        'aniversari',
+        'aventura',
+        'cita',
+        'cor',
+        'dona',
+        'parella',
+        'petó',
+        'romàntic'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Home que rep un massatge al cap',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'calmar',
+        'cara',
+        'home',
+        'home que rep un massatge',
+        'mal de cap',
+        'masculí',
+        'massatge',
+        'massatge facial a un home',
+        'relax',
+        'relaxant',
+        'saló',
+        'tensió'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Dona que rep un massatge al cap',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'cara',
+        'dona',
+        'dona que rep un massatge',
+        'femení',
+        'massatge',
+        'massatge facial a una dona',
+        'relax',
+        'relaxant'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Persona que rep un massatge al cap',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'bellesa',
+        'calmar',
+        'cara',
+        'mal de cap',
+        'massatge',
+        'massatge de cap',
+        'massatge facial',
+        'persona',
+        'persona que rep un massatge facial',
+        'relax',
+        'relaxació',
+        'relaxant',
+        'saló',
+        'spa',
+        'tensió'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Home que es talla els cabells',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'barber',
+        'bellesa',
+        'cabells',
+        'home',
+        'masculí',
+        'perruqueria',
+        'saló',
+        'tall de cabell',
+        'tallada',
+        'tallada de cabells',
+        'tallat de cabells'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Dona que es talla els cabells',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'cabells',
+        'dona',
+        'femení',
+        'tallada',
+        'tallada de cabells'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Persona que es talla els cabells',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'bellesa',
+        'cabells',
+        'cara',
+        'perruqueria',
+        'persona',
+        'persona a la perruqueria',
+        'tallada de cabells',
+        'tallar els cabells',
+        'tallat de cabells'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Persona al llit',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'becaina',
+        'bona nit',
+        'cansada',
+        'cansat',
+        'dormir',
+        'hotel',
+        'llit',
+        'nit',
+        'persona',
+        'zz',
+        'zzz'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Persona a la banyera',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,986 +5457,1867 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bany',
+        'banyera',
+        'persona'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trol',
+        ':troll:',
+        'conte',
+        'fades',
+        'fantasia',
+        'monstre'
     ],
     '👺': [
-        'Goblin',
+        'Follet japonès',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'cara',
+        'conte',
+        'conte de fades',
+        'criatura',
+        'enfadat',
+        'fantasia',
+        'follet',
+        'japonès',
+        'malvat',
+        'màscara',
+        'monstre'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'Gat somrient amb la boca oberta',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'animal',
+        'boca',
+        'cara',
+        'gat',
+        'oberta',
+        'somrient',
+        'somriure'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'Gat somrient amb els ulls alegres',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'animal',
+        'cara',
+        'gat',
+        'somrient',
+        'somriure obert',
+        'ulls alegres'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'Gat amb llàgrimes d’alegria',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'alegria',
+        'animal',
+        'cara',
+        'fart de riure',
+        'gat',
+        'llàgrimes',
+        'riure'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'Gat somrient amb cors als ulls',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'amor',
+        'cara',
+        'cor',
+        'gat',
+        'somriure',
+        'ulls'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'Gat amb somriure irònic',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'animal',
+        'cara',
+        'gat',
+        'ironia',
+        'irònic',
+        'irònica',
+        'somriure'
     ],
     '😽': [
-        'Kissing Cat',
+        'Gat que fa un petó',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'animal',
+        'cara',
+        'gat',
+        'gat que fa un petó amb els ulls tancats',
+        'petó',
+        'ull',
+        'ulls tancats'
     ],
     '🙀': [
-        'Weary Cat',
+        'Gat sorprès',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'animal',
+        'cara',
+        'cara de gat espantat',
+        'espantat',
+        'gat',
+        'oh',
+        'por',
+        'sorprès',
+        'sorpresa'
     ],
     '😿': [
-        'Crying Cat',
+        'Gat que plora',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'animal',
+        'cara',
+        'cara de gat que plora',
+        'gat',
+        'llàgrima',
+        'llàgrimes',
+        'plorar',
+        'trist',
+        'trista'
     ],
     '😾': [
-        'Pouting Cat',
+        'Gat enutjat',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'animal',
+        'cara',
+        'cara de gat enutjat',
+        'enuig',
+        'gat',
+        'gat enfadat'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Mona que no mira',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'animal',
+        'avergonyida',
+        'cara',
+        'Déu meu',
+        'espantada',
+        'gest',
+        'malvada',
+        'mona',
+        'no',
+        'no mira',
+        'oblit',
+        'prohibida',
+        'secret',
+        'ulls tapats'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Mona que no escolta',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'animal',
+        'escoltar',
+        'gest',
+        'massa informació',
+        'mona',
+        'no',
+        'orelles',
+        'orelles tapades',
+        'prohibit',
+        'pst',
+        'secret'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Mona que no parla',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'animal',
+        'boca tapada',
+        'gest',
+        'mona',
+        'no',
+        'parlar',
+        'prohibit',
+        'secret',
+        'sigil',
+        'silenci',
+        'ui!'
     ],
     '🐵': [
-        'Monkey Face',
+        'Cara de mona',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'animal',
+        'cara',
+        'curiosa',
+        'mona'
     ],
     '🐒': [
-        'Monkey',
+        'Mico',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'animal',
+        'mona'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Goril·la',
+        ':gorilla:',
+        'animal',
+        'simi'
     ],
     '🐶': [
-        'Dog Face',
+        'Cara de gos',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'animal',
+        'cadell',
+        'cadells',
+        'cara',
+        'gos',
+        'mascota'
     ],
     '🐕': [
-        'Dog',
+        'Gos',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'animal',
+        'animals',
+        'gossos',
+        'mascota'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'Gos pigall',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'accessibilitat',
+        'cec',
+        'cega',
+        'gos guia',
+        'guia',
+        'invident'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'Gos de servei',
+        ':service_dog:',
+        'accessibilitat',
+        'assistència',
+        'gos',
+        'servei'
     ],
     '🐩': [
-        'Poodle',
+        'Caniche',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'gos',
+        'peluda',
+        'pelut',
+        'púdel'
     ],
     '🐺': [
-        'Wolf',
+        'Llop',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'animal',
+        'cara',
+        'cara de llop'
     ],
     '🦊': [
-        'Fox',
+        'Guineu',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'animal',
+        'cara'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Os rentador',
+        ':raccoon:',
+        'animal',
+        'astut',
+        'curiós'
     ],
     '🐱': [
-        'Cat Face',
+        'Cara de gat',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'animal',
+        'cara',
+        'gat',
+        'gatet',
+        'mascota'
     ],
     '🐈': [
-        'Cat',
+        'Gat',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'animal',
+        'animals',
+        'gatet',
+        'gats',
+        'mascota'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'Gat negre',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'animal',
+        'felí',
+        'gat',
+        'mala sort',
+        'marrameu',
+        'negre'
     ],
     '🦁': [
-        'Lion',
+        'Cara de lleó',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'alfa',
+        'animal',
+        'bram',
+        'cara',
+        'fort',
+        'leo',
+        'lleó',
+        'rugit',
+        'safari',
+        'zodíac'
     ],
     '🐯': [
-        'Tiger Face',
+        'Cara de tigre',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'animal',
+        'cara',
+        'depredador',
+        'gran felí',
+        'tigre'
     ],
     '🐅': [
-        'Tiger',
+        'Tigre',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'animal',
+        'animals',
+        'depredador',
+        'gran felí',
+        'zoo'
     ],
     '🐆': [
-        'Leopard',
+        'Lleopard',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'animal',
+        'depredador',
+        'gran felí',
+        'pantera',
+        'zoo'
     ],
     '🐴': [
-        'Horse Face',
+        'Cara de cavall',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'animal',
+        'cara',
+        'cavall',
+        'cavalls',
+        'domatge',
+        'equí',
+        'equina',
+        'granja'
     ],
     '🐎': [
-        'Horse',
+        'Cavall',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'animal',
+        'cursa de cavalls',
+        'curses',
+        'derbi',
+        'eqüestre',
+        'equitació',
+        'granja',
+        'hípica',
+        'triple corona'
     ],
     '🦄': [
         'Unicorn',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'cara',
+        'cara d’unicorn'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'ratlla'
     ],
     '🦌': [
-        'Deer',
+        'Cérvol',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'animal'
     ],
     '🐮': [
-        'Cow Face',
+        'Cara de vaca',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'animal',
+        'cara',
+        'granja',
+        'llet',
+        'muuu',
+        'vaca'
     ],
     '🐂': [
-        'Ox',
+        'Bou',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'animal',
+        'animals',
+        'brau',
+        'granja',
+        'Taure',
+        'zodíac'
     ],
     '🐃': [
-        'Water Buffalo',
+        'Búfal aquàtic',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'aigua',
+        'animal',
+        'animals',
+        'búfal',
+        'zoo'
     ],
     '🐄': [
-        'Cow',
+        'Vaca',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'animal',
+        'animals',
+        'granja',
+        'llet',
+        'muuu'
     ],
     '🐷': [
-        'Pig Face',
+        'Cara de porc',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'animal',
+        'cansalada',
+        'cara',
+        'granja',
+        'porc'
     ],
     '🐖': [
-        'Pig',
+        'Porc',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'animal',
+        'animals',
+        'cansalada',
+        'granja',
+        'gras',
+        'grassa',
+        'truja'
     ],
     '🐗': [
-        'Boar',
+        'Senglar',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'animal',
+        'porc'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Nas de porc',
+        ':pig_nose:',
+        'animal',
+        'cara',
+        'granja',
+        'morro',
+        'nas',
+        'porc'
     ],
     '🐏': [
-        'Ram',
+        'Marrà',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'animal',
+        'animals',
+        'Àries',
+        'banyes',
+        'mardà',
+        'ovella',
+        'zodíac',
+        'zoo'
     ],
     '🐑': [
-        'Ewe',
+        'Ovella',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'animal',
+        'be',
+        'bel',
+        'femella',
+        'granja',
+        'llana',
+        'pècora',
+        'xai'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'Cabra',
+        ':goat:',
+        'animal',
+        'animals',
+        'Capricorn',
+        'granja',
+        'llet',
+        'zodíac'
     ],
     '🐪': [
-        'Camel',
+        'Dromedari',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'animal',
+        'desert',
+        'gepa',
+        'una gepa'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'Camell',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'animal',
+        'camell amb dues gepes',
+        'camell bactrià',
+        'dues gepes',
+        'gepa',
+        'gepes'
     ],
     '🦙': [
         'Llama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'animal',
+        'guanac',
+        'llana',
+        'vicunya'
     ],
     '🦒': [
-        'Giraffe',
+        'Girafa',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'taques'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'Elefant',
+        ':elephant:',
+        'animal'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Rinoceront',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'animal'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hipopòtam',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'animal'
     ],
     '🐭': [
-        'Mouse Face',
+        'Cara de ratolí',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'animal',
+        'cara',
+        'ratolí'
     ],
     '🐁': [
-        'Mouse',
+        'Ratolí',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'animal',
+        'animals'
     ],
     '🐀': [
-        'Rat',
+        'Rata',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'animal',
+        'ratolí'
     ],
     '🐹': [
-        'Hamster',
+        'Hàmster',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'animal',
+        'cara',
+        'cara de hàmster',
+        'mascota'
     ],
     '🐰': [
-        'Rabbit Face',
+        'Cara de conill',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'animal',
+        'cara',
+        'conill',
+        'conillet',
+        'mascota'
     ],
     '🐇': [
-        'Rabbit',
+        'Conill',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'animal',
+        'conillet',
+        'mascota'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Esquirol',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'esquirol nord-americà'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Eriçó',
+        ':hedgehog:',
+        'punxes'
     ],
     '🦇': [
-        'Bat',
+        'Ratapinyada',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'animal',
+        'muricec',
+        'ratapenada',
+        'ratpenat',
+        'vampir',
+        'voliac'
     ],
     '🐻': [
-        'Bear',
+        'Cara d’os',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'cara',
+        'esbramec',
+        'mel',
+        'os'
     ],
     '🐨': [
-        'Koala',
+        'Coala',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'animal',
+        'Austràlia',
+        'marsupial',
+        'os'
     ],
     '🐼': [
         'Panda',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'animal',
+        'bambú',
+        'cara',
+        'cara de panda'
     ],
     '🦘': [
-        'Kangaroo',
+        'Cangur',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'animal',
+        'Austràlia',
+        'cria de cangur',
+        'marsupial',
+        'salt',
+        'saltar'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'Teixó',
+        ':badger:',
+        'animal',
+        'toixó'
     ],
     '🦃': [
-        'Turkey',
+        'Gall dindi',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'au',
+        'dia d’acció de gràcies',
+        'engolir',
+        'indiot'
     ],
     '🐔': [
-        'Chicken',
+        'Pollastre',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'animal',
+        'au',
+        'gallina',
+        'ornitologia'
     ],
     '🐓': [
-        'Cock',
+        'Gall',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'animal',
+        'animals',
+        'au',
+        'aus',
+        'ornitologia'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Pollet que surt de l’ou',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'au',
+        'cria',
+        'desclosa',
+        'eclosió',
+        'ou',
+        'pollet',
+        'sortida de l’ou'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Ou',
+        ':egg:',
+        'menjar'
     ],
     '🐤': [
-        'Baby Chick',
+        'Pollet de perfil',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'au',
+        'bebè',
+        'cria',
+        'ornitologia',
+        'petit',
+        'pollet'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Pollet de cara',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'au',
+        'bebè',
+        'cria',
+        'nadó',
+        'ornitologia',
+        'petit',
+        'pollet'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'Ocell',
+        ':bird:',
+        'animal',
+        'au',
+        'ornitologia'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pingüí',
+        ':penguin:',
+        'Antàrtida',
+        'au',
+        'ornitologia'
     ],
     '🕊️': [
-        'Dove',
+        'Colom',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'au',
+        'ocell',
+        'ornitologia',
+        'pacifista',
+        'pau',
+        'volar'
     ],
     '🦅': [
-        'Eagle',
+        'Àliga',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'àguila',
+        'animal',
+        'au',
+        'ocell'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'Ànec',
+        ':Duck:',
+        'animal',
+        'au',
+        'ocell'
     ],
     '🦢': [
-        'Swan',
+        'Cigne',
         ':swan:',
-        ':white:'
+        ':white:',
+        'aneguet lleig',
+        'animal',
+        'au',
+        'ocell',
+        'ornitologia'
     ],
     '🦉': [
-        'Owl',
+        'Mussol',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'au',
+        'ocell',
+        'ornitologia',
+        'savi'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Paó',
+        ':peacock:',
+        'animal',
+        'bonic',
+        'colors vius',
+        'cua',
+        'ocell',
+        'orgull',
+        'ornitologia',
+        'ostentós',
+        'ostentosa',
+        'paona'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'Lloro',
+        ':parrot:',
+        'animal',
+        'au',
+        'ocell',
+        'ornitologia',
+        'parlar',
+        'pirata'
     ],
     '🐸': [
-        'Frog',
+        'Granota',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'animal',
+        'cara',
+        'cara de granota'
     ],
     '🐊': [
-        'Crocodile',
+        'Cocodril',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'animal',
+        'animals',
+        'zoo'
     ],
     '🐢': [
-        'Turtle',
+        'Tortuga',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'animal',
+        'tortuga aquàtica',
+        'tortugues'
     ],
     '🦎': [
-        'Lizard',
+        'Llangardaix',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'animal',
+        'rèptil'
     ],
     '🐍': [
-        'Snake',
+        'Serp',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'Ofiüc',
+        'portador',
+        'rèptil',
+        'serpentari',
+        'zodíac'
     ],
     '🐲': [
-        'Dragon Face',
+        'Cara de drac',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'animal',
+        'cara',
+        'conte de fades',
+        'drac'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'Drac',
+        ':dragon:',
+        'animal',
+        'cavallers',
+        'conte',
+        'conte de fades',
+        'fades',
+        'fantasia',
+        'xinès'
     ],
     '🦕': [
-        'Sauropod',
+        'Sauròpode',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'braquiosaure',
+        'brontosaure',
+        'dinosaure',
+        'diplodocus'
     ],
     '🦖': [
-        'T-Rex',
+        'Tiranosaure',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinosaure'
     ],
     '🐳': [
-        'Spouting Whale',
+        'Balena que treu aigua',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'aigua',
+        'animal',
+        'balena',
+        'cara',
+        'oceà',
+        'platja',
+        'sortir a raig'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'Balena',
+        ':whale:',
+        'animal',
+        'oceà',
+        'platja'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Dofí',
+        ':dolphin:',
+        'aleta',
+        'animal',
+        'oceà',
+        'platja'
+    ],
+    '🫍': [
+        'Orca',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'animal',
+        'balena',
+        'marí',
+        'oceà'
     ],
     '🐟': [
-        'Fish',
+        'Peix',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'animal',
+        'Peixos',
+        'pesca',
+        'sopar',
+        'zodíac'
     ],
     '🐠': [
-        'Tropical Fish',
+        'Peix tropical',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'animal',
+        'peix',
+        'peixos',
+        'tropical'
     ],
     '🐡': [
-        'Blowfish',
+        'Peix globus',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'animal',
+        'globus',
+        'peix'
     ],
     '🦈': [
-        'Shark',
+        'Tauró',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'animal',
+        'peix'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'Pop',
+        ':octopus:',
+        'animal',
+        'criatura',
+        'mar',
+        'oceà'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Cargol de mar',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'animal',
+        'caragol',
+        'caragol de mar',
+        'cargol',
+        'closca',
+        'conquilla',
+        'espiral',
+        'mar',
+        'platja'
     ],
     '🐌': [
-        'Snail',
+        'Cargol',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'animal',
+        'caragol',
+        'jardí',
+        'llimac',
+        'natura'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'Papallona',
+        ':butterfly:',
+        'animal',
+        'bonica',
+        'insecte'
     ],
     '🐛': [
-        'Bug',
+        'Eruga',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'animal',
+        'bestiola',
+        'insecte',
+        'jardí'
     ],
     '🐜': [
-        'Ant',
+        'Formiga',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'animal',
+        'insecte',
+        'jardí'
     ],
     '🐝': [
-        'Honeybee',
+        'Abella',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'abellot',
+        'insecte',
+        'mel',
+        'natura',
+        'primavera'
     ],
     '🐞': [
-        'Lady Beetle',
+        'Marieta',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'animal',
+        'escarabat',
+        'insecte',
+        'jardí',
+        'natura'
     ],
     '🦗': [
-        'Cricket',
+        'Grill',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'bestiola',
+        'insecte',
+        'llagosta',
+        'ortòpter',
+        'saltamartí'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'Aranya',
+        ':spider:',
+        'insecte'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Escorpí',
+        ':scorpion:',
+        'animal',
+        'Escorpió',
+        'zodíac'
     ],
     '🦟': [
-        'Mosquito',
+        'Mosquit',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'febre',
+        'fiblada',
+        'insecte',
+        'malaltia',
+        'malària',
+        'picada',
+        'picar',
+        'virus'
     ],
     '🦀': [
-        'Crab',
+        'Cranc',
         ':crab:',
-        ':red:'
+        ':red:',
+        'Càncer',
+        'horòscop',
+        'zodíac'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Llagosta',
+        ':lobster:',
+        'animal',
+        'bisque',
+        'llagosta vermella',
+        'marisc',
+        'pinces',
+        'sopa de marisc'
     ],
     '🦐': [
-        'Shrimp',
+        'Gamba',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'crustaci',
+        'llagostí',
+        'marisc',
+        'menjar'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'Calamar',
+        ':squid:',
+        'animal',
+        'menjar',
+        'mol·lusc'
     ],
     '🦧': [
         'Orangutan',
-        ':orangutan:'
+        ':orangutan:',
+        'animal',
+        'mico',
+        'mona',
+        'simi'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Peresós',
+        ':sloth:',
+        'gandul',
+        'lent',
+        'mandrós'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Llúdria',
+        ':otter:',
+        'juganera',
+        'llúdriga',
+        'pescadora'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Mofeta',
+        ':skunk:',
+        'fer pudor',
+        'pudor'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Bisó',
+        ':bison:',
+        'animal',
+        'bisó europeu',
+        'búfal',
+        'ramat'
     ],
     '🦣': [
-        'Mammoth',
+        'Mamut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'extinció',
+        'gran',
+        'llanut',
+        'ullal'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'Castor',
+        ':beaver:',
+        'animal',
+        'dents',
+        'presa'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'Os polar',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'àrtic',
+        'blanc',
+        'os'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'animal',
+        'au',
+        'extinció',
+        'gran',
+        'Maurici',
+        'ornitologia'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'Foca',
+        ':seal:',
+        'animal',
+        'lleó marí',
+        'oceà'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'Escarabat',
+        ':beetle:',
+        'animal',
+        'cuca',
+        'insecte'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'Panerola',
+        ':cockroach:',
+        'animal',
+        'ballarola',
+        'cuca molla',
+        'cuca panissera',
+        'escarabat',
+        'escarabat de cuina',
+        'insecte',
+        'panderola',
+        'plaga',
+        'repugnant'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'Mosca',
+        ':fly:',
+        'animal',
+        'epidèmia',
+        'insecte',
+        'larva',
+        'malaltia',
+        'mosca blava',
+        'podrit'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'Cuc',
+        ':worm:',
+        'anèl·lid',
+        'animal',
+        'cuc de terra',
+        'paràsit'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        'Flamenc',
+        ':flamingo:',
+        'animal',
+        'au',
+        'cridaner',
+        'llampant',
+        'ocell',
+        'ornitologia',
+        'tropical'
     ],
     '🪹': [
-        'Empty Nest',
+        'Niu buit',
         ':empty_nest:',
         'Birds',
-        'Portada'
+        'Portada',
+        'branca',
+        'covar',
+        'llar',
+        'niu'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Niu amb ous',
         ':nest_with_eggs:',
         'Birds',
-        'Portada'
+        'Portada',
+        'covar',
+        'niu',
+        'ocell',
+        'ou',
+        'ous'
     ],
     '🫏': [
-        'Donkey',
+        'Ase',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'animal',
+        'mamífer',
+        'mula',
+        'ruc',
+        'somer',
+        'tossut'
     ],
     '🫎': [
-        'Moose',
+        'Ant',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'banyes',
+        'mamífer',
+        'uapití'
     ],
     '🪿': [
-        'Goose',
+        'Oca',
         ':goose:',
-        ':white:'
+        ':white:',
+        'ànec',
+        'animal',
+        'au',
+        'clacar',
+        'ocell'
     ],
     '🪼': [
-        'Jellyfish',
+        'Medusa',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'animal',
+        'aquari',
+        'coïssor',
+        'cremada',
+        'dolor',
+        'invertebrat',
+        'marí',
+        'oceà',
+        'picada',
+        'plàncton',
+        'tentacles'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Ocell negre',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'animal',
+        'au',
+        'corb',
+        'còrvids',
+        'grall',
+        'merla',
+        'negre',
+        'ocell',
+        'ornitologia'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Fènix',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'au',
+        'cendres',
+        'fantasia',
+        'flama',
+        'foc',
+        'mitologia',
+        'ocell',
+        'reencarnació',
+        'reencarnar-se',
+        'renaixement',
+        'renéixer',
+        'resiliència',
+        'ressorgir',
+        'transformació',
+        'transformar-se'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Cor amb fletxa',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'adorables',
+        'amor',
+        'aventura',
+        'cita',
+        'cor',
+        'Cupido',
+        'emoció',
+        'fletxa',
+        'Sant Valentí',
+        't’estimo'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Cor amb un llaç',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'abraçades i petons',
+        'aniversari',
+        'cor',
+        'emoció',
+        'llaç',
+        'petons',
+        'Sant Valentí',
+        't’estimo'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Cor espurnejant',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'bona nit',
+        'cor',
+        'emocionada',
+        'emocionat',
+        'espurna',
+        'espurneig',
+        'petons',
+        'petons i abraçades',
+        't’estimo'
     ],
     '💗': [
-        'Growing Heart',
+        'Cor que creix',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'abraçades i petons',
+        'batec',
+        'cor',
+        'creixent',
+        'emoció',
+        'emocionada',
+        'emocionat',
+        'muac',
+        'petons',
+        't’estimo'
     ],
     '💓': [
-        'Beating Heart',
+        'Cor que batega',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'amor',
+        'batec',
+        'bategant',
+        'càrdio',
+        'cor',
+        'cor rosa que batega',
+        'emoció',
+        't’estimo',
+        'vibrant'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Cors que giren',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'adorable',
+        'aniversari',
+        'cor',
+        'cors',
+        'emoció',
+        'gir',
+        'girant'
     ],
     '💕': [
-        'Two Hearts',
+        'Dos cors',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'amor',
+        'aniversari',
+        'cita',
+        'cor',
+        'emoció',
+        'petons',
+        't’estimo'
     ],
     '💟': [
-        'Heart Decoration',
+        'Cor decoratiu',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'cor',
+        'cor blanc',
+        'cor blanc sobre fons morat',
+        'cor morat'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Exclamació en forma de cor',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'cor',
+        'exclamació',
+        'exclamació en forma de cor gruixuda',
+        'puntuació',
+        'signe'
     ],
     '💔': [
-        'Broken Heart',
+        'Cor trencat',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'cor',
+        'desolada',
+        'desolat',
+        'emoció',
+        'solitari',
+        'solitària',
+        'trencar',
+        'trencat',
+        'trist',
+        'trista'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Cor embenat',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'cor',
+        'millor',
+        'millora',
+        'recuperació',
+        'salut'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Cor en flames',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'amor',
+        'cor',
+        'cor sagrat',
+        'foc',
+        'luxúria'
     ],
     '❤️': [
-        'I Love You',
+        'Cor vermell',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'amor',
+        'cor',
+        'emoció'
     ],
     '🧡': [
-        'Orange Heart',
+        'Cor taronja',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'taronja'
     ],
     '💛': [
-        'Yellow Heart',
+        'Cor groc',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'amor',
+        'cardíac',
+        'cardíaca',
+        'cor',
+        'emoció',
+        'groc',
+        't’estimo'
     ],
     '💚': [
-        'Green Heart',
+        'Cor verd',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'amor',
+        'cor',
+        'emoció',
+        'romàntic',
+        'romàntica',
+        't’estimo',
+        'verd'
     ],
     '💙': [
-        'Blue Heart',
+        'Cor blau',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'amor',
+        'aventura amorosa',
+        'cor',
+        'emoció',
+        't’estimo'
     ],
     '💜': [
-        'Purple Heart',
+        'Cor lila',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'amor',
+        'cor',
+        'el millor',
+        'emoció',
+        'la millor',
+        't’estimo'
     ],
     '🖤': [
-        'Black Heart',
+        'Cor negre',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'cor',
+        'dolent',
+        'dolenta',
+        'malvada',
+        'malvat',
+        'negre'
     ],
     '🤍': [
-        'White Heart',
+        'Cor blanc',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'blanc',
+        'cor'
     ],
     '🤎': [
-        'Brown Heart',
+        'Cor marró',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'cor',
+        'marró'
     ],
     '🩷': [
-        'Pink Heart',
+        'Cor rosa',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'adorable',
+        'agradar',
+        'amor',
+        'bonic',
+        'cor',
+        'especial',
+        'rosa'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Cor blau cel',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'amor',
+        'blau cel',
+        'bonic',
+        'cian',
+        'cor',
+        'turquesa'
     ],
     '🩶': [
-        'Grey Heart',
+        'Cor gris',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'amor',
+        'bonic',
+        'cor',
+        'gris',
+        'plata',
+        'platejat'
     ],
     '💯': [
-        'Hundred Points',
+        '100 punts',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'cent punts',
+        'cert',
+        'clarament',
+        'estic d’acord',
+        'punts',
+        'puntuació',
+        'puntuació perfecta',
+        'sens dubte',
+        'sí',
+        'veritat'
     ],
     '💬': [
-        'Speech Balloon',
+        'Bafarada de parlar',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'bafarada',
+        'còmic',
+        'conversa',
+        'diàleg',
+        'discurs',
+        'escrivint',
+        'missatge',
+        'parla',
+        'parlar',
+        'sms',
+        'text'
     ],
     '💭': [
-        'Thought Balloon',
+        'Bafarada de pensar',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'adonar-se',
+        'bafarada',
+        'còmic',
+        'decisions',
+        'dibuix animat',
+        'idea',
+        'il·lusió',
+        'invenció',
+        'invent',
+        'pensament',
+        'pensaments',
+        'pensant',
+        'pensar',
+        'preguntar-se',
+        'somni',
+        'somnis'
     ],
     '💤': [
         'Zzz',
@@ -3592,118 +7326,206 @@ emojis_language[lang][5] = {
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'adormida',
+        'adormit',
+        'bona nit',
+        'cansada',
+        'cansat',
+        'còmic',
+        'dormir',
+        'son',
+        'zz'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Pal de piques',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'carta',
+        'cartes',
+        'coll de piques',
+        'joc',
+        'pal',
+        'partida',
+        'piques'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Pal de cors',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'cartes',
+        'coll de cors',
+        'cors',
+        'emoció',
+        'joc',
+        'pal',
+        'partida'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Pal de diamants',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'cartes',
+        'coll de diamants',
+        'diamants',
+        'joc',
+        'pal',
+        'partida'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Pal de trèvols',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'carta',
+        'coll de trèvols',
+        'joc',
+        'pal',
+        'partida',
+        'trèvols'
     ],
     '🏧': [
-        'ATM Sign',
+        'Signe de caixer automàtic',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'automàtic',
+        'banc',
+        'caixer',
+        'diners',
+        'efectiu',
+        'signe'
     ],
     '🎧': [
-        'Headphone',
+        'Auricular',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'auriculars',
+        'so'
     ],
     '🎵': [
-        'Musical Note',
+        'Nota musical',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'música',
+        'nota',
+        'so'
     ],
     '🎶': [
-        'Musical Notes',
+        'Notes musicals',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'música',
+        'nota',
+        'notes',
+        'so'
     ],
     '🔔': [
-        'Bell',
+        'Campana',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'descans',
+        'església',
+        'so',
+        'timbre'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Campana silenciada',
         ':bell_with_slash:',
         'Notificacions',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'campana',
+        'campana ratllada',
+        'no',
+        'prohibit',
+        'silenci',
+        'so'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Altaveu amb el volum baix',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'baix',
+        'so',
+        'volum suau'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Altaveu amb el volum mitjà',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'mitjà',
+        'so',
+        'volum mitjà'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Altaveu amb el volum alt',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'alt',
+        'fort',
+        'música',
+        'so',
+        'volum fort'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Altaveu desactivat',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'altaveu',
+        'silenci',
+        'silenciar',
+        'silenciat',
+        'so'
     ],
     '📢': [
-        'Loudspeaker',
+        'Altaveu de megafonia',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'alt',
+        'altaveu',
+        'comunicació',
+        'megafonia',
+        'so'
     ],
     '⛔': [
-        'No Entry',
+        'Prohibit entrar',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'direcció prohibida',
+        'entrada',
+        'no',
+        'no passeu',
+        'prohibició',
+        'prohibit',
+        'trànsit'
     ],
     '🚫': [
-        'Prohibited',
+        'Prohibit',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,534 +7533,916 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'accés',
+        'entrada',
+        'fumar',
+        'no passeu',
+        'prohibició'
     ],
     '🚳': [
-        'No Bicycles',
+        'Bicicletes prohibides',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bici',
+        'bicicletes',
+        'bicis',
+        'bicis prohibides',
+        'prohibició'
     ],
     '🚭': [
-        'No Smoking',
+        'Prohibit fumar',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'fumar',
+        'no',
+        'prohibició'
     ],
     '🚯': [
-        'No Littering',
+        'Prohibit llençar brossa',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'brossa',
+        'llençar',
+        'no',
+        'prohibició'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Aigua no potable',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'aigua',
+        'no potable',
+        'prohibit'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Prohibit el pas als vianants',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'no',
+        'prohibició',
+        'prohibit',
+        'vianants'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        'Prohibit a menors d’edat',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'divuit',
+        'menors d’edat',
+        'ningú menor de divuit anys',
+        'no',
+        'prohibició',
+        'prohibit',
+        'prohibit a menors de 18 anys',
+        'prohibit a menors de divuit anys',
+        'restricció d’edat'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Prohibits els telèfons mòbils',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'mòbil',
+        'no',
+        'prohibició',
+        'prohibit',
+        'prohibit l’ús de telèfons mòbils',
+        'telèfon',
+        'telèfons mòbils'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioactiu',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'radioactiva',
+        'senyal'
     ],
     '☣️': [
-        'Biohazard',
+        'Risc biològic',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'perill',
+        'risc',
+        'senyal'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Fletxa cap amunt',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'amunt',
+        'cardinal',
+        'direcció',
+        'fletxa',
+        'nord',
+        'punt cardinal'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Fletxa cap amunt a la dreta',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'amunt a la dreta',
+        'direcció',
+        'fletxa',
+        'intercardinal',
+        'nord-est'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Fletxa cap a la dreta',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcció',
+        'dreta',
+        'est',
+        'fletxa',
+        'punt cardinal'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Fletxa cap avall a la dreta',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'avall a la dreta',
+        'direcció',
+        'fletxa',
+        'intercardinal',
+        'sud-est'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Fletxa cap avall',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'avall',
+        'cardinal',
+        'direcció',
+        'fletxa',
+        'punt cardinal',
+        'sud'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Fletxa cap avall a l’esquerra',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'avall a l’esquerra',
+        'direcció',
+        'fletxa',
+        'intercardinal',
+        'sud-oest'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Fletxa cap a l’esquerra',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcció',
+        'esquerra',
+        'fletxa',
+        'oest',
+        'punt cardinal'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Fletxa cap amunt a l’esquerra',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'amunt a l’esquerra',
+        'direcció',
+        'fletxa',
+        'intercardinal',
+        'nord-oest'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Fletxa cap amunt i cap avall',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'amunt',
+        'avall',
+        'fletxa'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Fletxa cap a l’esquerra i cap a la dreta',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'dreta',
+        'esquerra',
+        'fletxa'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Fletxa dreta que gira cap a l’esquerra',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'dreta',
+        'esquerra',
+        'fletxa',
+        'gir'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Fletxa esquerra que gira cap a la dreta',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'dreta',
+        'esquerra',
+        'fletxa',
+        'gir'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Fletxa dreta que gira cap amunt',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'amunt',
+        'dreta',
+        'fletxa',
+        'gir'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Fletxa dreta que gira cap avall',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'avall',
+        'dreta',
+        'fletxa',
+        'gir'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Fletxes que giren cap a la dreta',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'actualitzar',
+        'dreta',
+        'fletxa',
+        'fletxes',
+        'fletxes verticals en sentit horari',
+        'gir',
+        'tornar a carregar'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Botó de fletxes que giren cap a l’esquerra',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'actualitzar',
+        'de nou',
+        'déjà vu',
+        'esquerra',
+        'fletxa',
+        'fletxes en sentit antihorari',
+        'gir',
+        'rebobinar',
+        'sentit antihorari'
     ],
     '🔙': [
-        'Back Arrow',
+        'Fletxa amb la paraula Back',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'fletxa',
+        'paraula'
     ],
     '🔚': [
-        'End Arrow',
+        'Fletxa amb la paraula End',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'fletxa',
+        'paraula'
     ],
     '🔛': [
-        'On! Arrow',
+        'Fletxa amb la paraula ON!',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'fletxa',
+        'ON!',
+        'paraula'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Fletxa amb la paraula Soon',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'aviat',
+        'de camí',
+        'fletxa',
+        'paraula',
+        'torno aviat'
     ],
     '🔝': [
-        'Top Arrow',
+        'Fletxa amb la paraula Top',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'fletxa',
+        'paraula'
     ],
     '🛐': [
-        'Place of Worship',
+        'Lloc de culte',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'culte',
+        'lloc',
+        'oració',
+        'religió'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Símbol d’àtom',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'atea',
+        'ateisme',
+        'ateu',
+        'àtom',
+        'símbol'
     ],
     '🕉️': [
-        'Om Symbol',
+        'Símbol d’om',
         ':om_symbol:',
         'Om',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindú',
+        'hinduisme',
+        'religió'
     ],
     '✡️': [
-        'Star of David',
+        'Estrella de David',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'David',
+        'estrella',
+        'judaisme',
+        'jueu',
+        'jueva',
+        'religió'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Roda del dharma',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'budisme',
+        'budista',
+        'dharma',
+        'religió',
+        'roda'
     ],
     '☯️': [
-        'Yin Yang',
+        'Yin-yang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'daoisme',
+        'daoista',
+        'difícil',
+        'religió',
+        'tao',
+        'taoisme',
+        'taoista',
+        'total',
+        'vides',
+        'yin i yang'
     ],
     '✝️': [
-        'Latin Cross',
+        'Creu llatina',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'creu',
+        'Crist',
+        'cristià',
+        'cristiana',
+        'cristianisme',
+        'religió'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Creu ortodoxa',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'creu',
+        'cristià',
+        'cristiana',
+        'cristianes',
+        'cristians',
+        'ortodoxa',
+        'religió'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Creixent lunar i estel',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'creixent lunar i estrella',
+        'islam',
+        'islamisme',
+        'lluna creixent i estel',
+        'lluna creixent i estrella',
+        'musulmà',
+        'ramadà',
+        'religió'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Símbol de la pau',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'curació',
+        'curatiu',
+        'curativa',
+        'pacífic',
+        'pacífica',
+        'pacifisme',
+        'pacifista',
+        'pau',
+        'símbol'
     ],
     '🕎': [
-        'Menorah',
+        'Canelobre de set braços',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'canelobre',
+        'judaisme',
+        'jueu',
+        'jueva',
+        'menorà',
+        'religió',
+        'set braços'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Estrella de sis puntes amb punt',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'estrella',
+        'fortuna',
+        'judaisme',
+        'jueu',
+        'jueva',
+        'punt',
+        'sis puntes'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'fe',
+        'religió',
+        'sikh',
+        'sikhisme'
+    ],
+    '⏸️': [
+        'Botó de pausa',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'botó',
+        'doble',
+        'dues barres',
+        'pausa',
+        'posar en pausa'
+    ],
+    '⏺️': [
+        'Botó d’enregistrar',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'botó',
+        'cercle',
+        'enregistrar'
     ],
     '♈': [
-        'Aries',
+        'Àries',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'be',
+        'horòscop',
+        'marrà',
+        'zodíac'
     ],
     '♉': [
-        'Taurus',
+        'Taure',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bou',
+        'brau',
+        'horòscop',
+        'toro',
+        'zodíac'
     ],
     '♊': [
-        'Gemini',
+        'Bessons',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'Gèmini',
+        'horòscop',
+        'zodíac'
     ],
     '♋': [
-        'Cancer',
+        'Càncer',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'Cranc',
+        'horòscop',
+        'zodíac'
     ],
     '♌': [
-        'Leo',
+        'Lleó',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horòscop',
+        'zodíac'
     ],
     '♍': [
-        'Virgo',
+        'Verge',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horòscop',
+        'Virgo',
+        'zodíac'
     ],
     '♎': [
-        'Libra',
+        'Balança',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bàscula',
+        'horòscop',
+        'justícia',
+        'zodíac'
     ],
     '♏': [
-        'Scorpio',
+        'Escorpió',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'Escorpí',
+        'horòscop',
+        'zodíac'
     ],
     '♐': [
-        'Sagittarius',
+        'Sagitari',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'arquer',
+        'horòscop',
+        'zodíac'
     ],
     '♑': [
         'Capricorn',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cabra',
+        'horòscop',
+        'zodíac'
     ],
     '♒': [
-        'Aquarius',
+        'Aquari',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'aigua',
+        'horòscop',
+        'portador',
+        'zodíac'
     ],
     '♓': [
-        'Pisces',
+        'Peixos',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'horòscop',
+        'peix',
+        'zodíac'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Ofiüc',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'portador',
+        'serp',
+        'Serpentari',
+        'zodíac'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Botó de pista següent',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'escena següent',
+        'fletxa',
+        'pista',
+        'següent',
+        'triangle'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Botó de pista anterior',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'anterior',
+        'botó',
+        'botó d’última pista',
+        'escena anterior',
+        'fletxa',
+        'pista',
+        'triangle'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Botó de pausa o de reproducció',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'dreta',
+        'fletxa',
+        'pausa',
+        'posar en pausa',
+        'reproducció',
+        'reproduir',
+        'triangle'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Botó de reproducció aleatòria',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'aleatòria',
+        'botó',
+        'creuada',
+        'fletxa',
+        'reproducció'
     ],
     '🔁': [
-        'Repeat Button',
+        'Botó de repetició',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'fletxa',
+        'fletxes en sentit horari',
+        'repetició',
+        'sentit horari'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Botó de repetició única',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'fletxa',
+        'fletxes en sentit horari',
+        'repetició',
+        'sentit horari',
+        'una vegada',
+        'única'
     ],
     '▶️': [
-        'Play Button',
+        'Botó de reproducció',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'dreta',
+        'fletxa',
+        'fletxa cap a la dreta',
+        'reproducció',
+        'reproduir',
+        'triangle'
     ],
     '◀️': [
-        'Reverse Button',
+        'Botó de retrocedir',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'esquerra',
+        'fletxa',
+        'fletxa cap a l’esquerra',
+        'retrocedir'
     ],
     '🔼': [
-        'Upwards Button',
+        'Botó d’anar amunt',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'amunt',
+        'botó',
+        'botó d’apujar',
+        'fletxa',
+        'vermell'
     ],
     '🔽': [
-        'Downwards Button',
+        'Botó d’anar avall',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'abaixar',
+        'avall',
+        'botó',
+        'fletxa',
+        'vermell'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Botó d’avançar ràpidament',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'avançar',
+        'botó',
+        'doble',
+        'dues fletxes',
+        'fletxa',
+        'ràpidament'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Botó de retrocedir ràpidament',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'doble',
+        'dues fletxes',
+        'fletxa',
+        'ràpidament',
+        'retrocedir'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Botó d’anar amunt ràpidament',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'amunt',
+        'botó',
+        'botó d’apujar ràpidament',
+        'doble',
+        'dues fletxes',
+        'fletxa',
+        'ràpidament'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Botó d’anar avall ràpidament',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'avall',
+        'botó',
+        'botó d’abaixar ràpidament',
+        'doble',
+        'dues fletxes',
+        'fletxa',
+        'ràpidament'
     ],
     '⏹️': [
-        'Stop Button',
+        'Botó d’aturada',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'aturada',
+        'aturar',
+        'botó',
+        'quadrat'
     ],
     '⏏️': [
-        'Eject Button',
+        'Botó d’expulsar',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'expulsar'
     ],
     '🎦': [
         'Cinema',
@@ -4248,156 +8452,274 @@ emojis_language[lang][5] = {
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'càmera',
+        'pel·lícula'
     ],
     '📶': [
-        'Antenna Bars',
+        'Barres de cobertura',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'barres',
+        'cobertura',
+        'comunicació',
+        'mòbil',
+        'senyal',
+        'telèfon'
     ],
     '✖️': [
-        'Multiply',
+        'Signe de multiplicar',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'cancel·lar',
+        'multiplicació',
+        'multiplicar',
+        'signe',
+        'x'
     ],
     '➕': [
-        'Plus',
+        'Signe de sumar',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'matemàtiques',
+        'més',
+        'signe',
+        'signe de sumar gruixut'
     ],
     '➖': [
-        'Minus',
+        'Signe de restar',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'matemàtiques',
+        'menys',
+        'signe',
+        'signe de restar gruixut'
     ],
     '➗': [
-        'Divide',
+        'Signe de dividir',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'divisió',
+        'matemàtiques',
+        'signe',
+        'signe de dividir gruixut'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Signe d’igual gran',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'és igual a',
+        'igualtat',
+        'matemàtiques',
+        'resposta',
+        'signe d’igual gruixut'
     ],
     '♾️': [
-        'Infinity',
+        'Infinit',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'il·limitat',
+        'per sempre',
+        'universal'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Signe d’exclamació doble',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        '!',
+        '!!',
+        'doble exclamació',
+        'exclamació',
+        'puntuació'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Signe d’exclamació i d’interrogació',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        '!',
+        '!?',
+        '?',
+        'exclamació',
+        'interrogació',
+        'pregunta amb exclamació',
+        'puntuació',
+        'signe'
     ],
     '❓': [
-        'Question Mark',
+        'Signe d’interrogació vermell',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        'interrogació',
+        'puntuació',
+        'signe',
+        'signe d’interrogació'
     ],
     '❔': [
-        'White Question Mark',
+        'Signe d’interrogació blanc',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '?',
+        'blanc',
+        'interrogació',
+        'perfilat',
+        'puntuació',
+        'signe',
+        'signe d’interrogació'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Signe d’exclamació vermell',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'exclamació',
+        'puntuació',
+        'signe',
+        'signe d’exclamació'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Signe d’exclamació blanc',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '!',
+        'blanc',
+        'exclamació',
+        'perfilat',
+        'puntuació',
+        'signe'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Cercle buit vermell',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'cercle',
+        'cercle gran gruixut',
+        'gran',
+        'o',
+        'vermell'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Casella amb marca de verificació',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '✓',
+        'casella',
+        'fet',
+        'marca',
+        'marcat',
+        'quadre',
+        'selecció',
+        'verificació',
+        'votació'
     ],
     '✔️': [
-        'Check Mark',
+        'Marca de verificació',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '✓',
+        'fet',
+        'marca',
+        'marca de vistiplau',
+        'marca de vistiplau gruixuda',
+        'marcar',
+        'marcat',
+        'selecció',
+        'verificació'
     ],
     '❌': [
-        'Cross Mark',
+        'Marca de creu',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        '×',
+        'cancel·lar',
+        'creu',
+        'marca',
+        'multiplicació',
+        'multiplicar'
     ],
     '✅': [
-        'Check Mark Button',
+        'Botó de marca de verificació',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '✓',
+        'arreglat',
+        'botó',
+        'completat',
+        'fet',
+        'marca',
+        'marca de verificació',
+        'marcat',
+        'selecció',
+        'verificació'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Botó de creu',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        '×',
+        'marca',
+        'multiplicació',
+        'multiplicar',
+        'quadrat'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Tecla: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +8727,309 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'tecla'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Tecla: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'tecla'
     ],
     '0️⃣': [
-        'Number 0',
+        'Tecla: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'tecla',
+        'zero'
     ],
     '1️⃣': [
-        'Number 1',
+        'Tecla: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'tecla',
+        'u'
     ],
     '2️⃣': [
-        'Number 2',
+        'Tecla: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'dos',
+        'tecla'
     ],
     '3️⃣': [
-        'Number 3',
+        'Tecla: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'tecla',
+        'tres'
     ],
     '4️⃣': [
-        'Number 4',
+        'Tecla: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'quatre',
+        'tecla'
     ],
     '5️⃣': [
-        'Number 5',
+        'Tecla: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'cinc',
+        'tecla'
     ],
     '6️⃣': [
-        'Number 6',
+        'Tecla: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'sis',
+        'tecla'
     ],
     '7️⃣': [
-        'Number 7',
+        'Tecla: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'set',
+        'tecla'
     ],
     '8️⃣': [
-        'Number 8',
+        'Tecla: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'tecla',
+        'vuit'
     ],
     '9️⃣': [
-        'Number 9',
+        'Tecla: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'nou',
+        'tecla'
     ],
     '🔟': [
-        'Number 10',
+        'Tecla: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'tecla'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Botó de lletres llatines en majúscules',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'llatines',
+        'lletres',
+        'majúscules'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Botó de lletres llatines en minúscules',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'entrada',
+        'llatines',
+        'lletres',
+        'minúscules'
     ],
     '🔢': [
-        'Input Numbers',
+        'Botó de números',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'dígits',
+        'entrada',
+        'números',
+        'números per introduir',
+        'xifres'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Botó de símbols',
         ':input_symbols:',
         'Symbols',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '〒♪&%',
+        'entrada',
+        'símbols',
+        'símbols per introduir'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Botó de lletres llatines',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'alfabet',
+        'entrada',
+        'lletres',
+        'lletres llatines'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'Botó A (grup sanguini)',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'A',
+        'botó',
+        'grup sanguini'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'Botó AB (grup sanguini)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'AB',
+        'botó',
+        'grup sanguini'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'Botó B (grup sanguini)',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'B',
+        'botó',
+        'grup sanguini'
     ],
     '🆑': [
-        'CL Button',
+        'Botó CL',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'botó esborrar',
+        'CL',
+        'esborrar',
+        'quadre'
     ],
     '🆒': [
-        'Cool Button',
+        'Botó COOL',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'Cool',
+        'paraula',
+        'quadre'
     ],
     '🆓': [
-        'Free Button',
+        'Botó FREE',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'paraula',
+        'quadre'
     ],
     'ℹ️': [
-        'Information',
-        ':info_button:',
         'Informació',
+        ':info_button:',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'i',
+        'punt d’informació'
     ],
     '🆔': [
-        'ID Button',
+        'Botó ID',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'identificació',
+        'identitat',
+        'símbol d’identificació'
     ],
     '🆕': [
-        'New Button',
+        'Botó NEW',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'nou',
+        'paraula',
+        'quadre'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'Botó O (grup sanguini)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'botó',
+        'grup sanguini',
+        'O'
     ],
     '🆗': [
-        'OK Button',
+        'Botó OK',
         ':ok_button:',
         'D\'acord',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'd’acord',
+        'OK',
+        'paraula'
     ],
     '🅿️': [
-        'P Button',
+        'Botó P',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'aparcament',
+        'lletra P',
+        'P',
+        'pàrquing'
     ],
     '🆘': [
-        'SOS Button',
+        'Botó SOS',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +9037,465 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Ajuda',
-        ':red:'
+        ':red:',
+        'auxili',
+        'emergència',
+        'socors'
     ],
     '🆙': [
-        'Up! Button',
+        'Botó amb la paraula Up!',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'botó',
+        'paraula',
+        'Up!'
     ],
     '🆚': [
-        'Vs Button',
+        'Botó VS',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'contra',
+        'versus',
+        'VS',
+        'vs.'
     ],
     '🆖': [
-        'NG Button',
+        'Botó NG',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'NG',
+        'paraula',
+        'quadre'
     ],
     '🔴': [
-        'Red Circle',
+        'Cercle vermell',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'cercle',
+        'circumferència',
+        'circumferència vermella',
+        'geometria',
+        'vermell'
     ],
     '🟠': [
-        'Orange Circle',
+        'Cercle taronja',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'cercle',
+        'circumferència',
+        'geometria',
+        'taronja'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Cercle groc',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'cercle',
+        'circumferència',
+        'circumferència groga',
+        'geometria',
+        'groc'
     ],
     '🟢': [
-        'Green Circle',
+        'Cercle verd',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'cercle',
+        'circumferència',
+        'circumferència verda',
+        'geometria',
+        'verd'
     ],
     '🔵': [
-        'Blue Circle',
+        'Cercle blau',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'cercle',
+        'circumferència',
+        'circumferència blava',
+        'geometria'
     ],
     '🟣': [
-        'Purple Circle',
+        'Cercle lila',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'cercle',
+        'circumferència',
+        'circumferència morada',
+        'geometria',
+        'morat'
     ],
     '🟤': [
-        'Brown Circle',
+        'Cercle marró',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'cercle',
+        'circumferència',
+        'geometria',
+        'marró'
     ],
     '⚫': [
-        'Black Circle',
+        'Cercle negre',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'cercle',
+        'circumferència',
+        'circumferència negra',
+        'geometria',
+        'negre'
     ],
     '⚪': [
-        'White Circle',
+        'Cercle blanc',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'blanc',
+        'cercle',
+        'circumferència',
+        'circumferència blanca',
+        'geometria'
     ],
     '🟥': [
-        'Red Square',
+        'Quadrat vermell',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'quadrat',
+        'roig',
+        'targeta',
+        'targeta vermella',
+        'vermell'
     ],
     '🟧': [
-        'Orange Square',
+        'Quadrat taronja',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'quadrat',
+        'taronja'
     ],
     '🟨': [
-        'Yellow Square',
+        'Quadrat groc',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'groc',
+        'quadrat',
+        'targeta',
+        'targeta groga'
     ],
     '🟩': [
-        'Green Square',
+        'Quadrat verd',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'quadrat',
+        'verd'
     ],
     '🟦': [
-        'Blue Square',
+        'Quadrat blau',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'quadrat'
     ],
     '🟪': [
-        'Purple Square',
+        'Quadrat lila',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'lila',
+        'morat',
+        'quadrat',
+        'violeta'
     ],
     '🟫': [
-        'Brown Square',
+        'Quadrat marró',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'marró',
+        'quadrat'
     ],
     '⬛': [
-        'Black Large Square',
+        'Quadrat gran negre',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'geometria',
+        'gran',
+        'negre',
+        'quadrat'
     ],
     '⬜': [
-        'White Large Square',
+        'Quadrat gran blanc',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'blanc',
+        'geometria',
+        'gran',
+        'quadrat'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Quadrat mitjà negre',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'geometria',
+        'mitjà',
+        'negre',
+        'quadrat'
     ],
     '◻️': [
-        'White Medium Square',
+        'Quadrat mitjà blanc',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'blanc',
+        'geometria',
+        'mitjà',
+        'quadrat'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Quadrat negre petit-mitjà',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'geometria',
+        'negre',
+        'petit-mitjà',
+        'quadrat'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Quadrat blanc petit-mitjà',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'blanc',
+        'geometria',
+        'petit-mitjà',
+        'quadrat'
     ],
     '▪️': [
-        'Black Small Square',
+        'Quadrat negre petit',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'geometria',
+        'negre',
+        'petit',
+        'quadrat'
     ],
     '▫️': [
-        'White Small Square',
+        'Quadrat blanc petit',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'blanc',
+        'geometria',
+        'petit',
+        'quadrat'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Rombe amb punt',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'flor',
+        'geometria',
+        'interior',
+        'pètals',
+        'rombe'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Rombe gran taronja',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometria',
+        'gran',
+        'rombe',
+        'taronja'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Rombe gran blau',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'geometria',
+        'gran',
+        'rombe'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Rombe petit taronja',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometria',
+        'petit',
+        'rombe',
+        'taronja'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Rombe petit blau',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'geometria',
+        'petit',
+        'rombe'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Triangle vermell cap amunt',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'amunt',
+        'geometria',
+        'triangle',
+        'vermell',
+        'vermell cap amunt'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Triangle vermell cap avall',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'avall',
+        'geometria',
+        'triangle',
+        'vermell'
     ],
     '🔳': [
-        'White Square Button',
+        'Botó de quadrat blanc',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'blanc',
+        'botó',
+        'geometria',
+        'perfilat',
+        'quadrat'
     ],
     '🔲': [
-        'Black Square Button',
+        'Botó de quadrat negre',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'botó',
+        'geometria',
+        'negre',
+        'quadrat'
     ],
     '©️': [
-        'Copyright',
+        'Drets d’autor',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        'copyright'
     ],
     '®️': [
-        'Registered',
+        'Marca registrada',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        'marca',
+        'registrada'
     ],
     '™️': [
-        'Trade Mark',
+        'Marca comercial',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'comercial',
+        'marca',
+        'marca registrada',
+        'símbol de marca comercial',
+        'TM'
     ],
     '🛅': [
-        'Left Luggage',
+        'Consigna',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'armari',
+        'equipatge',
+        'maleta',
+        'maletes',
+        'servei de consigna'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Recollida d’equipatges',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'arribada',
+        'avió',
+        'bosses',
+        'equipatge',
+        'equipatges',
+        'facturat',
+        'maleta',
+        'recollida',
+        'trajecte',
+        'viatge',
+        'viatjar'
     ],
     '🛃': [
-        'Customs',
+        'Duana',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'equipatge'
     ],
     '🛂': [
-        'Passport Control',
+        'Control de passaports',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'control',
+        'passaport'
     ],
     '🛜': [
-        'Wireless',
+        'Sense fil',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'banda ampla',
+        'connectivitat',
+        'internet',
+        'ordinador',
+        'telèfon intel·ligent',
+        'xarxa'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Aigua potable',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'aigua',
+        'aixeta',
+        'got',
+        'potable',
+        'vas'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +9654,2043 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'Carta d’amor',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'amor',
+        'aventura amorosa',
+        'carta',
+        'correu',
+        'Sant Valentí'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Signe de paperera',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'brossa',
+        'escombraries',
+        'llençar',
+        'paperera',
+        'senyal',
+        'signe'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Símbol de cadira de rodes',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'accés',
+        'accessible',
+        'cadira',
+        'discapacitat',
+        'rodes',
+        'símbol'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Lavabo d’homes',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'homes',
+        'lavabo',
+        'servei',
+        'wc'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Lavabo de dones',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'dones',
+        'lavabo',
+        'servei',
+        'wc'
     ],
     '🚻': [
-        'Restroom',
+        'Lavabos',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'lavabo',
+        'servei',
+        'tocador',
+        'wc'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Símbol de nadó',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'bebè',
+        'canviador per a nadons',
+        'canviar',
+        'nadó',
+        'símbol de bebè'
     ],
     '🚾': [
-        'Water Closet',
+        'Vàter',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'bany',
+        'lavabo',
+        'servei'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Advertència',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'advertiment',
+        'alerta',
+        'avís',
+        'cautela',
+        'precaució'
     ],
     '🚸': [
-        'Children Crossing',
+        'Nens que creuen',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'creuant',
+        'nens',
+        'trànsit',
+        'vianant'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'Botó d’atenuar la brillantor',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'abaixar',
+        'atenuar',
+        'botó',
+        'brillantor'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'Botó d’augmentar la brillantor',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'apujar',
+        'augmentar',
+        'botó',
+        'brillant',
+        'brillantor',
+        'clar',
+        'llum'
     ],
     '📳': [
-        'Vibration Mode',
+        'Mode de vibració',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'comunicació',
+        'mòbil',
+        'mode',
+        'telèfon',
+        'vibració'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Telèfon mòbil desactivat',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'apagat',
+        'desactivat',
+        'desconnectat',
+        'mòbil',
+        'telèfon'
     ],
     '〰️': [
-        'Wave',
+        'Guió ondulat',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'guió',
+        'ondulat',
+        'puntuació'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Canvi de divisa',
+        ':currency_exchange:',
+        'banc',
+        'canvi',
+        'diners',
+        'divisa',
+        'moneda'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Signe de dòlar gran',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'bilió',
+        'càrrec',
+        'cobrar',
+        'diners',
+        'divisa',
+        'dòlar',
+        'efectiu',
+        'gran',
+        'mil milions',
+        'miliard',
+        'milió',
+        'moneda',
+        'pagar',
+        'signe'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Símbol de reciclatge',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'reciclar',
+        'reciclatge',
+        'símbol'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Marca de trident',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'àncora',
+        'eina',
+        'emblema',
+        'marca',
+        'Posidó',
+        'vaixell'
     ],
     '📛': [
-        'Name Badge',
+        'Etiqueta identificadora',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'etiqueta',
+        'identificació',
+        'nom'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'Símbol japonès de principiant',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'eina',
+        'full',
+        'galó',
+        'groc',
+        'japonès',
+        'principiant',
+        'símbol',
+        'verd'
     ],
     '➰': [
-        'Curly Loop',
+        'Llaç arrissat',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'bucle',
+        'llaç'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Bucle doble',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'bucle',
+        'doble',
+        'enrotllat',
+        'llaç'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Signe d’alternança',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'alternança',
+        'marca d’alternança de la part',
+        'part',
+        'signe'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Asterisc de vuit radis',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'asterisc'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Estrella de vuit puntes',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        '*',
+        'estrella'
     ],
     '❇️': [
-        'Sparkle',
+        'Espurna',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'Lletra M en cercle',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'cercle',
+        'lletra',
+        'M',
+        'M encerclada'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Botó japonès "aquí"',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        'botó "aquí" en japonès',
+        'japonès',
+        'katakana',
+        'koko',
+        'quadre'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Botó japonès "càrrec per servei"',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'botó "càrrec per servei" en japonès',
+        'japonès',
+        'katakana',
+        'quadre',
+        'sa'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Botó japonès "import mensual"',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '"quantitat mensual"',
+        'botó "import mensual" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Botó japonès "de pagament"',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        '"de pagament"',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Botó japonès "reservat"',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '"reservat"',
+        'botó "reservat" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Botó japonès "ganga"',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        '"ganga"',
+        'botó "ganga" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Botó japonès "descompte"',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        'ideograma',
+        'japonès',
+        'kanji',
+        'quadre'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Botó japonès "gratis"',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        '"gratis"',
+        'botó "gratis" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Botó japonès "prohibit"',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'botó "prohibit" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji',
+        'prohibició',
+        'prohibit'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Botó japonès "acceptable"',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        'acceptable',
+        'botó "acceptable en japonès"',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Botó japonès "aplicació"',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        'aplicar',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Botó japonès "qualificació d’aprovat"',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        '"qualificació d’aprovat"',
+        'botó "qualificació d’aprovat" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Botó japonès "plaça lliure"',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        'botó "plaça lliure" en japonès',
+        'buit',
+        'ideograma',
+        'japonès',
+        'kanji',
+        'plaça lliure'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Botó japonès "enhorabona"',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'botó "enhorabona" en japonès',
+        'enhorabona',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Botó japonès "secret"',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '"secret"',
+        'botó "secret" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Botó japonès "negoci obert"',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        'botó "negoci obert" en japonès',
+        'ideograma',
+        'japonès',
+        'kanji',
+        'obert'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Botó japonès "cap plaça lliure"',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        'botó "cap plaça lliure" en japonès',
+        'cap plaça lliure',
+        'ideograma',
+        'japonès',
+        'kanji',
+        'ple'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'Botó d’opció',
+        ':radio_button:',
+        'botó',
+        'geometria',
+        'opció'
     ],
     '🛑': [
-        'Stop Sign',
+        'Senyal d’estop',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'detenció',
+        'estop',
+        'octogonal',
+        'senyal',
+        'senyal de detenció obligatòria',
+        'stop'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'Símbol mèdic',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'Asclepi',
+        'Esculapi',
+        'medicina',
+        'personal',
+        'serp'
     ],
     '🛗': [
-        'Elevator',
+        'Ascensor',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'accessibilitat',
+        'muntacàrregues'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'Símbol transgènere',
+        ':transgender_sign:',
+        'trans',
+        'transgènere'
     ],
     '♂️': [
-        'Male Sign',
+        'Símbol masculí',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'home',
+        'mascle',
+        'masculí'
     ],
     '♀️': [
-        'Female Sign',
+        'Símbol femení',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'dona',
+        'femella',
+        'femení'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'Raïm',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'Dionís',
+        'Dionisi',
+        'fruita',
+        'planta'
     ],
     '🍈': [
-        'Melon',
+        'Meló',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'cantalup',
+        'fruita',
+        'planta'
     ],
     '🍉': [
-        'Watermelon',
+        'Síndria',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'fruita',
+        'meló d’aigua',
+        'meló d’Alger',
+        'meló de moro',
+        'planta'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandarina',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'cítric',
+        'fruita',
+        'nectarina',
+        'planta',
+        'taronja',
+        'vitamina C'
     ],
     '🍋': [
-        'Lemon',
+        'Llimona',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'àcid',
+        'àcida',
+        'cítric',
+        'fruita',
+        'planta'
     ],
     '🍌': [
-        'Banana',
+        'Plàtan',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'fruita',
+        'potassi'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'Pinya',
+        ':pineapple:',
+        'colada',
+        'fruita',
+        'tropical'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'aliment',
+        'fruita',
+        'menjar',
+        'tropical'
     ],
     '🍎': [
-        'Red Apple',
+        'Poma vermella',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'dieta',
+        'fruita',
+        'madura',
+        'menjar',
+        'poma',
+        'sana',
+        'vermella'
     ],
     '🍏': [
-        'Green Apple',
+        'Poma verda',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'fruita',
+        'poma',
+        'verda'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'Pera',
+        ':pear:',
+        'fruita',
+        'planta'
     ],
     '🍑': [
-        'Peach',
+        'Préssec',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'fruita',
+        'planta'
     ],
     '🍒': [
-        'Cherries',
+        'Cireres',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'cirera',
+        'fruita',
+        'planta',
+        'vermell'
     ],
     '🍓': [
-        'Strawberry',
+        'Maduixa',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'baia',
+        'fruita',
+        'planta'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'Kiwi',
         ':kiwi:',
         'Chinese Gooseberry',
-        'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'fruita',
+        'menjar'
     ],
     '🍅': [
-        'Tomato',
+        'Tomàquet',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'hortalissa',
+        'planta',
+        'tomata',
+        'verdura'
     ],
     '🥥': [
-        'Coconut',
+        'Coco',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'cocoter',
+        'palmera',
+        'pinya colada'
     ],
     '🥑': [
-        'Avocado',
+        'Alvocat',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'fruita',
+        'menjar'
     ],
     '🍆': [
-        'Eggplant',
+        'Albergínia',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'hortalissa',
+        'planta',
+        'verdura'
     ],
     '🥔': [
-        'Potato',
+        'Patata',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'hortalissa',
+        'menjar',
+        'tubercle'
     ],
     '🥕': [
-        'Carrot',
+        'Pastanaga',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'hortalissa',
+        'menjar',
+        'verdura'
     ],
     '🌽': [
-        'Ear of Corn',
+        'Panotxa',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'blat de moro',
+        'collita',
+        'conrear',
+        'cultiu',
+        'dacsa',
+        'moresc',
+        'panís'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'Bitxo',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'pebrot',
+        'picant',
+        'planta',
+        'xili'
     ],
     '🥒': [
-        'Cucumber',
+        'Cogombre',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'cogombret',
+        'hortalissa',
+        'menjar'
     ],
     '🥬': [
-        'Leafy Green',
+        'Fulla verda',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'amanida',
+        'bleda xinesa',
+        'col',
+        'enciam',
+        'hamburgueses',
+        'kale'
     ],
     '🥦': [
-        'Broccoli',
+        'Bròcoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'bròquil',
+        'col',
+        'col silvestre'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Llima',
         ':lime:',
-        ':green:'
+        ':green:',
+        'àcid',
+        'aliment',
+        'cítric',
+        'fruita',
+        'menjar',
+        'planta',
+        'refrescant',
+        'tropical',
+        'verd'
+    ],
+    '🫜': [
+        'Tubercle',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'arrel',
+        'hort',
+        'rave',
+        'remolatxa',
+        'verdura'
     ],
     '🍄': [
-        'Mushroom',
+        'Bolet',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'bolet verinós',
+        'fong',
+        'Mario',
+        'planta'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Bolet marró',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'aliment',
+        'bolet',
+        'fong',
+        'menjar',
+        'natura',
+        'vegetal',
+        'vegetarià',
+        'xampinyó'
     ],
     '🥜': [
-        'Peanuts',
+        'Cacauets',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'cacauet',
+        'fruit',
+        'fruita seca',
+        'llegum',
+        'menjar',
+        'sec'
     ],
     '🌰': [
-        'Chestnut',
+        'Castanya',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'fruita seca',
+        'planta',
+        'tardor'
     ],
     '🍞': [
-        'Bread',
+        'Pa',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'blat',
+        'gra',
+        'llesca',
+        'menjar',
+        'restaurant',
+        'torrada'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'brioixeria',
+        'francès',
+        'menjar',
+        'pa'
     ],
     '🥖': [
-        'Baguette Bread',
+        'Baguet',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'barra',
+        'menjar',
+        'pa'
     ],
     '🥨': [
-        'Pretzel',
+        'Brètzel',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'brioixeria',
+        'cargolat',
+        'menjar'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'esmorzar',
+        'fleca',
+        'forn',
+        'pa',
+        'panet'
     ],
     '🥞': [
-        'Pancakes',
+        'Creps americanes',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'americanes',
+        'crep',
+        'creps',
+        'menjar',
+        'pancake'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'Tall de formatge',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'formatge',
+        'porció de formatge',
+        'tall',
+        'tros de formatge'
     ],
     '🍖': [
-        'Meat on Bone',
+        'Carn amb os',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'carn',
+        'os'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Cuixa de pollastre',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'afamada',
+        'afamat',
+        'carn de pollastre',
+        'cuixa',
+        'gall d’indi',
+        'pollastre'
     ],
     '🥩': [
-        'Cut of Meat',
+        'Tall de carn',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'bistec',
+        'carn',
+        'carn vermella',
+        'tall de porc',
+        'tall de xai'
     ],
     '🥓': [
-        'Bacon',
+        'Bacó',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'cansalada',
+        'carn',
+        'menjar',
+        'porc',
+        'viada'
     ],
     '🍔': [
-        'Hamburger',
+        'Hamburguesa',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'afamada',
+        'afamat',
+        'menjar',
+        'menjar ràpid'
     ],
     '🍟': [
-        'French Fries',
+        'Patates fregides',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'fregides',
+        'menjar ràpid',
+        'patates'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'afamada',
+        'afamat',
+        'formatge',
+        'pepperoni',
+        'porció',
+        'tall'
     ],
     '🌭': [
-        'Hot Dog',
+        'Frankfurt',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'hot dog',
+        'salsitxa'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Entrepà',
+        ':sandwich:',
+        'pa'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'mexicà'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'enrotllat',
+        'mexicà',
+        'rotlle',
+        'tortilla'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'Durum',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'falàfel',
+        'farcit',
+        'kebab',
+        'menjar',
+        'pa'
     ],
     '🍳': [
-        'Cooking',
+        'Ou ferrat',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'cuina',
+        'esmorzar',
+        'fàcil',
+        'fregir',
+        'ou',
+        'paella',
+        'restaurant'
     ],
     '🥘': [
-        'Shallow Pan of Food',
-        ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        ':shallow_pan_of_food:',
+        'Pan of Food',
+        'arròs',
+        'cassola',
+        'menjar',
+        'poc fonda',
+        'valenciana'
     ],
     '🍲': [
-        'Pot of Food',
+        'Cassola de menjar',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'cassola',
+        'estofat',
+        'guisat',
+        'menjar',
+        'olla',
+        'sopa'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'Bol amb cullera',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'arròs congee',
+        'cereals',
+        'esmorzar',
+        'farina de civada',
+        'farinetes'
     ],
     '🥗': [
-        'Green Salad',
+        'Amanida',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'bol',
+        'enciam',
+        'menjar',
+        'verd'
     ],
     '🍿': [
-        'Popcorn',
+        'Crispetes',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'blat de moro',
+        'pel·lícula'
     ],
     '🧂': [
-        'Salt',
+        'Sal',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'condiment',
+        'disgustada',
+        'disgustat',
+        'fada',
+        'fat',
+        'gust',
+        'sabor',
+        'salat',
+        'saler'
     ],
     '🥫': [
-        'Canned Food',
+        'Llauna de conserva',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'aliments enllaunats',
+        'conserva',
+        'llauna',
+        'menjar'
     ],
     '🍱': [
-        'Bento Box',
+        'Caixa de bento',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'bento',
+        'caixa',
+        'menjar'
     ],
     '🍘': [
-        'Rice Cracker',
+        'Galeta d’arròs',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'arròs',
+        'galeta',
+        'galeta salada',
+        'menjar'
     ],
     '🍙': [
-        'Rice Ball',
+        'Bola d’arròs',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'arròs',
+        'bola',
+        'japonès',
+        'menjar'
     ],
     '🍚': [
-        'Cooked Rice',
+        'Arròs bullit',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'arròs',
+        'bullit',
+        'menjar'
     ],
     '🍛': [
-        'Curry Rice',
+        'Arròs al curri',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'arròs',
+        'curri',
+        'menjar'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'Bol fumejant',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'bastonets',
+        'bol',
+        'fideus',
+        'fum',
+        'fumejant',
+        'menjar',
+        'palets',
+        'pho',
+        'plat',
+        'sopa'
     ],
     '🍝': [
-        'Spaghetti',
+        'Espaguetis',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'italià',
+        'mandonguilles',
+        'menjar',
+        'restaurant'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'Moniato rostit',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'dolç',
+        'menjar',
+        'moniato',
+        'rostit'
     ],
     '🍢': [
-        'Oden',
+        'Broqueta de marisc',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'broqueta',
+        'marisc',
+        'menjar',
+        'oden',
+        'pal',
+        'restaurant'
     ],
     '🍣': [
         'Sushi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'cru',
+        'menjar',
+        'peix'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'Gamba fregida',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'fregida',
+        'gamba',
+        'tempura'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'Pastís de peix amb remolí',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'menjar',
+        'pastís',
+        'peix',
+        'remolí',
+        'restaurant'
     ],
     '🥮': [
-        'Moon Cake',
+        'Pastisset de lluna',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'festival',
+        'pastís de lluna',
+        'tardor',
+        'yuèbǐng'
     ],
     '🍡': [
-        'Dango',
+        'Broqueta dolça japonesa',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'broqueta',
+        'dango',
+        'dolç',
+        'japonès',
+        'postres'
     ],
     '🥟': [
-        'Dumpling',
+        'Cresta xinesa',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'cresta',
+        'cresta japonesa',
+        'gyōza',
+        'jiaozi',
+        'pierogui'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Galeta de la sort',
+        ':fortune_cookie:',
+        'fortuna',
+        'futur',
+        'galeta',
+        'profecia',
+        'sort'
     ],
     '🥡': [
-        'Takeout Box',
+        'Menjar per emportar',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'bastonets',
+        'emportar',
+        'envàs',
+        'menjar a domicili',
+        'menjar xinès',
+        'paper'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'Gelat de màquina',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'dolç',
+        'gelat',
+        'màquina',
+        'menjar',
+        'postres',
+        'restaurant'
     ],
     '🍧': [
-        'Shaved Ice',
+        'Granissat',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'dolç',
+        'gel',
+        'gelat',
+        'picat',
+        'postres'
     ],
     '🍨': [
-        'Ice Cream',
+        'Gelat',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'crema',
+        'dolç',
+        'gel',
+        'menjar',
+        'postres',
+        'restaurant'
     ],
     '🍩': [
-        'Doughnut',
+        'Dònut',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'dolç',
+        'menjar',
+        'postres',
+        'rosquilla'
     ],
     '🍪': [
-        'Cookie',
+        'Galeta',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'dolç',
+        'galeta de xocolata',
+        'postres',
+        'xocolata'
     ],
     '🎂': [
-        'Birthday Cake',
+        'Pastís d’aniversari',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'aniversari',
+        'celebració',
+        'dolç',
+        'pastís',
+        'per molts anys',
+        'postres'
     ],
     '🍰': [
-        'Shortcake',
+        'Porció de pastís',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'dolç',
+        'massa',
+        'pastís',
+        'porció',
+        'postres',
+        'tall'
     ],
     '🧁': [
         'Cupcake',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'dolç',
+        'fideus',
+        'fleca',
+        'forn',
+        'magdalena',
+        'postres',
+        'sucre'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'Coca',
+        ':pie:',
+        'carn',
+        'farcit',
+        'fruita',
+        'pastís',
+        'pastís de carbassa',
+        'pastís de poma',
+        'tros de pastís'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'Rajola de xocolata',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'dolç',
+        'Halloween',
+        'llaminer',
+        'llaminera',
+        'rajola',
+        'xocolata',
+        'xocolatina'
     ],
     '🍬': [
-        'Candy',
+        'Caramel',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'càries',
+        'dolç',
+        'embolcall',
+        'Halloween',
+        'llaminadura',
+        'llaminer',
+        'llaminera',
+        'postres',
+        'restaurant'
     ],
     '🍭': [
-        'Lollipop',
+        'Piruleta',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'caramel',
+        'confits',
+        'dolç',
+        'llaminadura',
+        'menjar',
+        'pal',
+        'postres',
+        'restaurant'
     ],
     '🍮': [
-        'Custard',
+        'Flam',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'crema',
+        'dolç',
+        'postres',
+        'púding'
     ],
     '🍯': [
-        'Honey Pot',
+        'Pot de mel',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'mel',
+        'menjar',
+        'os'
     ],
     '🍼': [
-        'Baby Bottle',
+        'Biberó',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'bebè',
+        'bebès',
+        'beguda',
+        'beure',
+        'llet',
+        'nadó',
+        'nadons',
+        'naixement',
+        'nascuda',
+        'nascut'
     ],
     '🥛': [
-        'Glass of Milk',
+        'Got de llet',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'beguda',
+        'beure',
+        'got',
+        'llet'
     ],
     '☕': [
-        'Hot Beverage',
+        'Beguda calenta',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'beguda',
+        'cafè',
+        'cafeïna',
+        'calenta',
+        'fumejant',
+        'matí',
+        'te',
+        'xocolata calenta'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'Tassa de te',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'beguda',
+        'beure',
+        'oolong',
+        'tassa',
+        'tassa de te amb nansa',
+        'te'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'ampolla',
+        'bar',
+        'beguda',
+        'got',
+        'restaurant'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'Ampolla de cava',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'ampolla',
+        'ampolla amb tap de suro destapat',
+        'bar',
+        'beguda',
+        'cava',
+        'destapar',
+        'suro',
+        'tap'
     ],
     '🍷': [
-        'Wine Glass',
+        'Copa de vi',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'bar',
+        'beguda',
+        'begudes',
+        'copa',
+        'restaurant',
+        'vi'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'Copa de còctel',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'alcohol',
+        'bar',
+        'beguda',
+        'begudes',
+        'beure',
+        'club',
+        'còctel',
+        'copa'
     ],
     '🍹': [
-        'Tropical Drink',
+        'Beguda tropical',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'alcohol',
+        'bar',
+        'beguda',
+        'begut',
+        'club',
+        'còctel',
+        'copa',
+        'festa',
+        'mai tai',
+        'tròpic',
+        'tropical'
     ],
     '🍺': [
-        'Beer Mug',
+        'Gerra de cervesa',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'alcohol',
+        'alemanya',
+        'bar',
+        'cervesa',
+        'cervesa d’estiu',
+        'gerra',
+        'Oktoberfest',
+        'pinta',
+        'tanc de cervesa'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'Brindis amb gerra de cervesa',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'alcohol',
+        'bar',
+        'beguda',
+        'begudes',
+        'brindar',
+        'brindis',
+        'cervesa',
+        'gerra',
+        'salut'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'Brindis',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'beguda',
+        'beure',
+        'cava',
+        'celebrar',
+        'copes',
+        'tritlleig',
+        'xampany',
+        'xin-xin'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'Got de licor',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'beguda',
+        'copeta',
+        'got',
+        'licor',
+        'whisky escocès'
     ],
     '🥤': [
-        'Cup with Straw',
+        'Got amb canya',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'aigua',
+        'beguda',
+        'canya',
+        'got',
+        'refresc',
+        'suc'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'Bastonets xinesos',
+        ':chopsticks:',
+        'bastonet',
+        'bastonets',
+        'oriental',
+        'xinès'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'Forquilla, ganivet i plat',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cuina',
+        'forquilla',
+        'ganivet',
+        'ganivet i plat',
+        'menjar',
+        'plat',
+        'sopar'
     ],
     '🍴': [
-        'Fork and Knife',
+        'Forquilla i ganivet',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'afamada',
+        'afamat',
+        'alimentar-se',
+        'cobert',
+        'deliciós',
+        'dinar',
+        'esmorzar',
+        'forquilla',
+        'ganivet',
+        'menjar',
+        'restaurant',
+        'sopar'
     ],
     '🥄': [
-        'Spoon',
+        'Cullera',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cobert',
+        'menjar'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'All',
+        ':garlic:',
+        'aromatitzant',
+        'cabeça d’alls',
+        'condiment'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'Ceba',
+        ':onion:',
+        'aromatitzant',
+        'condiment'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Gofra',
+        ':waffle:',
+        'esmorzar',
+        'gofrera',
+        'indecís',
+        'indecisa'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        'Falàfel',
+        ':falafel:',
+        'cigró',
+        'croqueta',
+        'mandonguilla',
+        'pilota'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'Mantega',
+        ':butter:',
+        'producte lacti'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Ostra',
+        ':oyster:',
+        'busseig',
+        'perla'
     ],
     '🧃': [
-        'Beverage Box',
+        'Bric',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'beguda',
+        'bric de suc',
+        'dolç',
+        'palla',
+        'suc'
     ],
     '🧉': [
-        'Mate Drink',
+        'Mate',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'beguda',
+        'beure'
     ],
     '🫒': [
-        'Olive',
+        'Oliva',
         ':olive:',
-        ':green:'
+        ':green:',
+        'menjar',
+        'oliver',
+        'olivera'
     ],
     '🫐': [
-        'Blueberries',
+        'Nabius',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'blau',
+        'fruit del bosc',
+        'gerd',
+        'menjar',
+        'nabiu'
     ],
     '🫑': [
-        'Bell Pepper',
+        'Pebrot verd',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'capsicum',
+        'hortalissa',
+        'menjar',
+        'pebrot',
+        'verd'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'Pa de coca',
+        ':flatbread:',
+        'arepa',
+        'coca',
+        'lavash',
+        'naan',
+        'pita'
     ],
     '🫔': [
-        'Tamale',
+        'Tamal',
         ':tamale:',
-        'Tamal'
+        'enrotllat',
+        'menjar',
+        'mexicà',
+        'pamonha'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'cassola',
+        'desfet',
+        'esquí',
+        'formatge',
+        'menjar',
+        'suís',
+        'suïssa',
+        'xocolata'
     ],
     '🧋': [
-        'Bubble Tea',
+        'Te amb bombolles',
         ':boba:',
-        'Boba'
+        'Boba',
+        'bombolla',
+        'llet',
+        'menjar',
+        'perla',
+        'taiwan',
+        'te'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Glaçó',
+        ':ice_cube:',
+        'fred',
+        'gel',
+        'iceberg'
     ],
     '🫘': [
-        'Beans',
+        'Fesols',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'llegum',
+        'menjar',
+        'monget',
+        'mongeta',
+        'petit',
+        'ronyó'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Got que aboca un líquid',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'abocar',
+        'accident',
+        'aigua',
+        'beguda',
+        'buit',
+        'got',
+        'rajar',
+        'vaja',
+        'vessar'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Bandera de quadres',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'automobilisme',
+        'bandera',
+        'banderes',
+        'cursa',
+        'curses',
+        'curses de cotxes',
+        'de quadres',
+        'esport',
+        'joc',
+        'meta',
+        'motor',
+        'nascar',
+        'victòria'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Bandera triangular',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'bandera',
+        'banderí',
+        'construcció',
+        'golf',
+        'pal'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Banderes creuades',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'banderes',
+        'celebració',
+        'japó',
+        'japoneses'
     ],
     '🏴': [
-        'Black Flag',
+        'Bandera negra',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'bandera',
+        'oneig',
+        'onejant'
     ],
     '🏳️': [
-        'White Flag',
+        'Bandera blanca',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'bandera',
+        'oneig'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Bandera de l’arc de Sant Martí',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,1816 +11699,2655 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'arc de Sant Martí',
+        'bandera',
+        'bisexual',
+        'gai',
+        'gènere no binari',
+        'lesbiana',
+        'lgbtq',
+        'lgbtqia',
+        'orgull',
+        'trans',
+        'transgènere'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'Bandera transgènere',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'bandera',
+        'blanc',
+        'blau cel',
+        'rosa',
+        'trans',
+        'transgènere'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Bandera pirata',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'botí',
+        'pirata',
+        'tresor'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Bandera: Nacions Unides',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'bandera'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Bandera: Unió Europea',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'bandera'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Bandera: illa de l’Ascensió',
+        ':ac:',
+        'bandera'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Bandera: Andorra',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'bandera'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Bandera: Emirats Àrabs Units',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'bandera'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Bandera: Afganistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'bandera'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Bandera: Antigua i Barbuda',
+        ':ag:',
+        'bandera'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Bandera: Anguilla',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'bandera'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Bandera: Albània',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'bandera'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Bandera: Armènia',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'bandera'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Bandera: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'bandera'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Bandera: Antàrtida',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'bandera'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Bandera: Argentina',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'bandera'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Bandera: Samoa Americana',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'bandera'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Bandera: Àustria',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'bandera'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Bandera: Austràlia',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'bandera'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Bandera: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'bandera'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Bandera: illes Åland',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'bandera'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Bandera: Azerbaidjan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'bandera'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Bandera: Bòsnia i Hercegovina',
+        ':ba:',
+        'bandera'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Bandera: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'bandera'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Bandera: Bangladesh',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'bandera'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Bandera: Bèlgica',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'bandera'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Bandera: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'bandera'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Bandera: Bulgària',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'bandera'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Bandera: Bahrain',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'bandera'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Bandera: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'bandera'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Bandera: Benín',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'bandera'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Bandera: Saint-Barthélemy',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'bandera'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Bandera: Bermudes',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'bandera'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Bandera: Brunei',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'bandera'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Bandera: Bolívia',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'bandera'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Bandera: Carib Neerlandès',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'bandera'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Bandera: Brasil',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'bandera'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Bandera: Bahames',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'bandera'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Bandera: Bhutan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'bandera'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Bandera: illa Bouvet',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'bandera'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Bandera: Botswana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'bandera'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Bandera: Belarús',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'bandera'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Bandera: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'bandera'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Bandera: Canadà',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'bandera'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Bandera: illes Cocos (Keeling)',
+        ':cc:',
+        'bandera'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Bandera: Congo - Kinshasa',
+        ':cd:',
+        'bandera'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Bandera: República Centreafricana',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'bandera'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Bandera: Congo - Brazzaville',
+        ':cg:',
+        'bandera'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Bandera: Suïssa',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'bandera'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Bandera: Côte d’Ivoire',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'bandera'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Bandera: illes Cook',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'bandera'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Bandera: Xile',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'bandera'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Bandera: Camerun',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'bandera'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Bandera: Xina',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'bandera'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Bandera: Colòmbia',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'bandera'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Bandera: illa Clipperton',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'bandera'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Bandera: Costa Rica',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'bandera'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Bandera: Cuba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'bandera'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Bandera: Cap Verd',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'bandera'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Bandera: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'bandera'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Bandera: illa Christmas',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'bandera'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Bandera: Xipre',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'bandera'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Bandera: Txèquia',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'bandera'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Bandera: Alemanya',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'bandera'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Bandera: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'bandera'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Bandera: Djibouti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'bandera'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Bandera: Dinamarca',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'bandera'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Bandera: Dominica',
+        ':dm:',
+        'bandera'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Bandera: República Dominicana',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'bandera'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Bandera: Algèria',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'bandera'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Bandera: Ceuta i Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'bandera'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Bandera: Equador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'bandera'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Bandera: Estònia',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'bandera'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Bandera: Egipte',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'bandera'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Bandera: Sàhara Occidental',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'bandera'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Bandera: Eritrea',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'bandera'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Bandera: Etiòpia',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'bandera'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Bandera: Espanya',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'bandera'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Bandera: Finlàndia',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'bandera'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Bandera: Fiji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'bandera'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Bandera: illes Falkland',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'bandera'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Bandera: Micronèsia',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bandera'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Bandera: illes Fèroe',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'bandera'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Bandera: França',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'bandera'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Bandera: Gabon',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'bandera'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Bandera: Regne Unit',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'bandera'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Bandera: Anglaterra',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'bandera'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Bandera: Gal·les',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'bandera'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Bandera: Escòcia',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'bandera'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Bandera: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'bandera'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Bandera: Geòrgia',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'bandera'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Bandera: Guaiana Francesa',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'bandera'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Bandera: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'bandera'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Bandera: Ghana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'bandera'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Bandera: Gibraltar',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'bandera'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Bandera: Groenlàndia',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'bandera'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Bandera: Gàmbia',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'bandera'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Bandera: Guinea',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'bandera'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Bandera: Guadalupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'bandera'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Bandera: Guinea Equatorial',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'bandera'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Bandera: Grècia',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'bandera'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Bandera: illes Geòrgia del Sud i Sandwich del Sud',
+        ':gs:',
+        'bandera'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Bandera: Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'bandera'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Bandera: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'bandera'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Bandera: Guinea Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'bandera'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Bandera: Guyana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'bandera'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Bandera: Hong Kong (RAE Xina)',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'bandera'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Bandera: illes Heard i McDonald',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'bandera'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Bandera: Hondures',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'bandera'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Bandera: Croàcia',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'bandera'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Bandera: Haití',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'bandera'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Bandera: Hongria',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'bandera'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Bandera: illes Canàries',
+        ':ic:',
+        'bandera'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Bandera: Indonèsia',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'bandera'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Bandera: Irlanda',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'bandera'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Bandera: Israel',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'bandera'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Bandera: illa de Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'bandera'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Bandera: Índia',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'bandera'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Bandera: Territori Britànic de l’Oceà Índic',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'bandera'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Bandera: Iraq',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'bandera'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Bandera: Iran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'bandera'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Bandera: Islàndia',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'bandera'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Bandera: Itàlia',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'bandera'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Bandera: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'bandera'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Bandera: Jamaica',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'bandera'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Bandera: Jordània',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'bandera'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Bandera: Japó',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'bandera'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Bandera: Kenya',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'bandera'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Bandera: Kirguizstan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'bandera'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Bandera: Cambodja',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'bandera'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Bandera: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'bandera'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Bandera: Comores',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'bandera'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Bandera: Saint Kitts i Nevis',
+        ':kn:',
+        'bandera'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Bandera: Corea del Nord',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'bandera'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Bandera: Corea del Sud',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'bandera'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Bandera: Kuwait',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'bandera'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Bandera: illes Caiman',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'bandera'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Bandera: Kazakhstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'bandera'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Bandera: Lao',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'bandera'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Bandera: Líban',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'bandera'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Bandera: Saint Lucia',
+        ':lc:',
+        'bandera'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Bandera: Liechtenstein',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'bandera'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Bandera: Sri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'bandera'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Bandera: Libèria',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'bandera'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Bandera: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'bandera'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Bandera: Lituània',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'bandera'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Bandera: Luxemburg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'bandera'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Bandera: Letònia',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'bandera'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Bandera: Líbia',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'bandera'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Bandera: Marroc',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'bandera'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Bandera: Mònaco',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'bandera'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Bandera: Moldàvia',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'bandera'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Bandera: Montenegro',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'bandera'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Bandera: Saint Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'bandera'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Bandera: Madagascar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'bandera'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Bandera: illes Marshall',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'bandera'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Bandera: Macedònia del Nord',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'bandera'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Bandera: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'bandera'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Bandera: Myanmar (Birmània)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'bandera'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Bandera: Mongòlia',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'bandera'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Bandera: Macau (RAE Xina)',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'bandera'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Bandera: illes Marianes del Nord',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bandera'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Bandera: Martinica',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'bandera'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Bandera: Mauritània',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'bandera'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Bandera: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'bandera'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Bandera: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'bandera'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Bandera: Maurici',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'bandera'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Bandera: Maldives',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'bandera'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Bandera: Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'bandera'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Bandera: Mèxic',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'bandera'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Bandera: Malàisia',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'bandera'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Bandera: Moçambic',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'bandera'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Bandera: Namíbia',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'bandera'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Bandera: Nova Caledònia',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'bandera'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Bandera: Níger',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'bandera'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Bandera: illa Norfolk',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'bandera'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Bandera: Nigèria',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'bandera'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Bandera: Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'bandera'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Bandera: Països Baixos',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'bandera'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Bandera: Noruega',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'bandera'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Bandera: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'bandera'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Bandera: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'bandera'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Bandera: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'bandera'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Bandera: Nova Zelanda',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'bandera'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Bandera: Oman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'bandera'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Bandera: Panamà',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'bandera'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Bandera: Perú',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'bandera'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Bandera: Polinèsia Francesa',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'bandera'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Bandera: Papua Nova Guinea',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'bandera'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Bandera: Filipines',
+        ':ph:',
+        'bandera'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Bandera: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'bandera'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Bandera: Polònia',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'bandera'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Bandera: Saint-Pierre-et-Miquelon',
+        ':pm:',
+        'bandera'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Bandera: illes Pitcairn',
+        ':pn:',
+        'bandera'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Bandera: Puerto Rico',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'bandera'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Bandera: Territoris palestins',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'bandera'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Bandera: Portugal',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'bandera'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Bandera: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'bandera'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Bandera: Paraguai',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'bandera'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Bandera: Qatar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'bandera'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Bandera: Reunió',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'bandera'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Bandera: Romania',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'bandera'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Bandera: Sèrbia',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'bandera'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Bandera: Rússia',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'bandera'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Bandera: Ruanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'bandera'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Bandera: Aràbia Saudí',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'bandera'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Bandera: illes Salomó',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'bandera'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Bandera: Seychelles',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'bandera'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Bandera: Sudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'bandera'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Bandera: Suècia',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'bandera'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Bandera: Singapur',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'bandera'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Bandera: Santa Helena',
+        ':sh:',
+        'bandera'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Bandera: Eslovènia',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'bandera'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Bandera: Svalbard i Jan Mayen',
+        ':sj:',
+        'bandera'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Bandera: Eslovàquia',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'bandera'
+    ],
+    '🇨🇶': [
+        'Bandera: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'bandera'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Bandera: Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'bandera'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Bandera: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'bandera'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Bandera: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'bandera'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Bandera: Somàlia',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'bandera'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Bandera: Surinam',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'bandera'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Bandera: Sudan del Sud',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'bandera'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Bandera: São Tomé i Príncipe',
+        ':st:',
+        'bandera'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Bandera: El Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'bandera'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Bandera: Sint Maarten',
+        ':sx:',
+        'bandera'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Bandera: Síria',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'bandera'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Bandera: Eswatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'bandera'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Bandera: Tristan da Cunha',
+        ':ta:',
+        'bandera'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Bandera: illes Turks i Caicos',
+        ':tc:',
+        'bandera'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Bandera: Txad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'bandera'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Bandera: Terres Australs Antàrtiques Franceses',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'bandera'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Bandera: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'bandera'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Bandera: Tailàndia',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'bandera'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Bandera: Tadjikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'bandera'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Bandera: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'bandera'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Bandera: Timor-Leste',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'bandera'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Bandera: Turkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'bandera'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Bandera: Tunísia',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'bandera'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Bandera: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'bandera'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Bandera: Turquia',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'bandera'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Bandera: Trinidad i Tobago',
+        ':tt:',
+        'bandera'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Bandera: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'bandera'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Bandera: Taiwan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'bandera'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Bandera: Tanzània',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'bandera'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Bandera: Ucraïna',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'bandera'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Bandera: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'bandera'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Bandera: illes Menors Allunyades dels Estats Units',
+        ':um:',
+        'bandera'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Bandera: Estats Units',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'bandera'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Bandera: Uruguai',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'bandera'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Bandera: Uzbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'bandera'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Bandera: Ciutat del Vaticà',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'bandera'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Bandera: Saint Vincent i les Grenadines',
+        ':vc:',
+        'bandera'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Bandera: Veneçuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'bandera'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Bandera: illes Verges Britàniques',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'bandera'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Bandera: illes Verges dels Estats Units',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'bandera'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Bandera: Vietnam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'bandera'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Bandera: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'bandera'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Bandera: Wallis i Futuna',
+        ':wf:',
+        'bandera'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Bandera: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'bandera'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Bandera: Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'bandera'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Bandera: Iemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'bandera'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Bandera: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'bandera'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Bandera: Sud-àfrica',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'bandera'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Bandera: Zàmbia',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'bandera'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Bandera: Zimbàbue',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'bandera'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Escalador',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'escalada',
+        'home'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Escaladora',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'escalada'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Persona que escala',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'escalada',
+        'escalador',
+        'escaladora',
+        'escalar',
+        'esport',
+        'muntanya',
+        'persona',
+        'persona escalant'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'Curses de cavalls',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'cavall',
+        'cavall de cursa',
+        'cavalls',
+        'curses',
+        'equitació',
+        'genet',
+        'joquei',
+        'triple corona'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Esquiador',
+        ':skier:',
+        'ski',
+        'snow',
+        'esquiadora',
+        'esquiar',
+        'neu'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Surfista de neu',
+        ':snowboarder:',
+        'esport',
+        'esquí',
+        'esquiar',
+        'neu',
+        'surf de neu',
+        'surfista'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Home que juga a golf',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'golf',
+        'golfista',
+        'home',
+        'masculí'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Dona que juga a golf',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'golf',
+        'golfista',
+        'pilota'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Golfista',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'birdie',
+        'bola',
+        'esport',
+        'golf',
+        'green',
+        'home que juga al golf',
+        'pal',
+        'persona que juga al golf',
+        'pilota',
+        'putt'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Home que fa surf',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'home',
+        'masculí',
+        'surf',
+        'taula'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Dona que fa surf',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'oceà',
+        'ones',
+        'persona fent surf',
+        'platja',
+        'surf',
+        'surfera',
+        'taula'
+    ],
+    '🛶': [
+        'Canoa',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'barca',
+        'caiac',
+        'kayak',
+        'nau'
+    ],
+    '🛹': [
+        'Monopatí',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'patí',
+        'patinador',
+        'patinadora',
+        'rodes'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Persona que fa surf',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'esport',
+        'mar',
+        'onada',
+        'persona fent surf',
+        'platja',
+        'surf',
+        'surfista',
+        'taula'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Home que rema en una barca',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'barca',
+        'home',
+        'masculí',
+        'rem'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Dona que rema en una barca',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'barca',
+        'dona',
+        'dona que rema',
+        'femení',
+        'llac',
+        'navegar',
+        'pesca',
+        'rem',
+        'remant',
+        'remar',
+        'riu'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Persona que rema en una barca',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'aigua',
+        'barca de rems',
+        'bot',
+        'canoa',
+        'esport',
+        'llac',
+        'navegar',
+        'persona remant en una barca',
+        'pesca',
+        'remar',
+        'rems',
+        'riu'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Home que neda',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'home',
+        'masculí',
+        'nedador',
+        'nedar'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Dona que neda',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'nedadora',
+        'nedar'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Persona que neda',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'crol',
+        'esport',
+        'natació',
+        'nedador',
+        'nedar',
+        'persona nedant',
+        'triatló'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Home amb una pilota',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'home',
+        'masculí',
+        'pilota'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Dona amb una pilota',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'pilota'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Persona amb una pilota',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'bàsquet',
+        'basquetbol',
+        'esport',
+        'esportista',
+        'home',
+        'home amb una pilota',
+        'home fent botar una pilota',
+        'jugador de bàsquet',
+        'jugador de basquetbol',
+        'persona',
+        'persona fent botar una pilota',
+        'pilota',
+        'tir lliure'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Home que aixeca pesos',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'aixecador',
+        'home',
+        'masculí',
+        'pes',
+        'pesos'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Dona que aixeca pesos',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'aixecadora',
+        'dona',
+        'femení',
+        'pes',
+        'pesos'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Persona que aixeca pesos',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'aixecador',
+        'culturista',
+        'entrenament',
+        'esport',
+        'exercici',
+        'halter',
+        'halterofília',
+        'home que aixeca pesos',
+        'persona',
+        'persona que practica halterofília',
+        'pes'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Ciclista home',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'bicicleta',
+        'ciclisme',
+        'ciclista',
+        'home',
+        'masculí'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Ciclista dona',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'anar amb bicicleta',
+        'bicicleta',
+        'ciclisme',
+        'ciclista',
+        'dona',
+        'dona amb bicicleta',
+        'femení'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Ciclista',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'bici',
+        'bicicleta',
+        'ciclisme',
+        'esport',
+        'persona',
+        'persona amb bicicleta',
+        'persona en bicicleta',
+        'persona pedalejant'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Ciclista de muntanya home',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'bicicleta',
+        'ciclista',
+        'home',
+        'muntanya'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Ciclista de muntanya dona',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'anar amb bicicleta',
+        'bici',
+        'bicicleta',
+        'ciclista',
+        'dona',
+        'esport',
+        'muntanya'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Ciclista de muntanya',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'anar amb bicicleta',
+        'bicicleta',
+        'ciclisme',
+        'ciclisme de muntanya',
+        'ciclista',
+        'esport',
+        'muntanya',
+        'pedalejar',
+        'persona amb bicicleta de muntanya'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Home que fa la roda',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'emoció',
+        'esport',
+        'felicitat',
+        'fer la roda',
+        'gimnàstica',
+        'home',
+        'home actiu',
+        'home emocionat',
+        'noi',
+        'noi actiu',
+        'noi emocionat',
+        'noi que fa la roda',
+        'persona',
+        'roda',
+        'salt',
+        'tombarella'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Dona que fa la roda',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'dona activa',
+        'dona emocionada',
+        'emoció',
+        'esport',
+        'felicitat',
+        'fer la roda',
+        'gimnàstica',
+        'noia',
+        'noia activa',
+        'noia emocionada',
+        'noia que fa la roda',
+        'persona',
+        'roda',
+        'salt',
+        'tombarella'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Persona que fa la roda',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'esport',
+        'exercici',
+        'gimnasta',
+        'gimnàstica',
+        'persona',
+        'persona fent la roda',
+        'roda'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Jugadors de lluita',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'combat',
+        'enfrontament',
+        'esport',
+        'homes',
+        'homes lluitant',
+        'homes que lluiten',
+        'lluita',
+        'lluita grecoromana',
+        'lluita lliure',
+        'lluitadors',
+        'lluitar',
+        'masculí',
+        'persones',
+        'quadrilàter'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Jugadores de lluita',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'combat',
+        'dona',
+        'dones',
+        'dones lluitant',
+        'dones que lluiten',
+        'enfrontament',
+        'esport',
+        'femení',
+        'lluita',
+        'lluita grecoromana',
+        'lluita lliure',
+        'lluitadores',
+        'lluitar',
+        'persona',
+        'persones',
+        'quadrilàter'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Persones que lluiten',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'combat',
+        'enfrontament',
+        'esport',
+        'lluita grecoromana',
+        'lluita lliure',
+        'lluitadores',
+        'lluitadors',
+        'lluitar',
+        'persones',
+        'persones lluitant',
+        'quadrilàter'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Jugador de waterpolo',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'esport',
+        'esport aquàtic',
+        'esportista',
+        'home',
+        'home jugant a waterpolo',
+        'home que juga a waterpolo',
+        'masculí',
+        'persona',
+        'persona jugant a waterpolo',
+        'persona que juga a waterpolo',
+        'waterpolista',
+        'waterpolo'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Jugadora de waterpolo',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'dona que juga a waterpolo',
+        'esport',
+        'esportista',
+        'femení',
+        'noia',
+        'noia que juga a waterpolo',
+        'persona',
+        'persona que juga a waterpolo',
+        'waterpolista',
+        'waterpolo'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Persona que juga a waterpolo',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'aigua',
+        'esport',
+        'esport aquàtic',
+        'esportista',
+        'persona',
+        'persona jugant a waterpolo',
+        'waterpolista',
+        'waterpolo'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Jugador d’handbol',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'esport',
+        'handbol',
+        'home',
+        'masculí'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Jugadora d’handbol',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'esport',
+        'femení',
+        'handbol',
+        'jugar a handbol',
+        'llançament',
+        'llançament de pilota',
+        'llançar',
+        'noia',
+        'persona',
+        'pilota'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Persona que juga a handbol',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'esport',
+        'esportista',
+        'handbol',
+        'persona',
+        'persona jugant a handbol',
+        'pilota'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Malabarista home',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'home',
+        'home fent malabars',
+        'malabars',
+        'masculí',
+        'multitasca',
+        'noi',
+        'noi fent malabars',
+        'persona',
+        'persona fent malabars'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Malabarista dona',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'dona',
+        'femení',
+        'fer jocs malabars',
+        'malabars',
+        'multitasca'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Persona que fa malabars',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'circ',
+        'home',
+        'home fent malabars',
+        'home que fa malabars',
+        'joc malabar',
+        'malabarisme',
+        'malabarista',
+        'malabars',
+        'multitasca',
+        'persona',
+        'persona fent malabars'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Home en la posició de lotus',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'ioga',
+        'lotus',
+        'meditació'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Dona en la posició de lotus',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'ioga',
+        'lotus',
+        'meditació'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Persona en la posició de lotus',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'amb les cames creuades',
+        'cames creuades',
+        'ioga',
+        'iogui',
+        'lotus',
+        'meditació',
+        'pau',
+        'persona',
+        'persona en posició de lotus',
+        'persona meditant',
+        'relax'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Home que corre',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'córrer',
+        'cursa',
+        'home',
+        'marató'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Dona que corre',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'afanyar-se',
+        'corredora',
+        'corrent',
+        'córrer',
+        'cursa',
+        'de pressa',
+        'dona',
+        'marató',
+        'pressa',
+        'ràpid',
+        'velocitat'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Persona que corre',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'corredor',
+        'corredora',
+        'corrent',
+        'cursa',
+        'esport',
+        'marató',
+        'persona',
+        'pressa',
+        'ràpid',
+        'ràpida',
+        'velocitat'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Home que corre: que mira a la dreta',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'a',
+        'córrer',
+        'cursa',
+        'dreta',
+        'home',
+        'home que corre',
+        'la',
+        'marató',
+        'mira',
+        'que'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Ballarí de ballet',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'ballarí'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Dona que corre: que mira a la dreta',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'a',
+        'afanyar-se',
+        'corredora',
+        'corrent',
+        'córrer',
+        'cursa',
+        'de pressa',
+        'dona',
+        'dona que corre',
+        'dreta',
+        'la',
+        'marató',
+        'mira',
+        'pressa',
+        'que',
+        'ràpid',
+        'velocitat'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Persona que corre: que mira a la dreta',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'a',
+        'corredor',
+        'corredora',
+        'corrent',
+        'cursa',
+        'dreta',
+        'esport',
+        'la',
+        'marató',
+        'mira',
+        'persona',
+        'persona que corre',
+        'pressa',
+        'que',
+        'ràpid',
+        'ràpida',
+        'velocitat'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Home que balla',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'ball',
+        'ballant',
+        'ballem',
+        'dansa',
+        'disco',
+        'elegant',
+        'flamenc',
+        'home',
+        'música',
+        'ritme',
+        'salsa',
+        'talent',
+        'tango'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Dona que balla',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'ballant',
+        'ballarina',
+        'dansa',
+        'dona',
+        'elegant',
+        'festiva',
+        'flamenc',
+        'flamenca',
+        'ritme',
+        'salsa',
+        'talent',
+        'tango'
     ],
     '🤺': [
-        'Person Fencing',
+        'Persona que fa esgrima',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'esgrima',
+        'esgrimidor',
+        'esgrimidora',
+        'espasa',
+        'floret',
+        'sabre',
+        'tirador',
+        'tiradora'
     ],
     '🏆': [
-        'Trophy',
+        'Trofeu',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'campió',
+        'campiona',
+        'esport',
+        'guanyar',
+        'premi',
+        'victòria'
     ],
     '🏅': [
-        'Sports Medal',
+        'Medalla esportiva',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'esport',
+        'guanyador',
+        'guanyadora',
+        'medalla',
+        'or',
+        'premi'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Medalla d’or',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'medalla',
+        'or',
+        'posició',
+        'primer'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Medalla de plata',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'argent',
+        'plata',
+        'posició',
+        'segon'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Medalla de bronze',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronze',
+        'medalla',
+        'posició',
+        'tercer'
     ],
     '⚽': [
-        'Football',
+        'Pilota de futbol',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'esport',
+        'futbol',
+        'pilota'
     ],
     '⚾': [
-        'Baseball',
+        'Pilota de beisbol',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'beisbol',
+        'esport',
+        'pilota'
     ],
     '🥎': [
-        'Softball',
+        'Pilota de softbol',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'esports',
+        'guant',
+        'mà baixa',
+        'pilota',
+        'softbol'
     ],
     '🏀': [
-        'Basketball',
+        'Pilota de bàsquet',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'bàsquet',
+        'cistella',
+        'esport',
+        'pilota'
     ],
     '🏐': [
-        'Volleyball',
+        'Pilota de voleibol',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'bola',
+        'joc',
+        'partit',
+        'pilota',
+        'voleibol'
     ],
     '🏈': [
-        'American Football',
+        'Pilota de futbol americà',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'americà',
+        'esport',
+        'futbol americà',
+        'pilota',
+        'super bowl'
     ],
     '🏉': [
-        'Rugby Football',
+        'Pilota de rugbi',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'esport',
+        'pilota',
+        'rugbi'
     ],
     '🎾': [
         'Tennis',
@@ -8036,547 +14356,1046 @@ emojis_language[lang][8] = {
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'pilota',
+        'raqueta',
+        'raqueta i pilota de tennis',
+        'tenis'
     ],
     '🥏': [
-        'Flying Disk',
+        'Disc volador',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'disc',
+        'esport',
+        'plat a gol',
+        'plat volador',
+        'ultimate'
     ],
     '🎳': [
-        'Bowling',
+        'Bitlles',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'bola',
+        'esport',
+        'joc',
+        'joc de bitlles',
+        'ple'
     ],
     '🏏': [
-        'Cricket',
+        'Criquet',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'bola',
+        'joc',
+        'partit'
     ],
     '🏑': [
-        'Field Hockey',
+        'Hoquei sobre herba',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'estic',
+        'herba',
+        'hoquei',
+        'joc',
+        'pilota'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Hoquei sobre gel',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'disc',
+        'estic',
+        'gel',
+        'hoquei',
+        'joc'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'esports',
+        'estic',
+        'gol',
+        'pilota'
     ],
     '🏓': [
-        'Ping Pong',
+        'Tennis de taula',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'joc',
+        'ping-pong',
+        'raqueta',
+        'tenis de taula'
     ],
     '🏸': [
-        'Badminton',
+        'Bàdminton',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'joc',
+        'partit',
+        'raqueta',
+        'volant'
     ],
     '🥊': [
-        'Boxing Glove',
+        'Guant de boxa',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boxa',
+        'esport',
+        'guant'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Quimono d’arts marcials',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'arts marcials',
+        'quimono',
+        'taekwondo',
+        'uniforme'
     ],
     '⛳': [
-        'Flag in Hole',
+        'Banderí al forat',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'banderí',
+        'esport',
+        'forat',
+        'golf'
     ],
     '⛸️': [
-        'Ice Skate',
+        'Patinatge sobre gel',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'gel',
+        'patí',
+        'patinar',
+        'patinar sobre gel',
+        'patinatge',
+        'patins'
     ],
     '🎣': [
-        'Fishing',
+        'Canya de pescar',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'canya',
+        'entreteniment',
+        'esport',
+        'peix',
+        'pescar'
     ],
     '🎽': [
-        'Running Shirt',
+        'Samarreta per córrer',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'atletisme',
+        'banda',
+        'córrer',
+        'samarreta',
+        'samarreta de tirants'
     ],
     '🎿': [
-        'Skis',
+        'Esquís',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'esport',
+        'esquiar',
+        'neu'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Trineu',
+        ':sled:',
+        'lliscar',
+        'neu'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'Pedra de cúrling',
+        ':curling_stone:',
+        'esport',
+        'gel',
+        'joc',
+        'pedra'
     ],
     '🎯': [
-        'Direct Hit',
+        'Dards',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'dard',
+        'diana',
+        'entreteniment',
+        'joc',
+        'punteria'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Bola de billar',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        'billar',
+        'bola',
+        'bola 8 de billar',
+        'bola negra de billar',
+        'joc',
+        'vuit'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Videojoc',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'comandament',
+        'consola',
+        'entreteniment',
+        'joc',
+        'videoconsola'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'Peó d’escacs',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'escacs',
+        'peó',
+        'prescindible',
+        'sacrificable'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'Arc i fletxa',
         ':arch:',
-        'Arch'
+        'Arch',
+        'arc',
+        'arquer',
+        'arquera',
+        'eina',
+        'fletxa',
+        'Sagitari',
+        'tir amb arc',
+        'zodíac'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Porteria',
+        ':goal_net:',
+        'esport',
+        'gol',
+        'xarxa'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Drac vermell de mahjong',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'drac',
+        'joc',
+        'vermell'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Cartes de les flors',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'cartes',
+        'cartes de flors',
+        'flors',
+        'japonès',
+        'joc'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'Locomotora',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'ferrocarril',
+        'motor',
+        'tren',
+        'trens',
+        'vagó de cua',
+        'vapor',
+        'vehicle',
+        'viatge'
     ],
     '🚃': [
-        'Railway Car',
+        'Vagó de tren elèctric',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'elèctric',
+        'ferrocarril',
+        'tramvia',
+        'transport',
+        'tren elèctric',
+        'troleibús',
+        'vagó',
+        'viatge'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Tren d’alta velocitat',
+        ':high_speed_train:',
+        'alta velocitat',
+        'ferrocarril',
+        'Shinkansen',
+        'tren',
+        'velocitat',
+        'via del tren'
     ],
     '🚅': [
-        'Bullet Train',
+        'Tren bala',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'alta velocitat',
+        'bala',
+        'ferrocarril',
+        'tren',
+        'velocitat',
+        'via del tren',
+        'viatge'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'Tren',
+        ':train:',
+        'arribada',
+        'arribat',
+        'ferrocarril',
+        'vehicle',
+        'via del tren',
+        'xuc-xuc'
     ],
     '🚇': [
-        'Underground',
+        'Metro',
         ':underground:',
         'Tube',
-        'Metro',
-        'Subway'
+        'Subway',
+        'transport',
+        'túnel',
+        'vehicle',
+        'viatge'
     ],
     '🚈': [
-        'Light Rail',
+        'Tren lleuger',
         ':light_rail:',
-        'Train'
+        'Train',
+        'arribada',
+        'arribat',
+        'ferrocarril',
+        'ferrocarril lleuger',
+        'metro lleuger',
+        'monorail',
+        'tren',
+        'vehicle'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Tramvia',
+        ':tram:',
+        'transport',
+        'tròlei',
+        'troleibús',
+        'vehicle'
     ],
     '🚝': [
-        'Monorail',
+        'Monocarril',
         ':monorail:',
-        'Train'
+        'Train',
+        'monorail',
+        'vehicle'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Ferrocarril de muntanya',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'ferrocarril',
+        'muntanya',
+        'vagó',
+        'viatge'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Vagó de tramvia',
+        ':tram_car:',
+        'autobús',
+        'tramvia',
+        'troleibús',
+        'vagó'
     ],
     '🚌': [
-        'Bus',
+        'Autobús',
         ':bus:',
-        'Coach'
+        'Coach',
+        'bus',
+        'vehicle'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Autobús que arriba',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'autobús',
+        'autobús de cara',
+        'bus',
+        'bus de cara',
+        'proper'
     ],
     '🚎': [
-        'Trolleybus',
+        'Troleibús',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'autobús',
+        'bus',
+        'tramvia',
+        'tròlei'
     ],
     '🚐': [
-        'Minibus',
+        'Microbús',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'autobús',
+        'bus',
+        'conduir',
+        'furgoneta',
+        'minibús',
+        'vehicle'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Ambulància',
+        ':ambulance:',
+        'emergència',
+        'urgència',
+        'vehicle'
     ],
     '🚒': [
-        'Fire Engine',
+        'Cotxe de bombers',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'bombers',
+        'camió de bombers',
+        'cotxe',
+        'motor'
     ],
     '🚓': [
-        'Police Car',
+        'Cotxe de policia',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'cotxe',
+        'policia',
+        'policies'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Cotxe de policia que arriba',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'arribant',
+        'cotxe',
+        'cotxe de policia de cara',
+        'policia',
+        'proper'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'conduir',
+        'taxi groc',
+        'transport',
+        'vehicle'
     ],
     '🚖': [
-        'Taxi',
+        'Taxi que arriba',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'aturar un taxi',
+        'cotxes',
+        'proper',
+        'taxi',
+        'taxi de cara',
+        'taxi groc'
     ],
     '🚗': [
-        'Automobile',
+        'Automòbil',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'conducció',
+        'cotxe',
+        'vehicle'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Automòbil que arriba',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'arribant',
+        'automòbil',
+        'automòbil de cara',
+        'cotxe',
+        'cotxes',
+        'proper'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Camió de repartiment',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'camió',
+        'conduir',
+        'cotxe',
+        'repartiment',
+        'vehicle'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Camió articulat',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'articulat',
+        'camió',
+        'conduir',
+        'cotxe',
+        'moure',
+        'semiremolc',
+        'vehicle'
     ],
     '🚜': [
         'Tractor',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'agricultura',
+        'vehicle'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Camioneta descoberta',
+        ':pickup_truck:',
+        'camioneta',
+        'descoberta',
+        'pickup',
+        'transport'
     ],
     '🏎️': [
-        'Racing Car',
+        'Cotxe de curses',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'carreres',
+        'cotxe',
+        'curses',
+        'fórmula 1'
     ],
     '🏍️': [
-        'Motorbike',
+        'Motocicleta',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'curses',
+        'moto'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Escúter',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'moto',
+        'motocicleta',
+        'transport'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Bicitaxi amb motor',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'bicitaxi',
+        'rickshaw'
     ],
     '🚲': [
-        'Bicycle',
+        'Bicicleta',
         ':bike:',
-        'Bike'
+        'Bike',
+        'anar amb bicicleta',
+        'bici',
+        'ciclisme',
+        'ciclisme de sala',
+        'ciclista',
+        'vehicle'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        'Patinet',
+        ':kick_scooter:',
+        'transport'
     ],
     '⛵': [
-        'Sailboat',
+        'Veler',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'iot',
+        'mar',
+        'vaixell',
+        'vehicle',
+        'vela'
     ],
     '🚤': [
-        'Speedboat',
+        'Llanxa ràpida',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'barca',
+        'estiu',
+        'llac',
+        'llanxa',
+        'luxe',
+        'milionari',
+        'milionària',
+        'ràpida',
+        'viatge'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'Vaixell de passatgers',
+        ':passenger_ship:',
+        'passatgers',
+        'vaixell'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'Ferri',
+        ':ferry:',
+        'passatger',
+        'vaixell',
+        'vaixell de passatgers'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'Llanxa de motor',
+        ':motor_boat:',
+        'llanxa',
+        'motor',
+        'vaixell'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'Vaixell',
+        ':cruise_ship:',
+        'mar',
+        'passatger',
+        'passatgers',
+        'riu',
+        'Titànic',
+        'vehicle',
+        'viatge'
     ],
     '✈️': [
-        'Airplane',
+        'Avió',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'aeroplà',
+        'jet',
+        'vehicle',
+        'viatge',
+        'vol',
+        'volant',
+        'volar'
+    ],
+    '🌁': [
+        'Paisatge emboirat',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'boira',
+        'bromós',
+        'bromosa',
+        'paisatge'
+    ],
+    '🌉': [
+        'Pont de nit',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'nit',
+        'pont'
+    ],
+    '🚙': [
+        'Vehicle tot camí',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'conduir',
+        'cotxe',
+        'recreatiu',
+        'tot camí',
+        'totterreny',
+        'vehicle tot terreny'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Avioneta',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'aeroplà',
+        'avió',
+        'vehicle',
+        'vol'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'Helicòpter',
+        ':helicopter:',
+        'vehicle',
+        'viatge'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Ferrocarril de suspensió',
+        ':suspension_railway:',
+        'ferrocarril',
+        'suspensió',
+        'tramvia elevat',
+        'vehicle'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Telefèric de muntanya',
+        ':mountain_cableway:',
+        'muntanya',
+        'telecabina',
+        'telecadira',
+        'telefèric'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Telefèric',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'aeri',
+        'cabina',
+        'telecabina',
+        'tramvia',
+        'vehicle'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'Satèl·lit',
+        ':satellite:',
+        'espacial',
+        'espai',
+        'vehicle'
     ],
     '🚀': [
-        'Rocket',
+        'Coet',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'coets',
+        'espacial',
+        'espai',
+        'llançament',
+        'llançar',
+        'vehicle',
+        'viatge'
     ],
     '🛸': [
-        'Flying Saucer',
+        'Plat volador',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'extraterrestre',
+        'extraterrestres',
+        'objecte volador no identificat',
+        'ovni'
     ],
     '🚉': [
-        'Train Station',
+        'Estació',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'ferrocarril',
+        'tren',
+        'vehicle',
+        'vies'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Parada d’autobús',
+        ':bus_stop:',
+        'autobús',
+        'bus',
+        'parada',
+        'parada de bus'
     ],
     '🛣️': [
-        'Motorway',
+        'Autopista',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'autovia',
+        'carretera',
+        'via ràpida'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'Via de tren',
+        ':railway_track:',
+        'ferrocarril',
+        'tren',
+        'via'
     ],
     '🛫': [
-        'Airplane Departure',
+        'Enlairament d’avió',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'avió',
+        'enlairament',
+        'facturació',
+        'sortida',
+        'sortida d’avió',
+        'sortides',
+        'vehicle'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'Aterratge d’avió',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'arribada',
+        'arribada d’avió',
+        'arribades',
+        'arribant',
+        'aterratge',
+        'avió',
+        'vehicle'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'Mapa del Japó',
+        ':map_of_japan:',
+        'Japó',
+        'mapa'
     ],
     '⛰️': [
-        'Mountain',
+        'Muntanya',
         ':mountain:'
     ],
+    '🛘': [
+        'Esllavissada',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'allau',
+        'desastre',
+        'devessall',
+        'muntanya',
+        'perill',
+        'roques',
+        'terratrèmol'
+    ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'Muntanya amb neu al cim',
+        ':snow_capped_mountain:',
+        'fred',
+        'muntanya',
+        'muntanya nevada',
+        'neu'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'Volcà',
+        ':volcano:',
+        'erupció',
+        'muntanya',
+        'natura'
     ],
     '🗻': [
-        'Mount Fuji',
+        'Mont Fuji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'Fuji',
+        'mont',
+        'muntanya',
+        'natura'
     ],
     '🏕️': [
-        'Camping',
+        'Acampada',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        'campament',
+        'càmping'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'Platja amb para-sol',
+        ':beach_with_umbrella:',
+        'para-sol',
+        'platja'
     ],
     '🏜️': [
         'Desert',
-        ':desert:'
+        ':desert:',
+        'desèrtic'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'Illa deserta',
+        ':desert_island:',
+        'desert',
+        'deserta',
+        'illa'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Parc nacional',
+        ':national_park:',
+        'nacional',
+        'parc'
     ],
     '🏟️': [
-        'Stadium',
+        'Estadi',
         ':stadium:',
         'Grandstand',
         'Sport Stadium'
     ],
     '🏛️': [
-        'Classical Building',
+        'Edifici clàssic',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'clàssic',
+        'edifici'
     ],
     '🏗️': [
-        'Building Construction',
+        'Construcció d’edificis',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'construcció',
+        'edificis',
+        'grua',
+        'obra'
+    ],
+    '🧱': [
+        'Totxo',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'fang',
+        'maó',
+        'morter',
+        'mur',
+        'paret',
+        'totxana',
+        'totxanes',
+        'totxos'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'Cases',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'casa',
+        'edifici'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Casa abandonada',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'abandonada',
+        'casa',
+        'casa en ruïnes',
+        'ruïnes'
     ],
     '🏠': [
         'Portada',
         ':home:',
-        'House Building'
+        'House Building',
+        'afores',
+        'casa',
+        'casa de camp',
+        'casa senzilla',
+        'edifici',
+        'instal·lar-se',
+        'llar',
+        'on és el cor',
+        'ranxo',
+        'suburbà',
+        'suburbana'
     ],
     '🏡': [
-        'House With Garden',
+        'Casa amb jardí',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'afores',
+        'casa',
+        'casa de camp',
+        'casa senzilla',
+        'edifici',
+        'jardí',
+        'on és el cor',
+        'suburbà',
+        'suburbana'
     ],
     '🏢': [
-        'Office Building',
+        'Edifici d’oficines',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'ciutat',
+        'cúbic',
+        'edifici',
+        'feina'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Oficina de correus japonesa',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'correus',
+        'edifici',
+        'japonès',
+        'oficina'
     ],
     '🏤': [
-        'Post Office',
+        'Oficina de correus europea',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'correus',
+        'europea',
+        'oficina',
+        'oficina de correus'
     ],
     '🏥': [
         'Hospital',
@@ -8586,304 +15405,478 @@ emojis_language[lang][9] = {
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'clínica',
+        'doctor',
+        'doctora',
+        'edifici',
+        'medicina',
+        'metge',
+        'metgessa',
+        'salut'
     ],
     '🏦': [
-        'Bank',
+        'Banc',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'edifici'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'edifici'
     ],
     '🏩': [
-        'Love Hotel',
+        'Hotel de cites',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'cites',
+        'edifici',
+        'hotel'
     ],
     '🏪': [
-        'Convenience Store',
+        'Botiga a l’abast',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24',
+        '24 hores',
+        'botiga',
+        'botiga de conveniència',
+        'edifici'
     ],
     '🏫': [
-        'School',
+        'Escola',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'edifici'
     ],
     '🏬': [
-        'Department Store',
+        'Centre comercial',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'botiga',
+        'edifici',
+        'magatzem'
     ],
     '🏭': [
-        'Factory',
+        'Fàbrica',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'edifici'
     ],
     '🏯': [
-        'Japanese Castle',
+        'Castell japonès',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'castell',
+        'edifici',
+        'japonès'
     ],
     '🏰': [
-        'European Castle',
+        'Castell',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'construcció',
+        'edifici',
+        'europeu'
     ],
     '💒': [
-        'Church Heart',
+        'Casament',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'amor',
+        'capella',
+        'noces'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'Torre de Tòquio',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'Tòquio',
+        'torre'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'Estàtua de la Llibertat',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'estàtua',
+        'llibertat',
+        'Nova York',
+        'NY'
     ],
     '⛪': [
-        'Church Building',
+        'Església',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'benedicció',
+        'beneir',
+        'capella',
+        'creu',
+        'cristià',
+        'edifici',
+        'religió'
     ],
     '🕌': [
-        'Mosque',
+        'Mesquita',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'islam',
+        'musulmà',
+        'musulmana',
+        'religió'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'Temple hindú',
+        ':hindu_temple:',
+        'hindú',
+        'hinduisme',
+        'temple'
     ],
     '🕍': [
-        'Synagogue',
+        'Sinagoga',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'judaisme',
+        'jueu',
+        'jueva',
+        'religió'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Santuari xintoista',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'religió',
+        'santuari',
+        'temple',
+        'xintoista'
     ],
     '🕋': [
-        'Kaaba',
+        'Ka’ba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'islam',
+        'musulmà',
+        'religió'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Paisatge urbà',
+        ':cityscape:',
+        'ciutat',
+        'paisatge',
+        'urbà'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'Para-sol a la sorra',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'para-sol',
+        'pluja',
+        'sol',
+        'sorra'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'Alba sobre les muntanyes',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'matí',
+        'muntanya',
+        'muntanyes',
+        'sol',
+        'sortida del sol'
     ],
     '🌅': [
-        'Sunrise',
+        'Alba',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'matí',
+        'sol',
+        'sortida del sol',
+        'temps'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'Paisatge urbà al vespre',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'ciutat',
+        'crepuscle',
+        'edifici',
+        'ocàs',
+        'paisatge urbà',
+        'posta de sol',
+        'vespre'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'Posta de sol',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'ciutat',
+        'crepuscle',
+        'edifici',
+        'ocàs',
+        'sol'
     ],
     '🌃': [
-        'Night with Stars',
+        'Nit estrellada',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'estel',
+        'estrella',
+        'estrelles',
+        'nit',
+        'nit estelada'
     ],
     '🗿': [
         'Moai',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'cara',
+        'cara de pedra',
+        'estàtua',
+        'viatge'
     ],
     '🌠': [
-        'Shooting Star',
+        'Estel fugaç',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'cel',
+        'espai',
+        'estel',
+        'estrella',
+        'fugaç',
+        'pluja d’estels'
     ],
     '🌌': [
-        'Milky Way',
+        'Via Làctia',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'espai',
+        'temps'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Cerimònia de la lluna',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'celebració',
+        'cerimònia',
+        'lluna'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        'Cabana',
+        ':hut:',
+        'casa',
+        'casa rodona',
+        'iurta',
+        'refugi'
     ],
     '🎢': [
-        'Roller Coaster',
+        'Muntanya russa',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'atraccions',
+        'parc d’atraccions'
     ],
     '🛝': [
-        'Playground Slide',
+        'Tobogan',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'divertit',
+        'jugar',
+        'lliscar',
+        'parc'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'Rellotge',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'hora'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'Despertador',
+        ':alarm_clock:',
+        'alarma',
+        'espera',
+        'h',
+        'hora',
+        'hores',
+        'rellotge',
+        'retard',
+        'tard'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'Cronòmetre',
+        ':stopwatch:',
+        'hora',
+        'rellotge'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'Temporitzador',
+        ':timer_clock:',
+        'rellotge'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Rellotge de taula',
+        ':mantelpiece_clock:',
+        'hora',
+        'rellotge',
+        'rellotge de sobretaula',
+        'taula'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'Brúixola',
+        ':compass:',
+        'direcció',
+        'magnètic',
+        'magnètica',
+        'navegació',
+        'orientació'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Palanca de control',
+        ':joystick:',
+        'control',
+        'joystick',
+        'palanca',
+        'videojoc'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'Micròfon d’estudi',
+        ':studio_microphone:',
+        'estudi',
+        'micròfon',
+        'música'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Control lliscant de nivell',
+        ':level_slider:',
+        'control lliscant',
+        'música',
+        'nivell'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Botons de control',
+        ':control_knobs:',
+        'botons',
+        'control',
+        'música'
     ],
     '📻': [
-        'Radio',
+        'Ràdio',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'entreteniment'
     ],
     '📱': [
-        'Mobile Phone',
+        'Telèfon mòbil',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'comunicació',
+        'mòbil',
+        'telèfon'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Telèfon mòbil amb fletxa',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'comunicació',
+        'fletxa',
+        'mòbil',
+        'rebre',
+        'telèfon mòbil',
+        'trucar'
     ],
     '☎️': [
-        'Black Telephone',
+        'Telèfon',
         ':rotary_phone:',
         'Rotary Phone',
         ':red:'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Auricular de telèfon',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'auricular',
+        'comunicació',
+        'telèfon',
+        'VoIP'
     ],
     '📟': [
-        'Pager',
+        'Buscapersones',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'cercapersones',
+        'comunicació'
     ],
     '📠': [
-        'Fax Machine',
+        'Fax',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'comunicació'
     ],
     '🔋': [
-        'Battery',
+        'Bateria',
         ':battery:',
         'AA Battery',
-        'Phone Battery'
+        'Phone Battery',
+        'càrrega'
     ],
     '🔌': [
-        'Electric Plug',
+        'Endoll',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'connexió',
+        'elèctric',
+        'electricitat'
     ],
     '💻': [
-        'Laptop',
+        'Ordinador portàtil',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +15884,1038 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'equip',
+        'oficina',
+        'personal',
+        'portàtil'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Ordinador d’escriptori',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'equip',
+        'escriptori',
+        'monitor',
+        'ordinador de sobretaula'
     ],
     '🖨️': [
-        'Printer',
+        'Impressora',
         ':printer:',
-        'Device'
+        'Device',
+        'ordinador'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Teclat',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'ordinador',
+        'PC'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'Ratolí d’ordinador',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'ordinador',
+        'ratolí'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'Ratolí de bola',
+        ':trackball:',
+        'ordinador',
+        'PC'
     ],
     '💽': [
-        'Computer Disk',
-        ':blu_ray:',
         'Minidisc',
+        ':blu_ray:',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'disc',
+        'disc de PC',
+        'equip',
+        'òptic',
+        'PC'
     ],
     '💾': [
-        'Floppy Disk',
+        'Disquet',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'desar',
+        'disc',
+        'equip',
+        'ordinador',
+        'PC'
     ],
     '💿': [
-        'Optical Disk',
+        'Disc òptic',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'disc',
+        'dvd',
+        'equip',
+        'òptic',
+        'ordinador',
+        'PC'
     ],
     '📀': [
         'DVD',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'Blu-ray',
+        'cd',
+        'disc',
+        'equip',
+        'òptic',
+        'ordinador',
+        'PC'
     ],
     '🎥': [
-        'Movie Camera',
+        'Càmera cinematogràfica',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'Bollywood',
+        'càmera',
+        'cinema',
+        'enregistrar',
+        'pel·lícula'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'Fotograma de pel·lícula',
+        ':film_frames:',
+        'cinema',
+        'fotograma',
+        'fotogrames',
+        'pel·lícula'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'Projector cinematogràfic',
+        ':film_projector:',
+        'cinema',
+        'pel·lícula',
+        'projector',
+        'vídeo'
     ],
     '📺': [
-        'Television',
+        'Televisió',
         ':tv:',
-        'TV'
+        'TV',
+        'televisor',
+        'vídeo'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'Càmera',
+        ':digital_camera:',
+        'autofoto',
+        'foto',
+        'instagram',
+        'instantània',
+        'viatge',
+        'vídeo'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'Càmera amb flaix',
+        ':camera_flash:',
+        'càmera',
+        'flaix',
+        'vídeo'
     ],
     '📹': [
-        'Video Camera',
+        'Càmera de vídeo',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'càmera',
+        'vídeo',
+        'videocàmera'
     ],
     '📼': [
-        'Videocassette',
+        'Videocasset',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'antiga',
+        'cinta',
+        'vídeo'
     ],
     '💳': [
-        'Credit Card',
+        'Targeta de crèdit',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'banc',
+        'càrrec',
+        'cobrar',
+        'crèdit',
+        'diners',
+        'efectiu',
+        'pagar',
+        'targeta'
     ],
     '📧': [
-        'E-Mail',
+        'Correu electrònic',
         ':email:',
-        'Email'
+        'Email',
+        'carta',
+        'correu',
+        'electrònic',
+        'mail'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Sobre que arriba',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'carta',
+        'correu electrònic',
+        'entrada',
+        'enviant',
+        'enviat',
+        'rebre',
+        'recepció',
+        'sobre'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Sobre amb fletxa',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'avall',
+        'comunicació',
+        'correu',
+        'correu electrònic',
+        'enviar',
+        'enviat',
+        'fletxa',
+        'sobre',
+        'sortint'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Safata de sortida',
+        ':outbox_tray:',
+        'bústia',
+        'carta',
+        'correu',
+        'correu electrònic',
+        'enviats',
+        'safata',
+        'sortida'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Safata d’entrada',
+        ':inbox_tray:',
+        'bústia',
+        'carta',
+        'correu',
+        'correu electrònic',
+        'entrada',
+        'rebre',
+        'safata',
+        'safata d’entrada a zero'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Bústia',
+        ':postbox:',
+        'carta',
+        'correu'
     ],
     '📁': [
-        'File Folder',
+        'Carpeta de fitxers',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'arxius',
+        'carpeta',
+        'carpeta d’arxius',
+        'fitxers'
     ],
     '📂': [
-        'Open File Folder',
+        'Carpeta de fitxers oberta',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'arxiu',
+        'arxius',
+        'carpeta',
+        'carpeta d’arxius oberta',
+        'fitxer',
+        'fitxers',
+        'oberta'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Separadors per a organitzador de targetes',
+        ':card_index_dividers:',
+        'organitzador',
+        'separadors',
+        'targeta',
+        'targetes'
     ],
     '📅': [
-        'Calendar',
+        'Calendari',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'data'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Calendari d’espiral',
+        ':spiral_calendar_pad:',
+        'bloc',
+        'calendari',
+        'espiral'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Calendari de bloc',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'bloc',
+        'calendari'
     ],
     '📈': [
-        'Chart Increasing',
+        'Gràfic d’augment',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'a l’alça',
+        'amunt i cap a la dreta',
+        'augment',
+        'cap amunt',
+        'creixement',
+        'dades',
+        'gràfic',
+        'tendència'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Gràfic de disminució',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'a la baixa',
+        'cap avall',
+        'dades',
+        'descendent',
+        'disminució',
+        'gràfic',
+        'negatiu',
+        'tendència'
     ],
     '📊': [
-        'Bar Chart',
+        'Gràfic de barres',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'barres',
+        'dades',
+        'gràfic'
     ],
     '📌': [
-        'Pushpin',
+        'Xinxeta',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'agulla',
+        'collage'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Portanotes',
+        ':clipboard:',
+        'clip',
+        'llista de tasques pendents',
+        'notes',
+        'petjapapers',
+        'porta-retalls'
     ],
     '📍': [
-        'Round Pushpin',
+        'Xinxeta rodona',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'mapa',
+        'rodona',
+        'ubicació',
+        'xinxeta'
     ],
     '📎': [
-        'Paperclip',
+        'Clip',
         ':paperclip:',
         'Clippy'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'Regle',
+        ':straight_ruler:',
+        'angle',
+        'matemàtiques',
+        'recte',
+        'regle de vora recta'
     ],
     '📐': [
-        'Triangular Ruler',
+        'Esquadra',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'angle',
+        'cartabó',
+        'matemàtiques',
+        'regle',
+        'regle de càlcul',
+        'triangle'
     ],
     '✂️': [
-        'Scissors',
+        'Tisores',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'eina',
+        'paper',
+        'retall',
+        'tall',
+        'tallar'
     ],
     '✏️': [
-        'Pencil',
+        'Llapis',
         ':pencil:',
         'Lead Pencil'
     ],
     '✒️': [
-        'Black Nib',
+        'Ploma negra',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'bolígraf',
+        'negra',
+        'ploma'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Ploma estilogràfica',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'estilogràfica',
+        'ploma'
     ],
     '🖊️': [
-        'Pen',
+        'Bolígraf',
         ':pen:',
         'Lower Left Ballpoint Pen',
         'Ballpoint Pen'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Pinzell',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'brotxa',
+        'pintar',
+        'pintura'
     ],
     '🖍️': [
-        'Crayon',
+        'Llapis de color',
         ':crayon:',
-        'Lower Left Crayon'
+        'Lower Left Crayon',
+        'color',
+        'llapis'
     ],
     '📝': [
-        'Memo',
+        'Nota',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'comunicació',
+        'llapis',
+        'mitjà',
+        'notes'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'Paperera',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        'cubell'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'Antena de satèl·lit',
+        ':satellite_antenna:',
+        'antena',
+        'ciència',
+        'contacte',
+        'extraterrestres',
+        'plat',
+        'satèl·lit'
     ],
     '🔭': [
-        'Telescope',
+        'Telescopi',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'augment',
+        'ciència',
+        'contacte',
+        'eina',
+        'extraterrestre',
+        'instrument'
     ],
     '🔬': [
-        'Microscope',
+        'Microscopi',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'augment',
+        'ciència',
+        'eina',
+        'laboratori'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'Bústia oberta amb la bandera abaixada',
+        ':open_mailbox_lowered:',
+        'abaixada',
+        'bandera abaixada',
+        'bústia',
+        'correu',
+        'oberta'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'Bústia plena amb la bandera aixecada',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'bandera aixecada',
+        'bústia',
+        'bústia oberta amb la bandera aixecada',
+        'correu',
+        'oberta'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'Bústia tancada amb la bandera abaixada',
+        ':closed_mailbox_lowered:',
+        'abaixada',
+        'bandera abaixada',
+        'bústia',
+        'correu',
+        'tancada'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'Bústia tancada amb la bandera aixecada',
+        ':closed_mailbox_raised:',
+        'bandera aixecada',
+        'bústia',
+        'comunicació',
+        'correu',
+        'tancada'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'Diari',
+        ':newspaper:',
+        'comunicació',
+        'notícies'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'Diari enrotllat',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'diari',
+        'enrotllat',
+        'notícies'
     ],
     '📄': [
-        'Page Facing Up',
+        'Pàgina',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'amunt',
+        'document',
+        'pàgina cap amunt'
     ],
     '📜': [
-        'Scroll',
+        'Pergamí',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'escriptura',
+        'paper',
+        'pell'
     ],
     '📃': [
-        'Page with Curl',
+        'Pàgina que es cargola',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'cargolada',
+        'document',
+        'pàgina'
     ],
     '📓': [
-        'Notebook',
+        'Llibreta',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        'quadern'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'Quadern amb coberta decorativa',
+        ':notebook_decorative_cover:',
+        'coberta',
+        'coberta decorativa',
+        'educació',
+        'escola',
+        'escriptura',
+        'llibre',
+        'llibreta',
+        'quadern'
     ],
     '📕': [
-        'Closed Book',
+        'Llibre tancat',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'educació',
+        'llibre',
+        'tancat'
     ],
     '📖': [
-        'Open Book',
+        'Llibre obert',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'biblioteca',
+        'coneixement',
+        'educació',
+        'fantasia',
+        'lectura',
+        'llibre',
+        'novel·les',
+        'obert'
     ],
     '📗': [
-        'Green Book',
+        'Llibre verd',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'biblioteca',
+        'educació',
+        'fantasia',
+        'lectura',
+        'llibre',
+        'verd'
     ],
     '📘': [
-        'Blue Book',
+        'Llibre blau',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'biblioteca',
+        'blau',
+        'educació',
+        'fantasia',
+        'lectura',
+        'llibre'
     ],
     '📙': [
-        'Orange Book',
+        'Llibre taronja',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'biblioteca',
+        'educació',
+        'fantasia',
+        'lectura',
+        'llibre',
+        'taronja'
     ],
     '📚': [
-        'Books',
+        'Llibres',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'biblioteca',
+        'coneixement',
+        'educació',
+        'escola',
+        'estudi',
+        'fantasia',
+        'lectura',
+        'llibre',
+        'novel·les'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Urna amb vot',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'papereta',
+        'urna',
+        'urna amb papereta',
+        'vot',
+        'votació'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Arxivador',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'armari',
+        'dossier',
+        'moble'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'Arxivador de targetes',
+        ':card_file_box:',
+        'arxiu',
+        'caixa',
+        'dossier',
+        'targeta'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'Clips enganxats',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'clip',
+        'clips',
+        'enganxats'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'Petjades',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'caminar',
+        'cos',
+        'descalç',
+        'descalça',
+        'empremta',
+        'petja',
+        'roba',
+        'vestit'
     ],
     '👓': [
-        'Glasses',
+        'Ulleres',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'complements',
+        'roba',
+        'ull',
+        'vestuari'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        'Ulleres de sol',
+        ':sunglasses:',
+        'fosques',
+        'sol',
+        'ull',
+        'ulleres'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Ulleres de piscina',
+        ':goggles:',
+        'busseig',
+        'natació',
+        'protecció',
+        'protecció dels ulls',
+        'protecció ocular',
+        'soldadura',
+        'submarinisme'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'Bata de laboratori',
+        ':lab_coat:',
+        'bata blanca',
+        'científic',
+        'doctor',
+        'Dr.',
+        'experiment',
+        'roba'
     ],
     '👔': [
-        'Necktie',
+        'Corbata',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'camisa',
+        'empleat',
+        'roba',
+        'seriós'
     ],
     '👕': [
-        'T-Shirt',
+        'Samarreta',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'camiseta',
+        'cap de setmana',
+        'coll',
+        'compres',
+        'informal',
+        'roba',
+        'verd',
+        'vestit'
     ],
     '👖': [
-        'Jeans',
+        'Texans',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'cap de setmana',
+        'compres',
+        'informal',
+        'pantaló',
+        'pantalons',
+        'roba',
+        'roba texana'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Bufanda',
+        ':scarf:',
+        'abrigar-se',
+        'coll',
+        'fred'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        'Guants',
+        ':gloves:',
+        'mà'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        'Abric',
+        ':coat:',
+        'abrigar-se',
+        'brrr',
+        'fred',
+        'jaqueta'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Mitjons',
+        ':socks:',
+        'mitges',
+        'mitja',
+        'mitjó'
     ],
     '👗': [
-        'Dress',
+        'Vestit',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'compres',
+        'elegant',
+        'roba',
+        'vestida'
     ],
     '👘': [
-        'Kimono',
+        'Quimono',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'còmoda',
+        'còmode',
+        'japonès',
+        'roba',
+        'vestit'
     ],
     '👙': [
-        'Bikini',
+        'Biquini',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'banyador',
+        'nedar',
+        'piscina',
+        'platja',
+        'roba',
+        'vestit de bany'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'Banyador',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'vestit de bany',
+        'vestit de bany d’una peça'
     ],
     '👚': [
-        'Womans Clothes',
+        'Roba de dona',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'brusa',
+        'camisa',
+        'coll',
+        'compres',
+        'dona',
+        'roba',
+        'senyora',
+        'vestimenta'
     ],
     '👛': [
-        'Purse',
+        'Moneder',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'accessori',
+        'bossa',
+        'bossa de mà',
+        'compres',
+        'luxe',
+        'moneda',
+        'roba',
+        'vestimenta'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'Bossa de mà',
+        ':handbag:',
+        'accessori',
+        'bossa',
+        'compres',
+        'roba',
+        'senyora'
     ],
     '👝': [
-        'Clutch Bag',
+        'Bossa',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'accessori',
+        'bossa de mà',
+        'roba',
+        'vestimenta'
     ],
     '🎒': [
-        'Backpack',
+        'Motxilla d’escola',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'bossa',
+        'educació',
+        'escola',
+        'motxilla'
     ],
     '👞': [
-        'Mans Shoe',
+        'Sabata d’home',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'calçat',
+        'compres',
+        'home',
+        'marró',
+        'peu',
+        'peus',
+        'roba',
+        'sabata',
+        'sabates'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Sabatilla de córrer',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'bambes',
+        'calçat',
+        'calçat esportiu',
+        'compres',
+        'córrer',
+        'ràpid',
+        'sabatilla',
+        'sabatilles'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Bota de muntanya',
+        ':hiking_boot:',
+        'a l’aire lliure',
+        'acampada',
+        'bota',
+        'càmping',
+        'excursionisme',
+        'sabata',
+        'sabata marró',
+        'senderisme',
+        'trekking',
+        'tresc',
+        'viatjar amb motxilla'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Sabata plana',
+        ':flat_shoe:',
+        'ballarina',
+        'calçat',
+        'còmode',
+        'sabatilla',
+        'xinel·la'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Sabata de taló',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'calçat',
+        'compres',
+        'dona',
+        'moda',
+        'sabata',
+        'sabates',
+        'sabates de taló',
+        'sabates de taló d’agulla',
+        'sabates de talons alts',
+        'taló',
+        'vestit'
     ],
     '👡': [
-        'Womans Sandal',
+        'Sandàlia de dona',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'calçat',
+        'dona',
+        'sandàlia'
     ],
     '👢': [
-        'Womans Boots',
+        'Bota de dona',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'bota',
+        'botina',
+        'botina amb taló',
+        'calçat',
+        'compres',
+        'dona',
+        'roba',
+        'sabata',
+        'sabates',
+        'vestimenta'
     ],
     '👑': [
-        'Crown',
+        'Corona',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +16923,554 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'cap',
+        'complement',
+        'família reial',
+        'rei',
+        'reial',
+        'reialesa',
+        'reina',
+        'roba',
+        'victòria'
     ],
     '👒': [
-        'Hat',
+        'Barret de dona',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'accessori',
+        'barret',
+        'barrets',
+        'dona',
+        'festa al jardí',
+        'roba'
     ],
     '🎩': [
-        'Top Hat',
+        'Barret de copa',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'barret',
+        'copa',
+        'formal',
+        'luxe',
+        'màgia',
+        'roba',
+        'sofisticat'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Barret de graduació',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'acadèmic',
+        'acadèmica',
+        'barret',
+        'birret',
+        'celebració',
+        'educació',
+        'graduació'
     ],
     '🧢': [
-        'Billed Cap',
+        'Gorra',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'beisbol',
+        'gorra amb la visera corbada',
+        'gorra amb visera',
+        'gorra de beisbol',
+        'visera'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Casc amb creu blanca',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'ajuda',
+        'cara',
+        'casc',
+        'casc de rescatador',
+        'casc de rescatadora',
+        'creu',
+        'creu blanca',
+        'emergència',
+        'urgència'
     ],
     '💼': [
-        'Briefcase',
+        'Maletí',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'oficina'
     ],
     '🎖️': [
-        'Military Medal',
+        'Medalla militar',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'celebració',
+        'condecoració',
+        'condecorar',
+        'medalla',
+        'militar',
+        'premi'
     ],
     '📿': [
-        'Prayer Beads',
+        'Rosari',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'collaret',
+        'granadura',
+        'oració',
+        'religió'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Llaç commemoratiu',
+        ':reminder_ribbo:',
+        'celebració',
+        'cinta',
+        'commemorar'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Ulleres de busseig',
+        ':diving_mask:',
+        'busseig',
+        'immersió lleugera',
+        'submarinisme',
+        'submarinisme amb tub'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Armilla salvavides',
+        ':safety_vest:',
+        'armilla',
+        'armilla de seguretat',
+        'emergència',
+        'seguretat'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'peça de roba',
+        'roba',
+        'vestit'
     ],
     '🩲': [
-        'Briefs',
+        'Eslip',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'banyador',
+        'roba interior',
+        'una peça',
+        'vestit de bany'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Pantalons curts',
+        ':shorts:',
+        'banyador',
+        'pantaló',
+        'roba interior',
+        'vestit de bany'
     ],
     '🛼': [
-        'Roller Skate',
+        'Patí de rodes',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'esport',
+        'patí',
+        'rodes'
     ],
     '🩴': [
-        'Flip Flop',
+        'Xancleta de dit',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'xancleta',
+        'xancleta de platja'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'Casc militar',
+        ':military_helmet:',
+        'casc',
+        'exèrcit',
+        'guerrer',
+        'militar',
+        'soldat'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'Sabatilles de ballet',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'ballet',
+        'dansa'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Crossa',
+        ':crutch:',
+        'ajuda',
+        'ajuda a la mobilitat',
+        'bastó',
+        'discapacitat',
+        'lesió'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'Mà que saluda',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'adeu',
+        'ei',
+        'ens veiem',
+        'fins aviat',
+        'fins després',
+        'he de marxar',
+        'hola',
+        'mà',
+        'me’n vaig',
+        'que hi ets?',
+        'saludant',
+        'saludar',
+        'salutació'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Mà oberta',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'alto',
+        'dits',
+        'dits oberts',
+        'mà',
+        'mà aixecada amb els dits oberts',
+        'mà amb els dits oberts'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Revers de la mà',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'alçada',
+        'mà',
+        'revers'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'Mà aixecada',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'alto',
+        'cinc',
+        'mà',
+        'xoca-la'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Salutació vulcaniana',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'dit',
+        'mà',
+        'mans',
+        'vulcanià'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Senyal d’aprovació amb la mà',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'acceptació',
+        'd’acord',
+        'entesos',
+        'genial',
+        'impressionant',
+        'mà',
+        'mà d’acceptació',
+        'ok',
+        'perfecte',
+        'senyal d’aprovació'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Senyal de la victòria',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'mà',
+        'pau',
+        'senyal',
+        'V',
+        'victòria'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Dits creuats',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'creuar',
+        'creuats',
+        'dit',
+        'dits',
+        'mà',
+        'sort'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Gest de t’estimo',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'dits',
+        'mà',
+        't’estimo',
+        'tres dits'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Dits en forma de banyes',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'banyes',
+        'dits',
+        'genial',
+        'rock',
+        'signe de les banyes'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'Mà que representa una trucada',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'mà',
+        'trucada',
+        'trucar'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Mà que pessiga',
+        ':pinching_hand:',
+        'dits',
+        'petit',
+        'quantitat petita',
+        'una mica'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Dit índex que apunta cap a l’esquerra',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'assenyalar',
+        'dit',
+        'esquerra',
+        'índex',
+        'mà'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Dit índex que apunta cap a la dreta',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'assenyalar',
+        'dit',
+        'dreta',
+        'índex',
+        'mà'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Dit índex que apunta cap amunt',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'amunt',
+        'assenyalar',
+        'dit índex',
+        'mà'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Dit índex que apunta cap avall',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'avall',
+        'índex'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Índex que apunta cap amunt',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'això',
+        'amunt',
+        'assenyalar',
+        'dit',
+        'índex',
+        'mà'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Dit del cor',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'dit',
+        'dit cor',
+        'dit del mig',
+        'dit mitger',
+        'fer la figa',
+        'mà'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Polze cap amunt',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        'amunt',
+        'bé',
+        'brutal',
+        'd’acord',
+        'entesos',
+        'fantàstic',
+        'genial',
+        'guai',
+        'm’agrada',
+        'mà',
+        'polze',
+        'sí'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Polze cap avall',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '-1',
+        'avall',
+        'aversió',
+        'malament',
+        'no m’agrada',
+        'polze'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Puny alçat',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'mà',
+        'puny',
+        'puny tancat',
+        'solidaritat'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Cop de puny',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'a prop',
+        'artells',
+        'col·lega',
+        'cop',
+        'copejar',
+        'correcte',
+        'd’acord',
+        'mà',
+        'puny',
+        'totalment'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Puny dret',
+        ':left_fist_bump:',
+        'cap a l’esquerra',
+        'esquerre',
+        'puny',
+        'puny cap a l’esquerra',
+        'salutació'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Puny esquerre',
+        ':right_fist:bump:',
+        'cap a la dreta',
+        'dret',
+        'puny',
+        'puny cap a la dreta',
+        'salutació'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Dits junts',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'dits',
+        'gest de la mà',
+        'interrogació',
+        'italià',
+        'paciència',
+        'què dius',
+        'relaxació',
+        'sarcàstic'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'Mans que aplaudeixen',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'aplaudiment',
+        'aplaudint',
+        'aprovació',
+        'ben fet',
+        'bona feina',
+        'enhorabona',
+        'entusiasme',
+        'fantàstic',
+        'genial',
+        'mans',
+        'picar de mans',
+        'visca!'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Mans enlaire',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +17479,643 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'celebració',
+        'gest',
+        'hurra',
+        'lloança',
+        'mans aixecades'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Mans obertes',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'abraçada',
+        'cos',
+        'mà',
+        'mans de jazz',
+        'oberta',
+        'virar bruscament'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Mans juntes amb els palmells cap amunt',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'desig',
+        'duà',
+        'mans en forma còncava',
+        'pregar',
+        'pregària'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Encaixada de mans',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'acord',
+        'encaixada',
+        'mans',
+        'salutació',
+        'tracte'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Mans ajuntades',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'apreciar',
+        'demanar',
+        'gest',
+        'gràcies',
+        'mà',
+        'mans',
+        'mans en oració',
+        'oració',
+        'pregar',
+        'si us plau'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Mà que escriu',
+        ':writing_hand:',
+        'escriure',
+        'mà'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Mà cap a la dreta',
+        ':rightwards_hand:',
+        'a la dreta',
+        'agafar',
+        'dreta',
+        'encaixada de mans',
+        'encaixar',
+        'mà'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Mà cap a l’esquerra',
+        ':leftwards_hand:',
+        'a l’esquerra',
+        'agafar',
+        'encaixada de mans',
+        'encaixar',
+        'esquerra',
+        'mà'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Mà amb el palmell cap avall',
+        ':palm_down_hand:',
+        'abaixa',
+        'agafar',
+        'deixar anar',
+        'descarta',
+        'mà',
+        'no',
+        'rebutja',
+        'recollir'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Mà amb el palmell cap amunt',
+        ':palm_up_hand:',
+        'acosta’t',
+        'aixeca',
+        'digue’m',
+        'dona’m',
+        'mà',
+        'no ho sé',
+        'ofereix',
+        'vine'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Mà amb el dit índex i el polze creuats',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '<3',
+        'amor',
+        'car',
+        'cor',
+        'diners',
+        'fregar els dits',
+        'mà',
+        'petar els dits'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Índex que assenyala l’espectador',
+        ':index_pointing_at_the_viewer:',
+        'apuntar',
+        'assenyalar',
+        'dit',
+        'mà',
+        'tocar',
+        'tu'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Mans que formen un cor',
         ':heart_hands:',
-        'Love'
+        'Love',
+        '<3',
+        'amor',
+        'cor',
+        'mans',
+        't’estimo'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Bíceps tensat',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'aixecament de peses',
+        'bíceps',
+        'braç',
+        'còmic',
+        'cos',
+        'culturista',
+        'flexió de bíceps',
+        'forçuda',
+        'forçut',
+        'fort',
+        'forta',
+        'múscul',
+        'musculada',
+        'musculat'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Cama',
+        ':leg:',
+        'cama doblegada',
+        'cama flexionada',
+        'extremitat',
+        'genoll',
+        'peu',
+        'puntada de peu'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Peu',
+        ':foot:',
+        'peus',
+        'puntada de peu',
+        'trepitjada',
+        'turmell'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Orella',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'cos',
+        'escoltar',
+        'oïda',
+        'orelles',
+        'sentir',
+        'so'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Nas',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'cos',
+        'nassos',
+        'olor',
+        'olors',
+        'pudor',
+        'tafaner',
+        'tafanera'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Orella amb audiòfon',
+        ':ear_with_hearing_aid:',
+        'accessibilitat',
+        'problema d’audició'
     ],
     '🧠': [
-        'Brain',
+        'Cervell',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'coneixement',
+        'intel·ligent',
+        'llest',
+        'saviesa'
     ],
     '🦷': [
-        'Tooth',
+        'Dent',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'blanc',
+        'dentista',
+        'dents',
+        'perlí',
+        'perlina'
     ],
     '👀': [
-        'Eyes',
+        'Ulls',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'cara',
+        'cos',
+        'Déu meu',
+        'mirant',
+        'mirar',
+        'ull',
+        'ullada',
+        'veure',
+        'vista'
     ],
     '👁️': [
-        'Eye',
+        'Ull',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'cos'
     ],
     '👅': [
-        'Tongue Out',
+        'Llengua',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'cos',
+        'llepada',
+        'llepar',
+        'xarrupada',
+        'xarrupar'
     ],
     '👄': [
-        'Mouth',
+        'Boca',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'bellesa',
+        'cos',
+        'fer un petó',
+        'llavis',
+        'petó',
+        'pintallavis'
     ],
     '🫦': [
-        'Biting Lip',
+        'Boca que es mossega el llavi',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'flirteig',
+        'incomoditat',
+        'llavi',
+        'mossegada',
+        'nervis',
+        'petó',
+        'pintallavis',
+        'por',
+        'preocupació',
+        'preocupat',
+        'sexy'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Cor',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomia',
+        'batec',
+        'cardiologia',
+        'cor real',
+        'òrgan',
+        'pols',
+        'vermell'
     ],
     '🫁': [
-        'Lungs',
+        'Pulmons',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'exhalació',
+        'inhalació',
+        'òrgan',
+        'pulmó',
+        'respiració',
+        'respirar'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Pròtesi de braç',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilitat',
+        'braç mecànic',
+        'pròtesi'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Pròtesi de cama',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilitat',
+        'cama mecànica',
+        'cama ortopèdica',
+        'pròtesi'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Esmalt d’ungles',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'cosmètics',
+        'cura',
+        'esmalt',
+        'manicura',
+        'maquillatge',
+        's’ha acabat',
+        'ungla'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        'Autofoto',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'càmera',
+        'foto',
+        'mòbil',
+        'selfie'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Mà que empeny cap a la dreta',
+        ':rightwards_pushing_hand:',
+        'aturar',
+        'bloqueja',
+        'bloquejar',
+        'dreta',
+        'empènyer',
+        'esperar',
+        'prou',
+        'rebutjar'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Mà que empeny cap a l’esquerra',
+        ':leftwards_pushing_hand:',
+        'aturar',
+        'bloquejar',
+        'empènyer',
+        'esperar',
+        'esquerra',
+        'prou',
+        'rebutjar',
+        'xoca',
+        'xocar'
+    ],
+    '🫆': [
+        'Empremta dactilar',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'empremta digital',
+        'forense',
+        'identitat',
+        'seguretat'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Caca amb ulls',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'caca',
+        'cara',
+        'còmic',
+        'fa pudor',
+        'fer pudor',
+        'merda',
+        'monstre',
+        'pudent',
+        'pudenta',
+        'ulls'
     ],
     '💋': [
-        'Kiss Mark',
+        'Marca de petó',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'aventura amorosa',
+        'cita',
+        'cor',
+        'emoció',
+        'fer un petó',
+        'llavis',
+        'marca',
+        'petó',
+        'sexy'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'Os',
+        ':bone:',
+        'esquelet',
+        'gos',
+        'os de la sort',
+        'ossos'
     ],
     '🧳': [
-        'Luggage',
+        'Maleta',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'bossa de viatge amb rodes',
+        'equipatge',
+        'fer la maleta',
+        'maleta amb rodes',
+        'viatge',
+        'viatjar'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'Paraigua tancat',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'paraigua',
+        'pluja',
+        'tancat'
     ],
     '☂️': [
-        'Umbrella',
+        'Paraigua',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'pluja'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'Paraigua amb gotes de pluja',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'gota',
+        'gotes',
+        'meteorologia',
+        'paraigua',
+        'pluja',
+        'temps'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'Fil',
+        ':spool_of_thread:',
+        'bobina',
+        'cordill',
+        'cosir',
+        'enfilar',
+        'rodet'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'Llana',
+        ':ball_of_yarn:',
+        'bola',
+        'cabdell',
+        'ganxet',
+        'mitja'
     ],
     '💄': [
-        'Lipstick',
+        'Pintallavis',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'cita',
+        'cosmètics',
+        'maquillatge'
     ],
     '💍': [
-        'Ring',
+        'Anell',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'brillant',
+        'casada',
+        'casament',
+        'casat',
+        'compromís',
+        'diamant',
+        'promès',
+        'promesa'
     ],
     '💎': [
-        'Gem stone',
+        'Gemma',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'aventura amorosa',
+        'casament',
+        'compromís',
+        'diamant',
+        'diners',
+        'joia'
     ],
     '💥': [
-        'Collision Symbol',
+        'Col·lisió',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'bomba',
+        'bum',
+        'col·lidir',
+        'còmic',
+        'esclat',
+        'explotar'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Mareig',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'brillant',
+        'còmic',
+        'estel fugaç',
+        'estrella',
+        'estrelles',
+        'marejada',
+        'marejat'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Gotes de suor',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'aigua',
+        'còmic',
+        'entrenament',
+        'entrenar-se',
+        'esquitxada',
+        'gota',
+        'gotes',
+        'suor'
     ],
     '💨': [
-        'Dashing Away',
+        'Sortir corrent',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'còmic',
+        'córrer',
+        'he de marxar',
+        'núvol',
+        'pet',
+        'pressa',
+        'ràpid'
     ],
     '🌬️': [
-        'Wind Face',
+        'Vent',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'bufar',
+        'cara',
+        'cara de vent',
+        'núvol'
     ],
     '🐾': [
-        'Paw Prints',
+        'Petjades d’animal',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'animal',
+        'petjades',
+        'potes'
     ],
     '🕸️': [
-        'Spider Web',
+        'Teranyina',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'aranya'
     ],
     '🦠': [
-        'Microbe',
+        'Microbi',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +18123,24 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'ameba',
+        'bacteri',
+        'ciència'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        'Ram de flors',
+        ':bouquet_of_flowers:',
+        'amor',
+        'aniversari',
+        'aventura',
+        'cita',
+        'flor',
+        'planta',
+        'ram'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Globus terraqüi amb Europa i Àfrica',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +18148,30 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'Àfrica',
+        'bola del món',
+        'Europa',
+        'món',
+        'terra'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Globus terraqüi amb Amèrica',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'Amèrica',
+        'bola del món',
+        'globus terraqüi',
+        'món',
+        'terra'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Globus terraqüi amb Àsia i Austràlia',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,455 +18179,827 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'Àsia',
+        'Austràlia',
+        'bola del món',
+        'món',
+        'terra'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Globus terraqüi amb meridians',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'bola del món',
+        'meridians',
+        'món',
+        'terra',
+        'xarxa d’abast mundial'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Lluna nova',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'fosc',
+        'fosca',
+        'lluna',
+        'nova'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Lluna en quart creixent',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'creixent',
+        'espai',
+        'lluna',
+        'quart',
+        'somnis'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Lluna en el primer quart creixent',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'creixent',
+        'espai',
+        'lluna',
+        'quart'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Lluna gibosa creixent',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'creixent',
+        'espai',
+        'gibosa',
+        'lluna'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Lluna plena',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'espai',
+        'lluna',
+        'plena'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Lluna gibosa minvant',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'espai',
+        'gibosa',
+        'lluna',
+        'minvant'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Lluna en l’últim quart minvant',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'espai',
+        'lluna',
+        'lluna en quart minvant',
+        'minvant',
+        'quart'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Lluna minvant',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'espai',
+        'lluna',
+        'minvant'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Lluna creixent',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'creixent',
+        'espai',
+        'lluna',
+        'ramadà'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Cara de lluna nova',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cara',
+        'espai',
+        'lluna',
+        'lluna nova'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Lluna plena amb cara',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'brillant',
+        'cara',
+        'lluna',
+        'plena'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Lluna en el primer quart amb cara',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'cara',
+        'creixent',
+        'espai',
+        'lluna',
+        'quart'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Lluna en l’últim quart amb cara',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'cara',
+        'fase lunar',
+        'lluna',
+        'lluna en quart minvant amb cara',
+        'lluna minvant amb cara',
+        'minvant',
+        'quart',
+        'somnis'
     ],
     '🌞': [
-        'Sun with Face',
+        'Sol amb cara',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'assolellat',
+        'calor',
+        'cara',
+        'clar',
+        'dia',
+        'llum del sol',
+        'sol',
+        'temps'
     ],
     '☀️': [
-        'Sun',
+        'Sol',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'assolellat',
+        'brillant',
+        'clar',
+        'espai',
+        'raigs',
+        'solejat',
+        'temps'
     ],
     '⭐': [
-        'Star',
+        'Estrella',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'astronomia',
+        'estel',
+        'estels',
+        'estrella mitjana blanca',
+        'estrelles'
     ],
     '🌟': [
-        'Glowing Star',
+        'Estrella brillant',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'brillant',
+        'brillantor',
+        'brillar',
+        'centellejar',
+        'espurna',
+        'estrella',
+        'nit',
+        'victòria'
     ],
     '☁️': [
-        'Cloud',
+        'Núvol',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'ennuvolat',
+        'temps'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Sol darrere un núvol',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'ennuvolat',
+        'núvol',
+        'sol',
+        'temps'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Núvol amb llamp i pluja',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'llamp',
+        'núvol',
+        'pluja',
+        'temps',
+        'tro',
+        'tronada'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Sol darrere d’un núvol petit',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'núvol',
+        'núvol petit',
+        'sol',
+        'temps'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Sol darrere d’un núvol gran',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'núvol gran',
+        'sol',
+        'temps'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Sol darrere d’un núvol amb pluja',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'núvol',
+        'pluja',
+        'sol',
+        'temps'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Núvol amb pluja',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'núvol',
+        'pluja',
+        'temps'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Núvol amb neu',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'fred',
+        'neu',
+        'núvol',
+        'temps'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Núvol amb llamp',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'llamp',
+        'núvol',
+        'temps'
     ],
     '🌪️': [
         'Tornado',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'núvol',
+        'remolí',
+        'remolí de vent',
+        'temps'
     ],
     '🌫️': [
-        'Fog',
+        'Boira',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'núvol',
+        'temps'
     ],
     '🌈': [
-        'Rainbow',
+        'Arc de Sant Martí',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'arc',
+        'bisexual',
+        'gai',
+        'gènere no-binari',
+        'lgbt',
+        'lgbtia',
+        'lgbtq',
+        'natura',
+        'orgull',
+        'pluja',
+        'queer',
+        'Sant Martí',
+        'temps',
+        'transgènere',
+        'transsexual'
     ],
     '❄️': [
-        'Snowflake',
+        'Floc de neu',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'floc',
+        'fred',
+        'neu',
+        'temps',
+        'volva de neu'
     ],
     '🌀': [
-        'Cyclone',
+        'Cicló',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'mareig',
+        'marejada',
+        'marejat',
+        'remolí',
+        'temps',
+        'tifó'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Alta tensió',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'elèctric',
+        'elèctrica',
+        'electricitat',
+        'fulminar',
+        'llamp',
+        'llampec',
+        'natura',
+        'perill',
+        'tensió',
+        'tro',
+        'voltatge'
     ],
     '☃️': [
-        'Snowman',
+        'Ninot de neu',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'fred',
+        'neu',
+        'nevada',
+        'ninot'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Ninot de neu sense neu',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'fred',
+        'neu',
+        'ninot'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'Cometa',
+        ':comet:',
+        'espai'
     ],
     '🔥': [
-        'Fire',
+        'Foc',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'calent',
+        'calenta',
+        'cremar',
+        'eina',
+        'encès',
+        'encesa',
+        'flama',
+        'genial'
     ],
     '💧': [
-        'Droplet',
+        'Gota',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'aigua',
+        'còmic',
+        'fred',
+        'llàgrima',
+        'natura',
+        'suor',
+        'temps',
+        'trist',
+        'trista'
     ],
     '✨': [
-        'Sparkles',
+        'Espurnes',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        '*',
+        'brillar',
+        'centellejar',
+        'espurna',
+        'estrella',
+        'màgia'
+    ],
+    '🫟': [
+        'Esquitx',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'pintura',
+        'taca',
+        'vessament'
     ],
     '🌊': [
-        'Water Wave',
+        'Onada',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'aigua',
+        'mar',
+        'natura',
+        'oceà',
+        'ona',
+        'surf',
+        'surfista'
     ],
     '🎄': [
-        'Christmas Tree',
+        'Arbre de Nadal',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'arbre',
+        'celebració',
+        'Nadal'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Carabassa de Halloween',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'carabassa',
+        'carbassa',
+        'celebració',
+        'llanterna'
     ],
     '🌻': [
-        'Sunflower',
+        'Gira-sol',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'aire lliure',
+        'flor',
+        'planta',
+        'sol'
     ],
     '🌼': [
-        'Blossom',
+        'Flor',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'dent de lleó',
+        'floració',
+        'margarida',
+        'planta',
+        'ranuncle'
     ],
     '🌷': [
-        'Tulip',
+        'Tulipa',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'cultiu',
+        'flor',
+        'floració',
+        'planta'
     ],
     '🌹': [
-        'Rose Flower',
+        'Rosa',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'bellesa',
+        'elegant',
+        'flor',
+        'planta',
+        'rosa d’amor',
+        'Sant Valentí',
+        'vermella'
     ],
     '☘️': [
-        'Shamrock',
+        'Trèvol',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'irlandès',
+        'irlandesa',
+        'planta'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Trèvol de quatre fulles',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        'afortunada',
+        'afortunat',
+        'fulles',
+        'irlandès',
+        'irlandesa',
+        'quatre',
+        'sort',
+        'trèvol'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Flor de cirerer',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'cirerer',
+        'flor',
+        'florir',
+        'planta',
+        'primavera'
     ],
     '💮': [
-        'White Flower',
+        'Flor blanca',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'blanca',
+        'flor'
     ],
     '🌺': [
-        'Hibiscus',
+        'Hibisc',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'flor',
+        'planta'
     ],
     '🏵️': [
-        'Rosette',
+        'Roseta',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'planta'
+    ],
+    '🥀': [
+        'Rosa pansida',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'flor',
+        'marcida',
+        'mústia',
+        'pansida',
+        'rosa'
     ],
     '🌱': [
-        'Seedling',
+        'Brot',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'jove',
+        'nou',
+        'plançó',
+        'planta'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Arbre de fulla perenne',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'arbre',
+        'arbre de Nadal',
+        'avet',
+        'bosc',
+        'fulla perenne',
+        'perenne',
+        'pi'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Arbre de fulla caduca',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'arbre',
+        'bosc',
+        'caduc',
+        'caiguda de fulles',
+        'hàbitat',
+        'verd'
+    ],
+    '🪾': [
+        'Arbre sense fulles',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'caiguda de la fulla',
+        'fulla caduca',
+        'hivern',
+        'sequera'
     ],
     '🌴': [
-        'Palm Tree',
+        'Palmera',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'arbre',
+        'palma',
+        'planta',
+        'tropical'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Arbre dels desitjos de Tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'arbre',
+        'arbre dels desitjos',
+        'celebració',
+        'desitjos',
+        'japonès',
+        'pancarta'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Decoració de pi',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'bambú',
+        'celebració',
+        'decoració',
+        'japonès',
+        'pi'
     ],
     '🌵': [
         'Cactus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'natura',
+        'planta',
+        'sequera'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Espiga d’arròs',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'arròs',
+        'espiga',
+        'gra',
+        'grans',
+        'planta'
     ],
     '🌿': [
-        'Herb',
+        'Herba',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'fulla',
+        'planta'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Fulla d’auró',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'auró',
+        'caient',
+        'fulla'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Fulla seca',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'fulla',
+        'fulla que cau',
+        'seca',
+        'tardor'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'Fulla que vola amb el vent',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'fulla',
+        'sortir volant',
+        'vent',
+        'voletejar'
     ],
     '🪴': [
-        'Potted Plant',
+        'Planta amb test',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'casa',
+        'créixer',
+        'decoració',
+        'planta',
+        'test'
     ],
     '🪸': [
-        'Coral',
+        'Corall',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'canvi climàtic',
+        'escull',
+        'escullera',
+        'mar',
+        'oceà'
     ],
     '🪷': [
         'Lotus',
@@ -10578,150 +19007,268 @@ emojis_language[lang][13] = {
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'bellesa',
+        'budisme',
+        'calma',
+        'flor',
+        'hinduisme',
+        'Índia',
+        'pau',
+        'puresa',
+        'serenitat'
     ],
     '🪻': [
-        'Hyacinth',
+        'Jacint',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'antirrínum',
+        'flor',
+        'lavanda',
+        'lilà',
+        'lupinus',
+        'planta',
+        'violeta'
     ],
     '🫛': [
-        'Pea Pod',
+        'Beina de pèsol',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'beina',
+        'edamame',
+        'fesol',
+        'llegum',
+        'mongeta',
+        'pèsol',
+        'soja',
+        'verdura'
     ],
     '🫚': [
-        'Ginger root',
+        'Arrel de gingebre',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'arrel',
+        'beguda',
+        'espècia',
+        'gingebre',
+        'gínger',
+        'herba',
+        'natural',
+        'salut'
     ],
     '🔑': [
-        'Key',
+        'Clau',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'bloqueig',
+        'bloquejar',
+        'clau important',
+        'claus',
+        'contrasenya',
+        'desbloqueig',
+        'desbloquejar'
     ],
     '🗝️': [
-        'Old Key',
+        'Clau antiga',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'antiga',
+        'clau',
+        'pany',
+        'tancar'
     ],
     '🔨': [
-        'Hammer',
+        'Martell',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'eina',
+        'reforma de la llar',
+        'reparacions'
     ],
     '⛏️': [
-        'Pick',
+        'Pic',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'eina',
+        'martell',
+        'mineria'
     ],
     '🪓': [
-        'Axe',
+        'Destral',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'clivellar',
+        'cop de destral',
+        'llenya',
+        'tallar'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'Xerrac',
+        ':carpentry_saw:',
+        'eina',
+        'fuster',
+        'llenyataire',
+        'serra',
+        'tallar'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'Tornavís',
+        ':screwdriver:',
+        'eina',
+        'punta plana',
+        'útil',
+        'vis'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'Ham',
+        ':hook:',
+        'atrapar',
+        'corba',
+        'ganxo',
+        'pescar',
+        'punt de venda'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Desembossador',
+        ':plunger:',
+        'embós',
+        'lampista',
+        'lavabo',
+        'succió'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'Cubell',
+        ':bucket:',
+        'galleda'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Cargol i femella',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cargol',
+        'eina',
+        'femella',
+        'reforma de la llar'
     ],
     '🗜️': [
-        'Clamp',
+        'Serjant',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cargol d’aplacar',
+        'cargol d’estrènyer',
+        'cargol de banc',
+        'compressió',
+        'eina'
     ],
     '🔒': [
-        'Locked',
+        'Cadenat tancat',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'cadenat',
+        'privat',
+        'tancar',
+        'tancat'
     ],
     '🔓': [
-        'Unlocked',
+        'Cadenat obert',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'cadenat',
+        'obert',
+        'obrir',
+        'tancar'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Cadenat amb ploma',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'cadenat tancat',
+        'ploma',
+        'privacitat',
+        'privadesa',
+        'tinta'
     ],
     '🔐': [
-        'Locked with Key',
+        'Cadenat tancat amb clau',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'bloqueig',
+        'cadenat',
+        'clau',
+        'segur',
+        'tancat'
     ],
     '🗡️': [
-        'Dagger',
+        'Daga',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arma',
+        'ganivet'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'Espases creuades',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arma',
+        'creuades',
+        'espases'
     ],
     '🔫': [
-        'Pistol',
+        'Pistola d’aigua',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'arma',
+        'arma de foc',
+        'eina',
+        'pistola',
+        'revòlver'
     ],
     '🧰': [
-        'Toolbox',
+        'Caixa d’eines',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'caixa',
+        'caixa vermella',
+        'eines',
+        'mecànic'
     ],
     '🧲': [
-        'Magnet',
+        'Imant',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'atracció',
+        'ferradura',
+        'forma d’U',
+        'magnètic',
+        'positiu negatiu'
     ],
     '💉': [
-        'Syringe',
+        'Xeringa',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +19276,573 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'agulla',
+        'doctor',
+        'doctora',
+        'injecció',
+        'injecció contra la grip',
+        'instrument mèdic',
+        'malalt',
+        'malalta',
+        'medicina',
+        'metge',
+        'vacuna',
+        'vacunació'
     ],
     '🧬': [
-        'DNA',
+        'Adn',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'biòleg',
+        'biòloga',
+        'evolució',
+        'gen',
+        'genètica',
+        'vida'
     ],
     '🧪': [
-        'Test Tube',
+        'Tub d’assaig',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'ciència',
+        'experiment',
+        'laboratori',
+        'químic',
+        'química'
     ],
     '🛏️': [
-        'Bed',
+        'Llit',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'dormir',
+        'hotel'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'Sofà i làmpada',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'hotel',
+        'làmpada',
+        'llum',
+        'sofà',
+        'sofà i llum'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'Cadira',
+        ':chair:',
+        'seient',
+        'seure'
     ],
     '🚪': [
-        'Door',
+        'Porta',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        'armari',
+        'porta del darrere',
+        'porta principal'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'Finestra',
+        ':window:',
+        'aire fresc',
+        'marc',
+        'obertura',
+        'transparent',
+        'vista'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'Escala de mà',
+        ':ladder:',
+        'escala',
+        'esglaó',
+        'graó',
+        'pujar'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'Mirall',
+        ':mirror:',
+        'espill',
+        'maquillatge',
+        'reflector',
+        'reflex'
     ],
     '🚽': [
-        'Toilet',
+        'Lavabo',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'bany',
+        'inodor',
+        'tassa',
+        'vàter'
     ],
     '🚿': [
-        'Shower',
+        'Dutxa',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'aigua'
     ],
     '🛁': [
-        'Bathtub',
+        'Banyera',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'bany'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'Ampolla de crema',
+        ':location_bottle:',
+        'crema hidratant',
+        'loció',
+        'protecció solar',
+        'suavitzant',
+        'xampú'
     ],
     '🧷': [
-        'Safety Pin',
+        'Imperdible',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'punk',
+        'punk rock'
     ],
     '🧺': [
-        'Basket',
+        'Cistella',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'bugada',
+        'cultiu',
+        'granja',
+        'pícnic'
     ],
     '🧻': [
-        'Roll of Paper',
+        'Rotlle de paper',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'paper de vàter',
+        'paper higiènic',
+        'tovalloleta de paper',
+        'tovalloletes de paper'
     ],
     '🧼': [
-        'Bar of Soap',
+        'Sabó',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bany',
+        'bombolles',
+        'ensabonar-se',
+        'higiene',
+        'net',
+        'neta',
+        'neteja',
+        'netejar',
+        'pastilla',
+        'sabonera'
     ],
     '🧽': [
-        'Sponge',
+        'Esponja',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'absorbent',
+        'absorbir',
+        'amarar',
+        'neteja',
+        'netejar',
+        'porosa'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'Extintor',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'apagar',
+        'extingir',
+        'foc'
     ],
     '🚬': [
-        'Cigarette',
+        'Cigarreta',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'fumar'
     ],
     '⚰️': [
-        'Coffin',
+        'Taüt',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'mort',
+        'vampir'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'Urna funerària',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'cendres',
+        'funeral',
+        'incineració',
+        'incinerar',
+        'mort',
+        'urna'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'Escut',
+        ':shield:',
+        'arma'
     ],
     '⚙️': [
-        'Gear',
+        'Engranatge',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'eina',
+        'marxa'
+    ],
+    '⚒️': [
+        'Martell i pic',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'eina',
+        'martell',
+        'pic'
+    ],
+    '🛠️': [
+        'Martell i clau anglesa',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'clau anglesa',
+        'eina',
+        'martell'
+    ],
+    '🔧': [
+        'Clau anglesa',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'clau',
+        'eina',
+        'fixa',
+        'reforma de la llar'
+    ],
+    '📒': [
+        'Llibre de comptabilitat',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'comptabilitat',
+        'llibre'
+    ],
+    '💹': [
+        'Gràfic d’augment amb el signe del ien',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'augment',
+        'cap amunt',
+        'creixement',
+        'gràfic',
+        'ien',
+        'mercat',
+        'moneda',
+        'signe',
+        'tendència'
+    ],
+    '✉️': [
+        'Sobre',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'carta',
+        'correu',
+        'correu electrònic',
+        'mail'
+    ],
+    '🗒️': [
+        'Bloc de notes d’espiral',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'bloc',
+        'espiral',
+        'notes'
     ],
     '⚖️': [
-        'Balance Scale',
+        'Balança (aparell)',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'aparell',
+        'Balança',
+        'balances',
+        'eina',
+        'justícia',
+        'pes',
+        'zodíac'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        'Cadenes',
+        ':chains:',
+        'cadena'
     ],
     '🔗': [
-        'Link',
+        'Enllaç',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'anella',
+        'anelles',
+        'baula',
+        'cadena',
+        'enllaçar'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Cadena trencada',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'baula',
+        'cadena',
+        'llibertat',
+        'malbé',
+        'manilla',
+        'trencar'
     ],
     '💀': [
-        'Skull',
+        'Crani',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'calavera',
+        'cara',
+        'conte',
+        'estic mort',
+        'estic morta',
+        'ha ha ha',
+        'monstre',
+        'mort',
+        'morta',
+        'només es viu una vegada'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'Crani amb ossos',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'calavera',
+        'cara',
+        'crani',
+        'monstre',
+        'mort',
+        'os',
+        'ossos'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Roda de fira',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'fira',
+        'parc d’atraccions',
+        'roda'
     ],
     '⛽': [
-        'Fuel Pump',
+        'Assortidor de gasolina',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'assortidor',
+        'benzina',
+        'benzinera',
+        'combustible',
+        'gasolina'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Llum de cotxe de policia',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'alarma',
+        'alerta',
+        'cotxe',
+        'emergència',
+        'girant',
+        'llum',
+        'policia',
+        'sirena'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Semàfor horitzontal',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'horitzontal',
+        'intersecció',
+        'semàfor',
+        'senyal',
+        'trànsit'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Semàfor vertical',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'conducció',
+        'intersecció',
+        'semàfor',
+        'senyal',
+        'trànsit',
+        'vertical'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'Àncora',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'eina',
+        'vaixell'
     ],
     '🚧': [
-        'Construction Sign',
+        'Obres',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'barrera',
+        'construcció',
+        'tanca'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Paracaigudes',
+        ':parachute:',
+        'ala delta',
+        'fer paracaigudisme',
+        'paracaigudisme',
+        'paracaigudista',
+        'parapent'
     ],
     '💺': [
-        'Seat',
+        'Seient',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'cadira'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Planeta amb anell',
+        ':saturn:',
+        'planeta amb anells',
+        'saturn',
+        'saturní',
+        'saturnià',
+        'saturniana'
     ],
     '🎆': [
-        'Fireworks',
+        'Focs d’artifici',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'bum',
+        'celebració',
+        'entreteniment',
+        'focs artificials',
+        'només es viu una vegada'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Bengala',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'bum',
+        'celebració',
+        'espurna',
+        'foc',
+        'focs artificials',
+        'pirotècnia'
     ],
     '💷': [
-        'Pound Banknote',
+        'Bitllets de lliura',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'banc',
+        'bitllets',
+        'diners',
+        'divisa',
+        'efectiu',
+        'lliura',
+        'lliures',
+        'milions',
+        'moneda',
+        'signe'
     ],
     '💶': [
-        'Euro Banknote',
+        'Bitllets d’euro',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'bitllets',
+        'euro',
+        'signe'
     ],
     '💵': [
-        'Dollar Banknote',
+        'Bitllets de dòlar',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +19850,498 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'banc',
+        'bitllet',
+        'bitllet de dòlar',
+        'bitllets',
+        'divisa',
+        'dòlar',
+        'moneda',
+        'signe'
     ],
     '💴': [
-        'Yen Banknote',
+        'Bitllets de ien',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'banc',
+        'bitllets',
+        'diners',
+        'divisa',
+        'ien',
+        'moneda',
+        'signe'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'Tenda',
+        ':camping_tent:',
+        'acampada',
+        'campament',
+        'càmping',
+        'tenda de campanya'
     ],
     '⛲': [
-        'Fountain',
+        'Font',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
         'Park'
     ],
     '💰': [
-        'Money Bag',
+        'Bossa de diners',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'banc',
+        'bossa',
+        'cost',
+        'diners',
+        'dòlar',
+        'efectiu',
+        'ric',
+        'rica'
+    ],
+    '🪎': [
+        'Bagul del tresor',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'bagul',
+        'botí',
+        'diners',
+        'gemma',
+        'joies',
+        'or',
+        'plata',
+        'premi',
+        'riquesa'
     ],
     '💸': [
-        'Money with Wings',
+        'Diners amb ales',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'ales',
+        'banc',
+        'bilió',
+        'bitllet',
+        'diners',
+        'efectiu',
+        'milió',
+        'pagar',
+        'volar'
     ],
     '🏷️': [
-        'Label Tag',
+        'Etiqueta',
         ':label_tag:'
     ],
     '🔖': [
-        'Bookmark',
+        'Punt de llibre',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'marcador',
+        'punt'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Marcadors',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'fitxa',
+        'marca',
+        'marcador',
+        'punt',
+        'punt de llibre',
+        'punts de llibre'
     ],
     '📯': [
-        'Postal Horn',
+        'Corn de posta',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'corn',
+        'corn de postilló',
+        'corneta de posta',
+        'corneta de postilló',
+        'correus',
+        'posta',
+        'símbol',
+        'símbol de correus',
+        'trompa'
     ],
     '🪁': [
-        'Kite',
+        'Estel',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'enlairar',
+        'enlairar-se',
+        'fer volar',
+        'grua',
+        'volar'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Io-io',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'fluctuar',
+        'joguina'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Bola de confeti',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'bola',
+        'celebració',
+        'celebrar',
+        'confeti',
+        'festa'
     ],
     '🎉': [
-        'Party Popper',
+        'Tub de confeti',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'celebració',
+        'confeti',
+        'emocionada',
+        'emocionat',
+        'festa',
+        'genial',
+        'hurra!',
+        'tatxam',
+        'tub',
+        'visca!'
     ],
     '🎈': [
-        'Balloon',
+        'Globus',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'aniversari',
+        'celebració',
+        'celebrar'
     ],
     '🌡️': [
-        'Thermometer',
+        'Termòmetre',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'temperatura',
+        'temps'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'Bidó de petroli',
+        ':oil_drum:',
+        'barril',
+        'barril de petroli',
+        'bidó',
+        'petroli'
     ],
     '💣': [
-        'Bomb',
+        'Bomba',
         ':bomb:',
-        'boom'
+        'boom',
+        'bum',
+        'calent',
+        'calenta',
+        'còmic',
+        'explosió',
+        'perillós',
+        'perillosa'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'Ganivet de cuina',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'arma',
+        'cuina',
+        'eina',
+        'ganivet',
+        'ganivet japonès',
+        'xef'
     ],
     '🏺': [
-        'Amphora',
+        'Àmfora',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'aquari',
+        'beguda',
+        'cuina',
+        'eina',
+        'gerra',
+        'zodíac'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        'Mapa del món',
+        ':world_map:',
+        'mapa',
+        'món'
     ],
     '🎼': [
-        'Musical Score',
+        'Pentagrama',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'música',
+        'nota',
+        'partitura'
     ],
     '🎬': [
-        'Clapper Board',
+        'Claqueta',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'acció',
+        'cinema',
+        'pel·lícula'
     ],
     '🎻': [
-        'Violin',
+        'Violí',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'corda',
+        'instrument',
+        'música'
     ],
     '🎺': [
-        'Trumpet',
+        'Trompeta',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'instrument',
+        'música',
+        'vent'
+    ],
+    '🪊': [
+        'Trombó',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'metall',
+        'música',
+        'tristesa',
+        'vent'
     ],
     '🎸': [
-        'Guitar',
+        'Guitarra',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'corda',
+        'instrument',
+        'música',
+        'rock',
+        'Stratocaster'
     ],
     '🎷': [
-        'Saxophone',
+        'Saxofon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'instrument',
+        'música',
+        'saxo',
+        'saxòfon'
     ],
     '🥁': [
-        'Drum',
+        'Tambor',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'baquetes',
+        'música',
+        'timbal'
     ],
     '🎹': [
-        'Piano',
+        'Teclat musical',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'instrument',
+        'música',
+        'piano',
+        'teclat'
     ],
     '🪕': [
         'Banjo',
-        ':banjo:'
+        ':banjo:',
+        'corda',
+        'de corda',
+        'música'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'Acordió',
+        ':accordion:',
+        'concertina',
+        'instrument',
+        'música'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        'Conga',
+        ':long_drum:',
+        'instrument',
+        'percussió',
+        'ritme',
+        'timbal'
+    ],
+    '🪉': [
+        'Arpa',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'amor',
+        'cupido',
+        'música',
+        'orquestra'
+    ],
+    '🫈': [
+        'Criatura peluda',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'bosc',
+        'gegant',
+        'ieti',
+        'monstre',
+        'pèl',
+        'pelut'
     ],
     '🎨': [
-        'Artist Palette',
+        'Paleta d’artista',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'artista',
+        'artístic',
+        'artística',
+        'creatiu',
+        'creativa',
+        'entreteniment',
+        'museu',
+        'paleta',
+        'pintor',
+        'pintora',
+        'pintura'
     ],
     '🧩': [
-        'Puzzle Piece',
+        'Peces de trencaclosques',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'encaixar',
+        'peça',
+        'pista',
+        'puzle',
+        'trencaclosques'
     ],
     '🎲': [
-        'Game Die',
+        'Daus',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'dau',
+        'entreteniment',
+        'joc',
+        'joc de daus'
     ],
     '🎭': [
-        'Performing Arts',
+        'Arts interpretatives',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'actor',
+        'actor dramàtic',
+        'actriu',
+        'actriu dramàtica',
+        'arts',
+        'entreteniment',
+        'interpretació',
+        'màscara',
+        'Shakespeare',
+        'teatre'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        'Lupa cap a l’esquerra',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'augment',
+        'buscar',
+        'ciència',
+        'eina',
+        'esquerra',
+        'laboratori',
+        'lent',
+        'lent d’augment cap a l’esquerra',
+        'lupa',
+        'recerca'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        'Lupa cap a la dreta',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'augment',
+        'buscar',
+        'ciència',
+        'contacte',
+        'dreta',
+        'eina',
+        'laboratori',
+        'lent d’augment cap a la dreta',
+        'lupa'
     ],
     '⌛': [
-        'Hourglass Done',
+        'Rellotge de sorra',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +20350,14 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'rellotge',
+        'rellotge d’arena',
+        'sorra',
+        'temporitzador'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        'Rellotge amb sorra que cau',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +20365,471 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'ampolleta',
+        'hores',
+        'només es viu una vegada',
+        'rellotge',
+        'rellotge d’arena',
+        'rellotge d’arena que cau',
+        'rellotge de sorra',
+        'sorra',
+        'temporitzador'
     ],
     '🕐': [
-        'One OClock',
+        'La una en punt',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1.00',
+        '13',
+        '13.00',
+        'en punt',
+        'hora',
+        'rellotge'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        'Dos quarts de dues',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1.30',
+        '13.30',
+        'dos quarts',
+        'hora',
+        'rellotge',
+        'una'
     ],
     '🕑': [
-        'Two OClock',
+        'Les dues en punt',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14',
+        '14.00',
+        '2',
+        '2.00',
+        'dues',
+        'en punt',
+        'hora',
+        'rellotge'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        'Dos quarts de tres',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14.30',
+        '2.30',
+        'dos quarts',
+        'dues',
+        'hora',
+        'rellotge',
+        'tres'
     ],
     '🕒': [
-        'Three OClock',
+        'Les tres en punt',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15',
+        '15.00',
+        '3',
+        '3.00',
+        'en punt',
+        'hora',
+        'rellotge',
+        'tres'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        'Dos quarts de quatre',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15.30',
+        '3.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕓': [
-        'Four OClock',
+        'Les quatre en punt',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16',
+        '16.00',
+        '4',
+        'en punt',
+        'hora',
+        'quatre',
+        'rellotge'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        'Dos quarts de cinc',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16.30',
+        '4.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕔': [
-        'Five OClock',
+        'Les cinc en punt',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17',
+        '17.00',
+        '5',
+        '5.00',
+        'cinc',
+        'en punt',
+        'hora',
+        'rellotge'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        'Dos quarts de sis',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17.30',
+        '5.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕕': [
-        'Six OClock',
+        'Les sis en punt',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18',
+        '18.00',
+        '6',
+        '6.00',
+        'en punt',
+        'rellotge',
+        'sis'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        'Dos quarts de set',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18.30',
+        '6.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕖': [
-        'Seven OClock',
+        'Les set en punt',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19',
+        '19.00',
+        '7',
+        '7.00',
+        'en punt',
+        'hora',
+        'rellotge',
+        'set'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        'Dos quarts de vuit',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19.30',
+        '7.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕗': [
-        'Eight OClock',
+        'Les vuit en punt',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20',
+        '20.00',
+        '8',
+        'en punt',
+        'hora',
+        'rellotge',
+        'vuit'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        'Dos quarts de nou',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20.30',
+        '8.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕘': [
-        'Nine OClock',
+        'Les nou en punt',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21',
+        '21.00',
+        '9',
+        '9.00',
+        'en punt',
+        'hora',
+        'nou',
+        'rellotge'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        'Dos quarts de deu',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21.30',
+        '9.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕙': [
-        'Ten OClock',
+        'Les deu en punt',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10.00',
+        '22',
+        '22.00',
+        'deu',
+        'en punt',
+        'hora',
+        'rellotge'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'Dos quarts d’onze',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10.30',
+        '22.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Les onze en punt',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11.00',
+        '23',
+        'en punt',
+        'hora',
+        'onze',
+        'rellotge'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        'Dos quarts de dotze',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11.30',
+        '23.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Les dotze en punt',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00.00',
+        '12',
+        '12.00',
+        'dotze',
+        'en punt',
+        'hora',
+        'rellotge'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        'Dos quarts d’una',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00.30',
+        '12.30',
+        'dos quarts',
+        'hora',
+        'rellotge'
     ],
     '♨️': [
-        'Hot Springs',
+        'Fonts termals',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'aigües termals',
+        'brolladors',
+        'calor',
+        'complex turístic',
+        'fumejant',
+        'vapor'
     ],
     '💈': [
-        'Barber Pole',
+        'Barberia',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'afaitada',
+        'barber',
+        'pal',
+        'pal de barberia',
+        'tallada de cabells'
     ],
     '🎪': [
-        'Circus Tent',
+        'Carpa de circ',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'carpa',
+        'circ'
     ],
     '💢': [
-        'Anger Symbol',
+        'Símbol d’enuig',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'còmic',
+        'enfadada',
+        'enfadat',
+        'enuig',
+        'furiós',
+        'furiosa',
+        'malhumorada',
+        'malhumorat',
+        'símbol d’ira'
+    ],
+    '🫯': [
+        'Núvol de baralla',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'baralla',
+        'batalla',
+        'debat',
+        'desacord',
+        'discussió',
+        'lluita'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        'Bafarada d’enuig cap a la dreta',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'bafarada',
+        'dreta',
+        'empipada',
+        'empipat',
+        'enfadada',
+        'enfadat',
+        'furiós',
+        'furiosa',
+        'parlar'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Bafarada de parlar cap a l’esquerra',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'bafarada',
+        'diàleg',
+        'esquerra',
+        'parla',
+        'parlar'
     ],
     '💊': [
-        'Pill',
+        'Píndola',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +20837,117 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'malalt',
+        'malalta',
+        'medicada',
+        'medicaments',
+        'medicat',
+        'medicina',
+        'metge',
+        'pastilla',
+        'píndoles',
+        'vitamina'
     ],
     '🎎': [
-        'Dolls',
+        'Nines japoneses',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'celebració',
+        'festival',
+        'nines'
     ],
     '🎏': [
-        'Carp Streamer',
+        'Banderins de carpes',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'banderins',
+        'carpa',
+        'carpes',
+        'celebració'
     ],
     '🎐': [
-        'Wind Chime',
+        'Campaneta de vent',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'campaneta',
+        'celebració',
+        'vent'
     ],
     '🎀': [
-        'Ribbon Bow',
+        'Llaç',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'celebració',
+        'cinta'
     ],
     '🎁': [
-        'Wrapped Gift',
+        'Regal embolicat',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'aniversari',
+        'caixa',
+        'celebració',
+        'embolicat',
+        'llaç',
+        'Nadal',
+        'regal',
+        'sorpresa'
     ],
     '🎫': [
-        'Ticket',
+        'Tiquet',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'admissió',
+        'entrada',
+        'resguard'
     ],
     '🃏': [
-        'Joker',
+        'Comodí',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'carta',
+        'cartes',
+        'joc',
+        'partida'
     ],
     '💡': [
-        'Light Bulb',
+        'Bombeta',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'còmic',
+        'electricitat',
+        'llum'
     ],
     '🔦': [
-        'Flashlight',
+        'Llanterna',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'eina',
+        'elèctric',
+        'elèctrica',
+        'electricitat',
+        'llum'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        'Fanal de paper vermell',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +20955,449 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'bar',
+        'fanal',
+        'fanalet',
+        'japonès',
+        'llum',
+        'paper',
+        'restaurant',
+        'vermell'
     ],
     '📦': [
-        'Package',
+        'Paquet',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'caixa',
+        'comunicació',
+        'enviament',
+        'lliurament',
+        'repartiment'
     ],
     '📇': [
-        'Index Card',
+        'Organitzador de targetes',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'fitxer rotatiu',
+        'organitzador',
+        'targetes',
+        'vella escola'
     ],
     '🕳️': [
-        'Hole',
+        'Forat',
         ':hole:',
         ':black:'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        'Ull dins d’una bafarada',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'bafarada',
+        'testimoni',
+        'ull',
+        'vist'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Flor de lis',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'cavallers',
+        'flor',
+        'lis'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Alambí',
+        ':alembic:',
+        'eina',
+        'instrument',
+        'química'
     ],
     '🕯️': [
-        'Candle',
+        'Espelma',
         ':candle:',
-        ':white:'
+        ':white:',
+        'cera',
+        'flama',
+        'llum'
     ],
     '🖼️': [
-        'Framed Picture',
+        'Quadre emmarcat',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'art',
+        'marc',
+        'marc amb quadre',
+        'museu',
+        'pintura',
+        'quadre'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        'Bosses de compres',
+        ':shopping_bags:',
+        'bossa',
+        'bosses',
+        'compra',
+        'equipatge',
+        'hotel'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Carretó',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'compra'
     ],
     '🎟️': [
-        'Admission Tickets',
+        'Bitllet d’entrada',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'accés',
+        'admissió',
+        'bitllet',
+        'bitllets d’entrada',
+        'entrada'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Timbre del grum',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'grum',
+        'recepció',
+        'timbre'
     ],
     '🧾': [
-        'Receipt',
+        'Rebut',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'comptabilitat',
+        'factura',
+        'llibres',
+        'prova',
+        'tiquet'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Àbac',
+        ':abacus:',
+        'càlcul',
+        'calculadora'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Placa de Petri',
+        ':petri_dish:',
+        'bacteri',
+        'biòleg',
+        'biòloga',
+        'biologia',
+        'cultiu',
+        'laboratori',
+        'placa de cultiu'
     ],
     '🧹': [
-        'Broom',
+        'Escombra',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'bruixa',
+        'escombrar',
+        'neteja',
+        'netejar'
     ],
     '🎰': [
-        'Slot Machine',
+        'Màquina escurabutxaques',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'apostar',
+        'apostes',
+        'atzar',
+        'escurabutxaques',
+        'joc'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        'Cadira de rodes manual',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accessibilitat'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        'Cadira de rodes elèctrica',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accessibilitat',
+        'cadira de rodes motoritzada'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'Llum d’oli',
+        ':diya_lamp:',
+        'ble',
+        'bricolatge',
+        'làmpada',
+        'làmpada d’oli',
+        'llàntia',
+        'llàntia d’oli',
+        'llum',
+        'oli'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Bastó per a invidents',
+        ':whie_cane:',
+        'accessibilitat',
+        'cec',
+        'cega',
+        'invident'
     ],
     '🩸': [
-        'Drop of Blood',
+        'Gota de sang',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'donació de sang',
+        'ferida',
+        'lesió',
+        'medicina',
+        'menstruació',
+        'sagnar'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'Tireta',
+        ':adhesive_bandage:',
+        'bena',
+        'bena adhesiva'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'Estetoscopi',
+        ':stethoscope:',
+        'cor',
+        'doctor',
+        'medicina'
     ],
     '🪶': [
-        'Feather',
+        'Ploma',
         ':feather:',
-        'Animal'
+        'Animal',
+        'au',
+        'lleuger',
+        'plomatge',
+        'volar'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        'Ratera',
+        ':mouse_trap:',
+        'atreure',
+        'formatge',
+        'parany',
+        'rata',
+        'ratolí',
+        'trampa'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Tetera',
+        ':teapot:',
+        'beguda',
+        'menjar',
+        'te'
     ],
     '🪨': [
-        'Rock',
+        'Roca',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'còdol',
+        'dur',
+        'dura',
+        'pedra',
+        'penyal',
+        'pesada',
+        'pesat',
+        'roc',
+        'sòlid'
     ],
     '🪵': [
-        'Wood',
+        'Llenya',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'fusta',
+        'tronc'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        'Vareta màgica',
+        ':magin_wand:',
+        'bruixa',
+        'bruixot',
+        'màgia'
     ],
     '🔮': [
-        'Crystal Ball',
+        'Bola de vidre',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'bola',
+        'conte de fades',
+        'fantasia',
+        'fortuna',
+        'futur',
+        'màgia',
+        'sort',
+        'vidre'
     ],
     '🪅': [
-        'Piñata',
+        'Pinyata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'caramels',
+        'celebració',
+        'festa',
+        'mexicà'
     ],
     '🪆': [
-        'Nesting Dolls',
+        'Nines russes',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'matrioixca',
+        'nina',
+        'russa'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        'Agulla de cosir',
+        ':swing_needle:',
+        'agulla',
+        'brodat',
+        'cosir',
+        'costura',
+        'fil',
+        'modista',
+        'puntada',
+        'sutura'
     ],
     '🪢': [
-        'Knot',
+        'Nus',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'bramant',
+        'corda'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        'Moneda',
+        ':coin:',
+        'diners',
+        'dòlar',
+        'euro',
+        'metall',
+        'or',
+        'plata',
+        'ric',
+        'tresor'
     ],
     '🪃': [
-        'Boomerang',
+        'Bumerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'aborigen',
+        'arma',
+        'Austràlia',
+        'rebot',
+        'repercussió'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        'Raspall de dents',
+        ':toothbrush:',
+        'dental',
+        'dents',
+        'higiene',
+        'lavabo',
+        'raspall',
+        'rentar'
     ],
     '🪦': [
-        'Headstone',
+        'Làpida',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cementiri',
+        'rip',
+        'tomba'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Pancarta',
+        ':placard:',
+        'cartell',
+        'manifestació',
+        'placa',
+        'protesta',
+        'senyal',
+        'targeta'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Maquineta d’afaitar',
+        ':razor:',
+        'afaitada',
+        'afaitar-se',
+        'afilada',
+        'esmolada',
+        'navalla d’afaitar'
     ],
     '🫙': [
-        'Jar',
+        'Pot',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'buit',
+        'condiment',
+        'contenidor',
+        'emmagatzemar',
+        'res',
+        'salsa',
+        'vidre'
     ],
     '🛞': [
-        'Wheel',
+        'Roda',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'cercle',
+        'cotxe',
+        'girar',
+        'pneumàtic',
+        'rodar',
+        'vehicle'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Salvavides',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +21406,17 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'boia',
+        'cèrcol',
+        'flotador',
+        'nedar',
+        'rescat',
+        'salvament',
+        'seguretat'
     ],
     '🪬': [
-        'Hamsa',
+        'Mà de Fàtima',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +21428,27 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'fortuna',
+        'guia',
+        'hamsa',
+        'mà',
+        'mà de Míriam',
+        'palmell',
+        'protecció'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Bola de miralls',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'ballar',
+        'brillant',
+        'discoteca',
+        'festa'
     ],
     '🪫': [
-        'Low Battery',
+        'Bateria baixa',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +21456,230 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'bateria',
+        'electrònica',
+        'esgotada',
+        'poca bateria'
     ],
     '🩻': [
-        'X-Ray',
+        'Radiografia',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'diagnòstic',
+        'esquelet',
+        'medicina',
+        'ossos'
     ],
     '🫧': [
-        'Bubbles',
+        'Bombolles',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'bombolla',
+        'flotant',
+        'net',
+        'perla',
+        'sabó',
+        'subaquàtic',
+        'submarí'
     ],
     '🪪': [
-        'Identification Card',
+        'Targeta d’identificació',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'carnet',
+        'credencials',
+        'document',
+        'identificació',
+        'seguretat',
+        'targeta'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazar',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'blau',
+        'pedra del mal d’ull',
+        'talismà'
     ],
     '🧸': [
-        'Teddy Bear',
+        'Os de peluix',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'joc',
+        'joguina',
+        'os',
+        'pelfa',
+        'peluix'
     ],
     '🪽': [
-        'Wing',
+        'Ala',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'angelical',
+        'aviació',
+        'mitologia',
+        'ocell',
+        'volar'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Ventall',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'aire',
+        'calor',
+        'dansa',
+        'vano',
+        'vent',
+        'ventar',
+        'vergonya'
     ],
     '🪮': [
-        'Hair Pick',
+        'Pinta',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'cabell',
+        'pinça',
+        'recollir'
     ],
     '🪈': [
-        'Flute',
+        'Flauta',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'flauta dolça',
+        'flautista',
+        'instrument',
+        'instrument de vent de fusta',
+        'música',
+        'orquestra',
+        'vent'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Maraques',
+        ':maracas:',
+        'ball',
+        'diversió',
+        'festa',
+        'instrument',
+        'música',
+        'percussió',
+        'ritme',
+        'sacsejar',
+        'sonall'
+    ],
+    '🪏': [
+        'Pala',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'cavar',
+        'forat'
+    ],
+    '🧨': [
+        'Petard',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'dinamita',
+        'espurna',
+        'explosiu',
+        'foc',
+        'focs d’artifici',
+        'llum'
+    ],
+    '🧧': [
+        'Sobre vermell',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'bona sort',
+        'diners',
+        'lai see',
+        'regal'
+    ],
+    '📣': [
+        'Megàfon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'animació',
+        'animar',
+        'aplaudiments',
+        'so'
+    ],
+    '🎤': [
+        'Micròfon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'cantar',
+        'música',
+        'so'
+    ],
+    '🎠': [
+        'Cavallets',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'atraccions',
+        'cavall',
+        'entreteniment'
     ]
 };

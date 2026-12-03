@@ -23,39 +23,77 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        '활짝 웃는 얼굴',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        '미소',
+        '발랄함',
+        '스마일',
+        '얼굴',
+        '웃음',
+        '치아',
+        '행복',
+        '환호'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        '눈을 크게 뜨고 웃는 얼굴',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        '미소',
+        '스마일',
+        '얼굴',
+        '예이',
+        '웃고 있는',
+        '입',
+        '입 벌리고 웃는 얼굴',
+        '좋아',
+        '치아',
+        '행복'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        '미소 짓는 눈으로 활짝 웃는 얼굴',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        '눈',
+        '눈웃음 지으며 활짝 웃는 얼굴',
+        '미소',
+        '스마일',
+        '얼굴',
+        '웃음',
+        '입',
+        '입 벌리고 웃는 눈웃음 얼굴',
+        'ㅎㅎ',
+        '행복',
+        '활짝 웃는'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        '미소 짓는 눈으로 웃는 얼굴',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        '나이스',
+        '눈',
+        '눈웃음',
+        '눈웃음 짓는 웃는 얼굴',
+        '미소',
+        '스마일',
+        '얼굴',
+        '치아',
+        '행복'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        '눈웃음짓는 얼굴',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +101,194 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        '눈 감고 미소',
+        '눈 감고 웃는 얼굴',
+        '눈웃음 지으며 입 벌리고 웃는 얼굴',
+        '눈웃음 짓는 얼굴',
+        '만족',
+        '벌린',
+        '얼굴',
+        '웃음',
+        '입 벌리고 미소',
+        'ㅋㅋㅋ',
+        'ㅎㅎㅎ',
+        '하하하'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        '땀 흘리며 웃는 얼굴',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        '긴장',
+        '낙담한',
+        '땀',
+        '미소',
+        '벌린',
+        '스마일',
+        '스트레스',
+        '식은땀',
+        '얼굴',
+        '웃고 있지만 당황한 얼굴',
+        '웃고 있지만 당황해서 땀 흘리는 얼굴'
     ],
     '🤣': [
-        'ROFL',
+        '바닥을 구르며 웃는 얼굴',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        '구르기',
+        '눈물나게 웃긴',
+        '데굴데굴',
+        '빵 터짐',
+        '얼굴',
+        '완전 재미있는',
+        '웃음',
+        'ㅋㅋㅋ',
+        'ㅎㅎㅎ',
+        '하하',
+        '행복'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        '기쁨의 눈물을 흘리는 얼굴',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        '너무 웃겨서 눈물',
+        '너무 웃기는',
+        '눈물',
+        '스마일',
+        '얼굴',
+        '울면서 웃음',
+        '웃음',
+        'ㅎㅎ',
+        '하하',
+        '행복',
+        '헤헤'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        '살짝 미소 짓는 얼굴',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        '미소',
+        '스마일',
+        '얼굴',
+        '행복'
     ],
     '🙃': [
-        'Upside-Down Face',
+        '거꾸로 된 얼굴',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        '뒤집힘',
+        '미소',
+        '얼굴',
+        '위아래',
+        '헤헤'
     ],
     '😉': [
-        'Winking Face',
+        '윙크하는 얼굴',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        '놀림',
+        '섹시',
+        '얼굴',
+        '윙크',
+        '유혹'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        '미소 짓는 눈으로 살짝 웃는 얼굴',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        '기쁨',
+        '눈',
+        '눈웃음',
+        '눈웃음 지으며 웃는 얼굴',
+        '만족',
+        '미소',
+        '발그레',
+        '스마일',
+        '얼굴',
+        '웃는 얼굴'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        '후광이 비치는 웃는 얼굴',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        '동화',
+        '미소',
+        '순수한',
+        '스마일',
+        '얼굴',
+        '웃는 얼굴',
+        '웃는 얼굴 천사',
+        '천사같은',
+        '천사고리가 있는 얼굴'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        '하트와 함께 웃는 얼굴',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        '반한',
+        '사랑에 빠진',
+        '사랑에 빠진 얼굴',
+        '사랑하는',
+        '사랑해',
+        '스마일',
+        '하트',
+        '하트 3개와 함께 웃는 얼굴'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        '하트 눈 얼굴',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        '느낌',
+        '로맨틱',
+        '뽀뽀',
+        '사랑',
+        '사랑해',
+        '스마일',
+        '얼굴',
+        '하트',
+        '하트 뿅뿅 얼굴'
     ],
     '🤩': [
-        'Star-Struck',
+        '반한 얼굴',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        '반짝이는 눈으로 미소짓는',
+        '별 눈',
+        '별 모양의 눈',
+        '신나는',
+        '와우'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        '키스를 보내는 얼굴',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +296,216 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        '로맨틱',
+        '뽀뽀',
+        '사랑',
+        '사랑스러움',
+        '사랑하는 사람',
+        '얼굴',
+        '연인',
+        '키스',
+        '키스를 날리는 얼굴',
+        '하트'
     ],
     '😗': [
-        'Kissing Face',
+        '키스하는 얼굴',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        '데이트',
+        '뽀뽀',
+        '사랑',
+        '사랑해',
+        '얼굴',
+        '연애',
+        '입술을 내민 얼굴',
+        '키스'
     ],
     '☺️': [
-        'Smiling Face',
+        '웃는 얼굴',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        '미소',
+        '스마일',
+        '얼굴',
+        '웃음',
+        '웃음 짓는 얼굴',
+        '편안한',
+        '행복'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        '눈을 감은 채로 키스하는 얼굴',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        '감은 눈',
+        '데이트',
+        '발그레',
+        '뽀뽀',
+        '사랑해',
+        '얼굴',
+        '연애',
+        '연인',
+        '키스'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        '미소 짓는 눈으로 키스하는 얼굴',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        '감은 눈',
+        '데이트',
+        '뽀뽀',
+        '사랑',
+        '스마일',
+        '얼굴',
+        '연애',
+        '웃으면서 뽀뽀하는 얼굴',
+        '키스'
     ],
     '😋': [
-        'Face Savoring Food',
+        '맛있는 음식을 음미하는 얼굴',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        '냠냠',
+        '맛있어',
+        '맛있어하는 얼굴',
+        '미소',
+        '배고픈',
+        '배부른',
+        '얼굴',
+        '음',
+        '음미',
+        '음식'
     ],
     '😛': [
-        'Face with Tongue',
+        '혀를 내민 얼굴',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        '달콤',
+        '대단해',
+        '메롱하는 얼굴',
+        '얼굴',
+        '파티',
+        '혀'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        '윙크하면서 혀를 내민 얼굴',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        '괴짜',
+        '농담',
+        '약간 정신이 나간',
+        '얼굴',
+        '열광하는',
+        '욜로',
+        '윙크',
+        '윙크하면서 메롱하는 얼굴',
+        '이상한',
+        '재미있는',
+        '혀'
     ],
     '🤪': [
-        'Zany Face',
+        '괴짜 얼굴',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        '괴짜',
+        '눈',
+        '엉뚱한 얼굴',
+        '익살스러운 얼굴',
+        '장난스러운 눈',
+        '정신이 나간',
+        '환한 미소'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        '눈을 감고 메롱하는 얼굴',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        '끔찍한',
+        '눈',
+        '눈을 감고 혀를 내민 얼굴',
+        '맙소사',
+        '맛',
+        '아무거나',
+        '얼굴',
+        '역겨운',
+        '오마이갓',
+        '욜로',
+        '혀'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        '돈 모양의 입이 있는 얼굴',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        '계산한',
+        '돈',
+        '얼굴',
+        '욕심',
+        '입',
+        '입에 돈을 물고 있는 얼굴',
+        '탐욕'
     ],
     '🤗': [
-        'Hugging Face',
+        '포옹하고 있는 얼굴',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        '반가워하는 얼굴',
+        '손',
+        '얼굴',
+        '포옹',
+        '환영'
     ],
     '🤭': [
-        'Oops',
+        '손으로 입을 가린 얼굴',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        '갑자기 깨달은',
+        '비밀',
+        '앗',
+        '웁스',
+        '입을 가리고 웃는 얼굴',
+        '충격',
+        '큭큭거리는'
     ],
     '🤫': [
-        'Shh',
+        '쉿 하는 얼굴',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +513,29 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        '쉿',
+        '조용'
     ],
     '🤔': [
-        'What',
+        '생각하는 얼굴',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        '고려해서',
+        '곰곰히',
+        '생각 중',
+        '생각에 잠긴 얼굴',
+        '얼굴',
+        '음',
+        '턱'
     ],
     '🤐': [
-        'Zip',
+        '지퍼로 입을 잠근 얼굴',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +543,243 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        '말하지 마',
+        '비밀',
+        '비밀 지켜',
+        '얼굴',
+        '입',
+        '입 다문',
+        '지퍼'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        '눈썹을 치켜올린 얼굴',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        '못마땅한',
+        '믿을 수 없는',
+        '불신',
+        '의심',
+        '의심하는 얼굴',
+        '회의적인'
     ],
     '😐': [
-        'Neutral Face',
+        '덤덤한 얼굴',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        '감동 없는',
+        '나쁜',
+        '무표정한',
+        '부러운',
+        '얼굴',
+        '오',
+        '웃음기없는',
+        '정색하는 얼굴',
+        '죽음',
+        '질투'
     ],
     '😑': [
-        'Expressionless Face',
+        '무표정한 얼굴',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        '감정없는',
+        '나쁜',
+        '무표정한',
+        '뭐든지',
+        '부러운',
+        '불행',
+        '악',
+        '어색한',
+        '얼굴',
+        '오',
+        '죽음',
+        '표정 없는 얼굴'
     ],
     '😶': [
-        'Face Without Mouth',
+        '입이 없는 얼굴',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        '말이 없는',
+        '비밀',
+        '얼굴',
+        '이상한',
+        '입 꾹',
+        '입 없음',
+        '조용한'
     ],
     '😏': [
-        'Smirking Face',
+        '히죽거리는 얼굴',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        '교활한',
+        '낄낄거리는',
+        '농담',
+        '눈썹',
+        '멋부리는',
+        '바람',
+        '보스',
+        '웃는 얼굴',
+        '음흉한',
+        '의심스러운',
+        '히죽히죽'
     ],
     '😒': [
-        'Unamused Face',
+        '지루해하는 얼굴',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        '됐어',
+        '부러운',
+        '불행',
+        '어',
+        '얼굴',
+        '이상한',
+        '재미없어 하는 얼굴',
+        '절레절레',
+        '지루함',
+        '질투',
+        '짜증난'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        '눈을 굴리고 있는 얼굴',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        '눈',
+        '눈 굴리기',
+        '눈알',
+        '무엇이든',
+        '미묘한',
+        '얼굴',
+        '윽'
     ],
     '😬': [
-        'Grimacing Face',
+        '찌푸린 얼굴',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        '미소',
+        '스마일',
+        '아무것도 아님',
+        '얼굴',
+        '이상함',
+        '찡그림',
+        '치과의사'
     ],
     '🤥': [
-        'Lying Face',
+        '거짓말하는 얼굴',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        '거짓말',
+        '거짓말쟁이',
+        '얼굴',
+        '피노키오'
     ],
     '😌': [
-        'Relieved Face',
+        '안심한 얼굴',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        '안도',
+        '얼굴',
+        '평화',
+        '표정'
     ],
     '😔': [
-        'Sorry',
+        '수심 어린 얼굴',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        '낙담',
+        '낙담한 얼굴',
+        '상실',
+        '수심에 찬 얼굴',
+        '슬픈',
+        '실망한',
+        '얼굴',
+        '죽은',
+        '지루한'
     ],
     '😪': [
-        'Sleepy Face',
+        '졸린 얼굴',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        '슬픈',
+        '얼굴',
+        '잠',
+        '졸림',
+        '피곤한'
     ],
     '🤤': [
-        'Saliva',
+        '침 흘리는 얼굴',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        '얼굴',
+        '주르륵',
+        '침',
+        '침흘리기'
     ],
     '😴': [
-        'Sleeping Face',
+        '졸고 있는 얼굴',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        '낮잠',
+        '어쨌든',
+        '얼굴',
+        '자고 있는 얼굴',
+        '자는 시간',
+        '자는 얼굴',
+        '잘자',
+        '잠',
+        '침대',
+        '쿨쿨쿨',
+        '하품'
     ],
     '🥱': [
-        'Yawning Face',
+        '하품하는 얼굴',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        '아무튼',
+        '안녕히 주무세요',
+        '잘 시간',
+        '잘자',
+        '지루함',
+        '쿨쿨쿨',
+        '피곤함',
+        '하품'
     ],
     '😷': [
-        'Face with Medical Mask',
+        '마스크 낀 얼굴',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +787,35 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        '감기',
+        '마스크',
+        '병균',
+        '세균',
+        '아픈',
+        '약',
+        '얼굴',
+        '의사',
+        '의학',
+        '치과의사',
+        '피부과 의사',
+        '황사'
     ],
     '🤒': [
-        'Face with Thermometer',
+        '체온계를 물고 있는 얼굴',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        '병',
+        '아픈',
+        '아픔',
+        '얼굴',
+        '체온계'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        '머리에 붕대를 감은 얼굴',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +823,35 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        '부상',
+        '붕대',
+        '상처',
+        '상처난',
+        '아야',
+        '아픈',
+        '얼굴'
     ],
     '🤢': [
-        'Nauseated Face',
+        '구역질을 하는 얼굴',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        '구토',
+        '끔찍한',
+        '메스꺼운',
+        '속 울렁거림',
+        '아픈',
+        '얼굴',
+        '역겨운',
+        '토하기'
     ],
     '🤮': [
-        'Face Vomiting',
+        '토하는 얼굴',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +860,584 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        '멀미',
+        '쏠려',
+        '아픈',
+        '토',
+        '토하는'
     ],
     '🤧': [
-        'Sneezing Face',
+        '재채기하는 얼굴',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        '감기',
+        '독감',
+        '몸조심하세요',
+        '아픈',
+        '얼굴',
+        '에취',
+        '열',
+        '재채기',
+        '휴지'
     ],
     '🥵': [
-        'Hot Face',
+        '더운 얼굴',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        '더운',
+        '더워 죽는',
+        '더위 먹은',
+        '땀 흘리는',
+        '빨개진',
+        '열나는',
+        '헐떡이는'
     ],
     '🥶': [
-        'Cold Face',
+        '추워하는 얼굴',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        '고드름',
+        '동상',
+        '새파랗게 질린',
+        '얼어붙은',
+        '이를 떠는',
+        '추운'
     ],
     '🥴': [
-        'Woozy Face',
+        '헤롱헤롱 얼굴',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        '맛이 간',
+        '비뚤거리는 입',
+        '어지러운',
+        '짝짝이 눈',
+        '취한',
+        '헤롱거리는'
     ],
     '😵': [
-        'Dizzy Face',
+        '어지러운 얼굴',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        '아픔',
+        '어지러움',
+        '얼굴',
+        '죽음',
+        '피곤함'
     ],
     '🤯': [
-        'Exploding Head',
+        '폭발하는 얼굴',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        '그럴리 없어',
+        '뚜껑 열린 머리',
+        '머리 폭발',
+        '충격',
+        '충격받은'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        '카우보이 모자 쓴 얼굴',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        '모자',
+        '얼굴',
+        '카우걸',
+        '카우보이'
     ],
     '🥳': [
-        'Partying Face',
+        '파티하는 얼굴',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        '고깔모자',
+        '나팔',
+        '모자',
+        '생일',
+        '신나는',
+        '얼굴',
+        '축하',
+        '파티'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        '선글라스 낀 얼굴',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        '개성있는',
+        '눈부신',
+        '멋짐',
+        '미소',
+        '밝은',
+        '선글라스',
+        '선글라스 끼고 웃는 얼굴',
+        '스웩',
+        '스타일',
+        '안경류',
+        '얼굴'
     ],
     '🤓': [
-        'Nerd Face',
+        '모범생 얼굴',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        '공부벌레',
+        '괴짜',
+        '모범생',
+        '범생이',
+        '샌님',
+        '스마트',
+        '안경',
+        '얼굴',
+        '전문가',
+        '총명',
+        '현명'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        '단안경을 쓴 얼굴',
+        ':face_with_monocle:',
+        '부자',
+        '클래식한',
+        '화려한'
     ],
     '😕': [
-        'Confused Face',
+        '혼란스러워하는 얼굴',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        '모르겠어',
+        '몰라',
+        '슬퍼',
+        '얼굴',
+        '정신이 없는',
+        '찡그린',
+        '헷갈림',
+        '혼란스러운',
+        '확신없는'
     ],
     '😟': [
-        'Worried Face',
+        '걱정스러운 얼굴',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        '걱정',
+        '걱정스러움',
+        '긴장한',
+        '놀람',
+        '스트레스',
+        '슬픔',
+        '얼굴',
+        '염려스러운',
+        '울렁거림'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        '살짝 찡그린 얼굴',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        '슬픔',
+        '얼굴',
+        '찡그린 얼굴',
+        '찡그림'
     ],
     '☹️': [
-        'Frowning Face',
+        '찡그린 얼굴',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        '슬픔',
+        '얼굴',
+        '찡그림'
     ],
     '😮': [
-        'Wow',
+        '입벌린 얼굴',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        '놀람',
+        '맙소사',
+        '믿을 수 없는',
+        '얼굴',
+        '오마이갓',
+        '와',
+        '입벌림',
+        '잊어버린',
+        '충격'
     ],
     '😯': [
-        'Hushed Face',
+        '숨죽인 얼굴',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        '놀란',
+        '맙소사',
+        '망연자실한',
+        '먹먹한',
+        '숨죽인',
+        '숨죽임',
+        '얼굴',
+        '엄청난',
+        '후아'
     ],
     '😲': [
-        'Shocked Face',
+        '깜짝 놀란 얼굴',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        '놀라움',
+        '놀란 얼굴',
+        '뭐라구',
+        '비용',
+        '어이없음',
+        '얼굴',
+        '오마이갓',
+        '충격'
     ],
     '😳': [
-        'Flushed Face',
+        '상기된 얼굴',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        '눈을 크게 뜬 얼굴',
+        '달아오른 얼굴',
+        '당황스러워',
+        '말도 안돼',
+        '뭐',
+        '붉힌',
+        '붉힌열이 오른',
+        '상기된',
+        '얼굴',
+        '얼굴 붉힘',
+        '충격적',
+        '황당해'
+    ],
+    '🫪': [
+        '왜곡된 얼굴',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        '공황',
+        '놀람',
+        '부은',
+        '부푼',
+        '불안',
+        '충격'
     ],
     '🥺': [
-        'Pleading Face',
+        '애원하는 얼굴',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        '강아지 눈',
+        '글썽이는 눈',
+        '너무 슬프지 않니',
+        '애원하는',
+        '자비',
+        '자비를 구하는',
+        '큰 눈'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        '입 벌리고 찌푸린 얼굴',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        '겁먹은',
+        '놀람',
+        '무서운',
+        '뭐',
+        '벌린',
+        '얼굴',
+        '와우',
+        '입',
+        '입 벌리고 불쾌한 얼굴',
+        '찌푸린 얼굴',
+        '허를 찔리다'
     ],
     '😧': [
-        'Anguished Face',
+        '괴로워하는 얼굴',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        '겁먹은',
+        '고민이 많은',
+        '괴로움',
+        '까먹은',
+        '놀람',
+        '무서운',
+        '불행',
+        '스트레스',
+        '얼굴',
+        '와우'
     ],
     '😨': [
-        'Scared',
+        '두려워하는 얼굴',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        '걱정스러운',
+        '공포',
+        '공포에 가득찬 얼굴',
+        '두려움',
+        '비난',
+        '얼굴',
+        '염려되는'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        '땀 흘리며 불안해하는 얼굴',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        '긴장한',
+        '달콤',
+        '새파랗게 질린',
+        '서두른',
+        '식은땀',
+        '얼굴',
+        '입',
+        '추운'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        '실망했지만 안도하는 얼굴',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        '구사일생',
+        '복잡한',
+        '슬픈',
+        '실망감',
+        '실망하는 얼굴',
+        '안도감',
+        '얼굴',
+        '지금 말고',
+        '휴'
     ],
     '😢': [
-        'Crying Face',
+        '우는 얼굴',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        '감정',
+        '그리움',
+        '끔찍한',
+        '눈물',
+        '불행',
+        '얼굴',
+        '울음'
     ],
     '😭': [
-        'Loudly Crying Face',
+        '엉엉 우는 얼굴',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        '눈물',
+        '대성통곡',
+        '불행',
+        '슬픔',
+        '얼굴',
+        '엉엉',
+        '울음',
+        '훌쩍'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        '공포에 절규하는 얼굴',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        '공포',
+        '두려운',
+        '무서운',
+        '뭉크',
+        '비명',
+        '소리 지르는 얼굴',
+        '얼굴',
+        '충격받은',
+        '후아'
     ],
     '😖': [
-        'Confounded Face',
+        '당혹한 얼굴',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        '당혹함',
+        '당황한 얼굴',
+        '민망함',
+        '슬픔',
+        '어이없음',
+        '얼굴',
+        '좌절함',
+        '짜증남',
+        '혼란스러움'
     ],
     '😣': [
-        'Persevering Face',
+        '참아내는 얼굴',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        '두통',
+        '머리아픈',
+        '실수한 후 얼굴',
+        '얼굴',
+        '얼빠짐',
+        '인내하는 얼굴',
+        '집중하는',
+        '초집중'
     ],
     '😞': [
-        'Disappointed Face',
+        '실망한 얼굴',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        '끔찍한',
+        '낙담한',
+        '불행',
+        '비난',
+        '상실',
+        '슬픔',
+        '실망',
+        '실패',
+        '얼굴'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        '식은땀 흘리는 얼굴',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        '겁먹은',
+        '긴장한',
+        '느낌',
+        '땀흘리는',
+        '슬픔',
+        '식은땀',
+        '아슬아슬한',
+        '아이쿠',
+        '얼굴'
     ],
     '😩': [
-        'Weary Face',
+        '지친 얼굴',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        '배고픈',
+        '불행',
+        '실패',
+        '아니',
+        '안돼',
+        '얼굴',
+        '우는',
+        '졸린',
+        '지침'
     ],
     '😫': [
-        'Tired Face',
+        '피곤한 얼굴',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        '낮잠',
+        '느낌',
+        '비용',
+        '슬픔',
+        '얼굴',
+        '재채기',
+        '피곤함'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        '화내며 씩씩거리는 얼굴',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        '느낌',
+        '분노',
+        '불행',
+        '승리감',
+        '얼굴',
+        '열받은',
+        '이겼다',
+        '화가난'
     ],
     '😡': [
-        'Pouting Face',
+        '뾰로통한 얼굴',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        '느낌',
+        '불행한',
+        '뾰로통함',
+        '새빨간',
+        '얼굴',
+        '열받은',
+        '화난'
     ],
     '😠': [
-        'Angry Face',
+        '화난 얼굴',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        '느낌',
+        '분노',
+        '불행',
+        '비난',
+        '얼굴',
+        '열받은',
+        '좌절',
+        '화',
+        '황당'
     ],
     '🤬': [
-        'Swearing',
+        '욕하는 얼굴',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1447,249 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        '열받은',
+        '욕',
+        '욕하는',
+        '화난'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        '눈물 흘리며 웃는 얼굴',
+        ':smiling_face_with_tear:',
+        '감동',
+        '감사',
+        '고통',
+        '긍지',
+        '눈물',
+        '미소',
+        '안도',
+        '자랑',
+        '행복'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        '날숨 쉬는 얼굴',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        '날숨',
+        '내쉼',
+        '담배',
+        '미소',
+        '속삭임',
+        '안도',
+        '입김',
+        '지친',
+        '한숨',
+        '휘파람'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        '현기증 난 얼굴',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        '나선형 눈',
+        '미소',
+        '어지럼증',
+        '오마이갓',
+        '우와',
+        '헷갈림',
+        '현기증',
+        '혼란'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        '공상에 잠긴 얼굴',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        '멍',
+        '멍청한 얼굴',
+        '멍함',
+        '안개 속 얼굴',
+        '엉뚱한 생각에 잠긴 얼굴'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        '변장한 얼굴',
+        ':disguised_face:',
+        '가면',
+        '눈썹',
+        '변장',
+        '사람',
+        '수염',
+        '스파이',
+        '안경',
+        '얼굴',
+        '코',
+        '콧수염'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        '녹아 내리는 얼굴',
+        ':melting_face:',
+        '녹는',
+        '녹다',
+        '녹아내리는',
+        '당황한',
+        '더운',
+        '뜨거운',
+        '부끄러운',
+        '비웃는',
+        '열기',
+        '하하하',
+        '핫'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        '눈을 뜨고 손으로 입을 가린 얼굴',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        '감탄',
+        '깜짝 놀란 얼굴',
+        '놀람',
+        '당황',
+        '믿기지 않음',
+        '서프라이즈',
+        '쇼킹',
+        '오마이갓',
+        '충격'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        '한쪽 눈을 가리고 훔쳐보는 얼굴',
+        ':face_with_peeking_eye:',
+        '당황',
+        '매료됨',
+        '몰래 보는',
+        '무서운',
+        '부끄러운',
+        '빤히 쳐다보기',
+        '숨은',
+        '훔쳐보기'
     ],
     '🫡': [
-        'Saluting Face',
+        '경례하는 얼굴',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        '경례',
+        '군대',
+        '굿 럭',
+        '네',
+        '알았어',
+        '응',
+        '인사',
+        '존경',
+        '행운을 빌어',
+        '화창'
     ],
     '🫥': [
-        'Dotted Line Face',
+        '테두리가 점선으로 된 얼굴',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        '내성적',
+        '보이지 않음',
+        '사라짐',
+        '숨기',
+        '숨은',
+        '어쩌라고',
+        '우울',
+        '우울한',
+        '좌절',
+        '헐'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        '입이 한쪽으로 올라간 얼굴',
+        ':face_with_diagonal_mouth:',
+        '별로',
+        '실망',
+        '의문',
+        '의심',
+        '헷갈리는',
+        '혼란',
+        '확신이 없음',
+        '회의적인'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        '눈물을 참는 얼굴',
+        ':face_holding_back_tears:',
+        '감사',
+        '감정',
+        '감탄',
+        '기쁨의 눈물',
+        '당황',
+        '슬픔',
+        '아',
+        '오',
+        '울음',
+        '자랑스러움',
+        '제발'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        '요동치는 얼굴',
+        ':shaking_face:',
+        '깜짝 놀람',
+        '떨고 있음',
+        '얼굴',
+        '요동침',
+        '지진',
+        '충격'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        '도리도리',
+        ':head_shaking_horizontally:',
+        '고개를 흔들다',
+        '부정',
+        '아니요'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        '끄덕끄덕',
+        ':head_shaking_vertically:',
+        '고개를 끄덕이다',
+        '긍정',
+        '예',
+        '주억거리다'
+    ],
+    '🫩': [
+        '다크서클이 있는 얼굴',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        '눈',
+        '늦은',
+        '다크서클',
+        '부종',
+        '얼굴',
+        '졸린',
+        '지루한',
+        '지친',
+        '피곤한',
+        '피로한',
+        '힘든'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        '머리에 뿔이 달린 웃는 얼굴',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        '동화',
+        '미소',
+        '뿔',
+        '스마일',
+        '악마',
+        '얼굴',
+        '웃는 얼굴'
     ],
     '👿': [
-        'Angry Face with Horns',
+        '머리에 뿔이 달린 화난 얼굴',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1697,442 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        '꼬마 악마',
+        '동화',
+        '악마',
+        '얼굴',
+        '판타지'
     ],
     '🤡': [
-        'Clown Face',
+        '어릿광대 얼굴',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        '광대',
+        '어릿광대',
+        '얼굴'
     ],
     '👽': [
-        'Alien',
+        '외계인',
         ':alien:',
-        'ET'
+        'ET',
+        'UFO',
+        '괴물',
+        '동화',
+        '몬스터',
+        '에일리언',
+        '왕눈이',
+        '외계생명체',
+        '판타지'
     ],
     '👾': [
-        'Alien Monster',
+        '에일리언',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'UFO',
+        '게이머',
+        '게임',
+        '몬스터',
+        '생명체',
+        '외계 괴물',
+        '외계인',
+        '우주',
+        '우주 침략자',
+        '우주생명체',
+        '판타지'
     ],
     '🤖': [
-        'Robot',
+        '로봇 얼굴',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        '로봇',
+        '몬스터',
+        '얼굴'
     ],
     '👹': [
-        'Ogre',
+        '도깨비 가면',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        '가면',
+        '괴물',
+        '도깨비',
+        '도깨비 얼굴',
+        '동화',
+        '몬스터',
+        '무서운',
+        '생명체',
+        '일본'
     ],
     '👻': [
-        'Ghost',
+        '유령',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        '고스트',
+        '귀신',
+        '귀신얼굴',
+        '동화',
+        '어이없는',
+        '얼굴',
+        '판타지',
+        '할로윈',
+        '흥분한'
     ],
     '🗣️': [
-        'Speaking Head',
+        '말하고 있는 옆얼굴',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        '말하는',
+        '말함',
+        '머리',
+        '실루엣',
+        '얼굴'
     ],
     '👤': [
-        'Bust in Silhouette',
+        '사람 그림자',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        '미스테리한',
+        '사람',
+        '상반신',
+        '상체',
+        '실루엣'
     ],
     '🫂': [
-        'People Hugging',
+        '포옹하는 사람',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        '고마워',
+        '굿바이',
+        '사랑',
+        '안녕',
+        '안아주기',
+        '우정',
+        '이별',
+        '잘 가',
+        '편안한',
+        '포옹',
+        '허그'
     ],
     '👥': [
-        'Busts in Silhouette',
+        '사람들 그림자',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        '사람들',
+        '상반신',
+        '상체',
+        '상체 그림자',
+        '영원한 베스트프렌드',
+        '친구들'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        '아기',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        '갓난아기',
+        '어린',
+        '어린이',
+        '유아',
+        '응애응애',
+        '임신'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        '어린이',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        '성중립적인',
+        '아이',
+        '어린'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        '여자 아이',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        '눈을 반짝이는',
+        '딸',
+        '소녀',
+        '숙녀',
+        '젊음'
+    ],
+    '👦{{skin_tone}}': [
+        '남자 아이',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        '소년',
+        '어린이',
+        '젊은'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        '사람',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        '성별 없음',
+        '성인'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        '수염 난 사람',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        '사람',
+        '수염'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        '사람: 빨간 머리',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        '빨간 머리',
+        '사람',
+        '성별 없음',
+        '성인'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        '사람: 곱슬머리',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        '곱슬머리',
+        '사람',
+        '성별 없음',
+        '성인'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        '사람: 백발',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        '백발',
+        '사람',
+        '성별 없음',
+        '성인'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        '사람: 대머리',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        '대머리',
+        '사람',
+        '성별 없음',
+        '성인'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        '금발인 사람',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        '금발',
+        '남자',
+        '사람',
+        '얼굴',
+        '인간'
     ],
     '👨{{skin_tone}}': [
-        'Man',
+        '남자',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        '남성',
+        '남자친구',
+        '성인',
+        '친구'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        '수염 난 남자',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        '남자',
+        '수염'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        '남자: 빨간 머리',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        '남성',
+        '남자',
+        '남자친구',
+        '빨간 머리',
+        '성인',
+        '친구'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        '남자: 곱슬머리',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        '곱슬머리',
+        '남성',
+        '남자',
+        '남자친구',
+        '성인',
+        '친구'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        '남자: 백발',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        '남성',
+        '남자',
+        '남자친구',
+        '백발',
+        '성인',
+        '친구'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        '남자: 대머리',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        '남성',
+        '남자',
+        '남자친구',
+        '대머리',
+        '성인',
+        '친구'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        '금발 남자',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        '금발',
+        '남성',
+        '남자'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        '여자',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        '성인',
+        '여성',
+        '헤어컷'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        '수염 난 여자',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        '수염',
+        '여자'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        '여자: 빨간 머리',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        '빨간 머리',
+        '성인',
+        '여성',
+        '여자',
+        '헤어컷'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        '여자: 곱슬머리',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        '곱슬머리',
+        '성인',
+        '여성',
+        '여자',
+        '헤어컷'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        '여자: 백발',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        '백발',
+        '성인',
+        '여성',
+        '여자',
+        '헤어컷'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        '여자: 대머리',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        '대머리',
+        '성인',
+        '여성',
+        '여자',
+        '헤어컷'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        '금발 여자',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        '금발',
+        '여성',
+        '여자'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        '할아버지',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        '남성',
+        '남자',
+        '노인',
+        '늙은',
+        '대머리',
+        '머리가 빠지는',
+        '성인',
+        '현명한'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        '할머니',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +2140,692 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        '금발',
+        '노인',
+        '늙은',
+        '성인',
+        '여성',
+        '여자',
+        '현명한'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        '노인',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        '성별 없음',
+        '성인',
+        '성중립적인'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        '아기 천사',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        '교회',
+        '동화',
+        '아기',
+        '얼굴',
+        '천사',
+        '판타지'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        '산타클로스',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        '산타',
+        '산타 할아버지',
+        '아버지',
+        '크리스마스',
+        '클로스'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        '산타할머니',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        '산타',
+        '산타클로스',
+        '엄마',
+        '여자',
+        '축하',
+        '크리스마스',
+        '클로스'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        '산타',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        '메리 크리스마스',
+        '모자',
+        '사람',
+        '산타클로스',
+        '크리스마스',
+        '휴일'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        '왕자',
         ':price:',
-        ':man:'
+        ':man:',
+        '로열',
+        '왕자님',
+        '왕족',
+        '프린스'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        '공주',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        '공주님',
+        '동화',
+        '여왕',
+        '판타지',
+        '프린세스'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        '왕관을 쓴 사람',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        '군주',
+        '귀족',
+        '로열',
+        '로열티',
+        '여왕',
+        '왕',
+        '왕관',
+        '왕실',
+        '왕족',
+        '퀸',
+        '크라운',
+        '킹'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        '터번을 쓰고 있는 남자',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        '무슬림',
+        '아랍인',
+        '터번',
+        '터번 쓴 남자'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        '터번을 쓰고 있는 여자',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        '무슬림',
+        '아랍인',
+        '터번',
+        '터번 쓴 여자'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        '터번을 쓰고 있는 사람',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        '무슬림',
+        '아랍인',
+        '터번',
+        '터번 쓴 사람'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        '중국 전통 모자를 쓰고 있는 남자',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        '과피모',
+        '남자',
+        '모자',
+        '중국 전통 모자를 쓴 남자'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        '머리에 스카프를 두른 여자',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        '만티야',
+        '머리 스카프',
+        '반다나',
+        '스카프를 두른 여자',
+        '티첼',
+        '히잡',
+        '히잡두른 여자'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        '턱시도를 입은 여자',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        '격식',
+        '결혼식',
+        '여자',
+        '턱시도'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        '턱시도를 입은 남자',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        '격식',
+        '결혼식',
+        '남자',
+        '신랑',
+        '턱시도'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        '턱시도를 입은 사람',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        '격식',
+        '결혼식',
+        '턱시도'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        '면사포를 쓴 남자',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        '결혼식',
+        '남자',
+        '면사포',
+        '베일',
+        '베일을 쓴 남자'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        '면사포를 쓴 여자',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        '결혼식',
+        '면사포',
+        '베일',
+        '베일을 쓴 여자',
+        '신부',
+        '여자'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        '면사포를 쓴 사람',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        '결혼식',
+        '면사포',
+        '면사포를 쓴 신부',
+        '사람',
+        '신부'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        '수유 중인 남자',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        '갓태어난',
+        '남성',
+        '남자',
+        '사랑',
+        '수유',
+        '아기',
+        '아버님',
+        '아버지',
+        '아빠'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        '수유 중인 여자',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        '갓태어난',
+        '내니',
+        '보모',
+        '사람',
+        '사랑',
+        '수유',
+        '아기',
+        '어머니',
+        '엄마',
+        '여자',
+        '유모'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        '수유 중인 사람',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        '갓태어난',
+        '내니',
+        '보모',
+        '부모',
+        '사람',
+        '수유',
+        '아기',
+        '유모'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        '닌자',
+        ':ninja:',
+        '군인',
+        '기술',
+        '몰래 하기',
+        '비밀',
+        '사람',
+        '숨은',
+        '싸움',
+        '암살자',
+        '야비함',
+        '전쟁',
+        '전투원'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        '임신한 남자',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        '남자',
+        '너무 많이 먹은',
+        '배',
+        '배가 터질 듯한',
+        '부푼',
+        '임신',
+        '임신한'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        '임산부',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        '여성',
+        '여자',
+        '임신',
+        '임신부'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        '임신한 사람',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        '너무 많이 먹은',
+        '배',
+        '배가 터질 듯한',
+        '부푼',
+        '임신',
+        '임신한'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        '모유 수유',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        '모유',
+        '수유',
+        '아기'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        '남자 히어로',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        '남자',
+        '정의',
+        '초능력',
+        '히어로'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        '여자 히어로',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        '여성',
+        '정의',
+        '초능력',
+        '히로인',
+        '히어로'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        '히로인',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        '배트맨',
+        '슈퍼맨',
+        '슈퍼파워',
+        '슈퍼히어로',
+        '영웅',
+        '정의',
+        '초능력',
+        '초인',
+        '히어로'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        '남자 슈퍼 악당',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        '나쁜놈',
+        '범죄자',
+        '빌런',
+        '악당',
+        '악역',
+        '초능력',
+        '초인'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        '여자 슈퍼 악당',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        '범죄자',
+        '빌런',
+        '악당',
+        '악역',
+        '여자',
+        '초능력',
+        '초인'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        '슈퍼 악당',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        '나쁜놈',
+        '범죄자',
+        '빌런',
+        '사람',
+        '슈퍼파워',
+        '악당',
+        '악역',
+        '초능력',
+        '초인'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        '남자 마법사',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        '대마법사',
+        '마법',
+        '마법사',
+        '마술사',
+        '소환',
+        '역할극',
+        '주문',
+        '판타지'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        '여자 마법사',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        '대마법사',
+        '마녀',
+        '마법',
+        '마법사',
+        '마술사',
+        '소환',
+        '역할극',
+        '주문',
+        '판타지'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        '마법사',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        '대마법사',
+        '마녀',
+        '마법',
+        '마술사',
+        '소환',
+        '역할극',
+        '주문',
+        '판타지'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        '남자 요정',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        '날개',
+        '동화',
+        '신화',
+        '요정',
+        '판타지',
+        '환상'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        '여자 요정',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        '날개',
+        '동화',
+        '신화',
+        '요정',
+        '판타지',
+        '환상'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        '요정',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        '날개',
+        '동화',
+        '신화',
+        '판타지',
+        '환상'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        '남자 뱀파이어',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        '공포',
+        '드라큘라',
+        '뱀파이어',
+        '송곳니',
+        '언데드',
+        '이빨',
+        '코스프레',
+        '피',
+        '할로윈'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        '여자 뱀파이어',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        '공포',
+        '드라큘라',
+        '뱀파이어',
+        '송곳니',
+        '언데드',
+        '이빨',
+        '코스프레',
+        '피',
+        '할로윈'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        '뱀파이어',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        '공포',
+        '드라큘라',
+        '송곳니',
+        '언데드',
+        '이빨',
+        '코스프레',
+        '피',
+        '할로윈'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        '남자 인어',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        '동화',
+        '민속',
+        '바다 생물',
+        '삼지창',
+        '세이렌',
+        '심해',
+        '인어',
+        '해저'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        '여자 인어',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        '동화',
+        '민속',
+        '바다 생물',
+        '삼지창',
+        '세이렌',
+        '심해',
+        '인어',
+        '해저'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        '인어',
         ':merperson:',
-        ':person:'
+        ':person:',
+        '남자 인어',
+        '동화',
+        '민속',
+        '바다 생물',
+        '삼지창',
+        '세이렌',
+        '심해',
+        '여자 인어',
+        '해저'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        '남자 엘프',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        '마법',
+        '신화',
+        '엘프',
+        '요정',
+        '전설',
+        '판타지'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        '여자 엘프',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        '마법',
+        '신화',
+        '엘프',
+        '요정',
+        '전설',
+        '판타지'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        '엘프',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        '마법',
+        '신화',
+        '요정',
+        '전설',
+        '판타지'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        '남자 지니',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        '램프 문지르기',
+        '소원',
+        '정령',
+        '지니',
+        '판타지'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        '여자 지니',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        '램프 문지르기',
+        '소원',
+        '정령',
+        '지니',
+        '판타지'
     ],
     '🧞': [
-        'Person Genie',
+        '지니',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        '램프 문지르기',
+        '소원',
+        '정령',
+        '판타지'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        '남자 탐정',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2835,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        '남자',
+        '스파이',
+        '탐정',
+        '형사'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        '여자 탐정',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2852,15 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        '스파이',
+        '여자',
+        '여형사',
+        '탐정',
+        '형사'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        '탐정',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2870,2373 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        '스파이',
+        '형사'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        '남자 근위병',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        '경비대',
+        '경비대원',
+        '근위병',
+        '남자',
+        '런던',
+        '버킹엄 궁전',
+        '헬멧'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        '여자 근위병',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        '경비대',
+        '경비대원',
+        '근위병',
+        '런던',
+        '버킹엄 궁전',
+        '여자',
+        '헬멧'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        '근위병',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        '경비대',
+        '경비대원',
+        '런던',
+        '버킹엄 궁전',
+        '헬멧'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        '남자 경찰관',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        '경찰',
+        '경찰관',
+        '경찰복',
+        '구속',
+        '남자',
+        '법',
+        '법률',
+        '순경',
+        '신고'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        '여자 경찰관',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        '경찰',
+        '경찰관',
+        '경찰복',
+        '구속',
+        '법',
+        '법률',
+        '순경',
+        '신고',
+        '여경',
+        '여자'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        '경찰관',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        '검거',
+        '경찰',
+        '구속',
+        '법률',
+        '수사',
+        '신고'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        '남자 소방관',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        '구조',
+        '남자',
+        '소방관',
+        '소방차',
+        '화재'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        '여자 소방관',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        '구조',
+        '소방관',
+        '소방차',
+        '여자',
+        '화재'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        '소방관',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        '구조',
+        '소방차',
+        '화재'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        '남자 기장',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        '기장',
+        '남자',
+        '비행',
+        '파일럿'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        '여자 기장',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        '기장',
+        '비행',
+        '여자',
+        '파일럿'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        '기장',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        '비행',
+        '파일럿'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        '남자 기술 전문가',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        '개발자',
+        '기술 전문가',
+        '남자',
+        '발명가',
+        '소프트웨어',
+        '전문가',
+        '최신 과학 기술 전문가',
+        '컴퓨터',
+        '코딩',
+        '코딩하는 사람',
+        '프로그래머'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        '여자 기술 전문가',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        '개발자',
+        '기술 전문가',
+        '발명가',
+        '소프트웨어',
+        '여자',
+        '전문가',
+        '최신 과학 기술 전문가',
+        '컴퓨터',
+        '코딩',
+        '코딩하는 사람',
+        '프로그래머'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        '기술 전문가',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        '개발자',
+        '발명가',
+        '소프트웨어',
+        '컴퓨터',
+        '코딩',
+        '코딩하는 사람',
+        '프로그래머'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        '남자 가수',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        '가수',
+        '남자',
+        '노래',
+        '락',
+        '락스타',
+        '마이크',
+        '배우',
+        '스타',
+        '엔터테이너',
+        '연예인'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        '여자 가수',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        '가수',
+        '노래',
+        '락',
+        '락스타',
+        '마이크',
+        '배우',
+        '스타',
+        '엔터테이너',
+        '여자',
+        '연예인'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        '가수',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        '노래',
+        '록',
+        '록스타',
+        '마이크',
+        '스타',
+        '엔터테이너',
+        '연예인'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        '남자 화가',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        '남자',
+        '미술',
+        '미술도구',
+        '아티스트',
+        '예술가',
+        '팔레트',
+        '화가'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        '여자 화가',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        '미술',
+        '미술도구',
+        '아티스트',
+        '여자',
+        '예술가',
+        '팔레트',
+        '화가'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        '화가',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        '미술도구',
+        '아티스트'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        '건설 현장 남자 노동자',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        '건설',
+        '남자',
+        '노동',
+        '노동자',
+        '리모델링',
+        '모자',
+        '보수',
+        '수리',
+        '안전모',
+        '재건축',
+        '헬멧'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        '건설 현장 여자 노동자',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        '건설',
+        '노동',
+        '노동자',
+        '리모델링',
+        '모자',
+        '보수',
+        '수리',
+        '안전모',
+        '여자',
+        '재건축',
+        '헬멧'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        '건설 노동자',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        '건설',
+        '남자',
+        '노동',
+        '노동자',
+        '리모델링',
+        '모자',
+        '보수',
+        '사람',
+        '수리',
+        '안전모',
+        '재건축',
+        '헬멧'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        '남자 우주비행사',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        '남자',
+        '로켓',
+        '우주',
+        '우주비행사',
+        '우주인'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        '여자 우주비행사',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        '로켓',
+        '여자',
+        '우주',
+        '우주비행사',
+        '우주인'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        '우주비행사',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        '로켓',
+        '우주'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        '남자 과학자',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        '과학자',
+        '기술자',
+        '남자',
+        '물리학자',
+        '생물학자',
+        '수학자',
+        '실험',
+        '실험실',
+        '엔지니어',
+        '연구자',
+        '화학자'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        '여자 과학자',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        '과학자',
+        '기술자',
+        '물리학자',
+        '생물학자',
+        '수학자',
+        '실험',
+        '실험실',
+        '엔지니어',
+        '여자',
+        '연구자',
+        '화학자'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        '과학자',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        '기술자',
+        '물리학자',
+        '생물학자',
+        '수학자',
+        '엔지니어',
+        '연구자',
+        '화학자'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        '남자 회사원',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        '건축가',
+        '관리자',
+        '남자',
+        '매니저',
+        '비즈니스',
+        '비즈니스맨',
+        '사무직',
+        '화이트칼라'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        '여자 회사원',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        '건축가',
+        '관리자',
+        '매니저',
+        '비즈니스',
+        '비즈니스맨',
+        '사무실',
+        '사업',
+        '샐러리맨',
+        '여자',
+        '화이트칼라'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        '회사원',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        '건축가',
+        '관리자',
+        '매니저',
+        '사무직',
+        '화이트칼라'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        '공장 남자 직원',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        '공업',
+        '공장',
+        '남자',
+        '노동자',
+        '산업',
+        '조립공',
+        '직원'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        '공장 여자 직원',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        '공업',
+        '공장',
+        '산업',
+        '여자',
+        '조립',
+        '조립공',
+        '직원'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        '공장 직원',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        '공업',
+        '공장',
+        '조립공',
+        '직원'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        '남자 정비공',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        '기술자',
+        '남자',
+        '배관공',
+        '수리공',
+        '전기 기사',
+        '정비공'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        '여자 정비공',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        '기술자',
+        '배관공',
+        '수리공',
+        '여자',
+        '전기 기사',
+        '정비공'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        '정비공',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        '배관공',
+        '전기 기사'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        '남자 요리사',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        '남자',
+        '셰프',
+        '요리사',
+        '주방장'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        '여자 요리사',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        '셰프',
+        '여자',
+        '요리사',
+        '주방장'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        '요리사',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        '셰프',
+        '주방장'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        '남자 농부',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        '남자',
+        '농부',
+        '농사꾼',
+        '농장 주인',
+        '정원사'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        '여자 농부',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        '농부',
+        '농사꾼',
+        '농장 주인',
+        '농장주인',
+        '여자',
+        '정원사'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        '농부',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        '농사꾼',
+        '농장 주인'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        '남자 판사',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        '남자',
+        '법조인',
+        '저울',
+        '정의',
+        '판사'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        '여자 판사',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        '법조인',
+        '여자',
+        '저울',
+        '정의',
+        '판사'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        '판사',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        '법조인',
+        '저울',
+        '정의'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        '남교사',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        '강사',
+        '강연자',
+        '교사',
+        '교수',
+        '남자',
+        '선생님'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        '여교사',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        '강사',
+        '강연자',
+        '교사',
+        '교수',
+        '선생님',
+        '여자'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        '교사',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        '강사',
+        '강연자',
+        '교수',
+        '선생님'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        '남학생',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        '남자',
+        '졸업',
+        '졸업식',
+        '학사모',
+        '학생'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        '여학생',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '졸업',
+        '졸업식',
+        '학사모',
+        '학생'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        '학생',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        '졸업식',
+        '학사모'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        '남자 의료인',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        '간호사',
+        '건강관리',
+        '남자',
+        '의료',
+        '의료인',
+        '의료진',
+        '의사',
+        '진료',
+        '테라피스트'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        '여자 의료인',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        '간호사',
+        '건강관리',
+        '여자',
+        '의료',
+        '의료인',
+        '의료진',
+        '의사',
+        '진료',
+        '테라피스트'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        '의료인',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        '간호사',
+        '건강관리',
+        '의료',
+        '의료진',
+        '의사',
+        '진료',
+        '테라피스트'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        '어깨를 으쓱하는 남자',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        '글쎄',
+        '남자',
+        '누가 알겠어',
+        '모르겠음',
+        '몰라',
+        '무관심',
+        '무식',
+        '무엇이든',
+        '무지',
+        '아마도',
+        '어깨',
+        '으쓱',
+        '의심'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        '어깨를 으쓱하는 여자',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        '글쎄',
+        '누가 알겠어',
+        '모르겠음',
+        '몰라',
+        '무관심',
+        '무식',
+        '무엇이든',
+        '무지',
+        '아마도',
+        '어깨',
+        '여자',
+        '으쓱',
+        '의심'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        '어깨를 으쓱하는 사람',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        '글쎄',
+        '무관심',
+        '무슨 상관이야',
+        '무시',
+        '무식',
+        '무지',
+        '상관없어',
+        '아마도',
+        '어깨 으쓱',
+        '으쓱',
+        '잘 모르겠음'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        '골치 아파하는 남자',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        '남자',
+        '당황',
+        '맙소사',
+        '분노',
+        '세상에',
+        '손바닥',
+        '얼굴에 손바닥을 갖다 댐',
+        '이럴 수가',
+        '이마에 손',
+        '짜증'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        '골치 아파하는 여자',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        '당황',
+        '맙소사',
+        '분노',
+        '세상에',
+        '손바닥',
+        '얼굴에 손바닥을 갖다 댐',
+        '여자',
+        '이럴 수가',
+        '이마에 손',
+        '짜증'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        '골치 아파하는 사람',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        '당황',
+        '맙소사',
+        '분노',
+        '불신',
+        '세상에',
+        '손바닥',
+        '얼굴',
+        '얼굴에 손바닥을 갖다 댐',
+        '이럴 수가',
+        '짜증'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        '절하는 남자',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        '넙죽',
+        '부탁',
+        '사과',
+        '애원',
+        '엎드려 사과하는 남자',
+        '용서',
+        '절',
+        '정중함',
+        '큰절',
+        '후회'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        '절하는 여자',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        '넙죽',
+        '부탁',
+        '사과',
+        '애원',
+        '엎드려 사과하는 여자',
+        '용서',
+        '절',
+        '정중함',
+        '큰절',
+        '후회'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        '절하는 사람',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        '넙죽',
+        '부탁',
+        '사과',
+        '애원',
+        '엎드려 사과하는 사람',
+        '용서',
+        '절',
+        '정중함',
+        '큰절',
+        '후회'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        '청각장애가 있는 남자',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        '남자',
+        '청각장애'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        '청각장애가 있는 여자',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '청각장애'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        '청각 장애가 있는 사람',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        '귀',
+        '접근성',
+        '청각장애',
+        '청각장애인',
+        '청력'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        '한 손 든 남자',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        '손들기',
+        '여기요',
+        '저요',
+        '제스처',
+        '한 손 든 사람',
+        '한손'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        '한 손 든 여자',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        '손들기',
+        '여기요',
+        '저요',
+        '제스처',
+        '한 손 든 사람',
+        '한손'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        '한 손 든 사람',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        '나',
+        '날 선택해',
+        '도와드릴게요',
+        '손',
+        '손들기',
+        '손들어',
+        '손을 든 사람',
+        '여기요',
+        '저 알아요',
+        '저요',
+        '제스처',
+        '즐거워하는 사람',
+        '질문',
+        '한 손을 든 사람',
+        '한 손을 들고 즐거워하는 사람'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        '손바닥 꺾은 남자',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        '매력적인',
+        '멋진',
+        '비꼬는',
+        '손 꺾음',
+        '손바닥',
+        '얼굴 옆에 손바닥을 위로 향한 남자',
+        '젖힌 손'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        '손바닥 꺾은 여자',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        '디바',
+        '매력적인',
+        '멋진',
+        '비꼬는',
+        '손 꺾음',
+        '손바닥',
+        '젖힌 손'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        '손바닥 꺾은 사람',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        '가십',
+        '데스크 안내원',
+        '도움',
+        '디바',
+        '매력적인',
+        '머리 넘기기',
+        '머리카락으로 장난치는',
+        '멋진',
+        '뭐든지',
+        '비꼬는',
+        '비꼼',
+        '빈정댐',
+        '손',
+        '손을 젖히고 있는 사람',
+        '안내 데스크',
+        '어쨌든',
+        '정보',
+        '조소',
+        '진심'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        '오케이라는 제스처를 하는 남자',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'OK',
+        '맙소사',
+        '손동작',
+        '오케이',
+        '좋아'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        '오케이라는 제스처를 하는 여자',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'OK',
+        '손동작',
+        '오케이',
+        '좋아'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        '오케이라는 제스처를 하는 사람',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'OK',
+        'OMG',
+        '맙소사',
+        '손',
+        '오케이',
+        '오케이 제스처를 하는 사람',
+        '운동',
+        '제스처',
+        '확인'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        '안 된다는 제스처를 하는 남자',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        '남자',
+        '손',
+        '손동작',
+        '안 돼',
+        '안돼',
+        '안된다는 제스처를 하는 남자',
+        '엑스자',
+        '제스처'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        '안 된다는 제스처를 하는 여자',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        '손동작',
+        '안 돼',
+        '엑스자'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        '안 된다는 제스처를 하는 사람',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        '금지',
+        '동작',
+        '손',
+        '싫어',
+        '아니요',
+        '안 돼',
+        '안된다는 제스처를 하는 사람',
+        '안됨',
+        '어림없음',
+        '절대 안 돼',
+        '제스처',
+        '제외'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        '뾰로통한 남자',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        '불만',
+        '뾰로통',
+        '뿌루퉁',
+        '심통',
+        '제스처'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        '뾰로통한 여자',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        '불만',
+        '뾰로통',
+        '뿌루퉁',
+        '심통',
+        '제스처'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        '뾰로통한 사람',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        '분노',
+        '뾰로통한',
+        '샐쭉',
+        '실망',
+        '울상',
+        '제스처',
+        '징징거림',
+        '찌푸림',
+        '찡그림',
+        '탄식'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        '찌푸린 남자',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        '언짢은 남자',
+        '얼굴',
+        '제스처',
+        '찌푸린 사람',
+        '찌푸림',
+        '찡그림'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        '찌푸린 여자',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        '언짢은 여자',
+        '얼굴',
+        '제스처',
+        '찌푸린 사람',
+        '찌푸림',
+        '찡그림'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        '찌푸린 사람',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        '분노',
+        '사람',
+        '성가심',
+        '실망',
+        '약오르는',
+        '언짢은',
+        '제스처',
+        '좌절',
+        '짜증',
+        '화남'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        '남자 좀비',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        '공포',
+        '아포칼립스',
+        '언데드',
+        '워킹 데드',
+        '좀비',
+        '할로윈',
+        '호러'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        '여자 좀비',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        '공포',
+        '아포칼립스',
+        '언데드',
+        '워킹 데드',
+        '좀비',
+        '할로윈',
+        '호러'
     ],
     '🧟': [
-        'Person Zombie',
+        '좀비',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        '공포',
+        '아포칼립스',
+        '언데드',
+        '워킹 데드',
+        '할로윈',
+        '호러'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        '걷는 남자',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        '걷기',
+        '걷는 사람',
+        '걸어가는 사람',
+        '도보',
+        '돌아다니기',
+        '보행자',
+        '산책',
+        '워킹',
+        '하이킹'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        '걷는 여자',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        '걷기',
+        '걷는 사람',
+        '걸어가는 사람',
+        '도보',
+        '돌아다니기',
+        '보행자',
+        '산책',
+        '워킹',
+        '하이킹'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        '보행자',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        '걷기',
+        '걷는 남자',
+        '걷는 사람',
+        '걸어가는 사람',
+        '돌아다니기',
+        '보행자용',
+        '산책',
+        '하이크',
+        '하이킹'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        '걷는 남자: 오른쪽을 향한',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        '걷기',
+        '걷는 남자',
+        '걷는 사람',
+        '걸어가는 사람',
+        '도보',
+        '돌아다니기',
+        '보행자',
+        '산책',
+        '오른쪽을',
+        '워킹',
+        '하이킹',
+        '향한'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        '걷는 여자: 오른쪽을 향한',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        '걷기',
+        '걷는 사람',
+        '걷는 여자',
+        '걸어가는 사람',
+        '도보',
+        '돌아다니기',
+        '보행자',
+        '산책',
+        '오른쪽을',
+        '워킹',
+        '하이킹',
+        '향한'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        '보행자: 오른쪽을 향한',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        '걷기',
+        '걷는 남자',
+        '걷는 사람',
+        '걸어가는 사람',
+        '돌아다니기',
+        '보행자',
+        '보행자용',
+        '산책',
+        '오른쪽을',
+        '하이크',
+        '하이킹',
+        '향한'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        '서 있는 남자',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        '남자',
+        '서 있는'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        '서 있는 여자',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        '서 있는',
+        '여자'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        '서 있는 사람',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        '서 있는'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        '무릎을 꿇은 남자',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        '남자',
+        '무릎을 꿇은'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        '무릎을 꿇은 여자',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        '무릎을 꿇은',
+        '여자'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        '무릎을 꿇은 사람',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        '무릎을 꿇은'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        '무릎을 꿇은 남자: 오른쪽을 향한',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        '남자',
+        '무릎을 꿇은',
+        '무릎을 꿇은 남자',
+        '오른쪽을',
+        '향한'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        '무릎을 꿇은 여자: 오른쪽을 향한',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        '무릎을 꿇은',
+        '무릎을 꿇은 여자',
+        '여자',
+        '오른쪽을',
+        '향한'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        '무릎을 꿇은 사람: 오른쪽을 향한',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        '무릎을 꿇은',
+        '무릎을 꿇은 사람',
+        '오른쪽을',
+        '향한'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        '지팡이를 든 남자',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        '남자',
+        '시각장애',
+        '접근성',
+        '지팡이를 든 남자 시각장애인'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        '지팡이를 든 여자',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        '시각장애',
+        '여자',
+        '접근성',
+        '지팡이를 든 여자 시각장애인'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        '지팡이를 든 사람',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        '시각장애',
+        '접근성'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        '지팡이를 든 남자: 오른쪽을 향한',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        '남자',
+        '시각장애',
+        '오른쪽을',
+        '접근성',
+        '지팡이를 든 남자',
+        '지팡이를 든 남자 시각장애인',
+        '향한'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        '지팡이를 든 여자: 오른쪽을 향한',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        '시각장애',
+        '여자',
+        '오른쪽을',
+        '접근성',
+        '지팡이를 든 여자',
+        '지팡이를 든 여자 시각장애인',
+        '향한'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        '지팡이를 든 사람: 오른쪽을 향한',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        '시각장애',
+        '오른쪽을',
+        '접근성',
+        '지팡이를 든 사람',
+        '향한'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        '전동 휠체어를 탄 남자',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        '남자',
+        '접근성',
+        '휠체어'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        '전동 휠체어를 탄 여자',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '접근성',
+        '휠체어'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        '전동 휠체어를 탄 사람',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        '전동 휠체어',
+        '접근성'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        '전동 휠체어를 탄 남자: 오른쪽을 향한',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        '남자',
+        '오른쪽을',
+        '전동 휠체어를 탄 남자',
+        '접근성',
+        '향한',
+        '휠체어'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        '전동 휠체어를 탄 여자: 오른쪽을 향한',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '오른쪽을',
+        '전동 휠체어를 탄 여자',
+        '접근성',
+        '향한',
+        '휠체어'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        '전동 휠체어를 탄 사람: 오른쪽을 향한',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        '오른쪽을',
+        '전동 휠체어',
+        '전동 휠체어를 탄 사람',
+        '접근성',
+        '향한'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        '수동 휠체어를 탄 남자',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        '남자',
+        '접근성',
+        '휠체어'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        '수동 휠체어를 탄 여자',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '접근성',
+        '휠체어'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        '수동 휠체어를 탄 사람',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        '수동 휠체어',
+        '접근성'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        '수동 휠체어를 탄 남자: 오른쪽을 향한',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        '남자',
+        '수동 휠체어를 탄 남자',
+        '오른쪽을',
+        '접근성',
+        '향한',
+        '휠체어'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        '수동 휠체어를 탄 여자: 오른쪽을 향한',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '수동 휠체어를 탄 여자',
+        '여자',
+        '오른쪽을',
+        '접근성',
+        '향한',
+        '휠체어'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        '수동 휠체어를 탄 사람: 오른쪽을 향한',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        '수동 휠체어',
+        '수동 휠체어를 탄 사람',
+        '오른쪽을',
+        '접근성',
+        '향한'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        '토끼 귀를 쓰고 춤추는 남자들',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        '귀',
+        '남자',
+        '댄서',
+        '두 남자',
+        '토끼',
+        '파티'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        '토끼 귀를 쓰고 춤추는 여자들',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        '단짝',
+        '댄서',
+        '더블',
+        '바니걸',
+        '베스트프렌드',
+        '베프',
+        '소울메이트',
+        '쌍둥이',
+        '짝꿍',
+        '토끼 귀',
+        '파티'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        '토끼 귀를 쓰고 춤추는 사람들',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        '단짝',
+        '댄서',
+        '더블',
+        '바니걸',
+        '베스트프렌드',
+        '베프',
+        '소울메이트',
+        '쌍둥이',
+        '짝꿍',
+        '토끼 귀',
+        '파티'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        '공중에 떠 있는 정장 입은 남자',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        '공중부양',
+        '남자',
+        '비즈니스',
+        '정장'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        '사우나 하는 남자',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        '데이 스파',
+        '럭셔리',
+        '목욕',
+        '사우나',
+        '스파',
+        '휴식',
+        '휴양'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        '사우나 하는 여자',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        '데이 스파',
+        '럭셔리',
+        '목욕',
+        '사우나',
+        '스파',
+        '휴식',
+        '휴양'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        '사우나 하는 사람',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        '데이 스파',
+        '럭셔리',
+        '목욕',
+        '사우나',
+        '스파',
+        '휴식',
+        '휴양'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        '손을 잡고 있는 남녀',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        '남녀 커플',
+        '데이트',
+        '모두',
+        '바람',
+        '사랑하는',
+        '연애',
+        '연인',
+        '친구',
+        '커플'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        '손을 잡고 있는 두 명의 남자',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        '게이',
+        '꼭 잡은',
+        '남성 커플',
+        '남자',
+        '데이트',
+        '동성 연인',
+        '동성 커플',
+        '모두',
+        '별자리',
+        '사랑에 빠진',
+        '성소수자',
+        '손',
+        '손을 잡고 있는 게이 커플',
+        '쌍둥이',
+        '연애',
+        '친구',
+        '친구들',
+        '커플',
+        '퀴어'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        '손을 잡고 있는 두 명의 여자',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        '꼭 잡은',
+        '데이트',
+        '동성 연인',
+        '동성 커플',
+        '딸들',
+        '베스트프렌드',
+        '성소수자',
+        '손을 잡고 있는 레즈비언 커플',
+        '여성 커플',
+        '여자',
+        '연애',
+        '우정',
+        '자매',
+        '절친',
+        '친구',
+        '친구들',
+        '친한'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        '손을 잡고 있는 두 명의 사람',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        '사람',
+        '손',
+        '손을 잡고',
+        '커플'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        '가족: 성인, 성인, 아이',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        '가족',
+        '성인',
+        '아이'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        '가족: 남자 여자 남자 아이',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        '가족: 남자 여자 여자 아이',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        '가족: 남자 남자 남자 아이',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        '가족: 남자 남자 여자 아이',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        '가족: 여자 여자 남자 아이',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        '가족: 여자 여자 여자 아이',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        '가족: 성인, 성인, 아이, 아이',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        '가족',
+        '성인',
+        '아이'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        '가족: 남자 여자 여자 아이 남자 아이',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        '가족: 남자 여자 남자 아이 남자 아이',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        '가족: 남자 여자 여자 아이 여자 아이',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        '가족: 남자 남자 여자 아이 남자 아이',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        '가족: 남자 남자 남자 아이 남자 아이',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        '가족: 남자 남자 여자 아이 여자 아이',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        '가족: 여자 여자 여자 아이 남자 아이',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        '가족: 여자 여자 남자 아이 남자 아이',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        '가족: 여자 여자 여자 아이 여자 아이',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        '가족: 성인, 아이',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        '가족',
+        '성인',
+        '아이'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        '가족: 남자 남자 아이',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        '가족: 남자 여자 아이',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        '가족: 여자 여자 아이',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        '가족: 남자 여자 아이 여자 아이',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        '가족: 성인, 아이, 아이',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        '가족',
+        '성인',
+        '아이'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        '가족: 남자 남자 아이 남자 아이',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        '가족: 남자 여자 아이 남자 아이',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        '가족',
+        '남자',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자 아이'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        '가족: 여자 남자 아이',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        '가족: 여자 남자 아이 남자 아이',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        '가족: 여자 여자 아이 남자 아이',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '남자 아이',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        '가족: 여자 여자 아이 여자 아이',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        '가족',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마',
+        '여자'
+    ],
+    '👪': [
+        '가족',
+        ':family:',
+        'Families',
+        'child',
+        '사람들',
+        '아빠',
+        '아이',
+        '엄마'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        '연인',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        '기념일',
+        '로맨스',
+        '사랑',
+        '연애',
+        '연애 중',
+        '커플',
+        '키스',
+        '하트',
+        '하트가 있는 연인'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        '연인: 여자 남자',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        '기념일',
+        '남자',
+        '로맨스',
+        '사랑',
+        '여자',
+        '연애',
+        '연애 중',
+        '연인',
+        '커플',
+        '키스',
+        '하트',
+        '하트가 있는 연인'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        '연인: 남자 남자',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        '기념일',
+        '남자',
+        '로맨스',
+        '사랑',
+        '연애',
+        '연애 중',
+        '연인',
+        '커플',
+        '키스',
+        '하트',
+        '하트가 있는 연인'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        '연인: 여자 여자',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        '기념일',
+        '로맨스',
+        '사랑',
+        '여자',
+        '연애',
+        '연애 중',
+        '연인',
+        '커플',
+        '키스',
+        '하트',
+        '하트가 있는 연인'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        '키스',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        '기념일',
+        '데이트',
+        '로맨스',
+        '사랑',
+        '연애',
+        '연인',
+        '커플',
+        '하트'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        '키스: 여자 남자',
+        ':man_and_woman_kissing:',
+        '기념일',
+        '남자',
+        '데이트',
+        '로맨스',
+        '사랑',
+        '여자',
+        '연애',
+        '연인',
+        '커플',
+        '키스',
+        '하트'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        '키스: 남자 남자',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        '기념일',
+        '남자',
+        '데이트',
+        '로맨스',
+        '사랑',
+        '연애',
+        '연인',
+        '커플',
+        '키스',
+        '하트'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        '키스: 여자 여자',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        '기념일',
+        '데이트',
+        '로맨스',
+        '사랑',
+        '여자',
+        '연애',
+        '연인',
+        '커플',
+        '키스',
+        '하트'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        '마사지 받는 남자',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        '관자놀이',
+        '두통',
+        '마사지',
+        '살롱',
+        '얼굴',
+        '완화',
+        '지압'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        '마사지 받는 여자',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        '관자놀이',
+        '두통',
+        '마사지',
+        '살롱',
+        '얼굴',
+        '완화',
+        '지압'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        '마사지 받는 사람',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        '경락',
+        '골치아픔',
+        '긴장',
+        '두통',
+        '마사지',
+        '마사지를 받는 사람',
+        '매끈',
+        '살롱',
+        '스파',
+        '얼굴',
+        '요법',
+        '이완',
+        '치료',
+        '테라피',
+        '트리트먼트'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        '남자 헤어컷',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        '가위',
+        '머리카락 자르는 남자',
+        '미용',
+        '미용실',
+        '뷰티',
+        '스타일',
+        '헤어컷'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        '여자 헤어컷',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        '가위',
+        '머리카락 자르는 여자',
+        '미용',
+        '미용실',
+        '뷰티',
+        '스타일',
+        '헤어컷'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        '헤어컷',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        '가위와 빗',
+        '머리 깎기',
+        '머리 손질',
+        '머리 정돈',
+        '머리카락',
+        '머리카락 자름',
+        '머리카락을 자르는 사람',
+        '미용',
+        '미용실',
+        '뷰티',
+        '스타일',
+        '이발',
+        '이발소',
+        '헤어스타일'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        '침대에 누운 사람',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        '굿밤',
+        '낮잠',
+        '안녕히 주무세요',
+        '잘 시간',
+        '잘자',
+        '잠',
+        '침대',
+        '쿨쿨쿨',
+        '피곤',
+        '호텔'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        '목욕하는 사람',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,1106 +5247,2020 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        '목욕',
+        '욕조'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        '트롤',
+        ':troll:',
+        '괴물',
+        '동화',
+        '몬스터',
+        '트롤링',
+        '판타지'
     ],
     '👺': [
-        'Goblin',
+        '코주부 도깨비 가면',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        '가면',
+        '도깨비',
+        '동화',
+        '몬스터',
+        '심술궂은',
+        '얼굴',
+        '일본',
+        '코주부 도깨비',
+        '판타지',
+        '화난'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        '활짝 웃는 고양이 얼굴',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        '고양이',
+        '동물',
+        '벌린',
+        '얼굴',
+        '입',
+        '입벌리고 활짝 웃는 고양이'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        '미소 짓는 눈으로 활짝 웃는 고양이 얼굴',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        '고양이',
+        '동물',
+        '미소',
+        '얼굴'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        '기쁨의 눈물을 흘리는 고양이 얼굴',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        '고양이',
+        '기뻐하면서 우는 고양이',
+        '기쁨',
+        '기쁨의 눈물',
+        '눈물',
+        '동물',
+        '웃음'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        '하트 눈 고양이 얼굴',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        '고양이',
+        '눈',
+        '동물',
+        '사랑',
+        '사랑에 빠진 고양이',
+        '얼굴',
+        '하트',
+        '하트모양 눈으로 미소짓는 고양이 얼굴'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        '썩소 짓는 고양이',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        '고소하다는 웃음 짓는 고양이',
+        '고양이',
+        '동물',
+        '쌤통',
+        '아이러니한',
+        '얼굴'
     ],
     '😽': [
-        'Kissing Cat',
+        '키스하는 고양이 얼굴',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        '고양이',
+        '눈',
+        '눈 감고 뽀뽀하는 고양이',
+        '동물',
+        '뽀뽀',
+        '키스'
     ],
     '🙀': [
-        'Weary Cat',
+        '절규하는 고양이 얼굴',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        '고양이',
+        '놀람',
+        '동물',
+        '맙소사',
+        '얼굴',
+        '오'
     ],
     '😿': [
-        'Crying Cat',
+        '울고 있는 고양이 얼굴',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        '고양이',
+        '눈물',
+        '눈물 흘리는 고양이',
+        '동물',
+        '슬픈',
+        '울고 있는 고양이',
+        '훌쩍'
     ],
     '😾': [
-        'Pouting Cat',
+        '뾰로통한 고양이 얼굴',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        '고양이',
+        '동물',
+        '토라진',
+        '토라짐'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        '눈을 가리고 있는 원숭이',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        '금지',
+        '금지된',
+        '나쁜것은 보지도 말라',
+        '동물',
+        '맙소사',
+        '무서운',
+        '보다',
+        '볼수 없음',
+        '부끄러워',
+        '비밀',
+        '손으로 눈을 가린 원숭이',
+        '아니',
+        '아무것도 안 보려는 원숭이',
+        '악마',
+        '얼굴',
+        '오마이갓',
+        '원숭이',
+        '제스처'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        '귀를 막고 있는 원숭이',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        '금지',
+        '나쁜것은 듣지도 말라',
+        '동물',
+        '듣기',
+        '비밀',
+        '손으로 귀를 가린 원숭이',
+        '쉿',
+        '악마',
+        '원숭이',
+        '제스처'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        '입을 막고 있는 원숭이',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        '금지',
+        '나쁜것은 말하지도 말라',
+        '말하다',
+        '비밀',
+        '손으로 입을 가린 원숭이',
+        '악마',
+        '얼굴',
+        '웁스',
+        '원숭이',
+        '제스처',
+        '조용한'
     ],
     '🐵': [
-        'Monkey Face',
+        '원숭이 얼굴',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        '동물',
+        '바나나',
+        '얼굴',
+        '원숭이',
+        '원숭이띠'
     ],
     '🐒': [
-        'Monkey',
+        '원숭이',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        '동물'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        '고릴라',
+        ':gorilla:',
+        '동물'
     ],
     '🐶': [
-        'Dog Face',
+        '강아지 얼굴',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        '강아지',
+        '개',
+        '개띠',
+        '동물',
+        '사랑스러운',
+        '애완동물'
     ],
     '🐕': [
-        'Dog',
+        '개',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        '강아지',
+        '동물',
+        '멍멍이',
+        '애완동물'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        '안내견',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        '시각장애',
+        '안내',
+        '접근성'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        '보조견',
+        ':service_dog:',
+        '개',
+        '보조',
+        '서비스',
+        '접근성'
     ],
     '🐩': [
-        'Poodle',
+        '푸들',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        '강아지',
+        '개',
+        '동물',
+        '멍멍이',
+        '복실복실한'
     ],
     '🐺': [
-        'Wolf',
+        '늑대 얼굴',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '늑대',
+        '동물',
+        '얼굴'
     ],
     '🦊': [
-        'Fox',
+        '여우 얼굴',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        '동물',
+        '얼굴',
+        '여우'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        '너구리',
+        ':raccoon:',
+        '동물',
+        '라쿤',
+        '장난기 있는',
+        '호기심'
     ],
     '🐱': [
-        'Cat Face',
+        '고양이 얼굴',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        '고양이',
+        '동물',
+        '새끼 고양이',
+        '애완동물',
+        '얼굴',
+        '키티'
     ],
     '🐈': [
-        'Cat',
+        '고양이',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        '괭이',
+        '냐옹이',
+        '동물',
+        '새끼 고양이',
+        '애완동물',
+        '야옹이',
+        '집사'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        '검은 고양이',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        '검은',
+        '고양이',
+        '고양이 같은',
+        '동물',
+        '불길한',
+        '불행',
+        '야옹',
+        '할로윈',
+        '핼러윈'
     ],
     '🦁': [
-        'Lion',
+        '사자 얼굴',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        '갈기',
+        '동물',
+        '레오',
+        '사자',
+        '사자자리',
+        '사파리',
+        '알파',
+        '얼굴',
+        '으르렁거리는',
+        '힘이 센'
     ],
     '🐯': [
-        'Tiger Face',
+        '호랑이 얼굴',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        '동물',
+        '얼굴',
+        '포식자',
+        '호랑이',
+        '호랑이띠'
     ],
     '🐅': [
-        'Tiger',
+        '호랑이',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        '동물',
+        '동물원',
+        '큰 고양이과 동물',
+        '타이거',
+        '포식자'
     ],
     '🐆': [
-        'Leopard',
+        '표범',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        '동물',
+        '동물원',
+        '레오파드',
+        '큰 고양이과 동물',
+        '포식자'
     ],
     '🐴': [
-        'Horse Face',
+        '말 얼굴',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        '농장',
+        '동물',
+        '마장마술',
+        '말',
+        '말띠',
+        '얼굴'
     ],
     '🐎': [
-        'Horse',
+        '말',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        '경마',
+        '동물',
+        '레이스',
+        '레이싱',
+        '벨몬트 스테이크',
+        '승마',
+        '켄터키 더비',
+        '트리플 크라운'
     ],
     '🦄': [
-        'Unicorn',
+        '유니콘 얼굴',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        '얼굴',
+        '유니콘'
     ],
     '🦓': [
-        'Zebra',
+        '얼룩말',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        '줄무늬'
     ],
     '🦌': [
-        'Deer',
+        '사슴',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        '동물'
     ],
     '🐮': [
-        'Cow Face',
+        '소 얼굴',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        '농장',
+        '동물',
+        '소',
+        '소띠',
+        '우유',
+        '음메'
     ],
     '🐂': [
-        'Ox',
+        '소',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        '농장',
+        '동물',
+        '별자리',
+        '황소',
+        '황소자리'
     ],
     '🐃': [
-        'Water Buffalo',
+        '물소',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        '동물',
+        '동물원',
+        '버팔로',
+        '소'
     ],
     '🐄': [
-        'Cow',
+        '젖소',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        '농장',
+        '동물',
+        '소',
+        '우유',
+        '음메'
     ],
     '🐷': [
-        'Pig Face',
+        '돼지 얼굴',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        '농장',
+        '동물',
+        '돼지',
+        '돼지고기',
+        '돼지띠',
+        '베이컨',
+        '윌버'
     ],
     '🐖': [
-        'Pig',
+        '돼지',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        '꿀꿀이',
+        '농장',
+        '동물',
+        '돼지고기',
+        '베이컨',
+        '암퇘지'
     ],
     '🐗': [
-        'Boar',
+        '멧돼지',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        '동물',
+        '돼지',
+        '피그'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        '돼지코',
+        ':pig_nose:',
+        '꿀꿀',
+        '농장',
+        '동물',
+        '얼굴',
+        '주둥이',
+        '코'
     ],
     '🐏': [
-        'Ram',
+        '숫양',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        '동물',
+        '동물원',
+        '별자리',
+        '양자리'
     ],
     '🐑': [
-        'Ewe',
+        '양',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        '농장',
+        '동물',
+        '매~',
+        '복실복실한',
+        '새끼 양',
+        '암양',
+        '울'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        '염소',
+        ':goat:',
+        '농장',
+        '동물',
+        '별자리',
+        '염소자리',
+        '우유'
     ],
     '🐪': [
-        'Camel',
+        '낙타',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        '단봉 낙타',
+        '동물',
+        '사막',
+        '혹'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        '쌍봉 낙타',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        '낙타',
+        '동물',
+        '쌍봉',
+        '혹'
     ],
     '🦙': [
-        'Llama',
+        '라마',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        '과나코',
+        '동물',
+        '비큐나',
+        '알파카',
+        '울'
     ],
     '🦒': [
-        'Giraffe',
+        '기린',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        '동물',
+        '얼룩',
+        '점'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        '코끼리',
+        ':elephant:',
+        '동물'
     ],
     '🦏': [
-        'Rhinoceros',
+        '코뿔소',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        '동물'
     ],
     '🦛': [
-        'Hippopotamus',
+        '하마',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        '동물'
     ],
     '🐭': [
-        'Mouse Face',
+        '쥐 얼굴',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        '동물',
+        '얼굴',
+        '쥐',
+        '쥐띠'
     ],
     '🐁': [
-        'Mouse',
+        '생쥐',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        '동물',
+        '마우스',
+        '쥐',
+        '흰쥐'
     ],
     '🐀': [
-        'Rat',
+        '쥐',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        '동물',
+        '생쥐'
     ],
     '🐹': [
-        'Hamster',
+        '햄스터 얼굴',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        '동물',
+        '애완동물',
+        '얼굴',
+        '햄스터'
     ],
     '🐰': [
-        'Rabbit Face',
+        '토끼 얼굴',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        '동물',
+        '버니',
+        '애완동물',
+        '얼굴',
+        '토끼',
+        '토끼띠'
     ],
     '🐇': [
-        'Rabbit',
+        '토끼',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        '동물',
+        '버니',
+        '애완동물',
+        '토깽이'
     ],
     '🐿️': [
-        'Chipmunk',
+        '얼룩다람쥐',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        '다람쥐'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        '고슴도치',
+        ':hedgehog:',
+        '가시',
+        '뾰족뾰족'
     ],
     '🦇': [
-        'Bat',
+        '박쥐',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        '동물',
+        '뱀파이어'
     ],
     '🐻': [
-        'Bear',
+        '곰 얼굴',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        '곰',
+        '곰돌이',
+        '꿀',
+        '동물',
+        '으르렁거리는',
+        '회색곰'
     ],
     '🐨': [
-        'Koala',
+        '코알라',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        '동물',
+        '오스트레일리아',
+        '유대목',
+        '호주'
     ],
     '🐼': [
-        'Panda',
+        '판다 얼굴',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        '대나무',
+        '동물',
+        '얼굴',
+        '판다',
+        '판다곰'
     ],
     '🦘': [
-        'Kangaroo',
+        '캥거루',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        '동물',
+        '새끼 캥거루',
+        '유대목 동물',
+        '점프',
+        '호주'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        '오소리',
+        ':badger:',
+        '동물',
+        '벌꿀오소리',
+        '심술쟁이'
     ],
     '🦃': [
-        'Turkey',
+        '칠면조',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        '새',
+        '추수감사절',
+        '터키'
     ],
     '🐔': [
-        'Chicken',
+        '닭',
         ':chicken:',
-        'Hen'
+        'Hen',
+        '동물',
+        '암탉',
+        '치킨'
     ],
     '🐓': [
-        'Cock',
+        '수탉',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        '동물',
+        '새',
+        '조류'
     ],
     '🐣': [
-        'Hatching Chick',
+        '알에서 깬 병아리',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        '갓 태어난 병아리',
+        '계란',
+        '동물',
+        '병아리',
+        '새끼',
+        '조류'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        '달걀',
+        ':egg:',
+        '계란',
+        '식품',
+        '음식'
     ],
     '🐤': [
-        'Baby Chick',
+        '병아리',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        '동물',
+        '아기 병아리',
+        '조류'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        '정면을 향해 날개를 편 병아리',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        '갓태어난',
+        '동물',
+        '병아리',
+        '아기'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        '새',
+        ':bird:',
+        '동물',
+        '조류',
+        '조류학'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        '펭귄',
+        ':penguin:',
+        '남극',
+        '동물',
+        '새',
+        '조류'
     ],
     '🕊️': [
-        'Dove',
+        '비둘기',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        '날다',
+        '새',
+        '조류',
+        '평화'
     ],
     '🦅': [
-        'Eagle',
+        '독수리',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        '동물',
+        '새',
+        '조류'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        '오리',
+        ':Duck:',
+        '동물',
+        '새',
+        '조류'
     ],
     '🦢': [
-        'Swan',
+        '백조',
         ':swan:',
-        ':white:'
+        ':white:',
+        '동물',
+        '못난 아기 오리',
+        '새끼 백조',
+        '조류'
     ],
     '🦉': [
-        'Owl',
+        '부엉이',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        '새',
+        '올빼미',
+        '조류',
+        '현명한'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        '공작',
+        ':peacock:',
+        '뽐내는',
+        '수컷 공작',
+        '조류',
+        '화려한'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        '앵무새',
+        ':parrot:',
+        '말하는 새',
+        '조류',
+        '해적'
     ],
     '🐸': [
-        'Frog',
+        '개구리 얼굴',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        '개구리',
+        '동물',
+        '얼굴'
     ],
     '🐊': [
-        'Crocodile',
+        '악어',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        '동물',
+        '동물원',
+        '크로커다일'
     ],
     '🐢': [
-        'Turtle',
+        '거북이',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        '거북',
+        '동물'
     ],
     '🦎': [
-        'Lizard',
+        '도마뱀',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        '동물',
+        '파충류'
     ],
     '🐍': [
-        'Snake',
+        '뱀',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        '동물',
+        '뱀주인자리',
+        '별자리'
     ],
     '🐲': [
-        'Dragon Face',
+        '용 얼굴',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        '동물',
+        '동화',
+        '드래곤',
+        '용',
+        '용띠'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        '용',
+        ':dragon:',
+        '기사',
+        '동물',
+        '동화',
+        '드래곤'
     ],
     '🦕': [
-        'Sauropod',
+        '초식 공룡',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        '공룡',
+        '뇌룡',
+        '디플로도쿠스',
+        '브라키오사우루스',
+        '브론토사우루스'
     ],
     '🦖': [
-        'T-Rex',
+        '티라노사우루스',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'T 렉스',
+        '공룡',
+        '티라노사우르스 렉스',
+        '티렉스'
     ],
     '🐳': [
-        'Spouting Whale',
+        '물 뿜는 고래',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        '고래',
+        '동물',
+        '바다',
+        '얼굴',
+        '콸콸',
+        '해변'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        '고래',
+        ':whale:',
+        '동물',
+        '바다',
+        '해변'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        '돌고래',
+        ':dolphin:',
+        '동물',
+        '바다',
+        '지느러미',
+        '해변'
+    ],
+    '🫍': [
+        '범고래',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        '고래',
+        '바다',
+        '해양'
     ],
     '🐟': [
-        'Fish',
+        '물고기',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        '낚시',
+        '동물',
+        '물고기자리',
+        '별자리',
+        '생선',
+        '저녁식사'
     ],
     '🐠': [
-        'Tropical Fish',
+        '열대어',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        '동물',
+        '물고기',
+        '열대지방'
     ],
     '🐡': [
-        'Blowfish',
+        '복어',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        '동물',
+        '물고기'
     ],
     '🦈': [
-        'Shark',
+        '상어',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        '동물',
+        '물고기',
+        '바다생물',
+        '어류'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        '문어',
+        ':octopus:',
+        '동물',
+        '바다',
+        '생물'
     ],
     '🐚': [
-        'Spiral Shell',
+        '달팽이집',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        '달팽이 껍질',
+        '동물',
+        '소라',
+        '소라고둥',
+        '조개껍데기'
     ],
     '🐌': [
-        'Snail',
+        '달팽이',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        '동물',
+        '슬러그',
+        '에스카르고',
+        '자연',
+        '정원'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        '나비',
+        ':butterfly:',
+        '곤충',
+        '날개',
+        '이쁜'
     ],
     '🐛': [
-        'Bug',
+        '송충이',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        '곤충',
+        '동물',
+        '벌레',
+        '정원'
     ],
     '🐜': [
-        'Ant',
+        '개미',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        '곤충',
+        '동물',
+        '벌레',
+        '정원'
     ],
     '🐝': [
-        'Honeybee',
+        '꿀벌',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '곤충',
+        '꿀',
+        '동물',
+        '벌',
+        '범블비',
+        '봄',
+        '자연'
     ],
     '🐞': [
-        'Lady Beetle',
+        '무당벌레',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        '동물',
+        '딱정벌레',
+        '벌레',
+        '자연'
     ],
     '🦗': [
-        'Cricket',
+        '귀뚜라미',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        '곤충',
+        '동물',
+        '메뚜기',
+        '메뚜기류',
+        '벌레'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        '거미',
+        ':spider:',
+        '곤충',
+        '벌레',
+        '스파이더'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        '전갈',
+        ':scorpion:',
+        '별자리',
+        '스콜피온',
+        '전갈자리'
     ],
     '🦟': [
-        'Mosquito',
+        '모기',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        '말라리아',
+        '물기',
+        '바이러스',
+        '벌레',
+        '병균',
+        '열'
     ],
     '🦀': [
-        'Crab',
+        '꽃게',
         ':crab:',
-        ':red:'
+        ':red:',
+        '게',
+        '게자리',
+        '별자리',
+        '크랩'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        '바닷가재',
+        ':lobster:',
+        '가재',
+        '동물',
+        '랍스터',
+        '비스크',
+        '집게발',
+        '해산물'
     ],
     '🦐': [
-        'Shrimp',
+        '새우',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        '갑각류',
+        '바다생물',
+        '식품',
+        '음식',
+        '작은'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        '오징어',
+        ':squid:',
+        '동물',
+        '식품',
+        '연체동물',
+        '음식'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        '오랑우탄',
+        ':orangutan:',
+        '동물',
+        '원숭이',
+        '유인원'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        '나무늘보',
+        ':sloth:',
+        '게으른',
+        '느린'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        '수달',
+        ':otter:',
+        '낚시',
+        '물고기 사냥',
+        '장난꾸러기'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        '스컹크',
+        ':skunk:',
+        '냄새가 고약한',
+        '냄새나는',
+        '동물'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        '들소',
+        ':bison:',
+        '동물',
+        '떼',
+        '물소',
+        '바이슨'
     ],
     '🦣': [
-        'Mammoth',
+        '매머드',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        '동물',
+        '맘모스',
+        '멸종',
+        '상아',
+        '큰',
+        '털복숭이 맘모스',
+        '털북숭이'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        '비버',
+        ':beaver:',
+        '댐',
+        '동물',
+        '이빨'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        '북극곰',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        '곰',
+        '동물',
+        '백곰',
+        '북극',
+        '흰곰'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        '도도새',
+        ':dodo:',
+        '동물',
+        '멸종',
+        '모리셔스',
+        '새',
+        '큰 새'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        '물개',
+        ':seal:',
+        '동물',
+        '바다',
+        '바다사자',
+        '해양'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        '딱정벌레',
+        ':beetle:',
+        '곤충',
+        '동물',
+        '벌레',
+        '비틀'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        '바퀴벌레',
+        ':cockroach:',
+        '곤충',
+        '동물',
+        '벌레',
+        '징그러운',
+        '해충'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        '파리',
+        ':fly:',
+        '구더기',
+        '동물',
+        '부패',
+        '질병',
+        '해충'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        '지렁이',
+        ':worm:',
+        '기생충',
+        '동물',
+        '벌레',
+        '환형동물'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        '홍학',
+        ':flamingo:',
+        '열대',
+        '플라밍고'
     ],
     '🪹': [
-        'Empty Nest',
+        '빈 둥지',
         ':empty_nest:',
         'Birds',
-        '홈'
+        '홈',
+        '나뭇가지',
+        '네스트',
+        '둥지',
+        '새둥우리',
+        '집'
     ],
     '🪺': [
-        'Nest with Eggs',
+        '알이 들어 있는 둥지',
         ':nest_with_eggs:',
         'Birds',
-        '홈'
+        '홈',
+        '나뭇가지',
+        '둥지',
+        '새',
+        '새둥우리',
+        '새둥지',
+        '알'
     ],
     '🫏': [
-        'Donkey',
+        '당나귀',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        '고집불통',
+        '노새',
+        '동물',
+        '엉덩이',
+        '포유동물'
     ],
     '🫎': [
-        'Moose',
+        '무스',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        '가지진 뿔',
+        '동물',
+        '엘크',
+        '포유동물'
     ],
     '🪿': [
-        'Goose',
+        '거위',
         ':goose:',
-        ':white:'
+        ':white:',
+        '가금',
+        '꽥꽥',
+        '동물',
+        '무리',
+        '바보 같은',
+        '새',
+        '오리',
+        '조류'
     ],
     '🪼': [
-        'Jellyfish',
+        '해파리',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        '동물',
+        '따가워',
+        '무척추동물',
+        '바다',
+        '쏘는 동물',
+        '아야',
+        '젤리',
+        '촉수',
+        '침',
+        '플랑크톤',
+        '해양'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        '검은 새',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        '검정',
+        '까마귀',
+        '까악',
+        '동물',
+        '떼까마귀',
+        '부리',
+        '새',
+        '조류',
+        '큰까마귀'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        '불사조',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        '갱신',
+        '변화',
+        '부활',
+        '불사',
+        '불새',
+        '상승',
+        '영광',
+        '재생',
+        '재창조',
+        '재탄생',
+        '판타지',
+        '피닉스',
+        '환생'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        '화살이 꽂힌 하트',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        '데이트',
+        '로맨스',
+        '발렌타인',
+        '사랑',
+        '사랑스러움',
+        '사랑해',
+        '연애',
+        '큐피드',
+        '하트'
     ],
     '💝': [
-        'Heart with Ribbon',
+        '리본 달린 하트',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        '감정',
+        '기념일',
+        '리본',
+        '발렌타인 초콜렛 상자',
+        '사랑',
+        '사랑해',
+        '선물 상자',
+        '키스',
+        '하트'
     ],
     '💖': [
-        'Sparkling Heart',
+        '빛나는 하트',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        '감정',
+        '기쁨으로 가득찬 마음',
+        '두근거림',
+        '뽀뽀',
+        '뿅뿅',
+        '사랑',
+        '사랑의 기쁨',
+        '사랑해',
+        '설렘',
+        '아침',
+        '좋은 밤',
+        '키스',
+        '하트'
     ],
     '💗': [
-        'Growing Heart',
+        '커지는 하트',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        '감정',
+        '긴장',
+        '깊어지는 마음',
+        '깊어지는 사랑',
+        '맥박',
+        '무아',
+        '뽀뽀',
+        '사랑',
+        '사랑해',
+        '심장박동',
+        '커지는 마음',
+        '키스',
+        '하트',
+        '흥분함'
     ],
     '💓': [
-        'Beating Heart',
+        '두근거리는 하트',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        '감정',
+        '두근거리는 마음',
+        '두근두근',
+        '떨리는 마음',
+        '맥박',
+        '사랑',
+        '사랑해',
+        '심장',
+        '하트'
     ],
     '💞': [
-        'Revolving Hearts',
+        '회전하는 하트',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        '감정',
+        '귀여움',
+        '기념일',
+        '빙글빙글',
+        '사랑',
+        '사랑스러움',
+        '하트'
     ],
     '💕': [
-        'Two Hearts',
+        '하트 두 개',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        '감정',
+        '기념일',
+        '뽀뽀',
+        '사랑',
+        '사랑하는',
+        '사랑해',
+        '연애',
+        '연인',
+        '하트'
     ],
     '💟': [
-        'Heart Decoration',
+        '하트 장식',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        '보라색 하트',
+        '퍼플 하트',
+        '하얀색 하트',
+        '하트',
+        '화이트 하트'
     ],
     '❣️': [
-        'Heart Exclamation',
+        '하트 모양 느낌표',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        '느낌표',
+        '문장 부호',
+        '표시',
+        '하트'
     ],
     '💔': [
-        'Broken Heart',
+        '깨진 하트',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        '가슴이 아픈',
+        '감정',
+        '결별',
+        '슬픔',
+        '외로움',
+        '이별',
+        '이별의 고통',
+        '이별의 아픔',
+        '헤어짐'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        '낫고 있는 하트',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        '건강',
+        '치유',
+        '호전',
+        '회복',
+        '힐링'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        '불 난 하트',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        '마음',
+        '불타는 사랑',
+        '사랑',
+        '하트'
     ],
     '❤️': [
-        'I Love You',
+        '빨간색 하트',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        '감정',
+        '마음',
+        '사랑',
+        '하트'
     ],
     '🧡': [
-        'Orange Heart',
+        '주황색 하트',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        '오렌지색',
+        '오렌지색 하트'
     ],
     '💛': [
-        'Yellow Heart',
+        '노란색 하트',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        '감정',
+        '노란 하트',
+        '노란색',
+        '사랑',
+        '사랑해',
+        '심장',
+        '하트'
     ],
     '💚': [
-        'Green Heart',
+        '초록색 하트',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        '감정',
+        '그린',
+        '녹색 하트',
+        '로맨틱',
+        '사랑',
+        '사랑해',
+        '하트'
     ],
     '💙': [
-        'Blue Heart',
+        '파란색 하트',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '감정',
+        '로맨스',
+        '사랑',
+        '사랑해',
+        '파란 하트',
+        '파란색',
+        '하트'
     ],
     '💜': [
-        'Purple Heart',
+        '보라색 하트',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        '감정',
+        '사랑',
+        '사랑해',
+        '하트'
     ],
     '🖤': [
-        'Black Heart',
+        '검은색 하트',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        '검정',
+        '블랙',
+        '사악한',
+        '악',
+        '하트'
     ],
     '🤍': [
-        'White Heart',
+        '흰색 하트',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        '하트',
+        '흰색'
     ],
     '🤎': [
-        'Brown Heart',
+        '갈색 하트',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        '갈색',
+        '하트'
     ],
     '🩷': [
-        'Pink Heart',
+        '분홍색 하트',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        '귀여움',
+        '분홍색',
+        '사랑해',
+        '좋아해',
+        '하트'
     ],
     '🩵': [
-        'Light Blue Heart',
+        '밝은 파란색 하트',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '밝은 파란색',
+        '청록색',
+        '푸른',
+        '하늘색 하트',
+        '하트'
     ],
     '🩶': [
-        'Grey Heart',
+        '회색 하트',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '슬레이트색',
+        '은색',
+        '하트',
+        '회색'
     ],
     '💯': [
-        'Hundred Points',
+        '백점',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'A+',
+        '동의',
+        '득점',
+        '만점',
+        '자신 있는',
+        '점수',
+        '진실',
+        '진짜',
+        '최고점'
     ],
     '💬': [
-        'Speech Balloon',
+        '말풍선',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        '대화',
+        '대화창',
+        '만화',
+        '말',
+        '메시지',
+        '문자',
+        '풍선'
     ],
     '💭': [
-        'Thought Balloon',
+        '생각 풍선',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        '결심',
+        '구름',
+        '깨달음',
+        '꿈',
+        '만화',
+        '몽상',
+        '발명',
+        '버블',
+        '생각',
+        '풍선'
     ],
     '💤': [
-        'Zzz',
+        '졸림',
         ':zzz:',
         'Bedtime',
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        '만화',
+        '밤',
+        '수면',
+        '안녕히 주무세요',
+        '자고 있음',
+        '자는 중',
+        '잘자',
+        '코믹',
+        '쿨쿨'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        '스페이드',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        '게임',
+        '스페이드 모양',
+        '카드'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        '하트',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        '감정',
+        '게임',
+        '카드 게임',
+        '하트 모양'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        '다이아몬드',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        '게임',
+        '다이아몬드 무늬',
+        '카드'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        '클럽',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        '게임',
+        '카드 게임',
+        '클로바 무늬'
     ],
     '🏧': [
-        'ATM Sign',
-        ':atm_sign:',
         'ATM',
+        ':atm_sign:',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        '에이티엠',
+        '은행',
+        '자동화',
+        '현금',
+        '현금인출기'
     ],
     '🎧': [
-        'Headphone',
+        '헤드폰',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        '소리',
+        '음악 감상',
+        '이어버드',
+        '이어폰'
     ],
     '🎵': [
-        'Musical Note',
+        '음표',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        '소리',
+        '음악'
     ],
     '🎶': [
-        'Musical Notes',
+        '노래 음표',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        '소리',
+        '음악',
+        '음표'
     ],
     '🔔': [
-        'Bell',
+        '종',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        '교회',
+        '벨',
+        '소리',
+        '쉬는시간'
     ],
     '🔕': [
-        'Bell with Slash',
+        '음소거',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        '금지',
+        '벨',
+        '소리',
+        '소리 없음',
+        '안됨',
+        '조용한'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        '스피커',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        '부드러운',
+        '소리',
+        '소리 있음',
+        '스피커 소리 낮게'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        '스피커 소리 작게',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        '미디엄',
+        '소리',
+        '소리 작게',
+        '소리 작음',
+        '소리 줄이기',
+        '스피커 미디엄 소리'
     ],
     '🔊': [
-        'Speaker High Volume',
+        '스피커 소리 크게',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        '높게',
+        '소리',
+        '소리 큼',
+        '소리 키우기',
+        '음악',
+        '크게'
     ],
     '🔇': [
-        'Muted Speaker',
+        '무음',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        '소리',
+        '소리 끄기',
+        '소리 없는',
+        '소리 없음',
+        '스피커',
+        '음소거',
+        '음소거된 스피커',
+        '조용한'
     ],
     '📢': [
-        'Loudspeaker',
+        '확성기',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        '메가폰',
+        '연설',
+        '커뮤니케이션',
+        '크게'
     ],
     '⛔': [
-        'No Entry',
+        '진입 금지',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        '교통',
+        '금지',
+        '들어오지 마시오',
+        '실패',
+        '진입 금지 표시'
     ],
     '🚫': [
-        'Prohibited',
+        '금지',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +7268,1143 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        '들어오지 마시오',
+        '안됨',
+        '진입 금지 표시'
     ],
     '🚳': [
-        'No Bicycles',
+        '자전거 금지',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        '금지',
+        '바이크',
+        '안됨',
+        '자전거',
+        '자전거 주행 금지'
     ],
     '🚭': [
-        'No Smoking',
+        '금연 신호',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '금연',
+        '금연 구역',
+        '금연 구역 신호',
+        '금지',
+        '담배',
+        '안됨',
+        '흡연'
     ],
     '🚯': [
-        'No Littering',
+        '쓰레기 투기 금지',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '금지',
+        '쓰레기',
+        '쓰레기 투기'
     ],
     '🚱': [
-        'Non-Potable Water',
+        '마실 수 없는 물',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '금지',
+        '마른',
+        '마시지 마시오',
+        '마실 수 없는',
+        '물',
+        '섭취 금지',
+        '음료'
     ],
     '🚷': [
-        'No Pedestrians',
+        '보행자 금지',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        '금지',
+        '보행자 통행 금지',
+        '안됨'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        '성인용',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        '18금',
+        '18세',
+        '18세 이하 금지',
+        '금지',
+        '나이제한',
+        '미성년자',
+        '안됨'
     ],
     '📵': [
-        'No Mobile Phones',
+        '휴대전화 사용금지',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        '금지',
+        '모바일폰',
+        '셀폰',
+        '안됨',
+        '전화',
+        '전화 사용금지',
+        '폰',
+        '휴대전화 끄기'
     ],
     '☢️': [
-        'Radioactive',
+        '방사능',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        '방사선',
+        '위험',
+        '주의',
+        '표시'
     ],
     '☣️': [
-        'Biohazard',
+        '생물학적 위험',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        '바이오하자드',
+        '바이오해저드',
+        '표시'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        '위쪽 화살표',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '북쪽',
+        '상향 화살표',
+        '위쪽',
+        '화살표'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        '오른쪽 위 화살표',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '북동쪽',
+        '우상향 화살표',
+        '화살표'
     ],
     '➡️': [
-        'Right Arrow Button',
+        '우향 화살표',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '동쪽',
+        '오른쪽 화살표',
+        '화살표'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        '오른쪽 아래 화살표',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        '남동쪽',
+        '우하향 화살표',
+        '화살표'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        '아래쪽 화살표',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '남쪽',
+        '하향 화살표',
+        '화살표'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        '왼쪽 아래 화살표',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '남서쪽',
+        '좌하향 화살표',
+        '화살표'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        '좌향 화살표',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '서쪽',
+        '왼쪽 화살표',
+        '화살표'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        '왼쪽 위 화살표',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        '길찾기',
+        '북서쪽',
+        '좌상향 화살표',
+        '화살표'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        '위아래 방향 화살표',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        '상하향 화살표',
+        '위아래',
+        '화살표'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        '좌우 방향 화살표',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        '좌우',
+        '좌우향 화살표',
+        '화살표'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        '오른쪽에서 왼쪽으로 꺾는 화살표',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        '왼쪽으로 곡선으로 꺾어지는 화살표',
+        '왼쪽으로 꺾어지는 우향 화살표',
+        '좌회전',
+        '화살표'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        '왼쪽에서 오른쪽으로 꺾는 화살표',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        '오른쪽으로 곡선으로 꺾어지는 화살표',
+        '오른쪽으로 꺾어지는 좌향 화살표',
+        '우회전',
+        '화살표'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        '오른쪽에서 위로 꺾는 화살표',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        '위쪽으로 꺾어지는 우향 화살표',
+        '좌회전',
+        '화살표'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        '아래쪽으로 꺾어지는 우향 화살표',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        '아래',
+        '우회전',
+        '화살표'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        '시계 방향 화살표',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '새로고침',
+        '새로고침 표시',
+        '시계 방향',
+        '화살표'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        '반시계 방향 화살표',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '데자부',
+        '되감기',
+        '반대방향',
+        '반시계 방향',
+        '반시계 방향 화살표 버튼',
+        '화살표'
     ],
     '🔙': [
-        'Back Arrow',
+        '뒤로',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        '왼쪽 화살표',
+        '화살표'
     ],
     '🔚': [
-        'End Arrow',
+        '종료',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        '끝내기 화살표',
+        '화살표'
     ],
     '🔛': [
-        'On! Arrow',
+        '켜짐',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        '양쪽 방향 화살표',
+        '켜짐!',
+        '표시',
+        '화살표'
     ],
     '🔜': [
-        'Soon Arrow',
+        '곧',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'brb',
+        'omw',
+        '가는 중',
+        '곧 진행된다는 신호',
+        '곧 진행된다는 표시',
+        '곧 진행된다는 화살표',
+        '금방 돌아옴',
+        '화살표'
     ],
     '🔝': [
-        'Top Arrow',
+        '맨 위 화살표',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        '상단',
+        '위로 화살표',
+        '위쪽 화살표',
+        '위쪽으로',
+        '화살표'
     ],
     '🛐': [
-        'Place of Worship',
+        '예배공간',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        '기도',
+        '기도실',
+        '사원',
+        '예배',
+        '종교'
     ],
     '⚛️': [
-        'Atom Symbol',
+        '원자 기호',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        '무신론자',
+        '원자'
     ],
     '🕉️': [
-        'Om Symbol',
+        '옴',
         ':om_symbol:',
         'Om',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        '종교',
+        '힌두교'
     ],
     '✡️': [
-        'Star of David',
+        '다윗의 별',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        '다비드',
+        '다비드별',
+        '다윗',
+        '별',
+        '유대교',
+        '유대인',
+        '종교'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        '진리의 수레바퀴',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        '다르마',
+        '바퀴',
+        '불교',
+        '불교신자',
+        '수레바퀴',
+        '종교',
+        '진리'
     ],
     '☯️': [
-        'Yin Yang',
+        '음양',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        '도교',
+        '둘다',
+        '모두 아닌',
+        '삶',
+        '양',
+        '어려운',
+        '음',
+        '종교'
     ],
     '✝️': [
-        'Latin Cross',
+        '라틴 십자가',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        '기독교',
+        '십자가',
+        '종교',
+        '크리스찬'
     ],
     '☦️': [
-        'Orthodox Cross',
+        '전통적인 십자가',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        '기독교',
+        '십자가',
+        '정교회 십자가',
+        '종교',
+        '크리스천'
     ],
     '☪️': [
-        'Star and Crescent',
+        '초승달과 별',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        '라마단',
+        '무슬림',
+        '별',
+        '이슬람',
+        '종교',
+        '초승달'
     ],
     '☮️': [
-        'Peace Symbol',
+        '평화 기호',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        '평화',
+        '평화 상징',
+        '평화로운',
+        '힐링'
     ],
     '🕎': [
-        'Menorah',
+        '메노라',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        '유대교',
+        '유대인',
+        '종교',
+        '촛대'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        '육각 별',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        '별',
+        '운',
+        '유대교',
+        '유대인',
+        '육각형 별',
+        '점이 있는 육각 별'
     ],
     '🪯': [
-        'Khanda',
+        '칸다',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        '덕',
+        '승리',
+        '시크교',
+        '시크교 신자',
+        '종교',
+        '칼사',
+        '테그'
+    ],
+    '⏸️': [
+        '일시 정지 버튼',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        '더블',
+        '일시 정지',
+        '정지'
+    ],
+    '⏺️': [
+        '녹음/녹화 버튼',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        '기록',
+        '녹음',
+        '녹음 버튼',
+        '녹화',
+        '녹화 버튼',
+        '동그라미',
+        '원'
     ],
     '♈': [
-        'Aries',
+        '양자리',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '숫양',
+        '양'
     ],
     '♉': [
-        'Taurus',
+        '황소자리',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '황소'
     ],
     '♊': [
-        'Gemini',
+        '쌍둥이 자리',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '쌍둥이'
     ],
     '♋': [
-        'Cancer',
+        '게자리',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별자리',
+        '별점'
     ],
     '♌': [
-        'Leo',
+        '사자자리',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '사자'
     ],
     '♍': [
-        'Virgo',
+        '처녀자리',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '처녀'
     ],
     '♎': [
-        'Libra',
+        '천칭자리',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '저울',
+        '정의',
+        '천칭'
     ],
     '♏': [
-        'Scorpio',
+        '전갈자리',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '별점',
+        '스콜피온',
+        '전갈'
     ],
     '♐': [
-        'Sagittarius',
+        '사수자리',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '궁수',
+        '별',
+        '별자리',
+        '사수',
+        '활'
     ],
     '♑': [
-        'Capricorn',
+        '염소자리',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '별',
+        '별자리',
+        '염소'
     ],
     '♒': [
-        'Aquarius',
+        '물병자리',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '물',
+        '물병',
+        '별',
+        '별자리'
     ],
     '♓': [
-        'Pisces',
+        '물고기자리',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '물고기',
+        '별',
+        '별자리',
+        '별점'
     ],
     '⛎': [
-        'Ophiuchus',
+        '뱀주인자리',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '메신저',
+        '뱀',
+        '별자리'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        '다음 트랙 버튼',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        '다음 장면',
+        '다음 트랙',
+        '삼각형',
+        '화살표'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        '이전 트랙 버튼',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        '바로 전 트랙',
+        '삼각형',
+        '이전 노래',
+        '이전 장면',
+        '이전 트랙',
+        '직전 트랙',
+        '화살표'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        '재생 또는 일시 정지 버튼',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        '삼각형',
+        '오른쪽',
+        '일시 정지',
+        '재생',
+        '화살표'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        '랜덤 재생',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        '교차',
+        '엇갈린 화살표',
+        '트랙 랜덤 재생',
+        '화살표'
     ],
     '🔁': [
-        'Repeat Button',
+        '전곡 반복 재생',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '꼬리를 무는 화살표',
+        '반복',
+        '반복 버튼',
+        '시계방향',
+        '화살표'
     ],
     '🔂': [
-        'Repeat Single Button',
+        '한 곡 반복 재생',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        '꼬리를 무는 화살표와 숫자 1',
+        '시계방향',
+        '한 곡 반복 재생 버튼',
+        '한번',
+        '화살표'
     ],
     '▶️': [
-        'Play Button',
+        '재생 버튼',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        '삼각형',
+        '오른쪽',
+        '재생',
+        '플레이',
+        '화살표'
     ],
     '◀️': [
-        'Reverse Button',
+        '반대로 버튼',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        '되돌리기 버튼',
+        '반대',
+        '복귀',
+        '삼각형',
+        '화살표'
     ],
     '🔼': [
-        'Upwards Button',
+        '올리기 버튼',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        '삼각형',
+        '위쪽 삼각형',
+        '위쪽 삼각형 버튼'
     ],
     '🔽': [
-        'Downwards Button',
+        '내리기 버튼',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        '다운 버튼',
+        '삼각형',
+        '아래쪽 삼각형',
+        '아래쪽 삼각형 버튼'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        '빨리 감기 버튼',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '두 개',
+        '빨리 감기',
+        '앞으로',
+        '오른쪽 화살표 두 개',
+        '화살표'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        '되감기 버튼',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '되감기',
+        '두 개',
+        '빨리 되감기 버튼',
+        '왼쪽 화살표 두 개',
+        '화살표'
     ],
     '⏫': [
-        'Fast Up Button',
+        '빨리 올리기 버튼',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '고속상승 버튼',
+        '더블',
+        '위로',
+        '위쪽',
+        '화살표'
     ],
     '⏬': [
-        'Fast Down Button',
+        '빨리 내리기 버튼',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '급하강 버튼',
+        '더블',
+        '아래로',
+        '아래쪽 화살표',
+        '아랫쪽',
+        '화살표'
     ],
     '⏹️': [
-        'Stop Button',
+        '정지 버튼',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        '사각형',
+        '정지',
+        '중단',
+        '중지'
     ],
     '⏏️': [
-        'Eject Button',
+        '꺼냄 버튼',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        '꺼내기',
+        '꺼냄',
+        '추출'
     ],
     '🎦': [
-        'Cinema',
+        '영화',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        '극장',
+        '시네마',
+        '영화관'
     ],
     '📶': [
-        'Antenna Bars',
+        '안테나 신호',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        '막대',
+        '셀폰',
+        '신호 강도',
+        '안테나',
+        '전화',
+        '커뮤니케이션',
+        '휴대전화',
+        '휴대폰'
     ],
     '✖️': [
-        'Multiply',
+        '곱하기',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        'x',
+        '곱셈',
+        '곱셈기호',
+        '엑스',
+        '취소'
     ],
     '➕': [
-        'Plus',
+        '더하기',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '더하기 표시',
+        '두꺼운 더하기 표시',
+        '수학',
+        '플러스'
     ],
     '➖': [
-        'Minus',
+        '빼기',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '마이너스',
+        '빼기 표시',
+        '수학',
+        '진한 빼기 표시'
     ],
     '➗': [
-        'Divide',
+        '나누기',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '나누기 표시',
+        '수학',
+        '진한 나누기 표시'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        '등호 기호',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        '같음',
+        '답',
+        '동등',
+        '정답',
+        '평등'
     ],
     '♾️': [
-        'Infinity',
+        '무한',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        '뫼비우스',
+        '영원'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        '두 개의 느낌표',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        '느낌표',
+        '문장 부호',
+        '뱅뱅',
+        '부호'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        '느낌표와 물음표',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        '느낌표',
+        '문장 부호',
+        '물음표',
+        '부호',
+        '인테러뱅',
+        '질문'
     ],
     '❓': [
-        'Question Mark',
+        '빨간색 물음표',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        '문장 부호',
+        '물음',
+        '물음표',
+        '의문',
+        '질문'
     ],
     '❔': [
-        'White Question Mark',
+        '하얀색 물음표',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '문장 부호',
+        '물음',
+        '물음표',
+        '의문',
+        '질문'
     ],
     '❗': [
-        'Exclamation Mark',
+        '빨간색 느낌표',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '느낌표',
+        '문장 부포',
+        '부호'
     ],
     '❕': [
-        'White Exclamation Mark',
+        '하얀색 느낌표',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '!',
+        '느낌',
+        '느낌표',
+        '문장 부호',
+        '부호',
+        '하얀색 물음표 부호'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        '빨간색 정답 동그라미',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        '동그라미',
+        'ㅇ',
+        '원',
+        '크고 진한 동그라미'
     ],
     '☑️': [
-        'Check Box with Check',
+        '체크박스',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '완료',
+        '체크',
+        '체크상자',
+        '체크완료',
+        '체크표시된 투표란',
+        '투표',
+        '투표용지',
+        '틱'
     ],
     '✔️': [
-        'Check Mark',
+        '체크 표시',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '진한 체크 표시',
+        '진한 체크표시',
+        '체크',
+        '체크표시',
+        '했음',
+        '확인함'
     ],
     '❌': [
-        'Cross Mark',
+        '엑스 표시',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        '곱셈',
+        '곱하기',
+        '엑스',
+        '엑스표'
     ],
     '✅': [
-        'Check Mark Button',
+        '체크 표시 버튼',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '완료됨',
+        '체크',
+        '체크 표시',
+        '틱',
+        '확인함'
     ],
     '❎': [
-        'Cross Mark Button',
+        '엑스 표시 버튼',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        '곱셈',
+        '곱하기',
+        '상자 안 엑스 표시',
+        '엑스 표시',
+        '초록 상자 안 엑스 표시'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        '키 캡: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +8412,313 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        '키 캡'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        '키 캡: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        '키 캡'
     ],
     '0️⃣': [
-        'Number 0',
+        '키 캡: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        '공',
+        '키 캡'
     ],
     '1️⃣': [
-        'Number 1',
+        '키 캡: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        '일',
+        '키 캡'
     ],
     '2️⃣': [
-        'Number 2',
+        '키 캡: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        '이',
+        '키 캡'
     ],
     '3️⃣': [
-        'Number 3',
+        '키 캡: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        '삼',
+        '키 캡'
     ],
     '4️⃣': [
-        'Number 4',
+        '키 캡: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        '사',
+        '키 캡'
     ],
     '5️⃣': [
-        'Number 5',
+        '키 캡: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        '오',
+        '키 캡'
     ],
     '6️⃣': [
-        'Number 6',
+        '키 캡: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        '육',
+        '키 캡'
     ],
     '7️⃣': [
-        'Number 7',
+        '키 캡: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        '칠',
+        '키 캡'
     ],
     '8️⃣': [
-        'Number 8',
+        '키 캡: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        '키 캡',
+        '팔'
     ],
     '9️⃣': [
-        'Number 9',
+        '키 캡: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        '구',
+        '키 캡'
     ],
     '🔟': [
-        'Number 10',
+        '키 캡: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        '키 캡'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        '대문자',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        '대문자 입력',
+        '영어 대문자'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        '소문자',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        '라틴',
+        '문자',
+        '영어 소문자',
+        '입력'
     ],
     '🔢': [
-        'Input Numbers',
+        '숫자',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        '입력'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
-        ':input_symbols:',
         '기호',
+        ':input_symbols:',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '〒♪&%',
+        '입력'
     ],
     '🔤': [
-        'Input Latin Letters',
+        '라틴어 알파벳',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        '라틴',
+        '라틴어 알파벳 입력',
+        '문자',
+        '알파벳'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        '에이형',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'A',
+        '버튼',
+        '혈액형 에이형'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        '에이비형',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'AB',
+        '버튼',
+        '혈액형'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        '비형',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'B',
+        'B형',
+        '버튼',
+        '혈액형'
     ],
     '🆑': [
-        'CL Button',
+        '씨엘',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'CL',
+        'CL 버튼',
+        '네모 안에 씨엘',
+        '씨엘 네모 안'
     ],
     '🆒': [
-        'Cool Button',
+        '쿨',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'cool',
+        '버튼',
+        '쿨 신호'
     ],
     '🆓': [
-        'Free Button',
+        '프리',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        '버튼',
+        '자유',
+        '자유 신호',
+        '프리 신호'
     ],
     'ℹ️': [
-        'Information',
+        '정보 출처',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'I',
+        '정보'
     ],
     '🆔': [
-        'ID Button',
+        '아이디',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        '버튼',
+        '아이디 신호',
+        '아이디 표시'
     ],
     '🆕': [
-        'New Button',
+        '뉴',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        '뉴 버튼',
+        '뉴 신호',
+        '새로운',
+        '새로운 소식',
+        '새로운 신호',
+        '새롭다'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        '오형',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'O',
+        'O 버튼',
+        '혈액형'
     ],
     '🆗': [
-        'OK Button',
+        '오케이',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        '네',
+        '버튼',
+        '예',
+        '오케이 신호',
+        '좋다',
+        '좋아'
     ],
     '🅿️': [
-        'P Button',
+        '주차 표시',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'P',
+        '버튼',
+        '음각 피',
+        '주차',
+        '주차장',
+        '파킹'
     ],
     '🆘': [
-        'SOS Button',
+        '에스오에스',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +8726,472 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        '구조',
+        '구조 신호',
+        '버튼',
+        '에스오에스 신호'
     ],
     '🆙': [
-        'Up! Button',
+        '위로 버튼',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        '버튼',
+        '업',
+        '업!',
+        '위쪽으로'
     ],
     '🆚': [
-        'Vs Button',
+        '대',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'VS',
+        '대항',
+        '버튼',
+        '브이에스'
     ],
     '🆖': [
-        'NG Button',
+        '엔지',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'NG',
+        '노굿',
+        '노굿 신호',
+        '버튼',
+        '엔지 신호',
+        '엔지 표시'
     ],
     '🔴': [
-        'Red Circle',
+        '빨간 원',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        '기하학 무늬',
+        '레드 서클',
+        '빨간색',
+        '빨강',
+        '원',
+        '큰 빨간 원'
     ],
     '🟠': [
-        'Orange Circle',
+        '오렌지색 원',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        '동그라미',
+        '오렌지색',
+        '원'
     ],
     '🟡': [
-        'Yellow Circle',
+        '노란색 원',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        '노란색',
+        '동그라미',
+        '원'
     ],
     '🟢': [
-        'Green Circle',
+        '녹색 원',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        '녹색',
+        '동그라미',
+        '원'
     ],
     '🔵': [
-        'Blue Circle',
+        '파란 원',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        '기하학 무늬',
+        '블루',
+        '블루 서클',
+        '원',
+        '큰 파란 원',
+        '파란색',
+        '파랑'
     ],
     '🟣': [
-        'Purple Circle',
+        '보라색 원',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        '동그라미',
+        '보라색',
+        '원'
     ],
     '🟤': [
-        'Brown Circle',
+        '갈색 원',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        '갈색',
+        '원'
     ],
     '⚫': [
-        'Black Circle',
+        '검은색 원',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        '기하학 무늬',
+        '동그라미',
+        '블랙 서클',
+        '원'
     ],
     '⚪': [
-        'White Circle',
+        '흰색 원',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        '기하학 무늬',
+        '동그라미',
+        '원',
+        '하얀색 원',
+        '화이트 서클'
     ],
     '🟥': [
-        'Red Square',
+        '빨간색 사각형',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        '빨간색',
+        '사각형'
     ],
     '🟧': [
-        'Orange Square',
+        '오렌지색 사각형',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        '사각형',
+        '오렌지색'
     ],
     '🟨': [
-        'Yellow Square',
+        '노란색 사각형',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        '노란색',
+        '사각형'
     ],
     '🟩': [
-        'Green Square',
+        '녹색 사각형',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        '녹색',
+        '사각형'
     ],
     '🟦': [
-        'Blue Square',
+        '파란색 사각형',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        '사각형',
+        '파란색'
     ],
     '🟪': [
-        'Purple Square',
+        '보라색 사각형',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        '보라색',
+        '사각형'
     ],
     '🟫': [
-        'Brown Square',
+        '갈색 사각형',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        '갈색',
+        '사각형'
     ],
     '⬛': [
-        'Black Large Square',
+        '큰 검은색 사각형',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        '검은색 큰 사각형',
+        '기하학 무늬',
+        '무늬',
+        '블랙 라지 사각형',
+        '사각형'
     ],
     '⬜': [
-        'White Large Square',
+        '큰 흰색 사각형',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        '기하학 무늬',
+        '무늬',
+        '사각형',
+        '화이트 라지 사각형',
+        '흰색 큰 사각형'
     ],
     '◼️': [
-        'Black Medium Square',
+        '중간 검은색 사각형',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        '검정색 중간 사각형',
+        '기하학 무늬',
+        '무늬',
+        '블랙 미디엄 사각형',
+        '사각형',
+        '중간크기 검은색 사각형'
     ],
     '◻️': [
-        'White Medium Square',
+        '중간 흰색 사각형',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        '기하학 무늬',
+        '무늬',
+        '사각형',
+        '화이트 미디엄 사각형',
+        '흰색 중간 사각형'
     ],
     '◾': [
-        'Black Medium Small Square',
+        '중각 작은 검은색 사각형',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        '검은색 미디엄-스몰 사각형',
+        '기하학 무늬',
+        '무늬',
+        '블랙 미디엄-스몰 사각형',
+        '사각형'
     ],
     '◽': [
-        'White Medium Small Square',
+        '중간 작은 흰색 사각형',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        '기하학 무늬',
+        '무늬',
+        '사각형',
+        '화이트 미디엄-스몰 사각형',
+        '흰색 미디엄-스몰 사각형'
     ],
     '▪️': [
-        'Black Small Square',
+        '작은 검은색 사각형',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        '검은색 작은 사각형',
+        '기하학 무늬',
+        '무늬',
+        '블랙 스몰 사각형',
+        '사각형'
     ],
     '▫️': [
-        'White Small Square',
+        '작은 흰색 사각형',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        '기하학 무늬',
+        '무늬',
+        '사각형',
+        '화이트 스몰 사각형'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        '점이 찍힌 다이아몬드 모양',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        '기하학 무늬',
+        '내부',
+        '다이아몬드 모양',
+        '마름모',
+        '마름모꼴',
+        '점이 찍힌 마름모',
+        '코믹'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        '큰 주황색 마름모',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        '라지 오렌지 마름모',
+        '마름모',
+        '오렌지색',
+        '주황색'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        '큰 파란색 마름모',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        '기하학 무늬',
+        '라지 블루 마름모',
+        '마름모',
+        '파란색',
+        '파랑'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        '작은 주황색 마름모',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        '기하학 무늬',
+        '마름모',
+        '오렌지색',
+        '주황색'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        '작은 파란색 마름모',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        '기하학 무늬',
+        '마름모',
+        '스몰 블루 마름모',
+        '파란색',
+        '파랑'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        '빨간색 위쪽 삼각형',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        '기하학 무늬',
+        '레드',
+        '빨간색',
+        '빨강',
+        '삼각형',
+        '위가 좁은 빨간색 삼각형',
+        '위쪽 빨간색 삼각형'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        '빨간색 아래쪽 삼각형',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        '빨간색',
+        '빨강',
+        '삼각형',
+        '아래',
+        '아래가 좁은 빨간색 삼각형',
+        '아래쪽 빨간색 삼각형'
     ],
     '🔳': [
-        'White Square Button',
+        '테두리가 하얀 사각 버튼',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        '기하학 무늬',
+        '버튼',
+        '사각형',
+        '테두리'
     ],
     '🔲': [
-        'Black Square Button',
+        '테두리가 검은 사각 버튼',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        '기하학 무늬',
+        '버튼',
+        '사각형'
     ],
     '©️': [
-        'Copyright',
+        '저작권',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        '동그라미 C',
+        '씨'
     ],
     '®️': [
-        'Registered',
+        '등록상표',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        '동그라미 R',
+        '알'
     ],
     '™️': [
-        'Trade Mark',
+        '상표',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'TM',
+        '트레이드 마크 표시',
+        '트레이트 마크',
+        '표시'
     ],
     '🛅': [
-        'Left Luggage',
+        '화물 서비스',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        '보관함',
+        '수하물 보관소',
+        '짐',
+        '케이스',
+        '화물'
     ],
     '🛄': [
-        'Baggage Claim',
+        '짐 찾는 곳',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        '가방',
+        '도착',
+        '비행기',
+        '수하물 찾는 곳',
+        '여정',
+        '여행',
+        '여행 준비',
+        '짐',
+        '짐싸기',
+        '체크인',
+        '화물'
     ],
     '🛃': [
-        'Customs',
+        '세관',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        '짐싸기',
+        '포장'
     ],
     '🛂': [
-        'Passport Control',
+        '출입국 심사',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        '수속',
+        '여권'
     ],
     '🛜': [
-        'Wireless',
+        '무선',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'WLAN',
+        '광대역',
+        '네트워크',
+        '라우터',
+        '스마트폰',
+        '연결',
+        '인터넷',
+        '컴퓨터',
+        '핫스팟'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        '음수대',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        '물',
+        '식수대',
+        '음료'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +9350,2085 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        '러브레터',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        '로맨스',
+        '발렌타인',
+        '사랑 고백',
+        '연애 편지',
+        '편지',
+        '하트'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        '쓰레기는 쓰레기통에',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        '쓰레기',
+        '쓰레기는 쓰레기통에 표시',
+        '쓰레기통'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        '휠체어',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        '장애',
+        '장애인',
+        '접근',
+        '휠체어 표시'
     ],
     '🚹': [
-        'Mens Symbol',
+        '남자 화장실',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        '남성',
+        '남성용',
+        '남자용'
     ],
     '🚺': [
-        'Womens Symbol',
+        '여자 화장실',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        '여성',
+        '여성용',
+        '여자용'
     ],
     '🚻': [
-        'Restroom',
+        '화장실',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        '공중화장실'
     ],
     '🚼': [
-        'Baby Symbol',
+        '수유실',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        '기저귀',
+        '아기',
+        '아기 표시'
     ],
     '🚾': [
-        'Water Closet',
+        '더블유씨',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        '공중화장실',
+        '화장실'
     ],
     '⚠️': [
-        'Warning Sign',
+        '주의',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        '경고'
     ],
     '🚸': [
-        'Children Crossing',
+        '어린이 보호 구역',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        '건널목',
+        '교통',
+        '보도',
+        '어린이',
+        '어린이 구역',
+        '어린이 횡단보도'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        '밝기 낮음',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        '낮은 밝기',
+        '밝기',
+        '밝기 조절',
+        '밝기 조절 버튼',
+        '어두움',
+        '어두움 표시'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        '밝기 높음',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        '높은 밝기',
+        '밝기 버튼',
+        '밝은',
+        '밝음',
+        '밝음 표시',
+        '빛'
     ],
     '📳': [
-        'Vibration Mode',
+        '진동 모드',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        '모드',
+        '모바일',
+        '셀폰',
+        '전화기',
+        '진동',
+        '커뮤니케이션',
+        '휴대전화 진동모드'
     ],
     '📴': [
-        'Mobile Phone Off',
+        '휴대전화 끄기',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        '꺼짐',
+        '모바일폰',
+        '셀폰',
+        '전원이 꺼진 휴대전화',
+        '전화기',
+        '휴대전화 전원 끄기'
     ],
     '〰️': [
-        'Wave',
+        '물결 모양 대시',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        '대시',
+        '문장 부호',
+        '물결',
+        '물결모양',
+        '물결표'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        '환전',
+        ':currency_exchange:',
+        '교환',
+        '돈',
+        '은행',
+        '화폐'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        '미국 달러',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        '달러화',
+        '돈',
+        '미국 돈',
+        '미국 화폐',
+        '백만장자',
+        '불',
+        '지불',
+        '진한 달러 표시',
+        '화폐'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        '재활용 표시',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        '재활용'
     ],
     '🔱': [
-        'Trident Emblem',
+        '삼지창',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        '닻',
+        '도구',
+        '배',
+        '상징',
+        '엠블럼',
+        '창',
+        '포세이돈'
     ],
     '📛': [
-        'Name Badge',
+        '이름표',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        '명찰',
+        '배지',
+        '이름'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        '일본 초보운전 표시',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'V 모양',
+        '그린',
+        '노란색',
+        '노란색 초록색 이파리 모양',
+        '일본',
+        '일본 초보운전자 심볼',
+        '잎',
+        '초록색',
+        '초보',
+        '초보자'
     ],
     '➰': [
-        'Curly Loop',
+        '고리',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        '곱슬',
+        '동그랗게 말린 고리',
+        '루프'
     ],
     '➿': [
-        'Double Curly Loop',
+        '두 개의 고리',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        '곱슬곱슬한',
+        '더블',
+        '두 개의 구부러진 고리',
+        '두 개의 루프'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        '부분 교체 기호',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        '기호',
+        '부분'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        '여덟 갈래 별표',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '별표'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        '팔각 별',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        '별'
     ],
     '❇️': [
-        'Sparkle',
+        '반짝임',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '반짝'
     ],
     'Ⓜ️': [
-        'Circled M',
+        '원글자 엠',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'M',
+        '동그라미',
+        '원',
+        '원에 들어있는 M'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        '일본어 "여기" 버튼',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        '"여기"',
+        'koko',
+        '일본어',
+        '카타카나',
+        '코코'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        '일본어 "봉사료" 버튼',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        '"봉사료"',
+        'sa',
+        '사',
+        '일본어',
+        '카타카나'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        '달 월',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '"월간"',
+        '개월',
+        '달',
+        '월',
+        '일본어',
+        '일본어 "월간" 버튼',
+        '표의문자',
+        '한달'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        '있을 유',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        '"무료 아님"',
+        '일본어',
+        '일본어 "무료 아님" 버튼',
+        '있음',
+        '표의문자'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        '가리킬 지',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '"예약"',
+        '가리키다',
+        '손가락',
+        '일본어',
+        '일본어 "예약" 버튼',
+        '지칭',
+        '표의문자'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        '얻을 득',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        '"할인"',
+        '이득',
+        '이익',
+        '일본어',
+        '일본어 "할인" 버튼',
+        '표의문자',
+        '획득'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        '나눌 할',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        '"할인"',
+        '나누기',
+        '나눔',
+        '분리',
+        '일본어',
+        '일본어 "할인" 버튼',
+        '표의문자'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        '없을 무',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        '"무료"',
+        '없음',
+        '일본어',
+        '일본어 "무료" 버튼',
+        '표의 문자'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        '금할 금',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        '"금지"',
+        '금지',
+        '금하다',
+        '일본어',
+        '일본어 "금지" 버튼',
+        '차단',
+        '표의 문자'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        '옳을 가',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        '"가능"',
+        '맞음',
+        '옮음',
+        '일본어',
+        '일본어 "가능" 버튼',
+        '표의문자',
+        '허가'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        '거듭 신',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        '"신청"',
+        '일본어',
+        '일본어 "신청" 버튼',
+        '표의문자'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        '합할 합',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        '일본어',
+        '일본어 "합격" 버튼',
+        '전체',
+        '표의 문자',
+        '합',
+        '합격',
+        '합하기'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        '빌 공',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        '"비어 있음"',
+        '공',
+        '비어있음',
+        '일본어',
+        '일본어 "비어 있음" 버튼',
+        '텅 빈 상태',
+        '표의문자'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        '원 안의 축하 표의문자',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        '"축하"',
+        '빌 축',
+        '원 표시된 축하 표의문자',
+        '일본어',
+        '일본어 "축하" 버튼',
+        '중국어',
+        '축하',
+        '표의문자'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        '원 표시된 비밀 표의문자',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '"비밀"',
+        '비밀',
+        '숨길 비',
+        '일본어',
+        '일본어 "비밀" 버튼',
+        '중국어',
+        '표의문자'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        '벼슬 관',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        '"영업 중"',
+        '영',
+        '일본어',
+        '일본어 "영업 중" 버튼',
+        '표의문자'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        '찰 만',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        '가득',
+        '만',
+        '빈방없음',
+        '일본어',
+        '일본어 "빈방없음" 버튼',
+        '표의문자'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        '라디오 버튼',
+        ':radio_button:',
+        '기하학 무늬',
+        '라디오',
+        '버튼'
     ],
     '🛑': [
-        'Stop Sign',
+        '멈춤 표시',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        '교통신호',
+        '멈춤',
+        '신호',
+        '팔각형'
     ],
     '⚕️': [
-        'Medical Symbol',
+        '의학 기호',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        '아이스쿨라피우스',
+        '의술의 신',
+        '의학',
+        '직원'
     ],
     '🛗': [
-        'Elevator',
+        '엘리베이터',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        '승강 장치',
+        '승강기',
+        '접근성'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        '트랜스젠더 기호',
+        ':transgender_sign:',
+        '트랜스젠더'
     ],
     '♂️': [
-        'Male Sign',
+        '남성 기호',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        '기호',
+        '남성'
     ],
     '♀️': [
-        'Female Sign',
+        '여성 기호',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        '기호',
+        '여성'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        '포도',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        '과일',
+        '디오니소스'
     ],
     '🍈': [
-        'Melon',
+        '멜론',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        '과일',
+        '야채',
+        '채소',
+        '칸탈루프'
     ],
     '🍉': [
-        'Watermelon',
+        '수박',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        '과일'
     ],
     '🍊': [
-        'Tangerine',
+        '귤',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        '감귤',
+        '과일',
+        '밀감',
+        '비타민 C',
+        '오렌지',
+        '천도복숭아'
     ],
     '🍋': [
-        'Lemon',
+        '레몬',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        '과일',
+        '시큼한',
+        '시트러스'
     ],
     '🍌': [
-        'Banana',
+        '바나나',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        '과일',
+        '포타슘'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        '파인애플',
+        ':pineapple:',
+        '과일',
+        '열대지방',
+        '콜라다'
     ],
     '🥭': [
-        'Mango',
-        ':mango:'
+        '망고',
+        ':mango:',
+        '과일',
+        '식품',
+        '열대 과일',
+        '음식'
     ],
     '🍎': [
-        'Red Apple',
+        '빨간 사과',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        '건강',
+        '과일',
+        '다이어트',
+        '빨간',
+        '사과',
+        '식품',
+        '음식'
     ],
     '🍏': [
-        'Green Apple',
+        '초록 사과',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        '과일',
+        '사과',
+        '초록색',
+        '파란 사과',
+        '풋사과'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        '배',
+        ':pear:',
+        '과일'
     ],
     '🍑': [
-        'Peach',
+        '복숭아',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        '과일'
     ],
     '🍒': [
-        'Cherries',
+        '체리',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        '과일'
     ],
     '🍓': [
-        'Strawberry',
+        '딸기',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        '과일',
+        '베리'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        '키위',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        '과일',
+        '식품',
+        '음식'
     ],
     '🍅': [
-        'Tomato',
+        '토마토',
         ':tomato:',
-        ':red:'
+        ':red:',
+        '과일',
+        '식품',
+        '야채',
+        '음식',
+        '채소'
     ],
     '🥥': [
-        'Coconut',
+        '코코넛',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        '야자수',
+        '피냐 콜라다'
     ],
     '🥑': [
-        'Avocado',
+        '아보카도',
         ':avocado:',
-        ':green:'
+        ':green:',
+        '과일',
+        '식품',
+        '아보카드',
+        '열매',
+        '음식'
     ],
     '🍆': [
-        'Eggplant',
+        '가지',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        '야채',
+        '채소'
     ],
     '🥔': [
-        'Potato',
+        '감자',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        '식품',
+        '음식',
+        '채소',
+        '포테이토'
     ],
     '🥕': [
-        'Carrot',
+        '당근',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        '식품',
+        '음식',
+        '채소'
     ],
     '🌽': [
-        'Ear of Corn',
+        '옥수수',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        '농작물',
+        '농장',
+        '미로',
+        '식물',
+        '옥수수 한 자루',
+        '콘'
     ],
     '🌶️': [
-        'Hot Pepper',
+        '홍고추',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        '고추',
+        '매운',
+        '빨간 고추'
     ],
     '🥒': [
-        'Cucumber',
+        '오이',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        '식품',
+        '음식',
+        '채소',
+        '피클'
     ],
     '🥬': [
-        'Leafy Green',
+        '녹색 채소',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        '버거',
+        '상추',
+        '샐러드',
+        '양배추',
+        '청경채',
+        '케일'
     ],
     '🥦': [
-        'Broccoli',
+        '브로콜리',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        '양배추'
     ],
     '🍋‍🟩': [
-        'Lime',
+        '라임',
         ':lime:',
-        ':green:'
+        ':green:',
+        '가니쉬',
+        '과일',
+        '데킬라',
+        '마가리타',
+        '모히토',
+        '살사',
+        '상큼',
+        '시트러스',
+        '열대',
+        '제스트',
+        '칵테일'
+    ],
+    '🫜': [
+        '뿌리채소',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        '무',
+        '비트',
+        '뿌리',
+        '샐러드',
+        '순무',
+        '음식',
+        '정원',
+        '채소',
+        '채식주의'
     ],
     '🍄': [
-        'Mushroom',
+        '버섯',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        '균류',
+        '나무',
+        '독버섯',
+        '식물'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        '갈색 양송이 버섯',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        '균사류',
+        '버섯',
+        '비건',
+        '야채',
+        '음식',
+        '자연',
+        '채식',
+        '채식주의',
+        '트러플',
+        '포토벨로',
+        '피자 토핑'
     ],
     '🥜': [
-        'Peanuts',
+        '땅콩',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        '견과류',
+        '넛츠',
+        '식품',
+        '야채',
+        '음식'
     ],
     '🌰': [
-        'Chestnut',
+        '밤',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        '견과류',
+        '나무',
+        '식물',
+        '아몬드'
     ],
     '🍞': [
-        'Bread',
+        '빵',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        '레스토랑',
+        '식당',
+        '식빵',
+        '식품',
+        '토스트',
+        '한덩이',
+        '호밀'
     ],
     '🥐': [
-        'Croissant',
+        '크루아상',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        '빵',
+        '식품',
+        '음식',
+        '초승달 모양 롤',
+        '프랑스'
     ],
     '🥖': [
-        'Baguette Bread',
+        '바게트',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        '빵',
+        '식품',
+        '음식',
+        '프랑스'
     ],
     '🥨': [
-        'Pretzel',
+        '프레첼',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        '구불구불한',
+        '꼬은'
     ],
     '🥯': [
-        'Bagel',
+        '베이글',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        '베이커리',
+        '빵',
+        '슈미어',
+        '아침식사'
     ],
     '🥞': [
-        'Pancakes',
+        '팬케이크',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        '식품',
+        '음식',
+        '크레페',
+        '핫케이크'
     ],
     '🧀': [
-        'Cheese Wedge',
+        '치즈 조각',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        '치즈',
+        '치즈 덩어리'
     ],
     '🍖': [
-        'Meat on Bone',
+        '고기',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        '고기 덩어리',
+        '뼈'
     ],
     '🍗': [
-        'Poultry Leg',
+        '닭다리',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        '고기',
+        '다리',
+        '닭고기',
+        '배고픔',
+        '뼈',
+        '치킨',
+        '칠면조'
     ],
     '🥩': [
-        'Cut of Meat',
+        '고깃덩이',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        '고기',
+        '붉은살 고기',
+        '스테이크',
+        '찹',
+        '포크찹'
     ],
     '🥓': [
-        'Bacon',
+        '베이컨',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        '고기',
+        '돼지고기',
+        '식품',
+        '음식'
     ],
     '🍔': [
-        'Hamburger',
+        '햄버거',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        '배고픔',
+        '버거',
+        '식품',
+        '음식',
+        '패스트푸드'
     ],
     '🍟': [
-        'French Fries',
+        '감자튀김',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        '식품',
+        '음식',
+        '패스트푸드',
+        '프렌치',
+        '프렌치 프라이',
+        '프렌치프라이'
     ],
     '🍕': [
-        'Pizza',
+        '피자',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        '배고픔',
+        '식품',
+        '음식',
+        '조각',
+        '치즈',
+        '페페로니',
+        '피자 한 조각'
     ],
     '🌭': [
-        'Hot Dog',
+        '핫도그',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        '소세지',
+        '소시지',
+        '프랑크푸르트 소시지'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        '샌드위치',
+        ':sandwich:',
+        '빵'
     ],
     '🌮': [
-        'Taco',
-        ':taco:'
+        '타코',
+        ':taco:',
+        '멕시칸',
+        '멕시코 요리'
     ],
     '🌯': [
-        'Burrito',
+        '부리또',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        '랩',
+        '멕시칸',
+        '멕시코 요리',
+        '버리토',
+        '타코'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        '밀전병에 싼 요리',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        '가득넣은',
+        '부리또',
+        '식품',
+        '음식',
+        '케밥',
+        '팔라펠'
     ],
     '🍳': [
-        'Cooking',
+        '프라이팬',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        '계란',
+        '계란 프라이',
+        '레스토랑',
+        '식당',
+        '써니사이드업',
+        '아침식사',
+        '요리',
+        '팬'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        '납작한 냄비',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        '납작한',
+        '빠에야',
+        '식품',
+        '음식',
+        '찌개',
+        '캐서롤',
+        '파에야',
+        '팬'
     ],
     '🍲': [
-        'Pot of Food',
+        '국',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        '수프',
+        '스튜',
+        '식품',
+        '음식',
+        '음식 한 그릇',
+        '찌개',
+        '탕'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        '스푼과 사발',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        '그릇과 숟가락',
+        '시리얼',
+        '씨리얼',
+        '아침',
+        '아침식사',
+        '오트밀',
+        '죽',
+        '콘지'
     ],
     '🥗': [
-        'Green Salad',
+        '야채샐러드',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        '건강',
+        '그린',
+        '샐러드',
+        '식품',
+        '야채',
+        '음식',
+        '채소'
     ],
     '🍿': [
-        'Popcorn',
+        '팝콘',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        '영화'
     ],
     '🧂': [
-        'Salt',
+        '소금',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        '당황',
+        '맛',
+        '양념통',
+        '조미료',
+        '짠',
+        '화남'
     ],
     '🥫': [
-        'Canned Food',
+        '통조림',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        '캔'
     ],
     '🍱': [
-        'Bento Box',
+        '도시락',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        '밥',
+        '벤또',
+        '상자',
+        '식품',
+        '음식'
     ],
     '🍘': [
-        'Rice Cracker',
+        '주먹밥',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        '밥',
+        '식품',
+        '쌀',
+        '쌀 과자',
+        '음식',
+        '크래커'
     ],
     '🍙': [
-        'Rice Ball',
+        '삼각 김밥',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        '뭉치',
+        '밥',
+        '식품',
+        '음식',
+        '일본'
     ],
     '🍚': [
-        'Cooked Rice',
+        '밥',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        '밥공기',
+        '식품',
+        '쌀',
+        '음식'
     ],
     '🍛': [
-        'Curry Rice',
+        '카레라이스',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        '식품',
+        '쌀',
+        '음식',
+        '카레',
+        '카레밥'
     ],
     '🍜': [
-        'Steaming Bowl',
+        '국수',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        '그룻',
+        '김이 나는',
+        '라면',
+        '면',
+        '수프',
+        '식품',
+        '쌀국수',
+        '음식',
+        '젓가락'
     ],
     '🍝': [
-        'Spaghetti',
+        '스파게티',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        '레스토랑',
+        '면',
+        '미트볼',
+        '식당',
+        '식품',
+        '음식',
+        '이탈리안',
+        '파스타'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        '고구마',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        '구운',
+        '달콤한',
+        '삶은 고구마',
+        '식품',
+        '음식',
+        '찐 고구마'
     ],
     '🍢': [
-        'Oden',
+        '오뎅',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        '꼬치',
+        '레스토랑',
+        '식당',
+        '식품',
+        '씨푸드',
+        '어묵',
+        '어묵꼬치',
+        '오뎅꼬치',
+        '음식',
+        '케밥'
     ],
     '🍣': [
-        'Sushi',
+        '초밥',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        '스시',
+        '식품',
+        '음식',
+        '일식'
     ],
     '🍤': [
-        'Fried Shrimp',
+        '새우튀김',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        '새우',
+        '튀김'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        '어묵',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        '꽃모양 어묵',
+        '꽃모양 오뎅',
+        '레스토랑',
+        '생선',
+        '식당',
+        '식품',
+        '오뎅',
+        '회오리모양',
+        '회오리모양이 있는 어묵'
     ],
     '🥮': [
-        'Moon Cake',
+        '월병',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        '가을',
+        '명절',
+        '축제'
     ],
     '🍡': [
-        'Dango',
+        '떡꼬치',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        '꼬치',
+        '당고',
+        '디저트',
+        '떡',
+        '일본'
     ],
     '🥟': [
-        'Dumpling',
+        '만두',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        '교자',
+        '덤플링'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        '포츈 쿠키',
+        ':fortune_cookie:',
+        '예언',
+        '포춘 쿠키'
     ],
     '🥡': [
-        'Takeout Box',
+        '테이크아웃 상자',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        '식품',
+        '음식',
+        '음식 배달',
+        '젓가락'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        '소프트 아이스크림',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        '달콤',
+        '디저트',
+        '레스토랑',
+        '식당',
+        '식품',
+        '아이스크림',
+        '아이스크림 콘',
+        '음식',
+        '콘 아이스크림',
+        '크림'
     ],
     '🍧': [
-        'Shaved Ice',
+        '샤베트 아이스크림',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        '간',
+        '간 얼음',
+        '레스토랑',
+        '샤베트',
+        '식당',
+        '아이스',
+        '후식'
     ],
     '🍨': [
-        'Ice Cream',
+        '아이스크림',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        '달콤',
+        '디저트',
+        '떠먹는 아이스크림',
+        '레스토랑',
+        '식당',
+        '식품',
+        '아이스',
+        '음식',
+        '크림'
     ],
     '🍩': [
-        'Doughnut',
+        '도넛',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        '달콤',
+        '디저트',
+        '식품',
+        '음식',
+        '초코 도넛'
     ],
     '🍪': [
-        'Cookie',
+        '쿠키',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        '달콤',
+        '초코 쿠키',
+        '초코칩 쿠키',
+        '초콜렛 칩'
     ],
     '🎂': [
-        'Birthday Cake',
+        '생일 케이크',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        '달콤',
+        '디저트',
+        '생일',
+        '생일축하',
+        '생일케이크',
+        '축하',
+        '케이크',
+        '페스츄리'
     ],
     '🍰': [
-        'Shortcake',
+        '조각 케익',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        '달콤',
+        '디저트',
+        '쇼트케이크',
+        '조각케이크',
+        '케이크',
+        '페스츄리'
     ],
     '🧁': [
-        'Cupcake',
+        '컵케이크',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        '디저트',
+        '베이커리',
+        '설탕',
+        '스프링클'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        '파이',
+        ':pie:',
+        '고기',
+        '과일',
+        '애플파이',
+        '파이 한조각',
+        '패스트리',
+        '페스트리',
+        '필링',
+        '호박파이'
     ],
     '🍫': [
-        'Chocolate Bar',
+        '초콜렛',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        '단 음식을 좋아함',
+        '달콤',
+        '바',
+        '초코',
+        '초코바',
+        '캔디',
+        '할로윈'
     ],
     '🍬': [
-        'Candy',
+        '사탕',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        '단 음식을 좋아함',
+        '달콤',
+        '디저트',
+        '레스토랑',
+        '식당',
+        '캔디',
+        '포장',
+        '할로윈'
     ],
     '🍭': [
-        'Lollipop',
+        '롤리팝',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        '달콤',
+        '레스토랑',
+        '막대 사탕',
+        '사탕',
+        '식당',
+        '식품',
+        '음식',
+        '제과점',
+        '캔디'
     ],
     '🍮': [
-        'Custard',
+        '커스타드 푸딩',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        '달콤',
+        '디저트',
+        '커스타드',
+        '푸딩'
     ],
     '🍯': [
-        'Honey Pot',
+        '꿀',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        '곰',
+        '꿀단지',
+        '꿀통',
+        '단지',
+        '달콤',
+        '배럴',
+        '음식'
     ],
     '🍼': [
-        'Baby Bottle',
+        '젖병',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        '갓난아기',
+        '마시는',
+        '병',
+        '아기',
+        '우유',
+        '음료',
+        '젖먹이',
+        '태어난'
     ],
     '🥛': [
-        'Glass of Milk',
+        '우유 한잔',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        '글라스',
+        '밀크',
+        '우유',
+        '음료',
+        '음료수',
+        '한잔'
     ],
     '☕': [
-        'Hot Beverage',
+        '뜨거운 음료',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        '김',
+        '뜨거움',
+        '아침',
+        '음료',
+        '차',
+        '카페',
+        '카페인',
+        '커피'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        '차',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        '손잡이 없는 찻잔',
+        '우롱',
+        '음료',
+        '찻잔',
+        '찻집',
+        '컵'
     ],
     '🍶': [
-        'Sake',
+        '사케',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        '레스토랑',
+        '바',
+        '병',
+        '병과 술잔',
+        '술',
+        '식당',
+        '음료',
+        '잔'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        '코르크가 튀어나오고 있는 병',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        '바',
+        '병',
+        '술',
+        '와인',
+        '와인병',
+        '음료',
+        '코르크',
+        '팡 튀어오르는'
     ],
     '🍷': [
-        'Wine Glass',
+        '와인잔',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        '글래스',
+        '바',
+        '술',
+        '와인',
+        '와인글라스',
+        '와인바',
+        '음료',
+        '음주',
+        '클럽'
     ],
     '🍸': [
-        'Cocktail Glass',
+        '칵테일',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        '마티니',
+        '매드 맨',
+        '술',
+        '음료',
+        '칵테일글라스',
+        '칵테일바',
+        '칵테일잔',
+        '클럽'
     ],
     '🍹': [
-        'Tropical Drink',
+        '음료수',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        '드링크',
+        '바',
+        '술',
+        '열대 음료',
+        '열대지방',
+        '음료',
+        '클럽',
+        '파티'
     ],
     '🍺': [
-        'Beer Mug',
+        '맥주잔',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        '500잔',
+        '독일',
+        '맥주',
+        '맥주컵',
+        '바',
+        '서머에일',
+        '술',
+        '술집',
+        '옥토버페스트',
+        '음료',
+        '음주',
+        '파인트',
+        '호프'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        '맥주',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        '맥주잔',
+        '바',
+        '술',
+        '원샷',
+        '음료',
+        '짠',
+        '짠 하는 맥주잔'
     ],
     '🥂': [
-        'Clinking Glasses',
+        '건배하는 샴페인 잔',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        '건배',
+        '술',
+        '음료',
+        '잔',
+        '짠',
+        '축하'
     ],
     '🥃': [
-        'Tumbler Glass',
+        '양주잔',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        '글래스',
+        '샷',
+        '스카치',
+        '위스키',
+        '텀블러'
     ],
     '🥤': [
-        'Cup with Straw',
+        '빨대와 컵',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        '물',
+        '소다',
+        '소프트 드링크',
+        '음료',
+        '주스'
     ],
     '🥢': [
-        'Chopsticks',
+        '젓가락',
         ':chopsticks:'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        '포크와 나이프가 있는 접시',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '나이프',
+        '요리',
+        '저녁식사',
+        '접시',
+        '포크'
     ],
     '🍴': [
-        'Fork and Knife',
+        '포크와 나이프',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '나이프',
+        '레스토랑',
+        '맛있음',
+        '먹다',
+        '배고픔',
+        '식당',
+        '식품',
+        '아침밥',
+        '아침식사',
+        '야미',
+        '요리',
+        '음식',
+        '저녁식사',
+        '점심식사',
+        '포크'
     ],
     '🥄': [
-        'Spoon',
+        '숟가락',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '먹기',
+        '수저',
+        '스푼',
+        '식기',
+        '주방용품',
+        '테이블웨어'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        '마늘',
+        ':garlic:',
+        '조미료'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        '양파',
+        ':onion:',
+        '맛',
+        '양념'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        '와플',
+        ':waffle:',
+        '아침식사',
+        '우유부단한'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        '팔라펠',
+        ':falafel:',
+        '미트볼',
+        '병아리콩'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        '버터',
+        ':butter:',
+        '유제품'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        '굴',
+        ':oyster:',
+        '다이빙',
+        '진주'
     ],
     '🧃': [
-        'Beverage Box',
+        '음료 팩',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        '달콤',
+        '상자',
+        '음료',
+        '주스',
+        '쥬스 팩'
     ],
     '🧉': [
-        'Mate Drink',
+        '마테차',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        '음료',
+        '차'
     ],
     '🫒': [
-        'Olive',
+        '올리브',
         ':olive:',
-        ':green:'
+        ':green:',
+        '음식'
     ],
     '🫐': [
-        'Blueberries',
+        '블루베리',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        '과일',
+        '베리',
+        '월귤나무',
+        '음식'
     ],
     '🫑': [
-        'Bell Pepper',
+        '피망',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        '고추',
+        '음식',
+        '채소',
+        '파프리카',
+        '후추'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        '플랫브레드',
+        ':flatbread:',
+        '고르디타',
+        '난',
+        '라바쉬',
+        '빵',
+        '아레파',
+        '음식',
+        '피타'
     ],
     '🫔': [
-        'Tamale',
+        '타말레',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        '감싼',
+        '멕시칸',
+        '빠몽야',
+        '음식'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        '퐁듀',
+        ':fondue:',
+        '냄비',
+        '녹다',
+        '스위스',
+        '스키',
+        '음식',
+        '초콜릿',
+        '치즈'
     ],
     '🧋': [
-        'Bubble Tea',
+        '버블티',
         ':boba:',
-        'Boba'
+        'Boba',
+        '대만',
+        '버블',
+        '보바',
+        '우유',
+        '음식',
+        '차',
+        '타이완',
+        '티',
+        '펄'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        '얼음',
+        ':ice_cube:',
+        '각얼음',
+        '빙산',
+        '차가운'
     ],
     '🫘': [
-        'Beans',
+        '콩',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        '빈',
+        '신장',
+        '음식',
+        '작은',
+        '콩류',
+        '콩팥',
+        '푸드'
     ],
     '🫗': [
-        'Pouring Liquid',
+        '쏟아져 나오는 액체',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        '물',
+        '붓다',
+        '비어 있는',
+        '사고',
+        '쏟다',
+        '엎지르다',
+        '웁스',
+        '유리잔',
+        '음료',
+        '흘리다',
+        '흘림'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        '격자 무늬 깃발',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        '격자 무늬',
+        '결승선 깃발',
+        '경기',
+        '깃발',
+        '레이싱',
+        '스포츠',
+        '체크 무늬',
+        '체크 무늬 깃발'
     ],
     '🚩': [
-        'Triangular Flag',
+        '세모 깃발',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        '골프',
+        '공사',
+        '깃발',
+        '우체국',
+        '위치 표시',
+        '위치 표시 깃발'
     ],
     '🎌': [
-        'Crossed Flags',
+        '엇갈린 일본 국기',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        '교차',
+        '교차된 깃발',
+        '국가 행사',
+        '국기',
+        '일본'
     ],
     '🏴': [
-        'Black Flag',
+        '펄럭이는 검은색 깃발',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        '검은색 깃발',
+        '깃발',
+        '펄릭이는',
+        '플래그'
     ],
     '🏳️': [
-        'White Flag',
+        '펄럭이는 흰색 깃발',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        '깃발',
+        '펄럭이는',
+        '플래그',
+        '항복',
+        '흰색 깃발'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        '무지개 깃발',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,2672 +11437,4250 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'LGBTQ',
+        '게이',
+        '깃발',
+        '레즈비언',
+        '무지개',
+        '바이섹슈얼',
+        '성소수자',
+        '양성애자',
+        '젠더퀴어',
+        '퀴어',
+        '트랜스젠더'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        '트랜스젠더 깃발',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        '깃발',
+        '분홍색',
+        '트랜스젠더',
+        '하늘색',
+        '하얀색'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        '해적 깃발',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        '보물섬',
+        '약탈자',
+        '해골 깃발',
+        '해적'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        '깃발: 국제연합',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        '깃발'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        '깃발: 유럽 연합',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        '깃발'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        '깃발: 어센션섬',
+        ':ac:',
+        '깃발'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        '깃발: 안도라',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        '깃발'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        '깃발: 아랍에미리트',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        '깃발'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        '깃발: 아프가니스탄',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        '깃발'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        '깃발: 앤티가 바부다',
+        ':ag:',
+        '깃발'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        '깃발: 앵귈라',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        '깃발'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        '깃발: 알바니아',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        '깃발'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        '깃발: 아르메니아',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        '깃발'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        '깃발: 앙골라',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        '깃발'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        '깃발: 남극 대륙',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        '깃발'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        '깃발: 아르헨티나',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        '깃발'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        '깃발: 아메리칸 사모아',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        '깃발'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        '깃발: 오스트리아',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        '깃발'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        '깃발: 오스트레일리아',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        '깃발'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        '깃발: 아루바',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        '깃발'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        '깃발: 올란드 제도',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        '깃발'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        '깃발: 아제르바이잔',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        '깃발'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        '깃발: 보스니아 헤르체고비나',
+        ':ba:',
+        '깃발'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        '깃발: 바베이도스',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        '깃발'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        '깃발: 방글라데시',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        '깃발'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        '깃발: 벨기에',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        '깃발'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        '깃발: 부르키나파소',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        '깃발'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        '깃발: 불가리아',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        '깃발'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        '깃발: 바레인',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        '깃발'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        '깃발: 부룬디',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        '깃발'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        '깃발: 베냉',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        '깃발'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        '깃발: 생바르텔레미',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        '깃발'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        '깃발: 버뮤다',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        '깃발'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        '깃발: 브루나이',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        '깃발'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        '깃발: 볼리비아',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        '깃발'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        '깃발: 네덜란드령 카리브',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        '깃발'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        '깃발: 브라질',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        '깃발'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        '깃발: 바하마',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        '깃발'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        '깃발: 부탄',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        '깃발'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        '깃발: 부베섬',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        '깃발'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        '깃발: 보츠와나',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        '깃발'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        '깃발: 벨라루스',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        '깃발'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        '깃발: 벨리즈',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        '깃발'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        '깃발: 캐나다',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        '깃발'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        '깃발: 코코스 제도',
+        ':cc:',
+        '깃발'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        '깃발: 콩고-킨샤사',
+        ':cd:',
+        '깃발'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        '깃발: 중앙 아프리카 공화국',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        '깃발'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        '깃발: 콩고-브라자빌',
+        ':cg:',
+        '깃발'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        '깃발: 스위스',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        '깃발'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        '깃발: 코트디부아르',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        '깃발'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        '깃발: 쿡 제도',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        '깃발'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        '깃발: 칠레',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        '깃발'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        '깃발: 카메룬',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        '깃발'
     ],
     '🇨🇳': [
-        'Flag of China',
+        '깃발: 중국',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        '깃발'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        '깃발: 콜롬비아',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        '깃발'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        '깃발: 클리퍼턴섬',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        '깃발'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        '깃발: 코스타리카',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        '깃발'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        '깃발: 쿠바',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        '깃발'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        '깃발: 카보베르데',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        '깃발'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        '깃발: 퀴라소',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        '깃발'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        '깃발: 크리스마스섬',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        '깃발'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        '깃발: 키프로스',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        '깃발'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        '깃발: 체코',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        '깃발'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        '깃발: 독일',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        '깃발'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        '깃발: 디에고 가르시아',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        '깃발'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        '깃발: 지부티',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        '깃발'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        '깃발: 덴마크',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        '깃발'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        '깃발: 도미니카',
+        ':dm:',
+        '깃발'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        '깃발: 도미니카 공화국',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        '깃발'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        '깃발: 알제리',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        '깃발'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        '깃발: 세우타 및 멜리야',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        '깃발'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        '깃발: 에콰도르',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        '깃발'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        '깃발: 에스토니아',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        '깃발'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        '깃발: 이집트',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        '깃발'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        '깃발: 서사하라',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        '깃발'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        '깃발: 에리트리아',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        '깃발'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        '깃발: 에티오피아',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        '깃발'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        '깃발: 스페인',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        '깃발'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        '깃발: 핀란드',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        '깃발'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        '깃발: 피지',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        '깃발'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        '깃발: 포클랜드 제도',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        '깃발'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        '깃발: 미크로네시아',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        '깃발'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        '깃발: 페로 제도',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        '깃발'
     ],
     '🇫🇷': [
-        'Flag of France',
+        '깃발: 프랑스',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        '깃발'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        '깃발: 가봉',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        '깃발'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        '깃발: 영국',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        '깃발'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        '깃발: 잉글랜드',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        '깃발'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        '깃발: 웨일즈',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        '깃발'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        '깃발: 스코틀랜드',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        '깃발'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        '깃발: 그레나다',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        '깃발'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        '깃발: 조지아',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        '깃발'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        '깃발: 프랑스령 기아나',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        '깃발'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        '깃발: 건지',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        '깃발'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        '깃발: 가나',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        '깃발'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        '깃발: 지브롤터',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        '깃발'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        '깃발: 그린란드',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        '깃발'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        '깃발: 감비아',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        '깃발'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        '깃발: 기니',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        '깃발'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        '깃발: 과들루프',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        '깃발'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        '깃발: 적도 기니',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        '깃발'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        '깃발: 그리스',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        '깃발'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        '깃발: 사우스조지아 사우스샌드위치 제도',
+        ':gs:',
+        '깃발'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        '깃발: 과테말라',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        '깃발'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        '깃발: 괌',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        '깃발'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        '깃발: 기니비사우',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        '깃발'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        '깃발: 가이아나',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        '깃발'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        '깃발: 홍콩(중국 특별행정구)',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        '깃발'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        '깃발: 허드 맥도널드 제도',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        '깃발'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        '깃발: 온두라스',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        '깃발'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        '깃발: 크로아티아',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        '깃발'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        '깃발: 아이티',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        '깃발'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        '깃발: 헝가리',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        '깃발'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        '깃발: 카나리아 제도',
+        ':ic:',
+        '깃발'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        '깃발: 인도네시아',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        '깃발'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        '깃발: 아일랜드',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        '깃발'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        '깃발: 이스라엘',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        '깃발'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        '깃발: 맨섬',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        '깃발'
     ],
     '🇮🇳': [
-        'Flag of India',
+        '깃발: 인도',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        '깃발'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        '깃발: 영국령 인도양 지역',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        '깃발'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        '깃발: 이라크',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        '깃발'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        '깃발: 이란',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        '깃발'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        '깃발: 아이슬란드',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        '깃발'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        '깃발: 이탈리아',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        '깃발'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        '깃발: 저지',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        '깃발'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        '깃발: 자메이카',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        '깃발'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        '깃발: 요르단',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        '깃발'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        '깃발: 일본',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        '깃발'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        '깃발: 케냐',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        '깃발'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        '깃발: 키르기스스탄',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        '깃발'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        '깃발: 캄보디아',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        '깃발'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        '깃발: 키리바시',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        '깃발'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        '깃발: 코모로',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        '깃발'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        '깃발: 세인트키츠 네비스',
+        ':kn:',
+        '깃발'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        '깃발: 북한',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        '깃발'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        '깃발: 대한민국',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        '깃발'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        '깃발: 쿠웨이트',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        '깃발'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        '깃발: 케이맨 제도',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        '깃발'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        '깃발: 카자흐스탄',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        '깃발'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        '깃발: 라오스',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        '깃발'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        '깃발: 레바논',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        '깃발'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        '깃발: 세인트루시아',
+        ':lc:',
+        '깃발'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        '깃발: 리히텐슈타인',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        '깃발'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        '깃발: 스리랑카',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        '깃발'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        '깃발: 라이베리아',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        '깃발'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        '깃발: 레소토',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        '깃발'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        '깃발: 리투아니아',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        '깃발'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        '깃발: 룩셈부르크',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        '깃발'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        '깃발: 라트비아',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        '깃발'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        '깃발: 리비아',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        '깃발'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        '깃발: 모로코',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        '깃발'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        '깃발: 모나코',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        '깃발'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        '깃발: 몰도바',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        '깃발'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        '깃발: 몬테네그로',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        '깃발'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        '깃발: 생마르탱',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        '깃발'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        '깃발: 마다가스카르',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        '깃발'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        '깃발: 마셜 제도',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        '깃발'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        '깃발: 북마케도니아',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        '깃발'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        '깃발: 말리',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        '깃발'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        '깃발: 미얀마',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        '깃발'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        '깃발: 몽골',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        '깃발'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        '깃발: 마카오(중국 특별행정구)',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        '깃발'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        '깃발: 북마리아나제도',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        '깃발'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        '깃발: 마르티니크',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        '깃발'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        '깃발: 모리타니',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        '깃발'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        '깃발: 몬트세라트',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        '깃발'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        '깃발: 몰타',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        '깃발'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        '깃발: 모리셔스',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        '깃발'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        '깃발: 몰디브',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        '깃발'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        '깃발: 말라위',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        '깃발'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        '깃발: 멕시코',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        '깃발'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        '깃발: 말레이시아',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        '깃발'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        '깃발: 모잠비크',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        '깃발'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        '깃발: 나미비아',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        '깃발'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        '깃발: 뉴칼레도니아',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        '깃발'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        '깃발: 니제르',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        '깃발'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        '깃발: 노퍽섬',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        '깃발'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        '깃발: 나이지리아',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        '깃발'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        '깃발: 니카라과',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        '깃발'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        '깃발: 네덜란드',
         ':nl:',
         'Dutch Flag',
-        '홀란드'
+        '홀란드',
+        '깃발'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        '깃발: 노르웨이',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        '깃발'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        '깃발: 네팔',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        '깃발'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        '깃발: 나우루',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        '깃발'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        '깃발: 니우에',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        '깃발'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        '깃발: 뉴질랜드',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        '깃발'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        '깃발: 오만',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        '깃발'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        '깃발: 파나마',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        '깃발'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        '깃발: 페루',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        '깃발'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        '깃발: 프랑스령 폴리네시아',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        '깃발'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        '깃발: 파푸아뉴기니',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        '깃발'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        '깃발: 필리핀',
+        ':ph:',
+        '깃발'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        '깃발: 파키스탄',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        '깃발'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        '깃발: 폴란드',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        '깃발'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        '깃발: 생피에르 미클롱',
+        ':pm:',
+        '깃발'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        '깃발: 핏케언 제도',
+        ':pn:',
+        '깃발'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        '깃발: 푸에르토리코',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        '깃발'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        '깃발: 팔레스타인 지구',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        '깃발'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        '깃발: 포르투갈',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        '깃발'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        '깃발: 팔라우',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        '깃발'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        '깃발: 파라과이',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        '깃발'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        '깃발: 카타르',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        '깃발'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        '깃발: 레위니옹',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        '깃발'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        '깃발: 루마니아',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        '깃발'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        '깃발: 세르비아',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        '깃발'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        '깃발: 러시아',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        '깃발'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        '깃발: 르완다',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        '깃발'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        '깃발: 사우디아라비아',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        '깃발'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        '깃발: 솔로몬 제도',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        '깃발'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        '깃발: 세이셸',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        '깃발'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        '깃발: 수단',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        '깃발'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        '깃발: 스웨덴',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        '깃발'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        '깃발: 싱가포르',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        '깃발'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        '깃발: 세인트헬레나',
+        ':sh:',
+        '깃발'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        '깃발: 슬로베니아',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        '깃발'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        '깃발: 스발바르제도-얀마웬섬',
+        ':sj:',
+        '깃발'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        '깃발: 슬로바키아',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        '깃발'
+    ],
+    '🇨🇶': [
+        '깃발: 사크',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        '깃발'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        '깃발: 시에라리온',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        '깃발'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        '깃발: 산마리노',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        '깃발'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        '깃발: 세네갈',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        '깃발'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        '깃발: 소말리아',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        '깃발'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        '깃발: 수리남',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        '깃발'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        '깃발: 남수단',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        '깃발'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        '깃발: 상투메 프린시페',
+        ':st:',
+        '깃발'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        '깃발: 엘살바도르',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        '깃발'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        '깃발: 신트마르턴',
+        ':sx:',
+        '깃발'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        '깃발: 시리아',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        '깃발'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        '깃발: 에스와티니',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        '깃발'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        '깃발: 트리스탄다쿠나',
+        ':ta:',
+        '깃발'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        '깃발: 터크스 케이커스 제도',
+        ':tc:',
+        '깃발'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        '깃발: 차드',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        '깃발'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        '깃발: 프랑스령 남방 지역',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        '깃발'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        '깃발: 토고',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        '깃발'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        '깃발: 태국',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        '깃발'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        '깃발: 타지키스탄',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        '깃발'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        '깃발: 토켈라우',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        '깃발'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        '깃발: 동티모르',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        '깃발'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        '깃발: 투르크메니스탄',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        '깃발'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        '깃발: 튀니지',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        '깃발'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        '깃발: 통가',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        '깃발'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        '깃발: 튀르키예',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        '깃발'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        '깃발: 트리니다드 토바고',
+        ':tt:',
+        '깃발'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        '깃발: 투발루',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        '깃발'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        '깃발: 대만',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        '깃발'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        '깃발: 탄자니아',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        '깃발'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        '깃발: 우크라이나',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        '깃발'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        '깃발: 우간다',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        '깃발'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        '깃발: 미국령 해외 제도',
+        ':um:',
+        '깃발'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        '깃발: 미국',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        '깃발'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        '깃발: 우루과이',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        '깃발'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        '깃발: 우즈베키스탄',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        '깃발'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        '깃발: 바티칸 시국',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        '깃발'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        '깃발: 세인트빈센트그레나딘',
+        ':vc:',
+        '깃발'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        '깃발: 베네수엘라',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        '깃발'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        '깃발: 영국령 버진아일랜드',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        '깃발'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        '깃발: 미국령 버진아일랜드',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        '깃발'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        '깃발: 베트남',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        '깃발'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        '깃발: 바누아투',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        '깃발'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        '깃발: 왈리스-푸투나 제도',
+        ':wf:',
+        '깃발'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        '깃발: 사모아',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        '깃발'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        '깃발: 코소보',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        '깃발'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        '깃발: 예멘',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        '깃발'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        '깃발: 마요트',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        '깃발'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        '깃발: 남아프리카',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        '깃발'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        '깃발: 잠비아',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        '깃발'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        '깃발: 짐바브웨',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        '깃발'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        '클라이밍하는 남자',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        '등반',
+        '등산',
+        '등산가',
+        '산',
+        '암벽 등반',
+        '암벽 등반가',
+        '클라이밍'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        '클라이밍하는 여자',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        '등반',
+        '등산',
+        '등산가',
+        '산',
+        '암벽 등반',
+        '암벽 등반가',
+        '클라이밍'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        '클라이밍하는 사람',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        '등반',
+        '등산',
+        '등산가',
+        '산',
+        '암벽 등반',
+        '암벽 등반가',
+        '클라이밍'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        '승마',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        '경마',
+        '기수',
+        '레이싱',
+        '말',
+        '말과 기수',
+        '스포츠',
+        '트리플 크라운'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        '스키 타는 사람',
+        ':skier:',
+        'ski',
+        'snow',
+        '눈',
+        '스키',
+        '스키타는 사람'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        '스노보드 타는 사람',
+        ':snowboarder:',
+        '눈',
+        '스노보더',
+        '스노보드',
+        '스키',
+        '스포츠',
+        '운동'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        '골프치는 남자',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        '골퍼',
+        '골프',
+        '골프 선수',
+        '골프 연습장',
+        '골프티',
+        '공',
+        '그린',
+        '버디',
+        '스윙',
+        '캐디',
+        '퍼트'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        '골프치는 여자',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        '골프',
+        '골프선수',
+        '공',
+        '스윙'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        '골프치는 사람',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        '골퍼',
+        '골프',
+        '골프 선수',
+        '골프 연습장',
+        '골프티',
+        '공',
+        '그린',
+        '버디',
+        '캐디',
+        '퍼트',
+        '필드'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        '서핑하는 남자',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        '바다',
+        '서퍼',
+        '서핑',
+        '서핑보드',
+        '수상스포츠',
+        '스포츠',
+        '파도',
+        '파도 타기',
+        '해변',
+        '해양'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        '서핑하는 여자',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        '서퍼',
+        '서핑',
+        '서핑보드',
+        '서핑하는 사람',
+        '수상스포츠',
+        '스포츠',
+        '파도',
+        '해변'
+    ],
+    '🛶': [
+        '카누',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        '배',
+        '보트'
+    ],
+    '🛹': [
+        '스케이트보드',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        '바퀴',
+        '보드',
+        '스케이트',
+        '스케이트 타는 사람'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        '서핑하는 사람',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        '바다',
+        '서퍼',
+        '서핑',
+        '스포츠',
+        '파도',
+        '파도 타기',
+        '해변',
+        '해양'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        '노젓는 남자',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        '강',
+        '낚시',
+        '노',
+        '노 젓기',
+        '노 젓는 보트',
+        '뗏목',
+        '보트',
+        '카누',
+        '크루즈',
+        '호수'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        '노젓는 여자',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        '강',
+        '노',
+        '노젓기',
+        '노젓는 배',
+        '배',
+        '보트',
+        '크루즈',
+        '호수'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        '노젓는 사람',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        '강',
+        '낚시',
+        '노',
+        '노 젓기',
+        '노 젓는 보트',
+        '뗏목',
+        '보트',
+        '카누',
+        '크루즈',
+        '호수'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        '수영하는 남자',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        '수영',
+        '수영 선수',
+        '수영장',
+        '수영하기',
+        '스포츠',
+        '운동',
+        '자유형',
+        '철인 3종 경기',
+        '트라이애슬론'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        '수영하는 여자',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        '수영',
+        '수영선수',
+        '수영장',
+        '수영하는 사람',
+        '헤엄'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        '수영하는 사람',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        '수영',
+        '수영 선수',
+        '수영장',
+        '수영하기',
+        '수영하는 남자',
+        '스포츠',
+        '운동',
+        '자유형',
+        '철인 3종 경기',
+        '트라이애슬론'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        '공 가진 남자',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        '공',
+        '공 튀기는 남자',
+        '공을 갖고 있는 남자',
+        '농구',
+        '농구공',
+        '농구선수',
+        '드리블',
+        '운동 선수',
+        '자유투',
+        '챔피언십'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        '공 가진 여자',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        '공',
+        '공 튀기는 여자',
+        '공을 갖고 있는 여자',
+        '농구',
+        '농구공',
+        '농구선수',
+        '드리블',
+        '운동 선수',
+        '자유투',
+        '챔피언십'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        '공을 갖고 있는 사람',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        '공',
+        '공 튀기는 사람',
+        '농구',
+        '농구공',
+        '농구선수',
+        '드리블',
+        '운동 선수',
+        '자유투',
+        '챔피언십'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        '남자 역도 선수',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        '데드리프트',
+        '바벨',
+        '보디빌더',
+        '역도',
+        '역도 선수',
+        '역도선수',
+        '역도하는 사람',
+        '운동',
+        '웨이트 트레이닝',
+        '트레이닝',
+        '파워 리프팅'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        '여자 역도 선수',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '역도',
+        '역도선수'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        '역도 선수',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        '데드리프트',
+        '바벨',
+        '보디빌더',
+        '역도',
+        '역도선수',
+        '역도하는 사람',
+        '운동',
+        '웨이트 트레이닝',
+        '트레이닝',
+        '파워 리프팅'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        '자전거 타는 남자',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        '라이딩',
+        '바이크',
+        '사이클',
+        '사이클리스트',
+        '스포츠',
+        '자전거',
+        '자전거 선수',
+        '자전거 주행'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        '자전거 타는 여자',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        '라이딩',
+        '바이커',
+        '바이킹',
+        '사이클리스트',
+        '선수',
+        '스포츠',
+        '자전거'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        '자전거 타는 사람',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        '라이딩',
+        '바이크',
+        '사이클',
+        '사이클리스트',
+        '스포츠',
+        '자전거',
+        '자전거 선수',
+        '자전거 주행'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        '산악 자전거 타는 남자',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        '남자',
+        '라이딩',
+        '바이크',
+        '사이클리스트',
+        '산',
+        '산악 자전거',
+        '스포츠',
+        '자전거',
+        '자전거 타는 남자'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        '산악 자전거 타는 여자',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        '사이클리스트',
+        '사이클링',
+        '산',
+        '산악 자전거',
+        '스포츠',
+        '여자',
+        '자전거'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        '산악 자전거 타는 사람',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        '라이딩',
+        '바이크',
+        '사이클리스트',
+        '산',
+        '산악 자전거 주행',
+        '스포츠',
+        '자전거',
+        '자전거 타는 사람'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        '옆돌기하는 남자',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        '남자',
+        '섬머솔트',
+        '옆돌기',
+        '재주넘기',
+        '체조',
+        '풍차돌리기',
+        '행복',
+        '활동적'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        '옆돌기하는 여자',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        '섬머솔트',
+        '여자',
+        '옆돌기',
+        '재주넘기',
+        '체조',
+        '풍차돌리기',
+        '행복',
+        '활동적'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        '옆돌기하는 사람',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        '곡예',
+        '섬머솔트',
+        '옆돌기',
+        '체조',
+        '풍차돌리기',
+        '행복',
+        '활동적',
+        '활력'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        '레슬링하는 남자',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        '결투',
+        '경기',
+        '남자',
+        '레슬러',
+        '레슬링',
+        '레슬링하는 두 남자',
+        '시합'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        '레슬링하는 여자',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        '결투',
+        '경기',
+        '레슬러',
+        '레슬링',
+        '레슬링하는 두 여자',
+        '시합',
+        '여자'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        '레슬링하는 사람',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        '경기',
+        '레슬러',
+        '레슬링',
+        '레슬링 선수',
+        '링',
+        '스포츠',
+        '전투'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        '수구하는 남자',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        '남자',
+        '수구',
+        '수상스포츠',
+        '수영',
+        '수영복',
+        '워터폴로'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        '수구하는 여자',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        '수구',
+        '수상스포츠',
+        '수영',
+        '수영복',
+        '여자',
+        '워터폴로'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        '수구하는 사람',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        '수구',
+        '수상 스포츠',
+        '스포츠',
+        '워터폴로'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        '핸드볼하는 남자',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        '구기종목',
+        '남자',
+        '스포츠',
+        '핸드볼'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        '핸드볼하는 여자',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        '공',
+        '구기종목',
+        '던지기',
+        '스포츠',
+        '여자',
+        '운동 선수',
+        '잡기',
+        '투구',
+        '핸드볼'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        '핸드볼하는 사람',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        '공놀이',
+        '구기종목',
+        '던지기',
+        '선수',
+        '스포츠',
+        '운동선수',
+        '투구',
+        '핸드볼'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        '저글링하는 남자',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        '균형',
+        '남자',
+        '멀티태스크',
+        '멀티태스킹',
+        '묘기',
+        '저글',
+        '저글링'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        '저글링하는 여자',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        '여자',
+        '저글',
+        '저글링'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        '저글링하는 사람',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        '균형',
+        '멀티태스크',
+        '멀티태스킹',
+        '묘기',
+        '사람',
+        '저글',
+        '저글링'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        '가부좌한 남자',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        '가부좌',
+        '다리 꼬기',
+        '명상',
+        '아빠다리',
+        '요가',
+        '요기',
+        '정좌',
+        '참선',
+        '평온',
+        '평화',
+        '휴식'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        '가부좌한 여자',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        '가부좌',
+        '다리 꼬기',
+        '명상',
+        '아빠다리',
+        '요가',
+        '요기',
+        '정좌',
+        '참선',
+        '평온',
+        '평화',
+        '휴식'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        '가부좌한 사람',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        '가부좌',
+        '다리 꼬기',
+        '명상',
+        '아빠다리',
+        '요가',
+        '요기',
+        '정좌',
+        '참선',
+        '평온',
+        '평화',
+        '휴식'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        '뛰는 남자',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '런닝',
+        '마라톤',
+        '빨리',
+        '서두르는',
+        '속도',
+        '이동',
+        '질주'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        '뛰는 여자',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '런닝',
+        '마라톤',
+        '빨리',
+        '서두르는',
+        '속도',
+        '이동',
+        '질주'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        '뛰는 사람',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '런닝',
+        '마라토너',
+        '마라톤',
+        '마라톤 선수',
+        '빨리',
+        '서두르는',
+        '속도',
+        '신속',
+        '이동',
+        '질주'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        '뛰는 남자: 오른쪽을 향한',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '뛰는 남자',
+        '런닝',
+        '마라톤',
+        '빨리',
+        '서두르는',
+        '속도',
+        '오른쪽을',
+        '이동',
+        '질주',
+        '향한'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        '발레 무용수',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        '댄서',
+        '무용수',
+        '발레'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        '뛰는 여자: 오른쪽을 향한',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '뛰는 여자',
+        '런닝',
+        '마라톤',
+        '빨리',
+        '서두르는',
+        '속도',
+        '오른쪽을',
+        '이동',
+        '질주',
+        '향한'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        '뛰는 사람: 오른쪽을 향한',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        '경기',
+        '급한',
+        '달리기',
+        '뛰기',
+        '뛰는 사람',
+        '런닝',
+        '마라토너',
+        '마라톤',
+        '마라톤 선수',
+        '빨리',
+        '서두르는',
+        '속도',
+        '신속',
+        '오른쪽을',
+        '이동',
+        '질주',
+        '향한'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        '남자 댄서',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        '같이 춤춰요',
+        '그루브',
+        '남성',
+        '남자',
+        '댄서',
+        '댄스',
+        '댄싱',
+        '살사',
+        '여자',
+        '우아한',
+        '재능',
+        '축제',
+        '춤',
+        '춤추는 남자',
+        '탱고',
+        '플라멩고'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        '여자 댄서',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        '그루브',
+        '다함께 춤춰요',
+        '댄서',
+        '댄스',
+        '댄싱',
+        '살사',
+        '엘레강스',
+        '여성',
+        '여자',
+        '재능',
+        '축제',
+        '춤',
+        '춤추는 여자',
+        '탱고',
+        '플라멩고'
     ],
     '🤺': [
-        'Person Fencing',
+        '펜싱하는 사람',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        '검',
+        '선수',
+        '스포츠',
+        '칼',
+        '펜싱'
     ],
     '🏆': [
-        'Trophy',
+        '트로피',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '상',
+        '스포츠',
+        '승리',
+        '우승',
+        '챔스',
+        '챔피온'
     ],
     '🏅': [
-        'Sports Medal',
+        '스포츠 메달',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '경기',
+        '금메달',
+        '메달',
+        '스포츠',
+        '승자',
+        '어워드'
     ],
     '🥇': [
-        '1st Place Medal',
+        '금메달',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        '골드',
+        '메달',
+        '일등'
     ],
     '🥈': [
-        '2nd Place Medal',
+        '은메달',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        '2등',
+        '메달',
+        '실버',
+        '이등',
+        '준우승'
     ],
     '🥉': [
-        '3rd Place Medal',
+        '동메달',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        '메달',
+        '브론즈',
+        '삼등'
     ],
     '⚽': [
-        'Football',
+        '축구공',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        '공',
+        '메시',
+        '사커',
+        '스포츠',
+        '축구',
+        '호날두'
     ],
     '⚾': [
-        'Baseball',
+        '야구공',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        '공',
+        '스포츠',
+        '야구'
     ],
     '🥎': [
-        'Softball',
+        '소프트볼',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        '공',
+        '글로브',
+        '스포츠',
+        '야구공',
+        '언더암'
     ],
     '🏀': [
-        'Basketball',
+        '농구',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        '공',
+        '농구 링',
+        '농구공',
+        '스포츠',
+        '운동'
     ],
     '🏐': [
-        'Volleyball',
+        '배구공',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        '게임',
+        '경기',
+        '공',
+        '배구'
     ],
     '🏈': [
-        'American Football',
+        '미식축구공',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        '미국',
+        '미식',
+        '미식축구',
+        '슈퍼볼',
+        '스포츠',
+        '운동',
+        '축구'
     ],
     '🏉': [
-        'Rugby Football',
+        '럭비공',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        '공',
+        '럭비',
+        '스포츠',
+        '운동'
     ],
     '🎾': [
-        'Tennis',
+        '테니스',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        '공',
+        '라켓',
+        '스포츠',
+        '운동'
     ],
     '🥏': [
-        'Flying Disk',
+        '원반',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        '디스크',
+        '야외 운동',
+        '프리스비'
     ],
     '🎳': [
-        'Bowling',
+        '볼링',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        '게임',
+        '공',
+        '볼링공',
+        '볼링핀',
+        '스트라이크',
+        '스포츠'
     ],
     '🏏': [
-        'Cricket',
+        '크리켓',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        '게임',
+        '경기',
+        '공',
+        '배트',
+        '운동'
     ],
     '🏑': [
-        'Field Hockey',
+        '필드 하키',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        '게임',
+        '경기',
+        '공',
+        '스틱',
+        '필드',
+        '하키'
     ],
     '🏒': [
-        'Ice Hockey',
+        '아이스 하키와 퍽',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        '게임',
+        '경기',
+        '스틱',
+        '아이스',
+        '퍽',
+        '하키'
     ],
     '🥍': [
-        'Lacrosse',
+        '라크로스',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        '골',
+        '공',
+        '그물채',
+        '스틱',
+        '스포츠'
     ],
     '🏓': [
-        'Ping Pong',
+        '탁구',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        '게임',
+        '공',
+        '탁구공',
+        '탁구채',
+        '핑퐁'
     ],
     '🏸': [
-        'Badminton',
+        '배드민턴',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        '라켓',
+        '배드민턴채',
+        '버디',
+        '셔틀콕'
     ],
     '🥊': [
-        'Boxing Glove',
+        '권투 글러브',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        '권투',
+        '글러브',
+        '복싱',
+        '스포츠'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        '도복',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        '가라데',
+        '무술',
+        '유니폼',
+        '유도',
+        '태권도',
+        '합기도'
     ],
     '⛳': [
-        'Flag in Hole',
+        '골프',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        '구멍',
+        '홀',
+        '홀에 깃발'
     ],
     '⛸️': [
-        'Ice Skate',
+        '아이스 스케이트',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        '스케이트',
+        '아이스'
     ],
     '🎣': [
-        'Fishing',
+        '낚싯대',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        '낚시',
+        '물고기',
+        '스포츠',
+        '엔터테인먼트'
     ],
     '🎽': [
-        'Running Shirt',
+        '러닝 셔츠',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        '러닝',
+        '민소매 상의',
+        '셔츠',
+        '운동복',
+        '운동복 상의'
     ],
     '🎿': [
-        'Skis',
+        '스키',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        '눈',
+        '스키 부츠',
+        '스포츠',
+        '운동'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        '썰매',
+        ':sled:',
+        '눈',
+        '눈썰매',
+        '터보건'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        '컬링 스톤',
+        ':curling_stone:',
+        '게임',
+        '경기',
+        '돌',
+        '컬링'
     ],
     '🎯': [
-        'Direct Hit',
+        '과녁 명중',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        '게임',
+        '과녁',
+        '다트',
+        '명중',
+        '목표',
+        '양궁',
+        '엔터테인먼트',
+        '화살'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        '당구',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        '8번 공',
+        '게임',
+        '공',
+        '당구공',
+        '팔',
+        '포켓볼 8번 공'
     ],
     '🎮': [
-        'Video Game Controller',
+        '비디오 게임',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        '게임',
+        '게임패드',
+        '엔터테인먼트',
+        '컨트롤러'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        '체스 폰',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        '소모품',
+        '체스 말',
+        '폰'
     ],
     '🏹': [
-        'Bow and Arrow',
+        '활과 화살',
         ':arch:',
-        'Arch'
+        'Arch',
+        '궁수',
+        '무기',
+        '별자리',
+        '사수자리',
+        '장비',
+        '화살',
+        '활'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        '골대',
+        ':goal_net:',
+        '골',
+        '구기종목',
+        '네트',
+        '스포츠'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        '마작',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        '게임',
+        '마작 기호',
+        '마작 빨간 용',
+        '빨간색'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        '화투',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        '게임',
+        '고스톱',
+        '놀기',
+        '도박',
+        '일본',
+        '카드',
+        '화투게임',
+        '화투패'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        '기관차',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        '교통수단',
+        '기차',
+        '엔진',
+        '여행',
+        '증기',
+        '카부스',
+        '트레인'
     ],
     '🚃': [
-        'Railway Car',
+        '전철',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        '교통수단',
+        '기차',
+        '레일',
+        '여행',
+        '전기',
+        '차',
+        '철도',
+        '철도 차량',
+        '트램',
+        '트롤리버스'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        '고속열차',
+        ':high_speed_train:',
+        'KTX',
+        '고속',
+        '신칸센',
+        '암트랙',
+        '철도',
+        '케이티엑스'
     ],
     '🚅': [
-        'Bullet Train',
+        '고속철',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'KTX',
+        '고속',
+        '기차',
+        '신칸센',
+        '암트랙',
+        '앞에 뾰족하게 생긴 고속 철도',
+        '여행',
+        '철도',
+        '케이티엑스'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        '기차',
+        ':train:',
+        '도착',
+        '철도',
+        '칙칙폭폭'
     ],
     '🚇': [
-        'Underground',
+        '지하철',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        '메트로',
+        '여행',
+        '전철'
     ],
     '🚈': [
-        'Light Rail',
+        '경전철',
         ':light_rail:',
-        'Train'
+        'Train',
+        '교통수단',
+        '기차',
+        '도착',
+        '모노레일',
+        '바트'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        '트램',
+        ':tram:',
+        '바트',
+        '전차',
+        '트롤리버스'
     ],
     '🚝': [
-        'Monorail',
+        '모노레일',
         ':monorail:',
-        'Train'
+        'Train',
+        '교통수단',
+        '기차'
     ],
     '🚞': [
-        'Mountain Railway',
+        '기차 터널',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        '기차',
+        '산',
+        '산악 철도',
+        '산터널',
+        '차',
+        '터널'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        '트램 차량',
+        ':tram_car:',
+        '버스',
+        '전차 차량',
+        '차',
+        '트롤리',
+        '트롤리버스'
     ],
     '🚌': [
-        'Bus',
+        '버스',
         ':bus:',
-        'Coach'
+        'Coach',
+        '교통수단',
+        '차',
+        '학교'
     ],
     '🚍': [
-        'Oncoming Bus',
+        '오고 있는 버스',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        '다가오는',
+        '버스',
+        '차'
     ],
     '🚎': [
-        'Trolleybus',
+        '트롤리 버스',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        '버스',
+        '트램',
+        '트롤리'
     ],
     '🚐': [
-        'Minibus',
+        '미니버스',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        '교통수단',
+        '밴',
+        '버스',
+        '소형 버스',
+        '운전'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        '구급차',
+        ':ambulance:',
+        '교통수단',
+        '앰뷸런스'
     ],
     '🚒': [
-        'Fire Engine',
+        '소방차',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        '엔진',
+        '트럭',
+        '화재'
     ],
     '🚓': [
-        'Police Car',
+        '경찰차',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        '5–0',
+        '경찰',
+        '차'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        '오고 있는 경찰차',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        '경찰',
+        '경찰차',
+        '다가오는 경찰차',
+        '차'
     ],
     '🚕': [
-        'Taxi',
+        '택시',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        '교통수단',
+        '노란 택시',
+        '운전',
+        '자동차',
+        '차'
     ],
     '🚖': [
-        'Taxi',
+        '오고 있는 택시',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        '노란 택시',
+        '다가오는 택시',
+        '우버',
+        '운전',
+        '차',
+        '택시',
+        '택시 부르기'
     ],
     '🚗': [
-        'Automobile',
+        '자동차',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        '교통수단',
+        '승용차',
+        '운전',
+        '차량'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        '오고 있는 자동차',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        '교통수단',
+        '다가오는',
+        '오고 있는 승용차',
+        '운전',
+        '자동차',
+        '차'
     ],
     '🚚': [
-        'Delivery Truck',
+        '운송 트럭',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        '교통수단',
+        '배달',
+        '배송',
+        '운송',
+        '운송 차량',
+        '운전',
+        '차',
+        '트럭'
     ],
     '🚛': [
-        'Articulated Lorry',
+        '트레일러 트럭',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        '교통수단',
+        '세미',
+        '운전',
+        '이동',
+        '트럭',
+        '트레일러'
     ],
     '🚜': [
-        'Tractor',
+        '트랙터',
         ':tractor:',
-        'Farm'
+        'Farm',
+        '교통수단',
+        '차량'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        '픽업트럭',
+        ':pickup_truck:',
+        '운송수단',
+        '자동차',
+        '차',
+        '트럭',
+        '플랫베드',
+        '픽업',
+        '화물차'
     ],
     '🏎️': [
-        'Racing Car',
+        '경주용 자동차',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        '레이싱',
+        '레이싱카',
+        '쌩',
+        '차'
     ],
     '🏍️': [
-        'Motorbike',
+        '오토바이',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        '경주',
+        '레이싱',
+        '모터사이클'
     ],
     '🛵': [
-        'Motor Scooter',
+        '스쿠터',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        '모터',
+        '오토바이',
+        '전동'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        '경삼륜차',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        '툭툭'
     ],
     '🚲': [
-        'Bicycle',
+        '자전거',
         ':bike:',
-        'Bike'
+        'Bike',
+        '교통수단',
+        '라이드',
+        '바이크',
+        '바이크 갱',
+        '사이클링',
+        '스피닝',
+        '스핀 클래스'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        '킥보드',
+        ':kick_scooter:',
+        '스쿠터',
+        '씽씽카',
+        '킥'
     ],
     '⛵': [
-        'Sailboat',
+        '돛단배',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        '배',
+        '범선',
+        '세일링',
+        '요트'
     ],
     '🚤': [
-        'Speedboat',
+        '쾌속정',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        '럭셔리',
+        '보트',
+        '선박',
+        '억만장자',
+        '여름',
+        '여행',
+        '호수'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        '여객선',
+        ':passenger_ship:',
+        '배',
+        '선박',
+        '승객'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        '페리',
+        ':ferry:',
+        '보트',
+        '승객',
+        '연락선'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        '모터보트',
+        ':motor_boat:',
+        '보트'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        '선박',
+        ':cruise_ship:',
+        '바다',
+        '배',
+        '승객',
+        '여행',
+        '타이타닉'
     ],
     '✈️': [
-        'Airplane',
+        '비행기',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        '비행',
+        '여행',
+        '제트',
+        '항공'
+    ],
+    '🌁': [
+        '자욱한 안개',
+        ':foggy:',
+        'Travel',
+        'fog',
+        '날씨',
+        '스모그',
+        '안개',
+        '안개 낀'
+    ],
+    '🌉': [
+        '밤하늘을 배경으로 하는 다리',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        '다리',
+        '달과 다리',
+        '밤',
+        '밤의 다리',
+        '별과 다리'
+    ],
+    '🚙': [
+        '지프',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        '교통수단',
+        '레크리에이션',
+        '운전',
+        '지프차',
+        '차'
     ],
     '🛩️': [
-        'Small Airplane',
+        '경비행기',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        '비행기',
+        '소형비행기',
+        '항공기'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        '헬리콥터',
+        ':helicopter:',
+        '교통수단',
+        '로플콥터',
+        '여행',
+        '콥터',
+        '헬기'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        '매달린 케이블카',
+        ':suspension_railway:',
+        '자기부상',
+        '자기부상 열차',
+        '철도',
+        '케이블카'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        '산악 케이블카',
+        ':mountain_cableway:',
+        '곤돌라',
+        '교통수단',
+        '산',
+        '스키 리프트',
+        '케이블',
+        '케이블카'
     ],
     '🚡': [
-        'Aerial Tramway',
+        '케이블카',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        '곤돌라',
+        '공중',
+        '산악 케이블카',
+        '차'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        '인공위성',
+        ':satellite:',
+        '우주'
     ],
     '🚀': [
-        'Rocket',
+        '로켓',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        '로케트',
+        '발사',
+        '여행',
+        '우주'
     ],
     '🛸': [
-        'Flying Saucer',
+        '비행접시',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        '외계인',
+        '우주 생명체'
     ],
     '🚉': [
-        'Train Station',
+        '기차역',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        '기차',
+        '바트',
+        '역',
+        '전철역',
+        '지하철역',
+        '철도'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        '버스 정류장',
+        ':bus_stop:',
+        '버스',
+        '정류장'
     ],
     '🛣️': [
-        'Motorway',
+        '고속도로',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        '도로'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        '철도 선로',
+        ':railway_track:',
+        '선로',
+        '철도'
     ],
     '🛫': [
-        'Airplane Departure',
+        '비행기 이륙',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        '비행기',
+        '이륙',
+        '체크인',
+        '출발'
     ],
     '🛬': [
-        'Airplane Arrival',
+        '비행기 착륙',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        '도착',
+        '도착하는 중',
+        '랜딩 중',
+        '비행기',
+        '항공기'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        '일본 지도',
+        ':map_of_japan:',
+        '일본',
+        '지도'
     ],
     '⛰️': [
-        'Mountain',
-        ':mountain:'
+        '산',
+        ':mountain:',
+        '산 정상'
+    ],
+    '🛘': [
+        '산사태',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        '돌',
+        '사태',
+        '산',
+        '위험',
+        '재난',
+        '지진'
     ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        '눈 덮인 산',
+        ':snow_capped_mountain:',
+        '눈',
+        '산',
+        '설산',
+        '추위'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        '화산',
+        ':volcano:',
+        '볼케이노',
+        '산',
+        '자연',
+        '폭발'
     ],
     '🗻': [
-        'Mount Fuji',
+        '후지산',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        '산',
+        '자연',
+        '후지'
     ],
     '🏕️': [
-        'Camping',
+        '캠핑',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        '텐트'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        '파라솔이 있는 해변',
+        ':beach_with_umbrella:',
+        '우산',
+        '파라솔',
+        '해변'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        '사막',
+        ':desert:',
+        '선인장',
+        '태양'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        '사막 섬',
+        ':desert_island:',
+        '사막',
+        '섬'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        '국립공원',
+        ':national_park:',
+        '공원',
+        '국립'
     ],
     '🏟️': [
-        'Stadium',
+        '경기장',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        '스타디움'
     ],
     '🏛️': [
-        'Classical Building',
+        '고전 양식의 건축물',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        '건물',
+        '고전',
+        '고전 빌딩'
     ],
     '🏗️': [
-        'Building Construction',
+        '건물 공사',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        '건물',
+        '공사',
+        '크래인'
+    ],
+    '🧱': [
+        '벽돌',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        '담벼락',
+        '모르타르',
+        '벽',
+        '빨간 벽돌',
+        '클레이'
     ],
     '🏘️': [
-        'Houses Buildings',
+        '주택 건물',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        '건물',
+        '주택',
+        '집'
     ],
     '🏚️': [
-        'Derelict House Building',
+        '낡은 주택 건물',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        '건물',
+        '노후',
+        '주택',
+        '주택 수리',
+        '집'
     ],
     '🏠': [
         '홈',
         ':home:',
-        'House Building'
+        'House Building',
+        '건물',
+        '교외',
+        '마음이 머무는 곳',
+        '빌딩',
+        '시골집',
+        '정착',
+        '주택',
+        '주택 수리',
+        '집'
     ],
     '🏡': [
-        'House With Garden',
+        '정원이 있는 집',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        '교외',
+        '마음이 머무는 곳',
+        '시골집',
+        '정원',
+        '정원이 있는 주택',
+        '정착',
+        '주택',
+        '주택 수리'
     ],
     '🏢': [
-        'Office Building',
+        '빌딩',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        '건물',
+        '사무실',
+        '오피스',
+        '육면체',
+        '일',
+        '회사 건물'
     ],
     '🏣': [
-        'Japanese Post Office',
+        '일본 우체국',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        '건물',
+        '우체국',
+        '일본'
     ],
     '🏤': [
-        'Post Office',
+        '우체국',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        '건물',
+        '빌딩',
+        '유럽'
     ],
     '🏥': [
-        'Hospital',
+        '병원',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        '건물',
+        '메디컬',
+        '빌딩',
+        '의사',
+        '의학'
     ],
     '🏦': [
-        'Bank',
+        '은행',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        '건물',
+        '뱅크',
+        '빌딩'
     ],
     '🏨': [
-        'Hotel',
+        '호텔',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        '건물',
+        '빌딩',
+        '숙박',
+        '잠'
     ],
     '🏩': [
-        'Love Hotel',
+        '모텔',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        '건물',
+        '러브 호텔',
+        '빌딩',
+        '호텔'
     ],
     '🏪': [
-        'Convenience Store',
+        '편의점',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24시',
+        '가게',
+        '건물',
+        '빌딩'
     ],
     '🏫': [
-        'School',
+        '학교',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        '건물',
+        '공부',
+        '빌딩',
+        '스쿨'
     ],
     '🏬': [
-        'Department Store',
+        '백화점',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        '가게',
+        '건물',
+        '빌딩',
+        '상점'
     ],
     '🏭': [
-        'Factory',
+        '공장',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        '건물',
+        '빌딩'
     ],
     '🏯': [
-        'Japanese Castle',
+        '일본 성',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        '건물',
+        '궁전',
+        '빌딩',
+        '성',
+        '일본'
     ],
     '🏰': [
-        'European Castle',
+        '유럽 성',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        '건물',
+        '궁전',
+        '빌딩',
+        '성',
+        '유럽'
     ],
     '💒': [
-        'Church Heart',
+        '결혼식',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        '결혼',
+        '결혼한',
+        '교회 결혼식',
+        '로맨스',
+        '성당 결혼식',
+        '예배당',
+        '혼례식'
     ],
     '🗼': [
-        'Tokyo Tower',
+        '도쿄 타워',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        '도쿄',
+        '타워',
+        '탑'
     ],
     '🗽': [
-        'Statue of Liberty',
+        '자유의 여신상',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        '뉴욕',
+        '동상',
+        '여신상',
+        '자유'
     ],
     '⛪': [
-        'Church Building',
+        '교회',
         ':church_building:',
-        'Cross'
+        'Cross',
+        '건물',
+        '기독교',
+        '빌딩',
+        '십자가',
+        '예배당',
+        '종교',
+        '축복',
+        '크리스찬'
     ],
     '🕌': [
-        'Mosque',
+        '모스크',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        '무슬림',
+        '사원',
+        '이슬람',
+        '종교'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        '힌두교 사원',
+        ':hindu_temple:',
+        '사원',
+        '힌두교'
     ],
     '🕍': [
-        'Synagogue',
+        '시나고그',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        '사원',
+        '유대교',
+        '유대인',
+        '종교'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        '신토 신사',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        '신사',
+        '신토',
+        '일본 신사',
+        '종교'
     ],
     '🕋': [
-        'Kaaba',
+        '카바',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        '무슬림',
+        '움라',
+        '이슬람',
+        '종교',
+        '하즈'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        '도시 전경',
+        ':cityscape:',
+        '건물',
+        '도시'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        '땅에 꽂힌 파라솔',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        '비',
+        '우산',
+        '파라솔',
+        '해',
+        '해변가'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        '산에서 떠오르는 해',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        '산',
+        '산에 해가 뜸',
+        '아침',
+        '일출',
+        '해',
+        '해가 뜸'
     ],
     '🌅': [
-        'Sunrise',
+        '일출',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        '아침',
+        '자연',
+        '해',
+        '해가 뜸'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        '도시 야경',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        '건물',
+        '노을',
+        '도시',
+        '빌딩',
+        '선셋',
+        '야경',
+        '일몰',
+        '저녁',
+        '해',
+        '해질녘'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        '일몰',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        '건물',
+        '노을',
+        '도시에 해가 짐',
+        '빌딩',
+        '해',
+        '해가 짐',
+        '해질녘',
+        '황혼'
     ],
     '🌃': [
-        'Night with Stars',
+        '밤하늘 별',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        '밤',
+        '별',
+        '야경'
     ],
     '🗿': [
-        'Moai',
+        '모아이',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        '동상',
+        '리톱스',
+        '모아이상',
+        '석상',
+        '여행'
     ],
     '🌠': [
-        'Shooting Star',
+        '별똥별',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        '낙성',
+        '떨어지는',
+        '밤',
+        '별',
+        '우주',
+        '유성'
     ],
     '🌌': [
-        'Milky Way',
+        '은하수',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        '우주',
+        '은하',
+        '행성'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        '달맞이',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        '기념',
+        '달',
+        '달맞이 행사',
+        '벼이삭',
+        '축하'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        '오두막',
+        ':hut:',
+        '원실',
+        '유르트',
+        '집',
+        '피난처',
+        '홈',
+        '훗'
     ],
     '🎢': [
-        'Roller Coaster',
+        '롤러코스터',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        '놀이공원',
+        '롤러',
+        '유원지',
+        '코스터'
     ],
     '🛝': [
-        'Playground Slide',
+        '미끄럼틀',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        '놀기',
+        '놀이',
+        '놀이공원',
+        '놀이터',
+        '미끄러지다',
+        '슬라이드',
+        '슬라이딩'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        '시계',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        '손목 시계',
+        '시간'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        '알람 시계',
+        ':alarm_clock:',
+        '늦은',
+        '대기',
+        '시간',
+        '시계',
+        '알람'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        '스톱워치',
+        ':stopwatch:',
+        '시간',
+        '시계'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        '타이머 시계',
+        ':timer_clock:',
+        '시계',
+        '타이머'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        '벽난로 선반 시계',
+        ':mantelpiece_clock:',
+        '벽난로',
+        '시간',
+        '시계'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        '나침반',
+        ':compass:',
+        '길찾기',
+        '네비게이션',
+        '오리엔티어링',
+        '자석'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        '조이스틱',
+        ':joystick:',
+        '게임',
+        '비디오 게임',
+        '조종대'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        '스튜디오 마이크',
+        ':studio_microphone:',
+        '마이크',
+        '마이크로폰',
+        '사회자 마이크',
+        '스튜디오',
+        '음악'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        '레벨 슬라이더',
+        ':level_slider:',
+        '레벨',
+        '슬라이더',
+        '음악'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        '컨트롤 레버',
+        ':control_knobs:',
+        '손잡이',
+        '음악',
+        '조작 레버',
+        '컨트롤'
     ],
     '📻': [
-        'Radio',
+        '라디오',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'FM',
+        '비디오',
+        '엔터테인먼트',
+        '옛날 회상'
     ],
     '📱': [
-        'Mobile Phone',
+        '휴대전화',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        '모바일폰',
+        '셀폰',
+        '전화',
+        '커뮤니케이션',
+        '휴대폰'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        '왼쪽에 화살표가 있는 휴대전화',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        '만들다',
+        '모바일',
+        '모바일폰',
+        '소통',
+        '수신',
+        '주파수',
+        '통화',
+        '화살표',
+        '화살표가 있는 휴대전화',
+        '휴대전화',
+        '휴대폰'
     ],
     '☎️': [
-        'Black Telephone',
+        '전화기',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        '유선전화',
+        '전화'
     ],
     '📞': [
-        'Telephone Receiver',
+        '수화기',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        '인터넷 전화',
+        '전화',
+        '전화기',
+        '커뮤니케이션'
     ],
     '📟': [
-        'Pager',
+        '삐삐',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        '커뮤니케이션',
+        '호출기'
     ],
     '📠': [
-        'Fax Machine',
+        '팩스',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        '커뮤니케이션',
+        '팩스기',
+        '팩시밀리'
     ],
     '🔋': [
-        'Battery',
+        '배터리',
         ':battery:',
         'AA Battery',
-        'Phone Battery'
+        'Phone Battery',
+        '건전지',
+        '배터리 충전'
     ],
     '🔌': [
-        'Electric Plug',
+        '전기 플러그',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        '전기',
+        '플러그'
     ],
     '💻': [
-        'Laptop',
+        '노트북',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +15688,1036 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        '개인',
+        '랩탑',
+        '사무실',
+        '컴퓨터',
+        '피씨'
     ],
     '🖥️': [
-        'Desktop Computer',
+        '데스크톱 컴퓨터',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        '데스크톱',
+        '모니터',
+        '컴퓨터'
     ],
     '🖨️': [
-        'Printer',
+        '프린터',
         ':printer:',
-        'Device'
+        'Device',
+        '인쇄기',
+        '컴퓨터'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        '키보드',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        '컴퓨터'
     ],
     '🖱️': [
-        'Computer Mouse',
+        '컴퓨터 마우스',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        '마우스',
+        '컴퓨터'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        '트랙볼',
+        ':trackball:',
+        '마우스',
+        '컴퓨터'
     ],
     '💽': [
-        'Computer Disk',
+        '엠디',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'MD',
+        '광학',
+        '디스크',
+        '미니 디스크',
+        '컴퓨터'
     ],
     '💾': [
-        'Floppy Disk',
+        '플로피 디스크',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        '디스켓',
+        '디스크',
+        '컴퓨터'
     ],
     '💿': [
-        'Optical Disk',
+        '씨디',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'DVD',
+        '광학',
+        '디비디',
+        '디스크',
+        '블루레이',
+        '시디'
     ],
     '📀': [
-        'DVD',
+        '디비디',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'DVD',
+        '광학',
+        '블루레이',
+        '시디',
+        '컴퓨터'
     ],
     '🎥': [
-        'Movie Camera',
+        '영화 카메라',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        '발리우드',
+        '시네마',
+        '영화',
+        '촬영',
+        '카메라',
+        '할리우드'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        '영화 프레임',
+        ':film_frames:',
+        '시네마',
+        '영화',
+        '프레임',
+        '필름'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        '영화 프로젝터',
+        ':film_projector:',
+        '무비',
+        '비디오',
+        '시네마',
+        '영사기',
+        '영화',
+        '프로젝터'
     ],
     '📺': [
-        'Television',
+        '텔레비전',
         ':tv:',
-        'TV'
+        'TV',
+        '비디오',
+        '티비'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        '카메라',
+        ':digital_camera:',
+        '동영상',
+        '비디오',
+        '사진',
+        '사진 촬영',
+        '셀카',
+        '스냅',
+        '여행',
+        '지난 시절'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        '플래시를 터트리고 있는 카메라',
+        ':camera_flash:',
+        '비디오',
+        '카메라',
+        '플래시',
+        '플래시 터트린 카메라'
     ],
     '📹': [
-        'Video Camera',
+        '캠코더',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        '동영상 촬영',
+        '비디오',
+        '지난 시절',
+        '카메라'
     ],
     '📼': [
-        'Videocassette',
+        '비디오테이프',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        '구식',
+        '비디오',
+        '비디오카세트',
+        '테이프'
     ],
     '💳': [
-        'Credit Card',
+        '신용카드',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        '돈',
+        '은행',
+        '지불',
+        '카드',
+        '페이',
+        '현금'
     ],
     '📧': [
-        'E-Mail',
+        '이메일',
         ':email:',
-        'Email'
+        'Email',
+        '우편',
+        '편지'
     ],
     '📨': [
-        'Incoming Envelope',
+        '받은 편지',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        '받은',
+        '봉투',
+        '수신된 이메일',
+        '수신된 편지',
+        '이메일',
+        '편지'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        '보낸 편지',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        '발송',
+        '보낸 이메일',
+        '보냄',
+        '봉투',
+        '이메일',
+        '전송된 이메일',
+        '전송된 편지',
+        '커뮤니케이션',
+        '편지',
+        '화살표',
+        '화살표가 있는 편지 봉투'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        '보낸 편지함',
+        ':outbox_tray:',
+        '메일 전송',
+        '보낸편지함',
+        '이메일',
+        '편지',
+        '편지 보내기',
+        '편지함'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        '받은 편지함',
+        ':inbox_tray:',
+        '메일 수신',
+        '받은편지함',
+        '수신',
+        '이메일',
+        '텅 빈 받은 편지함',
+        '편지',
+        '편지 받기'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        '우편함',
+        ':postbox:',
+        '우체국',
+        '우체통',
+        '편지'
     ],
     '📁': [
-        'File Folder',
+        '폴더',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        '파일'
     ],
     '📂': [
-        'Open File Folder',
+        '폴더 열기',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        '열기',
+        '열린 파일 폴더',
+        '열린 폴더',
+        '파일',
+        '폴더'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        '카드 색인 파일',
+        ':card_index_dividers:',
+        '분류',
+        '색인',
+        '인덱스',
+        '카드',
+        '파일',
+        '폴더'
     ],
     '📅': [
-        'Calendar',
+        '달력',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        '날짜',
+        '일정',
+        '캘린더'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        '스프링 달력',
+        ':spiral_calendar_pad:',
+        '달력',
+        '벽걸이 달력',
+        '캘린더',
+        '패드'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        '뜯어진 달력',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        '달력',
+        '일정',
+        '캘린더',
+        '한 장씩 뜯어내는 달력'
     ],
     '📈': [
-        'Chart Increasing',
+        '상승하는 그래프',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        '그래프',
+        '데이터',
+        '상승 그래프',
+        '상향',
+        '성장',
+        '오른쪽으로 상승',
+        '추세',
+        '트렌드',
+        '호황'
     ],
     '📉': [
-        'Chart Decreasing',
+        '내려가는 그래프',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        '그래프',
+        '내려가는',
+        '데이터',
+        '불황',
+        '아래',
+        '차트',
+        '추세',
+        '트렌드',
+        '하향'
     ],
     '📊': [
-        'Bar Chart',
+        '막대 그래프',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        '그래프',
+        '데이터',
+        '막대',
+        '막대그래프',
+        '차트'
     ],
     '📌': [
-        'Pushpin',
+        '압정',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        '콜라주',
+        '핀'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        '클립보드',
+        ':clipboard:',
+        '노트',
+        '클리핑',
+        '클립',
+        '할일'
     ],
     '📍': [
-        'Round Pushpin',
+        '둥근 머리 핀',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        '둥근 머리 압정',
+        '압정',
+        '지도',
+        '핀'
     ],
     '📎': [
-        'Paperclip',
+        '클립',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        '종이 클립'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        '자',
+        ':straight_ruler:',
+        '수학',
+        '직각',
+        '직선자'
     ],
     '📐': [
-        'Triangular Ruler',
+        '삼각자',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        '각',
+        '삼각형',
+        '수학',
+        '자'
     ],
     '✂️': [
-        'Scissors',
+        '가위',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        '기구',
+        '도구',
+        '자르기',
+        '종이'
     ],
     '✏️': [
-        'Pencil',
+        '연필',
         ':pencil:',
-        'Lead Pencil'
+        'Lead Pencil',
+        '필기도구'
     ],
     '✒️': [
-        'Black Nib',
+        '검은색 펜촉',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        '펜',
+        '펜촉'
     ],
     '🖋️': [
-        'Fountain Pen',
+        '만년필',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        '펜',
+        '펜촉',
+        '필기도구'
     ],
     '🖊️': [
-        'Pen',
+        '펜',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        '볼펜'
     ],
     '🖌️': [
-        'Paintbrush',
+        '붓',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        '페인트 브러쉬',
+        '페인트붓',
+        '페인팅'
     ],
     '🖍️': [
-        'Crayon',
+        '크레용',
         ':crayon:',
-        'Lower Left Crayon'
+        'Lower Left Crayon',
+        '크레파스'
     ],
     '📝': [
-        'Memo',
+        '메모',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        '노트',
+        '메모장',
+        '메모지',
+        '미디어',
+        '소통',
+        '연필'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        '쓰레기통',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        '휴지통'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        '위성 안테나',
+        ':satellite_antenna:',
+        '과학',
+        '발견',
+        '안테나',
+        '외계인',
+        '위성',
+        '위성 방송',
+        '접시'
     ],
     '🔭': [
-        'Telescope',
+        '망원경',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        '과학',
+        '도구',
+        '발견',
+        '외계인',
+        '장비'
     ],
     '🔬': [
-        'Microscope',
+        '현미경',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        '과학',
+        '기구',
+        '도구',
+        '실험',
+        '연구실',
+        '장치'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        '표지가 내려간 열린 우편함',
+        ':open_mailbox_lowered:',
+        '깃발이 내려진 열린 우편함',
+        '내려진',
+        '열린',
+        '우편함',
+        '편지',
+        '편지함'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        '표지가 올라간 열린 우편함',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        '깃발이 올려진 열린 우편함',
+        '열린',
+        '우편함',
+        '편지',
+        '편지함'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        '표지가 내려간 닫힌 우편함',
+        ':closed_mailbox_lowered:',
+        '깃발이 내려진 닫힌 우편함',
+        '내려간',
+        '우체통',
+        '우편함',
+        '편지'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        '표지가 올라간 닫힌 우편함',
+        ':closed_mailbox_raised:',
+        '깃발이 올려진 닫힌 우편함',
+        '닫힌',
+        '소통',
+        '우편함',
+        '편지',
+        '편지함'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        '신문',
+        ':newspaper:',
+        '뉴스',
+        '소식',
+        '소식지',
+        '소통',
+        '정보'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        '돌돌 말린 신문',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        '뉴스',
+        '말린',
+        '신문',
+        '신문 뭉치'
     ],
     '📄': [
-        'Page Facing Up',
+        '오른쪽 모서리가 접힌 문서',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        '문서',
+        '페이지'
     ],
     '📜': [
-        'Scroll',
+        '문서',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        '두루마리',
+        '스크롤'
     ],
     '📃': [
-        'Page with Curl',
+        '안으로 말린 문서',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        '말린',
+        '문서',
+        '페이지'
     ],
     '📓': [
-        'Notebook',
+        '공책',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        '노트'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        '표지가 있는 노트',
+        ':notebook_decorative_cover:',
+        '공책',
+        '노트',
+        '표지',
+        '필기',
+        '학교'
     ],
     '📕': [
-        'Closed Book',
+        '펼치지 않은 책',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        '교육',
+        '도서',
+        '책'
     ],
     '📖': [
-        'Open Book',
+        '펼쳐진 책',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        '교육',
+        '도서관',
+        '독서',
+        '소설',
+        '지식',
+        '책',
+        '판타지',
+        '펼침'
     ],
     '📗': [
-        'Green Book',
+        '초록색 책',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        '교육',
+        '녹색 책',
+        '도서관',
+        '독서',
+        '책',
+        '판타지'
     ],
     '📘': [
-        'Blue Book',
+        '파란색 책',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        '교육',
+        '도서관',
+        '책',
+        '파란 책',
+        '파란색',
+        '판타지'
     ],
     '📙': [
-        'Orange Book',
+        '주황색 책',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        '교육',
+        '도서관',
+        '독서',
+        '오렌지',
+        '오렌지색 책',
+        '책',
+        '판타지'
     ],
     '📚': [
-        'Books',
+        '책 여러 권',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        '공부',
+        '교육',
+        '도서관',
+        '독서',
+        '소설',
+        '지식',
+        '책',
+        '판타지',
+        '학교'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        '투표 용지가 있는 투표 상자',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        '상자',
+        '투표',
+        '투표상자'
     ],
     '🗄️': [
-        'File Cabinet',
+        '파일 보관 서랍장',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        '캐비닛',
+        '파일',
+        '파일철'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        '카드 파일 상자',
+        ':card_file_box:',
+        '상자',
+        '카드',
+        '파일'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        '이어져 있는 클립',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '연결된',
+        '클립',
+        '페이퍼 클립'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        '발자국',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        '가는 중',
+        '걸음',
+        '맨발',
+        '발',
+        '발바닥',
+        '의류',
+        '족적'
     ],
     '👓': [
-        'Glasses',
+        '안경',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        '눈',
+        '안경류',
+        '의류'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        '선글라스',
+        ':sunglasses:',
+        '눈',
+        '안경',
+        '안경류',
+        '어두운'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        '고글',
+        ':goggles:',
+        '다이빙',
+        '물안경',
+        '수영',
+        '수영 안경',
+        '안구 보호 장비',
+        '용접'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        '실험실 가운',
+        ':lab_coat:',
+        '과학자',
+        '실험실',
+        '옷',
+        '의사',
+        '자켓',
+        '흰 가운'
     ],
     '👔': [
-        'Necktie',
+        '넥타이',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        '격식있는',
+        '샐러리맨',
+        '셔츠',
+        '의류',
+        '직장인',
+        '타이'
     ],
     '👕': [
-        'T-Shirt',
+        '티셔츠',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        '쇼핑',
+        '옷',
+        '의류',
+        '주말',
+        '칼라',
+        '티',
+        '파란색'
     ],
     '👖': [
-        'Jeans',
+        '바지',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        '데님',
+        '면바지',
+        '블루',
+        '쇼핑',
+        '의류',
+        '주말',
+        '진',
+        '차려입음',
+        '청바지',
+        '캐주얼'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        '스카프',
+        ':scarf:',
+        '따뜻하게 두른',
+        '목도리',
+        '추위'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        '장갑',
+        ':gloves:',
+        '손'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        '코트',
+        ':coat:',
+        '따뜻하게 입은',
+        '재킷'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        '양말',
+        ':socks:',
+        '스타킹'
     ],
     '👗': [
-        'Dress',
+        '원피스',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        '드레스',
+        '쇼핑',
+        '옷',
+        '의류',
+        '차려입은',
+        '화려한'
     ],
     '👘': [
-        'Kimono',
+        '기모노',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        '의류',
+        '일본 기모노',
+        '편안'
     ],
     '👙': [
-        'Bikini',
+        '비키니',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        '수영',
+        '수영복',
+        '수영장',
+        '의류',
+        '해변'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        '원피스 수영복',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        '수영복'
     ],
     '👚': [
-        'Womans Clothes',
+        '여성복',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        '블라우스',
+        '셔츠',
+        '쇼핑',
+        '숙녀',
+        '여자',
+        '옷',
+        '의류',
+        '칼라'
     ],
     '👛': [
-        'Purse',
+        '지갑',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        '고급',
+        '동전',
+        '드레스',
+        '쇼핑',
+        '옷',
+        '의류',
+        '핸드백'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        '핸드백',
+        ':handbag:',
+        '가방',
+        '드레스',
+        '백',
+        '쇼핑',
+        '여성',
+        '옷',
+        '의류',
+        '지갑'
     ],
     '👝': [
-        'Clutch Bag',
+        '파우치',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        '가방',
+        '드레스',
+        '옷',
+        '의류',
+        '클러치',
+        '클러치 백',
+        '핸드백'
     ],
     '🎒': [
-        'Backpack',
+        '학교 가방',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        '가방',
+        '배낭',
+        '책가방',
+        '학생 가방'
     ],
     '👞': [
-        'Mans Shoe',
+        '남성용 구두',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        '구두',
+        '남성용 신발',
+        '남자',
+        '발',
+        '발차기',
+        '브라운',
+        '쇼핑',
+        '신발',
+        '옷',
+        '의류'
     ],
     '👟': [
-        'Athletic Shoe',
+        '운동화',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        '달리기',
+        '러닝',
+        '러닝화',
+        '발차기',
+        '빠른',
+        '쇼핑',
+        '스니커즈',
+        '신발',
+        '육상',
+        '의류'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        '등산화',
+        ':hiking_boot:',
+        '등산',
+        '부츠',
+        '브라운 신발',
+        '캠핑',
+        '하이킹'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        '플랫 슈즈',
+        ':flat_shoe:',
+        '단화',
+        '발레 슈즈',
+        '슬립온',
+        '편안한'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        '하이힐',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        '구두',
+        '드레스',
+        '쇼핑',
+        '스틸레토',
+        '신발',
+        '여성용 구두',
+        '여성용 신발',
+        '여자',
+        '의류',
+        '패션'
     ],
     '👡': [
-        'Womans Sandal',
+        '샌들',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        '신발',
+        '여성용 샌들',
+        '여성용 신발',
+        '여자'
     ],
     '👢': [
-        'Womans Boots',
+        '부츠',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        '쇼핑',
+        '신발',
+        '여성용 부츠',
+        '여성용 신발',
+        '여자',
+        '의류'
     ],
     '👑': [
-        'Crown',
+        '왕관',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +16725,599 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '승리',
+        '여왕',
+        '왕',
+        '왕족',
+        '의류'
     ],
     '👒': [
-        'Hat',
+        '여성용 모자',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        '가든 파티',
+        '모자',
+        '여자',
+        '의류',
+        '챙 넓은 모자'
     ],
     '🎩': [
-        'Top Hat',
+        '마술사 모자',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        '격식차린',
+        '마술',
+        '마술사',
+        '실크해트',
+        '의류',
+        '탑햇',
+        '화려한'
     ],
     '🎓': [
-        'Graduation Cap',
+        '졸업 모자',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        '교육',
+        '모자',
+        '의류',
+        '졸업',
+        '졸업생',
+        '졸업식',
+        '학자'
     ],
     '🧢': [
-        'Billed Cap',
+        '야구모자',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        '구부린 모자',
+        '아빠 모자',
+        '캡'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        '흰 십자가가 있는 헬멧',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        '구급',
+        '구조대원 헬멧',
+        '도움',
+        '모자',
+        '십자가',
+        '안전요원',
+        '얼굴',
+        '헬멧'
     ],
     '💼': [
-        'Briefcase',
+        '서류 가방',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        '가방',
+        '사무실'
     ],
     '🎖️': [
-        'Military Medal',
+        '무공 훈장',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        '군대',
+        '메달',
+        '상',
+        '축하',
+        '훈장'
     ],
     '📿': [
-        'Prayer Beads',
+        '묵주',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        '기도',
+        '묵주 목걸이',
+        '미사',
+        '예배',
+        '의류',
+        '종교'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        '추모 리본',
+        ':reminder_ribbo:',
+        '기념',
+        '리본',
+        '추모'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        '다이빙 마스크',
+        ':diving_mask:',
+        '다이빙',
+        '스노클링',
+        '스쿠버',
+        '스킨스쿠버'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        '구명조끼',
+        ':safety_vest:',
+        '안전',
+        '안전조끼',
+        '응급',
+        '조끼'
     ],
     '🥻': [
-        'Sari',
+        '사리',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        '드레스',
+        '옷',
+        '의복'
     ],
     '🩲': [
-        'Briefs',
+        '삼각 수영복',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        '수영복',
+        '언더웨어'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        '반바지',
+        ':shorts:',
+        '수영복'
     ],
     '🛼': [
-        'Roller Skate',
+        '롤러스케이트',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        '날',
+        '롤러',
+        '블레이드',
+        '스케이트',
+        '스포츠',
+        '운동'
     ],
     '🩴': [
-        'Flip Flop',
+        '가락신',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        '가죽 끈',
+        '비치 샌들',
+        '샌달',
+        '샌들',
+        '신발',
+        '조리',
+        '플립플랍',
+        '해변'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        '군용 헬멧',
+        ':military_helmet:',
+        '군대',
+        '군모',
+        '군용',
+        '군인',
+        '부대',
+        '전사',
+        '전쟁',
+        '헬멧'
     ],
     '🩰': [
-        'Ballet Shoes',
+        '발레 슈즈',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        '발레',
+        '춤'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        '목발',
+        ':crutch:',
+        '다치다',
+        '다친',
+        '다침',
+        '도움',
+        '막대',
+        '보조',
+        '이동 보조',
+        '장애',
+        '지팡이',
+        '헬프'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        '흔드는 손',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        '거기 있어?',
+        '나중에 봐',
+        '똑똑',
+        '바이',
+        '안녕',
+        '이따가 봐',
+        '잘가',
+        '펼친 손',
+        '헤이'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        '쫙 편 손바닥',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        '손',
+        '손가락',
+        '손바닥',
+        '스톱',
+        '안녕',
+        '인사',
+        '정지'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        '손등',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        '들어보이기',
+        '손바닥'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        '손바닥',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        '5',
+        '다섯',
+        '보',
+        '보자기',
+        '손들어',
+        '하이파이브'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        '벌칸식 인사',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        '경례',
+        '벌컨',
+        '벌컨 인사',
+        '손',
+        '손 모양',
+        '손가락',
+        '스타트렉',
+        '스팍'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        '오케이를 표시한 손',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        '3',
+        'OK',
+        '꼬집기',
+        '내기',
+        '당근',
+        '돈',
+        '바보',
+        '셋',
+        '손',
+        '알겠어',
+        '알았어',
+        '오케이 신호',
+        '좋아',
+        '한꼬집'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        '브이 표시',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        '가위',
+        '브이하는 손',
+        '빅토리',
+        '손',
+        '승리',
+        '찌',
+        '평화'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        '검지와 중지 크로스',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        '검지',
+        '교차',
+        '손',
+        '손가락',
+        '중지',
+        '크로스',
+        '행운'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        '사랑을 표시하는 손',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        '사랑 제스처',
+        '사랑해',
+        '손',
+        '손가락 세개'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        '뿔 모양 손짓',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        '락 음악',
+        '뿔',
+        '손',
+        '손 모양',
+        '손가락',
+        '신남',
+        '힙합'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        '전화를 걸라는 손 모양',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        '손',
+        '손가락',
+        '손모양',
+        '전화'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        '꼬집는 손',
+        ':pinching_hand:',
+        '손가락',
+        '적은 양을 나타내는 손',
+        '조금',
+        '한 꼬집'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        '왼쪽을 가리키는 손등',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        '검지손가락',
+        '색인',
+        '손',
+        '손가락',
+        '손가락 왼쪽으로',
+        '손가락으로 왼쪽 가리키기',
+        '왼쪽',
+        '왼쪽을 가리키는 검지손가락',
+        '인덱스'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        '오른쪽을 가리키는 손등',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        '검지손가락',
+        '색인',
+        '손',
+        '손가락',
+        '손가락 오른쪽으로',
+        '손가락으로 오른쪽 가리키기',
+        '손등',
+        '오른쪽',
+        '오른쪽을 가리키는 검지손가락',
+        '인덱스'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        '위쪽을 가리키는 손등',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        '검지손가락',
+        '색인',
+        '손',
+        '손가락',
+        '손가락 위로',
+        '손가락으로 위를 가리키기',
+        '손가락질',
+        '손등',
+        '위',
+        '위를 가리키는 검지손가락',
+        '위쪽',
+        '인덱스'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        '아래쪽을 가리키는 손등',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        '검지손가락',
+        '색인',
+        '손가락 아래로',
+        '손가락으로 아래를 가리키기',
+        '아래',
+        '아래를 가리키는 검지손가락',
+        '아래쪽',
+        '아래쪽을 가리키는 검지손가락'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        '위쪽을 가리키는 손',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        '가리키기',
+        '검지',
+        '색인',
+        '손',
+        '손가락',
+        '이거',
+        '인덱스'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        '중지',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        '가운데 손가락',
+        '손',
+        '손가락',
+        '욕설'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        '올린 엄지',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        '굿',
+        '나이스',
+        '당근',
+        '따봉',
+        '손',
+        '엄지',
+        '엄지 척',
+        '예스',
+        '오케이',
+        '좋아',
+        '좋아요',
+        '최고'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        '내린 엄지',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '-1',
+        '싫어요',
+        '야유',
+        '엄지',
+        '좋지 않아',
+        '최악'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        '주먹',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        '꼭 쥐고',
+        '묵',
+        '바위',
+        '손',
+        '주먹을 든'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        '주먹 전면',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        '나중에 얘기해',
+        '날라오는 주먹',
+        '너클',
+        '돌',
+        '동의',
+        '맹공격',
+        '손',
+        '주먹',
+        '주먹을 꽉진',
+        '쾅',
+        '틀림없이',
+        '펀치'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        '왼쪽을 향하는 주먹',
+        ':left_fist_bump:',
+        '왼쪽',
+        '왼편',
+        '주먹'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        '오른쪽을 향하는 주먹',
+        ':right_fist:bump:',
+        '오른쪽',
+        '오른쪽을 향하는',
+        '오른편',
+        '주먹'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        '꼬집는 손가락',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        '기다려',
+        '꼬집는',
+        '릴랙스',
+        '뭐',
+        '빈정대는',
+        '손',
+        '손가락',
+        '손동작',
+        '악',
+        '인내',
+        '입다물어',
+        '진정',
+        '질문'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        '손뼉',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        '기도한',
+        '기쁨',
+        '대단한',
+        '대단해',
+        '박수',
+        '박수 치기',
+        '박수치는 손',
+        '손',
+        '손뼉 치기',
+        '예이',
+        '잘했어',
+        '축하'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        '만세',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +17326,662 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        '두 손을 든 사람',
+        '만세 하고 있는 사람',
+        '손',
+        '제스처',
+        '축하',
+        '칭찬',
+        '하이파이브'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        '양손을 모아서 벌린 모양',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        '두 손 펼치기',
+        '벌린',
+        '손',
+        '재즈 핸드',
+        '펼친 두 손',
+        '포옹'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        '내민 두 손',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        '기도',
+        '두개',
+        '소원',
+        '위로 향한 손바닥 두개'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        '악수',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        '거래',
+        '미팅',
+        '손',
+        '합의',
+        '회의'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        '기도',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        '감사',
+        '고마워',
+        '기도하는 사람',
+        '꼭',
+        '두 손 모아 기도하는 사람',
+        '빌께',
+        '손',
+        '요청',
+        '제발',
+        '축복',
+        '파이브',
+        '하이파이브',
+        '합장'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        '글을 쓰고 있는 손',
+        ':writing_hand:',
+        '글쓰기',
+        '손',
+        '연필 쥔 손'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        '오른쪽으로 향하는 손등',
+        ':rightwards_hand:',
+        '닿다',
+        '뻗다',
+        '손',
+        '악수',
+        '오른손',
+        '오른쪽',
+        '오른쪽 방향',
+        '우측',
+        '우측 방향',
+        '잡다',
+        '흔들다'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        '왼쪽으로 향하는 손바닥',
+        ':leftwards_hand:',
+        '뻗다',
+        '손',
+        '악수',
+        '왼손',
+        '왼쪽',
+        '왼쪽 방향',
+        '좌측',
+        '좌측 방향',
+        '흔들다'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        '손바닥을 아래로 향한 손',
+        ':palm_down_hand:',
+        '그만두다',
+        '그만두라는 손',
+        '떨어뜨리다',
+        '물러나',
+        '손',
+        '저리 가',
+        '줍다',
+        '집다',
+        '핸드'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        '손바닥을 위로 향한 손',
+        ':palm_up_hand:',
+        '들다',
+        '리프트',
+        '말해 줘',
+        '몰라',
+        '부르는 손',
+        '알려줘',
+        '이리 와',
+        '잡기',
+        '제안',
+        '핸드'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        '엄지와 중지를 교차한 손',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '너무 비싼',
+        '돈',
+        '딱딱',
+        '머니',
+        '비싼',
+        '사랑',
+        '손',
+        '손가락 하트',
+        '하트'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        '보는 사람을 가리키는 검지',
+        ':index_pointing_at_the_viewer:',
+        '가리키기',
+        '가리키다',
+        '너',
+        '당신',
+        '상대방',
+        '손',
+        '손가락',
+        '찌르다'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        '손 하트',
         ':heart_hands:',
-        'Love'
+        'Love',
+        '러브',
+        '사랑',
+        '사랑해',
+        '손',
+        '아이 러브 유'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        '알통',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        '강함',
+        '구부린 팔',
+        '근육',
+        '몸',
+        '벤치프레스',
+        '보디빌더',
+        '야수',
+        '역도',
+        '이두박근',
+        '코믹',
+        '팔',
+        '헬스장',
+        '힘',
+        '힘이 센'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        '한쪽 다리',
+        ':leg:',
+        '구부린 다리',
+        '다리',
+        '다리 한쪽',
+        '무릎',
+        '킥'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        '한쪽 발',
+        ':foot:',
+        '발',
+        '발 한쪽',
+        '발구르기',
+        '발목',
+        '킥'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        '귀',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        '듣기',
+        '리스닝',
+        '몸',
+        '소리'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        '코',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        '냄새',
+        '몸',
+        '신체',
+        '체취'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        '보청기를 낀 귀',
+        ':ear_with_hearing_aid:',
+        '접근성',
+        '청각장애'
     ],
     '🧠': [
-        'Brain',
+        '뇌',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        '머리가 좋은',
+        '지적인'
     ],
     '🦷': [
-        'Tooth',
+        '이빨',
         ':tooth:',
-        ':white:'
+        ':white:',
+        '진주같은',
+        '치과',
+        '치과의사',
+        '치아',
+        '하얀',
+        '화이트'
     ],
     '👀': [
-        'Eyes',
+        '왕눈이 눈알',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        '구경',
+        '구글리',
+        '눈',
+        '맙소사',
+        '몸',
+        '보기',
+        '신체',
+        '얼굴',
+        '오마이갓',
+        '훔쳐봄'
     ],
     '👁️': [
-        'Eye',
+        '눈',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        '눈 하나',
+        '눈 한개',
+        '몸',
+        '시력',
+        '신체',
+        '얼굴',
+        '한 눈'
     ],
     '👅': [
-        'Tongue Out',
+        '혀',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        '메롱',
+        '몸',
+        '신체',
+        '핥다'
     ],
     '👄': [
-        'Mouth',
+        '입',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        '립스틱',
+        '몸',
+        '신체',
+        '입술',
+        '키스'
     ],
     '🫦': [
-        'Biting Lip',
+        '입술을 깨물고 있는 입',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        '걱정',
+        '걱정스러운',
+        '겁',
+        '깨무는',
+        '립스틱',
+        '바람피는',
+        '불안',
+        '뽀뽀',
+        '섹시',
+        '예민한',
+        '예민함',
+        '초조함',
+        '키스',
+        '플러팅'
     ],
     '🫀': [
-        'Anatomical Heart',
+        '심장',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        '맥박',
+        '빨간',
+        '심장학',
+        '장기',
+        '진짜 심장',
+        '해부학'
     ],
     '🫁': [
-        'Lungs',
+        '폐',
         ':lungs:',
-        ':red:'
+        ':red:',
+        '내쉬기',
+        '들이마시기',
+        '숨',
+        '장기',
+        '호흡'
     ],
     '🦾': [
-        'Mechanical Arm',
+        '기계 팔',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '인공 팔',
+        '접근성'
     ],
     '🦿': [
-        'Mechanical Leg',
+        '인공 다리',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '인공 기관',
+        '접근성'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        '매니큐어',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        '끝났어',
+        '네일 아트',
+        '네일 케어',
+        '다듬기',
+        '메이크업',
+        '손톱',
+        '손톱 정리',
+        '아무거나',
+        '지겨워',
+        '케어'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        '셀카',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        '사진',
+        '셀피',
+        '카메라',
+        '폰'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        '오른쪽으로 밀치는 손',
+        ':rightwards_pushing_hand:',
+        '거절',
+        '그만',
+        '기다려',
+        '밀치기',
+        '오른쪽 방향',
+        '하이 파이브'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        '왼쪽으로 밀치는 손',
+        ':leftwards_pushing_hand:',
+        '거절',
+        '그만',
+        '기다려',
+        '밀치기',
+        '왼쪽 방향',
+        '하이 파이브'
+    ],
+    '🫆': [
+        '지문',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        '단서',
+        '미스터리',
+        '범죄',
+        '신원',
+        '안전',
+        '추적',
+        '탐정',
+        '포렌식',
+        '프린트'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        '똥',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        '괴물',
+        '냄새',
+        '냄새가 지독한',
+        '똥덩어리',
+        '똥무더기',
+        '만화',
+        '몬스터',
+        '아 짜증나',
+        '얼굴',
+        '코믹'
     ],
     '💋': [
-        'Kiss Mark',
+        '입술',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        '감정',
+        '로맨스',
+        '뽀뽀',
+        '섹시',
+        '연애',
+        '쪼옥',
+        '쪽',
+        '키스',
+        '하트'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        '뼈다귀',
+        ':bone:',
+        '개',
+        '뼈',
+        '스켈레톤',
+        '위시본'
     ],
     '🧳': [
-        'Luggage',
+        '여행용 가방',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        '여행',
+        '짐',
+        '짐싸기'
     ],
     '🌂': [
-        'Closed Umbrella',
+        '접힌 우산',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        '비',
+        '우산'
     ],
     '☂️': [
-        'Umbrella',
+        '우산',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        '비'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        '빗방울이 있는 우산',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        '강우',
+        '강한 비',
+        '날씨',
+        '물방울',
+        '비',
+        '빗방울이 떨어지는 우산',
+        '우산'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        '실타래',
+        ':spool_of_thread:',
+        '뜨개질',
+        '바느질',
+        '바늘',
+        '실'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        '실뭉치',
+        ':ball_of_yarn:',
+        '공',
+        '니트',
+        '뜨개질',
+        '코바늘'
     ],
     '💄': [
-        'Lipstick',
+        '립스틱',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        '데이트',
+        '연애',
+        '코스메틱',
+        '화장',
+        '화장품'
     ],
     '💍': [
-        'Ring',
+        '반지',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        '결혼',
+        '결혼식',
+        '눈이 부신',
+        '다이아몬드',
+        '로맨스',
+        '링',
+        '빛나는',
+        '약혼'
     ],
     '💎': [
-        'Gem stone',
+        '원석',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        '결혼식',
+        '다이아몬드',
+        '돈',
+        '로맨스',
+        '보석',
+        '약혼'
     ],
     '💥': [
-        'Collision Symbol',
+        '충돌',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        '꽝',
+        '만화',
+        '코믹',
+        '쾅',
+        '폭발'
     ],
     '💫': [
-        'Dizzy Symbol',
+        '어지러움',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        '띠용',
+        '반짝반짝',
+        '별',
+        '별똥별',
+        '슈팅스타',
+        '어질어질',
+        '코믹'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        '땀',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        '곤란',
+        '당황',
+        '만화',
+        '물',
+        '삐질삐질',
+        '운동',
+        '코믹'
     ],
     '💨': [
-        'Dashing Away',
+        '달려나감',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        '가버림',
+        '구름',
+        '달리기',
+        '만화',
+        '빠른',
+        '슝',
+        '연기',
+        '코믹',
+        '후다닥'
     ],
     '🌬️': [
-        'Wind Face',
+        '얼굴이 있는 바람',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        '바람',
+        '바람 부는',
+        '얼굴',
+        '후 하고 바람 부는 얼굴'
     ],
     '🐾': [
-        'Paw Prints',
+        '곰발바닥',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        '곰발자국',
+        '동물',
+        '동물 발자국',
+        '발'
     ],
     '🕸️': [
-        'Spider Web',
+        '거미줄',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        '거미',
+        '웹'
     ],
     '🦠': [
-        'Microbe',
+        '미생물',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +17989,27 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        '과학',
+        '바이러스',
+        '박테리아',
+        '아메바'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        '꽃다발',
+        ':bouquet_of_flowers:',
+        '기념일',
+        '꽃',
+        '데이트',
+        '로맨스',
+        '부케',
+        '사랑',
+        '생일',
+        '식물',
+        '연애'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        '유럽과 아프리카가 보이는 지구',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +18017,34 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        '글로벌',
+        '세계',
+        '아프리카',
+        '유럽',
+        '지구',
+        '지구본'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        '미대륙이 보이는 지구',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        '글로벌',
+        '미국이 보이는 지구',
+        '미대륙',
+        '미주',
+        '세계',
+        '아메리카',
+        '지구',
+        '지구본'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        '아시아와 호주가 보이는 지구',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,606 +18052,1128 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        '글로벌',
+        '세계',
+        '아시아',
+        '월드',
+        '지구',
+        '지구본',
+        '호주'
     ],
     '🌐': [
-        'Globe with Meridians',
+        '자오선 지구',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        '경도',
+        '세계',
+        '월드와이드',
+        '웹',
+        '위도',
+        '인터넷',
+        '자오선',
+        '지구'
     ],
     '🌑': [
-        'New Moon Symbol',
+        '삭',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        '그믐',
+        '그믐달',
+        '뉴문',
+        '달',
+        '우주',
+        '초승달'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        '초승달 상현',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '꿈',
+        '달',
+        '상현',
+        '상현달',
+        '우주'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        '오른쪽 반달',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '달',
+        '반달',
+        '상현 반달',
+        '우주'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        '상현달',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '달',
+        '우주',
+        '철월'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        '보름달',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        '달',
+        '만월',
+        '우주'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        '하현달',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '달',
+        '우주',
+        '점점 기울어가는'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        '왼쪽 반달',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '달',
+        '반달',
+        '우주',
+        '하현 반달'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        '그믐달 하현',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '그믐달',
+        '달',
+        '우주',
+        '점점 작아지는',
+        '초승달'
     ],
     '🌙': [
-        'Crescent Moon',
+        '초승달',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        '달',
+        '라마단',
+        '우주'
     ],
     '🌚': [
-        'New Moon with Face',
+        '얼굴이 있는 삭',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '뉴문',
+        '달',
+        '달님',
+        '달위에 얼굴',
+        '삭',
+        '얼굴',
+        '우주'
     ],
     '🌝': [
-        'Full Moon with Face',
+        '얼굴이 있는 보름달',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        '달',
+        '달님',
+        '밝음',
+        '얼굴'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        '얼굴이 있는 초승달',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        '달',
+        '달님',
+        '얼굴',
+        '우주'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        '그믐달',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        '꿈',
+        '달',
+        '달님',
+        '반달',
+        '얼굴',
+        '얼굴이 있는 그믐달',
+        '얼굴이 있는 상현 반달'
     ],
     '🌞': [
-        'Sun with Face',
+        '얼굴이 있는 해',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        '날씨',
+        '낮',
+        '눈부신',
+        '밝은',
+        '얼굴',
+        '열기',
+        '해 방긋',
+        '해님',
+        '햇빛'
     ],
     '☀️': [
-        'Sun',
+        '태양',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        '날씨',
+        '더움',
+        '맑음',
+        '해',
+        '화창한'
     ],
     '⭐': [
-        'Star',
+        '별',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        '천문학',
+        '화이트 미디엄 별',
+        '흰색 미디엄 별'
     ],
     '🌟': [
-        'Glowing Star',
+        '반짝이는 별',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        '눈부시는',
+        '반짝거리는',
+        '반짝반짝',
+        '반짝이다',
+        '반짝임',
+        '밤',
+        '별',
+        '빛나는',
+        '승리'
     ],
     '☁️': [
-        'Cloud',
+        '구름',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        '날씨',
+        '흐림'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        '구름 뒤의 해',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        '구름',
+        '구름에 가린 해',
+        '해'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        '번개가 치는 비구름',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        '구름',
+        '뇌우',
+        '번개',
+        '비'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        '작은 구름 뒤의 태양',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '해',
+        '흐림'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        '큰 구름 뒤의 태양',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '해',
+        '흐림'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        '비구름 뒤의 태양',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '비',
+        '해'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        '비구름',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '비'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        '눈구름',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '눈',
+        '추움'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        '번개구름',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        '구름',
+        '날씨',
+        '번개'
     ],
     '🌪️': [
-        'Tornado',
+        '토네이도',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        '구름',
+        '날씨',
+        '소용돌이',
+        '태풍'
     ],
     '🌫️': [
-        'Fog',
+        '안개',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '구름',
+        '날씨',
+        '물결표시'
     ],
     '🌈': [
-        'Rainbow',
+        '무지개',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        '게이',
+        '날씨',
+        '레인보우',
+        '레즈비언',
+        '양성애자',
+        '자연',
+        '젠더퀴어',
+        '트랜스',
+        '트랜스젠더',
+        '프라이드'
     ],
     '❄️': [
-        'Snowflake',
+        '눈송이',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        '날씨',
+        '눈',
+        '추위'
     ],
     '🌀': [
-        'Cyclone',
+        '태풍',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        '날씨',
+        '사이클론',
+        '소용돌이',
+        '싸이클론',
+        '어지러운',
+        '태풍의 눈'
     ],
     '⚡': [
-        'High Voltage Sign',
+        '고압 주의',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        '고압',
+        '고압 경고',
+        '메신저',
+        '번개',
+        '벼락',
+        '위험',
+        '자연',
+        '잽',
+        '전기',
+        '전력',
+        '전압'
     ],
     '☃️': [
-        'Snowman',
+        '눈사람',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        '겨울',
+        '눈',
+        '추위'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        '스노우맨',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        '겨울',
+        '내리는 눈 없이 눈사람',
+        '눈',
+        '눈사람',
+        '추위'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        '혜성',
+        ':comet:',
+        '우주'
     ],
     '🔥': [
-        'Fire',
+        '불',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        '도구',
+        '뜨거운',
+        '불꽃',
+        '화끈한',
+        '화재'
     ],
     '💧': [
-        'Droplet',
+        '물방울',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        '날씨',
+        '눈물',
+        '달콤',
+        '땀',
+        '만화',
+        '자연',
+        '추위',
+        '코믹'
     ],
     '✨': [
-        'Sparkles',
+        '블링블링',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        '마술',
+        '매직',
+        '반짝거림',
+        '반짝반짝',
+        '별'
+    ],
+    '🫟': [
+        '튀어오른 액체',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        '액체',
+        '액체 방울',
+        '얼룩',
+        '잉크',
+        '지저분하게 튄',
+        '튀김',
+        '튄',
+        '페인트',
+        '흘린',
+        '흩뿌린'
     ],
     '🌊': [
-        'Water Wave',
+        '파도',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        '물결',
+        '바다',
+        '서퍼',
+        '서핑',
+        '서핑하는 사람',
+        '자연',
+        '풍랑'
     ],
     '🎄': [
-        'Christmas Tree',
+        '크리스마스 트리',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        '축하',
+        '크리스마스'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        '할로윈',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        '등',
+        '잭',
+        '잭오랜턴',
+        '할로윈 장식',
+        '핼러윈',
+        '호박'
     ],
     '🌻': [
-        'Sunflower',
+        '해바라기',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        '꽃',
+        '식물',
+        '야외',
+        '해'
     ],
     '🌼': [
-        'Blossom',
+        '꽃송이',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        '꽃',
+        '꽃이 피다',
+        '민들레',
+        '버터컵',
+        '식물'
     ],
     '🌷': [
-        'Tulip',
+        '튤립',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        '꽃',
+        '꽃이 피는',
+        '식물'
     ],
     '🌹': [
-        'Rose Flower',
+        '장미꽃',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        '꽃',
+        '발레타인',
+        '사랑',
+        '식물',
+        '아름다움',
+        '우아한'
     ],
     '☘️': [
-        'Shamrock',
+        '토끼풀',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        '샤머록',
+        '세잎',
+        '세잎클로버',
+        '식물',
+        '아이리쉬',
+        '풀'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        '네잎클로버',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        '식물',
+        '아이리쉬',
+        '잎',
+        '클로버',
+        '행운'
     ],
     '🌸': [
-        'Cherry Blossom',
+        '벚꽃',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        '꽃',
+        '꽃송이',
+        '꽃이 피는',
+        '벚꽃놀이',
+        '봄',
+        '식물'
     ],
     '💮': [
-        'White Flower',
+        '흰 꽃',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        '꽃',
+        '꽃 도장',
+        '꽃 표시',
+        '화이트 플라워'
     ],
     '🌺': [
-        'Hibiscus',
+        '무궁화',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        '꽃',
+        '식물',
+        '히비스커스'
     ],
     '🏵️': [
-        'Rosette',
+        '장미',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        '꽃',
+        '로제트',
+        '식물',
+        '장미 모양'
+    ],
+    '🥀': [
+        '시든 꽃',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        '꺾인 고개',
+        '꽃',
+        '시든',
+        '시들어 가는',
+        '시듦'
     ],
     '🌱': [
-        'Seedling',
+        '새싹',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        '식물',
+        '싹이 돋다',
+        '어린 나무',
+        '어린잎'
     ],
     '🌲': [
-        'Evergreen Tree',
+        '소나무',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        '나무',
+        '상록수',
+        '크리스마스 트리'
     ],
     '🌳': [
-        'Deciduous Tree',
+        '나무',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        '낙엽',
+        '낙엽수',
+        '숲'
+    ],
+    '🪾': [
+        '잎이 없는 나무',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        '겨울',
+        '나무',
+        '나무 몸통',
+        '나뭇가지',
+        '메마른',
+        '목재',
+        '열매가 안 열리는',
+        '잎이 없는',
+        '죽은',
+        '헐벗은'
     ],
     '🌴': [
-        'Palm Tree',
+        '야자수',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        '나무',
+        '열대 나무',
+        '열대지방',
+        '해변'
     ],
     '🎋': [
-        'Tanabata Tree',
+        '소원을 건 나무',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        '기원 쪽지',
+        '나무',
+        '다나바타 나무',
+        '배너',
+        '소원 빌기',
+        '소원 쪽지',
+        '소원 쪽지 매달기',
+        '일본',
+        '축하'
     ],
     '🎍': [
-        'Pine Decoration',
+        '일본 장식',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        '대나무',
+        '소나무',
+        '식물',
+        '일본',
+        '장식',
+        '축하'
     ],
     '🌵': [
-        'Cactus',
+        '선인장',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        '가뭄',
+        '나무',
+        '사막',
+        '식물'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        '벼',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        '곡식',
+        '벼이삭',
+        '식물',
+        '쌀',
+        '이삭'
     ],
     '🌿': [
-        'Herb',
+        '풀',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        '식물',
+        '잎',
+        '잎사귀',
+        '허브'
     ],
     '🍁': [
-        'Maple Leaf',
+        '단풍잎',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        '낙옆',
+        '메이플',
+        '이파리',
+        '잎',
+        '잎사귀'
     ],
     '🍂': [
-        'Fallen Leaf',
+        '낙엽',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        '가을',
+        '단풍잎',
+        '떨어지는',
+        '이파리',
+        '잎',
+        '잎사귀'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        '바람에 흔들리는 나뭇잎',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        '가을 낙엽',
+        '바람',
+        '바람에 떨어지는 잎',
+        '잎',
+        '흔들림'
     ],
     '🪴': [
-        'Potted Plant',
+        '분재',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        '식물',
+        '자라다',
+        '장식',
+        '지루한',
+        '집',
+        '키우다',
+        '화분'
     ],
     '🪸': [
-        'Coral',
+        '산호초',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        '기후변화',
+        '대양',
+        '바다',
+        '산호',
+        '암초',
+        '코럴'
     ],
     '🪷': [
-        'Lotus',
+        '연꽃',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        '꽃',
+        '베트남',
+        '불교',
+        '뷰티',
+        '순수',
+        '아름다움',
+        '인도',
+        '평온',
+        '평화',
+        '플라워',
+        '힌두교'
     ],
     '🪻': [
-        'Hyacinth',
+        '히아신스',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        '꽃',
+        '라벤더',
+        '라일락',
+        '루핀',
+        '보라색',
+        '봄',
+        '블루 보닛',
+        '스냅드래곤',
+        '식물',
+        '인디고',
+        '제비꽃'
     ],
     '🫛': [
-        'Pea Pod',
+        '완두콩 꼬투리',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        '꼬투리',
+        '완두콩',
+        '채소',
+        '콩',
+        '콩과',
+        '풋콩'
     ],
     '🫚': [
-        'Ginger root',
+        '생강 뿌리',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        '건강',
+        '맥주',
+        '뿌리',
+        '생강',
+        '천연',
+        '향신료',
+        '허브'
     ],
     '🔑': [
-        'Key',
+        '열쇠',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '잠금해제',
+        '중요 열쇠',
+        '패스워드'
     ],
     '🗝️': [
-        'Old Key',
+        '오래된 열쇠',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        '단서',
+        '보물 열쇠',
+        '열쇠',
+        '자물쇠'
     ],
     '🔨': [
-        'Hammer',
+        '망치',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        '도구',
+        '주택 개조',
+        '주택 수리',
+        '해머'
     ],
     '⛏️': [
-        'Pick',
+        '곡괭이',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        '광산',
+        '망치',
+        '장비'
     ],
     '🪓': [
-        'Axe',
+        '도끼',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        '나무',
+        '손도끼',
+        '쪼개기'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        '목공 톱',
+        ':carpentry_saw:',
+        '도구',
+        '목수',
+        '목재',
+        '자르기',
+        '장비',
+        '톱',
+        '톱질',
+        '트림'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        '드라이버',
+        ':screwdriver:',
+        '나사',
+        '도구',
+        '일자',
+        '장비',
+        '편리한'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        '갈고리',
+        ':hook:',
+        '걸리게 하다',
+        '고리',
+        '곡선',
+        '팔리는',
+        '후크',
+        '훅'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        '뚫어뻥',
+        ':plunger:',
+        '똥',
+        '배관공',
+        '변기',
+        '빨아들이기',
+        '화장실',
+        '흡입'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        '양동이',
+        ':bucket:',
+        '들통',
+        '버킷',
+        '통'
     ],
     '🔩': [
-        'Nut and Bolt',
+        '볼트와 너트',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '나사',
+        '너트',
+        '도구',
+        '볼트',
+        '주택 개조',
+        '주택 수리'
     ],
     '🗜️': [
-        'Clamp',
+        '압축기',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '바이스',
+        '연장',
+        '콤프레셔',
+        '클램프'
     ],
     '🔒': [
-        'Locked',
+        '자물쇠',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        '락',
+        '사적인',
+        '잠금'
     ],
     '🔓': [
-        'Unlocked',
+        '열린 자물쇠',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        '락',
+        '자물쇠',
+        '잠금풀림',
+        '잠금해제'
     ],
     '🔏': [
-        'Locked with Pen',
+        '자물쇠와 펜',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        '사생활',
+        '잉크',
+        '자물쇠',
+        '펜',
+        '펜촉',
+        '프라이버시'
     ],
     '🔐': [
-        'Locked with Key',
+        '자물쇠와 열쇠',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        '보안',
+        '안전',
+        '열쇠',
+        '자물쇠',
+        '자전거 자물쇠',
+        '잠금'
     ],
     '🗡️': [
-        'Dagger',
+        '단검',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '단도',
+        '대거',
+        '무기',
+        '칼'
     ],
     '⚔️': [
-        'Crossed Swords',
+        '쌍검',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '검',
+        '교차된 검 두개',
+        '무기'
     ],
     '🔫': [
-        'Pistol',
+        '물총',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        '권총',
+        '리볼버',
+        '무기',
+        '장비',
+        '총',
+        '피스톨'
     ],
     '🧰': [
-        'Toolbox',
+        '공구통',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        '공구',
+        '공구함',
+        '정비공'
     ],
     '🧲': [
-        'Magnet',
+        '자석',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'u자',
+        '마그넷',
+        '말굽 자석',
+        '양극 음극',
+        '자력',
+        '편자'
     ],
     '💉': [
-        'Syringe',
+        '주사기',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +19181,568 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        '도구',
+        '독감 주사',
+        '백신',
+        '병원',
+        '아픔',
+        '의사',
+        '의학',
+        '주사 바늘',
+        '치료'
     ],
     '🧬': [
         'DNA',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        '생물',
+        '생물학',
+        '생물학자',
+        '유전',
+        '유전학',
+        '진화'
     ],
     '🧪': [
-        'Test Tube',
+        '시험관',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        '과학',
+        '실험',
+        '연구실',
+        '화학',
+        '화학자'
     ],
     '🛏️': [
-        'Bed',
+        '침대',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        '잠',
+        '호텔'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        '소파와 전등',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        '램프',
+        '소파',
+        '소파와 등',
+        '전등',
+        '카우치',
+        '호텔'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        '의자',
+        ':chair:',
+        '앉기',
+        '좌석'
     ],
     '🚪': [
-        'Door',
+        '문',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        '도어',
+        '뒷문',
+        '앞문',
+        '웃장'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        '창문',
+        ':window:',
+        '맑은 공기',
+        '윈도우',
+        '전망',
+        '창',
+        '창틀',
+        '투명한'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        '사다리',
+        ':ladder:',
+        '계단',
+        '단계',
+        '발판 사다리',
+        '상승',
+        '오르다'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        '거울',
+        ':mirror:',
+        '메이크업',
+        '반사',
+        '반사경',
+        '반사체',
+        '화장'
     ],
     '🚽': [
-        'Toilet',
+        '변기',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        '화장실'
     ],
     '🚿': [
-        'Shower',
+        '샤워',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        '물'
     ],
     '🛁': [
-        'Bathtub',
+        '욕조',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        '목욕',
+        '샤워'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        '로션',
+        ':location_bottle:',
+        '로션통',
+        '모이스처라이저',
+        '샴푸',
+        '선크림'
     ],
     '🧷': [
-        'Safety Pin',
+        '옷핀',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '고정용 핀'
     ],
     '🧺': [
-        'Basket',
+        '바구니',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        '빨래바구니',
+        '소풍'
     ],
     '🧻': [
-        'Roll of Paper',
+        '두루마리',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        '종이 수건',
+        '종이 타월',
+        '페이퍼 타월',
+        '화장지',
+        '휴지'
     ],
     '🧼': [
-        'Bar of Soap',
+        '비누',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        '목욕',
+        '비누 거품',
+        '비누 그릇',
+        '비누통',
+        '클렌징'
     ],
     '🧽': [
-        'Sponge',
+        '스펀지',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        '구멍이 뽕뽕',
+        '청소',
+        '흡수'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        '소화기',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        '소화',
+        '진화',
+        '화재'
     ],
     '🚬': [
-        'Cigarette',
+        '흡연 구역 신호',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        '담배',
+        '흡연'
     ],
     '⚰️': [
-        'Coffin',
+        '관',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        '뱀파이어',
+        '장례식',
+        '죽은',
+        '죽음',
+        '흡혈귀'
     ],
     '⚱️': [
-        'Funeral Urn',
+        '납골 단지',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        '단지',
+        '유골함',
+        '장례식',
+        '재',
+        '죽음'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        '방패',
+        ':shield:',
+        '무기',
+        '보호'
     ],
     '⚙️': [
-        'Gear',
+        '톱니바퀴',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '기어',
+        '도구'
+    ],
+    '⚒️': [
+        '망치와 곡괭이',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        '곡괭이',
+        '망치',
+        '장비'
+    ],
+    '🛠️': [
+        '망치와 렌치',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        '도구',
+        '렌치',
+        '망치',
+        '스패너',
+        '장비'
+    ],
+    '🔧': [
+        '렌치',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        '도구',
+        '스패너',
+        '주택 수리'
+    ],
+    '📒': [
+        '노트',
+        ':ledger:',
+        'Office',
+        'notebook',
+        '공책',
+        '원장',
+        '장부'
+    ],
+    '💹': [
+        '엔화 관련 상승하는 그래프',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        '그래프',
+        '성장',
+        '시장',
+        '은행',
+        '인상',
+        '차트',
+        '추세',
+        '트렌드',
+        '호황',
+        '화폐'
+    ],
+    '✉️': [
+        '봉투',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        '이메일',
+        '편지'
+    ],
+    '🗒️': [
+        '스프링 노트',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        '노트',
+        '수첩',
+        '패드'
     ],
     '⚖️': [
-        'Balance Scale',
+        '접시저울',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        '공평한',
+        '균형',
+        '별자리',
+        '저울',
+        '정의',
+        '천칭자리'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        '쇠사슬',
+        ':chains:',
+        '사슬',
+        '체인'
     ],
     '🔗': [
-        'Link',
+        '링크',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '링크 표시',
+        '이음'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        '끊어진 쇠사슬',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '끊어진',
+        '부서진',
+        '사슬',
+        '수갑',
+        '자유',
+        '족쇄'
     ],
     '💀': [
-        'Skull',
+        '해골',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        '나 죽었어',
+        '동화',
+        '몸',
+        '얼굴',
+        '요정이야기',
+        '욜로',
+        '죽음',
+        '진짜 웃겨',
+        '해골 바가지'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        '해골과 뼈다귀',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        '몬스터',
+        '뼈',
+        '뼈다귀',
+        '죽은',
+        '죽음',
+        '해골'
     ],
     '🎡': [
-        'Ferris Wheel',
+        '관람차',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        '놀이공원',
+        '대관람차',
+        '유원지'
     ],
     '⛽': [
-        'Fuel Pump',
+        '주유소',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        '가스',
+        '경유',
+        '연료',
+        '펌프',
+        '휘발유'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        '사이렌',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        '경고',
+        '경보',
+        '경찰',
+        '경찰차 사이렌',
+        '비상',
+        '삐용삐용',
+        '알람',
+        '차'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        '가로 신호등',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        '가로',
+        '교차로',
+        '교통',
+        '수평',
+        '신호',
+        '신호등',
+        '정지 신호'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        '세로 신호등',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        '교차로',
+        '교통',
+        '빛',
+        '세로',
+        '수직',
+        '신호등',
+        '운전',
+        '정지 신호',
+        '표시'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        '닻',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        '도구',
+        '배',
+        '앵커',
+        '항해'
     ],
     '🚧': [
-        'Construction Sign',
+        '공사 중',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '공사',
+        '공사 중 표시',
+        '분리대'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        '낙하산',
+        ':parachute:',
+        '스카이다이빙',
+        '패러세일링',
+        '행글라이더'
     ],
     '💺': [
-        'Seat',
+        '좌석',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        '의자',
+        '자리'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        '고리가 있는 행성',
+        ':saturn:',
+        '토성',
+        '행성'
     ],
     '🎆': [
-        'Fireworks',
+        '불꽃놀이',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        '불꽃 축제',
+        '엔터테인먼트',
+        '욜로',
+        '축하',
+        '쾅'
     ],
     '🎇': [
-        'Senko Hanabi',
+        '불꽃',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        '번쩍',
+        '불꽃 축제',
+        '축하',
+        '쾅',
+        '폭죽'
     ],
     '💷': [
-        'Pound Banknote',
+        '파운드',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        '10억',
+        '돈',
+        '영국 돈',
+        '영국 화폐',
+        '은행',
+        '지폐',
+        '파운드화',
+        '현금',
+        '화폐'
     ],
     '💶': [
-        'Euro Banknote',
+        '유로',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        '100',
+        '부자',
+        '유럽 돈',
+        '유럽 화폐',
+        '유로화',
+        '은행',
+        '지폐',
+        '화폐'
     ],
     '💵': [
-        'Dollar Banknote',
+        '달러',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +19750,487 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        '달러화',
+        '돈',
+        '미국 돈',
+        '미국 화폐',
+        '은행',
+        '지폐',
+        '화폐'
     ],
     '💴': [
-        'Yen Banknote',
+        '엔',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        '돈',
+        '엔화',
+        '일본 돈',
+        '일본 화폐',
+        '지폐',
+        '화폐'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        '텐트',
+        ':camping_tent:',
+        '캠프',
+        '캠핑'
     ],
     '⛲': [
-        'Fountain',
+        '분수',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        '분수대'
     ],
     '💰': [
-        'Money Bag',
+        '돈주머니',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        '10억',
+        '가방',
+        '내기',
+        '달러',
+        '돈가방',
+        '부자',
+        '승리',
+        '은행',
+        '주머니',
+        '지불',
+        '현금'
+    ],
+    '🪎': [
+        '보물 상자',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        '귀중품',
+        '금',
+        '돈',
+        '보석',
+        '부',
+        '상',
+        '상품',
+        '은',
+        '전리품'
     ],
     '💸': [
         '날개 달린 돈',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        '날개',
+        '날아가는 돈',
+        '달러',
+        '돈',
+        '돈 날림',
+        '백만',
+        '손해',
+        '은행',
+        '지폐',
+        '페이',
+        '현금'
     ],
     '🏷️': [
-        'Label Tag',
-        ':label_tag:'
+        '라벨',
+        ':label_tag:',
+        '택'
     ],
     '🔖': [
-        'Bookmark',
+        '북마크',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        '마크',
+        '책갈피',
+        '표시'
     ],
     '📑': [
-        'Bookmark Tabs',
+        '북마크 탭',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        '마커',
+        '북마크',
+        '탭',
+        '포스트잇',
+        '표시'
     ],
     '📯': [
-        'Postal Horn',
+        '호른',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        '나팔',
+        '악기',
+        '우편'
     ],
     '🪁': [
-        'Kite',
+        '연',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        '날리기',
+        '연날리기',
+        '활공'
     ],
     '🪀': [
-        'Yo-Yo',
+        '요요',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        '오르락내리락',
+        '장난감'
     ],
     '🎊': [
-        'Confetti Ball',
+        '박 터트리기',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        '공',
+        '기념',
+        '색종이 꽃가루처',
+        '야호',
+        '축하',
+        '파티'
     ],
     '🎉': [
-        'Party Popper',
+        '파티',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        '생일',
+        '신나는',
+        '우후',
+        '짠',
+        '축하'
     ],
     '🎈': [
-        'Balloon',
+        '풍선',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        '기념',
+        '생일',
+        '축하',
+        '파티'
     ],
     '🌡️': [
-        'Thermometer',
+        '온도계',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        '날씨',
+        '온도'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        '기름통',
+        ':oil_drum:',
+        '기름',
+        '드럼'
     ],
     '💣': [
-        'Bomb',
+        '폭탄',
         ':bomb:',
-        'boom'
+        'boom',
+        '뜨거운',
+        '만화',
+        '위험한',
+        '코믹',
+        '폭발'
     ],
     '🔪': [
-        'Kitchen Knife',
+        '식칼',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        '도구',
+        '무기',
+        '부엌 칼',
+        '쉐프',
+        '요리',
+        '요리용 칼',
+        '호쵸'
     ],
     '🏺': [
-        'Amphora',
+        '암포라',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        '단지',
+        '도구',
+        '무기',
+        '물병자리',
+        '별자리',
+        '요리'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        '세계 지도',
+        ':world_map:',
+        '세계',
+        '지도'
     ],
     '🎼': [
-        'Musical Score',
+        '높은음자리표',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        '높은음자리',
+        '악보',
+        '음악',
+        '음표'
     ],
     '🎬': [
-        'Clapper Board',
+        '슬레이트',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        '액션',
+        '영화',
+        '영화 촬영',
+        '클래퍼보드'
     ],
     '🎻': [
-        'Violin',
+        '바이올린',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        '스트라디바리우스',
+        '악기',
+        '연주',
+        '음악'
     ],
     '🎺': [
-        'Trumpet',
+        '트럼펫',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        '악기',
+        '연주',
+        '음악'
+    ],
+    '🪊': [
+        '트롬본',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        '금관',
+        '브라스',
+        '슬라이드',
+        '슬픈',
+        '악기',
+        '음악',
+        '재즈'
     ],
     '🎸': [
-        'Guitar',
+        '기타',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        '스트라토',
+        '스트라토캐스터',
+        '악기',
+        '연주',
+        '음악',
+        '통기타'
     ],
     '🎷': [
-        'Saxophone',
+        '색소폰',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        '악기',
+        '연주',
+        '음악'
     ],
     '🥁': [
-        'Drum',
+        '드럼',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        '북',
+        '북채',
+        '음악'
     ],
     '🎹': [
-        'Piano',
+        '피아노',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        '건반',
+        '악기',
+        '연주',
+        '음악'
     ],
     '🪕': [
-        'Banjo',
-        ':banjo:'
+        '밴조',
+        ':banjo:',
+        '음악',
+        '현악기'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        '아코디언',
+        ':accordion:',
+        '스퀴즈 박스',
+        '악기',
+        '음악',
+        '콘서티나'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        '긴 북',
+        ':long_drum:',
+        '드럼',
+        '리듬',
+        '박자',
+        '북',
+        '악기',
+        '콩가'
+    ],
+    '🪉': [
+        '하프',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        '관현악',
+        '사랑',
+        '악기',
+        '연주',
+        '음악',
+        '큐피드'
+    ],
+    '🫈': [
+        '털복숭이',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        '거인',
+        '괴생명체',
+        '빅풋',
+        '사스콰치',
+        '설인',
+        '숲',
+        '털'
     ],
     '🎨': [
-        'Artist Palette',
+        '팔레트',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        '그림',
+        '그림 그리기',
+        '다채로운',
+        '미술',
+        '박물관',
+        '엔터테인먼트',
+        '예술',
+        '예술가 팔레트',
+        '예술적인',
+        '화가'
     ],
     '🧩': [
-        'Puzzle Piece',
+        '퍼즐',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        '조각',
+        '조각퍼즐',
+        '직소',
+        '직소퍼즐'
     ],
     '🎲': [
-        'Game Die',
+        '주사위',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        '게임',
+        '경기',
+        '경기에서 짐',
+        '엔터테인먼트'
     ],
     '🎭': [
-        'Performing Arts',
+        '가면',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        '공연',
+        '극장',
+        '마스크',
+        '배우',
+        '셰익스피어',
+        '엔터테인먼트',
+        '여배우',
+        '영화관',
+        '예술'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        '왼쪽으로 향한 돋보기',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        '검색',
+        '검색하기',
+        '과학',
+        '도구',
+        '연구실',
+        '유리'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        '오른쪽으로 향한 돋보기',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        '검색',
+        '검색하기',
+        '과학',
+        '도구',
+        '돋보기'
     ],
     '⌛': [
-        'Hourglass Done',
+        '시간이 다 된 모래시계',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +20239,14 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        '모래',
+        '모래시계',
+        '시간',
+        '타이머'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        '시간이 남은 모래시계',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +20254,450 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        '기다림',
+        '모래',
+        '모래가 떨어지는 모래시계',
+        '모래시계',
+        '시간',
+        '욜로',
+        '타이머'
     ],
     '🕐': [
-        'One OClock',
+        '한 시',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '1',
+        '1:00',
+        '1시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        '한 시 반',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        '1시 30분',
+        '30',
+        '삼십',
+        '시간',
+        '시계',
+        '한시',
+        '한시 반'
     ],
     '🕑': [
-        'Two OClock',
+        '두 시',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '2',
+        '2:00',
+        '2시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        '두 시 반',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2:30',
+        '2시',
+        '30분',
+        '시간',
+        '시계'
     ],
     '🕒': [
-        'Three OClock',
+        '세 시',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '3',
+        '3:00',
+        '3시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        '세 시 반',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3:30',
+        '30분',
+        '3시',
+        '세시',
+        '세시 반',
+        '시간',
+        '시계'
     ],
     '🕓': [
-        'Four OClock',
+        '네 시',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '4',
+        '4:00',
+        '4시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        '네 시 반',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '30분',
+        '4',
+        '4:30',
+        '4시',
+        '네시 반',
+        '시간',
+        '시계'
     ],
     '🕔': [
-        'Five OClock',
+        '다섯 시',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '5',
+        '5:00',
+        '5시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        '다섯 시 반',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30분',
+        '5:30',
+        '5시 30분',
+        '시간',
+        '시계'
     ],
     '🕕': [
-        'Six OClock',
+        '여섯 시',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '6',
+        '6:00',
+        '6시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        '여섯 시 반',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30분',
+        '6:30',
+        '6시 30분',
+        '시간',
+        '시계'
     ],
     '🕖': [
-        'Seven OClock',
+        '일곱 시',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '7',
+        '7:00',
+        '7시',
+        '시계',
+        '정각'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        '일곱 시 반',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '7:30',
+        '7시',
+        '7시 30분',
+        '시간',
+        '시계'
     ],
     '🕗': [
-        'Eight OClock',
+        '여덟 시',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '8',
+        '8:00',
+        '8시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        '여덟 시 반',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30분',
+        '8:30',
+        '8시 30분',
+        '시간',
+        '시계'
     ],
     '🕘': [
-        'Nine OClock',
+        '아홉 시',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '9',
+        '9:00',
+        '9시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        '아홉 시 반',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30분',
+        '9:30',
+        '9시 30분',
+        '시간',
+        '시계'
     ],
     '🕙': [
-        'Ten OClock',
+        '열 시',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '10',
+        '10:00',
+        '10시',
+        '시계',
+        '열시 정각',
+        '정각'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        '열 시 반',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10:30',
+        '10시',
+        '30분',
+        '시간',
+        '시계'
     ],
     '🕚': [
-        'Eleven OClock',
+        '열한 시',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00분',
+        '11',
+        '11:00',
+        '11시',
+        '시간',
+        '시계',
+        '정각'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        '열한 시 반',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:30',
+        '11시',
+        '30분',
+        '시간',
+        '시계'
     ],
     '🕛': [
-        'Twelve OClock',
+        '열두 시',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12',
+        '12:00',
+        '12시',
+        '시계',
+        '정각'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        '열두 시 반',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12:30',
+        '12시 30분',
+        '30분',
+        '시간',
+        '시계',
+        '열두 시'
     ],
     '♨️': [
-        'Hot Springs',
+        '온천',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        '뜨거움',
+        '목욕탕',
+        '사우나'
     ],
     '💈': [
-        'Barber Pole',
+        '이발소',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        '면도',
+        '이발',
+        '이발사',
+        '이발소 기둥',
+        '이발소 표시'
     ],
     '🎪': [
-        'Circus Tent',
+        '서커스',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        '텐트'
     ],
     '💢': [
-        'Anger Symbol',
+        '화남',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        '기호',
+        '울컥',
+        '화'
+    ],
+    '🫯': [
+        '싸움 구름',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        '격투',
+        '논쟁',
+        '다툼',
+        '소동',
+        '소란',
+        '싸움',
+        '충돌'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        '화난 표현의 오른쪽 말풍선',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        '말풍선',
+        '버블',
+        '풍선',
+        '화난',
+        '화남'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        '왼쪽 말풍선',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        '말',
+        '말풍선'
     ],
     '💊': [
-        'Pill',
+        '알약',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +20705,113 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        '비타민',
+        '아픔',
+        '약',
+        '약물',
+        '의사',
+        '의학'
     ],
     '🎎': [
-        'Dolls',
+        '일본 인형',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        '남녀 인형',
+        '인형',
+        '일본',
+        '축제',
+        '페스티발'
     ],
     '🎏': [
-        'Carp Streamer',
+        '물고기 깃발',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        '깃발',
+        '물고기 모양 깃발',
+        '물고기 장식',
+        '잉어',
+        '잉어 모양 깃발'
     ],
     '🎐': [
-        'Wind Chime',
+        '풍경',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        '종'
     ],
     '🎀': [
-        'Ribbon Bow',
+        '리본',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        '축하'
     ],
     '🎁': [
-        'Wrapped Gift',
+        '선물',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        '놀람',
+        '박스',
+        '축하',
+        '크리스마스',
+        '포장'
     ],
     '🎫': [
-        'Ticket',
+        '티켓',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        '공연',
+        '엔터테인먼트',
+        '입장',
+        '표',
+        '표 확인'
     ],
     '🃏': [
-        'Joker',
+        '조커',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        '게임',
+        '와일드카드',
+        '카드'
     ],
     '💡': [
-        'Light Bulb',
+        '전구',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        '기발한 생각',
+        '빛',
+        '아이디어',
+        '아하',
+        '전기'
     ],
     '🔦': [
-        'Flashlight',
+        '손전등',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        '도구',
+        '빛',
+        '전기',
+        '전등',
+        '플래시라이트'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        '일본식 등',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +20819,456 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        '등',
+        '레스토랑',
+        '바',
+        '빛',
+        '선술집',
+        '식당',
+        '이자카야',
+        '일본',
+        '일본식 선술집',
+        '홍등'
     ],
     '📦': [
-        'Package',
+        '소포',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        '꾸러미',
+        '배송',
+        '소포 박스',
+        '소포 상자',
+        '커뮤니케이션',
+        '택배'
     ],
     '📇': [
-        'Index Card',
+        '카드 인덱스',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        '명함',
+        '색인',
+        '옛날 방식',
+        '인덱스',
+        '카드'
     ],
     '🕳️': [
-        'Hole',
+        '구멍',
         ':hole:',
-        ':black:'
+        ':black:',
+        '검은 구멍'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        '말풍선 속 눈',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        '눈',
+        '말풍선',
+        '목격자'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        '백합 문장',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        '기사',
+        '문장',
+        '백합'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        '증류기',
+        ':alembic:',
+        '도구',
+        '정류',
+        '정화',
+        '증류',
+        '화학'
     ],
     '🕯️': [
-        'Candle',
+        '양초',
         ':candle:',
-        ':white:'
+        ':white:',
+        '빛',
+        '캔들'
     ],
     '🖼️': [
-        'Framed Picture',
+        '그림 액자',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        '그림',
+        '박물관',
+        '액자',
+        '액자에 걸린 사진',
+        '예술',
+        '작품'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        '쇼핑백',
+        ':shopping_bags:',
+        '가방',
+        '쇼핑',
+        '쇼핑가방',
+        '호텔'
     ],
     '🛒': [
-        'Shopping Cart',
+        '쇼핑카트',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        '쇼핑',
+        '장보기',
+        '카트'
     ],
     '🎟️': [
-        'Admission Tickets',
+        '입장 티켓',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        '입장',
+        '티켓'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        '호출 벨',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        '데스크벨',
+        '벨',
+        '호텔'
     ],
     '🧾': [
-        'Receipt',
+        '영수증',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        '기록',
+        '증빙',
+        '청구',
+        '회계'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        '주판',
+        ':abacus:',
+        '계산',
+        '암산'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        '페트리 접시',
+        ':petri_dish:',
+        '미생물',
+        '박테리아',
+        '생물학',
+        '생물학자',
+        '실험실'
     ],
     '🧹': [
-        'Broom',
+        '빗자루',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        '마녀',
+        '비질',
+        '청소'
     ],
     '🎰': [
-        'Slot Machine',
+        '슬롯 머신',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        '갬블',
+        '게임',
+        '도박',
+        '슬롯',
+        '카지노',
+        '파칭코'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        '수동 휠체어',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        '접근성'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        '전동 휠체어',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        '접근성'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        '기름 램프',
+        ':diya_lamp:',
+        '기름',
+        '디야',
+        '램프'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        '시각장애인 지팡이',
+        ':whie_cane:',
+        '시각장애',
+        '접근성',
+        '지팡이'
     ],
     '🩸': [
-        'Drop of Blood',
+        '핏방울',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        '생리',
+        '의학',
+        '헌혈'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        '반창고',
+        ':adhesive_bandage:',
+        '밴드'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        '청진기',
+        ':stethoscope:',
+        '심박수',
+        '심장',
+        '의사',
+        '의학'
     ],
     '🪶': [
-        'Feather',
+        '깃털',
         ':feather:',
-        'Animal'
+        'Animal',
+        '가벼운',
+        '깃',
+        '비행',
+        '새'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        '쥐덫',
+        ':mouse_trap:',
+        '덫',
+        '루어',
+        '미끼',
+        '치즈',
+        '함정'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        '찻주전자',
+        ':teapot:',
+        '냄비',
+        '우리기',
+        '음료',
+        '음식',
+        '차',
+        '티'
     ],
     '🪨': [
-        'Rock',
+        '바위',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '단단한',
+        '돌',
+        '무거운',
+        '스톤',
+        '암석'
     ],
     '🪵': [
-        'Wood',
+        '목재',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        '나무',
+        '수목',
+        '재목',
+        '통나무'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        '마술 지팡이',
+        ':magin_wand:',
+        '마녀',
+        '마법사',
+        '마술',
+        '마술사',
+        '지팡이',
+        '지휘봉'
     ],
     '🔮': [
-        'Crystal Ball',
+        '수정 구슬',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        '구슬',
+        '도구',
+        '동화',
+        '마술',
+        '수정',
+        '예언',
+        '운세',
+        '판타지'
     ],
     '🪅': [
-        'Piñata',
+        '피냐타',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        '멕시코',
+        '사탕',
+        '신코 데 마요',
+        '씽꼬 데 마요',
+        '축하',
+        '캔디',
+        '파티'
     ],
     '🪆': [
-        'Nesting Dolls',
+        '네스팅 인형',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        '러시아',
+        '마트료시카',
+        '바부슈카',
+        '인형'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        '바늘',
+        ':swing_needle:',
+        '바느질',
+        '봉합',
+        '실',
+        '자수',
+        '재단',
+        '재봉 바늘'
     ],
     '🪢': [
-        'Knot',
+        '매듭',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        '꼬인',
+        '끈',
+        '노끈',
+        '밧줄',
+        '새끼',
+        '엉킨',
+        '코드'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        '동전',
+        ':coin:',
+        '골드',
+        '금',
+        '금속',
+        '달러',
+        '돈',
+        '보물',
+        '부자',
+        '유로',
+        '은',
+        '코인'
     ],
     '🪃': [
-        'Boomerang',
+        '부메랑',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        '무기',
+        '반동',
+        '영향'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        '칫솔',
+        ':toothbrush:',
+        '깨끗한',
+        '브러시',
+        '솔',
+        '욕실',
+        '위생',
+        '이'
     ],
     '🪦': [
-        'Headstone',
+        '묘비',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '기일',
+        '묘석',
+        '묘지',
+        '무덤',
+        '비석',
+        '삼가 고인의 명복을 빕니다',
+        '죽음'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        '플래카드',
+        ':placard:',
+        '데모',
+        '사인',
+        '시위',
+        '알림판',
+        '카드',
+        '표지판',
+        '피켓'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        '면도칼',
+        ':razor:',
+        '날카로운',
+        '면도',
+        '면도기'
     ],
     '🫙': [
-        'Jar',
+        '작은 병',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        '병',
+        '보관',
+        '비어 있는',
+        '빈',
+        '소스',
+        '아무것도 없는',
+        '양념',
+        '용기',
+        '저장'
     ],
     '🛞': [
-        'Wheel',
+        '휠',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        '바퀴',
+        '원',
+        '자동차',
+        '차',
+        '카',
+        '타이어',
+        '탈 것',
+        '회전'
     ],
     '🛟': [
-        'Ring Buoy',
+        '구명부환',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +21277,18 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        '구명 기구',
+        '구명 튜브',
+        '구조',
+        '구조원',
+        '구하다',
+        '부낭',
+        '수영',
+        '안전'
     ],
     '🪬': [
-        'Hamsa',
+        '함사',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +21300,32 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        '가이드',
+        '마리아',
+        '미리암',
+        '보호',
+        '부적',
+        '손',
+        '손바닥',
+        '안내',
+        '운',
+        '파티마',
+        '핸드'
     ],
     '🪩': [
-        'Mirror Ball',
+        '미러볼',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        '댄스',
+        '디스코',
+        '반짝반짝',
+        '볼',
+        '춤',
+        '파티'
     ],
     '🪫': [
-        'Low Battery',
+        '배터리 부족',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +21333,250 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        '방전',
+        '배터리',
+        '배터리 없음',
+        '전기',
+        '전원 없음',
+        '파워 부족'
     ],
     '🩻': [
-        'X-Ray',
+        '엑스레이',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        '뼈',
+        '스컬',
+        '스켈레톤',
+        '의료',
+        '의사',
+        '해골'
     ],
     '🫧': [
-        'Bubbles',
+        '거품',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        '물 속',
+        '물에 둥둥',
+        '버블',
+        '비누',
+        '진주',
+        '청소',
+        '트림'
     ],
     '🪪': [
-        'Identification Card',
+        '신분증',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        '라이센스',
+        '문서',
+        '보안',
+        '신원',
+        '아이디',
+        '자격증',
+        '허가증'
     ],
     '🧿': [
-        'Nazar Amulet',
+        '악마의 눈',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        '구슬',
+        '나자르',
+        '부적',
+        '탈리스만',
+        '파란색'
     ],
     '🧸': [
-        'Teddy Bear',
+        '테디 베어',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        '곰',
+        '곰인형',
+        '놀잇감',
+        '솜인형',
+        '장난감',
+        '테디'
     ],
     '🪽': [
-        'Wing',
+        '날개',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        '날다',
+        '날아오르다',
+        '비행',
+        '상승',
+        '새',
+        '신화',
+        '천사',
+        '천상의'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        '접이식 손 부채',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        '더운',
+        '부끄러운',
+        '부채',
+        '시원한',
+        '춤',
+        '펄럭 펄럭'
     ],
     '🪮': [
-        'Hair Pick',
+        '머리 빗',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        '빗',
+        '아프로',
+        '헤어'
     ],
     '🪈': [
-        'Flute',
+        '플루트',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        '리코더',
+        '목관악기',
+        '밴드',
+        '악기',
+        '오케스트라',
+        '음악',
+        '파이프',
+        '플루티스트',
+        '피리',
+        '행진'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        '마라카스',
+        ':maracas:',
+        '달가닥 소리',
+        '댄스',
+        '떨림',
+        '악기',
+        '음악',
+        '춤',
+        '타악기',
+        '파티'
+    ],
+    '🪏': [
+        '삽',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        '구멍',
+        '눈',
+        '뜨다',
+        '묻다',
+        '심다',
+        '정원',
+        '파다'
+    ],
+    '🧨': [
+        '폭죽',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        '다이너마이트',
+        '불꽃',
+        '불꽃놀이',
+        '빛',
+        '튀다',
+        '폭발적인',
+        '폭약'
+    ],
+    '🧧': [
+        '세뱃돈',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        '돈',
+        '돈 봉투',
+        '빨간 봉투',
+        '선물',
+        '행운',
+        '현금'
+    ],
+    '📣': [
+        '메가폰',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        '소리',
+        '응원'
+    ],
+    '🎤': [
+        '마이크',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        '가라오케',
+        '노래',
+        '노래방',
+        '소리',
+        '음악',
+        '행사'
+    ],
+    '🎠': [
+        '회전 목마',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        '놀이공원',
+        '목마',
+        '엔터테인먼트',
+        '유원지'
     ]
 };
