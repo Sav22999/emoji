@@ -24,6 +24,9 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
 TARGETS = ('firefox', 'chrome', 'edge', 'opera', 'thunderbird')
 # Edge and Opera take the Chromium package as it is: same manifest (platform/chrome), own file name for each store
 MANIFEST_OF = {'edge': 'chrome', 'opera': 'chrome'}
+# the store of each package: its review link and its name in the exported settings (js/core/store-build.js)
+STORE_OF = {'firefox': 'MFA', 'thunderbird': 'MTA', 'chrome': 'CWS', 'edge': 'MEA', 'opera': 'OA'}
+STORE_FILE = 'js/core/store-build.js'
 
 # what goes into every package (paths relative to the root)
 SHARED = ['popup.html', 'css', 'js', 'font', 'img', '_locales']
@@ -64,6 +67,10 @@ def files_of(target):
     return sorted(out)
 
 
+def store_file(target):
+    return f"/* Written by tools/build.py: the store of this package. */\nexport const BUILD_STORE = '{STORE_OF[target]}';\n"
+
+
 def manifest_of(target, version):
     data = json.load(open(os.path.join(ROOT, 'platform', MANIFEST_OF.get(target, target), 'manifest.json'), encoding='utf-8'))
     data['version'] = version
@@ -92,6 +99,7 @@ def main():
             for rel in files:
                 os.makedirs(os.path.dirname(os.path.join(out, rel)) or out, exist_ok=True)
                 shutil.copy2(os.path.join(ROOT, rel), os.path.join(out, rel))
+            open(os.path.join(out, STORE_FILE), 'w', encoding='utf-8').write(store_file(target))
             open(os.path.join(out, 'manifest.json'), 'w', encoding='utf-8').write(manifest)
             print(f'{target}: {len(files) + 1} files -> dist/{target}/')
             continue
@@ -99,7 +107,10 @@ def main():
         with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
             z.writestr('manifest.json', manifest)
             for rel in files:
-                z.write(os.path.join(ROOT, rel), rel)
+                if rel == STORE_FILE:
+                    z.writestr(rel, store_file(target))
+                else:
+                    z.write(os.path.join(ROOT, rel), rel)
         print(f'{target}: {len(files) + 1} files, {os.path.getsize(out) // 1024} KB -> dist/{os.path.basename(out)}')
 
 

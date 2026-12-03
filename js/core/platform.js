@@ -4,6 +4,8 @@
  * index per branch.
  */
 
+import {BUILD_STORE} from './store-build.js';
+
 export const ext = globalThis.messenger ?? globalThis.browser ?? globalThis.chrome;
 
 const manifest = ext.runtime.getManifest();
@@ -18,14 +20,27 @@ export const platform = {
     shortcutCommand: manifest.manifest_version === 3 ? '_execute_action' : '_execute_browser_action',
 };
 
-/** Which store the add-on comes from: the review link and the name in the export. */
+const STORES = {
+    MFA: {abbr: 'MFA', name: 'Firefox Add-ons', review: 'https://addons.mozilla.org/firefox/addon/emoji-sav/reviews/'},
+    MTA: {abbr: 'MTA', name: 'Thunderbird Add-ons', review: 'https://addons.thunderbird.net/thunderbird/addon/emoji-sav/reviews/'},
+    CWS: {abbr: 'CWS', name: 'Chrome Web Store', review: 'https://chromewebstore.google.com/detail/emoji/kjepehkgbooeigeflhiogplnckadlife/reviews'},
+    MEA: {abbr: 'MEA', name: 'Microsoft Edge Add-ons', review: 'https://microsoftedge.microsoft.com/addons/detail/emoji/ejcgfbaipbelddlbokgcfajefbnnagfm'},
+    OA: {abbr: 'OA', name: 'Opera add-ons', review: 'https://addons.opera.com/extensions/details/emoji/'},
+};
+
+/**
+ * Which store the add-on comes from: the review link and the name in the export. Every package knows its store
+ * (tools/build.py writes it in store-build.js): someone who installed it from the Chrome Web Store while using Edge
+ * reviews it on the Chrome Web Store. Without it (the source loaded as it is), the browser decides.
+ */
 export function store() {
-    if (platform.thunderbird) return {abbr: 'MTA', name: 'Thunderbird Add-ons', review: 'https://addons.thunderbird.net/thunderbird/addon/emoji-sav/reviews/'};
-    if (!platform.chromium) return {abbr: 'MFA', name: 'Firefox Add-ons', review: 'https://addons.mozilla.org/firefox/addon/emoji-sav/reviews/'};
+    if (BUILD_STORE && STORES[BUILD_STORE]) return STORES[BUILD_STORE];
+    if (platform.thunderbird) return STORES.MTA;
+    if (!platform.chromium) return STORES.MFA;
     const agent = navigator.userAgent;
-    if (/Edg\//.test(agent)) return {abbr: 'MEA', name: 'Microsoft Edge Add-ons', review: 'https://microsoftedge.microsoft.com/addons/detail/emoji/ejcgfbaipbelddlbokgcfajefbnnagfm'};
-    if (/OPR\//.test(agent)) return {abbr: 'OA', name: 'Opera add-ons', review: 'https://addons.opera.com/extensions/details/emoji/'};
-    return {abbr: 'CWS', name: 'Chrome Web Store', review: 'https://chromewebstore.google.com/detail/emoji/kjepehkgbooeigeflhiogplnckadlife/reviews'};
+    if (/Edg\//.test(agent)) return STORES.MEA;
+    if (/OPR\//.test(agent)) return STORES.OA;
+    return STORES.CWS;
 }
 
 /* ---------- storage (sync: it follows the person through Firefox Sync and Chrome Sync, as before) ---------- */
