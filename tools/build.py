@@ -2,7 +2,7 @@
 """
 Builds the packages of the add-on from this one source tree.
 
-    python3 tools/build.py [firefox] [chrome] [thunderbird]     (all three when none is given)
+    python3 tools/build.py [firefox] [chrome] [edge] [opera] [thunderbird]     (all of them when none is given)
 
 Each package is the shared files plus platform/<browser>/manifest.json, zipped in dist/emoji-<version>-<browser>.zip.
 The version comes from platform/firefox/manifest.json and is written into the other manifests, so it is set in one place.
@@ -21,7 +21,9 @@ import sys
 import zipfile
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
-TARGETS = ('firefox', 'chrome', 'thunderbird')
+TARGETS = ('firefox', 'chrome', 'edge', 'opera', 'thunderbird')
+# Edge and Opera take the Chromium package as it is: same manifest (platform/chrome), own file name for each store
+MANIFEST_OF = {'edge': 'chrome', 'opera': 'chrome'}
 
 # what goes into every package (paths relative to the root)
 SHARED = ['popup.html', 'css', 'js', 'font', 'img', '_locales']
@@ -56,21 +58,21 @@ def files_of(target):
                 rel = os.path.relpath(os.path.join(folder, name), ROOT).replace(os.sep, '/')
                 if name in SKIP_NAMES or name.startswith('.') or rel in SKIP_FILES or DUPLICATE.search(name):
                     continue
-                if rel.startswith('js/platform/') and not rel.startswith(f'js/platform/{target}'):
+                if rel.startswith('js/platform/') and not rel.startswith(f'js/platform/{MANIFEST_OF.get(target, target)}'):
                     continue
                 out.append(rel)
     return sorted(out)
 
 
 def manifest_of(target, version):
-    data = json.load(open(os.path.join(ROOT, 'platform', target, 'manifest.json'), encoding='utf-8'))
+    data = json.load(open(os.path.join(ROOT, 'platform', MANIFEST_OF.get(target, target), 'manifest.json'), encoding='utf-8'))
     data['version'] = version
     return data
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('targets', nargs='*', help='firefox, chrome, thunderbird (default: all)')
+    ap.add_argument('targets', nargs='*', help='firefox, chrome, edge, opera, thunderbird (default: all)')
     ap.add_argument('--unpacked', action='store_true', help='write dist/<browser>/ folders instead of zip files')
     args = ap.parse_args()
     targets = args.targets or list(TARGETS)

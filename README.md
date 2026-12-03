@@ -57,7 +57,7 @@ each platform in `platform/<browser>/manifest.json` (Firefox and Thunderbird: Ma
 Manifest V3). The root `manifest.json` is the Firefox one, so the folder can be loaded as it is while developing.
 
 ```sh
-python3 tools/build.py                    # dist/emoji-<version>-{firefox,chrome,thunderbird}.zip
+python3 tools/build.py                    # dist/emoji-<version>-{firefox,chrome,edge,opera,thunderbird}.zip
 python3 tools/build.py --unpacked chrome  # dist/chrome/, to load with "Load unpacked"
 ```
 
