@@ -27,7 +27,7 @@ TARGETS = ('firefox', 'chrome', 'thunderbird')
 SHARED = ['popup.html', 'css', 'js', 'font', 'img', '_locales']
 # never packaged
 SKIP_NAMES = {'.DS_Store', 'Thumbs.db', 'README.md'}
-SKIP_DIRS = {'stickers', 'size'}
+SKIP_DIRS = {'stickers', 'size', 'source'}   # source: the drawings tools/build-icons.py makes the icons from
 SKIP_FILES = {
     # store pictures and sources that the popup does not use
     'img/firefoxAddons.png', 'img/chromeAddons.png', 'img/microsoftAddons.png', 'img/paypal.svg',
