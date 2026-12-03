@@ -123,7 +123,7 @@ def penguin():
     out += eye(50, 40, 4.2, 5.5) + eye(78, 40, 4.2, 5.5)
     out += sp('M56 50L72 50L64 60Z', *BEAK)
     out += [ellipse(46, 54, 5, 3.4, BLUSH, .45), ellipse(82, 54, 5, 3.4, BLUSH, .45)]
-    out += [gloss(42, 22, 9, 5, -30, .4)]
+    out += [gloss(49, 27, 8, 4.5, -30, .4)]        # on the head, inside the outline
     return out
 
 
@@ -183,7 +183,7 @@ def swan():
     out += [path('M60 82C76 74 96 76 108 90C92 100 72 98 60 90Z', '#e6ebf2')]
     out += sp('M30 28C22 30 14 36 12 42C20 42 28 38 34 34Z', '#ff8a2b', '#e06a12') + [ellipse(30, 28, 4.5, 4, '#2f3340')]
     out += eye(42, 24, 3.2, 4.2)
-    out += [gloss(36, 18, 5, 3, -30, .5), gloss(70, 80, 8, 3, -10, .4)]
+    out += [gloss(45, 21, 4, 2.4, -30, .5), gloss(70, 80, 8, 3, -10, .4)]
     return out
 
 

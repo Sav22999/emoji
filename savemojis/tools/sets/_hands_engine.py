@@ -1,17 +1,15 @@
-"""SavEmojis Color — the hand engine shared by the hand drawings (see hands.py).
+"""SavEmojis Color — the drawing tools of the hands (see hands.py).
 
-One hand for every gesture. In the hand's own coordinates (palm towards us, fingers up, thumb on the left) the palm,
-the four fingers and the thumb are hulls of circles (a finger is a capsule from its knuckle to its tip, a bent finger
-two capsules). All the parts that make the outline of the hand are written into ONE path (the subpaths fill as their
-union), so the hand is a single clean silhouette with no rims between touching parts. On top of it come only:
+A hand is ILLUSTRATED, not assembled: each gesture is one continuous outline written as anchor points placed by
+hand around the silhouette (fingertips, knuckles, the web of the thumb, the heel of the palm, the wrist). The points
+are joined by one smooth closed curve of cubic Béziers (each anchor gets handles along the line of its neighbours,
+like the smooth nodes of a drawing program; k = 0 makes a corner). Fingers are written with `finger()`, which only
+places anchors along a gently curved spine that tapers to a rounded tip; everything else is placed point by point.
 
-- a few thin seams (shade colour) where two fingers touch or a finger folds;
-- "front" parts (a thumb across a fist, a crossed finger) with a thin seam rim around them;
-- the nails (back of the hand) and one glass shine.
-
-The whole silhouette gets one shade copy moved down/right in page coordinates, so the light comes from the top left
-whatever the rotation or mirroring of the hand. A gesture only says which fingers are up, bent or folded, their angles
-and the thumb pose; one transform then turns, mirrors and scales the hand on the page.
+On top of the silhouette come only a few thin curved lines (narrow tapered shapes in a darker shade colour) where
+fingers touch or fold, "front" parts (a thumb across a fist) with a soft dark edge, nails on back views and one
+glass shine. The shade copy of the whole silhouette is moved down/right in PAGE coordinates and the shine is put at
+the top left of the page shape, so mirrored or rotated hands keep the same light.
 """
 
 import math
@@ -19,8 +17,7 @@ import math
 from kit import *  # noqa: F401,F403
 
 SHADE_OFF = (3, 3.5)
-SEAM = 2.6               # width of the thin shade lines (hand units)
-SH = f'translate({SHADE_OFF[0]} {SHADE_OFF[1]})'
+EDGE_OFF = (1.5, 1.8)     # the dark edge under a front part
 
 # ---------------------------------------------------------------- 2D affine matrices (a, b, c, d, e, f) as in SVG
 
@@ -55,6 +52,10 @@ def S(sx, sy=None):
     return (sx, 0, 0, sx if sy is None else sy, 0, 0)
 
 
+FLIP_X = S(-1, 1)
+FLIP_Y = S(1, -1)
+
+
 def apply(m, x, y):
     a, b, c, d, e, f = m
     return a * x + c * y + e, b * x + d * y + f
@@ -74,85 +75,36 @@ def mix(c1, c2, k):
 
 
 def skin(tone):
-    """(base, shade, nail, seam) of a skin tone."""
+    """(base, shade, nail, line) of a skin tone."""
     base, shade = TONES[tone]
-    return base, shade, mix(base, '#fff6ee', .5), mix(shade, '#3a1a00', .12)
+    return base, shade, mix(base, '#fff6ee', .5), mix(shade, '#3a1a00', .1)
 
 
-# ---------------------------------------------------------------- contours: (start, [(c1, c2, p), ...]) cubic Béziers
+# ---------------------------------------------------------------- contours: (start, [(c1, c2, p), ...])
 
-def _arc(cx, cy, r, a0, sweep):
-    """Cubic pieces of a circle arc from angle a0 (radians, y down: positive sweep = clockwise on the page)."""
-    n = max(1, math.ceil(abs(sweep) / (math.pi / 2) - 1e-9))
-    th = sweep / n
-    k = 4 / 3 * math.tan(th / 4)
-    segs, a = [], a0
-    for _ in range(n):
-        b = a + th
-        p0 = (cx + r * math.cos(a), cy + r * math.sin(a))
-        p3 = (cx + r * math.cos(b), cy + r * math.sin(b))
-        segs.append(((p0[0] - k * r * math.sin(a), p0[1] + k * r * math.cos(a)),
-                     (p3[0] + k * r * math.sin(b), p3[1] - k * r * math.cos(b)), p3))
-        a = b
-    return segs
-
-
-def _line(p, q):
-    return ((p[0] + (q[0] - p[0]) / 3, p[1] + (q[1] - p[1]) / 3),
-            (p[0] + (q[0] - p[0]) * 2 / 3, p[1] + (q[1] - p[1]) * 2 / 3), q)
-
-
-def hull_contour(circs):
-    """The convex hull of circles [(x, y, r)] (listed in order around the hull)."""
-    if len(circs) == 1:
-        x, y, r = circs[0]
-        return (x + r, y), _arc(x, y, r, 0, 2 * math.pi)
-    n = len(circs)
-    if n > 2:
-        area = sum(circs[i][0] * circs[(i + 1) % n][1] - circs[(i + 1) % n][0] * circs[i][1] for i in range(n))
-        if area < 0:
-            circs = circs[::-1]
-    normals = []
+def smooth(pts, closed=True, k=1.0):
+    """One smooth curve through anchor points [(x, y) or (x, y, k)]; k scales the handles (0 = a corner)."""
+    P = [(p[0], p[1]) for p in pts]
+    K = [p[2] if len(p) > 2 else k for p in pts]
+    n = len(P)
+    hin, hout = [], []
     for i in range(n):
-        (ax, ay, ra), (bx, by, rb) = circs[i], circs[(i + 1) % n]
-        dx, dy = bx - ax, by - ay
-        L = math.hypot(dx, dy) or 1e-6
+        if closed:
+            a, b = P[i - 1], P[(i + 1) % n]
+        else:
+            a, b = P[max(i - 1, 0)], P[min(i + 1, n - 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        L = math.hypot(dx, dy) or 1
         dx, dy = dx / L, dy / L
-        s = max(-1, min(1, (ra - rb) / L))
-        c = math.sqrt(1 - s * s)
-        normals.append((dy * c + dx * s, -dx * c + dy * s))
-    x0, y0, r0 = circs[0]
-    start = (x0 + r0 * normals[0][0], y0 + r0 * normals[0][1])
+        lp = math.hypot(P[i][0] - a[0], P[i][1] - a[1]) * K[i] / 3
+        ln = math.hypot(b[0] - P[i][0], b[1] - P[i][1]) * K[i] / 3
+        hin.append((P[i][0] - dx * lp, P[i][1] - dy * lp))
+        hout.append((P[i][0] + dx * ln, P[i][1] + dy * ln))
     segs = []
-    for i in range(n):
-        bx, by, rb = circs[(i + 1) % n]
-        n0, n1 = normals[i], normals[(i + 1) % n]
-        segs.append(_line(segs[-1][2] if segs else start, (bx + rb * n0[0], by + rb * n0[1])))
-        a0, a1 = math.atan2(n0[1], n0[0]), math.atan2(n1[1], n1[0])
-        sweep = (a1 - a0) % (2 * math.pi)
-        if sweep > 2 * math.pi - 1e-6:
-            sweep = 0
-        if sweep > 1e-4:
-            segs += _arc(bx, by, rb, a0, sweep)
-    return start, segs
-
-
-def band_contour(cx, cy, R, w, a0, a1):
-    """A thick arc with round ends; angles in degrees (0 = right, 90 = down), from a0 clockwise to a1."""
-    A0, A1 = math.radians(a0), math.radians(a1)
-    while A1 < A0:
-        A1 += 2 * math.pi
-    ro, ri, h = R + w / 2, R - w / 2, w / 2
-    start = (cx + ro * math.cos(A0), cy + ro * math.sin(A0))
-    segs = _arc(cx, cy, ro, A0, A1 - A0)
-    segs += _arc(cx + R * math.cos(A1), cy + R * math.sin(A1), h, A1, math.pi)
-    segs += _arc(cx, cy, ri, A1, A0 - A1)
-    segs += _arc(cx + R * math.cos(A0), cy + R * math.sin(A0), h, A0 + math.pi, math.pi)
-    return start, segs
-
-
-def ellipse_contour(cx, cy, rx, ry, rot=0):
-    return transform_contour(((1, 0), _arc(0, 0, 1, 0, 2 * math.pi)), chain(T(cx, cy), R(rot), S(rx, ry)))
+    for i in range(n if closed else n - 1):
+        j = (i + 1) % n
+        segs.append((hout[i], hin[j], P[j]))
+    return P[0], segs
 
 
 def transform_contour(c, M):
@@ -160,12 +112,22 @@ def transform_contour(c, M):
     return apply(M, *start), [tuple(apply(M, *p) for p in sg) for sg in segs]
 
 
-def contour_points(c):
-    return [c[0]] + [p for sg in c[1] for p in sg]
+def sample(c, n=6):
+    """Points on the curve (for bounding boxes and thin lines)."""
+    out = [c[0]]
+    p0 = c[0]
+    for c1, c2, p3 in c[1]:
+        for i in range(1, n + 1):
+            t = i / n
+            u = 1 - t
+            out.append((u ** 3 * p0[0] + 3 * u * u * t * c1[0] + 3 * u * t * t * c2[0] + t ** 3 * p3[0],
+                        u ** 3 * p0[1] + 3 * u * u * t * c1[1] + 3 * u * t * t * c2[1] + t ** 3 * p3[1]))
+        p0 = p3
+    return out
 
 
 def signed_area(c):
-    pts = contour_points(c)
+    pts = sample(c, 3)
     n = len(pts)
     return sum(pts[i][0] * pts[(i + 1) % n][1] - pts[(i + 1) % n][0] * pts[i][1] for i in range(n))
 
@@ -183,11 +145,12 @@ def num1(v):
     return '0' if s == '-0' else s
 
 
-def d_of(cs):
-    """Path data of contours, all turned clockwise so that they fill as their union (nonzero rule)."""
+def d_of(cs, holes=()):
+    """Path data; contours turn clockwise (they fill as their union), the ones listed in holes counter-clockwise."""
     out = []
-    for c in cs:
-        if signed_area(c) < 0:
+    for i, c in enumerate(cs):
+        cw = signed_area(c) > 0
+        if cw == (i in holes):
             c = reverse_contour(c)
         start, segs = c
         s = f'M{num1(start[0])} {num1(start[1])}'
@@ -197,50 +160,60 @@ def d_of(cs):
     return ''.join(out)
 
 
-# ---------------------------------------------------------------- primitives (in hand coordinates)
-
-def limb(*circs):
-    """A capsule (or a cone, or a bent finger) through circles (x, y, r): every pair of neighbours is hulled."""
-    if len(circs) == 1:
-        return [('hull', list(circs))]
-    return [('hull', [circs[i], circs[i + 1]]) for i in range(len(circs) - 1)]
+def ellipse_contour(cx, cy, rx, ry, rot=0):
+    pts = [(math.cos(a * math.pi / 2), math.sin(a * math.pi / 2), 1.17) for a in range(4)]
+    return transform_contour(smooth(pts), chain(T(cx, cy), R(rot), S(rx, ry)))
 
 
-def blob(*circs):
-    """The hull of several circles (listed around it)."""
-    return [('hull', list(circs))]
+# ---------------------------------------------------------------- drawing helpers (anchor points)
+
+def unit(dx, dy):
+    L = math.hypot(dx, dy) or 1
+    return dx / L, dy / L
 
 
-def band(cx, cy, R, w, a0, a1):
-    return [('band', (cx, cy, R, w, a0, a1))]
+def quad(p0, c, p1, t):
+    u = 1 - t
+    return (u * u * p0[0] + 2 * u * t * c[0] + t * t * p1[0], u * u * p0[1] + 2 * u * t * c[1] + t * t * p1[1])
 
 
-def oval(cx, cy, rx, ry, rot=0):
-    return [('ell', (cx, cy, rx, ry, rot))]
+def quad_tan(p0, c, p1, t):
+    return unit(2 * (1 - t) * (c[0] - p0[0]) + 2 * t * (p1[0] - c[0]), 2 * (1 - t) * (c[1] - p0[1]) + 2 * t * (p1[1] - c[1]))
 
 
-def contour(prim, grow=0):
-    kind, g = prim
-    if kind == 'hull':
-        return hull_contour([(x, y, r + grow) for x, y, r in g])
-    if kind == 'band':
-        cx, cy, R, w, a0, a1 = g
-        return band_contour(cx, cy, R, w + 2 * grow, a0, a1)
-    cx, cy, rx, ry, rot = g
-    return ellipse_contour(cx, cy, rx + grow, ry + grow, rot)
+def finger(base, tip, w0, w1, bend=0, at=(.3, .68), knuckle=0, tipk=1.18, side=None):
+    """Anchors of a finger from its base (centre, where it leaves the hand) to its tip (the very end), in the order
+    of a clockwise outline: up the left side, round the tip, down the right side. w0/w1: width at the base and near
+    the tip; bend: how much the spine bows (positive = towards the finger's right); knuckle: extra width at the
+    middle joint. side = 'l' or 'r' keeps only that side (with the tip)."""
+    dx, dy = unit(tip[0] - base[0], tip[1] - base[1])
+    r1 = w1 / 2
+    end = (tip[0] - dx * r1, tip[1] - dy * r1)          # the spine ends at the centre of the round tip
+    mid = ((base[0] + end[0]) / 2 - dy * bend, (base[1] + end[1]) / 2 + dx * bend)
 
+    def at_s(s):
+        p = quad(base, mid, end, s)
+        tx, ty = quad_tan(base, mid, end, s)
+        w = w0 + (w1 - w0) * s + knuckle * math.sin(math.pi * s) ** 4
+        return p, (ty, -tx), w / 2
 
-def contours(prims, M, grow=0):
-    return [transform_contour(contour(p, grow), M) for p in prims]
-
-
-def seg(p, q, w=SEAM):
-    """A thin line with round ends (a seam)."""
-    return limb((p[0], p[1], w / 2), (q[0], q[1], w / 2))
-
-
-def arc_seam(cx, cy, R, a0, a1, w=SEAM):
-    return band(cx, cy, R, w, a0, a1)
+    left, right = [], []
+    for s in at:
+        p, (nx, ny), r = at_s(s)
+        left.append((p[0] + nx * r, p[1] + ny * r))
+        right.append((p[0] - nx * r, p[1] - ny * r))
+    p, (nx, ny), _ = at_s(1)
+    tx, ty = -ny, nx
+    tipl = (p[0] + nx * r1, p[1] + ny * r1, 1.05)
+    apex = (p[0] + tx * r1, p[1] + ty * r1, tipk)
+    tipr = (p[0] - nx * r1, p[1] - ny * r1, 1.05)
+    out = []
+    if side != 'r':
+        out += left
+    out += [tipl, apex, tipr]
+    if side != 'l':
+        out += right[::-1]
+    return out
 
 
 def polar_pt(p, length, angle):
@@ -249,243 +222,170 @@ def polar_pt(p, length, angle):
     return p[0] + length * math.sin(a), p[1] - length * math.cos(a)
 
 
-# ---------------------------------------------------------------- one hand
+def line(pts, w=2.6, ends=.3, k=1.0):
+    """A thin curved line along anchor points: a narrow shape, thickest in the middle, tapering to round ends.
+    ends: the width left at the ends (a fraction), or (start, end)."""
+    e0_, e1_ = ends if isinstance(ends, tuple) else (ends, ends)
+    c = smooth(pts, closed=False, k=k)
+    sp = sample(c, 8)
+    acc = [0]
+    for a, b in zip(sp, sp[1:]):
+        acc.append(acc[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
+    total = acc[-1] or 1
+    n = max(4, min(12, int(total / 4)))
+    left, right = [], []
+    j = 0
+    for i in range(n + 1):
+        target = total * i / n
+        while j < len(acc) - 2 and acc[j + 1] < target:
+            j += 1
+        a = sp[max(j - 1, 0)]
+        b = sp[min(j + 1, len(sp) - 1)]
+        tx, ty = unit(b[0] - a[0], b[1] - a[1])
+        s = i / n
+        e = e0_ + (e1_ - e0_) * s
+        r = w / 2 * (e + (1 - e) * math.sin(math.pi * s) ** .6)
+        p = sp[j] if i < n else sp[-1]
+        left.append((p[0] + ty * r, p[1] - tx * r))
+        right.append((p[0] - ty * r, p[1] + tx * r))
+    p0, p1 = sp[0], sp[-1]
+    t0 = unit(sp[1][0] - p0[0], sp[1][1] - p0[1])
+    t1 = unit(p1[0] - sp[-2][0], p1[1] - sp[-2][1])
+    e0 = (p0[0] - t0[0] * w / 2 * e0_, p0[1] - t0[1] * w / 2 * e0_)
+    e1 = (p1[0] + t1[0] * w / 2 * e1_, p1[1] + t1[1] * w / 2 * e1_)
+    return smooth([e0] + left + [e1] + right[::-1])
+
+
+def arc_pts(cx, cy, r, a0, a1, n=None):
+    """Anchors on a circle arc (degrees, 0 = right, 90 = down)."""
+    n = n or max(2, int(abs(a1 - a0) / 30))
+    return [polar(cx, cy, r, a0 + (a1 - a0) * i / n) for i in range(n + 1)]
+
+
+# ---------------------------------------------------------------- a hand
 
 class Hand:
-    """The parts of a hand in hand coordinates (see the module docstring)."""
+    """A drawing in its own coordinates: body = closed contours of the silhouette (their union), holes = indexes of
+    body contours that are holes; layers in drawing order: ('line', c) thin dark lines, ('front', c) parts over the
+    body with a soft dark edge, ('deep', c) shade colour, ('nail', c); shine = (x, y, r) where the shine goes;
+    under / over = props [(contours, (base, shade), shine size)]."""
 
-    def __init__(self):
-        self.body = []        # silhouette primitives
-        self.front = []       # (primitives, rim primitives) drawn over the body with a seam rim
-        self.seams = []       # thin lines over the body (under the front parts)
-        self.top = []         # thin lines over everything
-        self.nails = []
-        self.palm = None      # (x, y, r): where the shine goes
-        self.under = []       # props under the hand: (primitives, colors, shine size)
-        self.over = []        # props over the hand
-        self.paint = None     # nail colour override
-        self.tips = {}
-        self.thumb_tip = None
+    def __init__(self, *outline):
+        self.body = [smooth(o) if isinstance(o, list) else o for o in outline]
+        self.holes = ()
+        self.layers = []
+        self.shine = None
+        self.under = []
+        self.over = []
+        self.paint = None
 
-    def all_body(self):
-        return self.body + [p for f, _ in self.front for p in f]
+    def add(self, kind, c):
+        self.layers.append((kind, smooth(c) if isinstance(c, list) else c))
+        return self
 
+    def piece(self, pts, edge, w=2.6, ends=(.15, .15)):
+        """A part lying over the hand (a thumb across the fingers): it joins the silhouette, is filled again over the
+        fingers under it and gets a thin line along its edge (anchors `edge`, open, fading at the ends)."""
+        c = smooth(pts)
+        self.body.append(c)
+        self.layers.append(('fill', c))
+        self.layers.append(('line', line(edge, w, ends)))
+        return self
 
-# palm view, fingers up, thumb on the left: knuckle (base of the capsule), length to the tip centre
-FINGERS = {
-    'i': ((-17, -7), 38),
-    'm': ((-5.6, -9), 43),
-    'r': ((5.8, -8), 39),
-    'l': ((16.6, -4), 30),
-}
-ORDER = 'imrl'
-RB, RT = 6.1, 5.5        # finger radius at the base and at the tip
-PALM = [(-17.5, -9, 7), (18.5, -6, 6.5), (13.5, 26, 9), (-9, 27, 10)]
-TOGETHER = {'i': -3.5, 'm': -1, 'r': 2, 'l': 5}
-SPREAD = {'i': -16, 'm': -4, 'r': 8, 'l': 20}
-THUMB_BASE = (-12.5, 20, 12)
-THUMBS = {               # (angle, length) of the first bone, (angle, length) of the tip, from THUMB_BASE
-    'out': ((-62, 17), (-32, 22)),
-    'wide': ((-74, 17), (-56, 22)),
-    'side': ((-42, 17), (-12, 21)),
-    'across': ((-50, 16), (76, 26)),
-}
-FOLD_TOP = -16           # top of a folded finger (palm view)
+    def lines(self, *pts_lists, w=2.6, ends=.3):
+        for pts in pts_lists:
+            self.layers.append(('line', line(pts, w, ends)))
+        return self
 
 
-def finger(h, c, angle, kf=1, bend=None, nails=False, front_rim=False):
-    """Add a raised finger to h; bend = (where along it, angle of the tip part)."""
-    (bx, by), L = FINGERS[c]
-    L *= kf
-    base = (bx, by, RB)
-    if bend:
-        at, ang = bend
-        j = polar_pt((bx, by), L * at, angle)
-        t = polar_pt(j, L * (1 - at) * .95, angle + ang)
-        prims = limb(base, (j[0], j[1], (RB + RT) / 2), (t[0], t[1], RT))
-        tip_dir = angle + ang
-    else:
-        t = polar_pt((bx, by), L, angle)
-        prims = limb(base, (t[0], t[1], RT))
-        tip_dir = angle
-    h.tips[c] = (t, tip_dir)
-    if front_rim:
-        m = polar_pt((bx, by), L * .4, angle)
-        h.front.append((prims, limb((m[0], m[1], RB + 1.3), (t[0], t[1], RT + 1.4))))
-    else:
-        h.body += prims
-    if nails:
-        h.nails += oval(*polar_pt(t, -1.2, tip_dir), RT * .62, RT * .78, tip_dir)
-    return t
+def extent(h, G):
+    cs = [transform_contour(c, G) for c in h.body]
+    for kind, c in h.layers:
+        if kind == 'front':     # a part over the body with a soft dark edge at its bottom right
+            cs.append(transform_contour(c, G))
+    for prims, _, _ in h.under + h.over:
+        cs += [transform_contour(c, G) for c in prims]
+    return cs
 
 
-def hand(f='UUUU', a=None, k=None, bend=None, thumb='out', tpose=None, view='palm', nails=None,
-         cross=None, fold_len=20):
-    """Build a hand.
-
-    f: one letter per finger (index, middle, ring, little): U = up, f = folded, n = none.
-    a: {finger: angle} (degrees from up, clockwise), k: {finger: length factor}, bend: {finger: (at, angle)}.
-    thumb: out | wide | side | across | low | none; tpose = ((angle, length), (angle, length)) sets it freely.
-    view: palm | back (nails, knuckles instead of folded fingers).
-    cross: the finger drawn in front of its neighbour with a rim (crossed fingers).
-    """
-    h = Hand()
-    a = dict(TOGETHER, **(a or {}))
-    k = dict({c: 1 for c in ORDER}, **(k or {}))
-    bend = bend or {}
-    back = view == 'back'
-    nails = back if nails is None else nails
-    h.body += blob(*PALM)
-    h.palm = (-2, 6, 24)
-    folded = []
-    for c, state in zip(ORDER, f):
-        (bx, by), L = FINGERS[c]
-        if state == 'U':
-            finger(h, c, a[c], k[c], bend.get(c), nails, cross == c)
-        elif state == 'f':
-            folded.append(c)
-            if back:      # knuckles: the bent fingers go away from us
-                h.body += blob((bx, by - 5, RB + .5))
-            else:         # the curled finger seen from the front
-                h.body += limb((bx, FOLD_TOP + RB, RB + .3), (bx, FOLD_TOP + fold_len, RB + .3))
-    # seams between two raised fingers that touch, from the knuckle to where they part
-    for c1, c2 in zip(ORDER, ORDER[1:]):
-        if c1 in h.tips and c2 in h.tips and cross not in (c1, c2) and c1 not in bend and c2 not in bend:
-            (b1, _), (b2, _) = FINGERS[c1], FINGERS[c2]
-            t1, t2 = h.tips[c1][0], h.tips[c2][0]
-            last = None
-            for i in range(1, 80):
-                s = i / 80
-                p1 = (b1[0] + (t1[0] - b1[0]) * s, b1[1] + (t1[1] - b1[1]) * s)
-                p2 = (b2[0] + (t2[0] - b2[0]) * s, b2[1] + (t2[1] - b2[1]) * s)
-                r = RB + (RT - RB) * s
-                if math.hypot(p1[0] - p2[0], p1[1] - p2[1]) > 2 * r - 1.2:
-                    break
-                last = ((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2)
-            if last and last[1] < -20:
-                h.seams += seg(((b1[0] + b2[0]) / 2, -14), (last[0], last[1] + 1.5))
-    # seams between folded fingers, and the line of the folded tips
-    for c1, c2 in zip(ORDER, ORDER[1:]):
-        if c1 in folded and c2 in folded:
-            x = (FINGERS[c1][0][0] + FINGERS[c2][0][0]) / 2
-            if back:
-                y = (FINGERS[c1][0][1] + FINGERS[c2][0][1]) / 2 - 5
-                h.seams += seg((x, y - 3), (x, y + 5))
-            else:
-                h.seams += seg((x, FOLD_TOP + 3), (x, FOLD_TOP + fold_len))
-    if folded and not back and thumb != 'across':
-        xs = [FINGERS[c][0][0] for c in folded]
-        y = FOLD_TOP + fold_len + RB + .3
-        h.seams += seg((min(xs) - 3, y), (max(xs) + 3, y))
-    # thumb
-    if thumb != 'none' or tpose:
-        (a1, l1), (a2, l2) = tpose or THUMBS[thumb]
-        j = polar_pt(THUMB_BASE[:2], l1, a1)
-        t = polar_pt(j, l2, a2)
-        jc, tc = (j[0], j[1], 7.3), (t[0], t[1], 6.3)
-        h.thumb_tip = (t, a2)
-        # the web between the thumb and the index
-        w = polar_pt(THUMB_BASE[:2], l1 * .75, a1)
-        h.body += blob((-18.5, -2, 4.5), (w[0], w[1], 6))
-        if thumb == 'across' and not back:
-            h.body += limb(THUMB_BASE, jc)
-            m = polar_pt(j, l2 * .32, a2)
-            h.front.append((limb(jc, tc), limb((m[0], m[1], 7.3 + 1.3), (t[0], t[1], 6.3 + 1.4))))
-        else:
-            h.body += limb(THUMB_BASE, jc, tc)
-            if nails and back:
-                h.nails += oval(*polar_pt(t, -1.4, a2), 6.1 * .6, 6.1 * .76, a2)
-    return h
-
-
-# ---------------------------------------------------------------- placing and drawing
-
-def place(cx=64, cy=66, rot=0, s=1.12, mirror=False, sx=None, sy=None, pivot=(0, -6)):
-    """The transform that puts the hand's pivot point at (cx, cy), turned by rot (degrees), mirrored, scaled."""
-    flip = S(-1 if mirror else 1, 1)
-    scale = S(s if sx is None else sx, s if sy is None else sy)
-    return chain(T(cx, cy), R(rot), flip, scale, T(-pivot[0], -pivot[1]))
-
-
-def bbox_of(cs):
-    pts = [p for c in cs for p in contour_points(c)]
+def bbox(cs):
+    pts = [p for c in cs for p in sample(c, 6)]
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     return min(xs), min(ys), max(xs), max(ys)
 
 
-def fit_matrix(cs, box, grow):
-    """The page transform that centres contours cs in the box (scaled at most by grow)."""
-    x0, y0, x1, y1 = bbox_of(cs)
+def fit_matrix(cs, box, grow=10):
+    x0, y0, x1, y1 = bbox(cs)
     bx0, by0, bx1, by1 = box
     k = min((bx1 - bx0) / (x1 - x0), (by1 - by0) / (y1 - y0), grow)
     return chain(T((bx0 + bx1) / 2, (by0 + by1) / 2), S(k), T(-(x0 + x1) / 2, -(y0 + y1) / 2))
 
 
-def hand_extent(h, G):
-    cs = contours(h.all_body(), G)
-    for prims, _, _ in h.under + h.over:
-        cs += contours(prims, G)
-    return cs
+def place(h, G=I, box=(10, 10, 118, 118), grow=10):
+    """G (turn, mirror) followed by the scale that fits the hand in the box."""
+    return mul(fit_matrix(extent(h, G), box, grow), G)
 
 
-def fit(h, G, box=(7, 7, 118, 117), grow=1.25):
-    return mul(fit_matrix(hand_extent(h, G), box, grow), G)
-
-
-def shine_at(cs, k=1.0, opacity=.45):
-    """A glass shine at the top left of the shape made by contours cs (page coordinates)."""
-    x0, y0, x1, y1 = bbox_of(cs)
-    w, hh = x1 - x0, y1 - y0
-    r = min(w, hh)
-    return ellipse(x0 + w * .32, y0 + hh * .3, r * .2 * k, r * .1 * k, WHITE, opacity, -35)
-
-
-def prop_elements(prims, colors, M, shine_k=None):
-    """A prop (pen, phone...) of primitives in hand coordinates, with its shade copy."""
-    cs = contours(prims, M)
-    d = d_of(cs)
-    out = [path(d, colors[1], transform=SH), path(d, colors[0])] if colors[1] else [path(d, colors[0])]
-    if shine_k:
-        out.append(shine_at(cs, shine_k))
-    return out
-
-
-def render(h, G, colors, shade=True, rim=None):
-    """SVG elements of a hand placed on the page by G. colors = skin(tone).
-    rim: a colour for a thin rim around the whole silhouette (a hand drawn over another hand)."""
-    base, sh, nail, seam_c = colors
+def prop_elements(cs, colors, M, shine_k=None):
+    cs = [transform_contour(c, M) for c in cs]
     out = []
-    for prims, cols, sk in h.under:
-        out += prop_elements(prims, cols, G, sk)
-    body = contours(h.all_body(), G)
-    if rim:
-        out.append(path(d_of(contours(h.all_body(), G, 1.8)), rim))
-    d = d_of(body)
-    if shade:
-        out.append(path(d, sh, transform=SH))
-    out.append(path(d, base))
-    if h.seams:
-        out.append(path(d_of(contours(h.seams, G)), seam_c))
-    for prims, rim_p in h.front:
-        out.append(path(d_of(contours(rim_p, G)), seam_c))
-        out.append(path(d_of(contours(prims, G)), base))
-    if h.top:
-        out.append(path(d_of(contours(h.top, G)), seam_c))
-    if h.nails:
-        out.append(path(d_of(contours(h.nails, G)), h.paint or nail))
-    if h.palm:
-        px, py, pr = h.palm
-        k = mscale(G)
-        cx, cy = apply(G, px, py)
-        out.append(ellipse(cx - pr * k * .3, cy - pr * k * .32, pr * k * .3, pr * k * .15, WHITE, .42, -35))
-    for prims, cols, sk in h.over:
-        out += prop_elements(prims, cols, G, sk)
+    if colors[1]:
+        out.append(path(d_of([transform_contour(c, T(*SHADE_OFF)) for c in cs]), colors[1]))
+    out.append(path(d_of(cs), colors[0]))
+    if shine_k:
+        x0, y0, x1, y1 = bbox(cs)
+        w, hh = x1 - x0, y1 - y0
+        r = min(w, hh)
+        out.append(ellipse(x0 + w * .3, y0 + hh * .26, r * .2 * shine_k, r * .1 * shine_k, WHITE, .5, -35))
     return out
 
 
-def draw(tone, h, G, box=(7, 7, 118, 117), grow=1.25, **kw):
-    """One hand, fitted in the box."""
-    return render(h, fit(h, G, box, grow), skin(tone), **kw)
+def render(h, M, colors, shade=True, rim=None):
+    """SVG elements of the hand placed by M (page = M · hand). colors = skin(tone). rim: colour of a thin edge at the
+    top left of the silhouette (a hand drawn over another one)."""
+    base, sh, nail, line_c = colors
+    out = []
+    for cs, cols, sk in h.under:
+        out += prop_elements(cs, cols, M, sk)
+    body = [transform_contour(c, M) for c in h.body]
+    if rim:
+        out.append(path(d_of([transform_contour(c, T(-1.6, -1.6)) for c in body], h.holes), rim))
+    if shade:
+        out.append(path(d_of([transform_contour(c, T(*SHADE_OFF)) for c in body], h.holes), sh))
+    out.append(path(d_of(body, h.holes), base))
+    group, kind0 = [], [None]
+
+    def flush():
+        if group:
+            col = {'line': line_c, 'deep': sh, 'nail': h.paint or nail, 'fill': base}[kind0[0]]
+            out.append(path(d_of(group), col))
+            group.clear()
+    for kind, c in h.layers:
+        c = transform_contour(c, M)
+        if kind == 'front':     # a part over the body with a soft dark edge at its bottom right
+            flush()
+            out.append(path(d_of([transform_contour(c, T(*EDGE_OFF))]), line_c))
+            out.append(path(d_of([c]), base))
+            kind0[0] = None
+            continue
+        if kind != kind0[0]:
+            flush()
+            kind0[0] = kind
+        group.append(c)
+    flush()
+    if h.shine:
+        px, py, pr = h.shine
+        k = mscale(M)
+        cx, cy = apply(M, px, py)
+        r = pr * k
+        out.append(ellipse(cx - r * .28, cy - r * .3, r * .34, r * .16, WHITE, .45, -35))
+    for cs, cols, sk in h.over:
+        out += prop_elements(cs, cols, M, sk)
+    return out
+
+
+def draw(tone, h, G=I, box=(10, 10, 118, 118), grow=10, **kw):
+    return render(h, place(h, G, box, grow), skin(tone), **kw)
 
 
 # ---------------------------------------------------------------- decorations in page coordinates
@@ -495,8 +395,8 @@ SPARK = '#ffb52e'
 
 
 def band_d(cx, cy, r, t, a0, a1):
-    """The outline of a thick arc with round ends (angles in degrees, 0 = right, 90 = down), as path data."""
-    return d_of([band_contour(cx, cy, r, t, a0, a1)])
+    """A thick arc with round ends (angles in degrees, 0 = right, 90 = down), as path data."""
+    return d_of([line(arc_pts(cx, cy, r, a0, a1, max(3, int(abs(a1 - a0) / 15))), t, ends=.95)])
 
 
 def dash(x0, y0, x1, y1, t=6, color=MOTION[0]):

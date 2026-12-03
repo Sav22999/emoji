@@ -31,7 +31,7 @@ def petri():
     out = se(64, 76, 58, 30, ('#cfe9f8', '#9cc6e0')) + [ellipse(64, 72, 52, 24, '#f6e7a8')]
     for x, y, r, c in ((44, 70, 8, '#f2445f'), (76, 66, 6, '#5cc46a'), (64, 82, 7, '#9b6be0'), (90, 80, 5, '#ff9a2e'), (36, 84, 4, '#5cc46a')):
         out += [circle(x, y, r, c), circle(x - r * .3, y - r * .3, r * .3, WHITE, .5)]
-    out += [band(64, 72, 54, 4, 200, 250, WHITE, .7)]
+    out += [gloss(40, 52, 12, 2.6, -12, .6)]        # the light on the glass rim (an arc of a circle stood above it)
     return out
 
 

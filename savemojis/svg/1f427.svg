@@ -16,5 +16,5 @@
   <path d="M56 50L72 50L64 60Z" fill="#ffa62b"/>
   <ellipse cx="46" cy="54" rx="5" ry="3.4" fill="#ff6f7f" fill-opacity="0.45"/>
   <ellipse cx="82" cy="54" rx="5" ry="3.4" fill="#ff6f7f" fill-opacity="0.45"/>
-  <ellipse cx="42" cy="22" rx="9" ry="5" fill="#ffffff" fill-opacity="0.4" transform="rotate(-30 42 22)"/>
+  <ellipse cx="49" cy="27" rx="8" ry="4.5" fill="#ffffff" fill-opacity="0.4" transform="rotate(-30 49 27)"/>
 </svg>

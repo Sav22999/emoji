@@ -8,6 +8,6 @@
   <ellipse cx="30" cy="28" rx="4.5" ry="4" fill="#2f3340"/>
   <ellipse cx="42" cy="24" rx="3.2" ry="4.2" fill="#45290c"/>
   <circle cx="43.28" cy="22.24" r="1.5" fill="#ffffff" fill-opacity="0.95"/>
-  <ellipse cx="36" cy="18" rx="5" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-30 36 18)"/>
+  <ellipse cx="45" cy="21" rx="4" ry="2.4" fill="#ffffff" fill-opacity="0.5" transform="rotate(-30 45 21)"/>
   <ellipse cx="70" cy="80" rx="8" ry="3" fill="#ffffff" fill-opacity="0.4" transform="rotate(-10 70 80)"/>
 </svg>

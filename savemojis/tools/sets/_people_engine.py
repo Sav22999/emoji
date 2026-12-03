@@ -355,7 +355,8 @@ def bust(tone='', gender='n', age='adult', cloth=None, collar='v', behind=(), ov
         out.append(path(f'M54 {top - 1}L64 {top + 11}L74 {top - 1}Z', sk[1]))
     elif collar == 'round':
         out.append(path(f'M53 {top - 1}C54 {top + 6} 74 {top + 6} 75 {top - 1}Z', sk[1]))
-    out.append(gloss(30, top + 14, 9, 4, -25, .3))
+    # the shine sits on the shoulder, which is narrower for a child or a baby (it must stay on the body)
+    out.append(gloss({'adult': 30, 'child': 38, 'baby': 47}[kind], top + 14, 9, 4, -25, .3))
     out += list(over_body)
     hp = head_parts if head_parts is not None else head(tone, gender, age=age, **head_kw)
     out += at_head(hp, hx, hy, hr) if (hx, hy, hr) != (64, 54, 32) else hp

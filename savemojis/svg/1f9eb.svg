@@ -12,5 +12,5 @@
   <circle cx="88.5" cy="78.5" r="1.5" fill="#ffffff" fill-opacity="0.5"/>
   <circle cx="36" cy="84" r="4" fill="#5cc46a"/>
   <circle cx="34.8" cy="82.8" r="1.2" fill="#ffffff" fill-opacity="0.5"/>
-  <path d="M11.38 52.85A56 56 0 0 1 44.85 19.38A2 2 0 0 1 46.21 23.14A52 52 0 0 0 15.14 54.21A2 2 0 0 1 11.38 52.85Z" fill="#ffffff" fill-opacity="0.7"/>
+  <ellipse cx="40" cy="52" rx="12" ry="2.6" fill="#ffffff" fill-opacity="0.6" transform="rotate(-12 40 52)"/>
 </svg>
