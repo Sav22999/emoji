@@ -1,5 +1,5 @@
 // descriptions took from Emojipedia.org
-lang = 'en';
+lang = 'ia';
 //use i18n language code of the browser, more details: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n/LanguageCode
 titles_language[lang] = {
     '🔍': 'Results',
@@ -23,39 +23,82 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        'Visage con grande surriso',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        'allegre',
+        'dentes',
+        'facie',
+        'felice',
+        'rider',
+        'surridente',
+        'surriso',
+        'visage'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        'Grande surriso con grande oculos',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        'aperte',
+        'bucca',
+        'dentes',
+        'facie',
+        'felice',
+        'grande',
+        'grimassante',
+        'grimassar',
+        'hurra',
+        'oculos',
+        'surridente',
+        'surriso'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        'Grande surriso con oculos surridente',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        'aperte',
+        'bucca',
+        'facie',
+        'felice',
+        'grimassante',
+        'grimassar',
+        'oculo',
+        'oculos',
+        'ridente',
+        'rider',
+        'surridente',
+        'surrider'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        'Visage radiante con oculos surridente',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        'dentes',
+        'facie',
+        'felice',
+        'grimassante',
+        'grimassar',
+        'oculo',
+        'oculos',
+        'placente',
+        'radiante',
+        'surridente',
+        'surriso'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        'Grande surriso con oculos semiclaudite',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,28 +106,72 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        'aperte',
+        'bucca',
+        'claudite',
+        'facie',
+        'felice',
+        'grimassante',
+        'haha',
+        'oculos',
+        'rider',
+        'semiclaudite',
+        'surridente',
+        'surriso'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'Grande surriso con gutta de sudor',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'aperte',
+        'bucca',
+        'dejecte',
+        'excitate',
+        'facie',
+        'frigide',
+        'nervose',
+        'stress',
+        'stressate',
+        'sudor',
+        'surridente',
+        'surriso'
     ],
     '🤣': [
-        'ROFL',
+        'Rolante se per terra de rider',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'facie',
+        'gaudio',
+        'joia',
+        'lacrimas',
+        'ridente',
+        'rider',
+        'riso',
+        'rolante',
+        'rolar',
+        'visage'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        'Visage plorante de riso',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        'facie',
+        'gaudio',
+        'joia',
+        'lacrimas',
+        'plorante',
+        'plorar',
+        'ridente',
+        'rider',
+        'riso',
+        'visage'
     ],
     '🙂': [
         'Slightly Smiling Face',
@@ -102,20 +189,36 @@ emojis_language[lang][2] = {
         'Upside Down Face'
     ],
     '😉': [
-        'Winking Face',
+        'Visage que batte le palpebras',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        'batte',
+        'battente',
+        'batter',
+        'facie',
+        'palpebras',
+        'visage'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        'Surriso con oculos surridente',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        'contente',
+        'facie',
+        'felice',
+        'oculos',
+        'rubescente',
+        'rubescer',
+        'rubor',
+        'surridente',
+        'surriso',
+        'visage'
     ],
     '😇': [
         'Smiling Face with Halo',
@@ -130,14 +233,23 @@ emojis_language[lang][2] = {
         'Smiling Face with Smiling Eyes and Three Hearts'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        'Surriso con oculos in forma de corde',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'amor',
+        'basios',
+        'corde',
+        'facie',
+        'inamorate',
+        'oculo',
+        'romantic',
+        'surridente',
+        'visage'
     ],
     '🤩': [
         'Star-Struck',
@@ -193,13 +305,21 @@ emojis_language[lang][2] = {
         'Whistling'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Visage que sapora un bon repasto',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'alimento',
+        'bon',
+        'deliciose',
+        'facie',
+        'mangiar',
+        'repasto',
+        'sapor',
+        'visage'
     ],
     '😛': [
         'Face with Tongue',
@@ -296,7 +416,6 @@ emojis_language[lang][2] = {
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
-        'Face With Raised Eyebrow',
         'Face with One Eyebrow Raised'
     ],
     '😐': [
@@ -451,7 +570,6 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
@@ -511,11 +629,16 @@ emojis_language[lang][2] = {
         'Face with Party Horn and Party Hat'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Surriso con oculares de sol',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'berillos',
+        'facie',
+        'sol',
+        'surriso',
+        'visage'
     ],
     '🤓': [
         'Nerd Face',
@@ -587,6 +710,16 @@ emojis_language[lang][2] = {
         'Embarrassed',
         'Shame',
         'Face With Wide Open Eyes'
+    ],
+    '🫪': [
+        'Distorted Face',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable'
     ],
     '🥺': [
         'Pleading Face',
@@ -802,6 +935,20 @@ emojis_language[lang][2] = {
         'Head Shaking Vertically',
         ':head_shaking_vertically:'
     ],
+    '🫩': [
+        'Face with Bags Under Eyes',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary'
+    ],
     '😈': [
         'Smiling Face with Horns',
         ':smiling_face_with_horns:',
@@ -911,18 +1058,28 @@ emojis_language[lang][3] = {
         ':girl:',
         ':woman:'
     ],
+    '👦{{skin_tone}}': [
+        'Boy',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger'
+    ],
     '🧑{{skin_tone}}': [
         'Person',
         ':person:',
         'Gender Neutral Adult',
-        'Adult',
-        ':person:'
+        'Adult'
     ],
     '🧔{{skin_tone}}': [
         'Person: Beard',
         ':person_beard:',
         'Beard',
-        'Bearded Person',
         'Bearded Person',
         ':person:'
     ],
@@ -962,8 +1119,7 @@ emojis_language[lang][3] = {
         'Man',
         ':man:',
         'Male',
-        'Moustache Man',
-        ':man:'
+        'Moustache Man'
     ],
     '🧔{{skin_tone}}‍♂️': [
         'Man: Beard',
@@ -1010,8 +1166,7 @@ emojis_language[lang][3] = {
         ':woman:',
         'Female',
         'Lady',
-        'Yellow Woman',
-        ':woman:'
+        'Yellow Woman'
     ],
     '🧔{{skin_tone}}‍♀️': [
         'Woman: Beard',
@@ -1171,15 +1326,6 @@ emojis_language[lang][3] = {
         ':woman:'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
         'Woman in Tuxedo',
         ':woman_in_tuxedo:',
         ':tuxedo:',
@@ -1188,14 +1334,29 @@ emojis_language[lang][3] = {
         'Wedding',
         ':woman:'
     ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Man in Tuxedo',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:'
+    ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Persona in tuxedo',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'fidantiato',
+        'homine',
+        'marito',
+        'sponso',
+        'sposo',
+        'tuxedo'
     ],
     '👰{{skin_tone}}‍♂️': [
         'Man with Veil',
@@ -1217,12 +1378,18 @@ emojis_language[lang][3] = {
         ':woman:'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Persona con vela',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'femina',
+        'fidantiata',
+        'marita',
+        'sponsa',
+        'sposa',
+        'vela'
     ],
     '👨{{skin_tone}}‍🍼': [
         'Man Feeding Baby',
@@ -1242,7 +1409,7 @@ emojis_language[lang][3] = {
         ':feeding_baby:',
         ':person:'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
         ':ninja:'
     ],
@@ -1332,7 +1499,6 @@ emojis_language[lang][3] = {
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
         ':person:'
     ],
     '🧚{{skin_tone}}‍♂️': [
@@ -1425,7 +1591,7 @@ emojis_language[lang][3] = {
         ':genie:',
         ':person:'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
+    '🕵{{skin_tone}}‍♂️': [
         'Man Detective',
         ':man_detective:',
         ':detective:',
@@ -1438,7 +1604,7 @@ emojis_language[lang][3] = {
         'Inspector',
         ':man:'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
+    '🕵{{skin_tone}}‍♀️': [
         'Woman Detective',
         ':woman_detective:',
         ':detective:',
@@ -1554,7 +1720,6 @@ emojis_language[lang][3] = {
         'Man Technologist',
         ':man_technologist:',
         ':technologist:',
-        'Man Technologist',
         ':man:'
     ],
     '👩{{skin_tone}}‍💻': [
@@ -1771,7 +1936,7 @@ emojis_language[lang][3] = {
         ':judge:',
         ':man:'
     ],
-    '👩‍{{skin_tone}}⚖️': [
+    '👩{{skin_tone}}‍⚖️': [
         'Woman Judge',
         ':woman_judge:',
         ':judge:',
@@ -2251,25 +2416,25 @@ emojis_language[lang][3] = {
         ':manual_wheelchair:',
         ':person:'
     ],
-    '👯‍♂️': [
+    '👯{{skin_tone}}‍♂️': [
         'Men with Bunny Ears',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
         ':man:'
     ],
-    '👯‍♀️': [
+    '👯{{skin_tone}}‍♀️': [
         'Women with Bunny Ears',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
         ':woman:'
     ],
-    '👯': [
+    '👯{{skin_tone}}': [
         'People with Bunny Ears',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
         ':person:'
     ],
-    '🕴️{{skin_tone}}': [
+    '🕴{{skin_tone}}': [
         'Person in Suit Levitating',
         ':person_in_suit_levitating:',
         'Hovering Man',
@@ -2324,7 +2489,7 @@ emojis_language[lang][3] = {
         'Two Women Holding Hands',
         ':woman:'
     ],
-    '🧑‍🤝‍🧑': [
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
         'People Holding Hands',
         ':holding_hands:',
         ':people_holding_hands:',
@@ -2499,6 +2664,12 @@ emojis_language[lang][3] = {
         'Family: Woman, Girl, Girl',
         ':woman:'
     ],
+    '👪': [
+        'Family',
+        ':family:',
+        'Families',
+        'child'
+    ],
     '💑{{skin_tone}}': [
         'Couple With Heart',
         ':couple_with_heart:',
@@ -2507,20 +2678,20 @@ emojis_language[lang][3] = {
         'Gender Neutral Couple',
         ':person:'
     ],
-    '👩‍❤️‍👨': [
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Man and Woman With Heart',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Couple With Heart'
     ],
-    '👨‍❤️‍👨': [
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Two Men With Heart',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
         ':man:'
     ],
-    '👩‍❤️‍👩': [
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
         'Two Women With Heart',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
@@ -2533,17 +2704,17 @@ emojis_language[lang][3] = {
         'Gender Neutral Couple Kissing',
         ':person:'
     ],
-    '👩‍❤️‍💋‍👨': [
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Man and Woman Kissing',
         ':man_and_woman_kissing:'
     ],
-    '👨‍❤️‍💋‍👨': [
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Two Men Kissing',
         ':two_men_kissing:',
         'Man and Man Kissing',
         ':man:'
     ],
-    '👩‍❤️‍💋‍👩': [
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
         'Two Women Kissing',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
@@ -3175,6 +3346,13 @@ emojis_language[lang][4] = {
         'Dolphin',
         ':dolphin:'
     ],
+    '🫍': [
+        'Orca',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale'
+    ],
     '🐟': [
         'Fish',
         ':fish:',
@@ -3486,7 +3664,6 @@ emojis_language[lang][5] = {
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
         ':red:'
     ],
     '🧡': [
@@ -3594,37 +3771,42 @@ emojis_language[lang][5] = {
         'Sleeping Sign',
         'Sleeping Symbol'
     ],
-    '♠': [
+    '♠️': [
         'Spade Suit',
         ':spade_suit:',
         'Spades',
         'Black Spade Suit'
     ],
-    '♥': [
+    '♥️': [
         'Heart Suit',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
         'Black Heart Suit'
     ],
-    '♦': [
+    '♦️': [
         'Diamond Suit',
         ':diamond_suit:',
         'Diamonds',
         'Black Diamond Suit'
     ],
-    '♣': [
+    '♣️': [
         'Club Suit',
         ':club_suit:',
         'Clubs',
         'Black Club Suit'
     ],
     '🏧': [
-        'ATM Sign',
+        'Signo de cassa automatic',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'automatic',
+        'banca',
+        'billetes',
+        'cassa',
+        'distributor'
     ],
     '🎧': [
         'Headphone',
@@ -3698,12 +3880,16 @@ emojis_language[lang][5] = {
         'Public Address Loudspeaker'
     ],
     '⛔': [
-        'No Entry',
+        'Entrata prohibite',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'direction unic',
+        'senso unic',
+        'traffico',
+        'unidirectional'
     ],
     '🚫': [
-        'Prohibited',
+        'Prohibite',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,46 +3897,71 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'entrata',
+        'non',
+        'sin'
     ],
     '🚳': [
-        'No Bicycles',
+        'Bicyclettas prohibite',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bicycletta',
+        'bicyclo',
+        'no',
+        'prohibite',
+        'sin'
     ],
     '🚭': [
-        'No Smoking',
+        'Non fumar',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'fumar',
+        'fumo',
+        'no',
+        'non',
+        'prohibite'
     ],
     '🚯': [
-        'No Littering',
+        'Non abandonar immunditias',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'immunditias',
+        'jectar',
+        'lassar cader',
+        'prohibite'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Aqua non potabile',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'aqua',
+        'non bibibile',
+        'non potabile'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Prohibite al pedones',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'accesso',
+        'interdicite',
+        'pedon',
+        'pedones',
+        'prohibite'
     ],
     '🔞': [
         'No One Under Eighteen',
@@ -3762,13 +3973,18 @@ emojis_language[lang][5] = {
         ':black:'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Telephonos mobile prohibite',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'interdicite',
+        'mobile',
+        'portabile',
+        'prohibite',
+        'telephono'
     ],
     '☢️': [
         'Radioactive',
@@ -4006,7 +4222,6 @@ emojis_language[lang][5] = {
         'Candelabrum',
         'Candles',
         'Chanukiah',
-        'Menorah',
         'Menorah with Nine Branches',
         ':purple:'
     ],
@@ -4022,6 +4237,22 @@ emojis_language[lang][5] = {
         ':khanda:',
         'Sikhism',
         ':purple:'
+    ],
+    '⏸️': [
+        'Pause Button',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical'
+    ],
+    '⏺️': [
+        'Record Button',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle'
     ],
     '♈': [
         'Aries',
@@ -4261,7 +4492,7 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '✖️': [
-        'Multiply',
+        'Multiplication',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
@@ -4283,11 +4514,15 @@ emojis_language[lang][5] = {
         ':black:'
     ],
     '➗': [
-        'Divide',
+        'Division',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'divider',
+        'mathematica',
+        'signo'
     ],
     '🟰': [
         'Heavy Equals Sign',
@@ -4324,7 +4559,6 @@ emojis_language[lang][5] = {
         'White Question Mark',
         ':white_question_mark:',
         ':question_mark:',
-        'White Question Mark',
         'White Question Mark Ornament',
         ':white:'
     ],
@@ -4397,7 +4631,7 @@ emojis_language[lang][5] = {
         ':green:'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Clave: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,70 +4639,73 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'clave'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Clave: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'clave'
     ],
     '0️⃣': [
-        'Number 0',
+        'Clave: 0',
         ':number_0:',
         'Keycap Digit Zero'
     ],
     '1️⃣': [
-        'Number 1',
+        'Clave: 1',
         ':number_1:',
         'Keycap Digit One'
     ],
     '2️⃣': [
-        'Number 2',
+        'Clave: 2',
         ':number_2:',
         'Keycap Digit Two'
     ],
     '3️⃣': [
-        'Number 3',
+        'Clave: 3',
         ':number_3:',
         'Keycap Digit Three'
     ],
     '4️⃣': [
-        'Number 4',
+        'Clave: 4',
         ':number_4:',
         'Keycap Digit Four'
     ],
     '5️⃣': [
-        'Number 5',
+        'Clave: 5',
         ':number_5:',
         'Keycap Digit Five'
     ],
     '6️⃣': [
-        'Number 6',
+        'Clave: 6',
         ':number_6:',
         'Keycap Digit Six'
     ],
     '7️⃣': [
-        'Number 7',
+        'Clave: 7',
         ':number_7:',
         'Keycap Digit Seven'
     ],
     '8️⃣': [
-        'Number 8',
+        'Clave: 8',
         ':number_8:',
         'Keycap Digit Eight'
     ],
     '9️⃣': [
-        'Number 9',
+        'Clave: 9',
         ':number_9:',
         'Keycap Digit Nine'
     ],
     '🔟': [
-        'Number 10',
+        'Clave: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'clave'
     ],
     '🔠': [
         'Input Latin Uppercase',
@@ -4861,27 +5098,36 @@ emojis_language[lang][5] = {
         'Trade Mark Sign'
     ],
     '🛅': [
-        'Left Luggage',
+        'Deposito de bagage',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'bagage',
+        'consigna',
+        'deposito'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Collecta de bagage',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'bagage',
+        'collecta',
+        'reception',
+        'retiro'
     ],
     '🛃': [
-        'Customs',
+        'Doana',
         ':customs:',
         ':blue:'
     ],
     '🛂': [
-        'Passport Control',
+        'Controlo de passaportos',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'controlo',
+        'passaporto'
     ],
     '🛜': [
         'Wireless',
@@ -4894,12 +5140,16 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Aqua potabile',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'aqua',
+        'biber',
+        'bibibile',
+        'potabile'
     ],
     '🇦': [
         'Letter A',
@@ -5064,71 +5314,110 @@ emojis_language[lang][5] = {
         'Love Note'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Signo de receptaculo de immunditias',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'immunditias',
+        'jectar',
+        'receptaculo',
+        'recipiente'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Symbolo de sedia rolante',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'accesso',
+        'rolante',
+        'rotas',
+        'sede',
+        'sedia'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Lavatorio pro homines',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'cabinetto',
+        'homine',
+        'lavatorio',
+        'toilette',
+        'wc'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Lavatorio pro feminas',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'cabinetto',
+        'femina',
+        'lavatorio',
+        'toilette',
+        'wc'
     ],
     '🚻': [
-        'Restroom',
+        'Lavatorio',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'cabinetto',
+        'toilette',
+        'toilettes',
+        'wc'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Symbolo de bebe',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'baby',
+        'bebe',
+        'cambiar',
+        'fascia',
+        'neonato'
     ],
     '🚾': [
-        'Water Closet',
+        'Water-closet',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'aqua',
+        'cabinetto',
+        'lavatorio',
+        'toilette'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Aviso',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'advertimento',
+        'attention'
     ],
     '🚸': [
-        'Children Crossing',
+        'Transversata de infantes',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'infante',
+        'passage',
+        'pedones',
+        'traffico',
+        'transversata'
     ],
     '🔅': [
         'Low Brightness Symbol',
@@ -5581,6 +5870,19 @@ emojis_language[lang][6] = {
         'Lime',
         ':lime:',
         ':green:'
+    ],
+    '🫜': [
+        'Root Vegetable',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian'
     ],
     '🍄': [
         'Mushroom',
@@ -6175,41 +6477,57 @@ emojis_language[lang][6] = {
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Bandiera a quadros',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'bandiera',
+        'currer',
+        'cursa',
+        'quadrettos',
+        'quadros'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Bandiera triangular',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'palo'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Bandieras cruciate',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'celebration',
+        'cruce',
+        'cruciate',
+        'japonese'
     ],
     '🏴': [
-        'Black Flag',
+        'Bandiera nigre',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'agitante',
+        'flottante',
+        'undulante'
     ],
     '🏳️': [
-        'White Flag',
+        'Bandiera blanc',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'agitante',
+        'flottante',
+        'undulante'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Bandiera iride',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,7 +6536,11 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'arco del celo',
+        'bandiera iris',
+        'iride',
+        'iris'
     ],
     '🏳️‍⚧️': [
         'Transgender Flag',
@@ -6229,435 +6551,523 @@ emojis_language[lang][7] = {
         'Pink'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Bandiera de pirata',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'cranio',
+        'ossos',
+        'piliage',
+        'pirata',
+        'tresor'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Bandiera: Nationes Unite',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'bandiera'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Bandiera: Union Europee',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'bandiera'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Bandiera: Insula del Ascension',
+        ':ac:',
+        'bandiera'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Bandiera: Andorra',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'bandiera'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Bandiera: Emiratos Arabe Unite',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'bandiera'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Bandiera: Afghanistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'bandiera'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Bandiera: Antigua e Barbuda',
+        ':ag:',
+        'bandiera'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Bandiera: Anguilla',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'bandiera'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Bandiera: Albania',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'bandiera'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Bandiera: Armenia',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'bandiera'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Bandiera: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'bandiera'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Bandiera: Antarctica',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'bandiera'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Bandiera: Argentina',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'bandiera'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Bandiera: Samoa american',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'bandiera'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Bandiera: Austria',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'bandiera'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Bandiera: Australia',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'bandiera'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Bandiera: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'bandiera'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Bandiera: Insulas Åland',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'bandiera'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Bandiera: Azerbaidzhan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'bandiera'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Bandiera: Bosnia e Herzegovina',
+        ':ba:',
+        'bandiera'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Bandiera: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'bandiera'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Bandiera: Bangladesh',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'bandiera'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Bandiera: Belgica',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'bandiera'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Bandiera: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'bandiera'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Bandiera: Bulgaria',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'bandiera'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Bandiera: Bahrain',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'bandiera'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Bandiera: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'bandiera'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Bandiera: Benin',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'bandiera'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Bandiera: Sancte Bartholomeo',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'bandiera'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Bandiera: Bermuda',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'bandiera'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Bandiera: Brunei',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'bandiera'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Bandiera: Bolivia',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'bandiera'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Bandiera: Paises Basse caribe',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'bandiera'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Bandiera: Brasil',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'bandiera'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Bandiera: Bahamas',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'bandiera'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Bandiera: Bhutan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'bandiera'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Bandiera: Insula de Bouvet',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'bandiera'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Bandiera: Botswana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'bandiera'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Bandiera: Bielorussia',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'bandiera'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Bandiera: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'bandiera'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Bandiera: Canada',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'bandiera'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Bandiera: Insulas Cocos (Keeling)',
+        ':cc:',
+        'bandiera'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Bandiera: Congo - Kinshasa',
+        ':cd:',
+        'bandiera'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Bandiera: Republica African Central',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'bandiera'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Bandiera: Congo - Brazzaville',
+        ':cg:',
+        'bandiera'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Bandiera: Suissa',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'bandiera'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Bandiera: Costa de Ebore',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'bandiera'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Bandiera: Insulas Cook',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'bandiera'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Bandiera: Chile',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'bandiera'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Bandiera: Camerun',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'bandiera'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Bandiera: China',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'bandiera'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Bandiera: Colombia',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'bandiera'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Bandiera: Insula Clipperton',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'bandiera'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Bandiera: Costa Rica',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'bandiera'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Bandiera: Cuba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'bandiera'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Bandiera: Capo Verde',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'bandiera'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Bandiera: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'bandiera'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Bandiera: Insula de Natal',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'bandiera'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Bandiera: Cypro',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'bandiera'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Bandiera: Chechia',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'bandiera'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Bandiera: Germania',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'bandiera'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Bandiera: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'bandiera'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Bandiera: Djibuti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'bandiera'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Bandiera: Danmark',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'bandiera'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Bandiera: Dominica',
+        ':dm:',
+        'bandiera'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Bandiera: Republica Dominican',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'bandiera'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Bandiera: Algeria',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'bandiera'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Bandiera: Ceuta e Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'bandiera'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Bandiera: Ecuador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'bandiera'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Bandiera: Estonia',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'bandiera'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Bandiera: Egypto',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'bandiera'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Bandiera: Sahara occidental',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'bandiera'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Bandiera: Eritrea',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'bandiera'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Bandiera: Ethiopia',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'bandiera'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Bandiera: Espania',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'bandiera'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Bandiera: Finlandia',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'bandiera'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Bandiera: Fiji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'bandiera'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Bandiera: Insulas Falkland',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'bandiera'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Bandiera: Micronesia',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bandiera'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Bandiera: Insulas Feroe',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'bandiera'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Bandiera: Francia',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'bandiera'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Bandiera: Gabon',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'bandiera'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Bandiera: Regno Unite',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'bandiera'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
         'Flag of England',
@@ -6681,876 +7091,1058 @@ emojis_language[lang][7] = {
         'Saltire'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Bandiera: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'bandiera'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Bandiera: Georgia',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'bandiera'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Bandiera: Guyana francese',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'bandiera'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Bandiera: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'bandiera'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Bandiera: Ghana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'bandiera'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Bandiera: Gibraltar',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'bandiera'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Bandiera: Groenlandia',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'bandiera'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Bandiera: Gambia',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'bandiera'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Bandiera: Guinea',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'bandiera'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Bandiera: Guadeloupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'bandiera'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Bandiera: Guinea equatorial',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'bandiera'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Bandiera: Grecia',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'bandiera'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Bandiera: Georgia del Sud e Insulas Sandwich Austral',
+        ':gs:',
+        'bandiera'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Bandiera: Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'bandiera'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Bandiera: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'bandiera'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Bandiera: Guinea-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'bandiera'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Bandiera: Guyana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'bandiera'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Bandiera: Hongkong, R.A.S. de China',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'bandiera'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Bandiera: Insulas Heard e McDonald',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'bandiera'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Bandiera: Honduras',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'bandiera'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Bandiera: Croatia',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'bandiera'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Bandiera: Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'bandiera'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Bandiera: Hungaria',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'bandiera'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Bandiera: Insulas Canari',
+        ':ic:',
+        'bandiera'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Bandiera: Indonesia',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'bandiera'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Bandiera: Irlanda',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'bandiera'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Bandiera: Israel',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'bandiera'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Bandiera: Insula de Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'bandiera'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Bandiera: India',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'bandiera'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Bandiera: Territorio oceanic britanno-indian',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'bandiera'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Bandiera: Irak',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'bandiera'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Bandiera: Iran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'bandiera'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Bandiera: Islanda',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'bandiera'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Bandiera: Italia',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'bandiera'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Bandiera: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'bandiera'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Bandiera: Jamaica',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'bandiera'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Bandiera: Jordania',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'bandiera'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Bandiera: Japon',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'bandiera'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Bandiera: Kenya',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'bandiera'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Bandiera: Kirghizistan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'bandiera'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Bandiera: Cambodgia',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'bandiera'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Bandiera: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'bandiera'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Bandiera: Comoros',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'bandiera'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Bandiera: Sancte Christophoro e Nevis',
+        ':kn:',
+        'bandiera'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Bandiera: Corea del Nord',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'bandiera'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Bandiera: Corea del Sud',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'bandiera'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Bandiera: Kuwait',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'bandiera'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Bandiera: Insulas de Caiman',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'bandiera'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Bandiera: Kazakhstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'bandiera'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Bandiera: Laos',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'bandiera'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Bandiera: Libano',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'bandiera'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Bandiera: Sancte Lucia',
+        ':lc:',
+        'bandiera'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Bandiera: Liechtenstein',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'bandiera'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Bandiera: Sri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'bandiera'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Bandiera: Liberia',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'bandiera'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Bandiera: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'bandiera'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Bandiera: Lituania',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'bandiera'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Bandiera: Luxemburg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'bandiera'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Bandiera: Lettonia',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'bandiera'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Bandiera: Libya',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'bandiera'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Bandiera: Marocco',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'bandiera'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Bandiera: Monaco',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'bandiera'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Bandiera: Moldavia',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'bandiera'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Bandiera: Montenegro',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'bandiera'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Bandiera: Sancte Martino francese',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'bandiera'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Bandiera: Madagascar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'bandiera'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Bandiera: Insulas Marshall',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'bandiera'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Bandiera: Macedonia del Nord',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'bandiera'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Bandiera: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'bandiera'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Bandiera: Myanmar (Birmania)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'bandiera'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Bandiera: Mongolia',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'bandiera'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Bandiera: Macao, R.A.S. de China',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'bandiera'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Bandiera: Insulas Marianna del Nord',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bandiera'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Bandiera: Martinica',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'bandiera'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Bandiera: Mauritania',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'bandiera'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Bandiera: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'bandiera'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Bandiera: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'bandiera'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Bandiera: Mauritio',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'bandiera'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Bandiera: Maldivas',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'bandiera'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Bandiera: Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'bandiera'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Bandiera: Mexico',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'bandiera'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Bandiera: Malaysia',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'bandiera'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Bandiera: Mozambique',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'bandiera'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Bandiera: Namibia',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'bandiera'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Bandiera: Nove Caledonia',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'bandiera'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Bandiera: Niger',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'bandiera'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Bandiera: Insula Norfolk',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'bandiera'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Bandiera: Nigeria',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'bandiera'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Bandiera: Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'bandiera'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Bandiera: Nederlandia',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'bandiera'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Bandiera: Norvegia',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'bandiera'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Bandiera: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'bandiera'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Bandiera: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'bandiera'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Bandiera: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'bandiera'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Bandiera: Nove Zelanda',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'bandiera'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Bandiera: Oman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'bandiera'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Bandiera: Panama',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'bandiera'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Bandiera: Peru',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'bandiera'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Bandiera: Polynesia francese',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'bandiera'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Bandiera: Papua Nove Guinea',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'bandiera'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Bandiera: Philippinas',
+        ':ph:',
+        'bandiera'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Bandiera: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'bandiera'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Bandiera: Polonia',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'bandiera'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Bandiera: St. Pierre e Miquelon',
+        ':pm:',
+        'bandiera'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Bandiera: Insulas Pitcairn',
+        ':pn:',
+        'bandiera'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Bandiera: Porto Rico',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'bandiera'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Bandiera: Territorios palestin',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'bandiera'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Bandiera: Portugal',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'bandiera'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Bandiera: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'bandiera'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Bandiera: Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'bandiera'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Bandiera: Qatar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'bandiera'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Bandiera: Reunion',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'bandiera'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Bandiera: Romania',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'bandiera'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Bandiera: Serbia',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'bandiera'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Bandiera: Russia',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'bandiera'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Bandiera: Ruanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'bandiera'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Bandiera: Arabia Saudita',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'bandiera'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Bandiera: Insulas Solomon',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'bandiera'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Bandiera: Seychelles',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'bandiera'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Bandiera: Sudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'bandiera'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Bandiera: Svedia',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'bandiera'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Bandiera: Singapur',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'bandiera'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Bandiera: Sancte Helena',
+        ':sh:',
+        'bandiera'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Bandiera: Slovenia',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'bandiera'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Bandiera: Svalbard e Jan Mayen',
+        ':sj:',
+        'bandiera'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Bandiera: Slovachia',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'bandiera'
+    ],
+    '🇨🇶': [
+        'Bandiera: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'bandiera'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Bandiera: Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'bandiera'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Bandiera: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'bandiera'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Bandiera: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'bandiera'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Bandiera: Somalia',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'bandiera'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Bandiera: Suriname',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'bandiera'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Bandiera: Sudan del Sud',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'bandiera'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Bandiera: São Tomé e Príncipe',
+        ':st:',
+        'bandiera'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Bandiera: El Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'bandiera'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Bandiera: Sancte Martino nederlandese',
+        ':sx:',
+        'bandiera'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Bandiera: Syria',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'bandiera'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Bandiera: Eswatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'bandiera'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Bandiera: Tristan da Cunha',
+        ':ta:',
+        'bandiera'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Bandiera: Insulas Turcos e Caicos',
+        ':tc:',
+        'bandiera'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Bandiera: Tchad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'bandiera'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Bandiera: Territorios meridional francese',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'bandiera'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Bandiera: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'bandiera'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Bandiera: Thailandia',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'bandiera'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Bandiera: Tadzhikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'bandiera'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Bandiera: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'bandiera'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Bandiera: Timor del Est',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'bandiera'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Bandiera: Turkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'bandiera'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Bandiera: Tunisia',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'bandiera'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Bandiera: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'bandiera'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Bandiera: Turchia',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'bandiera'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Bandiera: Trinidad e Tobago',
+        ':tt:',
+        'bandiera'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Bandiera: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'bandiera'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Bandiera: Taiwan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'bandiera'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Bandiera: Tanzania',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'bandiera'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Bandiera: Ukraina',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'bandiera'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Bandiera: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'bandiera'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Bandiera: Insulas peripheric del SUA',
+        ':um:',
+        'bandiera'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Bandiera: Statos Unite',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'bandiera'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Bandiera: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'bandiera'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Bandiera: Uzbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'bandiera'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Bandiera: Citate del Vaticano',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'bandiera'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Bandiera: Sancte Vincente e le Grenadinas',
+        ':vc:',
+        'bandiera'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Bandiera: Venezuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'bandiera'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Bandiera: Insulas Virgine britannic',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'bandiera'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Bandiera: Insulas Virgine statounitese',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'bandiera'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Bandiera: Vietnam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'bandiera'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Bandiera: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'bandiera'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Bandiera: Wallis e Futuna',
+        ':wf:',
+        'bandiera'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Bandiera: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'bandiera'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Bandiera: Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'bandiera'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Bandiera: Yemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'bandiera'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Bandiera: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'bandiera'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Bandiera: Africa del Sud',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'bandiera'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Bandiera: Zambia',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'bandiera'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Bandiera: Zimbabwe',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'bandiera'
     ]
 };
 /*sports*/
@@ -7585,27 +8177,29 @@ emojis_language[lang][8] = {
         'Horse Race',
         'Jockey'
     ],
-    '⛷{{skin_tone}}‍️': [
+    '⛷️': [
         'Skier',
-        ':skier:'
+        ':skier:',
+        'ski',
+        'snow'
     ],
     '🏂{{skin_tone}}': [
         'Snowboarder',
         ':snowboarder:'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
+    '🏌{{skin_tone}}‍♂️': [
         'Man Golfer',
         ':man_golfer:',
         ':golfer:',
         ':man:'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
+    '🏌{{skin_tone}}‍♀️': [
         'Woman Golfer',
         ':woman_golfer:',
         ':golfer:',
         ':woman:'
     ],
-    '🏌️{{skin_tone}}': [
+    '🏌{{skin_tone}}': [
         'Person Golfer',
         ':person_golfer:',
         ':golfer:',
@@ -7622,6 +8216,21 @@ emojis_language[lang][8] = {
         ':woman_surfer:',
         ':surfer:',
         ':woman:'
+    ],
+    '🛶': [
+        'Canoe',
+        ':canoe:',
+        'Sports',
+        'Boat'
+    ],
+    '🛹': [
+        'Skateboard',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels'
     ],
     '🏄{{skin_tone}}': [
         'Person Surfer',
@@ -7668,42 +8277,42 @@ emojis_language[lang][8] = {
         'Person Swimmer',
         ':person:'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
+    '⛹{{skin_tone}}‍♂️': [
         'Man Bouncing Ball',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
         ':man:'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
+    '⛹{{skin_tone}}‍♀️': [
         'Woman Bouncing Ball',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
         ':woman:'
     ],
-    '⛹️{{skin_tone}}': [
+    '⛹{{skin_tone}}': [
         'Person Bouncing Ball',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
         ':person:'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
+    '🏋{{skin_tone}}‍♂️': [
         'Man Lifting Weights',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
         ':man:'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
+    '🏋{{skin_tone}}‍♀️': [
         'Woman Lifting Weights',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
         ':woman:'
     ],
-    '🏋️{{skin_tone}}': [
+    '🏋{{skin_tone}}': [
         'Person Lifting Weights',
         ':person_lifting_weights:',
         ':lifting_weights:',
@@ -7730,7 +8339,6 @@ emojis_language[lang][8] = {
         'Person Biking',
         ':person_biking:',
         ':biking:',
-        'Person Cyclist',
         'Person Cyclist',
         ':person:'
     ],
@@ -7776,7 +8384,7 @@ emojis_language[lang][8] = {
         'Person Doing Cartwheel',
         ':person:'
     ],
-    '🤼‍♂️': [
+    '🤼{{skin_tone}}‍♂️': [
         'Men Wrestling',
         ':men_wrestling:',
         ':wrestling:',
@@ -7784,7 +8392,7 @@ emojis_language[lang][8] = {
         'Wrestlers',
         ':man:'
     ],
-    '🤼‍♀️': [
+    '🤼{{skin_tone}}‍♀️': [
         'Women Wrestling',
         ':women_wrestling:',
         ':wrestling:',
@@ -7792,7 +8400,7 @@ emojis_language[lang][8] = {
         'Wrestlers',
         ':woman:'
     ],
-    '🤼': [
+    '🤼{{skin_tone}}': [
         'People Wrestling',
         ':people_wrestling:',
         ':wrestling:',
@@ -7910,6 +8518,12 @@ emojis_language[lang][8] = {
         ':man_running_facing_right:',
         ':running:',
         ':man:'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Ballet Dancer',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
         'Woman Running Facing Right',
@@ -8362,7 +8976,6 @@ emojis_language[lang][9] = {
         'Motor Scooter',
         ':motor_scooter:',
         'Vespa',
-        'Motor Bike',
         'Motor Bike'
     ],
     '🛺': [
@@ -8411,6 +9024,33 @@ emojis_language[lang][9] = {
         'Airplane',
         ':airplane:',
         'Aeroplane'
+    ],
+    '🌁': [
+        'Foggy',
+        ':foggy:',
+        'Travel',
+        'fog'
+    ],
+    '🌉': [
+        'Bridge at Night',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night'
+    ],
+    '🚙': [
+        'Sport Utility Vehicle',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle'
     ],
     '🛩️': [
         'Small Airplane',
@@ -8489,6 +9129,17 @@ emojis_language[lang][9] = {
         'Mountain',
         ':mountain:'
     ],
+    '🛘': [
+        'Landslide',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks'
+    ],
     '🏔️': [
         'Snow Capped Mountain',
         ':snow_capped_mountain:'
@@ -8539,6 +9190,15 @@ emojis_language[lang][9] = {
         'Building Construction',
         ':building_construction:',
         'Crane'
+    ],
+    '🧱': [
+        'Brick',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall'
     ],
     '🏘️': [
         'Houses Buildings',
@@ -8593,8 +9253,7 @@ emojis_language[lang][9] = {
         ':bank:',
         'BK',
         'Bakkureru',
-        'Bank Branch',
-        'Bakkureru'
+        'Bank Branch'
     ],
     '🏨': [
         'Hotel',
@@ -8986,8 +9645,7 @@ emojis_language[lang][10] = {
         ':vhs:',
         'VHS',
         'VCR',
-        'Video Tape',
-        'Videocassette'
+        'Video Tape'
     ],
     '💳': [
         'Credit Card',
@@ -9377,10 +10035,8 @@ emojis_language[lang][11] = {
     '👚': [
         'Womans Clothes',
         ':womans_clothes:',
-        'Womans Clothes',
         'Blouse',
-        'Pink Shirt',
-        'Blouse'
+        'Pink Shirt'
     ],
     '👛': [
         'Purse',
@@ -9409,7 +10065,6 @@ emojis_language[lang][11] = {
     '👞': [
         'Mans Shoe',
         ':mans_shoe:',
-        'Mans Shoe',
         'Shoe',
         'Brown Show',
         'Dress Show'
@@ -9441,7 +10096,6 @@ emojis_language[lang][11] = {
     '👡': [
         'Womans Sandal',
         ':womans_sandal:',
-        'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
         'Sandal'
@@ -9449,7 +10103,6 @@ emojis_language[lang][11] = {
     '👢': [
         'Womans Boots',
         ':womans_boots_',
-        'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
         'Heeled Boots'
@@ -9590,7 +10243,7 @@ emojis_language[lang][12] = {
         'Hello',
         'Hi'
     ],
-    '🖐️{{skin_tone}}': [
+    '🖐{{skin_tone}}': [
         'Hand with Fingers Splayed',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
@@ -9626,7 +10279,7 @@ emojis_language[lang][12] = {
         'Perfect',
         'Yes'
     ],
-    '✌️{{skin_tone}}': [
+    '✌{{skin_tone}}': [
         'Victory Hand',
         ':victory_hand:',
         'Air Quotes',
@@ -9829,71 +10482,112 @@ emojis_language[lang][12] = {
         'Love'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Biceps flectite',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'biceps',
+        'biceps contrahite',
+        'flexion',
+        'forte',
+        'musculo'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Gamba',
+        ':leg:',
+        'colpo de pede',
+        'membro'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Pede',
+        ':foot:',
+        'colpo de pede'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Aure',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'audientia',
+        'audita',
+        'audition',
+        'aural',
+        'auricular',
+        'corpore'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Naso',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'corpore'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Aure con audiophono',
+        ':ear_with_hearing_aid:',
+        'accessibilitate',
+        'debile de audito',
+        'dur de aure'
     ],
     '🧠': [
-        'Brain',
+        'Cerebro',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'intelligente'
     ],
     '🦷': [
-        'Tooth',
+        'Dente',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'dental',
+        'dentari',
+        'dentista',
+        'odontologia',
+        'orthodontista'
     ],
     '👀': [
-        'Eyes',
+        'Oculos',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'facie',
+        'ocular',
+        'oculo',
+        'ophthalmologia',
+        'vision',
+        'visual'
     ],
     '👁️': [
-        'Eye',
+        'Oculo',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'corpore',
+        'ocular',
+        'ophthalmologia',
+        'vision',
+        'visual'
     ],
     '👅': [
-        'Tongue Out',
+        'Lingua',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'corpore',
+        'lingual'
     ],
     '👄': [
-        'Mouth',
+        'Bucca',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'labial',
+        'labios',
+        'oral',
+        'ore'
     ],
     '🫦': [
         'Biting Lip',
@@ -9902,27 +10596,45 @@ emojis_language[lang][12] = {
         ':red:'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Corde',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'battimento del corde',
+        'centro',
+        'organo',
+        'pulsation',
+        'rhythmo cardiac',
+        'rhythmo del corde'
     ],
     '🫁': [
-        'Lungs',
+        'Pulmones',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'exhalation',
+        'halito',
+        'inhalation',
+        'organo',
+        'respiration',
+        'sufflo'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Bracio mechanic',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilitate',
+        'prothese',
+        'prothesis'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Gamba mechanic',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accessibilitate',
+        'prothese',
+        'prothesis'
     ],
     '💅{{skin_tone}}': [
         'Nail Polish',
@@ -9944,6 +10656,19 @@ emojis_language[lang][12] = {
     '🫷{{skin_tone}}': [
         'Leftwards Pushing Hand',
         ':leftwards_pushing_hand:'
+    ],
+    '🫆': [
+        'Fingerprint',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace'
     ]
 };
 /*other*/
@@ -9962,8 +10687,10 @@ emojis_language[lang][13] = {
         ':red:'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'Osso',
+        ':bone:',
+        'osteologia',
+        'skeleto'
     ],
     '🧳': [
         'Luggage',
@@ -10386,6 +11113,18 @@ emojis_language[lang][13] = {
         'Shiny',
         'New'
     ],
+    '🫟': [
+        'Splatter',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain'
+    ],
     '🌊': [
         'Water Wave',
         ':water_wave:',
@@ -10475,6 +11214,19 @@ emojis_language[lang][13] = {
         ':orange:',
         ':yellow:'
     ],
+    '🥀': [
+        'Wilted Rose',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted'
+    ],
     '🌱': [
         'Seedling',
         ':seedling:',
@@ -10495,6 +11247,20 @@ emojis_language[lang][13] = {
         ':deciduous_tree:',
         'Rounded Tree',
         ':green:'
+    ],
+    '🪾': [
+        'Leafless Tree',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood'
     ],
     '🌴': [
         'Palm Tree',
@@ -10787,8 +11553,7 @@ emojis_language[lang][13] = {
     '🚿': [
         'Shower',
         ':shower:',
-        'Shower Head',
-        ':shower:'
+        'Shower Head'
     ],
     '🛁': [
         'Bathtub',
@@ -10862,6 +11627,72 @@ emojis_language[lang][13] = {
         'Options',
         ':gray:',
         ':grey:'
+    ],
+    '⚒️': [
+        'Hammer and Pick',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool'
+    ],
+    '🛠️': [
+        'Hammer and Wrench',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench'
+    ],
+    '🔧': [
+        'Wrench',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool'
+    ],
+    '📒': [
+        'Ledger',
+        ':ledger:',
+        'Office',
+        'notebook'
+    ],
+    '💹': [
+        'Chart Increasing with Yen',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen'
+    ],
+    '✉️': [
+        'Envelope',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter'
+    ],
+    '🗒️': [
+        'Spiral Notepad',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral'
     ],
     '⚖️': [
         'Balance Scale',
@@ -11037,6 +11868,19 @@ emojis_language[lang][13] = {
         'Rich',
         '$'
     ],
+    '🪎': [
+        'Treasure Chest',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth'
+    ],
     '💸': [
         'Money with Wings',
         ':money_with_wings:',
@@ -11151,6 +11995,16 @@ emojis_language[lang][13] = {
         'Horn',
         'Jazz'
     ],
+    '🪊': [
+        'Trombone',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide'
+    ],
     '🎸': [
         'Guitar',
         ':guitar:',
@@ -11187,6 +12041,29 @@ emojis_language[lang][13] = {
     '🪘': [
         'Long Drum',
         ':long_drum:'
+    ],
+    '🪉': [
+        'Harp',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra'
+    ],
+    '🫈': [
+        'Harp',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti'
     ],
     '🎨': [
         'Artist Palette',
@@ -11491,6 +12368,17 @@ emojis_language[lang][13] = {
         'Anger Sign',
         'Vein Pop',
         ':red:'
+    ],
+    '🫯': [
+        'Fight Cloud',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle'
     ],
     '🗯️': [
         'Right Anger Bubble',
@@ -11946,5 +12834,72 @@ emojis_language[lang][13] = {
     '🪇': [
         'Maracas',
         ':maracas:'
+    ],
+    '🪏': [
+        'Wampum Belt',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade'
+    ],
+    '🧨': [
+        'Firecracker',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark'
+    ],
+    '🧧': [
+        'Red Envelope',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see'
+    ],
+    '📣': [
+        'Megaphone',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound'
+    ],
+    '🎤': [
+        'Microphone',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound'
+    ],
+    '🎠': [
+        'Carousel Horse',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse'
     ]
 };

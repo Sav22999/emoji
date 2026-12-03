@@ -23,39 +23,56 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        '笑臉',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        '微笑',
+        '欣喜',
+        '笑容',
+        '臉',
+        '露齒而笑'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        '大笑',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        '呵呵',
+        '咧嘴大笑',
+        '哈哈',
+        '笑臉',
+        '臉'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        '呵呵',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        '哈哈',
+        '笑臉',
+        '臉'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        '嘻嘻',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        '笑臉',
+        '笑顏逐開',
+        '臉',
+        '露齒而笑'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        '狂笑',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +80,161 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        '呵呵',
+        '哈哈',
+        '好笑',
+        '笑口大開',
+        '笑臉',
+        '臉'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        '汗',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        '冒冷汗',
+        '笑臉冒冷汗',
+        '緊張',
+        '臉',
+        '苦笑'
     ],
     '🤣': [
-        'ROFL',
+        '笑翻了',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'lol',
+        '哭笑不得',
+        '捧腹',
+        '笑',
+        '笑到眼淚出來',
+        '翻',
+        '臉'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        '感動',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        '呵呵',
+        '哈哈',
+        '哭笑不得',
+        '喜極而泣',
+        '大笑',
+        '好笑',
+        '極度滑稽',
+        '滑稽',
+        '臉'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        '呆呆笑',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        '微笑',
+        '快樂',
+        '笑臉',
+        '臉'
     ],
     '🙃': [
-        'Upside-Down Face',
+        '顛倒臉',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        '亂了套',
+        '臉',
+        '臉上下顛倒'
     ],
     '😉': [
-        'Winking Face',
+        '眨眼',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        '傷心',
+        '臉',
+        '表情',
+        '調情'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        '微笑',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        '眼睛也在笑',
+        '笑臉',
+        '臉'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        '天使笑臉',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        '光暈',
+        '天真無邪',
+        '純真笑臉',
+        '臉'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        '三個愛心的笑臉',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        '一見鐘情',
+        '三顆心的笑臉',
+        '喜歡',
+        '愛',
+        '愛慕',
+        '戀愛了',
+        '我愛你',
+        '笑',
+        '笑臉',
+        '臉',
+        '迷戀'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        '花痴',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        '心花怒放',
+        '戀愛中',
+        '臉'
     ],
     '🤩': [
-        'Star-Struck',
+        '眼冒星星',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        '星星',
+        '滿眼星光',
+        '眼睛',
+        '笑臉',
+        '臉',
+        '讚嘆',
+        '追星',
+        '露齒笑'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        '親親飛吻',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +242,159 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        '女朋友',
+        '我愛你',
+        '擁抱親吻',
+        '男朋友',
+        '臉',
+        '親親',
+        '飛吻'
     ],
     '😗': [
-        'Kissing Face',
+        '親親',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        '嘟嘴',
+        '我愛你',
+        '擁抱親吻',
+        '臉',
+        '表情',
+        '親嘴',
+        '親臉'
     ],
     '☺️': [
-        'Smiling Face',
+        '輕鬆笑臉',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        '快樂',
+        '放鬆一笑',
+        '臉'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        '瞇眼親親',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        '臉',
+        '親親',
+        '閉眼親吻'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        '笑臉親親',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        '笑著親臉',
+        '臉',
+        '親親'
     ],
     '😋': [
-        'Face Savoring Food',
+        '口水',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        '回味',
+        '夠味',
+        '好吃',
+        '臉'
     ],
     '😛': [
-        'Face with Tongue',
+        '嘿嘿',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        '吐舌頭',
+        '臉'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        '吐舌頭',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        '嘿嘿',
+        '眨眼吐舌',
+        '臉',
+        '頑皮'
     ],
     '🤪': [
-        'Zany Face',
+        '發瘋',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        '大小眼',
+        '瘋狂的臉',
+        '瘋臉'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        '眨眼吐舌頭',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'OMG',
+        '吐舌頭',
+        '嘿嘿',
+        '我的媽',
+        '臉'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        '發財',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        '臉',
+        '見錢眼開'
     ],
     '🤗': [
-        'Hugging Face',
+        '抱抱',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        '擁抱',
+        '臉'
     ],
     '🤭': [
-        'Oops',
+        '手蓋住嘴巴',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        '傻笑',
+        '咯咯',
+        '哎喲',
+        '掩嘴笑',
+        '驚喜'
     ],
     '🤫': [
-        'Shh',
+        '噓',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +402,24 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        '安靜'
     ],
     '🤔': [
-        'What',
+        '思考',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        '沈思',
+        '臉',
+        '表情'
     ],
     '🤐': [
-        'Zip',
+        '閉嘴',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +427,196 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        '不能講',
+        '住嘴',
+        '嘴上拉鍊',
+        '臉'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        '挑眉驚訝',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        '不相信',
+        '不贊同',
+        '意外',
+        '懷疑',
+        '提眉',
+        '揚眉',
+        '臉'
     ],
     '😐': [
-        'Neutral Face',
+        '無語',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        '無反應',
+        '臉',
+        '表情',
+        '面無表情'
     ],
     '😑': [
-        'Expressionless Face',
+        '面無表情',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        '撲克臉',
+        '無語',
+        '臉'
     ],
     '😶': [
-        'Face Without Mouth',
+        '沉默',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        '安靜',
+        '無嘴的臉',
+        '無語',
+        '臉',
+        '表情',
+        '面無表親'
     ],
     '😏': [
-        'Smirking Face',
+        '冷笑',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        '假笑',
+        '臉'
     ],
     '😒': [
-        'Unamused Face',
+        '不高興',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        '不開心',
+        '嫉妒',
+        '臉'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        '翻白眼',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        '不屑',
+        '臉',
+        '鄙視',
+        '隨便'
     ],
     '😬': [
-        'Grimacing Face',
+        '咬牙',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        '咬牙切齒',
+        '臉',
+        '露齒而笑',
+        '鬼臉'
     ],
     '🤥': [
-        'Lying Face',
+        '鼻子變長了',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        '小木偶',
+        '臉',
+        '說謊',
+        '變',
+        '長',
+        '鼻'
     ],
     '😌': [
-        'Relieved Face',
+        '鬆了口氣',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        '放下心',
+        '放鬆',
+        '臉',
+        '解脫'
     ],
     '😔': [
-        'Sorry',
+        '沉思',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        '思考',
+        '深思',
+        '臉'
     ],
     '😪': [
-        'Sleepy Face',
+        '睏',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        '打瞌睡',
+        '掉淚',
+        '臉',
+        '面臉倦容'
     ],
     '🤤': [
-        'Saliva',
+        '流口水',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        '口',
+        '垂涎',
+        '水',
+        '流',
+        '臉'
     ],
     '😴': [
-        'Sleeping Face',
+        '睡著了',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        '夜裏',
+        '小歇',
+        '想睡',
+        '打呼',
+        '打瞌睡',
+        '晚安',
+        '睡臉',
+        '累了',
+        '臉'
     ],
     '🥱': [
-        'Yawning Face',
+        '呵欠',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        '小睡',
+        '想睡',
+        '想睡的臉',
+        '晚上',
+        '無聊',
+        '疲勞',
+        '瞌睡連連',
+        '都好'
     ],
     '😷': [
-        'Face with Medical Mask',
+        '口罩',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +624,28 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        '戴口罩的臉',
+        '牙醫',
+        '生病',
+        '病菌',
+        '皮膚科',
+        '臉',
+        '醫生'
     ],
     '🤒': [
-        'Face with Thermometer',
+        '含溫度計',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        '溫度計',
+        '生病',
+        '臉'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        '包繃帶',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +653,27 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        '受傷',
+        '臉',
+        '頭綁繃帶的臉'
     ],
     '🤢': [
-        'Nauseated Face',
+        '想吐',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        '吐',
+        '噁心',
+        '想',
+        '臉'
     ],
     '🤮': [
-        'Face Vomiting',
+        '狂吐中',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +682,482 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        '吐',
+        '吐臉',
+        '嘔吐',
+        '噁心',
+        '病懨懨',
+        '難受'
     ],
     '🤧': [
-        'Sneezing Face',
+        '打噴嚏',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        '保重',
+        '噴',
+        '嚏',
+        '感冒',
+        '打',
+        '臉'
     ],
     '🥵': [
-        'Hot Face',
+        '熱臉',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        '中暑',
+        '冒汗',
+        '吐舌',
+        '好熱',
+        '死去',
+        '流汗',
+        '熱',
+        '發熱',
+        '發燒',
+        '臉',
+        '臉紅'
     ],
     '🥶': [
-        'Cold Face',
+        '冷臉',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        '冰凍',
+        '冷',
+        '冷面',
+        '凍傷',
+        '凍瘡',
+        '很冷',
+        '結霜',
+        '臉',
+        '臉色發青',
+        '藍色',
+        '藍色的臉'
     ],
     '🥴': [
-        'Woozy Face',
+        '頭昏眼花',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        '喝多了',
+        '喝醉',
+        '嘴巴波浪',
+        '大小眼',
+        '微醺',
+        '波浪嘴',
+        '雙眼不平',
+        '頭昏',
+        '頭暈'
     ],
     '😵': [
-        'Dizzy Face',
+        '頭暈目眩',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        '困惑',
+        '臉',
+        '表情',
+        '頭昏'
     ],
     '🤯': [
-        'Exploding Head',
+        '一個頭兩個大',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        '爆炸頭',
+        '驚嚇'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        '牛仔',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        '仔',
+        '牛',
+        '臉'
     ],
     '🥳': [
-        'Partying Face',
+        '慶祝的表情',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        '喝采',
+        '帽子',
+        '慶祝',
+        '歡呼',
+        '派對',
+        '生日',
+        '紙喇叭',
+        '臉',
+        '興奮'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        '墨鏡',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        '太陽眼鏡',
+        '戴著墨鏡的笑臉',
+        '眼鏡',
+        '臉',
+        '自吹自擂',
+        '酷'
     ],
     '🤓': [
-        'Nerd Face',
+        '搞怪',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        '宅',
+        '怪人',
+        '當阿宅',
+        '聰明，頭腦好，有智慧，專家，有天份，阿宅，傻，眼鏡，宅男，宅女，臉',
+        '臉'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        '單片眼鏡',
+        ':face_with_monocle:',
+        '古板臉',
+        '奢華',
+        '有錢人',
+        '病厭厭',
+        '老古板'
     ],
     '😕': [
-        'Confused Face',
+        '困擾',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        '不確定',
+        '困惑面容',
+        '臉',
+        '面有難色'
     ],
     '😟': [
-        'Worried Face',
+        '擔心',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        '憂心忡忡',
+        '臉'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        '不開心',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        '壞心情',
+        '微慍',
+        '皺眉',
+        '臉'
     ],
     '☹️': [
-        'Frowning Face',
+        '不滿意',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        '不爽',
+        '悲哀',
+        '皺眉',
+        '臉'
     ],
     '😮': [
-        'Wow',
+        '驚訝',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        '不可能',
+        '啊',
+        '我不信',
+        '臉'
     ],
     '😯': [
-        'Hushed Face',
+        '哦',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        '意外',
+        '臉',
+        '說不出話來',
+        '驚訝'
     ],
     '😲': [
-        'Shocked Face',
+        '震驚',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        '怎麼可能',
+        '我的天',
+        '臉',
+        '驚'
     ],
     '😳': [
-        'Flushed Face',
+        '愛慕',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        '不可置信',
+        '太扯了',
+        '害羞',
+        '怎麼可能',
+        '臉',
+        '臉紅',
+        '茫然'
+    ],
+    '🫪': [
+        '變形的臉',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        '恐慌',
+        '慌張',
+        '焦慮',
+        '脆弱',
+        '腫脹',
+        '驚喜',
+        '驚嚇'
     ],
     '🥺': [
-        'Pleading Face',
+        '請求的臉',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        '大眼睛',
+        '懇求',
+        '拜託',
+        '求求你',
+        '無辜臉',
+        '請求臉孔'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        '啊',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        '始料未及',
+        '張嘴皺眉',
+        '目瞪口呆',
+        '臉'
     ],
     '😧': [
-        'Anguished Face',
+        '痛',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        '痛苦',
+        '臉',
+        '難受'
     ],
     '😨': [
-        'Scared',
+        '可怕',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        '害怕',
+        '幾乎落淚的臉',
+        '憂心',
+        '責備'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        '冒汗',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        '發冷',
+        '緊張',
+        '臉色發青',
+        '面有菜色'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        '流汗',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        '倖免於難',
+        '失望卻解脫',
+        '好險',
+        '沮喪',
+        '臉',
+        '鬆了口氣'
     ],
     '😢': [
-        'Crying Face',
+        '淚',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        '哭臉',
+        '想念',
+        '流淚',
+        '糟透了',
+        '臉'
     ],
     '😭': [
-        'Loudly Crying Face',
+        '哭',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        '哭臉',
+        '大哭',
+        '淚',
+        '淚流滿面',
+        '臉'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        '嚇死了',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        '尖叫',
+        '恐怖',
+        '驚叫'
     ],
     '😖': [
-        'Confounded Face',
+        '困惑',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        '侷促不安',
+        '滿臉困惑',
+        '焦頭爛額',
+        '臉'
     ],
     '😣': [
-        'Persevering Face',
+        '痛苦',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        '堅忍',
+        '專心',
+        '忍痛中',
+        '忍耐',
+        '臉',
+        '頭痛'
     ],
     '😞': [
-        'Disappointed Face',
+        '失望',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        '很糟',
+        '沮喪',
+        '臉',
+        '輸了'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        '冷汗',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        '冒冷汗的臉',
+        '臉',
+        '表情'
     ],
     '😩': [
-        'Weary Face',
+        '唉!',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        '疲勞',
+        '疲憊',
+        '累',
+        '臉'
     ],
     '😫': [
-        'Tired Face',
+        '累',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        '嘆氣',
+        '滿臉倦容',
+        '疲勞',
+        '疲憊',
+        '臉'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        '傲慢',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        '怒氣沖沖',
+        '揚眉吐氣',
+        '氣瘋了',
+        '生氣',
+        '發怒',
+        '臉'
     ],
     '😡': [
-        'Pouting Face',
+        '生氣',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        '怒',
+        '漲紅了臉',
+        '發火',
+        '發飆',
+        '臉'
     ],
     '😠': [
-        'Angry Face',
+        '不爽',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        '火大',
+        '生氣',
+        '臉',
+        '責怪'
     ],
     '🤬': [
-        'Swearing',
+        '嘴上有符號的表情',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1167,232 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        '不爽',
+        '發怒',
+        '發誓',
+        '詛咒'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        '微笑帶淚',
+        ':smiling_face_with_tear:',
+        '感動',
+        '感恩',
+        '感激',
+        '流淚',
+        '淚',
+        '痛苦',
+        '表情符號',
+        '開心',
+        '驕傲',
+        '高興',
+        '鬆一口氣'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        '鬆一口氣',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        '倒抽一口氣',
+        '吹',
+        '吹氣',
+        '呻吟',
+        '嘆氣',
+        '累',
+        '表情符號'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        '目眩頭暈',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        '不懂',
+        '催眠',
+        '呃',
+        '哇',
+        '困惑',
+        '天啊',
+        '暈',
+        '暈眩',
+        '煩惱',
+        '眩暈',
+        '頭暈'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        '茫茫然',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        '一頭霧水'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        '假扮的臉',
+        ':disguised_face:',
+        '人',
+        '假扮',
+        '假鼻子',
+        '偽裝',
+        '眉毛',
+        '眼鏡',
+        '間諜',
+        '鬍子'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        '融化的臉',
+        ':melting_face:',
+        '哈哈',
+        '大笑',
+        '尷尬',
+        '液態的臉',
+        '溶解的臉',
+        '炎熱',
+        '熱',
+        '融化',
+        '融化中',
+        '諷刺'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        '張眼摀嘴的臉',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        '不敢相信',
+        '倒抽氣',
+        '嚇到',
+        '天啊',
+        '尷尬',
+        '敬畏',
+        '說不出話',
+        '驚嚇',
+        '驚奇',
+        '驚訝'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        '一眼偷看的臉',
+        ':face_with_peeking_eye:',
+        '偷看',
+        '偷瞄',
+        '凝視',
+        '害怕',
+        '害羞',
+        '注視',
+        '窺視',
+        '著迷',
+        '躲藏',
+        '躲起來',
+        '難為情'
     ],
     '🫡': [
-        'Saluting Face',
+        '敬禮的臉',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        '尊重',
+        '敬禮',
+        '是',
+        '是的',
+        '祝好運',
+        '遵命',
+        '部隊',
+        '陽光'
     ],
     '🫥': [
-        'Dotted Line Face',
+        '虛線的臉',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        '內向',
+        '失望',
+        '沮喪',
+        '無所謂',
+        '躲起來',
+        '透明人',
+        '隨便',
+        '隱形'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        '歪嘴的臉',
+        ':face_with_diagonal_mouth:',
+        '不確定',
+        '受挫',
+        '困惑',
+        '失望',
+        '懷疑',
+        '挫折',
+        '無所謂',
+        '疑惑',
+        '隨便'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        '強忍淚水的臉',
+        ':face_holding_back_tears:',
+        '仰慕',
+        '傷心',
+        '哭泣',
+        '喜極而泣',
+        '悲傷',
+        '感受',
+        '感激',
+        '感謝',
+        '抗拒',
+        '拜託',
+        '生氣',
+        '窩心',
+        '難為情',
+        '難過',
+        '驕傲'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        '動搖的表情',
+        ':shaking_face:',
+        '動搖',
+        '地震',
+        '抖動',
+        '搖動',
+        '表情',
+        '震動',
+        '驚嚇，天啊，驚慌，暈頭轉向，震動，地震，搖晃，哇，瘋狂，驚喜，驚訝'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        '左右搖頭',
+        ':head_shaking_horizontally:',
+        '不，搖頭'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        '上下點頭',
+        ':head_shaking_vertically:',
+        '點頭，是'
+    ],
+    '🫩': [
+        '臉上有眼袋',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        '疲勞的',
+        '睏了',
+        '筋疲力盡'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        '惡魔的笑',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        '邪惡的笑',
+        '陰暗地笑'
     ],
     '👿': [
-        'Angry Face with Horns',
+        '惡魔',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1400,378 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        '怒氣惡臉',
+        '臉',
+        '表情',
+        '邪惡'
     ],
     '🤡': [
-        'Clown Face',
+        '小丑',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        '丑',
+        '小',
+        '臉'
     ],
     '👽': [
-        'Alien',
+        '外星人',
         ':alien:',
-        'ET'
+        'ET',
+        '幽浮'
     ],
     '👾': [
-        'Alien Monster',
+        '怪物',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        '外星怪物',
+        '幽浮',
+        '電玩'
     ],
     '🤖': [
-        'Robot',
+        '機器人',
         ':robot:',
         'Robot Face'
     ],
     '👹': [
-        'Ogre',
+        '魔鬼',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        '妖怪',
+        '惡鬼',
+        '表情',
+        '面具',
+        '食人巨妖'
     ],
     '👻': [
-        'Ghost',
+        '鬼',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        '幽靈',
+        '萬聖節',
+        '鬧鬼',
+        '鬼臉'
     ],
     '🗣️': [
-        'Speaking Head',
+        '說話的人影',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        '剪影',
+        '說話'
     ],
     '👤': [
-        'Bust in Silhouette',
+        '肖像剪影',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        '剪影',
+        '神秘',
+        '陰影'
     ],
     '🫂': [
-        'People Hugging',
+        '擁抱的人',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        '再見',
+        '友情',
+        '安慰',
+        '愛',
+        '抱抱',
+        '掰掰',
+        '擁抱',
+        '謝謝',
+        '道別'
     ],
     '👥': [
-        'Busts in Silhouette',
+        '雙人肖像剪影',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        '剪影',
+        '朋友',
+        '每個人'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        '小寶寶',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        '初生兒',
+        '小嬰兒',
+        '懷孕',
+        '臉'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        '小孩',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        '兒童',
+        '孩子'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        '女孩',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        '眼睛明亮',
+        '眼睛發光',
+        '辮子'
+    ],
+    '👦{{skin_tone}}': [
+        '男孩',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        '大人',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        '成人'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        '蓄鬍的人',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        '大鬍男',
+        '鬍子',
+        '鬍鬚'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        '大人：紅髮',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        '大人',
+        '成人',
+        '紅髮'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        '大人：卷髮',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        '卷髮',
+        '大人',
+        '成人'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        '大人：白髮',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        '大人',
+        '成人',
+        '白髮'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        '大人：禿頭',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        '大人',
+        '成人',
+        '禿頭'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        '金髮人',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        '人物',
+        '金髮'
     ],
     '👨{{skin_tone}}': [
-        'Man',
+        '男人',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        '兄弟',
+        '男',
+        '男性',
+        '男朋友'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        '男人: 蓄鬍的人',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        '男人',
+        '鬍子'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        '男人：紅髮',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        '兄弟',
+        '男',
+        '男人',
+        '男性',
+        '男朋友',
+        '紅髮'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        '男人：卷髮',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        '兄弟',
+        '卷髮',
+        '男',
+        '男人',
+        '男性',
+        '男朋友'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        '男人：白髮',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        '兄弟',
+        '男',
+        '男人',
+        '男性',
+        '男朋友',
+        '白髮'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        '男人：禿頭',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        '兄弟',
+        '男',
+        '男人',
+        '男性',
+        '男朋友',
+        '禿頭'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        '金髮男',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        '男',
+        '金髮'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        '女人',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        '女',
+        '女性'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        '女人: 蓄鬍的人',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '鬍子'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        '女人：紅髮',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        '女',
+        '女人',
+        '女性',
+        '紅髮'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        '女人：卷髮',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        '卷髮',
+        '女',
+        '女人',
+        '女性'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        '女人：白髮',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        '女',
+        '女人',
+        '女性',
+        '白髮'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        '女人：禿頭',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        '女',
+        '女人',
+        '女性',
+        '禿頭'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        '金髮女',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        '女',
+        '金髮'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        '老爺爺',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        '有智慧',
+        '祖父',
+        '老頭',
+        '臉'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        '老奶奶',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,248 +1779,390 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        '祖母',
+        '老太太'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        '長者',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        '老',
+        '老人',
+        '老男人'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        '天使',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        '兒童',
+        '孩子',
+        '小天使'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        '聖誕老人',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        '爸爸',
+        '聖誕',
+        '聖誕老公公'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        '聖誕老奶奶',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        '媽媽',
+        '童話',
+        '聖誕節'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        '跨性別聖誕老人',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        '節日',
+        '耶誕快樂',
+        '耶誕節',
+        '耶誕老人',
+        '聖誕',
+        '聖誕快樂',
+        '聖誕老人'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        '王子',
         ':price:',
-        ':man:'
+        ':man:',
+        '王',
+        '皇室',
+        '皇家'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        '公主',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        '后冠',
+        '皇冠',
+        '皇后',
+        '童話'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        '戴皇冠的人',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        '君主',
+        '國王',
+        '王冠',
+        '王室',
+        '皇后',
+        '皇室',
+        '皇家',
+        '貴族'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        '纏頭男人',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        '戴頭巾',
+        '男'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        '纏頭女人',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        '女',
+        '戴頭巾',
+        '纏頭巾'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        '戴頭巾的人',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        '人物',
+        '纏頭巾'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        '戴瓜皮帽的人',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        '員外',
+        '師爺',
+        '瓜皮帽'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        '包頭巾的女子',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        '披肩頭紗',
+        '面紗',
+        '頭巾',
+        '頭巾女'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        '穿燕尾服的女子',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        '女子',
+        '燕尾服'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        '穿燕尾服的男人',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        '燕尾服',
+        '男人'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        '穿燕尾服的人',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        '新郎',
+        '正式',
+        '燕尾服'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        '披著頭紗的男人',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        '男人',
+        '頭紗'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        '披著頭紗的女子',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        '女子',
+        '頭紗'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        '披著頭紗的人',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        '新娘',
+        '結婚',
+        '頭紗'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        '正在餵奶的爸爸',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        '保姆',
+        '嬰兒',
+        '小北鼻',
+        '新生兒',
+        '父親',
+        '爸爸',
+        '男人',
+        '男性',
+        '餵奶'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        '正在哺乳的媽媽',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        '保姆',
+        '哺乳',
+        '媽媽',
+        '嬰兒',
+        '小北鼻',
+        '新生兒',
+        '母親',
+        '餵奶',
+        '馬麻'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        '正在哺乳的人',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        '保姆',
+        '哺乳',
+        '媽媽',
+        '嬰兒',
+        '小北鼻',
+        '小寶貝',
+        '新生兒',
+        '爸爸',
+        '餵奶'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        '忍者',
+        ':ninja:',
+        '刺客',
+        '士兵',
+        '戰爭',
+        '打鬥',
+        '技巧',
+        '武者',
+        '隱身'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        '懷孕的男人',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        '吃太飽的男人',
+        '懷孕',
+        '肚子',
+        '膨脹',
+        '臃腫'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        '孕婦',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        '懷孕'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        '懷孕的人',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        '吃太飽',
+        '懷孕',
+        '肚子',
+        '膨脹',
+        '臃腫'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        '哺乳',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        '乳房',
+        '嬰兒',
+        '育嬰',
+        '餵母奶'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        '超人',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        '天賦',
+        '男人',
+        '英雄',
+        '超能力'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        '女超人',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        '天賦',
+        '女英雄',
+        '英雄',
+        '超能力'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        '超級英雄',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        '正派',
+        '英雄',
+        '超人',
+        '超能力'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        '男超級反派',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        '反派',
+        '犯罪',
+        '男人',
+        '超能力',
+        '邪惡'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        '女超級反派',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        '反派',
+        '女人',
+        '犯罪',
+        '超能力',
+        '邪惡'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        '超級反派',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        '壞',
+        '惡棍',
+        '犯罪',
+        '罪犯',
+        '超級惡棍',
+        '超能力',
+        '邪惡'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        '男巫',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
@@ -1319,7 +2170,7 @@ emojis_language[lang][3] = {
         ':man:'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        '女巫師',
         ':woman_mage:',
         ':mage:',
         'Witch',
@@ -1328,105 +2179,124 @@ emojis_language[lang][3] = {
         ':woman:'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        '魔術師',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        '巫師',
+        '男巫',
+        '著魔',
+        '魔咒'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        '男妖精',
         ':man_fairy:',
         ':fairy:',
         ':man:'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        '女妖精',
         ':woman_fairy:',
         ':fairy:',
         ':woman:'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        '仙女',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        '仙子',
+        '翅膀'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        '男吸血鬼',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
         ':man:'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        '女吸血鬼',
         ':woman_vampire:',
         ':vampire:',
         ':woman:'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        '吸血鬼',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        '尖牙',
+        '毒牙',
+        '牙齒'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        '男人魚',
         ':merman:',
         'Merboy',
         ':man:'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        '美人魚',
         ':mermaid:',
         'Mergirl',
         ':woman:'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        '人魚',
         ':merperson:',
-        ':person:'
+        ':person:',
+        '三叉戟',
+        '傳說',
+        '塞壬',
+        '海中',
+        '海底',
+        '童話',
+        '美人魚',
+        '龍宮'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        '男精靈',
         ':man_elf:',
         ':elf:',
         ':man:'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        '女精靈',
         ':woman_elf:',
         ':elf:',
         ':woman:'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        '小精靈',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        '勒苟拉斯',
+        '魔戒風'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        '藍精靈',
         ':man_genie:',
         ':genie:',
         ':man:'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        '女藍精靈',
         ':woman_genie:',
         ':genie:',
         ':woman:'
     ],
     '🧞': [
-        'Person Genie',
+        '精靈',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        '傑尼'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        '男偵探',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2306,12 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        '偵探',
+        '男'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        '女偵探',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2321,12 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        '偵探',
+        '女'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        '偵探',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2336,1900 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        '間諜'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        '男衛兵',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        '憲兵',
+        '男',
+        '衛兵'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        '女衛兵',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        '女',
+        '憲兵',
+        '白金漢宮',
+        '衛兵'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        '衛兵',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        '憲兵',
+        '白金漢宮'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        '男警',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        '男',
+        '警察'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        '女警',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        '執法',
+        '法律',
+        '罰單',
+        '臨檢',
+        '調查',
+        '警官',
+        '警察',
+        '巡邏',
+        '逮捕'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        '警察',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        '執法',
+        '法律',
+        '罰單',
+        '臨檢',
+        '調查',
+        '警官',
+        '警方',
+        '巡邏',
+        '逮捕'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        '男消防員',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        '消防員',
+        '消防車',
+        '男'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        '女消防員',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '消防員'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        '消防員',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        '消防車'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        '男機長',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        '機師',
+        '機長',
+        '男',
+        '飛行員'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        '女機長',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '女機師',
+        '機長',
+        '飛行員'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        '機長',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        '飛機'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        '男工程師',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        '工程師',
+        '男',
+        '發明家',
+        '程式工程師',
+        '軟體工程師'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        '女工程師',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        '城市工程師',
+        '女',
+        '工程師',
+        '軟體工程師'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        '工程師',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        '發明家',
+        '程式設計師',
+        '軟體',
+        '開發人員'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        '男歌手',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        '搖滾',
+        '明星',
+        '歌手',
+        '男'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        '女歌手',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '搖滾',
+        '明星',
+        '歌手'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        '歌手',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        '搖滾',
+        '明星',
+        '演員',
+        '藝人'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        '男藝術家',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        '男',
+        '藝術家',
+        '調色盤'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        '女藝術家',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '藝術家',
+        '調色盤'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        '藝術家',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        '調色盤'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        '男建築工人',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        '建築工人',
+        '男'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        '女建築工人',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '建築工人'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        '建築工人',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        '安全帽',
+        '工地',
+        '男人',
+        '維修',
+        '頭盔'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        '男太空人',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        '太空人',
+        '火箭人',
+        '男'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        '女太空人',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        '太空人',
+        '女'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        '太空人',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        '火箭'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        '男科學家',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        '化學家',
+        '工程師',
+        '數學家',
+        '物理學家',
+        '生物學家',
+        '男',
+        '科學家'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        '女科學家',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        '化學家',
+        '女',
+        '工程師',
+        '數學家',
+        '物理學家',
+        '科學家'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        '科學家',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        '化學家',
+        '工程師',
+        '物理學家',
+        '生物學家'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        '男性上班族',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        '上班族',
+        '建築師',
+        '男',
+        '白領'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        '女性上班族',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        '上班族',
+        '女',
+        '白領',
+        '經理'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        '上班族',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        '商務',
+        '白領',
+        '經理'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        '工廠男作業員',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        '作業員',
+        '工廠',
+        '男',
+        '男工人'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        '工廠女作業員',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        '作業員',
+        '女',
+        '工廠'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        '工廠作業員',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        '作業員',
+        '工廠',
+        '工業',
+        '焊接'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        '男技工',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        '技工',
+        '機械技師',
+        '男',
+        '電工',
+        '黑手'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        '女技工',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '技工',
+        '機械技師',
+        '水管工人',
+        '黑手'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        '技工',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        '修理',
+        '工人',
+        '師傅'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        '男廚師',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        '主廚',
+        '大廚',
+        '廚師',
+        '男'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        '女廚師',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        '主廚',
+        '大廚',
+        '女',
+        '廚師'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        '廚師',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        '烹飪'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        '農夫',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        '園丁',
+        '男',
+        '農民'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        '農婦',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        '園丁',
+        '女',
+        '農民'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        '農民',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        '園丁',
+        '農人',
+        '農夫'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        '男法官',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        '法官',
+        '男'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        '女法官',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '法官'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        '法官',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        '正義'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        '男老師',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        '教授',
+        '男',
+        '老師',
+        '講師'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        '女老師',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '教授',
+        '老師',
+        '講師'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        '老師',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        '教師',
+        '教授'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        '男畢業生',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        '學生',
+        '男',
+        '畢業'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        '女畢業生',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '學生',
+        '畢業'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        '學生',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        '畢業'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        '男醫生',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        '男',
+        '護士',
+        '醫生'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        '女醫生',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        '女',
+        '治療師',
+        '護士',
+        '醫生'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        '醫護人員',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        '治療',
+        '護士',
+        '醫生',
+        '醫護'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        '男生聳肩',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        '不在乎',
+        '不知道',
+        '可能',
+        '大概',
+        '應該',
+        '我猜',
+        '男',
+        '聳肩',
+        '都好',
+        '隨便'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        '女生聳肩',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        '不在乎',
+        '不知道',
+        '可能',
+        '大概',
+        '應該',
+        '我猜',
+        '聳肩',
+        '都好',
+        '隨便'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        '聳肩',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        '不知道',
+        '不關心',
+        '懷疑',
+        '我猜',
+        '攤手',
+        '聳',
+        '肩',
+        '說不定',
+        '隨便'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        '男生遮臉',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        '不敢相信',
+        '喔不',
+        '噢不',
+        '天啊',
+        '完了',
+        '拜託不要',
+        '捂臉',
+        '無言',
+        '難以置信'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        '女生遮臉',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        '不敢相信',
+        '喔不',
+        '噢不',
+        '天啊',
+        '女',
+        '捂臉',
+        '無言',
+        '難以置信',
+        '震驚'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        '哦不',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        '不敢相信',
+        '喔不',
+        '噢不',
+        '天啊',
+        '怎麼會',
+        '捂臉',
+        '無言',
+        '難以置信',
+        '震驚'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        '男生鞠躬',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        '不好意思',
+        '男',
+        '道歉'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        '女生鞠躬',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        '不好意思',
+        '女',
+        '沈思',
+        '道歉',
+        '靜思'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        '鞠躬',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        '下跪',
+        '不好意思',
+        '原諒',
+        '姿勢',
+        '姿態',
+        '對不起',
+        '後悔',
+        '抱歉',
+        '道歉'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        '聽障男子',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        '男',
+        '聽障'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        '聽障女子',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '聽障'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        '聽障人士',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        '耳朵',
+        '耳聾',
+        '聽不見',
+        '聽力'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        '男生舉手',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        '作手勢',
+        '嗨',
+        '我知道',
+        '打招呼',
+        '有問題',
+        '男',
+        '舉手'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        '女生舉手',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        '嗨',
+        '女',
+        '打招呼',
+        '舉手'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        '嗨',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        '+1',
+        '你好',
+        '打招呼',
+        '舉手',
+        '舉手的人',
+        '舉手的女人',
+        '贊成',
+        '這裡',
+        '選我'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        '男生抬手',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        '嘲諷',
+        '小費',
+        '男',
+        '調皮',
+        '隨便'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        '女生抬手',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '小費'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        '服務台人員',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        '人物',
+        '俏皮',
+        '分髮',
+        '嘲諷',
+        '服務員',
+        '給小費',
+        '髮夾'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        '男生手比圈',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'OK',
+        '可以',
+        '圈',
+        '好',
+        '我的天'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        '女生手比圈',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'OK',
+        '可以',
+        '圈'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        '可以',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'OK',
+        'OMG',
+        '人物',
+        '圈',
+        '我的天',
+        '正確',
+        '答對',
+        '運動'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        '男生手比叉',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'NG',
+        '不行',
+        '叉',
+        '打叉',
+        '禁止'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        '女生手比叉',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'NG',
+        '不行',
+        '叉',
+        '禁止'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        '不行',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'NG',
+        '不正確',
+        '人物',
+        '禁止',
+        '答錯',
+        '錯誤'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        '男生噘嘴',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        '噘嘴',
+        '生氣'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        '女生噘嘴',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        '噘嘴',
+        '生氣'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        '生氣的人',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        '不爽',
+        '不高興',
+        '人物',
+        '噘嘴',
+        '噘嘴的女人',
+        '生氣',
+        '皺眉',
+        '表情'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        '男生皺眉',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        '不爽',
+        '男',
+        '皺眉',
+        '表情'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        '女生皺眉',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '皺眉',
+        '表情'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        '皺眉',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        '不爽',
+        '不高興',
+        '人物',
+        '眉頭深鎖',
+        '表情'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        '男殭屍',
         ':man_zombie:',
         ':zombie:',
         ':man:'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        '女殭屍',
         ':woman_zombie:',
         ':zombie:',
         ':woman:'
     ],
     '🧟': [
-        'Person Zombie',
+        '殭屍',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        '嚇人',
+        '萬聖節',
+        '行屍走肉'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        '男行人',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        '走路',
+        '路人'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        '女行人',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        '漫步',
+        '走路',
+        '路人',
+        '閒逛'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        '行人',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        '人物',
+        '大搖大擺',
+        '步伐',
+        '男子走路',
+        '走路',
+        '路人',
+        '踏步'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        '男行人：面右',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        '男行人',
+        '走路',
+        '路人',
+        '面右'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        '女行人：面右',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        '女行人',
+        '漫步',
+        '走路',
+        '路人',
+        '閒逛',
+        '面右'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        '行人：面右',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        '人物',
+        '大搖大擺',
+        '步伐',
+        '男子走路',
+        '行人',
+        '走路',
+        '路人',
+        '踏步',
+        '面右'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        '站著的男子',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        '男',
+        '站立'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        '站著的女子',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '站立'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        '站著的人',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        '人',
+        '站立',
+        '站著'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        '跪著的男子',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        '男',
+        '跪'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        '跪著的女子',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '跪'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        '跪著的人',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        '人',
+        '跪',
+        '跪下'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        '跪著的男子：面右',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        '男',
+        '跪',
+        '跪著的男子',
+        '面右'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        '跪著的女子：面右',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '跪',
+        '跪著的女子',
+        '面右'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        '跪著的人：面右',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        '人',
+        '跪',
+        '跪下',
+        '跪著的人',
+        '面右'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        '拿導盲手杖的男子',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        '人',
+        '男',
+        '男子',
+        '盲人',
+        '行動不便'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        '拿導盲手杖的女子',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '女',
+        '女子',
+        '盲人',
+        '行動不便'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        '拿導盲手杖的人',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        '盲人',
+        '行動不便'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        '拿導盲手杖的男子：面右',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        '人',
+        '拿導盲手杖的男子',
+        '男',
+        '男子',
+        '盲人',
+        '行動不便',
+        '面右'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        '拿導盲手杖的女子：面右',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '女',
+        '女子',
+        '拿導盲手杖的女子',
+        '盲人',
+        '行動不便',
+        '面右'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        '拿導盲手杖的人：面右',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        '拿導盲手杖的人',
+        '盲人',
+        '行動不便',
+        '面右'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        '坐電動輪椅的男子',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        '人',
+        '男',
+        '男子',
+        '行動不便',
+        '輪椅',
+        '電動輪椅'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        '坐電動輪椅的女子',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '女',
+        '女子',
+        '行動不便',
+        '輪椅',
+        '電動輪椅'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        '坐電動輪椅的人',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        '行動不便',
+        '輪椅'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        '坐電動輪椅的男子：面右',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        '人',
+        '坐電動輪椅的男子',
+        '男',
+        '男子',
+        '行動不便',
+        '輪椅',
+        '電動輪椅',
+        '面右'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        '坐電動輪椅的女子：面右',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '坐電動輪椅的女子',
+        '女',
+        '女子',
+        '行動不便',
+        '輪椅',
+        '電動輪椅',
+        '面右'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        '坐電動輪椅的人：面右',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        '坐電動輪椅的人',
+        '行動不便',
+        '輪椅',
+        '面右'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        '坐輪椅的男子',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        '人',
+        '男',
+        '男子',
+        '行動不便',
+        '輪椅'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        '坐輪椅的女子',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '女',
+        '女子',
+        '行動不便',
+        '輪椅'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        '坐輪椅的人',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        '行動不便',
+        '輪椅'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        '坐輪椅的男子：面右',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        '人',
+        '坐輪椅的男子',
+        '男',
+        '男子',
+        '行動不便',
+        '輪椅',
+        '面右'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        '坐輪椅的女子：面右',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '人',
+        '坐輪椅的女子',
+        '女',
+        '女子',
+        '行動不便',
+        '輪椅',
+        '面右'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        '坐輪椅的人：面右',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        '坐輪椅的人',
+        '行動不便',
+        '輪椅',
+        '面右'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        '雙人兔男郎',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        '兔耳',
+        '戴兔耳朵',
+        '跳舞'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        '雙人兔女郎',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        '兔耳',
+        '跳舞'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        '兔女郎',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        '兔耳',
+        '死黨',
+        '走趴',
+        '跳舞',
+        '閨蜜',
+        '雙胞胎',
+        '高衩'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        '穿西裝的人',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        '穿著正式',
+        '西裝'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        '做蒸氣浴的男子',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
         ':man:'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        '做蒸氣浴的女子',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
         ':woman:'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        '做蒸氣浴的人',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        '土耳其浴',
+        '桑拿',
+        '蒸汽浴'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        '一男一女',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        '一男一女手拉手',
+        '手拉手',
+        '相戀',
+        '約會',
+        '調情'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        '兩個男人',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'LGBT',
+        '兩個男人手拉手',
+        '手拉手',
+        '雙胞胎'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        '兩個女人',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'LGBT',
+        '兩個女人手拉手',
+        '女兒',
+        '女朋友',
+        '好朋友',
+        '姐妹',
+        '姐妹淘',
+        '手拉手'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        '握手的人',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        '人',
+        '情侶',
+        '握手',
+        '牽手',
+        '牽手的人',
+        '牽牽'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        '家庭：兩大一小',
         ':family_adult_adult_child:',
         'Family: Person, Person, Child'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        '家庭：男人 女人 男孩',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        '女人',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        '家庭：男人 女人 女孩',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        '女人',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        '家庭：男人 男人 男孩',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        '家庭：男人 男人 女孩',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        '家庭：女人 女人 男孩',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        '家庭：女人 女人 女孩',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '親子'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        '家庭：兩大兩小',
         ':family_adult_adult_child_child:',
         'Family: Person, Person, Child, Child'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        '家庭：男人 女人 女孩 男孩',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        '女人',
+        '女孩',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        '家庭：男人 女人 男孩 男孩',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        '女人',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        '家庭：男人 女人 女孩 女孩',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        '女人',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        '家庭：男人 男人 女孩 男孩',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        '家庭：男人 男人 男孩 男孩',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        '家庭：男人 男人 女孩 女孩',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        '家庭：女人 女人 女孩 男孩',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        '家庭：女人 女人 男孩 男孩',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        '家庭：女人 女人 女孩 女孩',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '親子'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        '家庭：一大一小',
         ':family_adult_child:',
         'Family: Person, Child'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        '家庭：男人 男孩',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        '家庭：男人 女孩',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        '家庭：女人 女孩',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '親子'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        '家庭：男人 女孩 女孩',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '親子'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        '家庭：一大兩小',
         ':family_adult_child_child:',
         'Family: Person, Child, Child'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        '家庭：男人 男孩 男孩',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        '家庭：男人 女孩 男孩',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        '女孩',
+        '家庭',
+        '男人',
+        '男孩',
+        '親子'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        '家庭：女人 男孩',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        '家庭：女人 男孩 男孩',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        '家庭：女人 女孩 男孩',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '男孩',
+        '親子'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        '家庭：女人 女孩 女孩',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女孩',
+        '家庭',
+        '親子'
+    ],
+    '👪': [
+        '家庭',
+        ':family:',
+        'Families',
+        'child',
+        '親子'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        '相愛',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        '一對',
+        '男女'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        '相愛：女人 男人',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        '一對',
+        '女人',
+        '男人',
+        '男女',
+        '相愛'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        '相愛：男人 男人',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        '一對',
+        '男人',
+        '男女',
+        '相愛'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        '相愛：女人 女人',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        '一對',
+        '女人',
+        '男女',
+        '相愛'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        '親',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        '女朋友',
+        '寶貝',
+        '愛情',
+        '接吻',
+        '男朋友',
+        '約會'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        '親：女人 男人',
+        ':man_and_woman_kissing:',
+        '女人',
+        '女朋友',
+        '寶貝',
+        '愛情',
+        '接吻',
+        '男人',
+        '男朋友',
+        '約會',
+        '親'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        '親：男人 男人',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        '女朋友',
+        '寶貝',
+        '愛情',
+        '接吻',
+        '男人',
+        '男朋友',
+        '約會',
+        '親'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        '親：女人 女人',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        '女人',
+        '女朋友',
+        '寶貝',
+        '愛情',
+        '接吻',
+        '男朋友',
+        '約會',
+        '親'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        '男生按摩',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        '按摩',
+        '放鬆',
+        '沙龍',
+        '男',
+        '頭痛',
+        '馬殺雞'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        '女生按摩',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '按摩',
+        '馬殺雞'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        '按摩',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        '人物',
+        '做臉',
+        '放鬆',
+        '沙龍',
+        '療程',
+        '舒爽',
+        '護膚',
+        '頭痛',
+        '馬殺雞'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        '男生理髮',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        '剪頭髮',
+        '理髮',
+        '男'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        '女生理髮',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        '剪頭髮',
+        '女',
+        '理髮'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        '理髮',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        '人物',
+        '剪頭髮',
+        '沙龍',
+        '美容',
+        '美髮師',
+        '設計師',
+        '造型',
+        '髮型',
+        '髮廊'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        '睡覺',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        '夜裡',
+        '打瞌睡',
+        '旅館',
+        '晚安',
+        '睡眠時',
+        '要睡著了'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        '盆浴',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,1106 +4240,1631 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        '洗澡'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        '巨人',
+        ':troll:',
+        '山怪',
+        '幻想',
+        '怪物',
+        '怪獸',
+        '戳',
+        '童話',
+        '網路白目'
     ],
     '👺': [
-        'Goblin',
+        '天狗',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        '妖怪',
+        '小妖怪',
+        '怪物',
+        '面具'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        '哈哈',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        '呵呵',
+        '笑口大開',
+        '笑口常開',
+        '笑臉'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        '微笑的貓臉',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        '笑臉'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        '感動的貓臉',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        '又哭又笑',
+        '喜極而泣',
+        '臉'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        '花痴的貓臉',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        '心眼的貓臉',
+        '心花怒放',
+        '臉'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        '微笑貓臉',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        '冷嘲',
+        '動物',
+        '嘲笑的貓臉',
+        '嘲諷',
+        '笑',
+        '臉',
+        '貓'
     ],
     '😽': [
-        'Kissing Cat',
+        '親親的貓臉',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        '動物',
+        '臉',
+        '親親',
+        '閉眼親親的貓臉'
     ],
     '🙀': [
-        'Weary Cat',
+        '累的貓臉',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        '意外',
+        '疲勞',
+        '疲憊',
+        '累'
     ],
     '😿': [
-        'Crying Cat',
+        '哭的貓臉',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        '動物',
+        '哭',
+        '哭臉',
+        '淚',
+        '臉'
     ],
     '😾': [
-        'Pouting Cat',
+        '生氣的貓臉',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        '噘嘴的貓臉',
+        '怒',
+        '生氣',
+        '發火',
+        '發飆'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        '非禮勿視',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        '不看',
+        '動物',
+        '我的天',
+        '遮眼'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        '非禮勿聽',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        '不聽',
+        '不許聽',
+        '秘密',
+        '遮耳'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        '非禮勿言',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        '動物',
+        '摀嘴',
+        '禁言'
     ],
     '🐵': [
-        'Monkey Face',
+        '猴子頭',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        '動物',
+        '猴'
     ],
     '🐒': [
-        'Monkey',
+        '猴子',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        '動物',
+        '猴',
+        '香蕉'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        '大猩猩',
+        ':gorilla:',
+        '動物',
+        '猩猩'
     ],
     '🐶': [
-        'Dog Face',
+        '狗頭',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        '寵物',
+        '小狗',
+        '狗',
+        '狗臉'
     ],
     '🐕': [
-        'Dog',
+        '狗',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        '動物'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        '導盲犬',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        '導盲',
+        '視障',
+        '行動不便'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        '服務犬',
+        ':service_dog:',
+        '服務',
+        '狗',
+        '行動不便',
+        '輔助'
     ],
     '🐩': [
-        'Poodle',
+        '貴賓犬',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        '捲毛狗',
+        '貴賓狗'
     ],
     '🐺': [
-        'Wolf',
+        '狼',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '動物',
+        '狼面'
     ],
     '🦊': [
-        'Fox',
+        '狐狸',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        '動物'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        '浣熊',
+        ':raccoon:',
+        '好奇',
+        '淘氣',
+        '狡猾'
     ],
     '🐱': [
-        'Cat Face',
+        '貓頭',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        '動物',
+        '貓'
     ],
     '🐈': [
-        'Cat',
+        '貓',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        '小貓'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        '黑貓',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        '不幸',
+        '動物',
+        '喵',
+        '萬聖節',
+        '貓',
+        '貓咪',
+        '黑',
+        '黑色'
     ],
     '🦁': [
-        'Lion',
+        '獅子',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        '獅',
+        '獅子座'
     ],
     '🐯': [
-        'Tiger Face',
+        '老虎頭',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        '巧虎',
+        '虎',
+        '虎面'
     ],
     '🐅': [
-        'Tiger',
+        '老虎',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        '動物',
+        '掠食動物',
+        '虎'
     ],
     '🐆': [
-        'Leopard',
+        '花豹',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        '豹',
+        '豹子'
     ],
     '🐴': [
-        'Horse Face',
+        '馬頭',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        '動物',
+        '盛裝馬術',
+        '馬',
+        '馬術'
     ],
     '🐎': [
-        'Horse',
+        '馬',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        '動物',
+        '賽馬',
+        '馬術'
     ],
     '🦄': [
-        'Unicorn',
+        '獨角獸',
         ':unicorn:',
         'Unicorn Face'
     ],
     '🦓': [
-        'Zebra',
+        '斑馬',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        '動物',
+        '條紋'
     ],
     '🦌': [
-        'Deer',
+        '鹿',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        '動物'
     ],
     '🐮': [
-        'Cow Face',
+        '牛頭',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        '牛'
     ],
     '🐂': [
-        'Ox',
+        '公牛',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        '動物',
+        '牛',
+        '金牛座'
     ],
     '🐃': [
-        'Water Buffalo',
+        '水牛',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        '動物',
+        '牛'
     ],
     '🐄': [
-        'Cow',
+        '乳牛',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        '動物',
+        '牛'
     ],
     '🐷': [
-        'Pig Face',
+        '豬頭',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        '豬'
     ],
     '🐖': [
-        'Pig',
+        '豬',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        '動物',
+        '培根',
+        '豬肉'
     ],
     '🐗': [
-        'Boar',
+        '野豬',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        '動物',
+        '豬'
     ],
     '🐽': [
-        'Pig Nose',
+        '豬鼻子',
         ':pig_nose:'
     ],
     '🐏': [
-        'Ram',
+        '公羊',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        '動物',
+        '白羊座',
+        '羊'
     ],
     '🐑': [
-        'Ewe',
+        '綿羊',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        '動物',
+        '毛茸茸',
+        '羊',
+        '羊毛'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        '山羊',
+        ':goat:',
+        '動物',
+        '摩羯座',
+        '羊'
     ],
     '🐪': [
-        'Camel',
+        '單峰駱駝',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        '動物',
+        '駱駝'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        '雙峰駱駝',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        '動物',
+        '雙蜂駱駝',
+        '駱駝'
     ],
     '🦙': [
-        'Llama',
+        '羊駝',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        '動物',
+        '小羊駝',
+        '毛',
+        '羊毛',
+        '羊駝毛',
+        '美野生羊駝'
     ],
     '🦒': [
-        'Giraffe',
+        '長頸鹿',
         ':giraffe:',
         'Giraffe Face'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        '大象',
+        ':elephant:',
+        '象'
     ],
     '🦏': [
-        'Rhinoceros',
+        '犀牛',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        '動物'
     ],
     '🦛': [
-        'Hippopotamus',
+        '河馬',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        '動物'
     ],
     '🐭': [
-        'Mouse Face',
+        '老鼠頭',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        '動物',
+        '耗子',
+        '鼠'
     ],
     '🐁': [
-        'Mouse',
+        '小老鼠',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        '動物',
+        '耗子',
+        '鼠'
     ],
     '🐀': [
-        'Rat',
+        '老鼠',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        '動物',
+        '耗子',
+        '鼠'
     ],
     '🐹': [
-        'Hamster',
+        '倉鼠',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        '寵物鼠'
     ],
     '🐰': [
-        'Rabbit Face',
+        '兔子頭',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        '兔',
+        '兔子臉',
+        '動物'
     ],
     '🐇': [
-        'Rabbit',
+        '兔子',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        '兔',
+        '動物'
     ],
     '🐿️': [
-        'Chipmunk',
+        '松鼠',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        '花栗鼠'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        '刺蝟',
+        ':hedgehog:',
+        '多刺'
     ],
     '🦇': [
-        'Bat',
+        '蝙蝠',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        '吸血'
     ],
     '🐻': [
-        'Bear',
+        '熊',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        '動物',
+        '熊面'
     ],
     '🐨': [
-        'Koala',
+        '無尾熊',
         ':koala:',
         'Koala Face'
     ],
     '🐼': [
-        'Panda',
+        '熊貓',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        '貓熊'
     ],
     '🦘': [
-        'Kangaroo',
+        '袋鼠',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        '動物',
+        '小袋鼠',
+        '有袋動物',
+        '有袋目',
+        '澳洲',
+        '跳'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        '獾',
+        ':badger:',
+        '動物',
+        '糾纏',
+        '蜜獾'
     ],
     '🦃': [
-        'Turkey',
+        '火雞',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        '感恩節'
     ],
     '🐔': [
-        'Chicken',
+        '雞',
         ':chicken:',
-        'Hen'
+        'Hen',
+        '動物'
     ],
     '🐓': [
-        'Cock',
+        '公雞',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        '動物',
+        '雞'
     ],
     '🐣': [
-        'Hatching Chick',
+        '小雞破蛋',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        '孵化'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        '蛋',
+        ':egg:',
+        '雞蛋',
+        '食物'
     ],
     '🐤': [
-        'Baby Chick',
+        '小雞的臉',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        '小雞'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        '小雞',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        '正面小雞'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        '鳥',
+        ':bird:',
+        '動物',
+        '鳥類學'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        '企鵝',
+        ':penguin:',
+        '南極'
     ],
     '🕊️': [
-        'Dove',
+        '飛鳥',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        '和平鴿',
+        '鳥',
+        '鴿子'
     ],
     '🦅': [
-        'Eagle',
+        '老鷹',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        '動物',
+        '鳥'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        '鴨子',
+        ':Duck:',
+        '鳥',
+        '鴨'
     ],
     '🦢': [
-        'Swan',
+        '天鵝',
         ':swan:',
-        ':white:'
+        ':white:',
+        '動物',
+        '小天鵝',
+        '醜小鴨',
+        '鳥'
     ],
     '🦉': [
-        'Owl',
+        '貓頭鷹',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        '動物',
+        '智慧',
+        '有智慧',
+        '貓頭應',
+        '鳥'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        '孔雀',
+        ':peacock:',
+        '動物',
+        '孔雀開屏',
+        '賣弄',
+        '雌孔雀',
+        '驕傲',
+        '鳥'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        '鸚鵡',
+        ':parrot:',
+        '海盜',
+        '說話',
+        '講話',
+        '鳥'
     ],
     '🐸': [
-        'Frog',
+        '青蛙',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        '蛙'
     ],
     '🐊': [
-        'Crocodile',
+        '鱷魚',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        '動物',
+        '鱷'
     ],
     '🐢': [
-        'Turtle',
+        '烏龜',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        '龜'
     ],
     '🦎': [
-        'Lizard',
+        '蜥蜴',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        '爬行動物'
     ],
     '🐍': [
-        'Snake',
+        '蛇',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        '蛇夫座',
+        '青蛇'
     ],
     '🐲': [
-        'Dragon Face',
+        '龍頭',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        '動物',
+        '神話故事',
+        '龍'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        '龍',
+        ':dragon:',
+        '中國龍',
+        '動物',
+        '權力遊戲'
     ],
     '🦕': [
-        'Sauropod',
+        '蜥腳類恐龍',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        '恐龍',
+        '梁龍',
+        '長頸巨龍',
+        '雷龍'
     ],
     '🦖': [
-        'T-Rex',
+        '暴龍',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        '恐龍',
+        '雷克斯暴龍',
+        '霸王龍'
     ],
     '🐳': [
-        'Spouting Whale',
+        '鯨魚',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        '噴水',
+        '鯨魚噴水'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        '藍鯨',
+        ':whale:',
+        '鯨'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        '海豚',
+        ':dolphin:',
+        '動物'
+    ],
+    '🫍': [
+        '虎鯨',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        '大洋',
+        '大海',
+        '海洋',
+        '鯨',
+        '鯨魚'
     ],
     '🐟': [
-        'Fish',
+        '魚',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        '動物',
+        '雙魚座'
     ],
     '🐠': [
-        'Tropical Fish',
+        '熱帶魚',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        '魚'
     ],
     '🐡': [
-        'Blowfish',
+        '河豚',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        '魚'
     ],
     '🦈': [
-        'Shark',
+        '鯊魚',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        '動物',
+        '魚'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        '章魚',
+        ':octopus:',
+        '八爪魚'
     ],
     '🐚': [
-        'Spiral Shell',
+        '海螺',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        '動物',
+        '螺旋貝殼',
+        '貝殼'
     ],
     '🐌': [
-        'Snail',
+        '蝸牛',
         ':snail:',
         'Slug',
         'Garden Snail'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        '蝴蝶',
+        ':butterfly:',
+        '昆蟲',
+        '美'
     ],
     '🐛': [
-        'Bug',
+        '毛毛蟲',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        '毛蟲'
     ],
     '🐜': [
-        'Ant',
+        '螞蟻',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        '動物',
+        '蟻'
     ],
     '🐝': [
-        'Honeybee',
+        '蜜蜂',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '動物',
+        '春天',
+        '蜂'
     ],
     '🐞': [
-        'Lady Beetle',
+        '瓢蟲',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        '昆蟲'
     ],
     '🦗': [
-        'Cricket',
+        '蟋蟀',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        '直翅目',
+        '蚱蜢',
+        '蟲子'
     ],
     '🕷️': [
-        'Spider',
+        '蜘蛛',
         ':spider:'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        '蠍子',
+        ':scorpion:',
+        '天蠍座',
+        '蠍'
     ],
     '🦟': [
-        'Mosquito',
+        '蚊子',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        '疾病',
+        '病毒',
+        '瘧疾',
+        '發燒',
+        '蟲',
+        '蟲咬',
+        '蟲子'
     ],
     '🦀': [
-        'Crab',
+        '螃蟹',
         ':crab:',
-        ':red:'
+        ':red:',
+        '巨蟹座',
+        '紅蟳',
+        '蟹'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        '龍蝦',
+        ':lobster:',
+        '海鮮',
+        '海鮮濃湯',
+        '濃湯',
+        '爪',
+        '紅龍蝦',
+        '鉗'
     ],
     '🦐': [
-        'Shrimp',
+        '蝦子',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        '甲殼',
+        '蝦',
+        '食物'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        '魷魚',
+        ':squid:',
+        '軟體動物',
+        '食物'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        '猩猩',
+        ':orangutan:',
+        '人猿',
+        '動物',
+        '猴子'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        '樹懶',
+        ':sloth:',
+        '慢',
+        '懶',
+        '懶散'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        '水獺',
+        ':otter:',
+        '好玩',
+        '釣魚'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        '臭鼬',
+        ':skunk:',
+        '臭'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        '野牛',
+        ':bison:',
+        '動物',
+        '水牛',
+        '牧群'
     ],
     '🦣': [
-        'Mammoth',
+        '毛象',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        '動物',
+        '巨大',
+        '猛瑪象',
+        '絕種',
+        '象牙',
+        '長毛象'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        '海狸',
+        ':beaver:',
+        '動物',
+        '水壩',
+        '牙'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        '北極熊',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        '極地',
+        '熊',
+        '白色'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        '渡渡鳥',
+        ':dodo:',
+        '動物',
+        '巨鳥',
+        '模里西斯',
+        '絕種',
+        '鳥'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        '海豹',
+        ':seal:',
+        '動物',
+        '海洋',
+        '海獅'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        '甲蟲',
+        ':beetle:',
+        '動物',
+        '昆蟲',
+        '蟲',
+        '金龜子'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        '蟑螂',
+        ':cockroach:',
+        '動物',
+        '噁心',
+        '小強',
+        '昆蟲'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        '蒼蠅',
+        ':fly:',
+        '動物',
+        '昆蟲',
+        '腐爛',
+        '舌蠅',
+        '馬蠅'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        '蠕蟲',
+        ':worm:',
+        '動物',
+        '寄生蟲',
+        '環節動物',
+        '蚯蚓',
+        '蟲'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        '紅鶴',
+        ':flamingo:',
+        '熱帶',
+        '鮮豔'
     ],
     '🪹': [
-        'Empty Nest',
+        '空巢',
         ':empty_nest:',
         'Birds',
-        'usiter'
+        'usiter',
+        '家',
+        '樹枝',
+        '築巢',
+        '鳥巢'
     ],
     '🪺': [
-        'Nest with Eggs',
+        '有蛋的巢',
         ':nest_with_eggs:',
         'Birds',
-        'usiter'
+        'usiter',
+        '樹枝',
+        '築巢',
+        '蛋',
+        '鳥',
+        '鳥巢'
     ],
     '🫏': [
-        'Donkey',
+        '驢',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        '傻子',
+        '動物',
+        '哺乳動物',
+        '白癡',
+        '笨蛋',
+        '頑固',
+        '騾',
+        '驢子',
+        '驢子，動物，騾子，驢子，固執，哺乳類'
     ],
     '🫎': [
-        'Moose',
+        '麋鹿',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        '動物',
+        '哺乳動物',
+        '駝鹿',
+        '麋',
+        '麋鹿，動物，角，駝鹿，麋，哺乳類'
     ],
     '🪿': [
-        'Goose',
+        '鵝',
         ':goose:',
-        ':white:'
+        ':white:',
+        '傻瓜',
+        '呆子',
+        '家禽',
+        '愚蠢',
+        '糊塗',
+        '飛禽',
+        '鳥',
+        '鵝，傻，鴨，雄鵝，鵝群，鴨群，家禽，鳥，動物',
+        '鵝叫聲'
     ],
     '🪼': [
-        'Jellyfish',
+        '水母',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        '好痛',
+        '果凍',
+        '果醬',
+        '水母，海洋，觸鬚，蜉蝣生物，水族館，海，海洋，海洋生物，螫，動物',
+        '海生',
+        '灼痛感',
+        '無脊椎動物',
+        '蜇人',
+        '針刺'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        '黑鳥',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        '渡鴉',
+        '烏鴉',
+        '烏鴉，喙，渡鴉，黑色，鴉叫聲，呱呱，鳥，動物',
+        '白嘴鴉',
+        '鳥',
+        '黑'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        '鳳凰',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        '上升',
+        '不死',
+        '幻想',
+        '榮耀',
+        '浴火重生',
+        '火鳥',
+        '燃燒',
+        '轉變',
+        '重生'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        '丘比特',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        '愛',
+        '愛神的箭',
+        '戀愛'
     ],
     '💝': [
-        'Heart with Ribbon',
+        '愛的禮物',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        '情人節',
+        '送你一顆心'
     ],
     '💖': [
-        'Sparkling Heart',
+        '開心',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        '吻',
+        '放閃',
+        '晚安',
+        '閃亮'
     ],
     '💗': [
-        'Growing Heart',
+        '心動',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        '心撲通跳',
+        '我愛你',
+        '緊張'
     ],
     '💓': [
-        'Beating Heart',
+        '心跳',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        '心',
+        '愛',
+        '愛心跳動'
     ],
     '💞': [
-        'Revolving Hearts',
+        '心之舞',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        '我愛你',
+        '舞動的心',
+        '週年紀念'
     ],
     '💕': [
-        'Two Hearts',
+        '心心相印',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        '我愛你',
+        '相愛'
     ],
     '💟': [
-        'Heart Decoration',
+        '心在框框裡',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        '心在框框裏',
+        '心型',
+        '我愛你',
+        '紫心'
     ],
     '❣️': [
-        'Heart Exclamation',
+        '心嘆號',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        '心型驚嘆號'
     ],
     '💔': [
-        'Broken Heart',
+        '心碎',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        '破碎的心'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        '療心',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        '健康',
+        '恢復',
+        '療傷'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        '火熱的心',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        '奉獻',
+        '心型',
+        '愛',
+        '慾望'
     ],
     '❤️': [
-        'I Love You',
+        '愛心',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        '心型'
     ],
     '🧡': [
-        'Orange Heart',
+        '橘心',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        '心型',
+        '橘色',
+        '橘色心'
     ],
     '💛': [
-        'Yellow Heart',
+        '黃心',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        '心型',
+        '愛',
+        '我愛你'
     ],
     '💚': [
-        'Green Heart',
+        '綠心',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        '心型',
+        '我愛你'
     ],
     '💙': [
-        'Blue Heart',
+        '藍心',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '心型'
     ],
     '💜': [
-        'Purple Heart',
+        '紫心',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        '心型',
+        '愛',
+        '我愛你'
     ],
     '🖤': [
-        'Black Heart',
+        '黑心',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        '心',
+        '邪惡',
+        '黑'
     ],
     '🤍': [
-        'White Heart',
+        '白心',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        '心',
+        '愛心',
+        '白',
+        '白色'
     ],
     '🤎': [
-        'Brown Heart',
+        '褐心',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        '咖啡色',
+        '心',
+        '愛心',
+        '褐',
+        '褐色'
     ],
     '🩷': [
-        'Pink Heart',
+        '粉紅心',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        '可愛',
+        '喜歡',
+        '心型',
+        '愛',
+        '粉紅',
+        '粉紅，愛，可愛，甜蜜，可愛的，特殊，心情，心，喜歡'
     ],
     '🩵': [
-        'Light Blue Heart',
+        '淺藍心',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '心型',
+        '淺藍',
+        '淺藍，天蘭，喜歡，心情，心，可愛，愛，特殊，藍綠',
+        '藍綠',
+        '青綠'
     ],
     '🩶': [
-        'Grey Heart',
+        '灰色愛心',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '心型',
+        '暗灰色',
+        '灰',
+        '灰色，特殊，心情，愛心，愛，銀色',
+        '石板色',
+        '銀'
     ],
     '💯': [
-        'Hundred Points',
+        '滿分',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        '100分',
+        '絕對'
     ],
     '💬': [
-        'Speech Balloon',
+        '對話框',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        '泡泡框',
+        '簡訊',
+        '輸入',
+        '輸入氣球'
     ],
     '💭': [
-        'Thought Balloon',
+        '心聲對話框',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        '對話框'
     ],
     '💤': [
-        'Zzz',
+        '睡著',
         ':zzz:',
         'Bedtime',
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'zz',
+        '想睡',
+        '打呼',
+        '滑稽',
+        '睡了',
+        '累癱了'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        '黑桃',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        '撲克牌',
+        '紙牌',
+        '花色'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        '紅心',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        '紙牌'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        '方塊',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        '牌局',
+        '紙牌',
+        '鑽石'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        '梅花',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        '紙牌'
     ],
     '🏧': [
-        'ATM Sign',
+        '提款機',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
         ':blue:'
     ],
     '🎧': [
-        'Headphone',
+        '耳機',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        '聲音',
+        '音樂'
     ],
     '🎵': [
-        'Musical Note',
+        '音符',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        '音樂'
     ],
     '🎶': [
-        'Musical Notes',
+        '樂符',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        '音樂'
     ],
     '🔔': [
-        'Bell',
+        '鈴鐺',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        '下課',
+        '鐘聲'
     ],
     '🔕': [
-        'Bell with Slash',
+        '靜音',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        '無聲'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        '喇叭',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        '低音量'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        '低音量',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        '中音',
+        '喇叭'
     ],
     '🔊': [
-        'Speaker High Volume',
+        '高音量',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        '喇叭',
+        '揚聲器',
+        '聲音'
     ],
     '🔇': [
-        'Muted Speaker',
+        '關掉喇叭',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        '關掉聲音',
+        '静音'
     ],
     '📢': [
-        'Loudspeaker',
+        '大聲公',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        '喇叭'
     ],
     '⛔': [
-        'No Entry',
+        '禁止進入',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        '禁止通行',
+        '禁行'
     ],
     '🚫': [
-        'Prohibited',
+        '禁止通行',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,58 +5872,66 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        '禁止',
+        '禁止進入'
     ],
     '🚳': [
-        'No Bicycles',
+        '禁行自行車',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        '禁止通行'
     ],
     '🚭': [
-        'No Smoking',
+        '禁止吸煙',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '禁煙'
     ],
     '🚯': [
-        'No Littering',
+        '禁止亂丟垃圾',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '請勿亂丟垃圾'
     ],
     '🚱': [
-        'Non-Potable Water',
+        '非飲用水',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        '不得生飲'
     ],
     '🚷': [
-        'No Pedestrians',
+        '禁止行人通行',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        '禁止通行'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        '未成年人不宜',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        '18 禁'
     ],
     '📵': [
-        'No Mobile Phones',
+        '禁用手機',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
@@ -3771,81 +5940,100 @@ emojis_language[lang][5] = {
         ':black:'
     ],
     '☢️': [
-        'Radioactive',
+        '放射性',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        '標誌',
+        '輻射'
     ],
     '☣️': [
-        'Biohazard',
+        '危害生物',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        '對生物有害'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        '向上箭頭',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '北方',
+        '方向'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        '右上箭頭',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '東北'
     ],
     '➡️': [
-        'Right Arrow Button',
+        '向右箭頭',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '東'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        '右下箭頭',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '東南'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        '向下箭頭',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '南方',
+        '方向'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        '左下箭頭',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '西南'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        '向左箭頭',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '西方'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        '左上箭頭',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        '方向',
+        '西北'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        '上下箭頭',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
@@ -3853,7 +6041,7 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        '左右箭頭',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
@@ -3862,146 +6050,171 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        '向左彎的右箭頭',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        '右轉箭頭'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        '向右彎的左箭頭',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        '左轉箭頭'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        '右上旋轉箭頭',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
         ':blue:'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        '右下旋轉箭頭',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
         ':blue:'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        '順時針方向',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '刷新',
+        '重新載入',
+        '順時針'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        '逆時針',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '倒帶',
+        '再一次',
+        '剪頭'
     ],
     '🔙': [
-        'Back Arrow',
+        '返回',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
         ':black:'
     ],
     '🔚': [
-        'End Arrow',
+        '結束',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
         ':black:'
     ],
     '🔛': [
-        'On! Arrow',
+        'ON',
         ':on_arrow:',
-        'On',
         'On with Exclamation Mark with Left Right Arrow Above',
         ':black:'
     ],
     '🔜': [
-        'Soon Arrow',
+        '馬上',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'OMW',
+        'On my way!',
+        '在路上'
     ],
     '🔝': [
-        'Top Arrow',
+        '置頂',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        '箭頭向上'
     ],
     '🛐': [
-        'Place of Worship',
+        '祈禱',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        '祝禱'
     ],
     '⚛️': [
-        'Atom Symbol',
+        '原子',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        '無神論者'
     ],
     '🕉️': [
-        'Om Symbol',
+        '唵',
         ':om_symbol:',
         'Om',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        '印度教',
+        '梵文'
     ],
     '✡️': [
-        'Star of David',
+        '六芒星',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        '六角星',
+        '大衛之星',
+        '猶太教'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        '法輪',
         ':wheel_of_dharma:',
         'Helm',
         ':purple:'
     ],
     '☯️': [
-        'Yin Yang',
+        '陰陽',
         ':yin_yang:',
         ':purple:'
     ],
     '✝️': [
-        'Latin Cross',
+        '拉丁十字架',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        '十字架',
+        '基督教'
     ],
     '☦️': [
-        'Orthodox Cross',
+        '東正教十字架',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        '十字架',
+        '正教會十字'
     ],
     '☪️': [
-        'Star and Crescent',
+        '伊斯蘭教星月',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        '伊斯蘭教',
+        '星月',
+        '齋戒月'
     ],
     '☮️': [
-        'Peace Symbol',
+        '和平',
         ':peace:',
         'Peace Sign',
         ':purple:'
     ],
     '🕎': [
-        'Menorah',
+        '猶太燭台',
         ':menorah:',
         'Candelabrum',
         'Candles',
@@ -4011,393 +6224,519 @@ emojis_language[lang][5] = {
         ':purple:'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        '六芒星加圓點',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        '六角星',
+        '猶太教'
     ],
     '🪯': [
-        'Khanda',
+        '堪達',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        '印度直劍，印度劍，法器，錫克教，錫克，善業與佩劍得勝，信仰，宗教',
+        '宗教',
+        '錫克教'
+    ],
+    '⏸️': [
+        '暫停',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        '按鈕',
+        '暫停鈕'
+    ],
+    '⏺️': [
+        '錄製',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        '圓',
+        '按鈕'
     ],
     '♈': [
-        'Aries',
+        '牡羊座',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♉': [
-        'Taurus',
+        '金牛座',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♊': [
-        'Gemini',
+        '雙子座',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♋': [
-        'Cancer',
+        '巨蟹座',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♌': [
-        'Leo',
+        '獅子座',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♍': [
-        'Virgo',
+        '處女座',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♎': [
-        'Libra',
+        '天秤座',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♏': [
-        'Scorpio',
+        '天蠍座',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♐': [
-        'Sagittarius',
+        '射手座',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♑': [
-        'Capricorn',
+        '摩羯座',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♒': [
-        'Aquarius',
+        '水瓶座',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '♓': [
-        'Pisces',
+        '雙魚座',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座'
     ],
     '⛎': [
-        'Ophiuchus',
+        '蛇夫座',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        '星座',
+        '蛇夫宮'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        '下一首',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        '下一幕',
+        '按鈕'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        '上一首',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        '最後一首',
+        '前一幕'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        '播放或暫停',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        '按鈕',
+        '暫停'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        '隨機播放',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        '交叉'
     ],
     '🔁': [
-        'Repeat Button',
+        '重複播放',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        '重複',
+        '順時針'
     ],
     '🔂': [
-        'Repeat Single Button',
+        '重複目前單曲',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        '一次',
+        '順時針方向'
     ],
     '▶️': [
-        'Play Button',
+        '播放',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        '右',
+        '按鈕'
     ],
     '◀️': [
-        'Reverse Button',
+        '倒轉',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        '左',
+        '按鈕'
     ],
     '🔼': [
-        'Upwards Button',
+        '向上',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        '按鈕',
+        '紅'
     ],
     '🔽': [
-        'Downwards Button',
+        '向下',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        '按鈕',
+        '紅'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        '向前快轉',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '按鈕'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        '向後快轉',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '按鈕'
     ],
     '⏫': [
-        'Fast Up Button',
+        '快速向上',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '向上箭頭'
     ],
     '⏬': [
-        'Fast Down Button',
+        '快速向下',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        '向下箭頭'
     ],
     '⏹️': [
-        'Stop Button',
+        '停止播放',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        '停止',
+        '按鈕',
+        '方塊'
     ],
     '⏏️': [
-        'Eject Button',
+        '退出',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        '按鈕'
     ],
     '🎦': [
-        'Cinema',
+        '電影院',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        '戲院',
+        '攝影機',
+        '電影'
     ],
     '📶': [
-        'Antenna Bars',
+        '訊號強弱',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        '信號',
+        '訊號格數'
     ],
     '✖️': [
-        'Multiply',
+        '乘',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'x',
+        '乘法',
+        '乘法號',
+        '乘號',
+        '叉',
+        '取消',
+        '打叉',
+        '符號'
     ],
     '➕': [
-        'Plus',
+        '加',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        '加號',
+        '數學',
+        '符號'
     ],
     '➖': [
-        'Minus',
+        '減',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        '數學',
+        '減號',
+        '符號',
+        '負'
     ],
     '➗': [
-        'Divide',
+        '除',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        '數學',
+        '符號',
+        '除法',
+        '除號'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        '粗體等號',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        '數學',
+        '相等',
+        '相等於',
+        '等式',
+        '等於',
+        '答案'
     ],
     '♾️': [
-        'Infinity',
+        '無限大',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        '全體',
+        '永遠',
+        '無限'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        '雙驚嘆號',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        '標點'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        '驚嘆號加問號',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        '標點'
     ],
     '❓': [
-        'Question Mark',
+        '紅色問號',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '問號',
+        '標點'
     ],
     '❔': [
-        'White Question Mark',
+        '白色問號',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '問號',
+        '標點'
     ],
     '❗': [
-        'Exclamation Mark',
+        '紅色驚嘆號',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '標點',
+        '驚嘆號'
     ],
     '❕': [
-        'White Exclamation Mark',
+        '白色驚嘆號',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '標點',
+        '驚嘆號'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        '圓圈',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        '丸',
+        '圓'
     ],
     '☑️': [
-        'Check Box with Check',
+        '勾選',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '勾號',
+        '打勾'
     ],
     '✔️': [
-        'Check Mark',
+        '打勾',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '勾號'
     ],
     '❌': [
-        'Cross Mark',
+        '叉',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        '乘'
     ],
     '✅': [
-        'Check Mark Button',
+        '白色勾勾',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '勾號',
+        '完成',
+        '打勾',
+        '搞定'
     ],
     '❎': [
-        'Cross Mark Button',
+        '叉叉',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        '乘',
+        '叉'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        '按鍵：#',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,107 +6744,150 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        '按鍵'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        '按鍵：*',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        '按鍵'
     ],
     '0️⃣': [
-        'Number 0',
+        '按鍵：0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        '按鍵'
     ],
     '1️⃣': [
-        'Number 1',
+        '按鍵：1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        '一',
+        '按鍵'
     ],
     '2️⃣': [
-        'Number 2',
+        '按鍵：2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        '二',
+        '按鍵'
     ],
     '3️⃣': [
-        'Number 3',
+        '按鍵：3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        '三',
+        '按鍵'
     ],
     '4️⃣': [
-        'Number 4',
+        '按鍵：4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        '四',
+        '按鍵'
     ],
     '5️⃣': [
-        'Number 5',
+        '按鍵：5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        '五',
+        '按鍵'
     ],
     '6️⃣': [
-        'Number 6',
+        '按鍵：6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        '六',
+        '按鍵'
     ],
     '7️⃣': [
-        'Number 7',
+        '按鍵：7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        '七',
+        '按鍵'
     ],
     '8️⃣': [
-        'Number 8',
+        '按鍵：8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        '八',
+        '按鍵'
     ],
     '9️⃣': [
-        'Number 9',
+        '按鍵：9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        '九',
+        '按鍵'
     ],
     '🔟': [
-        'Number 10',
+        '按鍵：10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        '按鍵'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        '大寫字母鍵',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        '大寫',
+        '字母',
+        '輸入'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        '小寫字母鍵',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        '字母',
+        '小寫',
+        '輸入'
     ],
     '🔢': [
-        'Input Numbers',
+        '數字鍵',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        '123',
+        '數字',
+        '輸入'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        '符號鍵',
         ':input_symbols:',
         '符號',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '輸入',
+        '輸入符號'
     ],
     '🔤': [
-        'Input Latin Letters',
+        '拉丁字母鍵',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
@@ -4515,31 +6897,34 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'A型',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        '血型'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'AB型',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        '血型'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'B型',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        '血型'
     ],
     '🆑': [
-        'CL Button',
+        'CL',
         ':cl_button:',
         'Clear',
         'Clear Button',
@@ -4549,7 +6934,7 @@ emojis_language[lang][5] = {
         ':red:'
     ],
     '🆒': [
-        'Cool Button',
+        '酷',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
@@ -4557,7 +6942,7 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🆓': [
-        'Free Button',
+        '免費',
         ':free_button:',
         'Free',
         'Free Sign',
@@ -4565,25 +6950,27 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     'ℹ️': [
-        'Information',
+        '資訊',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        '詢問處'
     ],
     '🆔': [
-        'ID Button',
+        '身分',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        '身份'
     ],
     '🆕': [
-        'New Button',
+        '新',
         ':new_button:',
         'New',
         'New Sign',
@@ -4591,35 +6978,39 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'O型',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        '血型'
     ],
     '🆗': [
-        'OK Button',
+        '好的',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        '可以',
+        '沒問題'
     ],
     '🅿️': [
-        'P Button',
+        'P',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        '停車'
     ],
     '🆘': [
-        'SOS Button',
+        '救命',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +7018,358 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        '求救'
     ],
     '🆙': [
-        'Up! Button',
+        'UP',
         ':up_button:',
         'Level Up',
-        'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        '向上'
     ],
     '🆚': [
-        'Vs Button',
+        '對戰',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'vs',
+        '比'
     ],
     '🆖': [
-        'NG Button',
+        'NG',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        '重來'
     ],
     '🔴': [
-        'Red Circle',
+        '大紅色圓形',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        '圓形',
+        '紅丸'
     ],
     '🟠': [
-        'Orange Circle',
+        '橘色圓形',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        '圓形',
+        '橘色'
     ],
     '🟡': [
-        'Yellow Circle',
+        '黃色圓形',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        '圓形',
+        '黃色'
     ],
     '🟢': [
-        'Green Circle',
+        '綠色圓形',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        '圓形',
+        '綠色'
     ],
     '🔵': [
-        'Blue Circle',
+        '大藍色圓形',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        '圓形',
+        '藍丸'
     ],
     '🟣': [
-        'Purple Circle',
+        '紫色圓形',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        '圓形',
+        '紫色'
     ],
     '🟤': [
-        'Brown Circle',
+        '褐色圓形',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        '咖啡色',
+        '咖啡色方形',
+        '圓形',
+        '褐色'
     ],
     '⚫': [
-        'Black Circle',
+        '黑色圓形',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        '圓形',
+        '黑丸'
     ],
     '⚪': [
-        'White Circle',
+        '白色圓形',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        '圓形',
+        '白丸'
     ],
     '🟥': [
-        'Red Square',
+        '紅色方形',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        '方形',
+        '紅色'
     ],
     '🟧': [
-        'Orange Square',
+        '橘色方形',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        '方形',
+        '橘色'
     ],
     '🟨': [
-        'Yellow Square',
+        '黃色方形',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        '方形',
+        '黃色'
     ],
     '🟩': [
-        'Green Square',
+        '綠色方形',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        '方形',
+        '綠色'
     ],
     '🟦': [
-        'Blue Square',
+        '藍色方形',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        '方形',
+        '藍色'
     ],
     '🟪': [
-        'Purple Square',
+        '紫色方形',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        '方形',
+        '紫色'
     ],
     '🟫': [
-        'Brown Square',
+        '褐色方形',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        '咖啡色',
+        '咖啡色方形',
+        '方形',
+        '褐色'
     ],
     '⬛': [
-        'Black Large Square',
+        '黑色大方塊',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        '方形'
     ],
     '⬜': [
-        'White Large Square',
+        '白色大方塊',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        '方形'
     ],
     '◼️': [
-        'Black Medium Square',
+        '黑色中方塊',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        '方形'
     ],
     '◻️': [
-        'White Medium Square',
+        '白色中方塊',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        '方形',
+        '白色方塊'
     ],
     '◾': [
-        'Black Medium Small Square',
+        '黑色中小型方塊',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        '方形',
+        '黑方塊'
     ],
     '◽': [
-        'White Medium Small Square',
+        '白色中小型方塊',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        '方塊',
+        '方形',
+        '白色小方塊'
     ],
     '▪️': [
-        'Black Small Square',
+        '黑色小方塊',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        '方形',
+        '黑色方塊'
     ],
     '▫️': [
-        'White Small Square',
+        '白色小方塊',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        '方形'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        '菱形加圓點',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        '鑽石'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        '大橙色菱形',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        '大橘色鑽石',
+        '菱形'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        '大藍色菱形',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        '大藍色鑽石',
+        '菱形'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        '小橙色菱形',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        '小橘色鑽石',
+        '菱形'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        '小藍色菱形',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        '菱形'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        '向上紅色三角',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        '三角形'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        '向下紅色三角',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        '三角形'
     ],
     '🔳': [
-        'White Square Button',
+        '白色方按鈕',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        '按鈕',
+        '白色按鈕'
     ],
     '🔲': [
-        'Black Square Button',
+        '黑色方按鈕',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        '按鈕',
+        '方形',
+        '方形按鈕'
     ],
     '©️': [
-        'Copyright',
+        '版權',
         ':copyright:',
         ':c:',
         'Copyright Sign'
     ],
     '®️': [
-        'Registered',
+        '註冊',
         ':registered:',
         ':r:',
         'Registered Sign'
     ],
     '™️': [
-        'Trade Mark',
+        '商標',
         ':trade_mark:',
         ':tm:',
         'Trademark',
         'Trade Mark Sign'
     ],
     '🛅': [
-        'Left Luggage',
+        '寄存行李',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        '寄物',
+        '寄物櫃'
     ],
     '🛄': [
-        'Baggage Claim',
+        '提取行李',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        '行李'
     ],
     '🛃': [
-        'Customs',
+        '海關',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        '打包'
     ],
     '🛂': [
-        'Passport Control',
+        '護照查驗',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        '入出境關卡',
+        '護照'
     ],
     '🛜': [
-        'Wireless',
+        '無線',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        '無線網路，wifi，路由器，連線，熱點，寬頻，網路，智慧型手機，電腦',
+        '網路',
+        '網際網路',
+        '電腦'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        '飲用水',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        '可飲'
     ],
     '🇦': [
         'Letter A',
@@ -5058,25 +7528,30 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        '情書',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        '情人節',
+        '愛的箴言'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        '垃圾桶',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
         'Person With Trash'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        '無障礙空間',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        '行動不便者',
+        '身障人士',
+        '輪椅'
     ],
     '🚹': [
-        'Mens Symbol',
+        '男廁',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
@@ -5085,7 +7560,7 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🚺': [
-        'Womens Symbol',
+        '女廁',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
@@ -5095,247 +7570,282 @@ emojis_language[lang][5] = {
         ':pink:'
     ],
     '🚻': [
-        'Restroom',
+        '洗手間',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        '廁所'
     ],
     '🚼': [
-        'Baby Symbol',
+        '寶寶',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        '嬰兒'
     ],
     '🚾': [
-        'Water Closet',
+        '廁所',
         ':wc:',
         'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        '盥洗室'
     ],
     '⚠️': [
-        'Warning Sign',
+        '警告',
         ':warning_sign:',
         'Alert Symbol',
         ':yellow:'
     ],
     '🚸': [
-        'Children Crossing',
+        '小心兒童',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        '當心兒童',
+        '行人優先'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        '低亮度',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        '微亮'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        '高亮度',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        '明亮'
     ],
     '📳': [
-        'Vibration Mode',
+        '震動模式',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        '震動'
     ],
     '📴': [
-        'Mobile Phone Off',
+        '手機關機',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        '關閉'
     ],
     '〰️': [
-        'Wave',
+        '波浪線',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        '標點',
+        '波浪形'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        '貨幣兌換',
+        ':currency_exchange:',
+        '換匯'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        '貨幣符號',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        '貨幣',
+        '錢'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        '回收',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        '可回收資源'
     ],
     '🔱': [
-        'Trident Emblem',
+        '三叉戟',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        '錨'
     ],
     '📛': [
-        'Name Badge',
+        '名牌',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        '胸牌'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        '日本初學者符號',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'V 型臂章',
+        '新手',
+        '日本初學者'
     ],
     '➰': [
-        'Curly Loop',
+        '日本單環標誌',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        '單環'
     ],
     '➿': [
-        'Double Curly Loop',
+        '日本免費電話標誌',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        '免費電話'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        '歌唱',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        '歌記號'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        '八芒星',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '星號'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        '八角星',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
         ':orange:'
     ],
     '❇️': [
-        'Sparkle',
+        '火花',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '閃亮'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'M',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
         ':blue:'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        '日文KOKO',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        'koko',
+        '日語',
+        '片假名',
+        '這裡'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        '日文服務區',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'sa',
+        '日語',
+        '服務費',
+        '片假名'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        '月',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
-        '月',
-        ':orange:'
+        ':orange:',
+        '月金额'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        '有',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
-        '有',
-        ':orange:'
+        ':orange:',
+        '需付費',
+        '非免費'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        '指',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
-        '指',
-        ':green:'
+        ':green:',
+        '預約保留'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        '得',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
-        '得',
-        ':red:'
+        ':red:',
+        '俗'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        '割',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
-        '割',
         ':red:'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        '無',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
-        '無',
-        ':orange:'
+        ':orange:',
+        '免費'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        '禁',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
-        '禁',
-        ':red:'
+        ':red:',
+        '禁止'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        '可',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        'OK'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        '申',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
-        '申',
-        ':orange:'
+        ':orange:',
+        '申請'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        '合',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
-        '合',
-        ':red:'
+        ':red:',
+        '過',
+        '過關'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        '空的',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
@@ -5343,28 +7853,30 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        '祝',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
         ':red:'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        '秘',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '秘密'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        '營',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        '營業中'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        '滿',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
@@ -5372,41 +7884,53 @@ emojis_language[lang][5] = {
         ':red:'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        '按鈕',
+        ':radio_button:',
+        '圓鈕',
+        '幾何'
     ],
     '🛑': [
-        'Stop Sign',
+        '停止標誌',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        '停止',
+        '八角形',
+        '標誌'
     ],
     '⚕️': [
-        'Medical Symbol',
+        '醫療符號',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        '醫學',
+        '醫療',
+        '醫藥'
     ],
     '🛗': [
-        'Elevator',
+        '電梯',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        '上升',
+        '方便',
+        '貨梯'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        '變性符號',
+        ':transgender_sign:',
+        '變性'
     ],
     '♂️': [
-        'Male Sign',
+        '男',
         ':male_sign:',
         'Man Symbol',
         'Mars Symbol'
     ],
     '♀️': [
-        'Female Sign',
+        '女',
         ':female_sign:',
         'Woman Symbol',
         'Venus Symbol'
@@ -5415,776 +7939,1139 @@ emojis_language[lang][5] = {
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        '葡萄',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        '水果'
     ],
     '🍈': [
-        'Melon',
+        '瓜',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        '哈密瓜',
+        '水果',
+        '甜瓜',
+        '蜜瓜',
+        '香瓜'
     ],
     '🍉': [
-        'Watermelon',
+        '西瓜',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        '水果'
     ],
     '🍊': [
-        'Tangerine',
+        '橘子',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        '水果'
     ],
     '🍋': [
-        'Lemon',
+        '檸檬',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        '水果'
     ],
     '🍌': [
-        'Banana',
+        '香蕉',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        '水果',
+        '鉀'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        '鳳梨',
+        ':pineapple:',
+        '水果',
+        '熱帶水果'
     ],
     '🥭': [
-        'Mango',
-        ':mango:'
+        '芒果',
+        ':mango:',
+        '水果',
+        '熱帶'
     ],
     '🍎': [
-        'Red Apple',
+        '紅蘋果',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        '水果',
+        '蘋果'
     ],
     '🍏': [
-        'Green Apple',
+        '青蘋果',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        '水果',
+        '蘋果'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        '梨子',
+        ':pear:',
+        '水果'
     ],
     '🍑': [
-        'Peach',
+        '桃子',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        '水果'
     ],
     '🍒': [
-        'Cherries',
+        '櫻桃',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        '水果'
     ],
     '🍓': [
-        'Strawberry',
+        '草莓',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        '水果'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        '奇異果',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        '水果',
+        '食物'
     ],
     '🍅': [
-        'Tomato',
+        '番茄',
         ':tomato:',
-        ':red:'
+        ':red:',
+        '水果',
+        '蔬果'
     ],
     '🥥': [
-        'Coconut',
+        '椰子',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        '棕櫚',
+        '鳳梨椰汁蘭姆酒'
     ],
     '🥑': [
-        'Avocado',
+        '酪梨',
         ':avocado:',
-        ':green:'
+        ':green:',
+        '水果',
+        '食物'
     ],
     '🍆': [
-        'Eggplant',
+        '茄子',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        '蔬菜'
     ],
     '🥔': [
-        'Potato',
+        '馬鈴薯',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        '根莖類',
+        '蔬菜',
+        '食物'
     ],
     '🥕': [
-        'Carrot',
+        '胡蘿蔔',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        '根莖類',
+        '紅蘿蔔',
+        '蔬菜',
+        '食物'
     ],
     '🌽': [
-        'Ear of Corn',
+        '玉米',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        '蔬菜'
     ],
     '🌶️': [
-        'Hot Pepper',
+        '辣椒',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        '蔬菜'
     ],
     '🥒': [
-        'Cucumber',
+        '小黃瓜',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        '蔬菜',
+        '食物',
+        '黃瓜'
     ],
     '🥬': [
-        'Leafy Green',
+        '綠葉蔬菜',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        '小白菜',
+        '沙拉',
+        '甘藍菜',
+        '綠色葉菜',
+        '羽衣甘藍',
+        '萵苣',
+        '高麗菜'
     ],
     '🥦': [
-        'Broccoli',
+        '花椰菜',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        '綠花椰菜',
+        '西蘭花',
+        '青花菜'
     ],
     '🍋‍🟩': [
-        'Lime',
+        '萊姆',
         ':lime:',
-        ':green:'
+        ':green:',
+        '果汁',
+        '柑橘、水果、熱帶',
+        '柑橘類',
+        '檸檬',
+        '水果',
+        '清爽',
+        '熱帶',
+        '維他命 C',
+        '酸',
+        '雞尾酒',
+        '食物'
+    ],
+    '🫜': [
+        '根莖類蔬菜',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        '根',
+        '甜菜',
+        '花園',
+        '蔬菜',
+        '蘿蔔'
     ],
     '🍄': [
-        'Mushroom',
+        '蘑菇',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        '蕈類',
+        '香菇'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        '棕色蕈菇',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        '松露',
+        '素食',
+        '菇',
+        '蕈類',
+        '蘑菇',
+        '食物',
+        '食物、真菌、自然、蔬菜',
+        '香菇'
     ],
     '🥜': [
-        'Peanuts',
+        '花生',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        '堅果',
+        '蔬菜',
+        '食物'
     ],
     '🌰': [
-        'Chestnut',
+        '栗子',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        '杏仁'
     ],
     '🍞': [
-        'Bread',
+        '吐司',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        '全穀物',
+        '醣類',
+        '麵包'
     ],
     '🥐': [
-        'Croissant',
+        '可頌',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        '法式',
+        '牛角麵包',
+        '麵包'
     ],
     '🥖': [
-        'Baguette Bread',
+        '法國麵包',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        '法式',
+        '食物',
+        '麵包'
     ],
     '🥨': [
-        'Pretzel',
+        '蝴蝶餅',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        '彎曲',
+        '椒鹽卷餅',
+        '椒鹽捲餅',
+        '盤繞',
+        '糾結'
     ],
     '🥯': [
-        'Bagel',
+        '貝果',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        '早餐',
+        '硬麵包圈',
+        '醬',
+        '麵包'
     ],
     '🥞': [
-        'Pancakes',
+        '鬆餅',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        '煎餅',
+        '薄餅',
+        '食物'
     ],
     '🧀': [
-        'Cheese Wedge',
+        '起士',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        '乳酪'
     ],
     '🍖': [
-        'Meat on Bone',
+        '排骨',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        '帶骨肉'
     ],
     '🍗': [
-        'Poultry Leg',
+        '雞腿',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        '帶骨肉'
     ],
     '🥩': [
-        'Cut of Meat',
+        '肉片',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        '牛扒',
+        '牛排',
+        '紅肉',
+        '羊排',
+        '肉類',
+        '豬排'
     ],
     '🥓': [
-        'Bacon',
+        '培根',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        '肉類',
+        '食物'
     ],
     '🍔': [
-        'Hamburger',
+        '漢堡',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        '漢堡包',
+        '餓了'
     ],
     '🍟': [
-        'French Fries',
+        '薯條',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        '炸薯條',
+        '速食'
     ],
     '🍕': [
-        'Pizza',
+        '披薩',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        '義大利辣肉腸',
+        '起士披薩'
     ],
     '🌭': [
-        'Hot Dog',
+        '熱狗',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        '熱狗堡',
+        '香腸'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        '三明治',
+        ':sandwich:',
+        '麵包'
     ],
     '🌮': [
-        'Taco',
-        ':taco:'
+        '夾餅',
+        ':taco:',
+        '墨西哥夾餅'
     ],
     '🌯': [
-        'Burrito',
+        '捲餅',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        '墨西哥捲餅'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        '薄捲餅',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        '炸豆丸子',
+        '食物'
     ],
     '🍳': [
-        'Cooking',
+        '煎蛋',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        '荷包蛋'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        '淺鍋料理',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        '平底鍋',
+        '料理',
+        '法國砂鍋',
+        '淺鍋',
+        '烤鍋',
+        '烤鍋料理'
     ],
     '🍲': [
-        'Pot of Food',
+        '火鍋',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        '燉菜'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        '碗和湯匙',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        '早餐',
+        '早餐穀物',
+        '湯匙與碗',
+        '燕麥',
+        '粥',
+        '餐具'
     ],
     '🥗': [
-        'Green Salad',
+        '生菜沙拉',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        '沙拉',
+        '生菜',
+        '食物'
     ],
     '🍿': [
-        'Popcorn',
+        '爆米花',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        '看電影'
     ],
     '🧂': [
-        'Salt',
+        '鹽',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        '佐料',
+        '火大',
+        '調味品',
+        '調味瓶'
     ],
     '🥫': [
-        'Canned Food',
+        '罐頭食品',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        '罐頭',
+        '罐頭食物'
     ],
     '🍱': [
-        'Bento Box',
+        '便當',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        '餐盒'
     ],
     '🍘': [
-        'Rice Cracker',
+        '米果',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        '仙貝',
+        '米食'
     ],
     '🍙': [
-        'Rice Ball',
+        '飯糰',
         ':rice_ball:',
         'Onigiri'
     ],
     '🍚': [
-        'Cooked Rice',
+        '米飯',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        '煮熟的米飯',
+        '飯'
     ],
     '🍛': [
-        'Curry Rice',
+        '咖哩飯',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        '飯'
     ],
     '🍜': [
-        'Steaming Bowl',
+        '湯麵',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        '熱麵碗',
+        '筷子',
+        '麵'
     ],
     '🍝': [
-        'Spaghetti',
+        '義大利麵',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        '肉醬麵',
+        '麵'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        '烤地瓜',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        '地瓜'
     ],
     '🍢': [
-        'Oden',
+        '關東煮',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        '海鮮串',
+        '烤肉串'
     ],
     '🍣': [
-        'Sushi',
+        '壽司',
         ':sushi:',
         'Sashimi',
         'Seafood',
         ':pink:'
     ],
     '🍤': [
-        'Fried Shrimp',
+        '天婦羅',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        '炸蝦',
+        '蝦'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        '魚板',
         ':fish_cake_with_swirl:',
         'Fishcake',
         'Pink Swirl'
     ],
     '🥮': [
-        'Moon Cake',
+        '月餅',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        '中秋',
+        '中秋節',
+        '秋天'
     ],
     '🍡': [
-        'Dango',
+        '糥米丸子',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        '丸子串',
+        '糥米丸串'
     ],
     '🥟': [
-        'Dumpling',
+        '水餃',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        '餃子'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        '幸運餅乾',
+        ':fortune_cookie:',
+        '簽餅',
+        '語言'
     ],
     '🥡': [
-        'Takeout Box',
+        '外帶餐盒',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        '中市外賣盒',
+        '外賣',
+        '筷子',
+        '送便當',
+        '送餐',
+        '飯盒'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        '霜淇淋',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        '冰品',
+        '冰淇淋'
     ],
     '🍧': [
-        'Shaved Ice',
+        '刨冰',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        '冰品',
+        '刨'
     ],
     '🍨': [
-        'Ice Cream',
+        '冰淇淋',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        '冰品',
+        '甜品'
     ],
     '🍩': [
-        'Doughnut',
+        '甜甜圈',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        '甜點'
     ],
     '🍪': [
-        'Cookie',
+        '餅乾',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        '巧克力餅乾',
+        '甜點'
     ],
     '🎂': [
-        'Birthday Cake',
+        '生日蛋糕',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        '慶祝',
+        '生日',
+        '生日快樂',
+        '蛋糕'
     ],
     '🍰': [
-        'Shortcake',
+        '蛋糕',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        '甜點'
     ],
     '🧁': [
-        'Cupcake',
+        '杯子蛋糕',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        '杯蛋糕',
+        '烘焙',
+        '甜點',
+        '糕點'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        '派',
+        ':pie:',
+        '一片派',
+        '南瓜派',
+        '糕點',
+        '肉派',
+        '蘋果派',
+        '西點',
+        '餡'
     ],
     '🍫': [
-        'Chocolate Bar',
+        '巧克力',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        '巧克力棒',
+        '巧克力磚'
     ],
     '🍬': [
-        'Candy',
+        '糖',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        '萬聖節',
+        '糖果',
+        '糖果紙'
     ],
     '🍭': [
-        'Lollipop',
+        '棒棒糖',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        '糖果'
     ],
     '🍮': [
-        'Custard',
+        '卡士達',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        '布丁',
+        '甜點'
     ],
     '🍯': [
-        'Honey Pot',
+        '蜂蜜',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        '甜點',
+        '蜂蜜罐'
     ],
     '🍼': [
-        'Baby Bottle',
+        '奶瓶',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        '牛奶'
     ],
     '🥛': [
-        'Glass of Milk',
+        '一杯牛奶',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        '杯',
+        '牛奶',
+        '飲料'
     ],
     '☕': [
-        'Hot Beverage',
+        '熱飲',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        '咖啡',
+        '星巴克',
+        '茶',
+        '飲料'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        '熱茶',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        '無柄茶杯',
+        '茶',
+        '茶杯'
     ],
     '🍶': [
-        'Sake',
+        '清酒',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        '喝清酒',
+        '酒'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        '洋酒',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        '酒'
     ],
     '🍷': [
-        'Wine Glass',
+        '葡萄酒',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        '紅酒',
+        '酒',
+        '酒杯'
     ],
     '🍸': [
-        'Cocktail Glass',
+        '雞尾酒',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        '酒',
+        '酒杯',
+        '馬提尼'
     ],
     '🍹': [
-        'Tropical Drink',
+        '熱帶水果飲料',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        '果汁',
+        '熱帶水果果汁'
     ],
     '🍺': [
-        'Beer Mug',
+        '啤酒',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        '啤酒節',
+        '酒'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        '乾杯吧',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        '乾杯',
+        '碰杯',
+        '酒'
     ],
     '🥂': [
-        'Clinking Glasses',
+        '乾杯',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        '慶祝',
+        '碰杯',
+        '舉杯'
     ],
     '🥃': [
-        'Tumbler Glass',
+        '威士忌杯',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        '威士忌',
+        '烈酒',
+        '玻璃杯',
+        '酒杯'
     ],
     '🥤': [
-        'Cup with Straw',
+        '杯子和吸管',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        '吸管杯',
+        '果汁',
+        '水',
+        '汽水',
+        '飲料',
+        '麥芽飲料'
     ],
     '🥢': [
-        'Chopsticks',
+        '筷子',
         ':chopsticks:'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        '餐具',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '刀叉餐盤',
+        '餐盤'
     ],
     '🍴': [
-        'Fork and Knife',
+        '刀叉',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '午餐',
+        '吃',
+        '吃飯',
+        '好吃',
+        '早餐',
+        '晚餐',
+        '美味',
+        '食物',
+        '餐廳'
     ],
     '🥄': [
-        'Spoon',
+        '湯匙',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '吃',
+        '餐具'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        '大蒜',
+        ':garlic:',
+        '調味',
+        '調味料'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        '洋蔥',
+        ':onion:',
+        '調味',
+        '調味料'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        '格子鬆餅',
+        ':waffle:',
+        '早餐',
+        '楓糖',
+        '無法決定',
+        '猶豫不決',
+        '鐵',
+        '鬆餅'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        '油炸鷹嘴豆餅',
+        ':falafel:',
+        '肉丸',
+        '雪蓮子',
+        '鷹嘴豆'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        '奶油',
+        ':butter:',
+        '乳製品'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        '牡蠣',
+        ':oyster:',
+        '潛水',
+        '珍珠'
     ],
     '🧃': [
-        'Beverage Box',
+        '鋁箔包',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        '吸管',
+        '果汁',
+        '甜',
+        '飲料'
     ],
     '🧉': [
-        'Mate Drink',
+        '瑪黛茶',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        '飲料'
     ],
     '🫒': [
-        'Olive',
+        '橄欖',
         ':olive:',
-        ':green:'
+        ':green:',
+        '食物'
     ],
     '🫐': [
-        'Blueberries',
+        '藍莓',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        '水果',
+        '漿果',
+        '莓',
+        '莓果',
+        '食物'
     ],
     '🫑': [
-        'Bell Pepper',
+        '甜椒',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        '蔬菜',
+        '辣椒',
+        '青椒',
+        '食物'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        '麵餅',
+        ':flatbread:',
+        '印度南餅',
+        '圓麵餅',
+        '扁麵包',
+        '玉米麵包',
+        '糕餅',
+        '薄麵包',
+        '食物',
+        '餅',
+        '麵包'
     ],
     '🫔': [
-        'Tamale',
+        '玉米粉蒸肉',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        '捲餅',
+        '食物',
+        '墨西哥',
+        '墨西哥粽'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        '涮製菜餚',
+        ':fondue:',
+        '乳酪',
+        '巧克力',
+        '滑雪',
+        '瑞士',
+        '融化',
+        '起司',
+        '起司火鍋',
+        '鍋',
+        '食物'
     ],
     '🧋': [
-        'Bubble Tea',
+        '珍珠奶茶',
         ':boba:',
-        'Boba'
+        'Boba',
+        '台灣',
+        '手搖',
+        '珍奶',
+        '珍珠',
+        '茶',
+        '食物',
+        '飲料'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        '冰塊',
+        ':ice_cube:',
+        '冰',
+        '冰山',
+        '冷'
     ],
     '🫘': [
-        'Beans',
+        '豆子',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        '小',
+        '腰子',
+        '豆',
+        '豆類',
+        '食物'
     ],
     '🫗': [
-        'Pouring Liquid',
+        '倒出液體',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        '倒',
+        '倒空',
+        '哎呀',
+        '意外',
+        '水',
+        '流出',
+        '流空',
+        '灑出',
+        '玻璃杯'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        '終點旗',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        '格子旗',
+        '賽車'
     ],
     '🚩': [
-        'Triangular Flag',
+        '三角旗',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
@@ -6192,24 +9079,31 @@ emojis_language[lang][7] = {
         ':red:'
     ],
     '🎌': [
-        'Crossed Flags',
+        '紀念日',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        '半程',
+        '旗',
+        '日本',
+        '盟友'
     ],
     '🏴': [
-        'Black Flag',
+        '黑旗',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        '揮黑旗'
     ],
     '🏳️': [
-        'White Flag',
+        '白旗',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        '搖白旗',
+        '豎白旗'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        '彩虹旗',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,1345 +9112,1622 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        '同志',
+        '跨性別',
+        '雙性'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        '跨性別旗',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        '旗子',
+        '變性'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        '海盜旗',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        '寶藏',
+        '掠奪',
+        '海盜',
+        '骷髏旗'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        '旗子：聯合國',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        '旗子'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        '旗子：歐盟',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        '旗子'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        '旗子：阿森松島',
+        ':ac:',
+        '旗子'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        '旗子：安道爾',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        '旗子'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        '旗子：阿拉伯聯合大公國',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        '旗子'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        '旗子：阿富汗',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        '旗子'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        '旗子：安地卡及巴布達',
+        ':ag:',
+        '旗子'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        '旗子：安奎拉',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        '旗子'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        '旗子：阿爾巴尼亞',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        '旗子'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        '旗子：亞美尼亞',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        '旗子'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        '旗子：安哥拉',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        '旗子'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        '旗子：南極洲',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        '旗子'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        '旗子：阿根廷',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        '旗子'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        '旗子：美屬薩摩亞',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        '旗子'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        '旗子：奧地利',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        '旗子'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        '旗子：澳洲',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        '旗子'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        '旗子：荷屬阿魯巴',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        '旗子'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        '旗子：奧蘭群島',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        '旗子'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        '旗子：亞塞拜然',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        '旗子'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        '旗子：波士尼亞與赫塞哥維納',
+        ':ba:',
+        '旗子'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        '旗子：巴貝多',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        '旗子'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        '旗子：孟加拉',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        '旗子'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        '旗子：比利時',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        '旗子'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        '旗子：布吉納法索',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        '旗子'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        '旗子：保加利亞',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        '旗子'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        '旗子：巴林',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        '旗子'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        '旗子：蒲隆地',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        '旗子'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        '旗子：貝南',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        '旗子'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        '旗子：聖巴瑟米',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        '旗子'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        '旗子：百慕達',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        '旗子'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        '旗子：汶萊',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        '旗子'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        '旗子：玻利維亞',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        '旗子'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        '旗子：荷蘭加勒比區',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        '旗子'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        '旗子：巴西',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        '旗子'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        '旗子：巴哈馬',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        '旗子'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        '旗子：不丹',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        '旗子'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        '旗子：布威島',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        '旗子'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        '旗子：波札那',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        '旗子'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        '旗子：白俄羅斯',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        '旗子'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        '旗子：貝里斯',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        '旗子'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        '旗子：加拿大',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        '旗子'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        '旗子：科克斯（基靈）群島',
+        ':cc:',
+        '旗子'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        '旗子：剛果（金夏沙）',
+        ':cd:',
+        '旗子'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        '旗子：中非共和國',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        '旗子'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        '旗子：剛果（布拉薩）',
+        ':cg:',
+        '旗子'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        '旗子：瑞士',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        '旗子'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        '旗子：象牙海岸',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        '旗子'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        '旗子：庫克群島',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        '旗子'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        '旗子：智利',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        '旗子'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        '旗子：喀麥隆',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        '旗子'
     ],
     '🇨🇳': [
-        'Flag of China',
+        '旗子：中國',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        '旗子'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        '旗子：哥倫比亞',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        '旗子'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        '旗子：克里派頓島',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        '旗子'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        '旗子：哥斯大黎加',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        '旗子'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        '旗子：古巴',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        '旗子'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        '旗子：維德角',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        '旗子'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        '旗子：庫拉索',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        '旗子'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        '旗子：聖誕島',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        '旗子'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        '旗子：賽普勒斯',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        '旗子'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        '旗子：捷克',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        '旗子'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        '旗子：德國',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        '旗子'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        '旗子：迪亞哥加西亞島',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        '旗子'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        '旗子：吉布地',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        '旗子'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        '旗子：丹麥',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        '旗子'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        '旗子：多米尼克',
+        ':dm:',
+        '旗子'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        '旗子：多明尼加共和國',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        '旗子'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        '旗子：阿爾及利亞',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        '旗子'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        '旗子：休達與梅利利亞',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        '旗子'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        '旗子：厄瓜多',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        '旗子'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        '旗子：愛沙尼亞',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        '旗子'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        '旗子：埃及',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        '旗子'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        '旗子：西撒哈拉',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        '旗子'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        '旗子：厄利垂亞',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        '旗子'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        '旗子：衣索比亞',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        '旗子'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        '旗子：西班牙',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        '旗子'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        '旗子：芬蘭',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        '旗子'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        '旗子：斐濟',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        '旗子'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        '旗子：福克蘭群島',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        '旗子'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        '旗子：密克羅尼西亞',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        '旗子'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        '旗子：法羅群島',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        '旗子'
     ],
     '🇫🇷': [
-        'Flag of France',
+        '旗子：法國',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        '旗子'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        '旗子：加彭',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        '旗子'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        '旗子：英國',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        '旗子'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        '旗子：英格蘭',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        '旗子'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        '旗子：威爾斯',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        '旗子'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        '旗子：蘇格蘭',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        '旗子'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        '旗子：格瑞那達',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        '旗子'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        '旗子：喬治亞',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        '旗子'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        '旗子：法屬圭亞那',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        '旗子'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        '旗子：根息',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        '旗子'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        '旗子：迦納',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        '旗子'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        '旗子：直布羅陀',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        '旗子'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        '旗子：格陵蘭',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        '旗子'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        '旗子：甘比亞',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        '旗子'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        '旗子：幾內亞',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        '旗子'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        '旗子：瓜地洛普',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        '旗子'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        '旗子：赤道幾內亞',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        '旗子'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        '旗子：希臘',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        '旗子'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        '旗子：南喬治亞與南三明治群島',
+        ':gs:',
+        '旗子'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        '旗子：瓜地馬拉',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        '旗子'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        '旗子：關島',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        '旗子'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        '旗子：幾內亞比索',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        '旗子'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        '旗子：蓋亞那',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        '旗子'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        '旗子：中國香港特別行政區',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        '旗子'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        '旗子：赫德島及麥唐納群島',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        '旗子'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        '旗子：宏都拉斯',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        '旗子'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        '旗子：克羅埃西亞',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        '旗子'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        '旗子：海地',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        '旗子'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        '旗子：匈牙利',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        '旗子'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        '旗子：加那利群島',
+        ':ic:',
+        '旗子'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        '旗子：印尼',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        '旗子'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        '旗子：愛爾蘭',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        '旗子'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        '旗子：以色列',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        '旗子'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        '旗子：曼島',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        '旗子'
     ],
     '🇮🇳': [
-        'Flag of India',
+        '旗子：印度',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        '旗子'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        '旗子：英屬印度洋領地',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        '旗子'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        '旗子：伊拉克',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        '旗子'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        '旗子：伊朗',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        '旗子'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        '旗子：冰島',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        '旗子'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        '旗子：義大利',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        '旗子'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        '旗子：澤西島',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        '旗子'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        '旗子：牙買加',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        '旗子'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        '旗子：約旦',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        '旗子'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        '旗子：日本',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        '旗子'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        '旗子：肯亞',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        '旗子'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        '旗子：吉爾吉斯',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        '旗子'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        '旗子：柬埔寨',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        '旗子'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        '旗子：吉里巴斯',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        '旗子'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        '旗子：葛摩',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        '旗子'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        '旗子：聖克里斯多福及尼維斯',
+        ':kn:',
+        '旗子'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        '旗子：北韓',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        '旗子'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        '旗子：南韓',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        '旗子'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        '旗子：科威特',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        '旗子'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        '旗子：開曼群島',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        '旗子'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        '旗子：哈薩克',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        '旗子'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        '旗子：寮國',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        '旗子'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        '旗子：黎巴嫩',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        '旗子'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        '旗子：聖露西亞',
+        ':lc:',
+        '旗子'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        '旗子：列支敦斯登',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        '旗子'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        '旗子：斯里蘭卡',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        '旗子'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        '旗子：賴比瑞亞',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        '旗子'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        '旗子：賴索托',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        '旗子'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        '旗子：立陶宛',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        '旗子'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        '旗子：盧森堡',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        '旗子'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        '旗子：拉脫維亞',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        '旗子'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        '旗子：利比亞',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        '旗子'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        '旗子：摩洛哥',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        '旗子'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        '旗子：摩納哥',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        '旗子'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        '旗子：摩爾多瓦',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        '旗子'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        '旗子：蒙特內哥羅',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        '旗子'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        '旗子：法屬聖馬丁',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        '旗子'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        '旗子：馬達加斯加',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        '旗子'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        '旗子：馬紹爾群島',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        '旗子'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        '旗子：北馬其頓',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        '旗子'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        '旗子：馬利',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        '旗子'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        '旗子：緬甸',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        '旗子'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        '旗子：蒙古',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        '旗子'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        '旗子：中國澳門特別行政區',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        '旗子'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        '旗子：北馬利安納群島',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        '旗子'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        '旗子：馬丁尼克',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        '旗子'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        '旗子：茅利塔尼亞',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        '旗子'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        '旗子：蒙哲臘',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        '旗子'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        '旗子：馬爾他',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        '旗子'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        '旗子：模里西斯',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        '旗子'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        '旗子：馬爾地夫',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        '旗子'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        '旗子：馬拉威',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        '旗子'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        '旗子：墨西哥',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        '旗子'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        '旗子：馬來西亞',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        '旗子'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        '旗子：莫三比克',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        '旗子'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        '旗子：納米比亞',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        '旗子'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        '旗子：新喀里多尼亞',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        '旗子'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        '旗子：尼日',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        '旗子'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        '旗子：諾福克島',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        '旗子'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        '旗子：奈及利亞',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        '旗子'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        '旗子：尼加拉瓜',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        '旗子'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        '旗子：荷蘭',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        '旗子'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        '旗子：挪威',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        '旗子'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        '旗子：尼泊爾',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        '旗子'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        '旗子：諾魯',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        '旗子'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        '旗子：紐埃島',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        '旗子'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        '旗子：紐西蘭',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        '旗子'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        '旗子：阿曼',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        '旗子'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        '旗子：巴拿馬',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        '旗子'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        '旗子：秘魯',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        '旗子'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        '旗子：法屬玻里尼西亞',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        '旗子'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        '旗子：巴布亞紐幾內亞',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        '旗子'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        '旗子：菲律賓',
+        ':ph:',
+        '旗子'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        '旗子：巴基斯坦',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        '旗子'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        '旗子：波蘭',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        '旗子'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        '旗子：聖皮埃與密克隆群島',
+        ':pm:',
+        '旗子'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        '旗子：皮特肯群島',
+        ':pn:',
+        '旗子'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        '旗子：波多黎各',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        '旗子'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        '旗子：巴勒斯坦自治區',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        '旗子'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        '旗子：葡萄牙',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        '旗子'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        '旗子：帛琉',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        '旗子'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        '旗子：巴拉圭',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        '旗子'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        '旗子：卡達',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        '旗子'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        '旗子：留尼旺',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        '旗子'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        '旗子：羅馬尼亞',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        '旗子'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        '旗子：塞爾維亞',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        '旗子'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        '旗子：俄羅斯',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        '旗子'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        '旗子：盧安達',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        '旗子'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        '旗子：沙烏地阿拉伯',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        '旗子'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        '旗子：索羅門群島',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        '旗子'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        '旗子：塞席爾',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        '旗子'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        '旗子：蘇丹',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        '旗子'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        '旗子：瑞典',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        '旗子'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        '旗子：新加坡',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        '旗子'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        '旗子：聖赫勒拿島',
+        ':sh:',
+        '旗子'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        '旗子：斯洛維尼亞',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        '旗子'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        '旗子：挪威屬斯瓦巴及尖棉',
+        ':sj:',
+        '旗子'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        '旗子：斯洛伐克',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        '旗子'
+    ],
+    '🇨🇶': [
+        '旗子：薩克島',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        '旗子'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        '旗子：獅子山',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        '旗子'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        '旗子：聖馬利諾',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        '旗子'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        '旗子：塞內加爾',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        '旗子'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        '旗子：索馬利亞',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        '旗子'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        '旗子：蘇利南',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        '旗子'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        '旗子：南蘇丹',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        '旗子'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        '旗子：聖多美普林西比',
+        ':st:',
+        '旗子'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        '旗子：薩爾瓦多',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        '旗子'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        '旗子：荷屬聖馬丁',
+        ':sx:',
+        '旗子'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        '旗子：敘利亞',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        '旗子'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        '旗子：史瓦帝尼',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        '旗子'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        '旗子：特里斯坦達庫尼亞群島',
+        ':ta:',
+        '旗子'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        '旗子：土克斯及開科斯群島',
+        ':tc:',
+        '旗子'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        '旗子：查德',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        '旗子'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        '旗子：法屬南部屬地',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        '旗子'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        '旗子：多哥',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        '旗子'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        '旗子：泰國',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        '旗子'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        '旗子：塔吉克',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        '旗子'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        '旗子：托克勞群島',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        '旗子'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        '旗子：東帝汶',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        '旗子'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        '旗子：土庫曼',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        '旗子'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        '旗子：突尼西亞',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        '旗子'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        '旗子：東加',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        '旗子'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        '旗子：土耳其',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        '旗子'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        '旗子：千里達及托巴哥',
+        ':tt:',
+        '旗子'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        '旗子：吐瓦魯',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        '旗子'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        '旗子：台灣',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        '旗子'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        '旗子：坦尚尼亞',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        '旗子'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        '旗子：烏克蘭',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        '旗子'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        '旗子：烏干達',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        '旗子'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        '旗子：美國本土外小島嶼',
+        ':um:',
+        '旗子'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        '旗子：美國',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        '旗子'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        '旗子：烏拉圭',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        '旗子'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        '旗子：烏茲別克',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        '旗子'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        '旗子：梵蒂岡',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        '旗子'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        '旗子：聖文森及格瑞那丁',
+        ':vc:',
+        '旗子'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        '旗子：委內瑞拉',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        '旗子'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        '旗子：英屬維京群島',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        '旗子'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        '旗子：美屬維京群島',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        '旗子'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        '旗子：越南',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        '旗子'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        '旗子：萬那杜',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        '旗子'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        '旗子：瓦利斯群島和富圖那群島',
+        ':wf:',
+        '旗子'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        '旗子：薩摩亞',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        '旗子'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        '旗子：科索沃',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        '旗子'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        '旗子：葉門',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        '旗子'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        '旗子：馬約特島',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        '旗子'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        '旗子：南非',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        '旗子'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        '旗子：尚比亞',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        '旗子'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        '旗子：辛巴威',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        '旗子'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        '攀岩男子',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
@@ -7564,7 +10735,7 @@ emojis_language[lang][8] = {
         ':man:'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        '攀岩女子',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
@@ -7572,293 +10743,528 @@ emojis_language[lang][8] = {
         ':woman:'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        '攀岩的人',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        '攀岩',
+        '攀岩者',
+        '攀爬',
+        '爬山'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        '賽馬',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        '馬',
+        '騎馬'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        '滑雪者',
+        ':skier:',
+        'ski',
+        'snow',
+        '滑雪'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        '滑雪板',
+        ':snowboarder:',
+        '滑雪'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        '男生打高爾夫',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        '男',
+        '高爾夫'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        '女生打高爾夫',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '高爾夫',
+        '高爾夫練習場'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        '打高爾夫',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        '人物',
+        '小白球',
+        '揮桿',
+        '進洞',
+        '運動',
+        '高爾夫',
+        '高爾夫練習場'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        '男生衝浪',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        '男',
+        '衝浪'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        '女生衝浪',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '衝浪',
+        '衝浪女'
+    ],
+    '🛶': [
+        '獨木舟',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        '船'
+    ],
+    '🛹': [
+        '滑板',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        '直排輪'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        '衝浪',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        '人物',
+        '水上運動',
+        '海',
+        '海灘',
+        '衝浪板',
+        '衝浪者',
+        '運動'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        '男生划船',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        '划船',
+        '男'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        '女生划船',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        '划船',
+        '女'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        '划艇',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        '人物',
+        '划船',
+        '小船',
+        '碧潭',
+        '船槳',
+        '運動'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        '男生游泳',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        '游泳',
+        '男'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        '女生游泳',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        '女',
+        '游泳',
+        '運動'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        '游泳',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        '人物',
+        '泳者',
+        '游泳選手',
+        '自由式',
+        '運動',
+        '鐵人三項'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        '男生打球',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        '球',
+        '男'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        '女生打球',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        '女',
+        '打籃球',
+        '玩彈力球',
+        '球'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        '打球',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        '人物',
+        '比賽',
+        '球',
+        '籃球',
+        '罰球',
+        '運動',
+        '運動員',
+        '運球',
+        '選手'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        '男生舉重',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        '男',
+        '舉重'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        '女生舉重',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        '女',
+        '舉重',
+        '鍛鍊'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        '舉重',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        '人物',
+        '健身',
+        '槓片',
+        '槓鈴',
+        '運動',
+        '重訓',
+        '重量訓練'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        '男自行車手',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        '男',
+        '腳踏車',
+        '自行車',
+        '騎車'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        '女自行車手',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        '女',
+        '腳踏車',
+        '自行車',
+        '騎腳踏車',
+        '騎車'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        '騎自行車',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        '單車',
+        '腳踏車',
+        '自由車',
+        '自行車',
+        '自行車騎士',
+        '運動',
+        '鐵馬',
+        '騎登山車',
+        '騎車'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        '男登山車手',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        '男',
+        '登山車'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        '女登山車手',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        '女',
+        '登山車'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        '騎登山車',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        '單車',
+        '登山車',
+        '腳踏車',
+        '自行車',
+        '自行車騎士',
+        '運動',
+        '鐵馬',
+        '騎自行車',
+        '騎車'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        '男生側翻',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        '倒立',
+        '活潑',
+        '筋斗',
+        '翻跟斗',
+        '興奮',
+        '跟斗',
+        '運動',
+        '運動員',
+        '開心',
+        '體操'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        '女生側翻',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        '倒立',
+        '活潑',
+        '筋斗',
+        '翻跟斗',
+        '興奮',
+        '跟斗',
+        '運動',
+        '運動員',
+        '開心',
+        '體操'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        '側翻',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        '倒立',
+        '活潑',
+        '筋斗',
+        '興奮',
+        '跟斗',
+        '運動',
+        '運動員',
+        '開心',
+        '體操'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        '男子摔角',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        '單挑',
+        '拼了',
+        '搏鬥',
+        '摔角',
+        '比賽',
+        '競賽',
+        '角力',
+        '運動員',
+        '釘孤枝'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        '女子摔角',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        '單挑',
+        '拼了',
+        '搏鬥',
+        '摔角',
+        '比賽',
+        '競賽',
+        '角力',
+        '運動員',
+        '釘孤枝'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        '摔角手',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        '單挑',
+        '拼了',
+        '搏鬥',
+        '摔角',
+        '比賽',
+        '競賽',
+        '角力',
+        '運動員',
+        '釘孤枝'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        '男生打水球',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        '人物',
+        '水球',
+        '游泳',
+        '男',
+        '運動'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        '女生打水球',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        '人物',
+        '女',
+        '水球',
+        '游泳',
+        '運動'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        '水球運動',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        '人物',
+        '水上',
+        '水球',
+        '游泳',
+        '運動'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        '男生打手球',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        '手球',
+        '男'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        '女生打手球',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        '丟球',
+        '人物',
+        '女',
+        '手球',
+        '扔',
+        '投擲',
+        '接',
+        '運動',
+        '運動員'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        '手球',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        '丟球',
+        '人物',
+        '扔',
+        '投擲',
+        '接',
+        '球類',
+        '運動',
+        '運動員'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        '男生玩雜耍',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        '人物',
+        '多才多藝',
+        '平衡',
+        '男',
+        '表演',
+        '雜耍'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        '女生玩雜耍',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        '多工處理',
+        '女',
+        '雜耍'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        '雜耍',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        '人物',
+        '多才多藝',
+        '平衡',
+        '平衡感',
+        '技藝',
+        '特技',
+        '表演'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        '盤坐男子',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
@@ -7868,7 +11274,7 @@ emojis_language[lang][8] = {
         ':man:'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        '盤坐女子',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
@@ -7878,884 +11284,1250 @@ emojis_language[lang][8] = {
         ':woman:'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        '盤坐',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        '冥想',
+        '打坐',
+        '放鬆',
+        '瑜珈',
+        '盤腿',
+        '蓮花座',
+        '靜坐'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        '男跑者',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        '男',
+        '跑',
+        '馬拉松'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        '女跑者',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '跑',
+        '馬拉松'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        '跑者',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        '人物',
+        '快跑',
+        '移動',
+        '衝',
+        '跑步',
+        '跑過來',
+        '跑馬拉松',
+        '速度'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        '男跑者：面右',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        '男',
+        '男跑者',
+        '跑',
+        '面右',
+        '馬拉松'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        '芭蕾舞者',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        '舞者',
+        '芭蕾'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        '女跑者：面右',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        '女',
+        '女跑者',
+        '跑',
+        '面右',
+        '馬拉松'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        '跑者：面右',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        '人物',
+        '快跑',
+        '移動',
+        '衝',
+        '跑步',
+        '跑者',
+        '跑過來',
+        '跑馬拉松',
+        '速度',
+        '面右'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        '男人跳著舞',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        '佛朗明哥舞',
+        '去跳舞',
+        '探戈',
+        '男',
+        '男舞者',
+        '舞',
+        '莎莎舞',
+        '跳',
+        '跳舞'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        '舞者',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        '佛羅明哥',
+        '女舞者',
+        '探戈',
+        '跳舞',
+        '跳舞去'
     ],
     '🤺': [
-        'Person Fencing',
+        '西洋劍',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        '擊劍',
+        '運動'
     ],
     '🏆': [
-        'Trophy',
+        '獎盃',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '冠軍',
+        '勝利',
+        '獎座',
+        '獲勝',
+        '競賽',
+        '贏了'
     ],
     '🏅': [
-        'Sports Medal',
+        '獎牌',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '獲勝',
+        '金牌'
     ],
     '🥇': [
-        '1st Place Medal',
+        '金牌',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        '冠軍',
+        '第一名'
     ],
     '🥈': [
-        '2nd Place Medal',
+        '銀牌',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        '亞軍',
+        '第二名'
     ],
     '🥉': [
-        '3rd Place Medal',
+        '銅牌',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        '季軍',
+        '第三名'
     ],
     '⚽': [
-        'Football',
+        '足球',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        '球',
+        '運動'
     ],
     '⚾': [
-        'Baseball',
+        '棒球',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        '打球',
+        '球',
+        '運動'
     ],
     '🥎': [
-        'Softball',
+        '壘球',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        '低手',
+        '手套',
+        '球',
+        '運動'
     ],
     '🏀': [
-        'Basketball',
+        '籃球',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        '球'
     ],
     '🏐': [
-        'Volleyball',
+        '排球',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        '球',
+        '球賽'
     ],
     '🏈': [
-        'American Football',
+        '美式足球',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        '球',
+        '超級盃'
     ],
     '🏉': [
-        'Rugby Football',
+        '橄欖球',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        '球',
+        '美式足球'
     ],
     '🎾': [
-        'Tennis',
+        '網球',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        '球',
+        '球拍',
+        '運動'
     ],
     '🥏': [
-        'Flying Disk',
+        '飛盤',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        '極限'
     ],
     '🎳': [
-        'Bowling',
+        '保齡球',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        '全倒',
+        '球'
     ],
     '🏏': [
-        'Cricket',
+        '板球',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        '球'
     ],
     '🏑': [
-        'Field Hockey',
+        '曲棍球',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        '曲棍球桿',
+        '球'
     ],
     '🏒': [
-        'Ice Hockey',
+        '冰上曲棍球',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        '球'
     ],
     '🥍': [
-        'Lacrosse',
+        '袋棍球',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        '得分',
+        '球',
+        '球桿',
+        '球棍',
+        '運動',
+        '長曲棍球'
     ],
     '🏓': [
-        'Ping Pong',
+        '桌球',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        '乒乒',
+        '乒乓',
+        '乒乓球',
+        '球',
+        '球拍'
     ],
     '🏸': [
-        'Badminton',
+        '羽毛球',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        '球',
+        '羽球'
     ],
     '🥊': [
-        'Boxing Glove',
+        '拳擊手套',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        '手套',
+        '拳擊',
+        '競技',
+        '運動'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        '道服',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        '柔道',
+        '武術',
+        '空手道',
+        '競技',
+        '跆拳道',
+        '運動'
     ],
     '⛳': [
-        'Flag in Hole',
+        '高爾夫',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        '旗桿'
     ],
     '⛸️': [
-        'Ice Skate',
+        '溜冰鞋',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        '溜冰',
+        '滑冰'
     ],
     '🎣': [
-        'Fishing',
+        '釣魚',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        '釣竿',
+        '釣魚竿'
     ],
     '🎽': [
-        'Running Shirt',
+        '運動服',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        '運動',
+        '運動衫',
+        '飾帶'
     ],
     '🎿': [
-        'Skis',
+        '滑雪',
         ':skis:',
         'Skiing',
         'Boot'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        '雪橇',
+        ':sled:',
+        '平底雪橇',
+        '滑雪橇'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        '冰石壺',
+        ':curling_stone:',
+        '冰上溜石',
+        '冰壺',
+        '石塊',
+        '石頭',
+        '遊戲'
     ],
     '🎯': [
-        'Direct Hit',
+        '命中',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        '正中紅心'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        '撞球',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        '八',
+        '八號球',
+        '球'
     ],
     '🎮': [
-        'Video Game Controller',
+        '電玩',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        '遙控器',
+        '電動'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        '卒',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        '戰略',
+        '棋子',
+        '鬥智'
     ],
     '🏹': [
-        'Bow and Arrow',
+        '弓箭',
         ':arch:',
-        'Arch'
+        'Arch',
+        '射手',
+        '射手座',
+        '射箭'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        '球門',
+        ':goal_net:',
+        '球網',
+        '運動'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        '紅中',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        '麻將'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        '花牌',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        '花鬥'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        '蒸汽火車',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        '火車'
     ],
     '🚃': [
-        'Railway Car',
+        '有軌電車',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        '軌道電車'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        '高鐵',
+        ':high_speed_train:',
+        '新幹線',
+        '火車'
     ],
     '🚅': [
-        'Bullet Train',
+        '高鐡車頭',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        '子彈列車',
+        '火車',
+        '高鐵'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        '火車',
+        ':train:',
+        '到站',
+        '鐵道'
     ],
     '🚇': [
-        'Underground',
+        '地鐵',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        '捷運'
     ],
     '🚈': [
-        'Light Rail',
+        '輕軌',
         ':light_rail:',
-        'Train'
+        'Train',
+        '抵達',
+        '捷運',
+        '火車',
+        '鐵道'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        '路面電車',
+        ':tram:',
+        '捷運',
+        '軌道電車'
     ],
     '🚝': [
-        'Monorail',
+        '單軌',
         ':monorail:',
-        'Train'
+        'Train',
+        '火車'
     ],
     '🚞': [
-        'Mountain Railway',
+        '山區鐵路',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        '火車'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        '電纜車',
+        ':tram_car:',
+        '電車'
     ],
     '🚌': [
-        'Bus',
+        '公車',
         ':bus:',
-        'Coach'
+        'Coach',
+        '公共汽車'
     ],
     '🚍': [
-        'Oncoming Bus',
+        '公共汽車',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        '公車'
     ],
     '🚎': [
-        'Trolleybus',
+        '無軌電車',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        '公車',
+        '電動巴士'
     ],
     '🚐': [
-        'Minibus',
+        '小型巴士',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        '小巴'
     ],
     '🚑': [
-        'Ambulance',
+        '救護車',
         ':ambulance:'
     ],
     '🚒': [
-        'Fire Engine',
+        '消防車',
         ':fire_engine:',
         'Fire Department',
         'Fire Truck'
     ],
     '🚓': [
-        'Police Car',
+        '警車',
         ':police_car:',
         'Cop Car',
         'Side Of Police Car'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        '警察車',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        '警車'
     ],
     '🚕': [
-        'Taxi',
+        '計程車',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        '小黃'
     ],
     '🚖': [
-        'Taxi',
+        '小黃',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        '優步',
+        '計程車'
     ],
     '🚗': [
-        'Automobile',
+        '汽車',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        '轎車'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        '轎車',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        '汽車'
     ],
     '🚚': [
-        'Delivery Truck',
+        '貨車',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        '卡車'
     ],
     '🚛': [
-        'Articulated Lorry',
+        '卡車',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        '貨車'
     ],
     '🚜': [
-        'Tractor',
+        '拖弋機',
         ':tractor:',
-        'Farm'
+        'Farm',
+        '拖拉機'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        '皮卡車',
+        ':pickup_truck:',
+        '交通工具',
+        '卡車',
+        '敞篷小貨車',
+        '汽車',
+        '皮卡',
+        '貨卡'
     ],
     '🏎️': [
-        'Racing Car',
+        '賽車',
         ':racing_car:',
         'F1',
         'Formula One',
         'Race Car'
     ],
     '🏍️': [
-        'Motorbike',
+        '機車',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        '摩托車'
     ],
     '🛵': [
-        'Motor Scooter',
+        '摩托車',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        '機車'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        '嘟嘟車',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        '電動式人力車'
     ],
     '🚲': [
-        'Bicycle',
+        '自行車',
         ':bike:',
-        'Bike'
+        'Bike',
+        '腳踏車'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        '滑板車',
+        ':kick_scooter:',
+        '滑行'
     ],
     '⛵': [
-        'Sailboat',
+        '帆船',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        '遊艇'
     ],
     '🚤': [
-        'Speedboat',
+        '快艇',
         ':speedboat:',
         'Motorboat',
         'Powerboat'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        '客船',
+        ':passenger_ship:',
+        '客輪',
+        '船'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        '渡輪',
+        ':ferry:',
+        '客船',
+        '船'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        '汽艇',
+        ':motor_boat:',
+        '船'
     ],
     '🚢': [
-        'Cruise Ship',
+        '船',
         ':cruise_ship:'
     ],
     '✈️': [
-        'Airplane',
+        '飛機',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        '噴射機',
+        '旅行'
+    ],
+    '🌁': [
+        '霧',
+        ':foggy:',
+        'Travel',
+        'fog',
+        '天氣'
+    ],
+    '🌉': [
+        '夜橋',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        '夜景',
+        '橋'
+    ],
+    '🚙': [
+        '休旅車',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle'
     ],
     '🛩️': [
-        'Small Airplane',
+        '小飛機',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        '小型飛機',
+        '私人飛機'
     ],
     '🚁': [
-        'Helicopter',
+        '直升機',
         ':helicopter:'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        '懸索鐵路',
+        ':suspension_railway:',
+        '懸掛式單軌鐵路',
+        '懸掛鐵路',
+        '空鐵'
     ],
     '🚠': [
-        'Mountain Cableway',
+        '纜車',
         ':mountain_cableway:'
     ],
     '🚡': [
-        'Aerial Tramway',
+        '空中纜車',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        '纜車'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        '衛星',
+        ':satellite:',
+        '太空'
     ],
     '🚀': [
-        'Rocket',
+        '火箭',
         ':rocket:',
         'Space Shuttle'
     ],
     '🛸': [
-        'Flying Saucer',
+        '飛碟',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        '外太空人',
+        '外星人',
+        '幽浮',
+        '異形'
     ],
     '🚉': [
-        'Train Station',
+        '車站',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        '捷運',
+        '鐵路'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        '公車站',
+        ':bus_stop:',
+        '公車站牌'
     ],
     '🛣️': [
-        'Motorway',
+        '高速公路',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        '公路',
+        '道路'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        '鐵軌',
+        ':railway_track:',
+        '鐵道'
     ],
     '🛫': [
-        'Airplane Departure',
+        '飛機起飛',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        '出境',
+        '登機',
+        '起飛',
+        '飛機'
     ],
     '🛬': [
-        'Airplane Arrival',
+        '飛機著陸',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        '降落'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        '日本',
+        ':map_of_japan:',
+        '日本列島'
     ],
     '⛰️': [
-        'Mountain',
-        ':mountain:'
+        '山',
+        ':mountain:',
+        '山峰'
+    ],
+    '🛘': [
+        '山崩',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        '危險',
+        '土石流',
+        '地震',
+        '山',
+        '岩石',
+        '災難',
+        '雪崩'
     ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        '雪山',
+        ':snow_capped_mountain:',
+        '雪峰'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        '火山',
+        ':volcano:',
+        '火山爆發'
     ],
     '🗻': [
-        'Mount Fuji',
+        '富士山',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        '山峰'
     ],
     '🏕️': [
-        'Camping',
+        '露營',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        '帳篷露營',
+        '露營帳篷'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        '海灘陽傘',
+        ':beach_with_umbrella:',
+        '海灘'
     ],
     '🏜️': [
-        'Desert',
+        '沙漠',
         ':desert:'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        '熱帶小島',
+        ':desert_island:',
+        '沙漠',
+        '沙灘小島'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        '國家公園',
+        ':national_park:',
+        '公園'
     ],
     '🏟️': [
-        'Stadium',
+        '競技場',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        '球場',
+        '運動場',
+        '體育場',
+        '體育館'
     ],
     '🏛️': [
-        'Classical Building',
+        '古典建築',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        '古蹟'
     ],
     '🏗️': [
-        'Building Construction',
+        '施工中',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        '施工'
+    ],
+    '🧱': [
+        '磚塊',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        '泥土',
+        '灰泥',
+        '灰漿',
+        '牆',
+        '牆壁',
+        '磚'
     ],
     '🏘️': [
-        'Houses Buildings',
+        '房屋建築',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        '屋舍'
     ],
     '🏚️': [
-        'Derelict House Building',
+        '廢墟',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        '荒宅'
     ],
     '🏠': [
         'usiter',
         ':home:',
-        'House Building'
+        'House Building',
+        '家',
+        '房子',
+        '郊區'
     ],
     '🏡': [
-        'House With Garden',
+        '別墅',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        '家',
+        '有庭院的家',
+        '郊區'
     ],
     '🏢': [
-        'Office Building',
+        '辦公大樓',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        '市區',
+        '都市',
+        '高樓大廈'
     ],
     '🏣': [
-        'Japanese Post Office',
+        '日本郵局',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        '郵局'
     ],
     '🏤': [
-        'Post Office',
+        '歐洲郵局',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        '郵局'
     ],
     '🏥': [
-        'Hospital',
+        '醫院',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        '醫生',
+        '醫療',
+        '醫藥'
     ],
     '🏦': [
-        'Bank',
+        '銀行',
         ':bank:',
         'BK',
         'Bakkureru',
-        'Bank Branch',
-        'Bakkureru'
+        'Bank Branch'
     ],
     '🏨': [
-        'Hotel',
+        '旅館',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        '飯店'
     ],
     '🏩': [
-        'Love Hotel',
+        '賓館',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        '汽車旅館'
     ],
     '🏪': [
-        'Convenience Store',
+        '便利商店',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24 小時便利店'
     ],
     '🏫': [
-        'School',
+        '學校',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        '校舍'
     ],
     '🏬': [
-        'Department Store',
+        '百貨公司',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        '購物商場'
     ],
     '🏭': [
-        'Factory',
+        '工廠',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        '廠房'
     ],
     '🏯': [
-        'Japanese Castle',
+        '日式城堡',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        '城堡'
     ],
     '🏰': [
-        'European Castle',
+        '歐式城堡',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        '城堡'
     ],
     '💒': [
-        'Church Heart',
+        '婚禮',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        '教堂婚禮'
     ],
     '🗼': [
-        'Tokyo Tower',
+        '東京鐵塔',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        '鐵塔'
     ],
     '🗽': [
-        'Statue of Liberty',
+        '自由女神',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        '紐約',
+        '自由女神像'
     ],
     '⛪': [
-        'Church Building',
+        '教堂',
         ':church_building:',
-        'Cross'
+        'Cross',
+        '十字架',
+        '基督教'
     ],
     '🕌': [
-        'Mosque',
+        '清真寺',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        '伊斯蘭建築'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        '印度廟',
+        ':hindu_temple:',
+        '印度',
+        '廟'
     ],
     '🕍': [
-        'Synagogue',
+        '猶太教堂',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        '教堂',
+        '猶太教'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        '神社',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        '宗教',
+        '鳥居'
     ],
     '🕋': [
-        'Kaaba',
+        '天房',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        '伊斯蘭建築',
+        '朝覲'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        '都市風景',
+        ':cityscape:',
+        '城市',
+        '天際線'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        '遮陽傘',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        '傘'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        '日出',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        '黎明'
     ],
     '🌅': [
-        'Sunrise',
+        '旭日',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        '朝陽'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        '黃昏',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        '建築物',
+        '暮色'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        '夕陽',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        '建築物',
+        '日落'
     ],
     '🌃': [
-        'Night with Stars',
+        '星空',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        '夜晚',
+        '星夜'
     ],
     '🗿': [
-        'Moai',
+        '復活節島',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        '復活島石像'
     ],
     '🌠': [
-        'Shooting Star',
+        '流星',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        '星星',
+        '星空'
     ],
     '🌌': [
-        'Milky Way',
+        '銀河',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        '星空'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        '賞月',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
@@ -8763,127 +12535,159 @@ emojis_language[lang][9] = {
         'Tsukimi'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        '小屋',
+        ':hut:',
+        '圓頂帳篷',
+        '家',
+        '房屋',
+        '茅屋'
     ],
     '🎢': [
-        'Roller Coaster',
+        '雲霄飛車',
         ':roller_coaster:',
         'Rollercoaster',
         'Theme Park'
     ],
     '🛝': [
-        'Playground Slide',
+        '溜滑梯',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        '主題樂園',
+        '玩樂',
+        '遊樂場',
+        '遊玩'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        '手錶',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        '錶'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        '鬧鐘',
+        ':alarm_clock:',
+        '時鐘'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        '碼錶',
+        ':stopwatch:',
+        '時鐘'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        '計時器',
+        ':timer_clock:',
+        '時鐘'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        '座鐘',
+        ':mantelpiece_clock:',
+        '時鐘'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        '指南針',
+        ':compass:',
+        '定向',
+        '導航',
+        '方向',
+        '磁鐵',
+        '羅盤'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        '搖桿',
+        ':joystick:',
+        '操控桿',
+        '電玩'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        '錄音室麥克風',
+        ':studio_microphone:',
+        '錄音室',
+        '麥克風'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        '調整桿',
+        ':level_slider:',
+        '滑桿'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        '控制旋鈕',
+        ':control_knobs:',
+        '旋鈕'
     ],
     '📻': [
-        'Radio',
+        '收音機',
         ':radio:',
         'Digital Radio',
         'Wireless'
     ],
     '📱': [
-        'Mobile Phone',
+        '手機',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        '行動電話',
+        '電話'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        '接電話',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        '手機',
+        '電話'
     ],
     '☎️': [
-        'Black Telephone',
+        '電話',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        '市話'
     ],
     '📞': [
-        'Telephone Receiver',
+        '聽筒',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        '電話'
     ],
     '📟': [
-        'Pager',
+        '呼叫器',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'BB call'
     ],
     '📠': [
-        'Fax Machine',
+        '傳真機',
         ':fax_machine:',
         'Facsimile',
         'Fax'
     ],
     '🔋': [
-        'Battery',
+        '電池',
         ':battery:',
         'AA Battery',
         'Phone Battery'
     ],
     '🔌': [
-        'Electric Plug',
+        '插頭',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        '電力'
     ],
     '💻': [
-        'Laptop',
+        '筆電',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +12695,781 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        '個人電腦',
+        '筆記型電腦'
     ],
     '🖥️': [
-        'Desktop Computer',
+        '電腦',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        '桌上型電腦',
+        '桌機',
+        '顯示器'
     ],
     '🖨️': [
-        'Printer',
+        '印表機',
         ':printer:',
-        'Device'
+        'Device',
+        '列表機'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        '鍵盤',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        '電腦'
     ],
     '🖱️': [
-        'Computer Mouse',
+        '滑鼠',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        '電腦',
+        '電腦滑鼠'
     ],
     '🖲️': [
-        'Trackball',
+        '軌跡球',
         ':trackball:'
     ],
     '💽': [
-        'Computer Disk',
+        '迷你光碟',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        '光碟'
     ],
     '💾': [
-        'Floppy Disk',
+        '磁碟片',
         ':floppy_disk:',
         '3.5″ Disk',
         'Disk'
     ],
     '💿': [
-        'Optical Disk',
+        '光碟',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        '硬碟',
+        '藍光'
     ],
     '📀': [
         'DVD',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        '光碟',
+        '藍光'
     ],
     '🎥': [
-        'Movie Camera',
+        '電影攝影機',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        '寶萊塢',
+        '攝影機',
+        '電影'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        '電影膠卷',
+        ':film_frames:',
+        '影片',
+        '膠卷'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        '電影放映機',
+        ':film_projector:',
+        '影片',
+        '放映機',
+        '電影'
     ],
     '📺': [
-        'Television',
+        '電視',
         ':tv:',
         'TV'
     ],
     '📷': [
-        'Digital Camera',
+        '相機',
         ':digital_camera:'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        '開閃光燈',
+        ':camera_flash:',
+        '帶閃光燈的相機',
+        '拍照'
     ],
     '📹': [
-        'Video Camera',
+        '攝影機',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        '攝錄影機',
+        '錄影'
     ],
     '📼': [
-        'Videocassette',
+        '錄影帶',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        '卡帶'
     ],
     '💳': [
-        'Credit Card',
+        '信用卡',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        '刷卡'
     ],
     '📧': [
-        'E-Mail',
+        '電子郵件',
         ':email:',
-        'Email'
+        'Email',
+        '郵件'
     ],
     '📨': [
-        'Incoming Envelope',
+        '收到郵件',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        '信件',
+        '信封',
+        '接收',
+        '送信',
+        '郵件'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        '寄出郵件',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        '信件',
+        '信封',
+        '發送',
+        '郵件',
+        '電子郵件'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        '寄件匣',
+        ':outbox_tray:',
+        '發信匣'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        '收件匣',
+        ':inbox_tray:',
+        '收信匣'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        '信箱',
+        ':postbox:',
+        '郵件',
+        '郵箱'
     ],
     '📁': [
-        'File Folder',
+        '資料夾',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        '文件夾',
+        '檔案'
     ],
     '📂': [
-        'Open File Folder',
+        '打開資料夾',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        '打開檔案',
+        '檔案',
+        '資料夾'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        '索引隔板',
+        ':card_index_dividers:',
+        '分隔文件夹',
+        '索引卡',
+        '索引板'
     ],
     '📅': [
-        'Calendar',
+        '行事曆',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        '日期'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        '線圈日曆',
+        ':spiral_calendar_pad:',
+        '日曆'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        '日曆',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        '撕日曆',
+        '行事曆'
     ],
     '📈': [
-        'Chart Increasing',
+        '漲',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        '上升',
+        '上漲',
+        '圖表'
     ],
     '📉': [
-        'Chart Decreasing',
+        '跌',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        '下跌',
+        '下降',
+        '圖表',
+        '跌勢'
     ],
     '📊': [
-        'Bar Chart',
+        '圖表',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        '橫條圖',
+        '直方圖'
     ],
     '📌': [
-        'Pushpin',
+        '圖釘',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        '大頭釘'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        '寫字夾板',
+        ':clipboard:',
+        '代辦事項',
+        '筆記'
     ],
     '📍': [
-        'Round Pushpin',
+        '圓圖釘',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        '圓頭大頭針',
+        '圖釘',
+        '大頭針'
     ],
     '📎': [
-        'Paperclip',
+        '迴紋針',
         ':paperclip:',
         'Clippy'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        '直尺',
+        ':straight_ruler:',
+        '尺'
     ],
     '📐': [
-        'Triangular Ruler',
+        '三角尺',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        '尺'
     ],
     '✂️': [
-        'Scissors',
+        '剪刀',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        '剪',
+        '剪切',
+        '工具'
     ],
     '✏️': [
-        'Pencil',
+        '鉛筆',
         ':pencil:',
         'Lead Pencil'
     ],
     '✒️': [
-        'Black Nib',
+        '鋼筆頭',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        '筆尖',
+        '鋼筆'
     ],
     '🖋️': [
-        'Fountain Pen',
+        '鋼筆',
         ':fountain_pen:',
         'Lower Left Fountain Pen'
     ],
     '🖊️': [
-        'Pen',
+        '筆',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        '原子筆'
     ],
     '🖌️': [
-        'Paintbrush',
+        '畫筆',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        '漆刷'
     ],
     '🖍️': [
-        'Crayon',
+        '蠟筆',
         ':crayon:',
         'Lower Left Crayon'
     ],
     '📝': [
-        'Memo',
+        '備忘錄',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        '備註',
+        '媒體',
+        '鉛筆'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        '廢紙簍',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        '字紙簍'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        '衛星天線',
+        ':satellite_antenna:',
+        '外星人',
+        '天線'
     ],
     '🔭': [
-        'Telescope',
+        '望遠鏡',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        '觀測'
     ],
     '🔬': [
-        'Microscope',
+        '顯微鏡',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        '實驗',
+        '實驗室'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        '沒有新郵件',
+        ':open_mailbox_lowered:',
+        '信箱',
+        '郵箱'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        '有新郵件',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        '信箱',
+        '郵箱'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        '無待收郵件',
+        ':closed_mailbox_lowered:',
+        '信箱',
+        '郵箱'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        '有待收郵件',
+        ':closed_mailbox_raised:',
+        '信箱',
+        '郵箱'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        '報紙',
+        ':newspaper:',
+        '新聞'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        '捲好的報紙',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        '報紙',
+        '捲起',
+        '新聞'
     ],
     '📄': [
-        'Page Facing Up',
+        '文件',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        '文書',
+        '文檔'
     ],
     '📜': [
-        'Scroll',
+        '捲軸',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        '文書',
+        '紙張'
     ],
     '📃': [
-        'Page with Curl',
+        '文件檔',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        '捲起的頁面',
+        '文件',
+        '文書'
     ],
     '📓': [
-        'Notebook',
+        '筆記本',
         ':notebook:',
         'Black And White Book'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        '彩色封面的筆記本',
+        ':notebook_decorative_cover:',
+        '筆記本'
     ],
     '📕': [
-        'Closed Book',
+        '合起來的書本',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        '書本'
     ],
     '📖': [
-        'Open Book',
+        '打開來的書本',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        '小說',
+        '書本',
+        '知識',
+        '讀書',
+        '閱讀'
     ],
     '📗': [
-        'Green Book',
+        '綠色的書本',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        '圖書館',
+        '書本'
     ],
     '📘': [
-        'Blue Book',
+        '藍色的書本',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        '書本'
     ],
     '📙': [
-        'Orange Book',
+        '橘色的書本',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        '書本'
     ],
     '📚': [
-        'Books',
+        '書本',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        '書',
+        '書籍'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        '投票箱',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        '票箱'
     ],
     '🗄️': [
-        'File Cabinet',
+        '檔案櫃',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        '歸檔'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        '卡片目錄盒',
+        ':card_file_box:',
+        '卡片',
+        '目錄盒'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        '相連的回紋針',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '回紋針',
+        '相連'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        '腳印',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        '在路上',
+        '裸足',
+        '赤腳',
+        '足跡'
     ],
     '👓': [
-        'Glasses',
+        '眼鏡',
         ':glasses:',
         'Eveyglasses'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        '太陽眼鏡',
+        ':sunglasses:',
+        '暗色',
+        '墨鏡'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        '蛙鏡',
+        ':goggles:',
+        '保護眼睛',
+        '游泳',
+        '潛水',
+        '焊工',
+        '護目鏡'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        '實驗袍',
+        ':lab_coat:',
+        '上衣',
+        '實驗',
+        '實驗服',
+        '科學家',
+        '衣服',
+        '醫生'
     ],
     '👔': [
-        'Necktie',
+        '領帶',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        '工作',
+        '正式'
     ],
     '👕': [
-        'T-Shirt',
+        'T恤',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'T卹',
+        '上衣',
+        '衣服',
+        '襯衫'
     ],
     '👖': [
-        'Jeans',
+        '牛仔褲',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        '丹寧褲',
+        '休閒',
+        '褲子',
+        '週末打扮'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        '圍巾',
+        ':scarf:',
+        '包得緊緊',
+        '圍脖',
+        '好冷',
+        '脖子',
+        '領巾',
+        '頸子',
+        '頸巾'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        '手套',
+        ':gloves:',
+        '手'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        '外套',
+        ':coat:',
+        '冷',
+        '包得緊緊',
+        '夾克',
+        '好冷'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        '襪子',
+        ':socks:',
+        '絲襪'
     ],
     '👗': [
-        'Dress',
+        '洋裝',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        '血拼',
+        '裙子'
     ],
     '👘': [
-        'Kimono',
+        '和服',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        '日本',
+        '舒服'
     ],
     '👙': [
-        'Bikini',
+        '比基尼',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        '三點式',
+        '海灘',
+        '游泳',
+        '游泳池'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        '一件式泳裝',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        '泳衣',
+        '泳裝'
     ],
     '👚': [
-        'Womans Clothes',
+        '女裝',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        '女襯衫',
+        '血拼',
+        '衣服'
     ],
     '👛': [
-        'Purse',
+        '錢包',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        '手提包',
+        '荷包'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        '手提包',
+        ':handbag:',
+        '包包',
+        '血拼'
     ],
     '👝': [
-        'Clutch Bag',
+        '手拿包',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        '包包',
+        '手提包'
     ],
     '🎒': [
-        'Backpack',
+        '書包',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        '肩揹書包',
+        '背包'
     ],
     '👞': [
-        'Mans Shoe',
+        '皮鞋',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        '咖啡色',
+        '血拼',
+        '鞋'
     ],
     '👟': [
-        'Athletic Shoe',
+        '運動鞋',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        '球鞋',
+        '跑鞋',
+        '踢'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        '登山靴',
+        ':hiking_boot:',
+        '健行',
+        '戶外',
+        '背包',
+        '露營',
+        '靴子',
+        '鞋子'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        '平底鞋',
+        ':flat_shoe:',
+        '懶人鞋',
+        '拖鞋',
+        '淺口便鞋',
+        '無帶便鞋',
+        '舒服',
+        '芭蕾舞鞋'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        '高跟鞋',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        '女鞋',
+        '細高跟鞋',
+        '血拼'
     ],
     '👡': [
-        'Womans Sandal',
+        '涼鞋',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        '拖鞋'
     ],
     '👢': [
-        'Womans Boots',
+        '靴子',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        '女靴',
+        '長靴'
     ],
     '👑': [
-        'Crown',
+        '皇冠',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +13477,477 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '后冠',
+        '皇家',
+        '皇族'
     ],
     '👒': [
-        'Hat',
+        '帽子',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        '庭園派對',
+        '淑女帽'
     ],
     '🎩': [
-        'Top Hat',
+        '禮帽',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        '紳士帽',
+        '變魔術',
+        '魔術'
     ],
     '🎓': [
-        'Graduation Cap',
+        '畢業帽',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        '學士帽',
+        '畢業'
     ],
     '🧢': [
-        'Billed Cap',
+        '鴨舌帽',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        '便帽',
+        '大嘴帽',
+        '彎簷帽',
+        '棒球帽',
+        '爸爸帽'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        '工程安全帽',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        '安全帽'
     ],
     '💼': [
-        'Briefcase',
+        '公事包',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        '辦公室'
     ],
     '🎖️': [
-        'Military Medal',
+        '軍事獎章',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        '勳章'
     ],
     '📿': [
-        'Prayer Beads',
+        '項鍊',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        '祈禱',
+        '首飾'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        '黃絲帶',
+        ':reminder_ribbo:',
+        '絲帶'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        '潛水面罩',
+        ':diving_mask:',
+        '水肺',
+        '水肺潛水',
+        '浮潛',
+        '潛水'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        '救生衣',
+        ':safety_vest:',
+        '安全',
+        '緊急狀況',
+        '背心'
     ],
     '🥻': [
-        'Sari',
+        '莎麗服',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        '洋裝',
+        '衣服'
     ],
     '🩲': [
-        'Briefs',
+        '泳褲',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        '一件式',
+        '內衣',
+        '泳裝',
+        '短褲'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        '短泳褲',
+        ':shorts:',
+        '內衣',
+        '泳裝',
+        '泳褲',
+        '短褲',
+        '褲裝'
     ],
     '🛼': [
-        'Roller Skate',
+        '輪式溜冰鞋',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        '單排輪',
+        '溜冰',
+        '溜冰鞋',
+        '滑輪',
+        '直排輪',
+        '運動'
     ],
     '🩴': [
-        'Flip Flop',
+        '人字拖',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        '拖鞋',
+        '沙灘涼鞋',
+        '海灘鞋',
+        '涼鞋',
+        '草鞋',
+        '鞋'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        '頭盔',
+        ':military_helmet:',
+        '士兵',
+        '安全帽',
+        '戰爭',
+        '戰鬥',
+        '軍人',
+        '軍隊',
+        '陸軍'
     ],
     '🩰': [
-        'Ballet Shoes',
+        '芭蕾舞鞋',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        '舞',
+        '芭蕾'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        '拐杖',
+        ':crutch:',
+        '助行',
+        '受傷',
+        '手杖',
+        '行動不便',
+        '輔助'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        '揮手',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        '再見',
+        '手',
+        '手勢',
+        '拜拜',
+        '是你嗎',
+        '該走了',
+        '閃人'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        '停止',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        '對外張開五指'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        '豎起手掌',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        '反手',
+        '手',
+        '手掌',
+        '掌',
+        '豎'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        '舉手',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        '手',
+        '招手',
+        '擊掌'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        '你好',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        '瓦肯式敬禮',
+        '生生不息，繁榮昌盛'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'OK 手勢',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'OK',
+        '了解',
+        '好',
+        '手指',
+        '沒問題',
+        '當然'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        '勝利',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'v',
+        '勝利手勢',
+        '耶'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        '祝好運',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        '加油',
+        '好',
+        '祝',
+        '運'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        '愛你手勢',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'ILY',
+        '三指',
+        '愛你',
+        '我愛你',
+        '手'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'ROCK',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        '手指',
+        '搖滾手勢',
+        '搖滾精神',
+        '繼續搖滾'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        '打給我',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        '打',
+        '打電話',
+        '通電話',
+        '電話'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        '捏',
+        ':pinching_hand:',
+        '一點點',
+        '小',
+        '少量',
+        '很少',
+        '手指'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        '左',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        '反手',
+        '手',
+        '手指向左',
+        '指'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        '右',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        '手',
+        '指',
+        '指向右方'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        '上',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        '手',
+        '手指',
+        '手指向上',
+        '指',
+        '食指',
+        '食指向上'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        '下',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        '手',
+        '手指',
+        '指',
+        '指頭向下',
+        '食指向下'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        '注意',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        '提示',
+        '提醒',
+        '食指'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        '中指',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        '比中指'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        '讚',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        'OK',
+        '好棒',
+        '好耶',
+        '我喜歡',
+        '我愛',
+        '拇指',
+        '棒',
+        '正點',
+        '當然'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        '遜',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '不可以',
+        '好爛',
+        '拇指向下'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        '拳頭',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        '團結',
+        '握拳',
+        '舉拳'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        '出拳',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        '拳頭',
+        '擊拳同意',
+        '絕對贊成'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        '握右拳',
+        ':left_fist_bump:',
+        '右',
+        '拳',
+        '握'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        '握左拳',
+        ':right_fist:bump:',
+        '左',
+        '拳',
+        '握',
+        '握拳'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        '捏手指',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        '什麼',
+        '呃',
+        '手勢',
+        '捏',
+        '疑問',
+        '等一下',
+        '耐心',
+        '蛤',
+        '閉嘴'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        '鼓掌',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        '做得好',
+        '恭賀',
+        '拍手',
+        '贊同'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        '歡呼',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +13956,545 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        '慶祝',
+        '舉雙手'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        '攤開手',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        '手',
+        '雙手'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        '雙手掌朝上',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        '合掌向上',
+        '祈禱',
+        '禱告'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        '握手',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        '成交',
+        '手',
+        '握',
+        '講定'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        '感恩',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        '感激',
+        '謝謝',
+        '阿彌陀佛',
+        '雙手合一'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        '寫',
+        ':writing_hand:',
+        '手寫',
+        '書寫',
+        '記錄'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        '向右的手',
+        ':rightwards_hand:',
+        '伸手',
+        '右',
+        '右手',
+        '向右',
+        '手',
+        '握',
+        '握手'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        '向左的手',
+        ':leftwards_hand:',
+        '伸手',
+        '向左',
+        '左',
+        '左手',
+        '手',
+        '握',
+        '握手'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        '手掌向下',
+        ':palm_down_hand:',
+        '手',
+        '打發',
+        '掉了',
+        '掉落',
+        '撿起',
+        '撿起來',
+        '放下',
+        '趕走'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        '手掌向上',
+        ':palm_up_hand:',
+        '不知道',
+        '來',
+        '出示',
+        '召喚',
+        '告訴我',
+        '手',
+        '拿',
+        '接住',
+        '給予',
+        '舉起',
+        '過來'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        '食指和拇指交叉的手',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '<3',
+        '彈響指',
+        '愛',
+        '愛心',
+        '手',
+        '昂貴',
+        '貴的',
+        '錢'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        '食指朝向觀眾',
+        ':index_pointing_at_the_viewer:',
+        '你',
+        '對準',
+        '您',
+        '戳',
+        '手',
+        '手指',
+        '指',
+        '指向'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        '雙手心形',
         ':heart_hands:',
-        'Love'
+        'Love',
+        '<3',
+        '愛',
+        '愛你',
+        '愛心',
+        '手'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        '肌肉',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        '二頭肌',
+        '強壯'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        '腿',
+        ':leg:',
+        '四肢',
+        '曲腿',
+        '腳',
+        '膝蓋',
+        '踢'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        '腳',
+        ':foot:',
+        '腳踝',
+        '跺腳',
+        '踢',
+        '踩'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        '耳朵',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        '傾聽',
+        '聽',
+        '身體部位'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        '鼻子',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        '味道',
+        '氣味',
+        '聞到',
+        '身體部位'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        '戴助聽器的耳朵',
+        ':ear_with_hearing_aid:',
+        '耳聾',
+        '聽障',
+        '行動不便'
     ],
     '🧠': [
-        'Brain',
+        '腦',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        '大腦',
+        '聰明',
+        '腦袋'
     ],
     '🦷': [
-        'Tooth',
+        '牙齒',
         ':tooth:',
-        ':white:'
+        ':white:',
+        '牙醫',
+        '珍珠色',
+        '白色'
     ],
     '👀': [
-        'Eyes',
+        '雙眼',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        '兩隻大眼睛',
+        '看',
+        '窺視',
+        '身體部位'
     ],
     '👁️': [
-        'Eye',
+        '眼睛',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        '單眼',
+        '身體部位'
     ],
     '👅': [
-        'Tongue Out',
+        '舌頭',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        '吸吮',
+        '舔',
+        '身體部位'
     ],
     '👄': [
-        'Mouth',
+        '嘴巴',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        '口紅',
+        '嘴唇',
+        '親吻',
+        '身體部位'
     ],
     '🫦': [
-        'Biting Lip',
+        '咬唇',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        '不舒服',
+        '吻',
+        '嘴唇',
+        '害怕',
+        '性感',
+        '憂慮',
+        '擔憂',
+        '焦慮',
+        '緊張'
     ],
     '🫀': [
-        'Anatomical Heart',
+        '心臟',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        '器官',
+        '心',
+        '心跳',
+        '紅色',
+        '脈搏'
     ],
     '🫁': [
-        'Lungs',
+        '肺',
         ':lungs:',
-        ':red:'
+        ':red:',
+        '呼吸',
+        '器官'
     ],
     '🦾': [
-        'Mechanical Arm',
+        '機械手臂',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '義肢',
+        '行動不便'
     ],
     '🦿': [
-        'Mechanical Leg',
+        '機械腳',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '義肢',
+        '行動不便'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        '指甲油',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        '修指甲',
+        '沒事了',
+        '無聊',
+        '美甲'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        '自拍',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        '拍',
+        '相機',
+        '自'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        '手向右推',
+        ':rightwards_pushing_hand:',
+        '停',
+        '向右',
+        '往右，推，擊掌，阻擋，暫停，停，停止，等等，手，拒絕',
+        '拒絕',
+        '推',
+        '擊掌',
+        '等一下'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        '手向左推',
+        ':leftwards_pushing_hand:',
+        '停',
+        '向左',
+        '往左，推，擊掌，阻擋，暫停，停，停止，等等，手，拒絕',
+        '拒絕',
+        '推',
+        '擊掌',
+        '等一下'
+    ],
+    '🫆': [
+        '指紋',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        '安全',
+        '法醫',
+        '身份'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        '大便',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        '便便',
+        '臭臭'
     ],
     '💋': [
-        'Kiss Mark',
+        '唇印',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        '吻',
+        '性感',
+        '約會',
+        '親親'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        '骨頭',
+        ':bone:',
+        '如願骨',
+        '狗',
+        '骨架'
     ],
     '🧳': [
-        'Luggage',
+        '行李',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        '手提箱',
+        '打包',
+        '旅行',
+        '滑輪行李箱'
     ],
     '🌂': [
-        'Closed Umbrella',
+        '收合的傘',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        '傘',
+        '雨傘'
     ],
     '☂️': [
-        'Umbrella',
+        '雨傘',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        '下雨',
+        '傘'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        '雨中的傘',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        '下雨',
+        '傘'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        '線',
+        ':spool_of_thread:',
+        '線卷',
+        '線軸',
+        '縫紉',
+        '裁縫',
+        '針',
+        '針線'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        '毛線球',
+        ':ball_of_yarn:',
+        '毛線',
+        '球',
+        '編織',
+        '織',
+        '針織',
+        '鉤針',
+        '鉤針編織'
     ],
     '💄': [
-        'Lipstick',
+        '口紅',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        '化妝',
+        '化妝品',
+        '打扮'
     ],
     '💍': [
-        'Ring',
+        '戒指',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        '結婚',
+        '訂婚',
+        '鑽戒',
+        '鑽石',
+        '閃亮'
     ],
     '💎': [
-        'Gem stone',
+        '鑽石',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        '婚禮',
+        '寶石',
+        '訂婚'
     ],
     '💥': [
-        'Collision Symbol',
+        '碰撞',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        '引爆',
+        '炸彈',
+        '爆炸'
     ],
     '💫': [
-        'Dizzy Symbol',
+        '暈頭轉向',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        '星星',
+        '流星',
+        '頭暈目眩'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        '出汗',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        '水珠',
+        '汗',
+        '訓練'
     ],
     '💨': [
-        'Dashing Away',
+        '揚塵而去',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        '放屁'
     ],
     '🌬️': [
-        'Wind Face',
+        '刮風',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        '吹風',
+        '天氣'
     ],
     '🐾': [
-        'Paw Prints',
+        '動物腳印',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        '足跡'
     ],
     '🕸️': [
-        'Spider Web',
+        '蜘蛛網',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        '網狀',
+        '蛛網',
+        '蜘蛛'
     ],
     '🦠': [
-        'Microbe',
+        '微生物',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +14502,21 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        '濾過性病毒',
+        '病毒',
+        '細菌',
+        '阿米巴'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        '花束',
+        ':bouquet_of_flowers:',
+        '浪漫',
+        '週年',
+        '鮮花'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        '歐洲及非洲',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +14524,25 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        '地球',
+        '歐洲',
+        '歐非',
+        '非洲'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        '美洲',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        '地球'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        '亞洲及澳洲',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,606 +14550,884 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        '亞洲',
+        '亞澳',
+        '地球',
+        '澳洲'
     ],
     '🌐': [
-        'Globe with Meridians',
+        '子午線',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        '地球'
     ],
     '🌑': [
-        'New Moon Symbol',
+        '新月',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        '月亮',
+        '朔月'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        '眉形新月',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '彎月'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        '上弦月',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '月亮'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        '盈凸月',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '月亮'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        '滿月',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        '月亮',
+        '望月'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        '虧凸月',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '漸盈月'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        '下弦月',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '月亮'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        '眉形殘月',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '殘月'
     ],
     '🌙': [
-        'Crescent Moon',
+        '彎月',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        '新月',
+        '月亮',
+        '月牙',
+        '残月'
     ],
     '🌚': [
-        'New Moon with Face',
+        '月亮公公',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '新月臉',
+        '月亮',
+        '朔月'
     ],
     '🌝': [
-        'Full Moon with Face',
+        '微笑的滿月',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        '月亮'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        '彎月臉朝左',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        '上弦月',
+        '月亮',
+        '眉月'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        '彎月臉朝右',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        '下弦月',
+        '月亮'
     ],
     '🌞': [
-        'Sun with Face',
+        '微笑的太陽',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        '太陽'
     ],
     '☀️': [
-        'Sun',
+        '太陽',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        '明亮',
+        '晴天',
+        '晴朗',
+        '陽光'
     ],
     '⭐': [
-        'Star',
+        '星星',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        '白色中型星'
     ],
     '🌟': [
-        'Glowing Star',
+        '閃爍的星星',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        '星星'
     ],
     '☁️': [
-        'Cloud',
+        '雲',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        '天氣',
+        '有雲',
+        '陰天'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        '陰天',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        '天氣'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        '雷雨',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        '天氣',
+        '暴風雨',
+        '風暴'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        '晴偶有雲',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        '天氣'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        '晴時多雲',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        '多雲到晴',
+        '天氣'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        '晴時有雨',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        '天氣'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        '雨天',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        '天氣'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        '下雪',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        '天氣',
+        '有雲有雪'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        '閃電',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        '天氣',
+        '有雲有雷電'
     ],
     '🌪️': [
-        'Tornado',
+        '龍捲風',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        '天氣',
+        '旋風'
     ],
     '🌫️': [
-        'Fog',
+        '有霧',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '天氣',
+        '雲',
+        '霧'
     ],
     '🌈': [
-        'Rainbow',
+        '彩虹',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        '同性',
+        '跨性別',
+        '雙性'
     ],
     '❄️': [
-        'Snowflake',
+        '雪花',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        '下雪'
     ],
     '🌀': [
-        'Cyclone',
+        '颱風',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        '天氣',
+        '暈',
+        '氣旋'
     ],
     '⚡': [
-        'High Voltage Sign',
+        '高壓電',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        '閃電',
+        '雷電',
+        '電'
     ],
     '☃️': [
-        'Snowman',
+        '雪中的雪人',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        '雪人'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        '雪人',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        '沒雪的雪人'
     ],
     '☄️': [
-        'Comet',
+        '慧星',
         ':comet:'
     ],
     '🔥': [
-        'Fire',
+        '火',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        '火焰',
+        '火苗'
     ],
     '💧': [
-        'Droplet',
+        '水滴',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        '汗',
+        '淚',
+        '眼淚'
     ],
     '✨': [
-        'Sparkles',
+        '閃爍',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        '閃亮',
+        '閃耀',
+        '魔術'
+    ],
+    '🫟': [
+        '潑濺',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        '侯麗節',
+        '噴濺',
+        '弄髒',
+        '顏料',
+        '飛濺'
     ],
     '🌊': [
-        'Water Wave',
+        '波浪',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        '海浪',
+        '神奈川',
+        '衝浪'
     ],
     '🎄': [
-        'Christmas Tree',
+        '聖誕樹',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        '聖誕節'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        '南瓜燈',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        '南瓜',
+        '萬聖節'
     ],
     '🌻': [
-        'Sunflower',
+        '向日葵',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        '花'
     ],
     '🌼': [
-        'Blossom',
+        '開花',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        '花',
+        '蒲公英'
     ],
     '🌷': [
-        'Tulip',
+        '鬱金香',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        '花'
     ],
     '🌹': [
-        'Rose Flower',
+        '玫瑰',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        '紅玫瑰',
+        '花'
     ],
     '☘️': [
-        'Shamrock',
+        '三葉草',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        '愛爾蘭',
+        '草'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        '幸運草',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '四',
+        '四葉草',
+        '愛爾蘭'
     ],
     '🌸': [
-        'Cherry Blossom',
+        '櫻花',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        '花'
     ],
     '💮': [
-        'White Flower',
+        '白花',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        '花'
     ],
     '🌺': [
-        'Hibiscus',
+        '芙蓉',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        '花'
     ],
     '🏵️': [
-        'Rosette',
+        '花朵',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        '玫瑰花圖案',
+        '花'
+    ],
+    '🥀': [
+        '枯萎花朵',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        '凋零',
+        '枯萎',
+        '花'
     ],
     '🌱': [
-        'Seedling',
+        '苗',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        '幼苗',
+        '發芽'
     ],
     '🌲': [
-        'Evergreen Tree',
+        '常青樹',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        '松樹',
+        '樹',
+        '聖誕樹'
     ],
     '🌳': [
-        'Deciduous Tree',
+        '落葉樹',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        '樹'
+    ],
+    '🪾': [
+        '沒有葉子的樹',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        '乾旱',
+        '光禿禿的樹',
+        '冬天',
+        '貧瘠'
     ],
     '🌴': [
-        'Palm Tree',
+        '棕櫚樹',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        '樹',
+        '熱帶'
     ],
     '🎋': [
-        'Tanabata Tree',
+        '七夕',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        '七夕樹',
+        '樹'
     ],
     '🎍': [
-        'Pine Decoration',
+        '盆栽',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        '開運竹'
     ],
     '🌵': [
-        'Cactus',
+        '仙人掌',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        '乾旱',
+        '多肉植物',
+        '沙漠'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        '水稻',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        '稻子',
+        '穀物',
+        '米'
     ],
     '🌿': [
-        'Herb',
+        '草藥',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        '植物',
+        '葉子',
+        '香草'
     ],
     '🍁': [
-        'Maple Leaf',
+        '楓葉',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        '紅葉',
+        '落葉'
     ],
     '🍂': [
-        'Fallen Leaf',
+        '落葉',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        '枯葉',
+        '秋葉'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        '隨風飄落的葉子',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        '風吹葉落'
     ],
     '🪴': [
-        'Potted Plant',
+        '盆景',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        '室內植物',
+        '植物',
+        '生長',
+        '盆栽',
+        '裝飾',
+        '觀賞'
     ],
     '🪸': [
-        'Coral',
+        '珊瑚',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        '氣候變遷',
+        '海',
+        '海洋',
+        '珊瑚礁',
+        '礁',
+        '礁石'
     ],
     '🪷': [
-        'Lotus',
+        '蓮花',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        '佛教',
+        '印度',
+        '印度教',
+        '寧靜',
+        '平和',
+        '平靜',
+        '純潔',
+        '花',
+        '越南'
     ],
     '🪻': [
-        'Hyacinth',
+        '風信子',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        '矢車菊',
+        '羽扇豆',
+        '花',
+        '薰衣草',
+        '金魚藻',
+        '風信子，紫色，花苞，春天，紫羅蘭，靛藍，紫丁香，薰衣草，植物，花，羽扇豆',
+        '魯冰花'
     ],
     '🫛': [
-        'Pea Pod',
+        '豌豆莢',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        '毛豆',
+        '蔬菜',
+        '豆子',
+        '豆子，豆莢，毛豆，蔬菜，豆莖，菜，黃豆，豆類，豆',
+        '豆莢',
+        '豆類',
+        '豌豆'
     ],
     '🫚': [
-        'Ginger root',
+        '薑',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        '啤酒',
+        '根',
+        '薑，根，香料，香草，大自然，健康，啤酒',
+        '調味品',
+        '辛辣',
+        '香料'
     ],
     '🔑': [
-        'Key',
+        '鑰匙',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        '密碼',
+        '解鎖',
+        '鎖'
     ],
     '🗝️': [
-        'Old Key',
+        '老鑰匙',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        '鑰匙'
     ],
     '🔨': [
-        'Hammer',
+        '鎚子',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        '榔頭'
     ],
     '⛏️': [
-        'Pick',
+        '十字鎬',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        '鑿'
     ],
     '🪓': [
-        'Axe',
+        '斧頭',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        '分割',
+        '手斧',
+        '木頭',
+        '短斧',
+        '砍'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        '木工鋸',
+        ':carpentry_saw:',
+        '切',
+        '工具',
+        '木工',
+        '木材',
+        '鋸子'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        '螺絲起子',
+        ':screwdriver:',
+        '一字起子',
+        '工具',
+        '羅賴把',
+        '螺絲'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        '鉤子',
+        ':hook:',
+        '勾',
+        '彎曲',
+        '鉤',
+        '鉤形'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        '吸把',
+        ':plunger:',
+        '大便',
+        '廁所',
+        '通水器',
+        '通馬桶'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        '水桶',
+        ':bucket:',
+        '一桶',
+        '提桶',
+        '桶',
+        '桶子'
     ],
     '🔩': [
-        'Nut and Bolt',
+        '螺絲',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '螺栓',
+        '螺絲與螺帽'
     ],
     '🗜️': [
-        'Clamp',
+        '壓縮機',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '壓縮',
+        '夾具',
+        '鉗子'
     ],
     '🔒': [
-        'Locked',
+        '上鎖',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        '私人的',
+        '鎖'
     ],
     '🔓': [
-        'Unlocked',
+        '開鎖',
         ':unlocked:',
         'Open Padlock',
         'Open Lock'
     ],
     '🔏': [
-        'Locked with Pen',
+        '鋼筆和鎖',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        '以筆上鎖',
+        '鋼筆',
+        '鎖',
+        '隱私'
     ],
     '🔐': [
-        'Locked with Key',
+        '鑰匙和鎖',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        '腳踏車鎖',
+        '鎖',
+        '鎖起來',
+        '鑰匙'
     ],
     '🗡️': [
-        'Dagger',
+        '匕首',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '刀'
     ],
     '⚔️': [
-        'Crossed Swords',
+        '劍',
         ':crossed_swords:',
         ':gray:',
         ':grey:'
     ],
     '🔫': [
-        'Pistol',
+        '水槍',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        '手槍',
+        '槍',
+        '武器'
     ],
     '🧰': [
-        'Toolbox',
+        '工具箱',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        '器具',
+        '工具',
+        '機械工',
+        '箱子',
+        '紅盒子'
     ],
     '🧲': [
-        'Magnet',
+        '磁鐵',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'U 型',
+        '五金',
+        '吸引',
+        '正負',
+        '磁力',
+        '磁吸',
+        '馬蹄'
     ],
     '💉': [
-        'Syringe',
+        '針筒',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +15435,469 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        '注射器'
     ],
     '🧬': [
         'DNA',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        '基因',
+        '演化',
+        '生命',
+        '生物',
+        '生物學家'
     ],
     '🧪': [
-        'Test Tube',
+        '試管',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        '化學',
+        '化學家',
+        '實驗',
+        '實驗室',
+        '科學'
     ],
     '🛏️': [
-        'Bed',
+        '床',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        '睡覺'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        '沙發和立燈',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        '沙發',
+        '立燈'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        '椅子',
+        ':chair:',
+        '坐',
+        '座椅'
     ],
     '🚪': [
-        'Door',
+        '門',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        '前門',
+        '後門',
+        '櫃子'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        '窗戶',
+        ':window:',
+        '框',
+        '窗',
+        '觀景',
+        '透明'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        '梯子',
+        ':ladder:',
+        '梯凳',
+        '橫木',
+        '爬',
+        '踩',
+        '階梯'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        '鏡子',
+        ':mirror:',
+        '化妝',
+        '化妝鏡',
+        '反射',
+        '反射鏡',
+        '反映'
     ],
     '🚽': [
-        'Toilet',
+        '馬桶',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        '廁所'
     ],
     '🚿': [
-        'Shower',
+        '淋浴',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        '蓮蓬頭'
     ],
     '🛁': [
-        'Bathtub',
+        '澡盆',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        '浴盆',
+        '浴缸'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        '乳液瓶',
+        ':location_bottle:',
+        '乳液',
+        '保濕',
+        '保濕乳液',
+        '洗髮精',
+        '防曬',
+        '防曬乳'
     ],
     '🧷': [
-        'Safety Pin',
+        '安全別針',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '尿布',
+        '龐克搖滾'
     ],
     '🧺': [
-        'Basket',
+        '籃子',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        '洗衣',
+        '種植',
+        '農作',
+        '野餐'
     ],
     '🧻': [
-        'Roll of Paper',
+        '捲筒衛生紙',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        '紙巾',
+        '紙捲',
+        '衛生紙'
     ],
     '🧼': [
-        'Bar of Soap',
+        '肥皂',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        '泡沫',
+        '洗澡',
+        '清潔',
+        '肥皂盒',
+        '肥皂盤'
     ],
     '🧽': [
-        'Sponge',
+        '海綿',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        '吸收',
+        '吸水',
+        '多孔',
+        '浸泡',
+        '清潔',
+        '透氣'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        '滅火器',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        '撲滅',
+        '滅火'
     ],
     '🚬': [
-        'Cigarette',
+        '吸煙',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        '抽煙',
+        '香菸',
+        '點煙'
     ],
     '⚰️': [
-        'Coffin',
+        '棺木',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        '棺材'
     ],
     '⚱️': [
-        'Funeral Urn',
+        '骨灰罈',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        '骨灰甕'
     ],
     '🛡️': [
-        'Shield',
+        '盾牌',
         ':shield:'
     ],
     '⚙️': [
-        'Gear',
+        '齒輪',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
         ':grey:'
     ],
+    '⚒️': [
+        '鎚子和十字鎬',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        '十字鎬',
+        '鎚子'
+    ],
+    '🛠️': [
+        '鎚子和扳手',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        '扳手',
+        '榔頭和扳手',
+        '鎚子'
+    ],
+    '🔧': [
+        '扳手',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool'
+    ],
+    '📒': [
+        '帳本',
+        ':ledger:',
+        'Office',
+        'notebook',
+        '帳簿',
+        '筆記本'
+    ],
+    '💹': [
+        '貨幣升值',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        '上揚',
+        '圖表',
+        '市場走向'
+    ],
+    '✉️': [
+        '郵件',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        '信',
+        '信封'
+    ],
+    '🗒️': [
+        '線圈筆記本',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        '筆記本'
+    ],
     '⚖️': [
-        'Balance Scale',
+        '天平',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        '司法',
+        '天枰座'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        '鍊條',
+        ':chains:',
+        '鍊子'
     ],
     '🔗': [
-        'Link',
+        '連結',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '連接',
+        '鏈結'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        '斷掉的鏈條',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '斷掉、斷開、鏈條、手銬、自由'
     ],
     '💀': [
-        'Skull',
+        '骷髏頭',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        '怪物',
+        '頭骨',
+        '骷髏'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        '交叉骷髏頭',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        '死亡',
+        '海盜',
+        '頭殼',
+        '骷髏頭'
     ],
     '🎡': [
-        'Ferris Wheel',
+        '摩天輪',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        '遊樂區'
     ],
     '⛽': [
-        'Fuel Pump',
+        '加油站',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        '加油',
+        '加油幫浦'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        '警車燈',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        '急救',
+        '警察'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        '紅綠燈',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        '交通號誌'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        '直式紅綠燈',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        '交通號誌',
+        '十字路口',
+        '紅綠燈'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        '錨',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        '船錨'
     ],
     '🚧': [
-        'Construction Sign',
+        '施工',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        '工地',
+        '施工中'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        '降落傘',
+        ':parachute:',
+        '懸掛式滑翔',
+        '拖曳傘',
+        '滑翔翼',
+        '跳傘'
     ],
     '💺': [
-        'Seat',
+        '座位',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        '座椅'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        '帶行星環的行星',
+        ':saturn:',
+        '土星',
+        '土星環'
     ],
     '🎆': [
-        'Fireworks',
+        '爆竹',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        '慶典',
+        '焰火',
+        '煙花'
     ],
     '🎇': [
-        'Senko Hanabi',
+        '煙花',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        '火紅',
+        '焰火'
     ],
     '💷': [
-        'Pound Banknote',
+        '英鎊',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        '貨幣',
+        '鈔票',
+        '錢'
     ],
     '💶': [
-        'Euro Banknote',
+        '歐元',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        '一百歐元',
+        '貨幣',
+        '鈔票',
+        '錢'
     ],
     '💵': [
-        'Dollar Banknote',
+        '美金',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +15905,395 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        '貨幣',
+        '鈔票',
+        '錢'
     ],
     '💴': [
-        'Yen Banknote',
+        '日幣',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        '貨幣',
+        '鈔票',
+        '錢'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        '帳篷',
+        ':camping_tent:',
+        '露營'
     ],
     '⛲': [
-        'Fountain',
+        '噴泉',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        '噴水池'
     ],
     '💰': [
-        'Money Bag',
+        '錢袋',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        '一桶金',
+        '錢'
+    ],
+    '🪎': [
+        '藏寶箱',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        '寶石',
+        '戰利品',
+        '搶劫',
+        '珠寶',
+        '財富',
+        '貴重物品',
+        '金子',
+        '銀',
+        '錢'
     ],
     '💸': [
-        'Money with Wings',
+        '錢飛了',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        '沒錢了',
+        '錢跑了'
     ],
     '🏷️': [
-        'Label Tag',
-        ':label_tag:'
+        '吊牌',
+        ':label_tag:',
+        '標籤'
     ],
     '🔖': [
-        'Bookmark',
+        '書籤',
         ':bookmark:',
         'Price Tag',
         'Tag'
     ],
     '📑': [
-        'Bookmark Tabs',
+        '頁籤',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        '分頁標籤',
+        '標籤'
     ],
     '📯': [
-        'Postal Horn',
+        '郵件通知',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        '號角',
+        '通知'
     ],
     '🪁': [
-        'Kite',
+        '風箏',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        '上升',
+        '放風箏',
+        '飛'
     ],
     '🪀': [
-        'Yo-Yo',
+        '溜溜球',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        '搖擺不定',
+        '滾動',
+        '玩具'
     ],
     '🎊': [
-        'Confetti Ball',
+        '五彩紙屑',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        '彩球',
+        '慶祝'
     ],
     '🎉': [
-        'Party Popper',
+        '拉炮',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        '太棒了',
+        '慶祝'
     ],
     '🎈': [
-        'Balloon',
+        '氣球',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        '慶祝',
+        '生日'
     ],
     '🌡️': [
-        'Thermometer',
+        '溫度計',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
         ':red:'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        '油桶',
+        ':oil_drum:',
+        '石油'
     ],
     '💣': [
-        'Bomb',
+        '炸彈',
         ':bomb:',
-        'boom'
+        'boom',
+        '危險',
+        '地雷',
+        '爆炸',
+        '雷區'
     ],
     '🔪': [
-        'Kitchen Knife',
+        '菜刀',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        '刀'
     ],
     '🏺': [
-        'Amphora',
+        '陶罐',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        '容器'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        '世界地圖',
+        ':world_map:',
+        '世界',
+        '地圖'
     ],
     '🎼': [
-        'Musical Score',
+        '樂譜',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        '音樂',
+        '音符'
     ],
     '🎬': [
-        'Clapper Board',
+        '場記板',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        '開麥拉'
     ],
     '🎻': [
-        'Violin',
+        '小提琴',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        '樂器'
     ],
     '🎺': [
-        'Trumpet',
+        '小號',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        '樂器'
+    ],
+    '🪊': [
+        '長號',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        '傷心',
+        '悲傷',
+        '樂器',
+        '滑管',
+        '爵士樂',
+        '銅管樂器',
+        '難過',
+        '音樂'
     ],
     '🎸': [
-        'Guitar',
+        '吉他',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        '樂器',
+        '電吉他'
     ],
     '🎷': [
-        'Saxophone',
+        '薩克斯風',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        '樂器'
     ],
     '🥁': [
-        'Drum',
+        '鼓',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        '打擊樂',
+        '音樂',
+        '鼓棒',
+        '鼓槌'
     ],
     '🎹': [
-        'Piano',
+        '鋼琴',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        '樂器',
+        '鍵盤樂器',
+        '電子琴'
     ],
     '🪕': [
-        'Banjo',
-        ':banjo:'
+        '斑鳩琴',
+        ':banjo:',
+        '弦樂器',
+        '樂器',
+        '音樂'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        '手風琴',
+        ':accordion:',
+        '六角手風琴',
+        '樂器',
+        '音樂'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        '長鼓',
+        ':long_drum:',
+        '小鼓',
+        '康加舞',
+        '康加鼓',
+        '打擊',
+        '樂器',
+        '節奏',
+        '鼓'
+    ],
+    '🪉': [
+        '豎琴',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        '丘比特',
+        '愛',
+        '樂器',
+        '樂團',
+        '音樂'
+    ],
+    '🫈': [
+        '毛怪',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        '大腳怪',
+        '大腳野人',
+        '巨大',
+        '林中野人',
+        '森林',
+        '毛茸茸',
+        '神秘',
+        '雪怪'
     ],
     '🎨': [
-        'Artist Palette',
+        '調色板',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        '畫畫',
+        '調色盤'
     ],
     '🧩': [
-        'Puzzle Piece',
+        '拼圖',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        '拼',
+        '片',
+        '益智遊戲',
+        '相扣',
+        '線索',
+        '謎題'
     ],
     '🎲': [
-        'Game Die',
+        '骰子',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        '擲骰子'
     ],
     '🎭': [
-        'Performing Arts',
+        '戲劇',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        '演員',
+        '面具'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        '向左的放大鏡',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        '搜尋',
+        '放大鏡'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        '放大鏡',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        '享有的放大鏡',
+        '搜尋',
+        '放大'
     ],
     '⌛': [
-        'Hourglass Done',
+        '沙漏',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11249,7 +16305,7 @@ emojis_language[lang][13] = {
         'Sand Clock'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        '流動的沙漏',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,10 +16313,12 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        '沙漏',
+        '等待'
     ],
     '🕐': [
-        'One OClock',
+        '一點',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
@@ -11269,15 +16327,17 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        '一點半',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '時鐘',
+        '時間'
     ],
     '🕑': [
-        'Two OClock',
+        '兩點',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
@@ -11286,7 +16346,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        '兩點半',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
@@ -11294,7 +16354,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕒': [
-        'Three OClock',
+        '三點',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
@@ -11303,7 +16363,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        '三點半',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
@@ -11311,7 +16371,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕓': [
-        'Four OClock',
+        '四點',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
@@ -11320,7 +16380,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        '四點半',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
@@ -11328,7 +16388,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕔': [
-        'Five OClock',
+        '五點',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
@@ -11337,7 +16397,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        '五點半',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
@@ -11345,7 +16405,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕕': [
-        'Six OClock',
+        '六點',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
@@ -11354,7 +16414,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        '六點半',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
@@ -11362,7 +16422,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕖': [
-        'Seven OClock',
+        '七點',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
@@ -11371,7 +16431,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        '七點半',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
@@ -11379,7 +16439,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕗': [
-        'Eight OClock',
+        '八點',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
@@ -11388,7 +16448,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        '八點半',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
@@ -11396,7 +16456,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕘': [
-        'Nine OClock',
+        '九點',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
@@ -11405,7 +16465,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        '九點半',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
@@ -11413,7 +16473,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕙': [
-        'Ten OClock',
+        '十點',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
@@ -11422,7 +16482,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        '十點半',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
@@ -11430,7 +16490,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕚': [
-        'Eleven OClock',
+        '十一點',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
@@ -11439,7 +16499,7 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        '十一點半',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
@@ -11447,16 +16507,18 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '🕛': [
-        'Twelve OClock',
+        '十二點',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '午夜',
+        '正午'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        '十二點半',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
@@ -11464,49 +16526,78 @@ emojis_language[lang][13] = {
         'Time'
     ],
     '♨️': [
-        'Hot Springs',
+        '溫泉',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        '泡湯',
+        '熱氣'
     ],
     '💈': [
-        'Barber Pole',
+        '理髮店',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        '修面',
+        '刮鬍',
+        '理髮'
     ],
     '🎪': [
-        'Circus Tent',
+        '馬戲團',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        '帳篷',
+        '馬戲團帳篷'
     ],
     '💢': [
-        'Anger Symbol',
+        '怒',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        '火大',
+        '爆青筋'
+    ],
+    '🫯': [
+        '打鬥的雲',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        '不同意',
+        '戰鬥',
+        '搏鬥',
+        '爭論',
+        '辯論',
+        '騷動',
+        '鬥毆'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        '爆炸對話框',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        '對話框'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        '黑色對話框',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        '對話框'
     ],
     '💊': [
-        'Pill',
+        '藥丸',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +16605,88 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        '生病',
+        '維他命',
+        '藥'
     ],
     '🎎': [
-        'Dolls',
+        '女兒節',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        '日本娃娃',
+        '雛祭'
     ],
     '🎏': [
-        'Carp Streamer',
+        '鯉魚旗',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
         'Wind Socks'
     ],
     '🎐': [
-        'Wind Chime',
+        '風鈴',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
         'Wind Bell'
     ],
     '🎀': [
-        'Ribbon Bow',
+        '蝴蝶結',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        '彩帶',
+        '絲帶'
     ],
     '🎁': [
-        'Wrapped Gift',
+        '禮物',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        '慶祝',
+        '生日禮物',
+        '禮盒'
     ],
     '🎫': [
-        'Ticket',
+        '門票',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        '入場券',
+        '票券',
+        '票根'
     ],
     '🃏': [
-        'Joker',
+        '鬼牌',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        '外卡',
+        '小丑',
+        '皇牌'
     ],
     '💡': [
-        'Light Bulb',
+        '燈泡',
         ':light_bulb:',
         'Idea',
         'Electric Light Bulb'
     ],
     '🔦': [
-        'Flashlight',
+        '手電筒',
         ':flashlight:',
         'Torch',
         'Electric Torch'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        '燈籠',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,78 +16694,95 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        '居酒屋',
+        '紅燈籠'
     ],
     '📦': [
-        'Package',
+        '包裹',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        '寄包裹',
+        '紙箱'
     ],
     '📇': [
-        'Index Card',
+        '索引卡',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        '名片索引'
     ],
     '🕳️': [
-        'Hole',
+        '洞',
         ':hole:',
-        ':black:'
+        ':black:',
+        '坑洞'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        '眼睛對話框',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        '對話框'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        '鳶尾花',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        '百合花'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        '蒸餾器',
+        ':alembic:',
+        '化學',
+        '蒸餾'
     ],
     '🕯️': [
-        'Candle',
+        '蠟燭',
         ':candle:',
-        ':white:'
+        ':white:',
+        '光亮'
     ],
     '🖼️': [
-        'Framed Picture',
+        '裱框畫',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        '畫',
+        '畫框'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        '紙袋',
+        ':shopping_bags:',
+        '購物袋'
     ],
     '🛒': [
-        'Shopping Cart',
+        '購物車',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        '推車',
+        '購物'
     ],
     '🎟️': [
-        'Admission Tickets',
+        '入場券',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        '票券'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        '服務鈴',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
@@ -11666,173 +16790,316 @@ emojis_language[lang][13] = {
         'Reception'
     ],
     '🧾': [
-        'Receipt',
+        '收據',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        '收執聯',
+        '會計',
+        '發票',
+        '簿記',
+        '紙本',
+        '記帳',
+        '證據',
+        '證明'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        '算盤',
+        ':abacus:',
+        '演算',
+        '計算',
+        '計算機'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        '培養皿',
+        ':petri_dish:',
+        '培養',
+        '基因',
+        '實驗',
+        '實驗室',
+        '生物',
+        '生物學家',
+        '細菌'
     ],
     '🧹': [
-        'Broom',
+        '掃帚',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        '巫婆',
+        '掃',
+        '掃地',
+        '掃把',
+        '清潔',
+        '清理'
     ],
     '🎰': [
-        'Slot Machine',
+        '吃角子老虎',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        '拉霸機',
+        '賭博',
+        '賭場'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        '輪椅',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        '行動不便'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        '電動輪椅',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        '行動不便'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        '陶碗油燈',
+        ':diya_lamp:',
+        '油',
+        '油燈',
+        '燈',
+        '陶碗'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        '導盲手杖',
+        ':whie_cane:',
+        '盲人',
+        '行動不便'
     ],
     '🩸': [
-        'Drop of Blood',
+        '血滴',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        '受傷',
+        '捐血',
+        '流血',
+        '生理期',
+        '藥'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'OK 繃',
+        ':adhesive_bandage:',
+        '繃帶'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        '聽診器',
+        ':stethoscope:',
+        '心跳',
+        '藥',
+        '醫生'
     ],
     '🪶': [
-        'Feather',
+        '羽毛',
         ':feather:',
-        'Animal'
+        'Animal',
+        '輕',
+        '飄',
+        '飛'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        '捕鼠器',
+        ':mouse_trap:',
+        '捕鼠',
+        '捕鼠夾',
+        '誘捕',
+        '起司',
+        '陷阱',
+        '餌'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        '茶壺',
+        ':teapot:',
+        '壺',
+        '泡茶',
+        '茶',
+        '食物',
+        '飲品'
     ],
     '🪨': [
-        'Rock',
+        '石頭',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '岩石',
+        '巨石',
+        '巨礫',
+        '石材',
+        '硬'
     ],
     '🪵': [
-        'Wood',
+        '木頭',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        '木塊',
+        '木料',
+        '木材'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        '魔杖',
+        ':magin_wand:',
+        '巫婆',
+        '巫師',
+        '魔法',
+        '魔術',
+        '魔術師'
     ],
     '🔮': [
-        'Crystal Ball',
+        '水晶球',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        '占卜',
+        '算命'
     ],
     '🪅': [
-        'Piñata',
+        '皮納塔',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        '五月節',
+        '慶祝',
+        '派對',
+        '節慶',
+        '糖果',
+        '墨西哥'
     ],
     '🪆': [
-        'Nesting Dolls',
+        '俄羅斯娃娃',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        '俄羅斯',
+        '多層',
+        '娃娃'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        '裁縫針',
+        ':swing_needle:',
+        '刺繡',
+        '線',
+        '縫',
+        '縫紉',
+        '縫衣針',
+        '針',
+        '針線'
     ],
     '🪢': [
-        'Knot',
+        '繩結',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        '交織',
+        '打結',
+        '細繩',
+        '結'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        '硬幣',
+        ':coin:',
+        '寶藏',
+        '歐元',
+        '金',
+        '金屬',
+        '金幣',
+        '銀',
+        '錢',
+        '錢幣'
     ],
     '🪃': [
-        'Boomerang',
+        '迴力鏢',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        '原住民的',
+        '回飛棒',
+        '武器',
+        '澳洲',
+        '迴旋',
+        '迴旋鏢'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        '牙刷',
+        ':toothbrush:',
+        '乾淨',
+        '刷子',
+        '浴室',
+        '清潔',
+        '牙齒',
+        '衛浴用品'
     ],
     '🪦': [
-        'Headstone',
+        '墓石',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'RIP',
+        '墓',
+        '墓園',
+        '墓碑',
+        '墳墓',
+        '安息',
+        '死',
+        '死亡',
+        '紀念'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        '告示牌',
+        ':placard:',
+        '佈告',
+        '公告',
+        '告示',
+        '標示',
+        '標語',
+        '標語牌'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        '剃刀',
+        ':razor:',
+        '剃',
+        '鋒利'
     ],
     '🫙': [
-        'Jar',
+        '廣口瓶',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        '容器',
+        '果醬',
+        '沒有東西',
+        '空瓶',
+        '空的',
+        '罐子',
+        '調味品',
+        '貯存品'
     ],
     '🛞': [
-        'Wheel',
+        '輪子',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        '圓圈',
+        '車',
+        '車輛',
+        '輪胎',
+        '轉動'
     ],
     '🛟': [
-        'Ring Buoy',
+        '救生圈',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +17108,18 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        '保命工具',
+        '安全',
+        '救援',
+        '救生',
+        '救生用具',
+        '浮具',
+        '浮標',
+        '游泳'
     ],
     '🪬': [
-        'Hamsa',
+        '法蒂瑪之手',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +17131,30 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        '保護',
+        '幸運',
+        '手',
+        '指引',
+        '法蒂瑪',
+        '瑪麗',
+        '米利暗',
+        '護身符',
+        '避邪物'
     ],
     '🪩': [
-        'Mirror Ball',
+        '鏡面球',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        '派對',
+        '球',
+        '發光',
+        '跳舞',
+        '迪斯可',
+        '鏡子'
     ],
     '🪫': [
-        'Low Battery',
+        '電量不足',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +17162,237 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        '低電力',
+        '低電量',
+        '耗盡',
+        '電',
+        '電池'
     ],
     '🩻': [
-        'X-Ray',
+        'X 光',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        '醫學',
+        '醫生',
+        '骨頭',
+        '骨骼',
+        '骷髏'
     ],
     '🫧': [
-        'Bubbles',
+        '泡泡',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        '打嗝',
+        '水中',
+        '清潔',
+        '漂浮',
+        '珍珠',
+        '肥皂'
     ],
     '🪪': [
-        'Identification Card',
+        '識別證',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        '執照',
+        '安全',
+        '憑證',
+        '授權',
+        '證件',
+        '證照',
+        '身分證',
+        '身分證明'
     ],
     '🧿': [
-        'Nazar Amulet',
+        '邪眼',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        '珠子',
+        '符咒',
+        '藍眼',
+        '藍色',
+        '護身符',
+        '避邪'
     ],
     '🧸': [
-        'Teddy Bear',
+        '泰迪熊',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        '填充',
+        '填充玩具',
+        '娃娃',
+        '毛茸茸',
+        '玩具',
+        '玩具熊',
+        '玩物',
+        '長毛絨'
     ],
     '🪽': [
-        'Wing',
+        '翅膀',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        '天使',
+        '神話',
+        '翼，翅膀，天使，升天，天堂，飛，神話，飛行',
+        '飛翔',
+        '飛行',
+        '鳥'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        '摺扇',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        '害羞',
+        '扇子',
+        '扇子，降溫，調情，跳舞，害羞，拍手，搧，熱',
+        '擺動',
+        '涼快',
+        '熱',
+        '舞蹈'
     ],
     '🪮': [
-        'Hair Pick',
+        '梳子',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        '梳子，梳，頭髮，打扮，蓬髮',
+        '梳理',
+        '非洲式髮型',
+        '頭髮'
     ],
     '🪈': [
-        'Flute',
+        '長笛',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        '木管樂器',
+        '橫笛',
+        '直笛',
+        '管樂器',
+        '豎笛',
+        '長笛，木管樂，長笛手，樂隊，樂儀隊，短笛，管弦樂團，管樂器，豎笛，音樂，橫笛，樂器',
+        '音樂'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        '沙鈴',
+        ':maracas:',
+        '搖動',
+        '敲擊',
+        '樂器',
+        '沙球，跳舞，趴踢，宴會，搖，恰恰，音樂，樂器，敲擊樂器，打擊樂',
+        '音樂',
+        '響聲'
+    ],
+    '🪏': [
+        '鏟子',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        '挖',
+        '洞',
+        '鏟'
+    ],
+    '🧨': [
+        '鞭炮',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        '火花',
+        '火藥',
+        '炸藥',
+        '煙火',
+        '爆炸',
+        '爆竹',
+        '爆裂物'
+    ],
+    '🧧': [
+        '紅包',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        '利事',
+        '吉利',
+        '壓歲錢',
+        '好兆頭',
+        '好運',
+        '禮物',
+        '禮金',
+        '紅包袋',
+        '錢'
+    ],
+    '📣': [
+        '擴音器',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        '喇叭'
+    ],
+    '🎤': [
+        '麥克風',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'k歌',
+        '卡拉OK',
+        '唱歌'
+    ],
+    '🎠': [
+        '旋轉木馬',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse'
     ]
 };

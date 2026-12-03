@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emoji — screenshot</title>
+<!-- tools/screenshots/shots.py: the real popup (popup.html with stub.js) in a frame, with a title. Never packaged. -->
+<style>
+    @font-face { font-family: 'Fredoka'; src: url('font/ui/fredoka-latin.woff2') format('woff2'); font-weight: 300 700; }
+    /* the author's signature, as on emojiaddon.com */
+    @font-face { font-family: 'Stack Sans Notch'; src: url('stack-sans-notch.ttf') format('truetype'); font-weight: 200 700; }
+    @font-face { font-family: 'Nunito'; src: url('font/ui/nunito-latin.woff2') format('woff2'); font-weight: 400 900; }
+    :root { --ink: #3a2707; --soft: #7a5a2c; --bg1: #fff6dc; --bg2: #ffe39a; --accent: #f2b01e; }
+    .dark { --ink: #fff1d6; --soft: #d9bf93; --bg1: #2a1d0e; --bg2: #4a3212; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body { position: relative; overflow: hidden; font-family: 'Nunito', system-ui, sans-serif; color: var(--ink);
+           background: radial-gradient(120% 90% at 85% 10%, #ffd0a8 0%, transparent 55%), linear-gradient(135deg, var(--bg1), var(--bg2)); }
+    .dark body, body.dark { background: radial-gradient(120% 90% at 85% 10%, #6b3a1a 0%, transparent 55%), linear-gradient(135deg, var(--bg1), var(--bg2)); }
+    .word { position: absolute; right: -2%; bottom: -12%; font: 700 46vh/1 'Fredoka', sans-serif; color: var(--ink); opacity: .05; letter-spacing: -.03em; pointer-events: none; }
+    .brand { display: flex; align-items: center; gap: 14px; font: 600 34px/1 'Fredoka', sans-serif; }
+    .brand img { width: 56px; height: 56px; }
+    h1 { margin: 26px 0 16px; font: 600 58px/1.05 'Fredoka', sans-serif; letter-spacing: -.01em; }
+    p { margin: 0; font-size: 23px; line-height: 1.45; color: var(--soft); }
+    .card { border-radius: 26px; padding: 10px; background: rgb(255 255 255 / .45); box-shadow: 0 30px 80px rgb(90 50 0 / .28), 0 0 0 1px rgb(255 255 255 / .5) inset; }
+    .dark .card { background: rgb(255 255 255 / .08); box-shadow: 0 30px 80px rgb(0 0 0 / .45), 0 0 0 1px rgb(255 255 255 / .12) inset; }
+    iframe { display: block; border: 0; border-radius: 18px; background: transparent; }
+
+    /* screenshot 1280 × 800 */
+    .shot { display: grid; grid-template-columns: 500px 1fr; align-items: center; gap: 40px; height: 100%; padding: 0 70px; }
+    .shot .popup { justify-self: center; transform: scale(1.18); transform-origin: center; }
+
+    /* banners */
+    .logo { display: grid; place-content: center; justify-items: center; height: 100%; text-align: center; }
+    .logo img { width: 30vh; height: 30vh; min-width: 30vh; aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 12px 24px rgb(120 60 0 / .25)); }
+    .logo .name { margin-top: 2vh; font: 700 18vh/1 'Fredoka', sans-serif; color: var(--ink); }
+    .logo .by { margin-top: 3vh; font: 600 5.2vh/1 'Nunito', sans-serif; color: var(--soft); }
+    .author { font-family: 'Stack Sans Notch', 'Nunito', sans-serif; font-weight: 500; color: var(--ink); }
+    .credit { margin-top: 34px; font-size: 21px; color: var(--soft); }
+    .credit .author { font-size: 1.12em; }
+    .wide { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 60px; height: 100%; padding: 0 70px; }
+    .wide .popup { transform: scale(.9); transform-origin: left center; }
+    .wide h1 { font-size: 52px; }
+</style>
+</head>
+<body>
+<div class="word">Emoji</div>
+<main id="main"></main>
+<script>
+    const q = new URLSearchParams(location.search);
+    const dark = q.get('dark') === '1';
+    if (dark) document.documentElement.classList.add('dark');
+    const scene = q.get('scene') || '';
+    const popup = `<div class="card popup"><iframe src="popup.html#${scene}" width="486" height="600" title=""></iframe></div>`;
+    const brand = '<div class="brand"><img src="img/extension-icons/extension-icon-1.png" alt="">Emoji</div>';
+    const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+    const main = document.getElementById('main');
+    const layout = q.get('layout') || 'shot';
+    if (layout === 'shot') {
+        main.className = 'shot';
+        const credit = q.get('credit') ? '<div class="credit">Developed by <span class="author">Saverio Morelli</span></div>' : '';
+        main.innerHTML = `<div>${brand}<h1>${esc(q.get('title'))}</h1><p>${esc(q.get('text'))}</p>${credit}</div>${popup}`;
+    } else if (layout === 'logo') {
+        main.className = 'logo';
+        main.innerHTML = '<img src="img/extension-icons/extension-icon-1.png" alt=""><div class="name">Emoji</div><div class="by">by <span class="author">Saverio Morelli</span></div>';
+    } else {
+        main.className = 'wide';
+        main.innerHTML = `${popup}<div>${brand}<h1>Every emoji,<br>one click away.</h1><p>The free add-on to search and use emojis in your browser.</p><div class="credit">Developed by <span class="author">Saverio Morelli</span></div></div>`;
+    }
+    // the popup sizes itself: follow its height, and shrink the frame when it would not fit in the picture
+    const frame = document.querySelector('iframe');
+    const fit = () => {
+        const doc = frame.contentDocument;
+        // the settings cover the popup and scroll inside it: the height of the popup is the one to show
+        const h = Math.ceil(doc.getElementById('main').getBoundingClientRect().bottom) + 10;
+        frame.height = h;
+        const room = innerHeight - 70, base = layout === 'shot' ? 1.18 : .9;
+        document.querySelector('.popup').style.transform = `scale(${Math.min(base, room / (h + 20))})`;
+    };
+    if (frame) frame.addEventListener('load', () => {
+        setTimeout(fit, 1200);
+        // the settings open later (stub.js): measure again once the scene is ready; other scenes keep their size,
+        // so nothing that is open (the skin tones) closes on a resize
+        if (scene.includes('settings')) {
+            const wait = setInterval(() => {
+                if (frame.contentDocument.documentElement.dataset.ready) { clearInterval(wait); fit(); }
+            }, 100);
+        }
+    });
+</script>
+</body>
+</html>

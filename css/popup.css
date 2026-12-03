@@ -1,0 +1,485 @@
+/*
+ * Emoji 4.0 — the popup.
+ * The look of emojiaddon.com in a small window: warm glass, the colours of the icon (yellow #ffcc4d, brown #66471b,
+ * pink #e8596e), Fredoka for titles and Nunito for text. Light, dark or the system's (html[data-theme]).
+ * Emoji glyphs use the font chosen in the settings (.font-* on <html>).
+ */
+
+/* ---------- fonts ---------- */
+
+@font-face { font-family: 'Fredoka'; src: url('../font/ui/fredoka-latin.woff2') format('woff2'); font-weight: 300 700; font-display: block;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Fredoka'; src: url('../font/ui/fredoka-latin-ext.woff2') format('woff2'); font-weight: 300 700; font-display: block;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; src: url('../font/ui/nunito-latin.woff2') format('woff2'); font-weight: 400 900; font-display: block;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; src: url('../font/ui/nunito-latin-ext.woff2') format('woff2'); font-weight: 400 900; font-display: block;
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: 'savemojis-color'; src: url('../font/savemojis-color.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'twemoji'; src: url('../font/twemoji.ttf'); font-display: block; }
+@font-face { font-family: 'notocoloremoji'; src: url('../font/notocoloremoji.ttf'); font-display: block; }
+@font-face { font-family: 'openmoji-color'; src: url('../font/openmojicolor.ttf'); font-display: block; }
+@font-face { font-family: 'openmoji-black'; src: url('../font/openmojiblack.ttf'); font-display: block; }
+
+/* ---------- tokens ---------- */
+
+:root {
+    color-scheme: light;
+    --yellow: #ffcc4d;
+    --yellow-deep: #f2b01e;
+    --pink: #e8596e;
+    --bg: #fff6de;
+    --ink: #33230a;
+    --ink-soft: #6c5736;
+    --accent: #c93450;
+    --glass: rgb(255 255 255 / .62);
+    --glass-strong: rgb(255 253 246 / .9);
+    --line: rgb(102 71 27 / .14);
+    --line-strong: rgb(102 71 27 / .32);
+    --hover: rgb(255 204 77 / .32);
+    --field: rgb(255 255 255 / .72);
+    --shadow: 0 8px 24px rgb(102 71 27 / .14), inset 0 1px 0 rgb(255 255 255 / .7);
+    --shadow-lg: 0 18px 44px rgb(102 71 27 / .24), inset 0 1px 0 rgb(255 255 255 / .7);
+    --blob-1: rgb(255 204 77 / .75);
+    --blob-2: rgb(232 89 110 / .28);
+    --blob-3: rgb(255 160 70 / .3);
+    --focus: #b07a00;
+    --ui: 'Nunito', var(--emoji), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --display: 'Fredoka', 'Nunito', var(--emoji), system-ui, sans-serif;
+    --emoji: 'savemojis-color';
+    --cell: 46px;
+    --emoji-size: 28px;
+    --columns: 10;
+    --rows: 6;
+    --radius: 14px;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #17100a;
+    --ink: #fdf1d8;
+    --ink-soft: #cbb791;
+    --accent: #ff8fa0;
+    --glass: rgb(64 45 18 / .55);
+    --glass-strong: rgb(46 32 13 / .94);
+    --line: rgb(255 226 170 / .14);
+    --line-strong: rgb(255 226 170 / .34);
+    --hover: rgb(255 204 77 / .18);
+    --field: rgb(18 12 4 / .5);
+    --shadow: 0 8px 24px rgb(0 0 0 / .4), inset 0 1px 0 rgb(255 240 200 / .08);
+    --shadow-lg: 0 18px 44px rgb(0 0 0 / .55), inset 0 1px 0 rgb(255 240 200 / .1);
+    --blob-1: rgb(255 190 60 / .22);
+    --blob-2: rgb(232 89 110 / .18);
+    --blob-3: rgb(140 96 30 / .3);
+    --focus: #ffcc4d;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root[data-theme="auto"] {
+        color-scheme: dark;
+        --bg: #17100a;
+        --ink: #fdf1d8;
+        --ink-soft: #cbb791;
+        --accent: #ff8fa0;
+        --glass: rgb(64 45 18 / .55);
+        --glass-strong: rgb(46 32 13 / .94);
+        --line: rgb(255 226 170 / .14);
+        --line-strong: rgb(255 226 170 / .34);
+        --hover: rgb(255 204 77 / .18);
+        --field: rgb(18 12 4 / .5);
+        --shadow: 0 8px 24px rgb(0 0 0 / .4), inset 0 1px 0 rgb(255 240 200 / .08);
+        --shadow-lg: 0 18px 44px rgb(0 0 0 / .55), inset 0 1px 0 rgb(255 240 200 / .1);
+        --blob-1: rgb(255 190 60 / .22);
+        --blob-2: rgb(232 89 110 / .18);
+        --blob-3: rgb(140 96 30 / .3);
+        --focus: #ffcc4d;
+    }
+}
+
+.font-savemojis { --emoji: 'savemojis-color'; }
+.font-twemoji { --emoji: 'twemoji'; }
+.font-notocoloremoji { --emoji: 'notocoloremoji'; }
+.font-openmojicolor { --emoji: 'openmoji-color'; }
+.font-openmojiblack { --emoji: 'openmoji-black'; --emoji-variant: text; }
+.font-default { --emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', 'Twemoji Mozilla'; }
+
+.size-very-small { --cell: 34px; --emoji-size: 20px; }
+.size-small { --cell: 40px; --emoji-size: 24px; }
+.size-normal { --cell: 46px; --emoji-size: 28px; }
+.size-big { --cell: 54px; --emoji-size: 34px; }
+.size-very-big { --cell: 62px; --emoji-size: 40px; }
+
+/* ---------- base ---------- */
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+html { background: var(--bg); }
+
+body {
+    position: relative;
+    width: calc(var(--columns) * var(--cell) + 26px);
+    min-width: 340px;
+    max-width: 780px;
+    font-family: var(--ui);
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--ink);
+    background:
+        radial-gradient(320px 240px at 0% -10%, var(--blob-1), transparent 70%),
+        radial-gradient(300px 260px at 105% 0%, var(--blob-2), transparent 70%),
+        radial-gradient(320px 280px at 90% 110%, var(--blob-3), transparent 70%),
+        var(--bg);
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+button, input, select { font: inherit; color: inherit; }
+
+button { cursor: pointer; }
+
+:focus-visible { outline: 2.5px solid var(--focus); outline-offset: 2px; }
+
+[hidden] { display: none !important; }
+
+/* Browsers draw emoji characters with a colour font and skip one-colour fonts: OpenMoji Black asks for the text
+   presentation (--emoji-variant), so its own glyphs are used; the colour fonts keep the normal one. */
+.emoji-text { font-family: var(--emoji), sans-serif; font-style: normal; font-variant-emoji: var(--emoji-variant, normal); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- top: search and actions ---------- */
+
+.top { display: flex; align-items: center; gap: 8px; padding: 12px 12px 8px; }
+
+.search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 999px;
+    background: var(--field);
+    border: 1px solid var(--line-strong);
+    box-shadow: inset 0 1px 3px rgb(0 0 0 / .06);
+    transition: border-color .15s, box-shadow .15s;
+}
+.search:focus-within { border-color: var(--yellow-deep); box-shadow: 0 0 0 4px rgb(255 204 77 / .35); }
+.search svg { flex: none; width: 18px; height: 18px; color: var(--ink-soft); }
+.search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; font-size: 15px; }
+.search input::placeholder { color: var(--ink-soft); opacity: .8; }
+
+.icon-button {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--glass);
+    box-shadow: var(--shadow);
+    transition: transform .2s cubic-bezier(.3, 1.6, .5, 1), background .15s;
+}
+.icon-button:hover { background: var(--hover); transform: translateY(-1px); }
+.icon-button svg { width: 19px; height: 19px; }
+.icon-button.danger:hover { color: var(--accent); }
+
+/* ---------- sections (tabs) ---------- */
+
+.tabs {
+    display: flex;
+    gap: 2px;
+    margin: 0 10px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--glass);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+
+.tab {
+    flex: 1 0 auto;
+    display: grid;
+    place-items: center;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 4px;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    font-size: 19px;
+    line-height: 1;
+    transition: background .15s, transform .15s;
+}
+.tab:hover { background: var(--hover); }
+/* a light ring, not a full yellow disc: yellow emojis (😃, 🖖) must stay visible on it */
+.tab[aria-selected="true"] { background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow), 0 2px 8px rgb(242 176 30 / .22); }
+.tab[hidden] { display: none; }
+
+/* ---------- the grid ---------- */
+
+.panel { position: relative; margin: 8px 10px 0; }
+
+.section-title { margin: 2px 6px 6px; font-family: var(--display); font-weight: 600; font-size: 15px; color: var(--ink-soft); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), var(--cell));
+    grid-auto-rows: var(--cell);
+    align-content: start;
+    height: calc(var(--rows) * var(--cell) + 8px);
+    padding: 4px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border-radius: var(--radius);
+    background: var(--glass);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+}
+
+.emoji {
+    display: grid;
+    place-items: center;
+    width: var(--cell);
+    height: var(--cell);
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    background: none;
+    font-family: var(--emoji), sans-serif;
+    font-variant-emoji: var(--emoji-variant, normal);
+    font-size: var(--emoji-size);
+    line-height: 1;
+    transition: transform .12s cubic-bezier(.3, 1.6, .5, 1), background .12s;
+}
+.emoji:hover, .emoji:focus-visible { background: var(--hover); transform: scale(1.14); }
+.emoji:focus-visible { outline-offset: -2px; }
+.emoji.has-tones { position: relative; }
+.emoji.has-tones::after {
+    content: '';
+    position: absolute;
+    right: 5px;
+    bottom: 5px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #f7d7c4, #c68a62, #6b4226);
+    opacity: .75;
+}
+.emoji.copied { animation: pop .45s cubic-bezier(.3, 1.6, .5, 1); background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow); }
+.emoji.picked { background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow); }
+
+@keyframes pop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.45) rotate(-8deg); }
+    100% { transform: scale(1); }
+}
+
+.empty {
+    grid-column: 1 / -1;
+    align-self: center;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding: 24px 12px;
+    text-align: center;
+    color: var(--ink-soft);
+}
+.empty .emoji-text { font-size: 38px; line-height: 1.1; }
+/* with nothing to show the grid centres the message (a grid row is only one emoji tall) */
+.grid.is-empty { display: flex; align-items: center; justify-content: center; }
+.empty strong { font-family: var(--display); font-weight: 600; font-size: 16px; color: var(--ink); }
+
+/* ---------- status bar ---------- */
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    margin: 8px 10px 10px;
+    padding: 6px 8px 6px 6px;
+    border-radius: 999px;
+    background: var(--glass);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+.status .preview { flex: none; display: grid; place-items: center; width: 30px; height: 30px; font-size: 22px; line-height: 1; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
+.status .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+.status .hint { color: var(--ink-soft); font-weight: 600; }
+.status .copied-list { flex: none; max-width: 40%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--emoji), sans-serif; font-size: 18px; }
+.status .brand { flex: none; display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; color: var(--ink-soft); text-decoration: none; }
+.status .brand img { width: 16px; height: 16px; }
+
+/* ---------- skin tones of one emoji ---------- */
+
+.tones {
+    position: absolute;
+    z-index: 20;
+    display: flex;
+    gap: 2px;
+    padding: 5px;
+    border-radius: 18px;
+    background: var(--glass-strong);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-lg);
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    backdrop-filter: blur(18px) saturate(170%);
+    animation: rise .16s ease-out;
+}
+.toast:not([hidden]) { display: inline-flex; align-items: center; gap: 6px; }
+.toast svg { flex: none; width: 14px; height: 14px; color: var(--yellow); }
+.tones .emoji { width: calc(var(--cell) - 2px); height: calc(var(--cell) - 2px); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(4px) scale(.97); } }
+
+/* ---------- settings and notes (a sheet over the popup) ---------- */
+
+.sheet {
+    position: absolute;
+    inset: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    background:
+        radial-gradient(320px 240px at 0% -10%, var(--blob-1), transparent 70%),
+        radial-gradient(300px 260px at 105% 0%, var(--blob-2), transparent 70%),
+        var(--bg);
+    animation: slide .2s ease-out;
+}
+@keyframes slide { from { opacity: 0; transform: translateY(10px); } }
+
+.sheet-head { display: flex; align-items: center; gap: 10px; padding: 12px 12px 6px; }
+.sheet-head h1 { flex: 1; margin: 0; font-family: var(--display); font-weight: 600; font-size: 22px; }
+.sheet-body { flex: 1; overflow-y: auto; padding: 4px 12px 14px; scrollbar-width: thin; }
+
+.group {
+    margin-top: 10px;
+    padding: 4px 14px;
+    border-radius: var(--radius);
+    background: var(--glass);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+.group h2 { margin: 10px 0 2px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 6px 0; }
+.row + .row { border-top: 1px solid var(--line); }
+.row > label, .row > .label { font-weight: 700; }
+.row small { display: block; font-weight: 500; color: var(--ink-soft); font-size: 12px; }
+/* the two shortcut menus stay side by side; when the label leaves no room they move together under it */
+#row-shortcut { flex-wrap: wrap; }
+#row-shortcut > .label { flex: 1 1 160px; }
+.shortcut { display: flex; flex: none; gap: 6px; margin-left: auto; }
+.shortcut select { min-width: 0; }
+
+select {
+    min-width: 140px;
+    height: 34px;
+    padding: 0 30px 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--field) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2366471b" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>') no-repeat right 10px center / 14px;
+    appearance: none;
+}
+
+.segmented { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--field); border: 1px solid var(--line-strong); }
+.segmented button { padding: 4px 12px; border: 0; border-radius: 999px; background: none; font-weight: 700; font-size: 13px; }
+.segmented button[aria-pressed="true"] { background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow), 0 2px 8px rgb(242 176 30 / .22); }
+
+.switch { position: relative; flex: none; width: 44px; height: 26px; }
+.switch input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.switch span { position: absolute; inset: 0; border-radius: 999px; background: var(--line-strong); transition: background .15s; pointer-events: none; }
+.switch span::after { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgb(0 0 0 / .25); transition: transform .2s cubic-bezier(.3, 1.4, .5, 1); }
+.switch input:checked + span { background: var(--yellow-deep); }
+.switch input:checked + span::after { transform: translateX(18px); }
+.switch input:focus-visible + span { outline: 2.5px solid var(--focus); outline-offset: 2px; }
+
+.tone-choice { display: flex; gap: 2px; }
+.tone-choice button { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 20px; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
+/* emoji style: one preview per font (each button carries its .font-* class, so var(--emoji) is that font) */
+#row-font, #row-size { flex-wrap: wrap; }
+#row-font > .label, #row-size > .label { flex: 1 1 140px; }
+.font-choice { display: flex; flex: none; gap: 2px; margin-left: auto; }
+.font-choice button { width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%; background: none; font-size: 24px; line-height: 1; font-family: var(--emoji), sans-serif; font-variant-emoji: var(--emoji-variant, normal); }
+.font-choice button:hover { background: var(--hover); }
+.font-choice button[aria-pressed="true"],
+.tone-choice button[aria-pressed="true"] { background: rgb(242 176 30 / .18); box-shadow: inset 0 0 0 2px var(--yellow), 0 2px 8px rgb(242 176 30 / .22); }
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--glass);
+    box-shadow: var(--shadow);
+    font-weight: 800;
+    text-decoration: none;
+    color: inherit;
+}
+.button.primary { background: linear-gradient(100deg, #ffd766, #ffcc4d 55%, #ffb86b); color: #3a2707; border-color: transparent; }
+.button svg { width: 16px; height: 16px; }
+
+.links { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 0; }
+.about { margin: 12px 4px 0; font-size: 12px; color: var(--ink-soft); text-align: center; }
+.about a { color: var(--accent); font-weight: 700; }
+
+.notes h2 { margin: 14px 0 4px; font-family: var(--display); font-weight: 600; font-size: 18px; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.notes ul { margin: 6px 0 10px; padding-left: 20px; }
+.notes li { margin: 4px 0; }
+.notes li::marker { color: var(--yellow-deep); }
+
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; padding: 6px 0 12px; }
+.icons button { display: grid; place-items: center; aspect-ratio: 1; padding: 4px; border: 2px solid transparent; border-radius: 12px; background: var(--field); }
+.icons button[aria-pressed="true"] { border-color: var(--yellow); background: rgb(242 176 30 / .18); }
+.icons img { width: 28px; height: 28px; }
+
+.field {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    border: 1px solid var(--line-strong);
+    background: var(--field);
+    font: 12px/1.4 ui-monospace, 'SF Mono', Menlo, monospace;
+    color: inherit;
+    resize: vertical;
+}
+
+.status .button { padding: 4px 12px; font-size: 12px; box-shadow: none; }
+
+/* ---------- small toast ---------- */
+
+.toast {
+    position: absolute;
+    left: 50%;
+    bottom: 58px;
+    z-index: 40;
+    transform: translateX(-50%);
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 13px;
+    white-space: nowrap;
+    box-shadow: var(--shadow-lg);
+    animation: rise .16s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

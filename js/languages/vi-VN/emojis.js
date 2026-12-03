@@ -28,7 +28,9 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Vui vẻ',
-        'Mặt cười'
+        'Mặt cười',
+        'mặt',
+        'mặt cười toe toét'
     ],
     '😃': [
         'Cười tươi với mắt to',
@@ -37,7 +39,12 @@ emojis_language[lang][2] = {
         '::D:',
         'Vui vẻ',
         'Mặt cười',
-        'Mặt cười mở miệng'
+        'Mặt cười mở miệng',
+        'cười',
+        'há to',
+        'mặt',
+        'mặt cười mắt mở to',
+        'miệng'
     ],
     '😄': [
         'Cười tươi với mắt cười',
@@ -46,13 +53,23 @@ emojis_language[lang][2] = {
         'Vui vẻ',
         'Mặt cười',
         'Cười toe toét với mắt nheo',
-        'Mặt cười với miệng mở và mắt cười'
+        'Mặt cười với miệng mở và mắt cười',
+        'cười',
+        'mắt',
+        'mặt',
+        'mặt cười miệng há mắt cười',
+        'miệng',
+        'mở'
     ],
     '😁': [
         'Mặt rạng rỡ với mắt cười',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Cười tươi với mắt cười'
+        'Cười tươi với mắt cười',
+        'cười',
+        'cười nhe răng và mắt cười',
+        'mắt',
+        'mặt'
     ],
     '😆': [
         'Cười tươi với mắt nheo',
@@ -63,7 +80,15 @@ emojis_language[lang][2] = {
         'Cười nhắm tịt mắt',
         'Cười',
         'Cười tươi với mắt nhắm tịt',
-        'Mặt cười với miệng mở và mắt nhắm tịt'
+        'Mặt cười với miệng mở và mắt nhắm tịt',
+        'cười ngặt nghẽo',
+        'cười ngoác miệng',
+        'cười như được mùa',
+        'cười to',
+        'hài lòng',
+        'mặt',
+        'mặt cười miệng há mắt nhắm chặt',
+        'miệng'
     ],
     '😅': [
         'Cười tươi với mồ hôi',
@@ -71,12 +96,29 @@ emojis_language[lang][2] = {
         'Tập thể dục',
         'Cười lo lắng',
         'Cười tươi với mắt nheo và mồ hôi',
-        'Mặt cười với miệng mở và mồ hôi lạnh'
+        'Mặt cười với miệng mở và mồ hôi lạnh',
+        'căng thẳng',
+        'chán nản',
+        'cười nhe răng',
+        'hào hứng',
+        'lạnh',
+        'lo lắng',
+        'mặt',
+        'miệng',
+        'mỉm cười',
+        'mở',
+        'mồ hôi'
     ],
     '🤣': [
         'Cười lăn lộn',
         ':rofl:',
-        'Cười lăn lộn'
+        'cười',
+        'cười chảy nước mắt',
+        'cười sung sướng',
+        'lăn',
+        'mặt',
+        'mặt cười lăn cười bò',
+        'sàn'
     ],
     '😂': [
         'Khóc trong hạnh phúc',
@@ -84,14 +126,23 @@ emojis_language[lang][2] = {
         'Cười',
         'Cười chảy nước mắt',
         'Nước mắt cười',
-        'LOL'
+        'LOL',
+        'hài thật',
+        'mặt',
+        'mặt cười với nước mắt vui sướng',
+        'nước mắt',
+        'vui đấy',
+        'vui sướng'
     ],
     '🙂': [
         'Mỉm cười',
         ':smile:',
         '::):',
         'Hơi vui',
-        'Ổn'
+        'Ổn',
+        'cười',
+        'mặt',
+        'mặt cười mỉm'
     ],
     '🙃': [
         'Mặt lật ngược',
@@ -99,15 +150,16 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Mỉa mai',
         'Ngớ ngẩn',
-        'Mặt lật ngược'
+        'lộn ngược',
+        'mặt',
+        'mặt lộn ngược'
     ],
     '😉': [
         'Nháy mắt',
         ':winking:',
         ':;):',
-        'Nháy mắt',
-        'Nháy mắt',
-        'Nháy mắt'
+        'mặt',
+        'mặt nháy mắt'
     ],
     '😊': [
         'Mặt cười với mắt cười',
@@ -115,19 +167,35 @@ emojis_language[lang][2] = {
         ':^^:',
         'Vui vẻ',
         'Cười',
-        'Mặt cười'
+        'Mặt cười',
+        'cười mỉm',
+        'đỏ mặt',
+        'hài lòng',
+        'mắt',
+        'mặt',
+        'mặt tươi cười với đôi mắt biết cười',
+        'mỉm cười',
+        'vui mừng'
     ],
     '😇': [
         'Mặt cười với hào quang',
         ':smiling_angel:',
         'Thiên thần',
-        'Hào Quang'
+        'Hào Quang',
+        'giả tưởng',
+        'mặt',
+        'mặt cười có hào quang',
+        'ngây thơ'
     ],
     '🥰': [
         'Mặt cười với trái tim',
         ':smiling_hearts:',
         'Mặt yêu',
-        'Mặt cười với mắt cười và ba trái tim'
+        'Mặt cười với mắt cười và ba trái tim',
+        'mặt cười với 3 trái tim',
+        'phải lòng',
+        'yêu',
+        'yêu quý'
     ],
     '😍': [
         'Mặt cười với mắt trái tim',
@@ -137,7 +205,13 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'cười',
+        'lãng mạn',
+        'mắt',
+        'mặt',
+        'mặt cười mắt hình trái tim',
+        'yêu'
     ],
     '🤩': [
         'Sét đánh',
@@ -147,7 +221,12 @@ emojis_language[lang][2] = {
         'Mắt sáng như sao',
         'Mặt wow',
         'Mặt với mắt sao',
-        'Cười tươi với mắt sao'
+        'Cười tươi với mắt sao',
+        'cười toét',
+        'mắt',
+        'mặt',
+        'ngôi sao',
+        'ngưỡng mộ'
     ],
     '😘': [
         'Hôn gió',
@@ -158,7 +237,10 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'hôn',
+        'mặt',
+        'mặt đang hôn gió'
     ],
     '😗': [
         'Chu môi',
@@ -168,107 +250,145 @@ emojis_language[lang][2] = {
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'hôn',
+        'mặt'
     ],
     '☺️': [
         'Mặt cười',
         ':smiling_face:',
         'Vui vẻ',
-        'Mặt cười',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'cười',
+        'mặt',
+        'thoải mái',
+        'thư giãn'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'Mặt hôn mắt nhắm',
         ':kissing_face:',
         'Kiss Face',
-        'Chu môi'
+        'Chu môi',
+        'hôn',
+        'mắt',
+        'mặt',
+        'nhắm'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Mặt hôn mắt cười',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Thổi sáo'
+        'Thổi sáo',
+        'cười',
+        'hôn',
+        'mắt',
+        'mặt'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Mặt thưởng thức món ngon',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'cười',
+        'mặt',
+        'ngon',
+        'ngon tuyệt',
+        'thưởng thức'
     ],
     '😛': [
-        'Face with Tongue',
+        'Mặt lè lưỡi',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'lưỡi',
+        'mặt'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Mặt lè lưỡi nháy mắt',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'lưỡi',
+        'mắt',
+        'mặt',
+        'nháy mắt',
+        'nói đùa'
     ],
     '🤪': [
-        'Zany Face',
+        'Mặt làm trò hề',
         ':crazy_face:',
         'Crazy Eyes',
         'Phấn khích',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'lớn',
+        'mắt',
+        'ngốc',
+        'nhỏ'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Mặt thè lưỡi mắt nhắm chặt',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'hương vị',
+        'kinh khủng',
+        'lưỡi',
+        'mắt',
+        'mặt'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Mặt có tiền ở miệng',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'mặt',
+        'miệng',
+        'tiền'
     ],
     '🤗': [
-        'Hugging Face',
+        'Mặt ôm',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'mặt',
+        'ôm'
     ],
     '🤭': [
-        'Oops',
+        'Mặt với tay che miệng',
         ':oops:',
         'Che miệng',
-        'Mặt cười với mắt cười và tay che miệng'
+        'Mặt cười với mắt cười và tay che miệng',
+        'tay che miệng cười',
+        'xin lỗi'
     ],
     '🤫': [
         'Xuỵt',
         ':shushing_face:',
-        'Xuỵt',
-        'Xuỵt',
-        'Xuỵt',
         'Im',
         'Im lặng',
-        'Im lặng',
-        'Xuỵt'
+        'mặt ra dấu suỵt',
+        'suỵt'
     ],
     '🤔': [
         'Cái gì',
@@ -276,9 +396,10 @@ emojis_language[lang][2] = {
         '?',
         'Hmm',
         'Mặt nghĩ ngợi',
-        'Mặt nghĩ ngợi',
-        'Mặt nghĩ ngợi',
-        'Mỉa mai'
+        'Mỉa mai',
+        'đang suy nghĩ',
+        'mặt',
+        'mặt suy nghĩ'
     ],
     '🤐': [
         'Bịt môi',
@@ -289,37 +410,50 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'khóa kéo',
+        'mặt',
+        'mặt có miệng bị kéo khóa',
+        'miệng'
     ],
     '🤨': [
         'Nheo mày',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
-        'Nheo mày',
-        'Nheo mày'
+        'hoài nghi',
+        'mặt với lông mày rướn lên',
+        'ngờ vực'
     ],
     '😐': [
         'Mặt trung tính',
         ':neutral_face:',
         ':|',
         'Không cảm xúc',
-        'Mặt trung tính'
+        'mặt',
+        'mặt ngây ra bất động',
+        'mặt trung lập',
+        'trung lập'
     ],
     '😑': [
         'Không cảm xúc',
         ':expressionless_face:',
         '-_-',
-        'Không cảm xúc',
-        'Không cảm xúc'
+        'không diễn cảm',
+        'mặt',
+        'mặt vô cảm',
+        'thản nhiên',
+        'vô cảm'
     ],
     '😶': [
         'Không mồm',
         ':face_without_mouth:',
-        'Không mồm',
-        'Không mồm',
         'Im lặng',
-        'Im lặng'
+        'ít nói',
+        'mặt',
+        'mặt không có miệng',
+        'miệng',
+        'yên lặng'
     ],
     '😏': [
         'Cười khỉnh',
@@ -327,82 +461,123 @@ emojis_language[lang][2] = {
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'cười khẩy',
+        'mặt',
+        'mặt cười khẩy'
     ],
     '😒': [
-        'Unamused Face',
+        'Mặt buồn',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'buồn',
+        'không vui',
+        'mặt'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Mặt có mắt đu đưa',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'cái gì vậy',
+        'đu đưa',
+        'không quan tâm',
+        'mắt',
+        'mặt',
+        'sao cũng được'
     ],
     '😬': [
-        'Grimacing Face',
+        'Mặt nhăn nhó',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'mặt',
+        'nhăn nhó'
     ],
     '🤥': [
-        'Lying Face',
+        'Mặt nói dối',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'mặt',
+        'nói dối'
     ],
     '😌': [
-        'Relieved Face',
+        'Mặt nhẹ nhõm',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'mặt',
+        'nhẹ nhõm'
     ],
     '😔': [
-        'Sorry',
+        'Mặt trầm ngâm',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'mặt',
+        'thất vọng',
+        'trầm ngâm'
     ],
     '😪': [
-        'Sleepy Face',
+        'Mặt buồn ngủ',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'buồn',
+        'buồn ngủ',
+        'khóc',
+        'mặt'
     ],
     '🤤': [
-        'Saliva',
+        'Mặt chảy dãi',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'chảy dãi',
+        'mặt'
     ],
     '😴': [
-        'Sleeping Face',
+        'Mặt đang ngủ',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'không quan tâm',
+        'mặt',
+        'mệt mỏi',
+        'ngủ',
+        'ngủ ngoan',
+        'sao cũng được'
     ],
     '🥱': [
-        'Yawning Face',
+        'Mặt đang ngáp',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'buồn ngủ',
+        'chán',
+        'không quan tâm',
+        'mặt ngáp',
+        'mệt mỏi',
+        'ngáp',
+        'ngủ thôi',
+        'sao cũng được'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Mặt đeo khẩu trang y tế',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +585,27 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'bác sĩ',
+        'lạnh',
+        'mặt',
+        'mặt nạ',
+        'ốm'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Mặt có miệng ngậm nhiệt kế',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'mặt',
+        'mệt',
+        'nhiệt kế',
+        'ốm'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Mặt đeo băng đầu',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +613,27 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'băng',
+        'đau',
+        'mặt',
+        'vết thương'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Mặt buồn nôn',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'buồn nôn',
+        'mặt',
+        'nôn mửa'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Mặt nôn mửa',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +642,432 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'nôn mửa',
+        'ốm'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Mặt hắt hơi',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'cúm',
+        'hắt hơi',
+        'mặt',
+        'sức khỏe'
     ],
     '🥵': [
-        'Hot Face',
+        'Mặt nóng',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'đỏ mặt',
+        'đổ mồ hôi',
+        'nóng',
+        'sốc nhiệt',
+        'sốt'
     ],
     '🥶': [
-        'Cold Face',
+        'Mặt lạnh',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'đóng băng',
+        'lạnh',
+        'lạnh cứng',
+        'mặt xanh',
+        'tê cóng'
     ],
     '🥴': [
-        'Woozy Face',
+        'Mặt choáng váng',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'chếnh choáng',
+        'chóng mặt',
+        'mắt đảo điên',
+        'miệng uốn lượn',
+        'say xỉn'
     ],
     '😵': [
-        'Dizzy Face',
+        'Mặt chóng mặt',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'chóng mặt',
+        'mặt',
+        'mệt',
+        'ốm'
     ],
     '🤯': [
-        'Exploding Head',
+        'Đầu nổ tung',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'bị sốc',
+        'nổ'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Mặt đội mũ cao bồi',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'cao bồi',
+        'mặt',
+        'mũ',
+        'nữ cao bồi'
     ],
     '🥳': [
-        'Partying Face',
+        'Mặt tiệc tùng',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'buổi tiệc',
+        'hào hứng',
+        'lễ kỷ niệm',
+        'mũ',
+        'sinh nhật',
+        'sừng',
+        'tiệc tùng'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Mặt cười đeo kính',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'kính',
+        'mặt',
+        'mặt trời',
+        'phong cách',
+        'sáng'
     ],
     '🤓': [
-        'Nerd Face',
+        'Mặt mọt sách',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'bốn mắt',
+        'chuyên gia',
+        'đam mê',
+        'mặt',
+        'mọt sách',
+        'thông minh'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Mặt với kính một mắt',
+        ':face_with_monocle:',
+        'giàu có',
+        'ngột ngạt',
+        'thượng lưu'
     ],
     '😕': [
-        'Confused Face',
+        'Mặt bối rối',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'bối rối',
+        'mặt'
     ],
     '😟': [
-        'Worried Face',
+        'Mặt lo lắng',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'lo lắng',
+        'mặt'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Mặt hơi cau mày',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'cau mày',
+        'mặt'
     ],
     '☹️': [
-        'Frowning Face',
+        'Mặt cau mày',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'cau mày',
+        'mặt',
+        'mặt buồn'
     ],
     '😮': [
-        'Wow',
+        'Mặt có miệng há',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'mặt',
+        'miệng',
+        'mở',
+        'thông cảm'
     ],
     '😯': [
-        'Hushed Face',
+        'Mặt làm thinh',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'choáng váng',
+        'làm thinh',
+        'mặt',
+        'ngạc nhiên'
     ],
     '😲': [
-        'Shocked Face',
+        'Mặt kinh ngạc',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'hoàn toàn',
+        'kinh ngạc',
+        'mặt',
+        'sốc'
     ],
     '😳': [
-        'Flushed Face',
+        'Mặt đỏ ửng',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'choáng váng',
+        'đỏ mặt',
+        'mặt'
+    ],
+    '🫪': [
+        'Mặt méo',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'căng phồng',
+        'dễ tổn thương',
+        'hoảng loạn',
+        'lo lắng',
+        'ngạc nhiên',
+        'sốc'
     ],
     '🥺': [
-        'Pleading Face',
+        'Mặt cầu xin',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'lòng thương',
+        'mắt cún con',
+        'xin xỏ'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Mặt cau miệng há',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'mặt',
+        'miệng',
+        'mở',
+        'nhăn mặt'
     ],
     '😧': [
-        'Anguished Face',
+        'Mặt đau khổ',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'đau khổ',
+        'mặt'
     ],
     '😨': [
-        'Scared',
+        'Mặt sợ hãi',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'kinh hãi',
+        'mặt',
+        'sợ',
+        'sợ hãi'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Mặt lo lắng và toát mồ hôi',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'lạnh',
+        'mặt',
+        'mặt lo lắng và toát mồ hôi mồ hôi',
+        'vội vã',
+        'xanh da trời'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Mặt thất vọng nhưng nhẹ nhõm',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'mặt',
+        'ngạc nhiên',
+        'nhẹ nhõm',
+        'thất vọng'
     ],
     '😢': [
-        'Crying Face',
+        'Mặt khóc',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'buồn',
+        'khóc',
+        'mặt',
+        'nước mắt'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Mặt khóc to',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'buồn',
+        'khóc',
+        'mặt',
+        'nước mắt',
+        'thổn thức'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Mặt la hét kinh hãi',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'kinh sợ',
+        'la hét',
+        'mặt',
+        'sợ',
+        'sợ hãi'
     ],
     '😖': [
-        'Confounded Face',
+        'Mặt xấu hổ',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'mặt',
+        'xấu hổ'
     ],
     '😣': [
-        'Persevering Face',
+        'Mặt kiên nhẫn',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'đau đầu',
+        'kiên nhẫn',
+        'mặt',
+        'tập trung'
     ],
     '😞': [
-        'Disappointed Face',
+        'Mặt thất vọng',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'mặt',
+        'thất vọng'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Mặt chán nản với mồ hôi',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'lạnh',
+        'mặt',
+        'mồ hôi'
     ],
     '😩': [
-        'Weary Face',
+        'Mặt kiệt sức',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'kiệt sức',
+        'mặt',
+        'mệt mỏi'
     ],
     '😫': [
-        'Tired Face',
+        'Mặt mệt mỏi',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'mặt',
+        'mệt mỏi'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Mặt có mũi đang phì hơi',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'chiến thắng',
+        'hân hoan',
+        'không vui',
+        'mặt',
+        'tức giận'
     ],
     '😡': [
-        'Pouting Face',
+        'Mặt hờn dỗi',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'cơn thịnh nộ',
+        'điên',
+        'đỏ',
+        'hờn dỗi',
+        'mặt',
+        'tức giận'
     ],
     '😠': [
-        'Angry Face',
+        'Mặt giận giữ',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'điên',
+        'mặt',
+        'tức giận'
     ],
     '🤬': [
-        'Swearing',
+        'Mặt có các ký hiệu trên miệng',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1077,199 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'chửi rủa',
+        'chửi thề',
+        'tức giận'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Mặt cười với nước mắt',
+        ':smiling_face_with_tear:',
+        'biết ơn',
+        'mỉm cười',
+        'nhẹ nhõm',
+        'nước mắt',
+        'tự hào',
+        'xúc động'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Mặt thở ra',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'huýt sáo',
+        'kiệt sức',
+        'mệt mỏi',
+        'rên rỉ',
+        'thì thầm',
+        'thở dài',
+        'thở hắt ra',
+        'thở hổn hển',
+        'thở ra'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Mặt có đôi mắt xoắn ốc',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'bối rối',
+        'chóng mặt',
+        'khó hiểu',
+        'rắc rối',
+        'thôi miên',
+        'xoắn ốc'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Mặt trong đám mây',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'đãng trí',
+        'đầu trong đám mây',
+        'mặt trong sương mù'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Mặt trá hình',
+        ':disguised_face:',
+        'ẩn danh',
+        'gián điệp',
+        'kính',
+        'lông mày',
+        'mặt',
+        'mũi',
+        'người',
+        'ngụy trang',
+        'râu',
+        'ria mép'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Mặt tan chảy',
+        ':melting_face:',
+        'biến mất',
+        'chất lỏng',
+        'hòa tan',
+        'tan chảy'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Mặt với cặp mắt mở to và tay che miệng',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'hoài nghi',
+        'kính nể',
+        'kinh ngạc',
+        'ngạc nhiên',
+        'sợ hãi',
+        'xấu hổ'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Mặt hé mắt nhìn trộm',
+        ':face_with_peeking_eye:',
+        'nhìn chằm chằm',
+        'nhìn lén',
+        'nhìn trộm',
+        'quyến rũ'
     ],
     '🫡': [
-        'Saluting Face',
+        'Mặt chào',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'chào',
+        'nắng',
+        'nhà binh',
+        'ok',
+        'quân đội',
+        'vâng'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Mặt có đường viền chấm chấm',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'ẩn',
+        'biến mất',
+        'chán nản',
+        'hướng nội',
+        'thất vọng',
+        'vô hình'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Mặt có miệng xiên',
+        ':face_with_diagonal_mouth:',
+        'buồn chán',
+        'hoài nghi',
+        'không chắc chắn',
+        'thất vọng'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Mặt kìm nén nước mắt',
+        ':face_holding_back_tears:',
+        'buồn',
+        'chịu đựng',
+        'giận giữ',
+        'khóc',
+        'tự hào'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Mặt lắc',
+        ':shaking_face:',
+        'choáng',
+        'động đất',
+        'hốt hoảng',
+        'lắc',
+        'mặt',
+        'ngạc nhiên',
+        'rung',
+        'sốc',
+        'sửng sốt',
+        'wow'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Lắc đầu',
+        ':head_shaking_horizontally:',
+        'không',
+        'lắc'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Gật đầu',
+        ':head_shaking_vertically:',
+        'có',
+        'gật'
+    ],
+    '🫩': [
+        'Mặt có túi mắt',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'buồn ngủ',
+        'kiệt sức',
+        'mệt mỏi'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Mặt cười có sừng',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'cười',
+        'mặt',
+        'sừng',
+        'truyện cổ tích',
+        'tưởng tượng'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Mặt giận giữ có sừng',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1277,383 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'ma quỷ',
+        'mặt',
+        'mặt giận dữ có sừng',
+        'quỷ',
+        'tiểu yêu',
+        'tưởng tượng'
     ],
     '🤡': [
-        'Clown Face',
+        'Mặt hề',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'hề',
+        'mặt'
     ],
     '👽': [
-        'Alien',
+        'Người ngoài hành tinh',
         ':alien:',
-        'ET'
+        'ET',
+        'đĩa bay',
+        'giả tưởng',
+        'khuôn mặt',
+        'ngoài trái đất',
+        'sinh vật'
     ],
     '👾': [
-        'Alien Monster',
+        'Quái vật ngoài hành tinh',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'đĩa bay',
+        'khuôn mặt',
+        'ngoài trái đất',
+        'người ngoài hành tinh',
+        'quái vật',
+        'sinh vật'
     ],
     '🤖': [
-        'Robot',
+        'Mặt rô-bốt',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'mặt',
+        'quỷ',
+        'rô-bốt'
     ],
     '👹': [
-        'Ogre',
+        'Mặt quỷ',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'mặt',
+        'quái vật',
+        'quỷ ăn thịt người',
+        'sinh vật',
+        'truyện cổ tích',
+        'tưởng tượng'
     ],
     '👻': [
-        'Ghost',
+        'Ma',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'mặt',
+        'quái vật',
+        'sinh vật',
+        'truyện cổ tích',
+        'tưởng tượng'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Đầu người đang nói',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'cái đầu',
+        'đang nói',
+        'hình bóng',
+        'khuôn mặt',
+        'nói'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Bóng tượng bán thân',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'bóng',
+        'tượng bán thân'
     ],
     '🫂': [
-        'People Hugging',
+        'Hai người ôm nhau',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'cảm ơn',
+        'ôm',
+        'tạm biệt',
+        'tình bạn',
+        'tình yêu',
+        'xin chào'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Các bóng tượng bán thân',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'bóng',
+        'tượng bán thân'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        'Trẻ con',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'trẻ em',
+        'trẻ sơ sinh'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Trẻ em',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'giới tính chung',
+        'giới tính không xác định',
+        'trẻ'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Con gái',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'bím tóc',
+        'cô gái',
+        'cung hoàng đạo',
+        'trẻ',
+        'Xử Nữ'
+    ],
+    '👦{{skin_tone}}': [
+        'Con trai',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'cậu bé'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Người',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        'giới tính chung',
+        'giới tính không xác định',
+        'người lớn'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Người có râu',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'người',
+        'người đàn ông có râu',
+        'râu'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Người: tóc đỏ',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'giới tính chung',
+        'giới tính không xác định',
+        'người',
+        'người lớn',
+        'tóc đỏ'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Người: tóc xoăn',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'giới tính chung',
+        'giới tính không xác định',
+        'người',
+        'người lớn',
+        'tóc xoăn'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Người: tóc trắng',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'giới tính chung',
+        'giới tính không xác định',
+        'người',
+        'người lớn',
+        'tóc trắng'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Người: hói',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'giới tính chung',
+        'giới tính không xác định',
+        'hói',
+        'người',
+        'người lớn'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Người tóc vàng hoe',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'tóc',
+        'vàng hoe'
     ],
     '👨{{skin_tone}}': [
-        'Man',
+        'Đàn ông',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        'người lớn'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Người đàn ông có râu',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'người đàn ông',
+        'râu'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Đàn ông: tóc đỏ',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'người lớn',
+        'tóc đỏ'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Đàn ông: tóc xoăn',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'người lớn',
+        'tóc xoăn'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Đàn ông: tóc trắng',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'người lớn',
+        'tóc trắng'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Đàn ông: hói',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'hói',
+        'người lớn'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Người đàn ông tóc vàng hoe',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'đàn ông: tóc vàng hoe',
+        'tóc vàng hoe'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        'Phụ nữ',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'người lớn'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Người phụ nữ có râu',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'người phụ nữ',
+        'râu'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Phụ nữ: tóc đỏ',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'người lớn',
+        'phụ nữ',
+        'tóc đỏ'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Phụ nữ: tóc xoăn',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'người lớn',
+        'phụ nữ',
+        'tóc xoăn'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Phụ nữ: tóc trắng',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'người lớn',
+        'phụ nữ',
+        'tóc trắng'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Phụ nữ: hói',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'hói',
+        'người lớn',
+        'phụ nữ'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Người phụ nữ tóc vàng hoe',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'nữ',
+        'phụ nữ',
+        'tóc vàng hoe'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Cụ ông',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'đầu hói',
+        'già',
+        'người lớn'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Cụ bà',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +1661,574 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'già',
+        'người lớn',
+        'phụ nữ'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Người lớn tuổi',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'già',
+        'giới tính không xác định',
+        'giới tính trung lập'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Thiên thần nhỏ',
         ':baby_angel:',
         'Thiên thần',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'bé con',
+        'mặt',
+        'truyện cổ tích',
+        'tưởng tượng'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Ông già Noel',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'cha',
+        'claus',
+        'Giáng sinh',
+        'lễ kỷ niệm',
+        'Ông già Noen',
+        'santa'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Mẹ giáng sinh',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'bà già Noel',
+        'giáng sinh',
+        'mẹ'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Bà già Noel',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'chúc mừng giáng sinh',
+        'giáng sinh',
+        'mũ',
+        'người',
+        'Noel',
+        'ông già noel'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Hoàng tử',
         ':price:',
-        ':man:'
+        ':man:',
+        'cổ tích',
+        'giả tưởng',
+        'hoàng gia',
+        'vua',
+        'vương miện'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'Công chúa',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'cổ tích',
+        'giả tưởng',
+        'hoàng gia',
+        'hoàng hậu',
+        'vương miện'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Người đội vương miện',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'cao quý',
+        'hoàng gia',
+        'quân vương',
+        'vương giả'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Người đàn ông đội khăn xếp',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'khăn xếp',
+        'nam'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Người phụ nữ đội khăn xếp',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'khăn xếp',
+        'nữ',
+        'phụ nữ'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Người đội khăn xếp',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'khăn turban',
+        'khăn xếp'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Người đàn ông đội mũ Trung Quốc',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'đàn ông',
+        'mũ',
+        'mũ Khang Hy'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Người phụ nữ quàng khăn trùm đầu',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'khăn trùm đầu',
+        'khăn vuông',
+        'tichel'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Người phụ nữ mặc bộ vest',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'bộ vest',
+        'người phụ nữ'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Người đàn ông mặc bộ vest',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'bộ vest',
+        'người đàn ông'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Người mặc bộ vest',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'bộ vest',
+        'chú rể',
+        'người'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Người đàn ông đội khăn voan',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'khăn voan',
+        'người đàn ông'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Người phụ nữ đội khăn voan',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'khăn voan',
+        'người phụ nữ'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Người đội khăn voan',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'cô dâu',
+        'cô dâu với khăn voan',
+        'cưới',
+        'khăn voan',
+        'mạng che mặt',
+        'người'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Người cho con bú',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'bố',
+        'cho bú',
+        'cho con bú',
+        'đàn ông',
+        'em bé',
+        'nam',
+        'người',
+        'người đàn ông cho con bú',
+        'tình yêu'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Người phụ nữ cho con bú',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'cho bú',
+        'cho con bú',
+        'đàn ông',
+        'em bé',
+        'mẹ',
+        'người',
+        'phụ nữ',
+        'tình yêu',
+        'trẻ em',
+        'trẻ sơ sinh'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Người cho em bé bú',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'bố',
+        'cho bú',
+        'cho con bú',
+        'đàn ông',
+        'em bé',
+        'mẹ',
+        'người',
+        'người cho con bú',
+        'phụ nữ',
+        'trẻ sơ sinh'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'ẩn',
+        'chiến tranh',
+        'đấu sĩ',
+        'kẻ sát nhân',
+        'kỹ năng',
+        'người',
+        'tàng hình'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Người đàn ông mang bầu',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'bụng bầu',
+        'căng phồng',
+        'có thai',
+        'no đủ'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Người phụ nữ có thai',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'mang thai',
+        'phụ nữ',
+        'phụ nữ mang thai'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Người mang bầu',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'bụng bầu',
+        'căng phồng',
+        'có thai',
+        'no đủ'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Cho con bú',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'cho bú',
+        'em bé',
+        'nuôi con bằng sữa mẹ',
+        'vú'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Nam siêu anh hùng',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'anh hùng',
+        'nam giới',
+        'siêu năng lực',
+        'tốt'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Nữ siêu anh hùng',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'anh hùng',
+        'nữ anh hùng',
+        'phụ nữ',
+        'siêu năng lực',
+        'tốt'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Siêu anh hùng',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'anh hùng',
+        'người',
+        'người dơi',
+        'nữ anh hùng',
+        'siêu năng lực',
+        'tốt'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Nam siêu phản diện',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'ác',
+        'nam giới',
+        'nhân vật phản diện',
+        'siêu năng lực',
+        'tội phạm'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Nữ siêu phản diện',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'ác',
+        'nhân vật phản diện',
+        'phụ nữ',
+        'siêu năng lực',
+        'tội phạm'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Nhân vật siêu phản diện',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'ác',
+        'độc ác',
+        'người',
+        'nhân vật phản diện',
+        'siêu năng lực',
+        'tội phạm',
+        'xấu xa'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Pháp sư nam',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'pháp sư',
+        'phù thủy'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Pháp sư nữ',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'bà cốt',
+        'phù thủy'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Pháp sư',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'bà cốt',
+        'đạo sĩ',
+        'đồng cốt',
+        'kỳ ảo',
+        'phép thuật',
+        'phù thủy',
+        'thần chú',
+        'thầy phù thuỷ',
+        'triệu hồi'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Ông tiên',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Oberon',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Bà tiên',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Titania'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Tiên',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'cánh tiên',
+        'kỳ ảo',
+        'Oberon',
+        'Puck',
+        'thần thoại',
+        'thần tiên',
+        'Titania'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Ma cà rồng nam',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'xác sống'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Ma cà rồng nữ',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'xác sống'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Ma cà rồng',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'bất tử',
+        'đáng sợ',
+        'Dracula',
+        'halloween',
+        'hóa trang',
+        'máu',
+        'răng nanh',
+        'siêu nhiên',
+        'xác sống'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Chàng tiên cá',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'thần nửa người nửa cá'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Nàng tiên cá',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'công chúa cá'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Người cá',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'chàng tiên cá',
+        'công chúa cá',
+        'đinh ba',
+        'nàng tiên cá',
+        'sinh vật biển',
+        'thần thoại',
+        'truyện cổ tích'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Nam quỷ',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'phép thuật'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Nữ quỷ',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'phép thuật'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Yêu ma',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'cổ tích',
+        'kỳ ảo',
+        'phép thuật',
+        'thần bí',
+        'tộc tiên',
+        'yêu tinh'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Nam thần',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'ma thần'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Nữ thần',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'ma thần'
     ],
     '🧞': [
-        'Person Genie',
+        'Thần',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'chà đèn thần',
+        'đèn thần',
+        'điều ước',
+        'huyền bí',
+        'kỳ ảo',
+        'ma thần',
+        'thần đèn'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Thám tử nam',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2238,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'gián điệp',
+        'nam',
+        'thám tử',
+        'trinh thám'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Thám tử nữ',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2255,14 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'gián điệp',
+        'nữ',
+        'thám tử',
+        'trinh thám'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Thám tử',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2272,1951 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'gián điệp',
+        'trinh thám'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Bảo vệ nam',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'bảo vệ',
+        'nam'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Bảo vệ nữ',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'bảo vệ',
+        'cung điện Buckingham',
+        'London',
+        'nữ'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Bảo vệ',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'cung điện buckingham',
+        'london',
+        'mũ bảo hiểm'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Cảnh sát nam',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'cảnh sát',
+        'nam',
+        'người đàn ông',
+        'sĩ quan'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Cảnh sát nữ',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'bắt giữ',
+        'bị tóm',
+        'cảnh sát',
+        'cảnh sát nằm vùng',
+        'công an',
+        'luật pháp',
+        'nữ',
+        'nữ cảnh sát',
+        'ra tòa',
+        'sĩ quan'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Cảnh sát',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'bắt giữ',
+        'bị tóm',
+        'cảnh sát nằm vùng',
+        'công an',
+        'dừng xe',
+        'luật',
+        'sĩ quan'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Lính cứu hỏa nam',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'lính cứu hỏa',
+        'nam',
+        'xe cứu hỏa'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Lính cứu hỏa nữ',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'lính cứu hỏa',
+        'nữ',
+        'xe cứu hỏa'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Lính cứu hỏa',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'xe cứu hỏa'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Phi công nam',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'máy bay',
+        'nam',
+        'phi công'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Phi công nữ',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'máy bay',
+        'nữ',
+        'phi công'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Phi công',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'máy bay'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Kỹ sư công nghệ nam',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'kỹ sư công nghệ',
+        'lập trình viên',
+        'người đàn ông',
+        'người phát minh',
+        'nhà phát triển',
+        'phần mềm'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Kỹ sư công nghệ nữ',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'kỹ sư công nghệ',
+        'lập trình viên',
+        'người phát minh',
+        'người phụ nữ',
+        'nhà phát triển',
+        'phần mềm'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Kỹ sư công nghệ',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'lập trình viên',
+        'người phát minh',
+        'nhà phát triển',
+        'phần mềm'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Nam ca sĩ',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'ca sĩ',
+        'nam diễn viên',
+        'nghệ sĩ',
+        'ngôi sao',
+        'người đàn ông',
+        'nhạc rock'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Nữ ca sĩ',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'ca sĩ',
+        'diễn viên',
+        'nghệ sĩ',
+        'ngôi sao',
+        'người phụ nữ',
+        'nhạc rock'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Ca sĩ',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'diễn viên',
+        'nghệ sĩ',
+        'ngôi sao',
+        'nhạc rock'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Họa sĩ nam',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'bảng màu',
+        'nam',
+        'nghệ sĩ'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Họa sĩ nữ',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'bảng màu',
+        'nghệ sĩ',
+        'nữ'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Họa sĩ',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'bảng màu'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Công nhân xây dựng nam',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'công nhân',
+        'nam',
+        'xây dựng'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Công nhân xây dựng nữ',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'công nhân',
+        'nữ',
+        'nữ công nhân xây dựng',
+        'xây dựng'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Công nhân xây dựng',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'công nhân',
+        'mũ',
+        'mũ bảo hiểm',
+        'sửa chữa',
+        'tu sửa',
+        'xây dựng'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Phi hành gia nam',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'không gian',
+        'nam',
+        'phi hành gia',
+        'tên lửa'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Phi hành gia nữ',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'không gian',
+        'nữ',
+        'nữ phi hành gia',
+        'phi hành gia',
+        'tên lửa'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Phi hành gia',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'tên lửa'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Nhà khoa học nam',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'kỹ sư',
+        'người đàn ông',
+        'nhà hóa học',
+        'nhà khoa học',
+        'nhà sinh vật học',
+        'nhà vật lý'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Nhà khoa học nữ',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'kỹ sư',
+        'người phụ nữ',
+        'nhà hóa học',
+        'nhà khoa học',
+        'nhà sinh vật học',
+        'nhà vật lý'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Nhà khoa học',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'kỹ sư',
+        'nhà hóa học',
+        'nhà sinh vật học',
+        'nhà vật lý'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Nhân viên văn phòng nam',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'công việc văn phòng',
+        'kiến trúc sư',
+        'kinh doanh',
+        'người đàn ông',
+        'người quản lý'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Nhân viên văn phòng nữ',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'công việc văn phòng',
+        'kiến trúc sư',
+        'kinh doanh',
+        'người phụ nữ',
+        'người quản lý'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Nhân viên văn phòng',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'công việc văn phòng',
+        'kiến trúc sư',
+        'kinh doanh',
+        'người quản lý'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Công nhân nhà máy nam',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'công nghiệp',
+        'công nhân',
+        'lắp ráp',
+        'nam',
+        'nhà máy'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Công nhân nhà máy nữ',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'công nghiệp',
+        'công nhân',
+        'lắp ráp',
+        'nhà máy',
+        'nữ'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Công nhân nhà máy',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'công nghiệp',
+        'công nhân',
+        'lắp ráp',
+        'nhà máy'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Thợ máy nam',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'cơ khí',
+        'nam',
+        'người đàn ông',
+        'thợ',
+        'thợ điện',
+        'thợ sửa ống nước'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Thợ máy nữ',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'cơ khí',
+        'nữ',
+        'phụ nữ',
+        'thợ',
+        'thợ điện',
+        'thợ sửa ống nước'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Thợ máy',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'thợ điện',
+        'thợ sửa ống nước',
+        'thợ thủ công'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Đầu bếp nam',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'đầu bếp',
+        'nam',
+        'nấu ăn'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Đầu bếp nữ',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'đầu bếp',
+        'nấu ăn',
+        'nữ'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Đầu bếp',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'nấu ăn'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Nông dân nam',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'nam',
+        'người làm vườn',
+        'người nuôi súc vật',
+        'nông dân'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Nông dân nữ',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'người làm vườn',
+        'người nuôi súc vật',
+        'nông dân',
+        'nữ'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Nông dân',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'chủ trang trại',
+        'người làm vườn'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Thẩm phán nam',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'cầm cân nảy mực',
+        'công lý',
+        'nam'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Thẩm phán nữ',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'cầm cân nảy mực',
+        'nữ',
+        'thẩm phán'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Thẩm phán',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'cầm cân nảy mực'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Giáo viên nam',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'giáo sư',
+        'giáo viên',
+        'nam',
+        'người hướng dẫn'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Giáo viên nữ',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'giáo sư',
+        'giáo viên',
+        'người hướng dẫn',
+        'phụ nữ'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Giáo viên',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'giáo sư',
+        'người hướng dẫn'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Sinh viên nam',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'nam',
+        'sinh viên',
+        'tốt nghiệp'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Sinh viên nữ',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'nữ',
+        'sinh viên',
+        'tốt nghiệp'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Sinh viên',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'tốt nghiệp'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Nhân viên y tế nam',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'bác sĩ',
+        'chăm sóc sức khỏe',
+        'nam',
+        'trị liệu',
+        'y tá'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Nhân viên y tế nữ',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'bác sĩ',
+        'chăm sóc sức khỏe',
+        'nữ',
+        'trị liệu',
+        'y tá'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Nhân viên y tế',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'bác sĩ',
+        'chăm sóc sức khỏe',
+        'nhà trị liệu',
+        'y tá'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Người đàn ông nhún vai',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'chắc vậy',
+        'có thể',
+        'không biết',
+        'nam',
+        'nghi ngờ',
+        'người đàn ông',
+        'nhún vai',
+        'sao cũng được',
+        'sự thờ ơ',
+        'vô minh'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Người phụ nữ nhún vai',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'chắc vậy',
+        'có thể',
+        'không biết',
+        'nghi ngờ',
+        'nhún vai',
+        'nữ',
+        'phụ nữ',
+        'sao cũng được',
+        'sự thờ ơ',
+        'vô minh'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Người nhún vai',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'ai mà biết được',
+        'có thể',
+        'hững hờ',
+        'không biết',
+        'nghi ngờ',
+        'nhún vai',
+        'sao cũng được',
+        'thờ ơ'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Người đàn ông lấy tay che mặt',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'hoài nghi',
+        'không tin nổi',
+        'lắc đầu',
+        'lại nữa rồi',
+        'nam',
+        'người lấy tay che mặt',
+        'tay che mặt',
+        'thở dài thườn thượt',
+        'tức giận'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Người phụ nữ lấy tay che mặt',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'hoài nghi',
+        'không tin nổi',
+        'lắc đầu',
+        'lại nữa rồi',
+        'người lấy tay che mặt',
+        'nữ',
+        'tay che mặt',
+        'thở dài thườn thượt',
+        'tức giận'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Người lấy tay che mặt',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'hoài nghi',
+        'không tin nổi',
+        'lại nữa rồi',
+        'lòng bàn tay',
+        'mặt',
+        'người dùng tay che mặt',
+        'tay che mặt',
+        'tức giận'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Người đàn ông cúi đầu',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'cử chỉ',
+        'cúi đầu',
+        'người đàn ông',
+        'ủng hộ',
+        'xin lỗi'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Người phụ nữ cúi đầu',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'cử chỉ',
+        'cúi đầu',
+        'người phụ nữ',
+        'ủng hộ',
+        'xin lỗi'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Người đang cúi đầu',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'cầu xin',
+        'cử chỉ',
+        'cúi người',
+        'hối tiếc',
+        'lấy làm tiếc',
+        'lời xin lỗi',
+        'tha thứ',
+        'tội nghiệp'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Người đàn ông khiếm thính',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'điếc',
+        'khiếm thính',
+        'người đàn ông'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Người phụ nữ khiếm thính',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'điếc',
+        'khiếm thính',
+        'người phụ nữ'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Người khiếm thính',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'điếc',
+        'hỗ trợ tiếp cận',
+        'khiếm thính',
+        'nghe',
+        'tai'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Người đàn ông giơ cao tay',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'cử chỉ',
+        'giơ tay',
+        'nam',
+        'người đàn ông'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Người phụ nữ giơ cao tay',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'cử chỉ',
+        'giơ tay',
+        'nữ'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Người giơ cao tay',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'chọn tôi đi',
+        'cử chỉ',
+        'giơ tay',
+        'nâng lên',
+        'người vui vẻ giơ cao tay',
+        'ở bên này',
+        'tay',
+        'tôi có thể giúp',
+        'tôi muốn hỏi',
+        'vui vẻ'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Người đàn ông ra hiệu trợ giúp',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'nam',
+        'tay ra hiệu',
+        'tươi tắn'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Người phụ nữ ra hiệu trợ giúp',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'nữ',
+        'tay ra hiệu',
+        'tươi tắn'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Người ra hiệu trợ giúp',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'giúp',
+        'hất tóc',
+        'mách nước',
+        'mỉa mai',
+        'nghiêm túc',
+        'tay',
+        'thông tin',
+        'tươi tắn',
+        'vuốt tóc'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Người đàn ông ra hiệu đồng ý',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'cử chỉ',
+        'nam',
+        'ok',
+        'tay'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Người phụ nữ ra hiệu đồng ý',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'cử chỉ',
+        'người đàn ông ra hiệu đồng ý',
+        'nữ',
+        'ok',
+        'tay'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Người ra hiệu đồng ý',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'cử chỉ',
+        'đồng ý',
+        'ok',
+        'tay',
+        'thể dục'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Người đàn ông ra hiệu phản đối',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'bị cấm',
+        'cấm',
+        'cử chỉ',
+        'người đàn ông',
+        'tay'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Người phụ nữ ra hiệu phản đối',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'bị cấm',
+        'cấm',
+        'cử chỉ',
+        'người phụ nữ',
+        'tay'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Người ra hiệu phản đối',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'cấm',
+        'cử chỉ',
+        'không bao giờ',
+        'không cho phép',
+        'không đời nào',
+        'tay'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Người đàn ông bĩu môi',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'bĩu môi',
+        'cử chỉ',
+        'nam'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Người phụ nữ bĩu môi',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'bĩu môi',
+        'cử chỉ',
+        'nữ'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Người đang bĩu môi',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'bĩu môi',
+        'cáu kỉnh',
+        'cử chỉ',
+        'hờn dỗi',
+        'nhăn nhó',
+        'thất vọng'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Người đàn ông cau mày',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'cau mày',
+        'cử chỉ',
+        'nam'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Người phụ nữ cau mày',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'cau mày',
+        'cử chỉ',
+        'phụ nữ'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Người đang cau mày',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'bực tức',
+        'buồn bã',
+        'cau mày',
+        'cử chỉ',
+        'khó chịu',
+        'không vui',
+        'thất vọng'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Xác chết nam sống lại',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'xác chết sống lại',
+        'xác sống'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Xác chết nữ sống lại',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'xác chết sống lại',
+        'xác sống'
     ],
     '🧟': [
-        'Person Zombie',
+        'Xác chết sống lại',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'halloween',
+        'kinh dị',
+        'tận thế',
+        'xác sống',
+        'zombie'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Người đàn ông đi bộ',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'đi bộ',
+        'đi bộ đường dài',
+        'người đàn ông'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Người phụ nữ đi bộ',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'đi bộ',
+        'đi bộ đường dài',
+        'nữ'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Người đi bộ',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'dáng đi',
+        'đang đi bộ',
+        'đi bộ',
+        'đi bộ leo núi',
+        'đi lang thang',
+        'đi thong dong',
+        'tản bộ'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Người đàn ông đi bộ: hướng sang phải',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'đi bộ',
+        'đi bộ đường dài',
+        'hướng',
+        'người đàn ông',
+        'người đàn ông đi bộ',
+        'phải',
+        'sang'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Người phụ nữ đi bộ: hướng sang phải',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'đi bộ',
+        'đi bộ đường dài',
+        'hướng',
+        'người phụ nữ đi bộ',
+        'nữ',
+        'phải',
+        'sang'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Người đi bộ: hướng sang phải',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'dáng đi',
+        'đang đi bộ',
+        'đi bộ',
+        'đi bộ leo núi',
+        'đi lang thang',
+        'đi thong dong',
+        'hướng',
+        'người đi bộ',
+        'phải',
+        'sang',
+        'tản bộ'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Người đàn ông đứng',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'đứng',
+        'người đàn ông'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Người phụ nữ đứng',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'đứng',
+        'người phụ nữ'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Người đứng',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'đang đứng',
+        'đứng'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Người đàn ông quỳ',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'người đàn ông',
+        'quỳ'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Người phụ nữ quỳ',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'người phụ nữ',
+        'quỳ'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Người quỳ',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'đang quỳ',
+        'quỳ',
+        'quỳ gối'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Người đàn ông quỳ: hướng sang phải',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'hướng',
+        'người đàn ông',
+        'người đàn ông quỳ',
+        'phải',
+        'quỳ',
+        'sang'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Người phụ nữ quỳ: hướng sang phải',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'hướng',
+        'người phụ nữ',
+        'người phụ nữ quỳ',
+        'phải',
+        'quỳ',
+        'sang'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Người quỳ: hướng sang phải',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'đang quỳ',
+        'hướng',
+        'người quỳ',
+        'phải',
+        'quỳ',
+        'quỳ gối',
+        'sang'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Người đàn ông với gậy dò đường',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'khiếm thị',
+        'mù',
+        'người đàn ông',
+        'người đàn ông với cây gậy'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Người phụ nữ với gậy dò đường',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'khiếm thị',
+        'mù',
+        'người phụ nữ',
+        'người phụ nữ với cây gậy'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Người với gậy dò đường',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'khả năng tiếp cận',
+        'mù'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Người đàn ông với gậy dò đường: hướng sang phải',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'khiếm thị',
+        'mù',
+        'người đàn ông',
+        'người đàn ông với cây gậy',
+        'người đàn ông với gậy dò đường',
+        'phải',
+        'sang'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Người phụ nữ với gậy dò đường: hướng sang phải',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'khiếm thị',
+        'mù',
+        'người phụ nữ',
+        'người phụ nữ với cây gậy',
+        'người phụ nữ với gậy dò đường',
+        'phải',
+        'sang'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Người với gậy dò đường: hướng sang phải',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'hướng',
+        'khả năng tiếp cận',
+        'mù',
+        'người với gậy dò đường',
+        'phải',
+        'sang'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Người đàn ông trên xe lăn điện',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'người đàn ông',
+        'xe lăn'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Người phụ nữ trên xe lăn điện',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'người phụ nữ',
+        'xe lăn'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Người trên xe lăn điện',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'khả năng tiếp cận',
+        'xe lăn'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Người đàn ông trên xe lăn điện: hướng sang phải',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'người đàn ông',
+        'người đàn ông trên xe lăn điện',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Người phụ nữ trên xe lăn điện: hướng sang phải',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'người phụ nữ',
+        'người phụ nữ trên xe lăn điện',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Người trên xe lăn điện: hướng sang phải',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'hướng',
+        'khả năng tiếp cận',
+        'người trên xe lăn điện',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Người đàn ông trên xe lăn tay',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'người đàn ông',
+        'xe lăn'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Người phụ nữ trên xe lăn tay',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'người phụ nữ',
+        'xe lăn'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Người trên xe lăn tay',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'khả năng tiếp cận',
+        'xe lăn'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Người đàn ông trên xe lăn tay: hướng sang phải',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'người đàn ông',
+        'người đàn ông trên xe lăn tay',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Người phụ nữ trên xe lăn tay: hướng sang phải',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'hỗ trợ tiếp cận',
+        'hướng',
+        'người phụ nữ',
+        'người phụ nữ trên xe lăn tay',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Người trên xe lăn tay: hướng sang phải',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'hướng',
+        'khả năng tiếp cận',
+        'người trên xe lăn tay',
+        'phải',
+        'sang',
+        'xe lăn'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Những người đàn ông đeo tai thỏ',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'tai thỏ',
+        'tiệc tùng',
+        'vũ công'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Những người phụ nữ đeo tai thỏ',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'phụ nữ',
+        'tai thỏ',
+        'tiệc tùng',
+        'vũ công'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Những người đeo tai thỏ',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'bản sao',
+        'bạn tâm giao',
+        'bạn thân',
+        'bộ đôi',
+        'phụ nữ đeo tai thỏ',
+        'sinh đôi',
+        'tai thỏ',
+        'tiệc tùng',
+        'vũ công'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Người đàn ông mặc vest đang bay lên',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'bộ đồ',
+        'đàn ông',
+        'kinh doanh'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Người đàn ông ở trong phòng xông hơi',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'nhà tắm hơi',
+        'phòng xông hơi'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Người phụ nữ ở trong phòng xông hơi',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'nhà tắm hơi',
+        'phòng xông hơi'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Người ở trong phòng xông hơi',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'mát xa',
+        'người phụ nữ trong phòng xông hơi',
+        'nhà tắm hơi',
+        'phòng xông hơi',
+        'sang chảnh',
+        'spa',
+        'thư giãn'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'Người đàn ông và phụ nữ nắm tay',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'cầm',
+        'cặp đôi',
+        'đàn ông',
+        'nắm tay',
+        'phụ nữ',
+        'tay'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'Hai người đàn ông nắm tay',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'cặp đôi',
+        'cặp đôi đồng tính nam',
+        'cặp song sinh',
+        'hai người đàn ông nắm tay nhau',
+        'hoàng đạo',
+        'người đàn ông',
+        'song tử'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'Hai người phụ nữ nắm tay',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'bạn tốt nhất',
+        'cặp đôi',
+        'cặp đôi đồng tính nữ',
+        'phụ nữ',
+        'tay'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'Hai người nắm tay',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'cặp đôi',
+        'giữ',
+        'nắm tay',
+        'người',
+        'người nắm tay',
+        'tay'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Gia đình: người lớn, người lớn, trẻ em',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'gia đình: người lớn',
+        'người lớn',
+        'trẻ em'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Gia đình: đàn ông, phụ nữ, con trai',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Gia đình: đàn ông, phụ nữ, con gái',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Gia đình: đàn ông, đàn ông, con trai',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Gia đình: đàn ông, đàn ông, con gái',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Gia đình: phụ nữ, phụ nữ, con trai',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Gia đình: phụ nữ, phụ nữ, con gái',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Gia đình: người lớn, người lớn, trẻ em, trẻ em',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'gia đình: người lớn',
+        'người lớn',
+        'trẻ em'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Gia đình: đàn ông, phụ nữ, con gái, con trai',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'con gái',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Gia đình: đàn ông, phụ nữ, con trai, con trai',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Gia đình: đàn ông, phụ nữ, con gái, con gái',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Gia đình: đàn ông, đàn ông, con gái, con trai',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'con gái',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Gia đình: đàn ông, đàn ông, con trai, con trai',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Gia đình: đàn ông, đàn ông, con gái, con gái',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Gia đình: phụ nữ, phụ nữ, con gái, con trai',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Gia đình: phụ nữ, phụ nữ, con trai, con trai',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Gia đình: phụ nữ, phụ nữ, con gái, con gái',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Gia đình: người lớn, trẻ em',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'gia đình: người lớn',
+        'trẻ em'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Gia đình: đàn ông, con trai',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Gia đình: đàn ông, con gái',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Gia đình: phụ nữ, con gái',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Gia đình: đàn ông, con gái, con gái',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'con gái',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Gia đình: người lớn, trẻ em, trẻ em',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'gia đình: người lớn',
+        'trẻ em'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Gia đình: đàn ông, con trai, con trai',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Gia đình: đàn ông, con gái, con trai',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'con gái',
+        'con trai',
+        'đàn ông',
+        'gia đình',
+        'trẻ em'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Gia đình: phụ nữ, con trai',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Gia đình: phụ nữ, con trai, con trai',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Gia đình: phụ nữ, con gái, con trai',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'con trai',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Gia đình: phụ nữ, con gái, con gái',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'con gái',
+        'gia đình',
+        'phụ nữ',
+        'trẻ em'
+    ],
+    '👪': [
+        'Gia đình',
+        ':family:',
+        'Families',
+        'child',
+        'trẻ em'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Cặp đôi với trái tim',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'cặp đôi',
+        'yêu'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Cặp đôi với trái tim: phụ nữ, đàn ông',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'cặp đôi',
+        'cặp đôi với trái tim',
+        'đàn ông',
+        'phụ nữ',
+        'yêu'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Cặp đôi với trái tim: đàn ông, đàn ông',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'cặp đôi',
+        'cặp đôi với trái tim',
+        'đàn ông',
+        'yêu'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Cặp đôi với trái tim: phụ nữ, phụ nữ',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'cặp đôi',
+        'cặp đôi với trái tim',
+        'phụ nữ',
+        'yêu'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Nụ hôn',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'cặp đôi',
+        'hẹn hò',
+        'yêu'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Nụ hôn: phụ nữ, đàn ông',
+        ':man_and_woman_kissing:',
+        'cặp đôi',
+        'đàn ông',
+        'hẹn hò',
+        'nụ hôn',
+        'phụ nữ',
+        'yêu'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Nụ hôn: đàn ông, đàn ông',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'cặp đôi',
+        'đàn ông',
+        'hẹn hò',
+        'nụ hôn',
+        'yêu'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Nụ hôn: phụ nữ, phụ nữ',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'cặp đôi',
+        'hẹn hò',
+        'nụ hôn',
+        'phụ nữ',
+        'yêu'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Người đàn ông được xoa bóp mặt',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'mặt',
+        'nam',
+        'người đàn ông',
+        'xoa bóp'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Người phụ nữ được xoa bóp mặt',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'mặt',
+        'nữ',
+        'phụ nữ',
+        'xoa bóp'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Người được xoa bóp mặt',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'đau đầu',
+        'mặt',
+        'mát xa',
+        'thẩm mĩ viện',
+        'thư giãn',
+        'trị liệu',
+        'xoa bóp'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Người đàn ông được cắt tóc',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'cắt tóc',
+        'nam'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Người phụ nữ được cắt tóc',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'cắt tóc',
+        'nữ'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Người được cắt tóc',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'cắt tóc',
+        'làm đẹp',
+        'phong cách',
+        'salon',
+        'thợ cắt tóc',
+        'tỉa tóc',
+        'tiệm',
+        'tiệm cắt tóc',
+        'vẻ đẹp'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Người trên giường',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'chợp mắt',
+        'khách sạn',
+        'mệt mỏi',
+        'ngủ',
+        'ngủ ngoan nhé',
+        'say giấc'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Người đang tắm bồn',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,1106 +4227,1735 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bồn tắm',
+        'tắm'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Người khổng lồ độc ác',
+        ':troll:',
+        'giả tưởng',
+        'quái vật',
+        'truyện cổ tích'
     ],
     '👺': [
-        'Goblin',
+        'Yêu tinh',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'mặt',
+        'quái vật',
+        'sinh vật',
+        'truyện cổ tích',
+        'tưởng tượng'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'Mặt mèo cười tươi',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'con mèo',
+        'khuôn mặt',
+        'mặt mèo cười miệng há',
+        'miệng',
+        'mở ra',
+        'nụ cười'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'Mặt mèo cười tươi với hai mắt híp lại',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'cười',
+        'cười toét',
+        'mắt',
+        'mặt',
+        'mặt mèo cười toét mắt cười',
+        'mèo'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'Mặt mèo có nước mắt vui sướng',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'mặt',
+        'mèo',
+        'niềm vui',
+        'nước mắt'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'Mặt mèo cười mắt hình trái tim',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'con mèo',
+        'hình trái tim',
+        'khuôn mặt',
+        'mắt',
+        'nụ cười',
+        'thân ái'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'Mặt mèo cười gượng',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'châm biếm',
+        'con mèo',
+        'khuôn mặt',
+        'mỉa mai',
+        'nụ cười'
     ],
     '😽': [
-        'Kissing Cat',
+        'Mặt mèo hôn mắt nhắm',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'con mèo',
+        'hôn',
+        'khuôn mặt',
+        'mắt'
     ],
     '🙀': [
-        'Weary Cat',
+        'Mặt mèo mệt lử',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'mặt',
+        'mèo',
+        'mệt mỏi',
+        'ngạc nhiên',
+        'ôi'
     ],
     '😿': [
-        'Crying Cat',
+        'Mặt mèo đang khóc',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'buồn',
+        'khóc',
+        'mặt',
+        'mèo',
+        'nước mắt'
     ],
     '😾': [
-        'Pouting Cat',
+        'Mặt mèo hờn dỗi',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'hờn dỗi',
+        'mặt',
+        'mèo'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Khỉ không nhìn điều xấu',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'cấm',
+        'điều xấu',
+        'khỉ',
+        'mặt',
+        'nhìn'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Khỉ không nghe điều xấu',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'cấm',
+        'điều xấu',
+        'khỉ',
+        'mặt',
+        'nghe'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Khỉ không nói điều xấu',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'cấm',
+        'điều xấu',
+        'khỉ',
+        'mặt',
+        'nói'
     ],
     '🐵': [
-        'Monkey Face',
+        'Mặt khỉ',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'động vật',
+        'khỉ',
+        'khuôn mặt',
+        'quả chuối'
     ],
     '🐒': [
-        'Monkey',
+        'Khỉ',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'chuối',
+        'con khỉ',
+        'động vật',
+        'quả chuối'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Khỉ đột',
+        ':gorilla:',
+        'động vật'
     ],
     '🐶': [
-        'Dog Face',
+        'Mặt cún',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'cún',
+        'động vật',
+        'mặt',
+        'thú cưng'
     ],
     '🐕': [
-        'Dog',
+        'Chó',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'thú cưng'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'Chó dẫn đường',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'dẫn đường',
+        'hỗ trợ',
+        'hỗ trợ tiếp cận',
+        'khiếm thị',
+        'mù'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'Chó hỗ trợ',
+        ':service_dog:',
+        'chó',
+        'dịch vụ',
+        'hỗ trợ',
+        'hỗ trợ tiếp cận',
+        'trợ giúp'
     ],
     '🐩': [
-        'Poodle',
+        'Chó xù',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'cún',
+        'động vật'
     ],
     '🐺': [
-        'Wolf',
+        'Chó sói',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mặt',
+        'mặt chó sói'
     ],
     '🦊': [
-        'Fox',
+        'Cáo',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'động vật',
+        'mặt'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Gấu trúc',
+        ':raccoon:',
+        'động vật',
+        'tinh nghịch',
+        'tò mò'
     ],
     '🐱': [
-        'Cat Face',
+        'Mặt mèo',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'động vật',
+        'mặt',
+        'mèo',
+        'thú cưng'
     ],
     '🐈': [
-        'Cat',
+        'Mèo',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'động vật',
+        'thú cưng'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'Mèo đen',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'đen',
+        'động vật',
+        'meo',
+        'mèo',
+        'vận đen'
     ],
     '🦁': [
-        'Lion',
+        'Sư tử',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'cung hoàng đạo',
+        'cung sư tử',
+        'mặt',
+        'mặt sư tử'
     ],
     '🐯': [
-        'Tiger Face',
+        'Mặt hổ',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'dã thú',
+        'động vật',
+        'hổ',
+        'mặt'
     ],
     '🐅': [
-        'Tiger',
+        'Hổ',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'dã thú',
+        'động vật',
+        'sở thú'
     ],
     '🐆': [
-        'Leopard',
+        'Báo hoa mai',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'con báo',
+        'động vật',
+        'động vật ăn thịt'
     ],
     '🐴': [
-        'Horse Face',
+        'Mặt ngựa',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'mặt',
+        'ngựa'
     ],
     '🐎': [
-        'Horse',
+        'Ngựa',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'cưỡi ngựa',
+        'đua'
     ],
     '🦄': [
-        'Unicorn',
+        'Kỳ lân',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'mặt',
+        'mặt kỳ lân'
     ],
     '🦓': [
-        'Zebra',
+        'Ngựa vằn',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'sọc'
     ],
     '🦌': [
-        'Deer',
+        'Hươu',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'động vật'
     ],
     '🐮': [
-        'Cow Face',
+        'Mặt bò',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'bò',
+        'bò cái',
+        'động vật',
+        'mặt',
+        'sữa',
+        'trang trại'
     ],
     '🐂': [
-        'Ox',
+        'Bò đực',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'bò mộng',
+        'cung hoàng đạo',
+        'cung kim ngưu'
     ],
     '🐃': [
-        'Water Buffalo',
+        'Trâu nước',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'động vật',
+        'nước',
+        'vườn thú'
     ],
     '🐄': [
-        'Cow',
+        'Bò cái',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'bò sữa',
+        'động vật',
+        'sữa',
+        'trang trại'
     ],
     '🐷': [
-        'Pig Face',
+        'Mặt lợn',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'động vật',
+        'lợn',
+        'thịt lợn',
+        'thịt xông khói',
+        'trang trại'
     ],
     '🐖': [
-        'Pig',
+        'Lợn',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'động vật',
+        'lợn nái',
+        'thịt lợn',
+        'thịt xông khói',
+        'trang trại'
     ],
     '🐗': [
-        'Boar',
+        'Lợn rừng',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'động vật',
+        'lợn'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Mũi lợn',
+        ':pig_nose:',
+        'động vật',
+        'lợn',
+        'mặt',
+        'mõm lợn',
+        'mũi',
+        'ngửi',
+        'trang trại'
     ],
     '🐏': [
-        'Ram',
+        'Cừu đực',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'cung bạch dương',
+        'cung hoàng đạo',
+        'cừu'
     ],
     '🐑': [
-        'Ewe',
+        'Cừu cái',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'bồng bềnh',
+        'cái',
+        'cừu',
+        'cừu non',
+        'động vật',
+        'lông cừu',
+        'nông trại'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'Dê',
+        ':goat:',
+        'cung hoàng đạo',
+        'cung ma kết',
+        'động vật',
+        'nông trại',
+        'sữa'
     ],
     '🐪': [
-        'Camel',
+        'Lạc đà',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'cái bướu',
+        'con lạc đà',
+        'động vật',
+        'sa mạc'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'Lạc đà hai bướu',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'cái bướu',
+        'con lạc đà',
+        'động vật',
+        'lạc đà bactrian',
+        'sa mạc'
     ],
     '🦙': [
-        'Llama',
+        'Lạc đà không bướu',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'động vật',
+        'lạc đà alpaca',
+        'lạc đà guanaco',
+        'lạc đà vicuña',
+        'len'
     ],
     '🦒': [
-        'Giraffe',
+        'Hươu cao cổ',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'đốm'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'Voi',
+        ':elephant:',
+        'động vật'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Tê giác',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'động vật'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hà mã',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'động vật'
     ],
     '🐭': [
-        'Mouse Face',
+        'Mặt chuột',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'chuột',
+        'động vật',
+        'mặt'
     ],
     '🐁': [
-        'Mouse',
+        'Chuột',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'động vật'
     ],
     '🐀': [
-        'Rat',
+        'Chuột cống',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'động vật'
     ],
     '🐹': [
-        'Hamster',
+        'Mặt hamster',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'chuột hamster',
+        'mặt',
+        'thú cưng'
     ],
     '🐰': [
-        'Rabbit Face',
+        'Mặt thỏ',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'con thỏ',
+        'động vật',
+        'mặt',
+        'thỏ',
+        'thú cưng'
     ],
     '🐇': [
-        'Rabbit',
+        'Thỏ',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'con thỏ',
+        'động vật',
+        'thú cưng'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Sóc chuột',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'con sóc'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Nhím',
+        ':hedgehog:',
+        'có gai'
     ],
     '🦇': [
-        'Bat',
+        'Dơi',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'động vật',
+        'ma cà rồng'
     ],
     '🐻': [
-        'Bear',
+        'Gấu',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'động vật',
+        'gầm',
+        'gấu xám',
+        'mặt',
+        'mật ong'
     ],
     '🐨': [
-        'Koala',
+        'Gấu túi',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'con gấu',
+        'động vật',
+        'koala',
+        'úc'
     ],
     '🐼': [
-        'Panda',
+        'Mặt gấu trúc',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'gấu trúc',
+        'mặt'
     ],
     '🦘': [
-        'Kangaroo',
+        'Chuột túi',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'Australia',
+        'chuột túi con',
+        'nhảy',
+        'thú có túi'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'Con lửng',
+        ':badger:',
+        'động vật',
+        'lửng mật',
+        'quấy rầy'
     ],
     '🦃': [
-        'Turkey',
+        'Gà tây',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'chim',
+        'tạ ơn'
     ],
     '🐔': [
-        'Chicken',
+        'Gà',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'chim',
+        'động vật'
     ],
     '🐓': [
-        'Cock',
+        'Gà trống',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'chim',
+        'động vật'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Gà mới nở',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'ấp',
+        'gà',
+        'gà con'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Trứng',
+        ':egg:',
+        'bữa sáng',
+        'đồ ăn'
     ],
     '🐤': [
-        'Baby Chick',
+        'Gà con',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'chim',
+        'gà'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Mặt trước gà con',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'chim',
+        'gà',
+        'gà con'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'Chim',
+        ':bird:',
+        'động vật'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Chim cánh cụt',
+        ':penguin:',
+        'chim',
+        'động vật',
+        'nam cực'
     ],
     '🕊️': [
-        'Dove',
+        'Bồ câu',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'bay',
+        'chim',
+        'hòa bình'
     ],
     '🦅': [
-        'Eagle',
+        'Đại bàng',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'chim'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'Vịt',
+        ':Duck:',
+        'chim',
+        'động vật'
     ],
     '🦢': [
-        'Swan',
+        'Thiên nga',
         ':swan:',
-        ':white:'
+        ':white:',
+        'chim',
+        'thiên nga non',
+        'vịt con xấu xí'
     ],
     '🦉': [
-        'Owl',
+        'Cú',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'chim',
+        'động vật',
+        'khôn ngoan'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Con công',
+        ':peacock:',
+        'chim',
+        'công mái',
+        'phô trương',
+        'tự hào'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'Con vẹt',
+        ':parrot:',
+        'chim',
+        'cướp biển',
+        'nói chuyện',
+        'vẹt'
     ],
     '🐸': [
-        'Frog',
+        'Ếch',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'mặt'
     ],
     '🐊': [
-        'Crocodile',
+        'Cá sấu',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'động vật',
+        'sở thú'
     ],
     '🐢': [
-        'Turtle',
+        'Rùa',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'con rùa',
+        'động vật',
+        'rùa nước ngọt'
     ],
     '🦎': [
-        'Lizard',
+        'Thằn lằn',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'bò sát',
+        'động vật'
     ],
     '🐍': [
-        'Snake',
+        'Rắn',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'chòm sao xà phu',
+        'cung hoàng đạo',
+        'động vật',
+        'vật mang'
     ],
     '🐲': [
-        'Dragon Face',
+        'Mặt rồng',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'khuôn mặt',
+        'rồng',
+        'truyện cổ tích'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'Rồng',
+        ':dragon:',
+        'động vật',
+        'hiệp sĩ',
+        'truyện cổ tích'
     ],
     '🦕': [
-        'Sauropod',
+        'Khủng long chân thằn lằn',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'khủng long to ăn cây cối',
+        'thằn lằn hai óc',
+        'uyển long'
     ],
     '🦖': [
-        'T-Rex',
+        'Khủng long bạo chúa',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'khủng long'
     ],
     '🐳': [
-        'Spouting Whale',
+        'Cá voi đang phun nước',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'bãi biển',
+        'cá voi',
+        'đại dương',
+        'động vật',
+        'khuôn mặt',
+        'phun nước'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'Cá voi',
+        ':whale:',
+        'bờ biển',
+        'đại dương',
+        'động vật'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Cá heo',
+        ':dolphin:',
+        'bãi biển',
+        'chân chèo',
+        'đại dương',
+        'động vật'
+    ],
+    '🫍': [
+        'Cá voi sát thủ',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'biển',
+        'cá voi',
+        'đại dương'
     ],
     '🐟': [
-        'Fish',
+        'Cá',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'cung hoàng đạo',
+        'cung song ngư'
     ],
     '🐠': [
-        'Tropical Fish',
+        'Cá nhiệt đới',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'cá',
+        'động vật',
+        'nhiệt đới'
     ],
     '🐡': [
-        'Blowfish',
+        'Cá nóc',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'cá',
+        'cá bơn',
+        'động vật'
     ],
     '🦈': [
-        'Shark',
+        'Cá mập',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'cá',
+        'động vật'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'Bạch tuộc',
+        ':octopus:',
+        'đại dương',
+        'động vật',
+        'sinh vật'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Vỏ xoắn ốc',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'bãi biển',
+        'động vật',
+        'vỏ',
+        'xoắn ốc'
     ],
     '🐌': [
-        'Snail',
+        'Ốc sên',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'động vật',
+        'thiên nhiên',
+        'vườn'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'Bướm',
+        ':butterfly:',
+        'côn trùng',
+        'đẹp'
     ],
     '🐛': [
-        'Bug',
+        'Con bọ',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'bọ',
+        'côn trùng',
+        'động vật',
+        'vườn'
     ],
     '🐜': [
-        'Ant',
+        'Kiến',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'côn trùng',
+        'động vật',
+        'vườn'
     ],
     '🐝': [
-        'Honeybee',
+        'Ong mật',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'con ong',
+        'côn trùng',
+        'động vật',
+        'mùa xuân'
     ],
     '🐞': [
-        'Lady Beetle',
+        'Bọ rùa',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'bọ cánh cứng',
+        'con bọ rùa',
+        'côn trùng',
+        'thiên nhiên'
     ],
     '🦗': [
-        'Cricket',
+        'Dế',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'bọ',
+        'bộ cánh thẳng',
+        'châu chấu',
+        'côn trùng',
+        'động vật'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'Nhện',
+        ':spider:',
+        'côn trùng'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Bọ cạp',
+        ':scorpion:',
+        'cung bọ cạp',
+        'cung hoàng đạo'
     ],
     '🦟': [
-        'Mosquito',
+        'Con muỗi',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'bệnh',
+        'côn trùng',
+        'đốt',
+        'muỗi',
+        'sốt',
+        'sốt rét',
+        'vi rút'
     ],
     '🦀': [
-        'Crab',
+        'Cua',
         ':crab:',
-        ':red:'
+        ':red:',
+        'cung cự giải',
+        'cung hoàng đạo'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Tôm hùm',
+        ':lobster:',
+        'càng',
+        'động vật',
+        'hải sản',
+        'xúp tôm cua'
     ],
     '🦐': [
-        'Shrimp',
+        'Tôm',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'nhỏ',
+        'thức ăn',
+        'tôm cua'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'Mực ống',
+        ':squid:',
+        'động vật',
+        'thân mềm',
+        'thức ăn'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'Đười ươi',
+        ':orangutan:',
+        'động vật',
+        'vượn người'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Con lười',
+        ':sloth:',
+        'chậm',
+        'đủng đỉnh',
+        'lười'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Rái cá',
+        ':otter:',
+        'bắt cá',
+        'nghịch ngợm'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Chồn hôi Mỹ',
+        ':skunk:',
+        'động vật',
+        'mùi hôi'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Bò rừng',
+        ':bison:',
+        'đàn',
+        'động vật',
+        'trâu'
     ],
     '🦣': [
-        'Mammoth',
+        'Voi ma mút',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'có lông',
+        'động vật',
+        'lớn',
+        'ngà',
+        'tuyệt chủng'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'Hải ly',
+        ':beaver:',
+        'động vật',
+        'răng',
+        'xây đập'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'Gấu trắng Bắc Cực',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'bắc cực',
+        'động vật',
+        'gấu',
+        'gấu bắc cực',
+        'trắng'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        'Chim cưu',
+        ':dodo:',
+        'động vật',
+        'gà',
+        'gà dodo',
+        'lớn',
+        'Mauritius',
+        'tuyệt chủng'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'Chó biển',
+        ':seal:',
+        'đại dương',
+        'động vật',
+        'hải cẩu',
+        'sư tử biển'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'Bọ cánh cứng',
+        ':beetle:',
+        'bọ',
+        'côn trùng',
+        'động vật'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'Con gián',
+        ':cockroach:',
+        'côn trùng',
+        'động vật'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'Con ruồi',
+        ':fly:',
+        'bệnh',
+        'côn trùng',
+        'động vật',
+        'giòi',
+        'thối rữa'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'Giun',
+        ':worm:',
+        'động vật',
+        'giun đất',
+        'giun đốt',
+        'ký sinh trùng',
+        'sâu'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        'Hồng hạc',
+        ':flamingo:',
+        'nhiệt đới',
+        'rực rỡ'
     ],
     '🪹': [
-        'Empty Nest',
+        'Tổ trống rỗng',
         ':empty_nest:',
         'Birds',
-        'Home'
+        'Home',
+        'làm tổ'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Tổ có trứng',
         ':nest_with_eggs:',
         'Birds',
-        'Home'
+        'Home',
+        'làm tổ'
     ],
     '🫏': [
-        'Donkey',
+        'Con lừa',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'bướng bỉnh',
+        'con la',
+        'động vật',
+        'động vật có vú',
+        'lừa thồ'
     ],
     '🫎': [
-        'Moose',
+        'Nai sừng tấm Bắc Mỹ',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'động vật',
+        'động vật có vú',
+        'gạc',
+        'nai sừng tấm',
+        'nai sừng xám'
     ],
     '🪿': [
-        'Goose',
+        'Con ngỗng',
         ':goose:',
-        ':white:'
+        ':white:',
+        'cầm điểu',
+        'chim',
+        'con gà',
+        'con vịt',
+        'đàn',
+        'đàn ngỗng',
+        'động vật',
+        'kêu',
+        'khờ dại',
+        'ngây ngô'
     ],
     '🪼': [
-        'Jellyfish',
+        'Sứa',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'biển',
+        'bỏng',
+        'chích',
+        'động vật',
+        'không xương sống',
+        'ối',
+        'sinh vật biển',
+        'sinh vật phù du',
+        'thủy sinh',
+        'xúc tu'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Chim hoét đen',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'chim',
+        'con quạ',
+        'động vật',
+        'họ quạ',
+        'loài quạ',
+        'màu đen',
+        'mỏ',
+        'quạ'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Phượng hoàng',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'bất tử',
+        'chim lửa',
+        'chim phượng hoàng',
+        'đầu thai',
+        'dục hỏa trùng sinh',
+        'tái sinh',
+        'thăng thiên',
+        'tưởng tượng',
+        'vinh quang'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Trái tim với mũi tên',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'mũi tên',
+        'thần tình yêu'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Trái tim với ruy băng',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'lễ tình yêu',
+        'ruy băng',
+        'trái tim'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Trái tim lấp lánh',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'bị kích thích',
+        'lấp lánh'
     ],
     '💗': [
-        'Growing Heart',
+        'Trái tim lớn dần',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'bị kích thích',
+        'lo lắng',
+        'nhịp tim',
+        'phát triển'
     ],
     '💓': [
-        'Beating Heart',
+        'Trái tim đang đập',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'dao động',
+        'đập',
+        'nhịp tim'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Trái tim xoay vòng',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'đang quay'
     ],
     '💕': [
-        'Two Hearts',
+        'Hai trái tim',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'hẹn hò',
+        'hôn',
+        'yêu'
     ],
     '💟': [
-        'Heart Decoration',
+        'Hình trang trí trái tim',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'trái tim'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Dấu chấm than hình trái tim đậm',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'cảm thán',
+        'chấm câu',
+        'dấu'
     ],
     '💔': [
-        'Broken Heart',
+        'Trái tim tan vỡ',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'bị vỡ',
+        'buồn',
+        'cô đơn',
+        'vỡ'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Trái tim đang lành',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'cải thiện',
+        'đang lành',
+        'hồi phục',
+        'khỏe mạnh hơn',
+        'phục hồi'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Trái tim bốc lửa',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'bốc lửa',
+        'cháy',
+        'thèm khát',
+        'tình yêu',
+        'trái tim',
+        'trái tim linh thiêng'
     ],
     '❤️': [
-        'I Love You',
+        'Trái tim màu đỏ',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'cảm xúc',
+        'tình yêu',
+        'trái tim'
     ],
     '🧡': [
-        'Orange Heart',
+        'Trái tim màu cam',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'màu cam'
     ],
     '💛': [
-        'Yellow Heart',
+        'Trái tim màu vàng',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'cảm xúc',
+        'màu vàng',
+        'trái tim',
+        'yêu'
     ],
     '💚': [
-        'Green Heart',
+        'Trái tim màu lục',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'màu lục'
     ],
     '💙': [
-        'Blue Heart',
+        'Trái tim màu lam',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'màu lam'
     ],
     '💜': [
-        'Purple Heart',
+        'Trái tim màu tím',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'tím',
+        'trái tim tím'
     ],
     '🖤': [
-        'Black Heart',
+        'Trái tim màu đen',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'đen',
+        'điều ác',
+        'tim đen',
+        'xấu'
     ],
     '🤍': [
-        'White Heart',
+        'Trái tim màu trắng',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'màu trắng',
+        'trái tim'
     ],
     '🤎': [
-        'Brown Heart',
+        'Trái tim màu nâu',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'màu nâu',
+        'trái tim'
     ],
     '🩷': [
-        'Pink Heart',
+        'Trái tim màu hồng',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'dễ thương',
+        'hồng',
+        'thích',
+        'trái tim',
+        'yêu'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Trái tim màu xanh dương nhạt',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '143',
+        'cảm xúc',
+        'đặc biệt',
+        'dễ thương',
+        'thích',
+        'trái tim',
+        'xanh dương nhạt',
+        'xanh lơ',
+        'xanh mòng két',
+        'yêu'
     ],
     '🩶': [
-        'Grey Heart',
+        'Trái tim màu xám',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '143',
+        'bạc',
+        'cảm xúc',
+        'đặc biệt',
+        'trái tim',
+        'xám',
+        'xám đen',
+        'yêu'
     ],
     '💯': [
-        'Hundred Points',
+        '100 điểm',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'điểm',
+        'một trăm',
+        'toàn bộ'
     ],
     '💬': [
-        'Speech Balloon',
+        'Bong bóng lời nói',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'bài diễn văn',
+        'bóng',
+        'bong bóng',
+        'hài hước',
+        'thoại'
     ],
     '💭': [
-        'Thought Balloon',
+        'Bong bóng suy nghĩ',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'bong bóng',
+        'hài hước',
+        'khí cầu',
+        'nghĩ'
     ],
     '💤': [
-        'Zzz',
+        'Buồn ngủ',
         ':zzz:',
         'Bedtime',
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'đang ngủ',
+        'hài hước',
+        'mệt',
+        'ngất rồi',
+        'ngủ'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Bộ bích',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'bài',
+        'bộ bài bích',
+        'trò chơi'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Bộ cơ',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'bài',
+        'bộ bài cơ',
+        'trò chơi'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Bộ rô',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'bài',
+        'bộ bài rô',
+        'trò chơi'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Bộ nhép',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'bài',
+        'bộ bài nhép',
+        'trò chơi'
     ],
     '🏧': [
-        'ATM Sign',
+        'Ký hiệu ATM',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'máy rút tiền',
+        'ngân hàng',
+        'tự động'
     ],
     '🎧': [
-        'Headphone',
+        'Tai nghe',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'âm thanh'
     ],
     '🎵': [
-        'Musical Note',
+        'Nốt nhạc',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'nhạc'
     ],
     '🎶': [
-        'Musical Notes',
+        'Các nốt nhạc',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'nhạc',
+        'nốt nhạc'
     ],
     '🔔': [
-        'Bell',
+        'Cái chuông',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'giờ nghỉ',
+        'nhà thờ'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Chuông với dấu gạch chéo',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'cấm',
+        'chuông',
+        'im lặng',
+        'tắt tiếng'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Âm lượng loa thấp',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'âm thanh',
+        'nhẹ',
+        'nhỏ'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Âm lượng loa trung bình',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'âm thanh',
+        'trung bình'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Âm lượng loa cao',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'lớn'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Tắt loa',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'cái loa',
+        'im lặng',
+        'không ồn ào',
+        'tắt tiếng'
     ],
     '📢': [
-        'Loudspeaker',
+        'Loa phát thanh',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'địa chỉ công cộng',
+        'loa phóng thanh',
+        'lớn'
     ],
     '⛔': [
-        'No Entry',
+        'Cấm vào',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'cấm',
+        'giao thông',
+        'không cho phép',
+        'lối vào'
     ],
     '🚫': [
-        'Prohibited',
+        'Bị cấm',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +5963,1041 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'cấm',
+        'không',
+        'không có',
+        'lối vào'
     ],
     '🚳': [
-        'No Bicycles',
+        'Cấm xe đạp',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bị cấm',
+        'bị nghiêm cấm',
+        'không',
+        'xe đạp'
     ],
     '🚭': [
-        'No Smoking',
+        'Cấm hút thuốc',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'bị cấm',
+        'bị nghiêm cấm',
+        'hút thuốc',
+        'không'
     ],
     '🚯': [
-        'No Littering',
+        'Cấm xả rác',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'bị cấm',
+        'bị nghiêm cấm',
+        'không',
+        'xả rác'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Nước không uống được',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'không dùng để uống',
+        'không uống được',
+        'nước'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Cấm người đi bộ',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'cấm',
+        'không',
+        'không cho phép',
+        'không có',
+        'người đi bộ'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        'Cấm người dưới 18 tuổi',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'cấm',
+        'giới hạn độ tuổi',
+        'mười tám',
+        'vị thành niên'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Cấm điện thoại di động',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'cấm',
+        'di động',
+        'điện thoại',
+        'điện thoại di động',
+        'không'
     ],
     '☢️': [
-        'Radioactive',
+        'Phóng xạ',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'ký hiệu'
     ],
     '☣️': [
-        'Biohazard',
+        'Nguy hiểm sinh học',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'ký hiệu'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Mũi tên lên',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'bắc',
+        'chính',
+        'hướng',
+        'mũi tên'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Mũi tên lên bên phải',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'đông bắc',
+        'hướng',
+        'mũi tên',
+        'nhiều hướng'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Mũi tên phải',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'chính',
+        'đông',
+        'hướng',
+        'mũi tên'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Mũi tên xuống bên phải',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'đông nam',
+        'hướng',
+        'mũi tên',
+        'nhiều hướng'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Mũi tên xuống',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'chính',
+        'hướng',
+        'mũi tên',
+        'nam',
+        'xuống'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Mũi tên xuống bên trái',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'hướng',
+        'mũi tên',
+        'nhiều hướng',
+        'tây nam'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Mũi tên trái',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'chiều hướng',
+        'chính',
+        'hướng tây',
+        'mũi tên',
+        'tây'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Mũi tên lên bên trái',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'hướng',
+        'mũi tên',
+        'nhiều hướng',
+        'tây bắc'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Mũi tên lên xuống',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'mũi tên',
+        'mũi tên hai chiều',
+        'mũi tên hai hướng'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Mũi tên trái phải',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'mũi tên',
+        'mũi tên hai chiều',
+        'mũi tên hai hướng'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Mũi tên phải cong sang trái',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'mũi tên'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Mũi tên trái cong sang phải',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'mũi tên'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Mũi tên phải cong lên',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'mũi tên'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Mũi tên phải cong xuống',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'mũi tên',
+        'xuống'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Mũi tên thẳng đứng theo chiều kim đồng hồ',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'chiều kim đồng hồ',
+        'mũi tên',
+        'tải lại'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Nút mũi tên ngược chiều kim đồng hồ',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'làm mới',
+        'mũi tên',
+        'ngược chiều kim đồng',
+        'tua lại'
     ],
     '🔙': [
-        'Back Arrow',
+        'Mũi tên BACK',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'mũi tên'
     ],
     '🔚': [
-        'End Arrow',
+        'Mũi tên END',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'mũi tên'
     ],
     '🔛': [
-        'On! Arrow',
+        'Mũi tên ON!',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'dấu',
+        'mũi tên'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Mũi tên SOON',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'mũi tên'
     ],
     '🔝': [
-        'Top Arrow',
+        'Mũi tên TOP',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'lên',
+        'mũi tên'
     ],
     '🛐': [
-        'Place of Worship',
+        'Nơi thờ phụng',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'tôn giáo',
+        'tôn sùng'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Biểu tượng nguyên tử',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'người vô thần',
+        'nguyên tử'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindu',
+        'tôn giáo'
     ],
     '✡️': [
-        'Star of David',
+        'Ngôi sao sáu cánh',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'david',
+        'do thái',
+        'ngôi sao',
+        'người do thái',
+        'tôn giáo'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Pháp luân',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'bánh xe',
+        'đạo phật',
+        'pháp',
+        'phật giáo',
+        'tôn giáo'
     ],
     '☯️': [
-        'Yin Yang',
+        'Âm dương',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'âm',
+        'đạo',
+        'dương',
+        'người theo đạo',
+        'tôn giáo'
     ],
     '✝️': [
-        'Latin Cross',
+        'Thánh giá la-tinh',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'chữ thập',
+        'cơ đốc',
+        'tôn giáo'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Thập giá chính thống giáo',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'cơ đốc',
+        'thập giá',
+        'tôn giáo'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Sao và trăng lưỡi liềm',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'hồi giáo',
+        'người theo đạo hồi',
+        'tôn giáo'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Biểu tượng hòa bình',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'hòa bình'
     ],
     '🕎': [
-        'Menorah',
+        'Cây đèn menorah',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'cây đèn nến',
+        'giá đỡ nến',
+        'tôn giáo'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Ngôi sao sáu cánh có dấu chấm',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'may mắn',
+        'ngôi sao'
     ],
     '🪯': [
-        'Khanda',
+        'Biểu tượng khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'Deg Tegh Fateh',
+        'đức tin',
+        'Khalsa',
+        'Sikh',
+        'Sikh giáo',
+        'tôn giáo'
+    ],
+    '⏸️': [
+        'Nút tạm dừng',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'dọc',
+        'kép',
+        'tạm dừng',
+        'thanh'
+    ],
+    '⏺️': [
+        'Nút ghi',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'ghi lại',
+        'hình tròn'
     ],
     '♈': [
-        'Aries',
+        'Cung Bạch Dương',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'Bạch Dương',
+        'chòm sao',
+        'chòm sao Bạch Dương',
+        'cung hoàng đạo',
+        'cừu đực',
+        'lá số tử vi'
     ],
     '♉': [
-        'Taurus',
+        'Cung Kim Ngưu',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bò đực',
+        'chòm sao',
+        'cung hoàng đạo',
+        'Kim Ngưu',
+        'lá số tử vi'
     ],
     '♊': [
-        'Gemini',
+        'Cung Song Tử',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'song sinh',
+        'Song Tử'
     ],
     '♋': [
-        'Cancer',
+        'Cung Cự Giải',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'con cua',
+        'Cự Giải',
+        'cung hoàng đạo',
+        'lá số tử vi'
     ],
     '♌': [
-        'Leo',
+        'Cung Sư Tử',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'sư tử'
     ],
     '♍': [
-        'Virgo',
+        'Cung Xử Nữ',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'Xử Nữ'
     ],
     '♎': [
-        'Libra',
+        'Cung Thiên Bình',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cân',
+        'cân đối',
+        'công bằng',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'Thiên Bình'
     ],
     '♏': [
-        'Scorpio',
+        'Cung Bọ Cạp',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bọ cạp',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'Thiên Yết'
     ],
     '♐': [
-        'Sagittarius',
+        'Cung Nhân Mã',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'người bắn cung',
+        'Nhân Mã'
     ],
     '♑': [
-        'Capricorn',
+        'Cung Ma Kết',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'con dê',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'Ma Kết'
     ],
     '♒': [
-        'Aquarius',
+        'Cung Bảo Bình',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'Bảo Bình',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'người mang',
+        'nước'
     ],
     '♓': [
-        'Pisces',
+        'Cung Song Ngư',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'con cá',
+        'cung hoàng đạo',
+        'lá số tử vi',
+        'Song Ngư'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Cung Xà Phu',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'con rắn',
+        'cung hoàng đạo',
+        'người mang',
+        'rắn',
+        'Xà Phu'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Nút bài tiếp theo',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'bài tiếp theo',
+        'cảnh tiếp theo',
+        'mũi tên',
+        'tam giác'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Nút bài trước',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'bài trước',
+        'cảnh trước',
+        'mũi tên',
+        'nút bài cuối cùng',
+        'tam giác'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Nút phát hoặc tạm dừng',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'bên phải',
+        'mũi tên',
+        'phát',
+        'tạm dừng',
+        'tam giác'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Nút xáo trộn bài',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'bắt chéo',
+        'mũi tên'
     ],
     '🔁': [
-        'Repeat Button',
+        'Nút lặp lại',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'chiều kim đồng hồ',
+        'lặp lại',
+        'mũi tên'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Nút lặp lại một lần',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'chiều kim đồng hồ',
+        'một lần',
+        'mũi tên'
     ],
     '▶️': [
-        'Play Button',
+        'Nút phát',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'bên phải',
+        'mũi tên',
+        'phát',
+        'tam giác'
     ],
     '◀️': [
-        'Reverse Button',
+        'Nút tua lại',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'mũi tên',
+        'tam giác',
+        'trái',
+        'tua lại'
     ],
     '🔼': [
-        'Upwards Button',
+        'Nút đi lên',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'đỏ',
+        'mũi tên',
+        'nút'
     ],
     '🔽': [
-        'Downwards Button',
+        'Nút đi xuống',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'đỏ',
+        'mũi tên',
+        'nút',
+        'xuống'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Nút tua đi nhanh',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'kép',
+        'mũi tên',
+        'mũi tên kép',
+        'nhanh',
+        'phía trước',
+        'tua đi'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Nút tua lại nhanh',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'kép',
+        'mũi tên',
+        'mũi tên kép',
+        'tua lại'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Nút lên nhanh',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'kép',
+        'mũi tên',
+        'mũi tên kép'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Nút xuống nhanh',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'kép',
+        'mũi tên',
+        'mũi tên kép',
+        'xuống'
     ],
     '⏹️': [
-        'Stop Button',
+        'Nút dừng',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'dừng',
+        'hình vuông'
     ],
     '⏏️': [
-        'Eject Button',
+        'Nút tháo',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'tháo'
     ],
     '🎦': [
-        'Cinema',
+        'Rạp chiếu phim',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'bộ phim',
+        'máy ảnh',
+        'máy quay',
+        'phim ảnh'
     ],
     '📶': [
-        'Antenna Bars',
+        'Vạch ăng-ten',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'ăng-ten',
+        'di động',
+        'điện thoại',
+        'vạch'
     ],
     '✖️': [
-        'Multiply',
+        'Dấu nhân',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'dấu',
+        'hủy',
+        'nhân',
+        'x'
     ],
     '➕': [
-        'Plus',
+        'Cộng',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'dấu',
+        'toán'
     ],
     '➖': [
-        'Minus',
+        'Trừ',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'dấu',
+        'toán'
     ],
     '➗': [
-        'Divide',
+        'Dấu chia',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'chia',
+        'dấu',
+        'toán'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Dấu bằng đậm',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'bằng',
+        'toán'
     ],
     '♾️': [
-        'Infinity',
+        'Vô cực',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'mãi mãi',
+        'toàn cầu',
+        'vô tận'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Hai dấu chấm than',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        'chấm câu',
+        'chấm than',
+        'dấu'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Dấu chấm than và dấu chấm hỏi',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        'chấm câu',
+        'chấm hỏi',
+        'chấm than',
+        'dấu'
     ],
     '❓': [
-        'Question Mark',
+        'Dấu chấm hỏi',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        'chấm câu',
+        'dấu',
+        'hỏi'
     ],
     '❔': [
-        'White Question Mark',
+        'Dấu chấm hỏi màu trắng',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        'chấm',
+        'chấm câu',
+        'dấu hỏi',
+        'mờ'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Dấu chấm than đỏ',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'cảm thán',
+        'chấm',
+        'chấm than',
+        'dấu',
+        'dấu chấm than'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Dấu chấm than màu trắng',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        'cảm thán',
+        'chấm',
+        'chấm than',
+        'dấu',
+        'mờ'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Vòng tròn lớn đậm',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'o',
+        'vòng tròn'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Hộp kiểm có dấu chọn',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '✓',
+        'chọn',
+        'dấu tích',
+        'hoàn thành',
+        'hộp'
     ],
     '✔️': [
-        'Check Mark',
+        'Dấu chọn',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '✓',
+        'chọn',
+        'dấu',
+        'dấu kiểm',
+        'dấu tích'
     ],
     '❌': [
-        'Cross Mark',
+        'Dấu gạch chéo',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        'dấu',
+        'hủy',
+        'nhân'
     ],
     '✅': [
-        'Check Mark Button',
+        'Dấu chọn đậm màu trắng',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '✓',
+        'chọn',
+        'dấu',
+        'dấu tích',
+        'nút'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Nút dấu gạch chéo',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        'dấu',
+        'dấu nhân',
+        'hình vuông'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Mũ phím: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,159 +7005,220 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'mũ phím'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Mũ phím: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'mũ phím'
     ],
     '0️⃣': [
-        'Number 0',
+        'Mũ phím: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'không',
+        'mũ phím'
     ],
     '1️⃣': [
-        'Number 1',
+        'Mũ phím: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'một',
+        'mũ phím'
     ],
     '2️⃣': [
-        'Number 2',
+        'Mũ phím: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'hai',
+        'mũ phím'
     ],
     '3️⃣': [
-        'Number 3',
+        'Mũ phím: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'ba',
+        'mũ phím'
     ],
     '4️⃣': [
-        'Number 4',
+        'Mũ phím: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'bốn',
+        'mũ phím'
     ],
     '5️⃣': [
-        'Number 5',
+        'Mũ phím: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'mũ phím',
+        'năm'
     ],
     '6️⃣': [
-        'Number 6',
+        'Mũ phím: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'mũ phím',
+        'sáu'
     ],
     '7️⃣': [
-        'Number 7',
+        'Mũ phím: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'bảy',
+        'mũ phím'
     ],
     '8️⃣': [
-        'Number 8',
+        'Mũ phím: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'mũ phím',
+        'tám'
     ],
     '9️⃣': [
-        'Number 9',
+        'Mũ phím: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'chín',
+        'mũ phím'
     ],
     '🔟': [
-        'Number 10',
+        'Mũ phím: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'mũ phím'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Nhập chữ hoa la tinh',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'chữ',
+        'chữ hoa',
+        'la tinh',
+        'nhập'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Nhập chữ thường la tinh',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'chữ',
+        'chữ thường',
+        'la tinh',
+        'nhập'
     ],
     '🔢': [
-        'Input Numbers',
+        'Nhập số',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'nhập',
+        'số'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Nhập biểu tượng',
         ':input_symbols:',
         'Biểu tượng',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '〒♪&%',
+        'nhập'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Nhập chữ cái la tinh',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'bảng chữ cái',
+        'chữ cái',
+        'la tinh',
+        'nhập'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'Nút A (nhóm máu)',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'a',
+        'nhóm máu',
+        'nhóm máu A'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'Nút AB (nhóm máu)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'ab',
+        'nhóm máu',
+        'nhóm máu AB'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'Nút B (nhóm máu)',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'nhóm máu',
+        'nhóm máu B'
     ],
     '🆑': [
-        'CL Button',
+        'Nút CL',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'cl'
     ],
     '🆒': [
-        'Cool Button',
+        'Nút COOL',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'cool',
+        'mát'
     ],
     '🆓': [
-        'Free Button',
+        'Nút FREE',
         ':free_button:',
         'Free',
         'Free Sign',
@@ -4565,42 +7226,49 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     'ℹ️': [
-        'Information',
+        'Thông tin',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'i'
     ],
     '🆔': [
-        'ID Button',
+        'Nút ID',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'danh tính'
     ],
     '🆕': [
-        'New Button',
+        'Nút NEW',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'mới'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'Nút O (nhóm máu)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'nhóm máu',
+        'nhóm máu O',
+        'nút O',
+        'o'
     ],
     '🆗': [
-        'OK Button',
+        'Nút OK',
         ':ok_button:',
         'OK',
         'Okay',
@@ -4610,16 +7278,17 @@ emojis_language[lang][5] = {
         ':blue:'
     ],
     '🅿️': [
-        'P Button',
+        'Nút P',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'đỗ xe'
     ],
     '🆘': [
-        'SOS Button',
+        'Nút SOS',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +7296,408 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        'trợ giúp'
     ],
     '🆙': [
-        'Up! Button',
+        'Nút UP!',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'dấu'
     ],
     '🆚': [
-        'Vs Button',
+        'Nút VS',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'đấu với',
+        'vs'
     ],
     '🆖': [
-        'NG Button',
+        'Nút NG',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'ng'
     ],
     '🔴': [
-        'Red Circle',
+        'Hình tròn màu đỏ',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'đỏ',
+        'hình học',
+        'hình tròn'
     ],
     '🟠': [
-        'Orange Circle',
+        'Hình tròn màu cam',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'da cam',
+        'hình tròn',
+        'màu cam',
+        'vòng tròn'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Hình tròn màu vàng',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'hình tròn',
+        'màu vàng',
+        'vòng tròn'
     ],
     '🟢': [
-        'Green Circle',
+        'Hình tròn màu xanh lá cây',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'hình tròn',
+        'màu xanh lá cây',
+        'vòng tròn',
+        'xanh lá',
+        'xanh lục'
     ],
     '🔵': [
-        'Blue Circle',
+        'Hình tròn màu lam',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'hình học',
+        'hình tròn',
+        'màu lam'
     ],
     '🟣': [
-        'Purple Circle',
+        'Hình tròn màu tím',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'hình tròn',
+        'màu tím',
+        'tía',
+        'vòng tròn'
     ],
     '🟤': [
-        'Brown Circle',
+        'Hình tròn màu nâu',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'hình tròn',
+        'màu nâu',
+        'vòng tròn'
     ],
     '⚫': [
-        'Black Circle',
+        'Hình tròn màu đen',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình tròn'
     ],
     '⚪': [
-        'White Circle',
+        'Hình tròn màu trắng',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'hình học',
+        'hình tròn'
     ],
     '🟥': [
-        'Red Square',
+        'Hình vuông màu đỏ',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'hình vuông',
+        'màu đỏ',
+        'ô vuông'
     ],
     '🟧': [
-        'Orange Square',
+        'Hình vuông màu cam',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'da cam',
+        'hình vuông',
+        'màu cam',
+        'ô vuông'
     ],
     '🟨': [
-        'Yellow Square',
+        'Hình vuông màu vàng',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'hình vuông',
+        'màu vàng',
+        'ô vuông'
     ],
     '🟩': [
-        'Green Square',
+        'Hình vuông màu xanh lá cây',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'hình vuông',
+        'màu xanh lá cây',
+        'ô vuông',
+        'xanh lá',
+        'xanh lục'
     ],
     '🟦': [
-        'Blue Square',
+        'Hình vuông màu xanh da trời',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'hình vuông',
+        'màu lam',
+        'màu xanh da trời',
+        'ô vuông'
     ],
     '🟪': [
-        'Purple Square',
+        'Hình vuông màu tím',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'hình vuông',
+        'màu tía',
+        'màu tím',
+        'ô vuông'
     ],
     '🟫': [
-        'Brown Square',
+        'Hình vuông màu nâu',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'hình vuông',
+        'màu nâu',
+        'ô vuông'
     ],
     '⬛': [
-        'Black Large Square',
+        'Hình vuông lớn màu đen',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình vuông'
     ],
     '⬜': [
-        'White Large Square',
+        'Hình vuông lớn màu trắng',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'hình học',
+        'hình vuông'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Hình vuông trung bình màu đen',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình vuông'
     ],
     '◻️': [
-        'White Medium Square',
+        'Hình vuông trung bình màu trắng',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'hình học',
+        'hình vuông'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Hình vuông nhỏ vừa màu đen',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình vuông'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Hình vuông nhỏ vừa màu trắng',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'hình học',
+        'hình vuông'
     ],
     '▪️': [
-        'Black Small Square',
+        'Hình vuông nhỏ màu đen',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình màu đen',
+        'hình vuông',
+        'hình vuông màu đen'
     ],
     '▫️': [
-        'White Small Square',
+        'Hình vuông nhỏ màu trắng',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'hình học',
+        'hình màu trắng',
+        'hình vuông',
+        'hình vuông màu trắng'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Hình thoi có dấu chấm',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'bên trong',
+        'hài hước',
+        'hình học',
+        'hình thoi',
+        'hình thoi có chấm'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Hình thoi lớn màu cam',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'hình học',
+        'hình thoi',
+        'màu cam'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Hình thoi lớn màu lam',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'hình học',
+        'hình thoi',
+        'màu lam'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Hình thoi nhỏ màu cam',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'hình học',
+        'hình thoi',
+        'màu cam'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Hình thoi nhỏ màu lam',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'hình học',
+        'hình thoi',
+        'màu lam'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Tam giác màu đỏ trỏ lên trên',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'hình học',
+        'màu đỏ'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Tam giác màu đỏ trỏ xuống dưới',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'đỏ',
+        'hình học',
+        'xuống'
     ],
     '🔳': [
-        'White Square Button',
+        'Nút hình vuông màu trắng',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình vuông',
+        'mờ',
+        'nút'
     ],
     '🔲': [
-        'Black Square Button',
+        'Nút hình vuông màu đen',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'hình học',
+        'hình vuông',
+        'nút'
     ],
     '©️': [
-        'Copyright',
+        'Bản quyền',
         ':copyright:',
         ':c:',
         'Copyright Sign'
     ],
     '®️': [
-        'Registered',
+        'Đã đăng ký',
         ':registered:',
         ':r:',
         'Registered Sign'
     ],
     '™️': [
-        'Trade Mark',
+        'Nhãn hiệu',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'dấu',
+        'tm'
     ],
     '🛅': [
-        'Left Luggage',
+        'Hành lý bỏ quên',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'hành lý',
+        'tủ khóa'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Nơi nhận hành lý',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'hành lý',
+        'nhận'
     ],
     '🛃': [
-        'Customs',
+        'Hải quan',
         ':customs:',
         ':blue:'
     ],
     '🛂': [
-        'Passport Control',
+        'Kiểm soát hộ chiếu',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'hộ chiếu',
+        'kiểm soát'
     ],
     '🛜': [
-        'Wireless',
+        'Không dây',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'băng thông rộng',
+        'bộ định tuyến',
+        'điện thoại thông minh',
+        'hotspot',
+        'internet',
+        'kết nối',
+        'mạng',
+        'mạng lan',
+        'máy tính'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Nước uống',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'nước',
+        'uống',
+        'uống được'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +7856,1742 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'Thư tình',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'lá thư',
+        'thư',
+        'trái tim',
+        'yêu'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Ký hiệu bỏ rác vào thùng',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'thùng rác',
+        'xả rác'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Biểu tượng xe lăn',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'lối vào',
+        'người khuyết tật',
+        'xe lăn'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Nhà vệ sinh nam',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'nam',
+        'nhà vệ sinh',
+        'phòng vệ sinh',
+        'wc'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Nhà vệ sinh nữ',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'nhà vệ sinh',
+        'nữ',
+        'phòng vệ sinh',
+        'wc'
     ],
     '🚻': [
-        'Restroom',
+        'Nhà vệ sinh',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'phòng vệ sinh',
+        'wc'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Biểu tượng trẻ em',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'thay đồ',
+        'trẻ em'
     ],
     '🚾': [
-        'Water Closet',
-        ':wc:',
         'WC',
+        ':wc:',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'nhà vệ sinh',
+        'nước',
+        'phòng vệ sinh'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Cảnh báo',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'thận trọng'
     ],
     '🚸': [
-        'Children Crossing',
+        'Qua đường cho trẻ em',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'cho người đi bộ',
+        'đi qua',
+        'giao thông',
+        'trẻ em'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'Nút mờ',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'độ sáng',
+        'mờ',
+        'thấp'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'Nút sáng',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'độ sáng',
+        'sáng'
     ],
     '📳': [
-        'Vibration Mode',
+        'Chế độ rung',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'chế độ',
+        'di động',
+        'điện thoại',
+        'điện thoại di động',
+        'rung'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Tắt điện thoại di động',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'di động',
+        'điện thoại',
+        'tắt'
     ],
     '〰️': [
-        'Wave',
+        'Dấu gạch ngang lượn sóng',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'dấu',
+        'dấu gạch ngang',
+        'lượn sóng'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Đổi tiền',
+        ':currency_exchange:',
+        'ngân hàng',
+        'tiền',
+        'tiền tệ'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Ký hiệu đô la đậm',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'đô la',
+        'tiền',
+        'tiền tệ'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Biểu tượng tái chế',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'tái chế'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Biểu tượng đinh ba',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'biểu tượng',
+        'công cụ',
+        'đinh ba',
+        'neo',
+        'tàu'
     ],
     '📛': [
-        'Name Badge',
+        'Thẻ tên',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'tên',
+        'thẻ'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'Ký hiệu của Nhật cho người mới bắt đầu',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'hình V',
+        'lá',
+        'người mới bắt đầu',
+        'Nhật'
     ],
     '➰': [
-        'Curly Loop',
+        'Vòng lặp',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'cong'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Vòng lặp đôi',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'cong',
+        'kép',
+        'vòng lặp',
+        'vòng lặp kép'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Ký hiệu thay đổi luân phiên',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'ký hiệu',
+        'thay đổi luân phiên'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Dấu hoa thị tám cánh',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        'dấu hoa thị'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Ngôi sao tám cánh',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        'ngôi sao'
     ],
     '❇️': [
-        'Sparkle',
+        'Lấp lánh',
         ':sparkle:',
         ':green:'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'Chữ M trong vòng tròn',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'm',
+        'vòng tròn'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Nút Tiếng Nhật “tại đây”',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        '“tại đây”',
+        'katakana',
+        'Tiếng Nhật'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Nút Tiếng Nhật “phí dịch vụ”',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        '“phí dịch vụ”',
+        'katakana',
+        'Tiếng Nhật'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Nút Tiếng Nhật “số tiền hàng tháng”',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '“số tiền hàng tháng”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Nút Tiếng Nhật “không miễn phí”',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        '“không miễn phí”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Nút Tiếng Nhật “đặt trước”',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '“đặt trước”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Nút Tiếng Nhật “mặc cả”',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        '“mặc cả”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Nút Tiếng Nhật “giảm giá”',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        '“giảm giá”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Nút Tiếng Nhật “miễn phí”',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        '“miễn phí”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Nút Tiếng Nhật “bị cấm”',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        '“bị cấm”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Nút Tiếng Nhật “có thể chấp nhận”',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        '“có thể chấp nhận”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Nút Tiếng Nhật “đơn xin”',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        '“đơn xin”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Nút Tiếng Nhật “vượt cấp”',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        '“vượt cấp”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Nút Tiếng Nhật “còn trống”',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        '“còn trống”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Nút Tiếng Nhật “chúc mừng”',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        '“chúc mừng”',
+        '"chúc mừng" bằng tiếng Nhật',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Nút Tiếng Nhật “bí mật”',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '“bí mật”',
+        'chữ tượng hình',
+        'nút "bí mật" tiếng Nhật',
+        'Tiếng Nhật'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Nút Tiếng Nhật “mở cửa kinh doanh”',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        '“mở cửa kinh doanh”',
+        'chữ tượng hình',
+        'Tiếng Nhật'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Nút "hết phòng" bằng tiếng Nhật',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        '“hết phòng”',
+        'chữ tượng hình',
+        'nút Tiếng Nhật “hết phòng”',
+        'Tiếng Nhật'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'Nút radio',
+        ':radio_button:',
+        'hình học',
+        'nút',
+        'radio'
     ],
     '🛑': [
-        'Stop Sign',
+        'Ký hiệu dừng',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'bát giác',
+        'dừng',
+        'ký hiệu'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'Biểu tượng y tế',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'cán bộ',
+        'rắn thần',
+        'y học'
     ],
     '🛗': [
-        'Elevator',
+        'Thang máy',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'kéo lên',
+        'khả năng tiếp cận',
+        'nhấc'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'Biểu tượng chuyển giới',
+        ':transgender_sign:',
+        'người chuyển giới'
     ],
     '♂️': [
-        'Male Sign',
+        'Ký hiệu nam',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'đàn ông'
     ],
     '♀️': [
-        'Female Sign',
+        'Ký hiệu nữ',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'phụ nữ'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'Chùm nho',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'hoa quả',
+        'nho'
     ],
     '🍈': [
-        'Melon',
+        'Dưa',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'hoa quả'
     ],
     '🍉': [
-        'Watermelon',
+        'Dưa hấu',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'hoa quả'
     ],
     '🍊': [
-        'Tangerine',
+        'Quýt',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'hoa quả',
+        'quả cam'
     ],
     '🍋': [
-        'Lemon',
+        'Chanh tây',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'chanh',
+        'chua',
+        'họ cam quýt',
+        'hoa quả'
     ],
     '🍌': [
-        'Banana',
+        'Chuối',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'hoa quả',
+        'kali'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'Dứa',
+        ':pineapple:',
+        'hoa quả',
+        'nhiệt đới'
     ],
     '🥭': [
-        'Mango',
-        ':mango:'
+        'Xoài',
+        ':mango:',
+        'nhiệt đới',
+        'trái cây'
     ],
     '🍎': [
-        'Red Apple',
+        'Táo đỏ',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'đỏ',
+        'hoa quả',
+        'táo'
     ],
     '🍏': [
-        'Green Apple',
+        'Táo xanh',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'hoa quả',
+        'táo',
+        'xanh'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'Lê',
+        ':pear:',
+        'hoa quả'
     ],
     '🍑': [
-        'Peach',
+        'Đào',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'hoa quả'
     ],
     '🍒': [
-        'Cherries',
+        'Anh đào',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'hoa quả',
+        'màu đỏ',
+        'quả mọng',
+        'thực vật',
+        'trái cây'
     ],
     '🍓': [
-        'Strawberry',
+        'Dâu tây',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'quả mọng',
+        'trái cây'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'Quả kiwi',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'hoa quả',
+        'thức ăn'
     ],
     '🍅': [
-        'Tomato',
+        'Cà chua',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'rau',
+        'thực vật'
     ],
     '🥥': [
-        'Coconut',
+        'Dừa',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'cây dừa',
+        'pina colada'
     ],
     '🥑': [
-        'Avocado',
+        'Quả bơ',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'hoa quả',
+        'thức ăn'
     ],
     '🍆': [
-        'Eggplant',
+        'Cà tím',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'rau',
+        'thực vật'
     ],
     '🥔': [
-        'Potato',
+        'Khoai tây',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'thức ăn',
+        'thực vật'
     ],
     '🥕': [
-        'Carrot',
+        'Cà rốt',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'thức ăn',
+        'thực vật'
     ],
     '🌽': [
-        'Ear of Corn',
+        'Bắp ngô',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'bắp',
+        'ngô'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'Quả ớt',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'nóng',
+        'ớt'
     ],
     '🥒': [
-        'Cucumber',
+        'Dưa chuột',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'dưa chua',
+        'thức ăn',
+        'thực vật'
     ],
     '🥬': [
-        'Leafy Green',
+        'Xanh lá',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'cải bắp',
+        'cải thìa',
+        'cải xoăn',
+        'rau diếp',
+        'salat'
     ],
     '🥦': [
-        'Broccoli',
+        'Xúp lơ xanh',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'bông cải xanh',
+        'cải bắp dại',
+        'hoa lơ'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Chanh ta',
         ':lime:',
-        ':green:'
+        ':green:',
+        'họ cam quýt',
+        'hoa quả',
+        'margarita',
+        'mojito',
+        'nhiệt đới',
+        'nước ép',
+        'nước sốt',
+        'tequila',
+        'vị chua'
+    ],
+    '🫜': [
+        'Rau củ',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'củ cải',
+        'củ cải đường',
+        'rau',
+        'rễ',
+        'vườn'
     ],
     '🍄': [
-        'Mushroom',
+        'Nấm',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'thực vật'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Nấm màu nâu',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'ăn chay',
+        'cây nấm nâu',
+        'nấm',
+        'nhân nấm',
+        'nhân pizza',
+        'rau',
+        'thức ăn',
+        'tự nhiên'
     ],
     '🥜': [
-        'Peanuts',
+        'Đậu phộng',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'quả hạch',
+        'rau củ',
+        'thức ăn'
     ],
     '🌰': [
-        'Chestnut',
+        'Hạt dẻ',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'thực vật'
     ],
     '🍞': [
-        'Bread',
+        'Bánh mì',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'bánh mì nướng',
+        'lúa mì',
+        'ngũ cốc',
+        'nhà hàng',
+        'ổ bánh mì',
+        'thực phẩm',
+        'tinh bột'
     ],
     '🥐': [
-        'Croissant',
+        'Bánh sừng bò',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'bánh móng ngựa',
+        'bánh mỳ',
+        'pháp',
+        'thức ăn'
     ],
     '🥖': [
-        'Baguette Bread',
+        'Bánh mì que',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'bánh mỳ',
+        'pháp',
+        'thức ăn'
     ],
     '🥨': [
-        'Pretzel',
+        'Bánh quy xoắn',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'xoắn'
     ],
     '🥯': [
-        'Bagel',
+        'Bánh mỳ vòng',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'bánh vòng',
+        'bữa sáng',
+        'phết',
+        'tiệm bánh'
     ],
     '🥞': [
-        'Pancakes',
+        'Bánh kếp',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'thức ăn'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'Miếng pho mát',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'phô mai'
     ],
     '🍖': [
-        'Meat on Bone',
+        'Thịt bám xương',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'thịt',
+        'xương'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Đùi gia cầm',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'chân',
+        'đói',
+        'đùi gà',
+        'gà',
+        'gà tây',
+        'gia cầm',
+        'xương'
     ],
     '🥩': [
-        'Cut of Meat',
+        'Tảng thịt',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'bít tết',
+        'sườn',
+        'sườn cừu',
+        'sườn lợn'
     ],
     '🥓': [
-        'Bacon',
+        'Thịt xông khói',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'thịt',
+        'thức ăn'
     ],
     '🍔': [
-        'Hamburger',
+        'Bánh hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'bánh kẹp'
     ],
     '🍟': [
-        'French Fries',
+        'Khoai tây chiên',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'đồ ăn',
+        'đồ ăn nhanh',
+        'kiểu pháp'
     ],
     '🍕': [
-        'Pizza',
+        'Bánh pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'lát',
+        'phô mai'
     ],
     '🌭': [
-        'Hot Dog',
+        'Bánh mì xúc xích',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'xúc xích'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Bánh mỳ kẹp',
+        ':sandwich:',
+        'bánh mỳ'
     ],
     '🌮': [
-        'Taco',
-        ':taco:'
+        'Bánh taco',
+        ':taco:',
+        'bánh mexico'
     ],
     '🌯': [
-        'Burrito',
+        'Bánh burrito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'bánh mexico'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'Bánh mì kẹp thịt',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'bánh mỳ dẹt',
+        'bánh mỳ gyro',
+        'bánh mỳ kẹp thịt',
+        'đồ ăn',
+        'falafel',
+        'nhồi'
     ],
     '🍳': [
-        'Cooking',
+        'Nấu ăn',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'cái chảo',
+        'chiên',
+        'trứng'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'Chảo thức ăn nông',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'chảo',
+        'nồi đất',
+        'nông',
+        'thức ăn'
     ],
     '🍲': [
-        'Pot of Food',
+        'Nồi thức ăn',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'hầm',
+        'nồi',
+        'súp'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'Bát và thìa',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'bát',
+        'bữa sáng',
+        'cháo',
+        'ngũ cốc',
+        'thìa',
+        'yến mạch'
     ],
     '🥗': [
-        'Green Salad',
+        'Salad rau xanh',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'thức ăn',
+        'xanh'
     ],
     '🍿': [
-        'Popcorn',
+        'Bỏng ngô',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'phim'
     ],
     '🧂': [
-        'Salt',
+        'Muối',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'bình lắc',
+        'gia vị'
     ],
     '🥫': [
-        'Canned Food',
+        'Thực phẩm đóng hộp',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'đóng hộp',
+        'hộp',
+        'thực phẩm'
     ],
     '🍱': [
-        'Bento Box',
+        'Hộp cơm bento',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'cơm bento',
+        'hộp'
     ],
     '🍘': [
-        'Rice Cracker',
+        'Bánh gạo',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'bánh quy giòn',
+        'gạo',
+        'thực phẩm'
     ],
     '🍙': [
-        'Rice Ball',
+        'Cơm nắm',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'cơm',
+        'nhật bản'
     ],
     '🍚': [
-        'Cooked Rice',
+        'Cơm',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'gạo',
+        'nấu chín'
     ],
     '🍛': [
-        'Curry Rice',
+        'Cơm cà ri',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'cà ri',
+        'cơm'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'Bát mì',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'bát',
+        'đũa',
+        'mỳ',
+        'mỳ ramen',
+        'nóng hổi',
+        'phở',
+        'súp',
+        'thức ăn'
     ],
     '🍝': [
         'Spaghetti',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'nhà hàng',
+        'thịt viên',
+        'thức ăn'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'Khoai lang nướng',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'đồ ăn',
+        'khoai',
+        'ngọt',
+        'nướng'
     ],
     '🍢': [
-        'Oden',
+        'Món oden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'hải sản',
+        'kẹp',
+        'que',
+        'xiên'
     ],
     '🍣': [
         'Sushi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'thực phẩm'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'Tôm chiên',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'chiên',
+        'món sốt cá cua tôm',
+        'tôm',
+        'tôm hùm'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'Bánh cá có hình xoắn',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'bánh',
+        'bánh ngọt',
+        'cá',
+        'xoáy'
     ],
     '🥮': [
-        'Moon Cake',
+        'Bánh trung thu',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'bánh',
+        'lễ hội',
+        'mặt trăng',
+        'mùa thu'
     ],
     '🍡': [
-        'Dango',
+        'Bánh trôi Nhật Bản',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'món kiểu nhật bản',
+        'món tráng miệng',
+        'ngọt',
+        'que'
     ],
     '🥟': [
-        'Dumpling',
+        'Bánh bao',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'sủi cảo'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Bánh quy may mắn',
+        ':fortune_cookie:',
+        'tiên tri'
     ],
     '🥡': [
-        'Takeout Box',
+        'Hộp đựng đồ ăn mang đi',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'cái xô',
+        'đũa',
+        'giao hàng',
+        'hàu',
+        'hộp',
+        'mang đi đồ ăn'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'Kem mềm',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'cái kem',
+        'kem',
+        'mềm',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍧': [
-        'Shaved Ice',
+        'Đá bào',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'bào',
+        'kem',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍨': [
-        'Ice Cream',
+        'Kem',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍩': [
-        'Doughnut',
+        'Bánh rán vòng',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍪': [
-        'Cookie',
+        'Bánh quy',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🎂': [
-        'Birthday Cake',
+        'Bánh sinh nhật',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'bánh',
+        'lễ kỷ niệm',
+        'món tráng miệng',
+        'ngọt',
+        'sinh nhật',
+        'tráng miệng'
     ],
     '🍰': [
-        'Shortcake',
+        'Bánh ngọt',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'bánh',
+        'miếng',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🧁': [
-        'Cupcake',
+        'Bánh nướng nhỏ',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'bánh ngọt',
+        'ngọt',
+        'tiệm bánh',
+        'tráng miệng'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'Bánh nướng',
+        ':pie:',
+        'bánh',
+        'bí đỏ',
+        'bột nhào',
+        'miếng bánh',
+        'nhồi bánh',
+        'táo',
+        'thịt',
+        'trái cây'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'Thanh sô cô la',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'món tráng miệng',
+        'ngọt',
+        'sô cô la',
+        'thanh'
     ],
     '🍬': [
-        'Candy',
+        'Kẹo',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍭': [
-        'Lollipop',
+        'Kẹo mút',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'kẹo',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍮': [
-        'Custard',
+        'Bánh trứng',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'bánh',
+        'món tráng miệng',
+        'ngọt'
     ],
     '🍯': [
-        'Honey Pot',
+        'Hũ mật ong',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'hũ',
+        'mật ong',
+        'ngọt'
     ],
     '🍼': [
-        'Baby Bottle',
+        'Bình sữa trẻ em',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'bình',
+        'em bé',
+        'mới sinh',
+        'sinh',
+        'sữa',
+        'trẻ sơ sinh',
+        'uống'
     ],
     '🥛': [
-        'Glass of Milk',
+        'Cốc sữa',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'cốc',
+        'đồ uống',
+        'sữa'
     ],
     '☕': [
-        'Hot Beverage',
+        'Đồ uống nóng',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'buổi sáng',
+        'cà phê',
+        'caffeine',
+        'chai',
+        'đồ uống',
+        'nóng',
+        'nóng hổi',
+        'trà'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'Tách trà không có quai',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'cốc',
+        'đồ uống',
+        'tách trà',
+        'trà',
+        'uống'
     ],
     '🍶': [
-        'Sake',
+        'Rượu sake',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'chai',
+        'cốc',
+        'đồ uống',
+        'quán ba',
+        'uống'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'Chai rượu với nút gỗ bật ra',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'bật ra',
+        'chai',
+        'đồ uống',
+        'nút gỗ',
+        'quán bar'
     ],
     '🍷': [
-        'Wine Glass',
+        'Ly rượu vang',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'đồ uống',
+        'ly',
+        'quán ba',
+        'rượu',
+        'uống'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'Ly cocktail',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'đồ uống',
+        'ly',
+        'quán bar'
     ],
     '🍹': [
-        'Tropical Drink',
+        'Đồ uống nhiệt đới',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'đồ uống',
+        'nhiệt đới',
+        'quán bar'
     ],
     '🍺': [
-        'Beer Mug',
+        'Cốc bia',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'bia',
+        'cốc',
+        'đồ uống',
+        'quán bar'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'Chạm cốc bia',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'bia',
+        'chạm cốc',
+        'đồ uống',
+        'nước giải khát',
+        'quán ba'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'Chạm cốc',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'chúc mừng',
+        'cốc',
+        'đồ uống',
+        'tiếng keng'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'Ly đáy phẳng',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'cốc',
+        'cốc vại',
+        'ngụm',
+        'rượu',
+        'rượu whisky'
     ],
     '🥤': [
-        'Cup with Straw',
+        'Cốc và ống hút',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'cốc',
+        'mạch nha',
+        'nước',
+        'nước ép',
+        'ống hút',
+        'soda',
+        'uống'
     ],
     '🥢': [
-        'Chopsticks',
+        'Đũa',
         ':chopsticks:'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'Dĩa và dao với đĩa',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'dao',
+        'đĩa',
+        'nấu nướng',
+        'nĩa'
     ],
     '🍴': [
-        'Fork and Knife',
+        'Dĩa và dao',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ăn',
+        'ăn sáng',
+        'bữa sáng',
+        'bữa tối',
+        'bữa trưa',
+        'cho ăn',
+        'dao',
+        'dĩa',
+        'đồ ăn',
+        'đói',
+        'nấu ăn',
+        'ngon',
+        'ngon miệng',
+        'nhà hàng'
     ],
     '🥄': [
-        'Spoon',
+        'Thìa',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bộ đồ ăn'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'Tỏi',
+        ':garlic:',
+        'gia vị'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'Hành',
+        ':onion:',
+        'gia vị'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Bánh quế',
+        ':waffle:',
+        'bữa sáng',
+        'cứng cỏi',
+        'thiếu quyết đoán'
     ],
     '🧆': [
-        'Falafel',
-        ':falafel:'
+        'Bánh rán nhân gà',
+        ':falafel:',
+        'đậu hồi',
+        'falafel',
+        'thịt viên'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'Bơ',
+        ':butter:',
+        'bơ sữa'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Hàu',
+        ':oyster:',
+        'lặn',
+        'ngọc trai'
     ],
     '🧃': [
-        'Beverage Box',
+        'Hộp đồ uống',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'đồ uống',
+        'hộp',
+        'ngọt',
+        'nước ép',
+        'ống hút'
     ],
     '🧉': [
-        'Mate Drink',
+        'Trà nhựa ruồi',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'đồ uống'
     ],
     '🫒': [
-        'Olive',
+        'Ôliu',
         ':olive:',
-        ':green:'
+        ':green:',
+        'thức ăn'
     ],
     '🫐': [
-        'Blueberries',
+        'Quả việt quất',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'hoa quả',
+        'màu xanh',
+        'quả mọng',
+        'thực phẩm'
     ],
     '🫑': [
-        'Bell Pepper',
+        'Ớt chuông',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'ớt',
+        'rau',
+        'thức ăn'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'Bánh mỳ cắt lát',
+        ':flatbread:',
+        'arepa',
+        'bánh mì',
+        'bánh mì dẹt',
+        'bánh mỳ cắt',
+        'lavash',
+        'pita',
+        'thực phẩm'
     ],
     '🫔': [
-        'Tamale',
+        'Bánh tamale',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'cuốn',
+        'Mexico',
+        'pamonha',
+        'thực phẩm'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        'Lẩu pho mai',
+        ':fondue:',
+        'lẩu phô mai',
+        'nấu chảy',
+        'nồi',
+        'phô mai',
+        'sô cô la',
+        'thức ăn',
+        'trượt tuyết'
     ],
     '🧋': [
-        'Bubble Tea',
+        'Trà sữa trân châu',
         ':boba:',
-        'Boba'
+        'Boba',
+        'bong bóng',
+        'ngọc trai',
+        'sữa',
+        'trà',
+        'trân châu'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Viên đá',
+        ':ice_cube:',
+        'băng',
+        'đá',
+        'lạnh'
     ],
     '🫘': [
-        'Beans',
+        'Hạt đậu',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'cây họ đậu',
+        'thận',
+        'thức ăn'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Đổ chất lỏng',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'đồ uống',
+        'ly thủy tinh',
+        'tràn',
+        'trống rỗng'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Cờ ô vuông',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'ca rô',
+        'chiến thắng',
+        'cuộc đua',
+        'thể thao'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Cờ tam giác',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'cờ',
+        'đánh dấu',
+        'xây dựng'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Cờ bắt chéo',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'bắt chéo',
+        'gạch chéo',
+        'kiểu nhật bản',
+        'lễ kỷ niệm'
     ],
     '🏴': [
-        'Black Flag',
+        'Cờ đen',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'vẫy'
     ],
     '🏳️': [
-        'White Flag',
+        'Cờ trắng',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'vẫy'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Cờ cầu vồng',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,2672 +9600,3702 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'cầu vồng',
+        'chuyển giới',
+        'đồng tính',
+        'song tính'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'Cờ màu xanh, hồng và trắng',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'cờ',
+        'cờ màu xanh',
+        'hồng và trắng',
+        'người chuyển giới'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Cờ cướp biển',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'cướp biển',
+        'cướp bóc',
+        'hải tặc',
+        'kho báu'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Cờ: Liên hợp quốc',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'cờ'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Cờ: Liên Minh Châu Âu',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'cờ'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Cờ: Đảo Ascension',
+        ':ac:',
+        'cờ'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Cờ: Andorra',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'cờ'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Cờ: Các Tiểu Vương quốc Ả Rập Thống nhất',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'cờ'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Cờ: Afghanistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'cờ'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Cờ: Antigua và Barbuda',
+        ':ag:',
+        'cờ'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Cờ: Anguilla',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'cờ'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Cờ: Albania',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'cờ'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Cờ: Armenia',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'cờ'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Cờ: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'cờ'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Cờ: Nam Cực',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'cờ'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Cờ: Argentina',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'cờ'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Cờ: Samoa thuộc Mỹ',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'cờ'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Cờ: Áo',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'cờ'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Cờ: Úc',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'cờ'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Cờ: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'cờ'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Cờ: Quần đảo Åland',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'cờ'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Cờ: Azerbaijan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'cờ'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Cờ: Bosnia và Herzegovina',
+        ':ba:',
+        'cờ'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Cờ: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'cờ'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Cờ: Bangladesh',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'cờ'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Cờ: Bỉ',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'cờ'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Cờ: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'cờ'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Cờ: Bulgaria',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'cờ'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Cờ: Bahrain',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'cờ'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Cờ: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'cờ'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Cờ: Benin',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'cờ'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Cờ: St. Barthélemy',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'cờ'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Cờ: Bermuda',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'cờ'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Cờ: Brunei',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'cờ'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Cờ: Bolivia',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'cờ'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Cờ: Ca-ri-bê Hà Lan',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'cờ'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Cờ: Brazil',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'cờ'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Cờ: Bahamas',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'cờ'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Cờ: Bhutan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'cờ'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Cờ: Đảo Bouvet',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'cờ'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Cờ: Botswana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'cờ'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Cờ: Belarus',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'cờ'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Cờ: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'cờ'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Cờ: Canada',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'cờ'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Cờ: Quần đảo Cocos (Keeling)',
+        ':cc:',
+        'cờ'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Cờ: Congo - Kinshasa',
+        ':cd:',
+        'cờ'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Cờ: Cộng hòa Trung Phi',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'cờ'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Cờ: Congo - Brazzaville',
+        ':cg:',
+        'cờ'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Cờ: Thụy Sĩ',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'cờ'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Cờ: Côte d’Ivoire',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'cờ'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Cờ: Quần đảo Cook',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'cờ'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Cờ: Chile',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'cờ'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Cờ: Cameroon',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'cờ'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Cờ: Trung Quốc',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'cờ'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Cờ: Colombia',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'cờ'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Cờ: Đảo Clipperton',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'cờ'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Cờ: Costa Rica',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'cờ'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Cờ: Cuba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'cờ'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Cờ: Cape Verde',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'cờ'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Cờ: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'cờ'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Cờ: Đảo Giáng Sinh',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'cờ'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Cờ: Síp',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'cờ'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Cờ: Séc',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'cờ'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Cờ: Đức',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'cờ'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Cờ: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'cờ'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Cờ: Djibouti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'cờ'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Cờ: Đan Mạch',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'cờ'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Cờ: Dominica',
+        ':dm:',
+        'cờ'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Cờ: Cộng hòa Dominica',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'cờ'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Cờ: Algeria',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'cờ'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Cờ: Ceuta và Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'cờ'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Cờ: Ecuador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'cờ'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Cờ: Estonia',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'cờ'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Cờ: Ai Cập',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'cờ'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Cờ: Tây Sahara',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'cờ'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Cờ: Eritrea',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'cờ'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Cờ: Ethiopia',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'cờ'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Cờ: Tây Ban Nha',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'cờ'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Cờ: Phần Lan',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'cờ'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Cờ: Fiji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'cờ'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Cờ: Quần đảo Falkland',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'cờ'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Cờ: Micronesia',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'cờ'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Cờ: Quần đảo Faroe',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'cờ'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Cờ: Pháp',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'cờ'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Cờ: Gabon',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'cờ'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Cờ: Vương quốc Anh',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'cờ'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Cờ: Anh Quốc',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'cờ'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Cờ: Xứ Wales',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'cờ'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Cờ: Scotland',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'cờ'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Cờ: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'cờ'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Cờ: Georgia',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'cờ'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Cờ: Guiana thuộc Pháp',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'cờ'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Cờ: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'cờ'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Cờ: Ghana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'cờ'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Cờ: Gibraltar',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'cờ'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Cờ: Greenland',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'cờ'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Cờ: Gambia',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'cờ'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Cờ: Guinea',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'cờ'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Cờ: Guadeloupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'cờ'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Cờ: Guinea Xích Đạo',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'cờ'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Cờ: Hy Lạp',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'cờ'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Cờ: Nam Georgia & Quần đảo Nam Sandwich',
+        ':gs:',
+        'cờ'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Cờ: Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'cờ'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Cờ: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'cờ'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Cờ: Guinea-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'cờ'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Cờ: Guyana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'cờ'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Cờ: Đặc khu Hành chính Hồng Kông, Trung Quốc',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'cờ'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Cờ: Quần đảo Heard và McDonald',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'cờ'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Cờ: Honduras',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'cờ'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Cờ: Croatia',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'cờ'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Cờ: Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'cờ'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Cờ: Hungary',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'cờ'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Cờ: Quần đảo Canary',
+        ':ic:',
+        'cờ'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Cờ: Indonesia',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'cờ'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Cờ: Ireland',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'cờ'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Cờ: Israel',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'cờ'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Cờ: Đảo Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'cờ'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Cờ: Ấn Độ',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'cờ'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Cờ: Lãnh thổ Ấn Độ Dương thuộc Anh',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'cờ'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Cờ: Iraq',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'cờ'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Cờ: Iran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'cờ'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Cờ: Iceland',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'cờ'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Cờ: Italy',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'cờ'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Cờ: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'cờ'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Cờ: Jamaica',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'cờ'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Cờ: Jordan',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'cờ'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Cờ: Nhật Bản',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'cờ'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Cờ: Kenya',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'cờ'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Cờ: Kyrgyzstan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'cờ'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Cờ: Campuchia',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'cờ'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Cờ: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'cờ'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Cờ: Comoros',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'cờ'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Cờ: St. Kitts và Nevis',
+        ':kn:',
+        'cờ'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Cờ: Triều Tiên',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'cờ'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Cờ: Hàn Quốc',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'cờ'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Cờ: Kuwait',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'cờ'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Cờ: Quần đảo Cayman',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'cờ'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Cờ: Kazakhstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'cờ'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Cờ: Lào',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'cờ'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Cờ: Li-băng',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'cờ'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Cờ: St. Lucia',
+        ':lc:',
+        'cờ'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Cờ: Liechtenstein',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'cờ'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Cờ: Sri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'cờ'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Cờ: Liberia',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'cờ'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Cờ: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'cờ'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Cờ: Litva',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'cờ'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Cờ: Luxembourg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'cờ'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Cờ: Latvia',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'cờ'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Cờ: Libya',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'cờ'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Cờ: Ma-rốc',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'cờ'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Cờ: Monaco',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'cờ'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Cờ: Moldova',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'cờ'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Cờ: Montenegro',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'cờ'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Cờ: St. Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'cờ'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Cờ: Madagascar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'cờ'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Cờ: Quần đảo Marshall',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'cờ'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Cờ: Bắc Macedonia',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'cờ'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Cờ: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'cờ'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Cờ: Myanmar (Miến Điện)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'cờ'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Cờ: Mông Cổ',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'cờ'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Cờ: Đặc khu Hành chính Macao, Trung Quốc',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'cờ'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Cờ: Quần đảo Bắc Mariana',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'cờ'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Cờ: Martinique',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'cờ'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Cờ: Mauritania',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'cờ'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Cờ: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'cờ'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Cờ: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'cờ'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Cờ: Mauritius',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'cờ'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Cờ: Maldives',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'cờ'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Cờ: Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'cờ'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Cờ: Mexico',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'cờ'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Cờ: Malaysia',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'cờ'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Cờ: Mozambique',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'cờ'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Cờ: Namibia',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'cờ'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Cờ: New Caledonia',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'cờ'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Cờ: Niger',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'cờ'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Cờ: Đảo Norfolk',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'cờ'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Cờ: Nigeria',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'cờ'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Cờ: Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'cờ'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Cờ: Hà Lan',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'cờ'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Cờ: Na Uy',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'cờ'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Cờ: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'cờ'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Cờ: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'cờ'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Cờ: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'cờ'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Cờ: New Zealand',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'cờ'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Cờ: Oman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'cờ'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Cờ: Panama',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'cờ'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Cờ: Peru',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'cờ'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Cờ: Polynesia thuộc Pháp',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'cờ'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Cờ: Papua New Guinea',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'cờ'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Cờ: Philippines',
+        ':ph:',
+        'cờ'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Cờ: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'cờ'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Cờ: Ba Lan',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'cờ'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Cờ: Saint Pierre và Miquelon',
+        ':pm:',
+        'cờ'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Cờ: Quần đảo Pitcairn',
+        ':pn:',
+        'cờ'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Cờ: Puerto Rico',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'cờ'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Cờ: Lãnh thổ Palestine',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'cờ'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Cờ: Bồ Đào Nha',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'cờ'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Cờ: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'cờ'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Cờ: Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'cờ'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Cờ: Qatar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'cờ'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Cờ: Réunion',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'cờ'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Cờ: Romania',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'cờ'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Cờ: Serbia',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'cờ'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Cờ: Nga',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'cờ'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Cờ: Rwanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'cờ'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Cờ: Ả Rập Xê-út',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'cờ'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Cờ: Quần đảo Solomon',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'cờ'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Cờ: Seychelles',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'cờ'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Cờ: Sudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'cờ'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Cờ: Thụy Điển',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'cờ'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Cờ: Singapore',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'cờ'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Cờ: St. Helena',
+        ':sh:',
+        'cờ'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Cờ: Slovenia',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'cờ'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Cờ: Svalbard và Jan Mayen',
+        ':sj:',
+        'cờ'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Cờ: Slovakia',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'cờ'
+    ],
+    '🇨🇶': [
+        'Cờ: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'cờ'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Cờ: Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'cờ'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Cờ: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'cờ'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Cờ: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'cờ'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Cờ: Somalia',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'cờ'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Cờ: Suriname',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'cờ'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Cờ: Nam Sudan',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'cờ'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Cờ: São Tomé và Príncipe',
+        ':st:',
+        'cờ'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Cờ: El Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'cờ'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Cờ: Sint Maarten',
+        ':sx:',
+        'cờ'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Cờ: Syria',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'cờ'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Cờ: Eswatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'cờ'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Cờ: Tristan da Cunha',
+        ':ta:',
+        'cờ'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Cờ: Quần đảo Turks và Caicos',
+        ':tc:',
+        'cờ'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Cờ: Chad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'cờ'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Cờ: Lãnh thổ phía Nam Thuộc Pháp',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'cờ'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Cờ: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'cờ'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Cờ: Thái Lan',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'cờ'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Cờ: Tajikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'cờ'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Cờ: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'cờ'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Cờ: Timor-Leste',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'cờ'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Cờ: Turkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'cờ'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Cờ: Tunisia',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'cờ'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Cờ: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'cờ'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Cờ: Thổ Nhĩ Kỳ',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'cờ'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Cờ: Trinidad và Tobago',
+        ':tt:',
+        'cờ'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Cờ: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'cờ'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Cờ: Đài Loan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'cờ'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Cờ: Tanzania',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'cờ'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Cờ: Ukraina',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'cờ'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Cờ: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'cờ'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Cờ: Các tiểu đảo xa của Hoa Kỳ',
+        ':um:',
+        'cờ'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Cờ: Hoa Kỳ',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'cờ'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Cờ: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'cờ'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Cờ: Uzbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'cờ'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Cờ: Thành Vatican',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'cờ'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Cờ: St. Vincent và Grenadines',
+        ':vc:',
+        'cờ'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Cờ: Venezuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'cờ'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Cờ: Quần đảo Virgin thuộc Anh',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'cờ'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Cờ: Quần đảo Virgin thuộc Hoa Kỳ',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'cờ'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Cờ: Việt Nam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'cờ'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Cờ: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'cờ'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Cờ: Wallis và Futuna',
+        ':wf:',
+        'cờ'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Cờ: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'cờ'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Cờ: Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'cờ'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Cờ: Yemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'cờ'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Cờ: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'cờ'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Cờ: Nam Phi',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'cờ'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Cờ: Zambia',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'cờ'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Cờ: Zimbabwe',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'cờ'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Người đàn ông đang leo núi',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'người leo trèo'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Người phụ nữ đang leo núi',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'người leo trèo'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Người đang leo núi',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'leo núi',
+        'leo trèo',
+        'người leo trèo',
+        'người phụ nữ leo núi',
+        'nhà leo núi',
+        'núi'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'Đua ngựa',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'cuộc đua',
+        'ngựa',
+        'ngựa đua',
+        'người cưỡi ngựa đua'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Người trượt tuyết',
+        ':skier:',
+        'ski',
+        'snow',
+        'trượt tuyết',
+        'tuyết'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Người trượt ván tuyết',
+        ':snowboarder:',
+        'trượt tuyết',
+        'tuyết',
+        'ván trượt tuyết'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Người đàn ông chơi gôn',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'gôn'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Người phụ nữ chơi gôn',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'gôn',
+        'phụ nữ'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Người chơi gôn',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'bóng golf',
+        'gạt bóng',
+        'golf',
+        'gôn',
+        'người chơi golf',
+        'PGA',
+        'quả bóng',
+        'sân tập gôn'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Người đàn ông lướt sóng',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'lướt sóng',
+        'người đàn ông'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Người phụ nữ lướt sóng',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'lướt sóng',
+        'phụ nữ'
+    ],
+    '🛶': [
+        'Xuồng',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'thuyền'
+    ],
+    '🛹': [
+        'Ván trượt',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'ván'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Người lướt sóng',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'bãi biển',
+        'biển',
+        'lướt sóng',
+        'sóng',
+        'thể thao',
+        'vận động viên lướt sóng'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Người đàn ông chèo thuyền',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'người đàn ông',
+        'thuyền',
+        'thuyền có mái chèo'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Người phụ nữ chèo thuyền',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'phụ nữ',
+        'thuyền',
+        'thuyền có mái chèo'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Người chèo thuyền',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'bè',
+        'câu cá',
+        'hồ',
+        'sông',
+        'thuyền',
+        'thuyền có mái chèo',
+        'xuồng'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Người đàn ông đang bơi',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'bơi',
+        'người đàn ông'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Người phụ nữ đang bơi',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'bơi',
+        'phụ nữ',
+        'thể thao'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Người bơi',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'ba môn phối hợp',
+        'bơi',
+        'bơi tự do',
+        'người đàn ông bơi lội',
+        'thể thao',
+        'vận động viên bơi lội'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Người đàn ông chơi bóng',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'bóng',
+        'đàn ông'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Người phụ nữ chơi bóng',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'bóng',
+        'phụ nữ'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Người chơi bóng',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'bóng rổ',
+        'cầu thủ bóng rổ',
+        'ném sọt rổ',
+        'nhồi bóng',
+        'quả bóng',
+        'vận động viên',
+        'vô địch'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Người đàn ông cử tạ',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'người cử tạ',
+        'người đàn ông'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Người phụ nữ cử tạ',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'người cử tạ',
+        'phụ nữ'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Người cử tạ',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'cử tạ',
+        'nâng tạ',
+        'người nâng',
+        'tập luyện',
+        'tập thể dục',
+        'thanh tạ',
+        'thể hình',
+        'trọng lượng',
+        'vận động viên cử tạ'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Người đàn ông đi xe đạp',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'đạp xe',
+        'người đàn ông',
+        'người đạp xe',
+        'xe đạp'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Người phụ nữ đi xe đạp',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'đạp xe',
+        'người đạp xe',
+        'phụ nữ',
+        'xe đạp'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Người đi xe đạp',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'đạp xe',
+        'người đạp xe',
+        'thể thao',
+        'vận động viên đua xe đạp',
+        'xe đạp'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Người đàn ông đi xe đạp leo núi',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'người đi xe đạp',
+        'người đi xe đạp leo núi',
+        'núi',
+        'xe đạp'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Người phụ nữ đi xe đạp leo núi',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'đạp xe',
+        'người đi xe đạp',
+        'núi',
+        'phụ nữ',
+        'xe đạp'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Người đi xe đạp leo núi',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'người đạp xe',
+        'người đi xe đạp',
+        'núi',
+        'thể thao',
+        'vận động viên',
+        'vận động viên đua xe đạp',
+        'xe đạp'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Người đàn ông nhào lộn',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'hào hứng',
+        'lăng nghiêng',
+        'người đàn ông',
+        'nhào lộn',
+        'thể dục',
+        'thể dục dụng cụ',
+        'vui vẻ'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Người phụ nữ nhào lộn',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'hào hứng',
+        'lăng nghiêng',
+        'nhào lộn',
+        'phụ nữ',
+        'thể dục',
+        'thể dục dụng cụ',
+        'vui vẻ'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Người nhào lộn',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'hào hứng',
+        'lăng nghiêng',
+        'nhào lộn',
+        'thể dục',
+        'thể dục dụng cụ',
+        'vui vẻ'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Những người đàn ông chơi vật',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'đàn ông',
+        'đấu vật',
+        'đô vật',
+        'nam đô vật',
+        'trên võ đài',
+        'vật'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Những người phụ nữ chơi vật',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'đấu vật',
+        'đô vật',
+        'nữ đô vật',
+        'phụ nữ',
+        'trên võ đài',
+        'vật'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Người chơi vật',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'đấu vật',
+        'đô vật',
+        'giải đấu vật',
+        'trên võ đài',
+        'vật'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Người đàn ông chơi bóng nước',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'bơi',
+        'đàn ông',
+        'thể thao dưới nước',
+        'thủy cầu'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Người phụ nữ chơi bóng nước',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'bơi',
+        'phụ nữ',
+        'thể thao dưới nước',
+        'thủy cầu'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Người chơi bóng nước',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'bơi lội',
+        'bóng',
+        'người chơi bóng dưới nước',
+        'nước',
+        'thể thao dưới nước'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Người đàn ông chơi bóng ném',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'bóng ném',
+        'đàn ông'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Người phụ nữ chơi bóng ném',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'bắt bóng',
+        'bóng ném',
+        'lốp bóng',
+        'ném bóng',
+        'phát bóng',
+        'phụ nữ',
+        'thể thao',
+        'vận động viên'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Người chơi bóng ném',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'bắt bóng',
+        'bóng',
+        'bóng ném',
+        'lốp bóng',
+        'ném bóng',
+        'phát bóng',
+        'thể thao',
+        'vận động viên',
+        'vận động viên bóng ném'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Người đàn ông tung hứng',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'đa năng',
+        'đa nhiệm',
+        'đàn ông',
+        'giữ thăng bằng',
+        'tung hứng'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Người phụ nữ tung hứng',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'đa nhiệm',
+        'phụ nữ',
+        'tung hứng'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Người tung hứng',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'cân bằng',
+        'đa năng',
+        'đa nhiệm',
+        'giữ thăng bằng',
+        'kỹ năng',
+        'người đàn ông tung hứng',
+        'tung hứng'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Người đàn ông ngồi kiết già',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'thiền'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Người phụ nữ ngồi kiết già',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'thiền'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Người ngồi kiết già',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'an lạc',
+        'bắt chéo chân',
+        'người ở tư thế hoa sen',
+        'thanh bình',
+        'thiền',
+        'thư giãn',
+        'yogi'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Người đàn ông đang chạy',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'chạy',
+        'chạy đua',
+        'chạy đua maratông',
+        'nam'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Người phụ nữ đang chạy',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'chạy',
+        'chạy đua',
+        'chạy đua maratông',
+        'nữ'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Người chạy',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'chạy bộ',
+        'chạy đua maratông',
+        'chạy nhanh',
+        'đang đến',
+        'tốc độ',
+        'vội vã'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Người đàn ông đang chạy: hướng sang phải',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'chạy',
+        'chạy đua',
+        'chạy đua maratông',
+        'hướng',
+        'nam',
+        'người đàn ông đang chạy',
+        'phải',
+        'sang'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Vũ công ba lê',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'ba lê',
+        'vũ công'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Người phụ nữ đang chạy: hướng sang phải',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'chạy',
+        'chạy đua',
+        'chạy đua maratông',
+        'hướng',
+        'người phụ nữ đang chạy',
+        'nữ',
+        'phải',
+        'sang'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Người chạy: hướng sang phải',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'chạy bộ',
+        'chạy đua maratông',
+        'chạy nhanh',
+        'đang đến',
+        'hướng',
+        'người chạy',
+        'phải',
+        'sang',
+        'tốc độ',
+        'vội vã'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Người đàn ông đang khiêu vũ',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'khiêu vũ',
+        'người đàn ông'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Người phụ nữ đang khiêu vũ',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'khiêu vũ',
+        'nhảy',
+        'phụ nữ'
     ],
     '🤺': [
-        'Person Fencing',
+        'Người đấu kiếm',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'đấu kiếm',
+        'kiếm',
+        'người đánh kiếm'
     ],
     '🏆': [
-        'Trophy',
+        'Cúp',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'chiến thắng',
+        'giải thưởng',
+        'thể thao',
+        'vô địch'
     ],
     '🏅': [
-        'Sports Medal',
+        'Huy chương thể thao',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'chiến thắng',
+        'huy chương',
+        'huy chương vàng',
+        'vô địch'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Huy chương vàng',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'huy chương',
+        'nhất',
+        'vàng'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Huy chương bạc',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'bạc',
+        'hai',
+        'huy chương'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Huy chương đồng',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'ba',
+        'đồng',
+        'huy chương'
     ],
     '⚽': [
-        'Football',
+        'Bóng đá',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'quả bóng',
+        'thể thao',
+        'thể thao vua',
+        'túc cầu'
     ],
     '⚾': [
-        'Baseball',
+        'Bóng chày',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'quả bóng',
+        'thể thao'
     ],
     '🥎': [
-        'Softball',
+        'Bóng mềm',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'bao tay',
+        'bóng',
+        'ném bóng dưới vai',
+        'thể thao'
     ],
     '🏀': [
-        'Basketball',
+        'Bóng rổ',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'quả bóng',
+        'thể thao',
+        'vòng'
     ],
     '🏐': [
-        'Volleyball',
+        'Bóng chuyền',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'quả bóng',
+        'trò chơi'
     ],
     '🏈': [
-        'American Football',
+        'Bóng bầu dục Mỹ',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'bóng bầu dục',
+        'người Mỹ',
+        'quả bóng'
     ],
     '🏉': [
-        'Rugby Football',
+        'Bóng bầu dục',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'bóng đá',
+        'quả bóng',
+        'thể thao'
     ],
     '🎾': [
-        'Tennis',
+        'Quần vợt',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'cái vợt',
+        'quả bóng'
     ],
     '🥏': [
-        'Flying Disk',
+        'Đĩa bay trò chơi',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'ném đĩa'
     ],
     '🎳': [
         'Bowling',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'quả bóng',
+        'trò chơi'
     ],
     '🏏': [
-        'Cricket',
+        'Trò chơi cricket',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'gậy đánh bóng',
+        'quả bóng',
+        'trò chơi'
     ],
     '🏑': [
-        'Field Hockey',
+        'Khúc côn cầu trên cỏ',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'cây gậy',
+        'quả bóng',
+        'sân',
+        'trò chơi'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Khúc côn cầu trên băng',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'băng',
+        'gậy',
+        'khúc côn cầu',
+        'trận đấu'
     ],
     '🥍': [
-        'Lacrosse',
+        'Bóng vợt',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'bóng',
+        'gậy',
+        'gôn',
+        'thể thao'
     ],
     '🏓': [
-        'Ping Pong',
+        'Bóng bàn',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'gậy',
+        'quả bóng',
+        'trò chơi',
+        'vợt đánh bóng'
     ],
     '🏸': [
-        'Badminton',
+        'Cầu lông',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'kỹ thuật ghi',
+        'trái cầu lông',
+        'trò chơi',
+        'vợt'
     ],
     '🥊': [
-        'Boxing Glove',
+        'Găng tay quyền anh',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'găng tay',
+        'quyền anh'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Đồng phục võ thuật',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'đồng phục',
+        'taekwondo',
+        'thể thao',
+        'võ thuật'
     ],
     '⛳': [
-        'Flag in Hole',
+        'Cờ trong lỗ',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'gôn',
+        'lỗ',
+        'thể thao'
     ],
     '⛸️': [
-        'Ice Skate',
+        'Giày trượt băng',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'băng'
     ],
     '🎣': [
-        'Fishing',
+        'Cần câu cá',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'cá',
+        'cần câu',
+        'giải trí',
+        'thể thao'
     ],
     '🎽': [
-        'Running Shirt',
+        'Áo chạy bộ',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'áo sơ mi',
+        'chạy bộ',
+        'khăn quàng vai',
+        'vận động viên'
     ],
     '🎿': [
-        'Skis',
+        'Ván trượt tuyết',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'thể thao',
+        'trượt tuyết',
+        'tuyết'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Xe trượt tuyết',
+        ':sled:',
+        'đi xe trượt tuyết',
+        'tuyết'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'Bi đá trên băng',
+        ':curling_stone:',
+        'đá',
+        'trò chơi'
     ],
     '🎯': [
-        'Direct Hit',
+        'Trúng đích',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'hồng tâm',
+        'mục tiêu',
+        'phi tiêu',
+        'trò chơi'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Bi-a 8 bóng',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        'bida',
+        'quả bóng',
+        'tám',
+        'trò chơi'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Trò chơi điện tử',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'giải trí',
+        'tay điều khiển',
+        'thiết bị điều khiển',
+        'trò chơi'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'Quân tốt',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'bịp',
+        'cờ',
+        'thí tốt',
+        'tốt'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'Cung tên',
         ':arch:',
-        'Arch'
+        'Arch',
+        'cung',
+        'cung hoàng đạo',
+        'cung thủ',
+        'mũi tên',
+        'Nhân Mã'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Khung thành',
+        ':goal_net:',
+        'gôn',
+        'lưới'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Mạt chược rồng đỏ',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'đỏ',
+        'mạt chược',
+        'trò chơi'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Quân bài hình hoa',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'hoa',
+        'kiểu nhật bản',
+        'thiệp',
+        'trò chơi'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'Đầu máy xe lửa',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'động cơ',
+        'đường sắt',
+        'hơi nước',
+        'tàu hỏa'
     ],
     '🚃': [
-        'Railway Car',
+        'Toa tàu',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'điện',
+        'đường sắt',
+        'tàu điện',
+        'tàu hỏa',
+        'xe hơi'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Tàu cao tốc',
+        ':high_speed_train:',
+        'đường sắt',
+        'tàu cao tốc Nhật Bản',
+        'tàu hỏa',
+        'tốc độ'
     ],
     '🚅': [
-        'Bullet Train',
+        'Tàu viên đạn',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'đường sắt',
+        'tàu cao tốc Nhật Bản',
+        'tàu hỏa',
+        'tốc độ',
+        'viên đạn'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'Tàu hỏa',
+        ':train:',
+        'đường sắt'
     ],
     '🚇': [
-        'Underground',
+        'Tàu điện ngầm',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        'di chuyển',
+        'tàu điện'
     ],
     '🚈': [
-        'Light Rail',
+        'Tàu điện nhẹ',
         ':light_rail:',
-        'Train'
+        'Train',
+        'đường sắt',
+        'xe cộ'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Xe điện',
+        ':tram:',
+        'ô tô điện'
     ],
     '🚝': [
-        'Monorail',
+        'Đường một ray',
         ':monorail:',
-        'Train'
+        'Train',
+        'xe cộ'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Đường ray leo núi',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'đường sắt',
+        'núi',
+        'toa xe'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Tàu điện',
+        ':tram_car:',
+        'ô tô điện',
+        'toa xe',
+        'xe điện'
     ],
     '🚌': [
-        'Bus',
+        'Xe buýt',
         ':bus:',
-        'Coach'
+        'Coach',
+        'trường học',
+        'xe cộ'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Xe buýt đang tới',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'đang tới',
+        'xe buýt'
     ],
     '🚎': [
-        'Trolleybus',
+        'Ô tô điện',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'xe buýt',
+        'xe điện',
+        'xe goòng'
     ],
     '🚐': [
-        'Minibus',
+        'Xe buýt nhỏ',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'xe buýt',
+        'xe cộ'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Xe cứu thương',
+        ':ambulance:',
+        'xe cấp cứu',
+        'xe cộ'
     ],
     '🚒': [
-        'Fire Engine',
+        'Xe cứu hỏa',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'động cơ',
+        'lửa',
+        'xe tải'
     ],
     '🚓': [
-        'Police Car',
+        'Xe cảnh sát',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'cảnh sát',
+        'tuần tra',
+        'xe hơi'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Xe cảnh sát đang tới',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'cảnh sát',
+        'đang tới',
+        'xe hơi'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'lái xe',
+        'màu vàng',
+        'xe',
+        'xe cộ'
     ],
     '🚖': [
-        'Taxi',
+        'Taxi đang tới',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'xe cộ'
     ],
     '🚗': [
-        'Automobile',
+        'Ô tô',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'xe cộ'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Ô tô đang tới',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'đang tới',
+        'ô tô',
+        'xe hơi'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Xe tải giao hàng',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'giao hàng',
+        'xe tải'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Đầu kéo rơ-moóc',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'di chuyển',
+        'lái xe',
+        'nối',
+        'ô tô',
+        'xe bán tải',
+        'xe cộ',
+        'xe tải'
     ],
     '🚜': [
-        'Tractor',
+        'Máy kéo',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'xe cộ'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Xe bán tải',
+        ':pickup_truck:',
+        'nhận hàng',
+        'ô tô',
+        'vận tải',
+        'xe tải'
     ],
     '🏎️': [
-        'Racing Car',
+        'Xe đua',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'đua xe',
+        'xe'
     ],
     '🏍️': [
-        'Motorbike',
+        'Xe máy',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'đua xe'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Xe tay ga',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'mô tơ'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Xe lam',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'túc túc'
     ],
     '🚲': [
-        'Bicycle',
+        'Xe đạp',
         ':bike:',
-        'Bike'
+        'Bike',
+        'xe cộ'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        'Xe hẩy',
+        ':kick_scooter:',
+        'đẩy'
     ],
     '⛵': [
-        'Sailboat',
+        'Thuyền buồm',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'biển',
+        'du thuyền',
+        'khu nghỉ dưỡng',
+        'thuyền'
     ],
     '🚤': [
-        'Speedboat',
+        'Xuồng cao tốc',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'thuyền'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'Tàu chở khách',
+        ':passenger_ship:',
+        'hành khách',
+        'tàu thủy'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'Phà',
+        ':ferry:',
+        'hành khách',
+        'thuyền'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'Thuyền máy',
+        ':motor_boat:',
+        'thuyền'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'Tàu thủy',
+        ':cruise_ship:',
+        'di chuyển',
+        'hành khách',
+        'thuyền'
     ],
     '✈️': [
-        'Airplane',
+        'Máy bay',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'bay',
+        'di chuyển',
+        'phi cơ',
+        'tàu bay'
+    ],
+    '🌁': [
+        'Có sương',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'thời tiết'
+    ],
+    '🌉': [
+        'Cây cầu về đêm',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'cầu',
+        'đêm'
+    ],
+    '🚙': [
+        'Xe thể thao đa dụng',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'giải trí',
+        'ô tô',
+        'tiện ích thể thao',
+        'xe cộ'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Máy bay nhỏ',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'máy bay',
+        'nhỏ',
+        'tàu bay'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'Máy bay trực thăng',
+        ':helicopter:',
+        'xe cộ'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Đường sắt trên cao',
+        ':suspension_railway:',
+        'đường sắt',
+        'treo'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Cáp treo trên núi',
+        ':mountain_cableway:',
+        'cáp',
+        'núi',
+        'toa trần'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Cáp treo',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'cáp',
+        'đường xe điện',
+        'toa trần',
+        'trên không'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'Vệ tinh',
+        ':satellite:',
+        'vũ trụ'
     ],
     '🚀': [
-        'Rocket',
+        'Tên lửa',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'di chuyển',
+        'không gian',
+        'phóng'
     ],
     '🛸': [
-        'Flying Saucer',
+        'Đĩa bay',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'người ngoài hành tinh'
     ],
     '🚉': [
-        'Train Station',
+        'Ga tàu',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'đường sắt',
+        'tàu hỏa'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Điểm dừng xe buýt',
+        ':bus_stop:',
+        'dừng lại',
+        'xe buýt'
     ],
     '🛣️': [
-        'Motorway',
+        'Đường cao tốc',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'đường'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'Đường ray',
+        ':railway_track:',
+        'tàu hỏa'
     ],
     '🛫': [
-        'Airplane Departure',
+        'Máy bay khởi hành',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'điểm khởi hành',
+        'khởi hành',
+        'làm thủ tục',
+        'máy bay',
+        'tàu bay'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'Máy bay đến nơi',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'đến',
+        'điểm đến',
+        'hạ cánh',
+        'máy bay'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'Bản đồ Nhật Bản',
+        ':map_of_japan:',
+        'bản đồ',
+        'nhật bản'
     ],
     '⛰️': [
-        'Mountain',
+        'Núi',
         ':mountain:'
     ],
+    '🛘': [
+        'Lở đất',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'đá',
+        'động đất',
+        'nguy hiểm',
+        'núi',
+        'thảm họa',
+        'tuyết lở'
+    ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'Đỉnh núi phủ tuyết',
+        ':snow_capped_mountain:',
+        'lạnh',
+        'núi',
+        'tuyết'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'Núi lửa',
+        ':volcano:',
+        'núi',
+        'phun trào',
+        'thiên nhiên'
     ],
     '🗻': [
-        'Mount Fuji',
+        'Núi Phú Sĩ',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'núi',
+        'Phú Sĩ'
     ],
     '🏕️': [
-        'Camping',
+        'Cắm trại',
         ':camping:',
         'Campsite'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'Bãi biển với chiếc ô',
+        ':beach_with_umbrella:',
+        'bãi biển',
+        'ô'
     ],
     '🏜️': [
-        'Desert',
+        'Sa mạc',
         ':desert:'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'Đảo hoang',
+        ':desert_island:',
+        'đảo',
+        'hoang'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Công viên quốc gia',
+        ':national_park:',
+        'công viên'
     ],
     '🏟️': [
-        'Stadium',
+        'Sân vận động',
         ':stadium:',
         'Grandstand',
         'Sport Stadium'
     ],
     '🏛️': [
-        'Classical Building',
+        'Tòa nhà cổ điển',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'cổ điển'
     ],
     '🏗️': [
-        'Building Construction',
+        'Công trường xây dựng',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'cần cẩu',
+        'xây dựng'
+    ],
+    '🧱': [
+        'Gạch',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'đất sét',
+        'tường',
+        'vữa'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'Những ngôi nhà',
         ':houses_building:',
         'Group of Houses'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Ngôi nhà bỏ hoang',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'bỏ hoang',
+        'ngôi nhà'
     ],
     '🏠': [
-        'Home',
+        'Ngôi nhà',
         ':home:',
-        'House Building'
+        'House Building',
+        'nhà'
     ],
     '🏡': [
-        'House With Garden',
+        'Nhà có vườn',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'ngôi nhà',
+        'nhà',
+        'vườn'
     ],
     '🏢': [
-        'Office Building',
+        'Tòa nhà văn phòng',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'công việc',
+        'dạng lập phương',
+        'thành phố',
+        'tòa nhà',
+        'văn phòng'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Bưu điện Nhật Bản',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'bưu điện',
+        'kiểu Nhật'
     ],
     '🏤': [
-        'Post Office',
+        'Bưu điện',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'kiểu Châu Âu'
     ],
     '🏥': [
-        'Hospital',
+        'Bệnh viện',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'bác sĩ',
+        'thuốc'
     ],
     '🏦': [
-        'Bank',
+        'Ngân hàng',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'tòa nhà'
     ],
     '🏨': [
-        'Hotel',
+        'Khách sạn',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'tòa nhà'
     ],
     '🏩': [
-        'Love Hotel',
+        'Khách sạn tình yêu',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'khách sạn',
+        'tình yêu'
     ],
     '🏪': [
-        'Convenience Store',
+        'Cửa hàng tiện lợi',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'cửa hàng',
+        'tiện lợi'
     ],
     '🏫': [
-        'School',
+        'Trường học',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'tòa nhà'
     ],
     '🏬': [
-        'Department Store',
+        'Cửa hàng bách hóa',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'cửa hàng'
     ],
     '🏭': [
-        'Factory',
+        'Nhà máy',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'tòa nhà'
     ],
     '🏯': [
-        'Japanese Castle',
+        'Lâu đài Nhật Bản',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'kiểu Nhật',
+        'lâu đài'
     ],
     '🏰': [
-        'European Castle',
+        'Lâu đài',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'kiểu Châu Âu'
     ],
     '💒': [
-        'Church Heart',
+        'Đám cưới',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'lãng mạn',
+        'nhà thờ nhỏ'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'Tháp Tokyo',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'tháp',
+        'Tokyo'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'Tượng Nữ thần Tự do',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'bức tượng',
+        'new',
+        'ny',
+        'nyc',
+        'tự do'
     ],
     '⛪': [
-        'Church Building',
+        'Nhà thờ',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'cầu nguyện',
+        'cây thánh giá',
+        'Đạo cơ đốc',
+        'tôn giáo'
     ],
     '🕌': [
-        'Mosque',
+        'Nhà thờ hồi giáo',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'hồi giáo',
+        'thuộc hồi giáo',
+        'tôn giáo'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'Đền hindu',
+        ':hindu_temple:',
+        'đền',
+        'hin đu',
+        'hin-đu',
+        'hindu'
     ],
     '🕍': [
-        'Synagogue',
+        'Giáo đường Do thái',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'đền',
+        'do thái',
+        'người do thái',
+        'tôn giáo'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Đền thờ Nhật Bản',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'đền thờ',
+        'thần đạo',
+        'tôn giáo'
     ],
     '🕋': [
         'Kaaba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'hồi giáo',
+        'thuộc hồi giáo',
+        'tôn giáo'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Khung cảnh thành phố',
+        ':cityscape:',
+        'thành phố'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'Cái ô trên mặt đất',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'chiếc ô',
+        'mặt trời',
+        'mưa',
+        'nắng'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'Bình minh trên núi',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'bình minh',
+        'buổi sáng',
+        'mặt trời',
+        'núi'
     ],
     '🌅': [
-        'Sunrise',
+        'Bình minh',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'buổi sáng',
+        'mặt trời',
+        'thiên nhiên'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'Khung cảnh thành phố lúc chạng vạng',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'buổi tối',
+        'hoàng hôn',
+        'mặt trời lặn',
+        'phong cảnh',
+        'thành phố'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'Hoàng hôn',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'chạng vạng',
+        'mặt trời'
     ],
     '🌃': [
-        'Night with Stars',
+        'Đêm có sao',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'đêm',
+        'sao'
     ],
     '🗿': [
-        'Moai',
+        'Tượng moai',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'bức tượng',
+        'khuôn mặt',
+        'tượng moyai'
     ],
     '🌠': [
-        'Shooting Star',
+        'Sao băng',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'ngôi sao',
+        'phóng',
+        'rơi'
     ],
     '🌌': [
-        'Milky Way',
+        'Dải ngân hà',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'vũ trụ'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Lễ ngắm trăng',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'kỷ niệm',
+        'lễ kỷ niệm',
+        'mặt trăng'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        'Túp lều',
+        ':hut:',
+        'lều tròn',
+        'nhà',
+        'nhà tròn'
     ],
     '🎢': [
-        'Roller Coaster',
+        'Tàu lượn siêu tốc',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'con lăn',
+        'công viên giải trí',
+        'tàu lao dốc'
     ],
     '🛝': [
-        'Playground Slide',
+        'Cầu trượt',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'chơi',
+        'khu vui chơi'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'Đồng hồ đeo tay',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'đồng hồ',
+        'thời gian'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'Đồng hồ báo thức',
+        ':alarm_clock:',
+        'báo thức',
+        'đồng hồ',
+        'muộn',
+        'thời gian'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'Đồng hồ bấm giờ',
+        ':stopwatch:',
+        'đồng hồ',
+        'thời gian'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'Đồng hồ hẹn giờ',
+        ':timer_clock:',
+        'đồng hồ'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Đồng hồ để bàn',
+        ':mantelpiece_clock:',
+        'đồng hồ',
+        'thời gian'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'La bàn',
+        ':compass:',
+        'điều hướng',
+        'định hướng',
+        'từ tính'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Cần điều khiển',
+        ':joystick:',
+        'trò chơi',
+        'trò chơi điện tử'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'Micrô phòng thu âm',
+        ':studio_microphone:',
+        'micrô',
+        'nhạc',
+        'phòng thu'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Thanh trượt mức',
+        ':level_slider:',
+        'mức',
+        'nhạc',
+        'thanh trượt'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Núm điều khiển',
+        ':control_knobs:',
+        'điều khiển',
+        'nhạc',
+        'núm'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'video'
     ],
     '📱': [
-        'Mobile Phone',
+        'Điện thoại di động',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'di động',
+        'điện thoại'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Điện thoại di động có mũi tên',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'di động',
+        'điện thoại',
+        'gọi',
+        'mũi tên',
+        'nhận'
     ],
     '☎️': [
-        'Black Telephone',
+        'Điện thoại bàn',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        'điện thoại'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Ống nghe điện thoại bàn',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'điện thoại',
+        'ống nghe'
     ],
     '📟': [
-        'Pager',
+        'Máy nhắn tin',
         ':pager:',
         'Beeper',
         'Bleeper'
     ],
     '📠': [
-        'Fax Machine',
+        'Máy fax',
         ':fax_machine:',
         'Facsimile',
         'Fax'
     ],
     '🔋': [
-        'Battery',
+        'Pin',
         ':battery:',
         'AA Battery',
         'Phone Battery'
     ],
     '🔌': [
-        'Electric Plug',
+        'Phích cắm điện',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'điện'
     ],
     '💻': [
-        'Laptop',
+        'Máy tính xách tay',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,571 +13303,838 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'cá nhân',
+        'máy tính'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Máy tính để bàn',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'màn hình',
+        'máy tính'
     ],
     '🖨️': [
-        'Printer',
+        'Máy in',
         ':printer:',
-        'Device'
+        'Device',
+        'máy tính'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Bàn phím',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'máy tính'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'Chuột máy tính',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'máy tính'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'Bi xoay',
+        ':trackball:',
+        'máy tính'
     ],
     '💽': [
-        'Computer Disk',
+        'Đĩa máy tính',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'đĩa',
+        'đĩa mini',
+        'máy tính',
+        'quang học'
     ],
     '💾': [
-        'Floppy Disk',
+        'Đĩa mềm',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'đĩa',
+        'máy tính',
+        'mềm'
     ],
     '💿': [
-        'Optical Disk',
+        'Đĩa quang',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'đĩa',
+        'máy tính',
+        'quang'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'chuẩn đĩa quang',
+        'đĩa',
+        'máy tính',
+        'quang'
     ],
     '🎥': [
-        'Movie Camera',
+        'Máy quay phim',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'bollywood',
+        'phim',
+        'rạp chiếu phim'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'Khung hình phim',
+        ':film_frames:',
+        'khung',
+        'phim',
+        'rạp chiếu phim'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'Máy chiếu phim',
+        ':film_projector:',
+        'máy chiếu',
+        'phim',
+        'rạp chiếu phim',
+        'video'
     ],
     '📺': [
-        'Television',
+        'Tivi',
         ':tv:',
-        'TV'
+        'TV',
+        'video'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'Máy ảnh',
+        ':digital_camera:',
+        'video'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'Máy ảnh có đèn flash',
+        ':camera_flash:',
+        'đèn flash',
+        'máy ảnh',
+        'video'
     ],
     '📹': [
-        'Video Camera',
+        'Máy quay video',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'máy quay phim',
+        'video'
     ],
     '📼': [
-        'Videocassette',
+        'Băng video',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'băng',
+        'video'
     ],
     '💳': [
-        'Credit Card',
+        'Thẻ tín dụng',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'ngân hàng',
+        'thanh toán',
+        'thẻ',
+        'tiền',
+        'tín dụng'
     ],
     '📧': [
-        'E-Mail',
+        'Email',
         ':email:',
-        'Email'
+        'thư'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Phong bì thư đến',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'email',
+        'nhận',
+        'phong bì',
+        'thư',
+        'thư đến'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Phong bì với mũi tên',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'email',
+        'mũi tên',
+        'phong bì',
+        'thư đi'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Khay thư đi',
+        ':outbox_tray:',
+        'đã gửi',
+        'hộp',
+        'hộp thư đi',
+        'khay',
+        'thư'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Khay thư đến',
+        ':inbox_tray:',
+        'hộp',
+        'hộp thư đến',
+        'khay',
+        'nhận',
+        'thư'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Hòm thư',
+        ':postbox:',
+        'hộp thư',
+        'thư'
     ],
     '📁': [
-        'File Folder',
+        'Thư mục tệp',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'tệp',
+        'thư mục'
     ],
     '📂': [
-        'Open File Folder',
+        'Thư mục tệp mở',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'mở',
+        'tệp',
+        'thư mục'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Dụng cụ chia chỉ mục thẻ',
+        ':card_index_dividers:',
+        'chỉ mục',
+        'dụng cụ chia',
+        'thẻ'
     ],
     '📅': [
-        'Calendar',
+        'Lịch',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'ngày'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Lịch gáy xoắn',
+        ':spiral_calendar_pad:',
+        'gáy xoắn',
+        'lịch'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Quyển lịch bloc',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'lịch'
     ],
     '📈': [
-        'Chart Increasing',
+        'Biểu đồ tăng',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'biểu đồ',
+        'đồ thị',
+        'tăng lên',
+        'tăng trưởng',
+        'xu hướng'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Biểu đồ giảm',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'biểu đồ',
+        'đồ thị',
+        'xu hướng',
+        'xuống'
     ],
     '📊': [
-        'Bar Chart',
+        'Biểu đồ thanh',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'biểu đồ',
+        'đồ thị',
+        'thanh'
     ],
     '📌': [
-        'Pushpin',
+        'Đinh ghim',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'cái ghim'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Bảng ghi nhớ',
+        ':clipboard:',
+        'ghi chú',
+        'việc cần làm'
     ],
     '📍': [
-        'Round Pushpin',
+        'Đinh ghim hình tròn',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'đinh ghim',
+        'ghim'
     ],
     '📎': [
-        'Paperclip',
+        'Kẹp giấy',
         ':paperclip:',
         'Clippy'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'Thước thẳng',
+        ':straight_ruler:',
+        'cạnh thẳng',
+        'thước kẻ',
+        'toán'
     ],
     '📐': [
-        'Triangular Ruler',
+        'Thước tam giác',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'bộ',
+        'tam giác',
+        'thước kẻ'
     ],
     '✂️': [
-        'Scissors',
+        'Kéo',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'cắt',
+        'dụng cụ'
     ],
     '✏️': [
-        'Pencil',
+        'Bút chì',
         ':pencil:',
-        'Lead Pencil'
+        'Lead Pencil',
+        'văn phòng phẩm'
     ],
     '✒️': [
-        'Black Nib',
+        'Ngòi bút đen',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'bút',
+        'bút mực',
+        'ngòi'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Bút máy',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'bút',
+        'máy'
     ],
     '🖊️': [
-        'Pen',
+        'Bút',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'bút bi'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Cọ vẽ tranh',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'tranh vẽ'
     ],
     '🖍️': [
-        'Crayon',
+        'Bút sáp màu',
         ':crayon:',
         'Lower Left Crayon'
     ],
     '📝': [
-        'Memo',
+        'Sổ ghi nhớ',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'bút chì'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'Sọt rác',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
         'Trash Can'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'Ăng-ten vệ tinh',
+        ':satellite_antenna:',
+        'ăng-ten',
+        'đĩa',
+        'vệ tinh'
     ],
     '🔭': [
-        'Telescope',
+        'Kính viễn vọng',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'dụng cụ',
+        'khoa học'
     ],
     '🔬': [
-        'Microscope',
+        'Kính hiển vi',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'dụng cụ',
+        'khoa học',
+        'kính hiển vị',
+        'thí nghiệm'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'Hộp thư được mở với lá cờ nằm ngang',
+        ':open_mailbox_lowered:',
+        'hòm thư',
+        'hộp thư',
+        'mở',
+        'nằm ngang',
+        'thư'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'Hộp thư được mở với lá cờ đứng',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'hòm thư',
+        'hộp thư',
+        'mở',
+        'thư'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'Hộp thư được đóng với lá cờ nằm ngang',
+        ':closed_mailbox_lowered:',
+        'đóng',
+        'hòm thư',
+        'hộp thư',
+        'nằm ngang',
+        'thư'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'Hộp thư được đóng với lá cờ đứng',
+        ':closed_mailbox_raised:',
+        'đóng',
+        'hòm thư',
+        'hộp thư',
+        'thư'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'Báo',
+        ':newspaper:',
+        'tạp chí',
+        'tin tức'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'Tờ báo được cuộn tròn',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'báo',
+        'báo giấy',
+        'cuộn',
+        'tạp chí'
     ],
     '📄': [
-        'Page Facing Up',
+        'Trang hướng lên trên',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'tài liệu',
+        'trang'
     ],
     '📜': [
-        'Scroll',
+        'Cuộn sách',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'cuộn giấy',
+        'giấy'
     ],
     '📃': [
-        'Page with Curl',
+        'Trang bị quăn',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'quăn',
+        'tài liệu',
+        'trang'
     ],
     '📓': [
-        'Notebook',
+        'Sổ ghi chép',
         ':notebook:',
         'Black And White Book'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'Sổ ghi chép có bìa trang trí',
+        ':notebook_decorative_cover:',
+        'bìa',
+        'sách',
+        'sổ ghi chép',
+        'trang trí'
     ],
     '📕': [
-        'Closed Book',
+        'Sách đóng',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'đóng',
+        'giáo dục',
+        'sách'
     ],
     '📖': [
-        'Open Book',
+        'Sách đang mở',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'mở',
+        'sách'
     ],
     '📗': [
-        'Green Book',
+        'Sách màu lục',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'giáo dục',
+        'sách',
+        'thư viện',
+        'xanh lục'
     ],
     '📘': [
-        'Blue Book',
+        'Sách màu lam',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'sách',
+        'xanh lam'
     ],
     '📙': [
-        'Orange Book',
+        'Sách màu cam',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'màu cam',
+        'sách'
     ],
     '📚': [
-        'Books',
+        'Sách',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'đọc',
+        'học tập',
+        'thư viện',
+        'tri thức',
+        'trường học'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Hòm phiếu với lá phiếu',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'lá phiếu',
+        'thùng phiếu'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Tủ hồ sơ',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'tệp',
+        'tủ'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'Hộp đựng hồ sơ',
+        ':card_file_box:',
+        'hộp',
+        'tệp',
+        'thẻ'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'Kẹp giấy được nối',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kẹp giấy',
+        'nối'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'Dấu chân',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'các dấu chân',
+        'chân trần',
+        'in dấu',
+        'quần áo'
     ],
     '👓': [
-        'Glasses',
+        'Kính mắt',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'đeo kính',
+        'kính',
+        'mắt',
+        'quần áo'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        'Kính râm',
+        ':sunglasses:',
+        'bóng tối',
+        'đeo kính',
+        'kính mắt',
+        'mắt'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Kính bảo hộ',
+        ':goggles:',
+        'bảo vệ mắt',
+        'bơi',
+        'hàn'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'Áo phòng thí nghiệm',
+        ':lab_coat:',
+        'bác sĩ',
+        'nhà khoa học',
+        'thí nghiệm'
     ],
     '👔': [
-        'Necktie',
+        'Cà vạt',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'áo sơ mi',
+        'quần áo',
+        'trang trọng'
     ],
     '👕': [
-        'T-Shirt',
+        'Áo phông',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'áo sơ mi',
+        'áo thun',
+        'quần áo'
     ],
     '👖': [
-        'Jeans',
+        'Quần bò',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'quần',
+        'quần áo',
+        'quần dài'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Khăn quàng',
+        ':scarf:',
+        'cổ',
+        'lạnh',
+        'ủ ấm'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        'Găng tay',
+        ':gloves:',
+        'tay'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        'Áo khoác',
+        ':coat:',
+        'áo choàng',
+        'lạnh'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Tất',
+        ':socks:',
+        'bít tất',
+        'vớ'
     ],
     '👗': [
-        'Dress',
+        'Váy',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'mua sắm',
+        'quần áo'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'quần áo'
     ],
     '👙': [
-        'Bikini',
+        'Áo tắm hai mảnh',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'bể bơi',
+        'bơi',
+        'quần áo'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'Áo tắm một mảnh',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'bộ áo tắm'
     ],
     '👚': [
-        'Womans Clothes',
+        'Quần áo nữ',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'nữ',
+        'quần áo'
     ],
     '👛': [
-        'Purse',
+        'Ví',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'đồng tiền',
+        'quần áo',
+        'tiền xu'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'Túi xách',
+        ':handbag:',
+        'mua sắm',
+        'quần áo',
+        'túi',
+        'ví'
     ],
     '👝': [
-        'Clutch Bag',
+        'Túi cắp nách',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'quần áo',
+        'túi',
+        'túi nhỏ'
     ],
     '🎒': [
-        'Backpack',
+        'Ba lô đi học',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'cặp',
+        'trường',
+        'túi'
     ],
     '👞': [
-        'Mans Shoe',
+        'Giày nam',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'đàn ông',
+        'giày',
+        'quần áo'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Giày chạy',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'giày',
+        'giày chạy bộ',
+        'giày đế mềm',
+        'quần áo',
+        'thể thao'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Giày leo núi',
+        ':hiking_boot:',
+        'cắm trại',
+        'đi bộ đường dài',
+        'du lịch bụi',
+        'giày ống'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Giày bệt',
+        ':flat_shoe:',
+        'giày búp bê',
+        'giày đi trong nhà',
+        'giày lười'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Giày cao gót',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'giày',
+        'gót chân',
+        'phụ nữ',
+        'quần áo'
     ],
     '👡': [
-        'Womans Sandal',
+        'Xăng đan nữ',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'giày',
+        'phụ nữ',
+        'quần áo',
+        'xăng đan'
     ],
     '👢': [
-        'Womans Boots',
+        'Giày bốt nữ',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'bốt',
+        'giày',
+        'phụ nữ',
+        'quần áo'
     ],
     '👑': [
-        'Crown',
+        'Vương miện',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +14142,480 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'gia đình hoàng gia',
+        'nữ hoàng',
+        'quần áo',
+        'vua'
     ],
     '👒': [
-        'Hat',
+        'Mũ phụ nữ',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'cái mũ',
+        'phụ nữ',
+        'quần áo'
     ],
     '🎩': [
-        'Top Hat',
+        'Mũ chóp cao',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'cái mũ',
+        'đầu',
+        'quần áo'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Mũ tốt nghiệp',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'cái mũ',
+        'lễ kỷ niệm',
+        'quần áo',
+        'tốt nghiệp'
     ],
     '🧢': [
-        'Billed Cap',
+        'Mũ lưỡi trai',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'mũ',
+        'mũ bóng chày'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Mũ bảo hiểm của lính cứu hộ',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'cái mũ',
+        'chữ thập',
+        'cứu',
+        'khuôn mặt',
+        'nón bảo hộ'
     ],
     '💼': [
-        'Briefcase',
+        'Cặp tài liệu',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'văn phòng'
     ],
     '🎖️': [
-        'Military Medal',
+        'Huân chương quân đội',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'huy chương',
+        'lễ kỷ niệm',
+        'quân sự'
     ],
     '📿': [
-        'Prayer Beads',
+        'Tràng hạt',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'hạt',
+        'lời cầu nguyện',
+        'quần áo',
+        'tôn giáo',
+        'vòng cổ'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Ruy băng nhắc nhở',
+        ':reminder_ribbo:',
+        'lễ kỷ niệm',
+        'lời nhắc',
+        'ruy băng'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Mặt nạ lặn',
+        ':diving_mask:',
+        'bình dưỡng khí',
+        'bình ôxy',
+        'lặn',
+        'ống thở'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Áo bảo hộ',
+        ':safety_vest:',
+        'an toàn',
+        'áo',
+        'cứu hộ',
+        'khẩn cấp'
     ],
     '🥻': [
-        'Sari',
+        'Xari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'đầm',
+        'quần áo',
+        'sari',
+        'trang phục',
+        'váy'
     ],
     '🩲': [
-        'Briefs',
+        'Quần lót',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'bộ đồ bơi',
+        'bộ đồ tắm',
+        'một mảnh'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Quần soóc',
+        ':shorts:',
+        'bộ đồ tắm',
+        'quần bơi',
+        'quần dài',
+        'quần lót'
     ],
     '🛼': [
-        'Roller Skate',
+        'Giày trượt patin',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'con lăn',
+        'giày trượt',
+        'thể thao',
+        'trượt patin'
     ],
     '🩴': [
-        'Flip Flop',
+        'Dép xỏ ngón',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'dép',
+        'dép đi biển',
+        'dép lê',
+        'zōri'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'Mũ sắt quân đội',
+        ':military_helmet:',
+        'chiến binh',
+        'mũ bảo hiểm',
+        'người lính',
+        'quân đội',
+        'quân sự'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'Giày múa balê',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'balê',
+        'múa'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Nạng',
+        ':crutch:',
+        'đau',
+        'gậy',
+        'gậy chống',
+        'hỗ trợ di chuyển',
+        'khuyết tật'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'Vẫy tay',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'chào',
+        'chào nhé',
+        'có ai ở đó không?',
+        'đang vẫy',
+        'tay',
+        'vẫy',
+        'vẫy tay nè',
+        'xin chào'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Tay xòe ngón giơ lên',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'dừng',
+        'ngón tay',
+        'tay',
+        'xòe'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Mu bàn tay giơ lên',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'giơ lên',
+        'mu bàn tay'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'Bàn tay giơ lên',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'dừng lại',
+        'tay'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Tay thần lửa',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'ngón tay',
+        'tay',
+        'thần lửa'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Bàn tay làm dấu OK',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'chắc chắn rồi',
+        'được',
+        'ok',
+        'OK nha',
+        'tay',
+        'tuyệt'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Tay chiến thắng',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'chiến thắng',
+        'chữ v',
+        'tay',
+        'v'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Hai ngón tay bắt chéo',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'bàn tay',
+        'chéo',
+        'may mắn',
+        'ngón tay'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Cử chỉ yêu nhau',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'anh yêu em',
+        'ba ngón tay',
+        'tay'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Ký hiệu cặp sừng',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'ngón tay',
+        'sừng',
+        'tay',
+        'tuyệt vời'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'Bàn tay gọi cho tôi',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'bàn tay',
+        'gọi điện'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Tay chụm',
+        ':pinching_hand:',
+        'ít',
+        'số lượng nhỏ'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Ngón trỏ trái chỉ sang trái',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'chỉ',
+        'mu bàn tay',
+        'ngón tay',
+        'ngón trỏ',
+        'tay'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Ngón trỏ trái chỉ sang phải',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'chỉ',
+        'mu bàn tay',
+        'ngón tay',
+        'ngón trỏ',
+        'tay'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Ngón trỏ trái chỉ lên',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'chỉ',
+        'lên',
+        'ngón tay',
+        'tay',
+        'tay trái'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Ngón trỏ trái chỉ xuống',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'mu bàn tay',
+        'ngón tay',
+        'ngón trỏ',
+        'tay',
+        'trỏ'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Ngón trỏ chỉ lên trên',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'chỉ',
+        'lên',
+        'ngón tay',
+        'ngón trỏ',
+        'tay'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Ngón giữa',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'ngón tay',
+        'tay'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Dấu ra hiệu đồng ý',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        'lên',
+        'ngón tay cái',
+        'tay'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Dấu ra hiệu từ chối',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '-1',
+        'không thích',
+        'ngón tay cái',
+        'tay',
+        'xuống'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Nắm đấm giơ lên',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'cú đấm',
+        'đoàn kết',
+        'nắm tay',
+        'siết chặt',
+        'tay'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Nắm đấm',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'cú đấm',
+        'nắm tay',
+        'siết chặt',
+        'tay'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Nắm đấm hướng phía trái',
+        ':left_fist_bump:',
+        'hướng trái',
+        'nắm đấm'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Nắm đấm hướng sang phải',
+        ':right_fist:bump:',
+        'hướng phải',
+        'nắm đấm'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Ngón tay khum lại',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'cái gì',
+        'cử chỉ tay',
+        'khum lại',
+        'kiên nhẫn',
+        'mỉa mai',
+        'ngón tay',
+        'tay',
+        'thẩm vấn',
+        'thư giãn'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'Vỗ tay',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'hai bàn tay đang vỗ',
+        'tay'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Hai bàn tay giơ lên',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +14624,520 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'cử chỉ',
+        'hoan hô',
+        'lễ kỷ niệm',
+        'nâng lên',
+        'tay'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Hai bàn tay đang xòe',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'mở ra',
+        'tay'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Hai bàn tay chạm vào nhau',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'cầu nguyện',
+        'lời cầu nguyện'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Bắt tay',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'đồng ý',
+        'gặp mặt',
+        'rung',
+        'tay'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Chắp tay',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'cảm ơn',
+        'cầu nguyện',
+        'hỏi',
+        'làm ơn',
+        'tay'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Bàn tay đang viết',
+        ':writing_hand:',
+        'tay',
+        'viết'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Bàn tay hướng sang bên phải',
+        ':rightwards_hand:',
+        'bàn tay',
+        'bên phải',
+        'sang phải'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Bàn tay hướng sang bên trái',
+        ':leftwards_hand:',
+        'bàn tay',
+        'bên trái',
+        'sang trái'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Bàn tay có lòng bàn tay hướng xuống',
+        ':palm_down_hand:',
+        'đuổi',
+        'thả',
+        'xua',
+        'xuỵt'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Bàn tay có lòng bàn tay hướng lên',
+        ':palm_up_hand:',
+        'bắt',
+        'đến',
+        'mời gọi',
+        'vẫy gọi'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Bàn tay với ngón trỏ và ngón cái bắt chéo',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'búng tay',
+        'đắt tiền',
+        'tiền bạc',
+        'tình yêu',
+        'trái tim'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Ngón trỏ chỉ vào người xem',
+        ':index_pointing_at_the_viewer:',
+        'bạn',
+        'trỏ'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Hai bàn tay tạo hình trái tim',
         ':heart_hands:',
-        'Love'
+        'Love',
+        'yêu'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Bắp tay gập lại',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'bắp tay',
+        'cơ bắp',
+        'gập lại',
+        'hài hước'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Chân',
+        ':leg:',
+        'chân tay',
+        'đá',
+        'gập chân'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Bàn chân',
+        ':foot:',
+        'đá',
+        'dậm mạnh',
+        'mắt cá chân'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Tai',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'âm thanh',
+        'cơ thể',
+        'nghe'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Mũi',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'cơ thể'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Tai đeo thiết bị trợ thính',
+        ':ear_with_hearing_aid:',
+        'hỗ trợ',
+        'hỗ trợ tiếp cận',
+        'nặng tai'
     ],
     '🧠': [
-        'Brain',
+        'Não',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'thông minh'
     ],
     '🦷': [
-        'Tooth',
+        'Răng',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'nha sĩ',
+        'trắng',
+        'trắng ngọc'
     ],
     '👀': [
-        'Eyes',
+        'Đôi mắt',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'mắt',
+        'mặt'
     ],
     '👁️': [
-        'Eye',
+        'Mắt',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'cơ thể',
+        'một mắt'
     ],
     '👅': [
-        'Tongue Out',
+        'Lưỡi',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'cơ thể'
     ],
     '👄': [
-        'Mouth',
+        'Miệng',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'cơ thể',
+        'hôn',
+        'làm đẹp',
+        'môi'
     ],
     '🫦': [
-        'Biting Lip',
+        'Cắn môi',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'hồi hộp',
+        'khó chịu',
+        'lo âu',
+        'lo lắng',
+        'sợ hãi',
+        'tán tỉnh'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Cơ quan tim',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'cơ quan',
+        'giải phẫu',
+        'khoa tim mạch',
+        'màu đỏ',
+        'nhịp tim',
+        'trái tim',
+        'trái tim thật',
+        'trung tâm'
     ],
     '🫁': [
-        'Lungs',
+        'Phổi',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'cơ quan',
+        'hít vào',
+        'hô hấp',
+        'hơi thở',
+        'thở',
+        'thở ra'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Cánh tay giả',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'giả',
+        'hỗ trợ',
+        'hỗ trợ tiếp cận'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Chân giả',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'giả',
+        'hỗ trợ',
+        'hỗ trợ tiếp cận'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Sơn móng tay',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'chăm sóc',
+        'đánh bóng',
+        'làm móng tay',
+        'móng tay',
+        'mỹ phẩm'
     ],
     '🤳{{skin_tone}}': [
-        'Selfie',
+        'Tự sướng',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'điện thoại',
+        'máy ảnh'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Bàn tay đẩy sang phải',
+        ':rightwards_pushing_hand:',
+        'bàn tay',
+        'chặn',
+        'chờ',
+        'đập tay',
+        'đẩy',
+        'dừng',
+        'dừng lại',
+        'sang phải',
+        'thôi',
+        'từ chối'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Bàn tay đẩy sang trái',
+        ':leftwards_pushing_hand:',
+        'bàn tay',
+        'chặn',
+        'chờ',
+        'đập tay',
+        'đẩy',
+        'dừng',
+        'dừng lại',
+        'sang trái',
+        'thôi',
+        'từ chối'
+    ],
+    '🫆': [
+        'Dấu vân tay',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'danh tính',
+        'pháp y',
+        'sự an toàn'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Đống phân',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'chất thải',
+        'hài hước',
+        'khuôn mặt',
+        'phân',
+        'quái vật'
     ],
     '💋': [
-        'Kiss Mark',
+        'Dấu nụ hôn',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'hôn',
+        'môi'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'Xương',
+        ':bone:',
+        'bộ xương',
+        'chó',
+        'xương đòn'
     ],
     '🧳': [
-        'Luggage',
+        'Hành lý',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'đóng gói',
+        'du lịch',
+        'vali kéo'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'Ô đã đóng',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'chiếc ô',
+        'mưa',
+        'quần áo'
     ],
     '☂️': [
-        'Umbrella',
+        'Cái ô',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'che mưa',
+        'mưa',
+        'quần áo'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'Cái ô với những giọt nước mưa',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'chiếc ô',
+        'mưa',
+        'ô che mưa',
+        'quần áo',
+        'rơi'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'Sợi chỉ',
+        ':spool_of_thread:',
+        'kim',
+        'may',
+        'ổng chỉ',
+        'xâu'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'Sợi',
+        ':ball_of_yarn:',
+        'cuộn',
+        'cuộn len',
+        'đan',
+        'đan bằng kim móc'
     ],
     '💄': [
-        'Lipstick',
+        'Son môi',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'mỹ phẩm',
+        'trang điểm'
     ],
     '💍': [
-        'Ring',
+        'Nhẫn',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'kim cương'
     ],
     '💎': [
-        'Gem stone',
+        'Đá quý',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'đồ nữ trang',
+        'kim cương',
+        'viên ngọc'
     ],
     '💥': [
-        'Collision Symbol',
+        'Va chạm',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'bom',
+        'bùng nổ',
+        'hài hước',
+        'nổ'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Choáng váng',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'hài hước',
+        'ngôi sao'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Giọt mồ hôi',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'bắn tung tóe',
+        'giọt nước',
+        'hài hước',
+        'mồ hôi',
+        'nước',
+        'tập thể dục'
     ],
     '💨': [
-        'Dashing Away',
+        'Lao đi',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'chạy',
+        'chớp nhoáng',
+        'hài hước',
+        'lao'
     ],
     '🌬️': [
-        'Wind Face',
+        'Khuôn mặt gió',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'đám mây',
+        'gió',
+        'mặt',
+        'thổi'
     ],
     '🐾': [
-        'Paw Prints',
+        'Dấu chân móng vuốt',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'bàn chân',
+        'chân',
+        'dấu'
     ],
     '🕸️': [
-        'Spider Web',
+        'Mạng nhện',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'nhện'
     ],
     '🦠': [
-        'Microbe',
+        'Vi trùng',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +15145,25 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'Amip',
+        'khoa học',
+        'vi khuẩn',
+        'vi rút'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        'Bó hoa',
+        ':bouquet_of_flowers:',
+        'cây',
+        'hẹn hò',
+        'hoa',
+        'kỷ niệm',
+        'lãng mạn',
+        'sinh nhật',
+        'tình yêu'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Địa cầu thể hiện Châu Âu-Châu Phi',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +15171,30 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'Châu Âu',
+        'Châu Phi',
+        'địa cầu',
+        'thế giới',
+        'trái đất'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Địa cầu thể hiện Châu Mỹ',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'Châu Mỹ',
+        'địa cầu',
+        'thế giới',
+        'thể hiện',
+        'trái đất'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Địa cầu thể hiện Châu Á-Châu Úc',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,606 +15202,976 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'Châu Á',
+        'Châu Á-Châu Úc',
+        'Châu Úc',
+        'địa cầu',
+        'thế giới',
+        'thể hiện',
+        'trái đất'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Địa cầu có đường kinh tuyến',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'địa cầu',
+        'kinh tuyến',
+        'thế giới',
+        'trái đất',
+        'ttoàn thế giới',
+        'web'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Trăng non',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'bóng tối',
+        'mặt trăng'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Trăng lưỡi liềm đầu tháng',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'lưỡi liềm',
+        'mặt trăng',
+        'tròn dần'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Trăng thượng huyền',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mặt trăng',
+        'phần tư'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Trăng khuyết',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mặt trăng',
+        'tròn dần'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Trăng tròn',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'mặt trăng',
+        'tròn'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Trăng khuyết cuối tháng',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'cuối tháng',
+        'mặt trăng',
+        'trăng khuyết'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Trăng hạ huyền',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'mặt trăng',
+        'phần tư'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Trăng lưỡi liềm cuối tháng',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'cuối tháng',
+        'không gian',
+        'lưỡi liềm',
+        'mặt trăng'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Trăng lưỡi liềm',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'lưỡi liềm',
+        'mặt trăng'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Mặt trăng non',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mặt',
+        'mặt trăng'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Khuôn mặt trăng tròn',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'mặt',
+        'mặt trăng',
+        'sáng',
+        'tròn'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Trăng thượng huyền hình mặt người',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'mặt',
+        'phần tư',
+        'trăng'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Trăng hạ huyền hình mặt người',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'mặt',
+        'mặt trăng',
+        'phần tư'
     ],
     '🌞': [
-        'Sun with Face',
+        'Mặt trời có hình mặt người',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'bãi biển',
+        'mặt',
+        'mặt trời',
+        'sáng',
+        'thời tiết'
     ],
     '☀️': [
-        'Sun',
+        'Mặt trời',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'nắng',
+        'nóng',
+        'sáng',
+        'thời tiết',
+        'tia'
     ],
     '⭐': [
-        'Star',
+        'Ngôi sao',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'sao',
+        'thiên văn'
     ],
     '🌟': [
-        'Glowing Star',
+        'Ngôi sao lấp lánh',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'chiếu sáng',
+        'lấp lánh',
+        'ngôi sao',
+        'phát sáng'
     ],
     '☁️': [
-        'Cloud',
+        'Đám mây',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'âm u',
+        'mây',
+        'thời tiết'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Mặt trời sau đám mây',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'mặt trời',
+        'mây'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Đám mây kèm chớp và mưa',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'đám mây với tia chớp và mưa',
+        'mây',
+        'mưa',
+        'sấm'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Mặt trời sau đám mây nhỏ',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'mặt trời',
+        'mây'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Mặt trời sau đám mây lớn',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'mặt trời',
+        'mây'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Mặt trời sau đám mây mưa',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'mặt trời',
+        'mây',
+        'mưa'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Mây và mưa',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'mây',
+        'mưa'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Đám mây với tuyết',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'lạnh',
+        'mây',
+        'tuyết'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Đám mây với tia chớp',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'mây',
+        'sét',
+        'thời tiết'
     ],
     '🌪️': [
-        'Tornado',
+        'Lốc xoáy',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'cơn lốc',
+        'mây',
+        'thời tiết'
     ],
     '🌫️': [
-        'Fog',
+        'Sương mù',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mây',
+        'thời tiết'
     ],
     '🌈': [
-        'Rainbow',
+        'Cầu vồng',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'chuyển giới',
+        'đồng tính',
+        'lưỡng tính',
+        'mưa',
+        'thời tiết',
+        'tự nhiên'
     ],
     '❄️': [
-        'Snowflake',
+        'Bông tuyết',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'lạnh',
+        'thời tiết',
+        'tuyết'
     ],
     '🌀': [
-        'Cyclone',
+        'Hình lốc xoáy',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'bão',
+        'choáng váng',
+        'xoáy'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Điện cao thế',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'cú đánh',
+        'điện',
+        'nguy hiểm',
+        'sét',
+        'tự nhiên'
     ],
     '☃️': [
-        'Snowman',
+        'Người tuyết',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'lạnh',
+        'tuyết'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Người tuyết không có tuyết',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'lạnh',
+        'người tuyết',
+        'tuyết'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'Sao chổi',
+        ':comet:',
+        'vũ trụ'
     ],
     '🔥': [
-        'Fire',
+        'Lửa',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'dụng cụ',
+        'ngọn lửa'
     ],
     '💧': [
-        'Droplet',
+        'Giọt nước',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'hài hước',
+        'lạnh',
+        'mồ hôi',
+        'rơi'
     ],
     '✨': [
-        'Sparkles',
+        'Ánh lấp lánh',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        'kỳ diệu',
+        'lấp lánh',
+        'ngôi sao'
+    ],
+    '🫟': [
+        'Bắn tung tóe',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'ngày lễ',
+        'sơn',
+        'tràn',
+        'vết ố'
     ],
     '🌊': [
-        'Water Wave',
+        'Sóng nước',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'đại dương',
+        'nước',
+        'sóng'
     ],
     '🎄': [
-        'Christmas Tree',
+        'Cây thông noel',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'cây',
+        'giáng sinh',
+        'lễ kỷ niệm'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Đèn lồng bí ngô',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'đèn lồng',
+        'lễ hội',
+        'lồng',
+        'lồng đèn bí ngô'
     ],
     '🌻': [
-        'Sunflower',
+        'Hoa hướng dương',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'hoa',
+        'mặt trời',
+        'thực vật'
     ],
     '🌼': [
-        'Blossom',
+        'Hoa',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'bồ công anh',
+        'thực vật'
     ],
     '🌷': [
-        'Tulip',
+        'Hoa tulip',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'hoa',
+        'thực vật'
     ],
     '🌹': [
-        'Rose Flower',
+        'Hoa hồng',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'cây',
+        'hoa',
+        'màu đỏ',
+        'sang trọng',
+        'tình yêu',
+        'valentine',
+        'vẻ đẹp'
     ],
     '☘️': [
-        'Shamrock',
+        'Cỏ ba lá',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'Ai-len',
+        'thực vật'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Cỏ bốn lá',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        'bốn',
+        'lá cây',
+        'thực vật'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Hoa anh đào',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'hoa',
+        'thực vật'
     ],
     '💮': [
-        'White Flower',
+        'Hoa trắng',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'hoa'
     ],
     '🌺': [
-        'Hibiscus',
+        'Hoa dâm bụt',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'hoa',
+        'thực vật'
     ],
     '🏵️': [
-        'Rosette',
+        'Nơ hoa hồng',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'thực vật'
+    ],
+    '🥀': [
+        'Hoa héo',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'héo',
+        'hoa'
     ],
     '🌱': [
-        'Seedling',
+        'Cây non',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'cây giống',
+        'nảy mầm',
+        'non',
+        'thực vật'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Cây thường xanh',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'cây',
+        'cây thông',
+        'giáng sinh',
+        'rừng'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Cây rụng lá',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'cây',
+        'rơi',
+        'rụng lá'
+    ],
+    '🪾': [
+        'Cây trụi lá',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'cằn cỗi',
+        'cây',
+        'cây chết',
+        'gỗ',
+        'hạn hán',
+        'mùa đông',
+        'nhánh cây',
+        'thân cây',
+        'trần',
+        'trụi lá'
     ],
     '🌴': [
-        'Palm Tree',
+        'Cây cọ',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'cây'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Cây tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'biểu ngữ',
+        'cây',
+        'kiểu nhật bản',
+        'lễ kỷ niệm'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Trang trí cây thông',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'cây thông',
+        'cây tre',
+        'kiểu nhật bản',
+        'lễ kỷ niệm'
     ],
     '🌵': [
-        'Cactus',
+        'Cây xương rồng',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'hạn hán',
+        'sa mạc',
+        'thiên nhiên',
+        'thực vật'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Bó lúa',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'bông lúa',
+        'gạo',
+        'thực vật'
     ],
     '🌿': [
-        'Herb',
+        'Thảo mộc',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'lá cây'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Lá phong',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'lá cây',
+        'rụng'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Lá rụng',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'lá',
+        'rụng',
+        'thực vật'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'Lá rung rinh trong gió',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'gió',
+        'lá cây',
+        'rung',
+        'thổi'
     ],
     '🪴': [
-        'Potted Plant',
+        'Cây trồng trong chậu',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'chậu cây',
+        'mọc',
+        'nhà',
+        'nuôi dưỡng',
+        'thực vật',
+        'trang trí',
+        'trồng trong chậu'
     ],
     '🪸': [
-        'Coral',
+        'San hô',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'đại dương',
+        'rặng'
     ],
     '🪷': [
-        'Lotus',
+        'Hoa sen',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'Ấn Độ',
+        'Ấn Độ giáo',
+        'hoa',
+        'Phật giáo',
+        'sự tinh khiết',
+        'Việt Nam'
     ],
     '🪻': [
-        'Hyacinth',
+        'Lục bình',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'bluebonnet',
+        'bụi hoa',
+        'cây',
+        'đậu lupin',
+        'hoa',
+        'hoa dạ lan hương',
+        'hoa len mũ xanh',
+        'hoa mõm sói',
+        'hoa oải hương',
+        'hoa tiên ông',
+        'hoa tử đinh hương',
+        'màu chàm',
+        'mùa xuân',
+        'oải hương',
+        'tím'
     ],
     '🫛': [
-        'Pea Pod',
+        'Đậu Hà Lan',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'đậu',
+        'đậu nành',
+        'quả đậu',
+        'rau',
+        'vỏ'
     ],
     '🫚': [
-        'Ginger root',
+        'Củ gừng',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'bia',
+        'củ',
+        'gia vị',
+        'rễ',
+        'sức khỏe',
+        'thảo mộc',
+        'tự nhiên'
     ],
     '🔑': [
-        'Key',
+        'Chìa khóa',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'khóa',
+        'mật khẩu'
     ],
     '🗝️': [
-        'Old Key',
+        'Chìa khóa cũ',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'chìa khóa',
+        'cũ',
+        'đầu mối',
+        'khóa'
     ],
     '🔨': [
-        'Hammer',
+        'Búa',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'dụng cụ',
+        'sửa chữa'
     ],
     '⛏️': [
-        'Pick',
+        'Búa chim',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'búa',
+        'dụng cụ',
+        'khai mỏ'
     ],
     '🪓': [
-        'Axe',
+        'Rìu',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'bổ',
+        'bổ đôi',
+        'chặt',
+        'chém',
+        'gỗ',
+        'rìu nhỏ'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'Cưa mộc',
+        ':carpentry_saw:',
+        'cắt',
+        'cưa',
+        'dụng cụ',
+        'gỗ xẻ',
+        'thợ mộc'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'Tua vít',
+        ':screwdriver:',
+        'bắt vít',
+        'đầu phẳng',
+        'dụng cụ'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'Móc',
+        ':hook:',
+        'bắt',
+        'bẫy',
+        'cái móc',
+        'điểm bán hàng',
+        'đường cong'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Dụng cụ thông tắc',
+        ':plunger:',
+        'hút',
+        'lực cốc',
+        'nhà vệ sinh',
+        'thợ sửa ống nước'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'Xô',
+        ':bucket:',
+        'thùng',
+        'thùng to'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Đai ốc và bu lông',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bu lông',
+        'đai ốc',
+        'dụng cụ'
     ],
     '🗜️': [
-        'Clamp',
+        'Cái kẹp',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cặp',
+        'dụng cụ',
+        'nén'
     ],
     '🔒': [
-        'Locked',
+        'Khóa',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'đóng',
+        'riêng tư'
     ],
     '🔓': [
-        'Unlocked',
+        'Mở khóa',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'khóa',
+        'mở'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Khóa với bút',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'bút',
+        'khóa',
+        'mực',
+        'ngòi bút',
+        'riêng tư'
     ],
     '🔐': [
-        'Locked with Key',
+        'Khóa với chìa',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'bảo mật',
+        'chìa',
+        'đóng',
+        'khóa'
     ],
     '🗡️': [
-        'Dagger',
+        'Dao găm',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'dao',
+        'nguy hiểm',
+        'vũ khí'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'Kiếm bắt chéo',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bắt chéo',
+        'kiếm',
+        'vũ khí'
     ],
     '🔫': [
-        'Pistol',
+        'Súng nước',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'dụng cụ',
+        'súng',
+        'súng gắn',
+        'súng lục',
+        'súng lục ổ quay',
+        'vũ khí'
     ],
     '🧰': [
-        'Toolbox',
+        'Hộp dụng cụ',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'cơ khí',
+        'dụng cụ',
+        'hòm',
+        'thợ máy'
     ],
     '🧲': [
-        'Magnet',
+        'Nam châm',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'âm dương',
+        'chữ u',
+        'móng ngựa',
+        'sức hút',
+        'từ tính'
     ],
     '💉': [
-        'Syringe',
+        'Ống tiêm',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,151 +16179,313 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'bệnh',
+        'kim',
+        'thuốc',
+        'tiêm',
+        'vắc-xin'
     ],
     '🧬': [
-        'DNA',
+        'Adn',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'di truyền',
+        'gien',
+        'nhà sinh vật học',
+        'sự sống',
+        'tiến hóa'
     ],
     '🧪': [
-        'Test Tube',
+        'Ống nghiệm',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'hóa học',
+        'khoa học',
+        'nhà hóa học',
+        'phòng thí nghiệm',
+        'thí nghiệm'
     ],
     '🛏️': [
-        'Bed',
+        'Giường',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'khách sạn',
+        'ngủ'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'Ghế dài và đèn',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'đèn',
+        'đi văng',
+        'khách sạn'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'Ghế',
+        ':chair:',
+        'chỗ ngồi',
+        'ngồi'
     ],
     '🚪': [
-        'Door',
+        'Cửa',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        'cửa sau',
+        'cửa trước'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'Cửa sổ',
+        ':window:',
+        'không khí trong lành',
+        'khung',
+        'mở',
+        'trong suốt',
+        'xem'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'Thang',
+        ':ladder:',
+        'bậc thang',
+        'leo trèo',
+        'nấc'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'Gương',
+        ':mirror:',
+        'gương phản xạ',
+        'phản ánh',
+        'phản chiếu',
+        'phản xạ',
+        'trang điểm'
     ],
     '🚽': [
-        'Toilet',
+        'Bồn cầu',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'bệ xí'
     ],
     '🚿': [
-        'Shower',
+        'Vòi hoa sen',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'nước'
     ],
     '🛁': [
-        'Bathtub',
+        'Bồn tắm',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'tắm'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'Chai sữa dưỡng da',
+        ':location_bottle:',
+        'dầu gội',
+        'kem chống nắng',
+        'kem dưỡng ẩm',
+        'sữa dưỡng da'
     ],
     '🧷': [
-        'Safety Pin',
+        'Ghim băng',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'chất thải',
+        'tã'
     ],
     '🧺': [
-        'Basket',
+        'Cái giỏ',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'dã ngoại',
+        'giặt ủi',
+        'trồng trọt'
     ],
     '🧻': [
-        'Roll of Paper',
+        'Cuộn giấy',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'giấy toilet',
+        'giấy vệ sinh'
     ],
     '🧼': [
-        'Bar of Soap',
+        'Xà phòng',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bánh',
+        'tắm',
+        'vệ sinh',
+        'xà phòng bánh',
+        'xát xà phòng'
     ],
     '🧽': [
-        'Sponge',
+        'Bọt biển',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'hấp thụ',
+        'hút',
+        'làm sạch',
+        'vệ sinh',
+        'xốp'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'Bình chữa cháy',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'chữa cháy',
+        'cứu hỏa',
+        'dập',
+        'dập tắt',
+        'lửa'
     ],
     '🚬': [
-        'Cigarette',
+        'Thuốc lá',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'hút thuốc'
     ],
     '⚰️': [
-        'Coffin',
+        'Quan tài',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'cái chết'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'Bình đựng tro cốt',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'bình đựng di cốt',
+        'cái chết',
+        'tang lễ'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'Cái khiên',
+        ':shield:',
+        'vũ khí'
     ],
     '⚙️': [
-        'Gear',
+        'Bánh răng',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'dụng cụ'
+    ],
+    '⚒️': [
+        'Búa và búa chim',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'búa',
+        'búa chim',
+        'dụng cụ'
+    ],
+    '🛠️': [
+        'Búa và cờ lê',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'búa',
+        'chìa vặn',
+        'cờ lê',
+        'dụng cụ'
+    ],
+    '🔧': [
+        'Cờ lê',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'chìa vặn',
+        'dụng cụ'
+    ],
+    '📒': [
+        'Sổ cái',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'sổ ghi chép'
+    ],
+    '💹': [
+        'Biểu đồ đồng yên tăng',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'biểu đồ',
+        'tăng',
+        'tiền',
+        'yên'
+    ],
+    '✉️': [
+        'Phong bì',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'thư'
+    ],
+    '🗒️': [
+        'Sổ ghi chú gáy xoắn',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'gáy xoắn',
+        'ghi chú',
+        'sổ'
     ],
     '⚖️': [
-        'Balance Scale',
+        'Cân thăng bằng',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'cân',
+        'công lý',
+        'cung hoàng đạo',
+        'thăng bằng',
+        'Thiên Bình'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        'Dây xích',
+        ':chains:',
+        'xích'
     ],
     '🔗': [
-        'Link',
+        'Mắt xích',
         ':link:',
         'Chain',
         'Hyperlink',
@@ -10882,124 +16494,186 @@ emojis_language[lang][13] = {
         ':grey:'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Xích bị đứt',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bẻ gãy',
+        'còng tay',
+        'đứt',
+        'làm đứt',
+        'tự do',
+        'xích'
     ],
     '💀': [
-        'Skull',
+        'Đầu lâu',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'cái chết',
+        'mặt',
+        'quái vật',
+        'truyện cổ tích'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'Đầu lâu xương chéo',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'cái chết',
+        'đầu lâu',
+        'mặt',
+        'quái vật',
+        'sọ',
+        'xương chéo'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Vòng đu quay',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'bánh xe',
+        'công viên giải trí',
+        'đu quay'
     ],
     '⛽': [
-        'Fuel Pump',
+        'Bơm nhiên liệu',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'bơm',
+        'diesel',
+        'khí',
+        'nhiên liệu',
+        'trạm bơm'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Đèn xe cảnh sát',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'ánh sáng',
+        'cảnh sát',
+        'đèn hiệu',
+        'quay vòng',
+        'xe hơi'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Đèn giao thông ngang',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'biển báo',
+        'đèn',
+        'giao thông'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Đèn giao thông dọc',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'biển báo',
+        'đèn',
+        'giao thông'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'Mỏ neo',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'dụng cụ',
+        'tàu'
     ],
     '🚧': [
-        'Construction Sign',
+        'Công trường',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'rào chắn'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Dù',
+        ':parachute:',
+        'dù kéo',
+        'lượn',
+        'nhảy dù'
     ],
     '💺': [
-        'Seat',
+        'Cái ghế',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'chỗ ngồi',
+        'ghế'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Hành tinh có vành đai bao quanh',
+        ':saturn:',
+        'Hành tinh',
+        'sao thổ',
+        'thần nông',
+        'thổ tinh'
     ],
     '🎆': [
-        'Fireworks',
+        'Pháo hoa',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'giải trí',
+        'lễ kỷ niệm'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Pháo bông',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'chói sáng',
+        'lễ kỷ niệm',
+        'pháo hoa'
     ],
     '💷': [
-        'Pound Banknote',
+        'Tiền giấy bảng',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'bảng',
+        'hoá đơn',
+        'tiền',
+        'tiền giấy',
+        'tiền tệ'
     ],
     '💶': [
-        'Euro Banknote',
+        'Tiền giấy euro',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'euro',
+        'hoá đơn',
+        'tiền',
+        'tiền giấy',
+        'tiền tệ'
     ],
     '💵': [
-        'Dollar Banknote',
+        'Tiền giấy đô la',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +16681,419 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'đô la',
+        'hoá đơn',
+        'tiền',
+        'tiền giấy',
+        'tiền tệ'
     ],
     '💴': [
-        'Yen Banknote',
+        'Tiền giấy yên',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'hoá đơn',
+        'tiền',
+        'tiền giấy',
+        'tiền tệ',
+        'yên'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'Lều',
+        ':camping_tent:',
+        'cắm trại'
     ],
     '⛲': [
-        'Fountain',
+        'Đài phun nước',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
         'Park'
     ],
     '💰': [
-        'Money Bag',
+        'Túi tiền',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'đô la',
+        'tiền',
+        'túi'
+    ],
+    '🪎': [
+        'Rương báu',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'bạc',
+        'chiến lợi phẩm',
+        'đá quý',
+        'đồ trang sức',
+        'đồ vật có giá trị',
+        'giải thưởng',
+        'sự giàu có',
+        'tiền',
+        'vàng'
     ],
     '💸': [
-        'Money with Wings',
+        'Tiền có cánh',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'bay',
+        'cánh',
+        'đô la',
+        'tiền giấy'
     ],
     '🏷️': [
-        'Label Tag',
+        'Nhãn',
         ':label_tag:'
     ],
     '🔖': [
-        'Bookmark',
+        'Đánh dấu trang',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'đánh dấu'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Tab dấu trang',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'đánh dấu',
+        'dấu trang',
+        'tab'
     ],
     '📯': [
-        'Postal Horn',
+        'Kèn bưu chính',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'bưu chính',
+        'bưu điện',
+        'kèn'
     ],
     '🪁': [
-        'Kite',
+        'Diều',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'bay',
+        'bay lên',
+        'bay lượn'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Yo-yo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'dao động',
+        'đồ chơi'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Bóng hoa giấy',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'bữa tiệc',
+        'lễ kỷ niệm',
+        'quả bóng'
     ],
     '🎉': [
-        'Party Popper',
+        'Pháo giấy buổi tiệc',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'buổi tiệc',
+        'lễ kỷ niệm',
+        'pháo bông sinh nhật'
     ],
     '🎈': [
-        'Balloon',
+        'Bóng bay',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'lễ kỷ niệm',
+        'sinh nhật'
     ],
     '🌡️': [
-        'Thermometer',
+        'Nhiệt kế',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'thời tiết'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'Thùng dầu',
+        ':oil_drum:',
+        'dầu',
+        'thùng'
     ],
     '💣': [
-        'Bomb',
+        'Bom',
         ':bomb:',
-        'boom'
+        'boom',
+        'hài hước',
+        'nguy hiểm',
+        'nổ'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'Dao làm bếp',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'dao',
+        'dụng cụ',
+        'nấu nướng',
+        'vũ khí'
     ],
     '🏺': [
-        'Amphora',
+        'Vò hai quai',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'Bảo Bình',
+        'bình',
+        'hoàng đạo',
+        'nấu ăn',
+        'uống'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        'Bản đồ thế giới',
+        ':world_map:',
+        'bản đồ',
+        'thế giới'
     ],
     '🎼': [
-        'Musical Score',
+        'Khuông nhạc',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'bản nhạc',
+        'nhạc'
     ],
     '🎬': [
-        'Clapper Board',
+        'Bảng clapper',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'diễn',
+        'phim'
     ],
     '🎻': [
-        'Violin',
+        'Đàn violin',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'nhạc',
+        'nhạc cụ'
     ],
     '🎺': [
-        'Trumpet',
+        'Kèn trumpet',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'nhạc',
+        'nhạc cụ'
+    ],
+    '🪊': [
+        'Kèn trombone',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'âm nhạc',
+        'buồn',
+        'đồng',
+        'nhạc cụ',
+        'trượt'
     ],
     '🎸': [
-        'Guitar',
+        'Đàn ghi-ta',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'nhạc',
+        'nhạc cụ'
     ],
     '🎷': [
-        'Saxophone',
+        'Kèn saxophone',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'nhạc',
+        'nhạc cụ'
     ],
     '🥁': [
-        'Drum',
+        'Trống',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'dùi trống',
+        'nhạc'
     ],
     '🎹': [
-        'Piano',
+        'Phím đàn',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'bàn phím',
+        'đàn piano',
+        'nhạc',
+        'nhạc cụ'
     ],
     '🪕': [
-        'Banjo',
-        ':banjo:'
+        'Đàn banjo',
+        ':banjo:',
+        'âm nhạc',
+        'có dây',
+        'đàn'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'Phong cầm',
+        ':accordion:',
+        'accordion',
+        'âm nhạc',
+        'buổi hòa nhạc',
+        'hộp bóp',
+        'nhạc cụ'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        'Trống dài',
+        ':long_drum:',
+        'conga',
+        'đập',
+        'nhạc cụ',
+        'nhịp',
+        'trống'
+    ],
+    '🪉': [
+        'Đàn hạc',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'âm nhạc',
+        'dàn nhạc',
+        'nhạc cụ',
+        'thần tình yêu',
+        'tình yêu'
+    ],
+    '🫈': [
+        'Sinh vật nhiều lông',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'chân to',
+        'khổng lồ',
+        'người rừng',
+        'người tuyết',
+        'nhiều lông',
+        'rừng',
+        'sinh vật bí ẩn'
     ],
     '🎨': [
-        'Artist Palette',
+        'Bảng màu',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'bảo tàng',
+        'nghệ thuật',
+        'vẽ'
     ],
     '🧩': [
-        'Puzzle Piece',
+        'Ghép hình',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'đầu mối',
+        'ghép vào nhau',
+        'mảnh',
+        'trò ghép hình'
     ],
     '🎲': [
-        'Game Die',
+        'Trò xúc xắc',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'con xúc xắc',
+        'gieo xúc xắc',
+        'trò chơi',
+        'xúc xắc'
     ],
     '🎭': [
-        'Performing Arts',
+        'Nghệ thuật biểu diễn',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'biểu diễn',
+        'mặt nạ',
+        'nghệ thuật',
+        'nhà hát'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        'Kính phóng đại nghiêng sang trái',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'dụng cụ',
+        'kính',
+        'phóng đại',
+        'tìm kiếm'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        'Kính lúp nghiêng sang phải',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'dụng cụ',
+        'kính',
+        'kính phóng đại nghiêng sang phải',
+        'phóng đại',
+        'tìm kiếm'
     ],
     '⌛': [
-        'Hourglass Done',
+        'Đồng hồ cát đã chảy hết',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +17102,14 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'bộ định thời',
+        'cát',
+        'đồng hồ cát',
+        'đồng hồ hẹn giờ'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        'Đồng hồ cát đang chảy',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +17117,427 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'bộ định thời',
+        'cát',
+        'đồng hồ cát'
     ],
     '🕐': [
-        'One OClock',
+        'Một giờ',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '1',
+        '1:00',
+        'đồng hồ',
+        'giờ',
+        'một'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        'Một giờ ba mươi phút',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        'ba mươi',
+        'đồng hồ',
+        'một'
     ],
     '🕑': [
-        'Two OClock',
+        'Hai giờ',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '2',
+        '2:00',
+        'đồng hồ',
+        'giờ'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        'Hai giờ ba mươi phút',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2',
+        '2:30',
+        'ba mươi',
+        'đồng hồ',
+        'hai'
     ],
     '🕒': [
-        'Three OClock',
+        'Ba giờ',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '3',
+        '3:00',
+        'ba',
+        'đồng hồ',
+        'giờ'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        'Ba giờ ba mươi phút',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3',
+        '3:30',
+        'ba',
+        'ba mươi',
+        'đồng hồ'
     ],
     '🕓': [
-        'Four OClock',
+        'Bốn giờ',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '4',
+        '4:00',
+        'bốn',
+        'đồng hồ',
+        'giờ'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        'Bốn giờ ba mươi phút',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '4',
+        '4:30',
+        'ba mươi',
+        'bốn',
+        'đồng hồ'
     ],
     '🕔': [
-        'Five OClock',
+        'Năm giờ',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '5',
+        '5:00',
+        'đồng hồ',
+        'giờ',
+        'năm'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        'Năm giờ ba mươi phút',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '5',
+        '5:30',
+        'ba mươi',
+        'đồng hồ',
+        'năm'
     ],
     '🕕': [
-        'Six OClock',
+        'Sáu giờ',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '6',
+        '6:00',
+        'đồng hồ',
+        'giờ',
+        'sáu'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        'Sáu giờ ba mươi phút',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '6',
+        '6:30',
+        'ba mươi',
+        'đồng hồ',
+        'sáu'
     ],
     '🕖': [
-        'Seven OClock',
+        'Bảy giờ',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '7',
+        '7:00',
+        'bảy',
+        'đồng hồ',
+        'giờ'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        'Bảy giờ ba mươi phút',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '7',
+        '7:30',
+        'ba mươi',
+        'bảy',
+        'đồng hồ'
     ],
     '🕗': [
-        'Eight OClock',
+        'Tám giờ',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '8',
+        '8:00',
+        'đồng hồ',
+        'giờ',
+        'tám'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        'Tám giờ ba mươi phút',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '8',
+        '8:30',
+        'ba mươi',
+        'đồng hồ',
+        'tám'
     ],
     '🕘': [
-        'Nine OClock',
+        'Chín giờ',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '9',
+        '9:00',
+        'chín',
+        'đồng hồ',
+        'giờ'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        'Chín giờ ba mươi phút',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '9',
+        '9:30',
+        'ba mươi',
+        'chín',
+        'chín giờ ba mươi',
+        'đồng hồ'
     ],
     '🕙': [
-        'Ten OClock',
+        'Mười giờ',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10',
+        '10:00',
+        'đồng hồ',
+        'giờ',
+        'mười'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'Mười giờ ba mươi phút',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        'ba mươi',
+        'đồng hồ',
+        'mười'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Mười một giờ',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '11',
+        '11:00',
+        'đồng hồ',
+        'giờ',
+        'mười một'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        'Mười một giờ ba mươi phút',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        'ba mươi',
+        'đồng hồ',
+        'mười một'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Mười hai giờ',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '12',
+        '12:00',
+        'đồng hồ',
+        'giờ',
+        'mười hai'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        'Mười hai giờ ba mươi phút',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12',
+        '12:30',
+        'ba mươi',
+        'đồng hồ',
+        'mười hai',
+        'mười hai giờ ba mươi'
     ],
     '♨️': [
-        'Hot Springs',
+        'Suối nước nóng',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'hơi nước',
+        'nóng',
+        'suối'
     ],
     '💈': [
-        'Barber Pole',
+        'Biển hiệu của thợ cắt tóc',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'cắt tóc',
+        'cột',
+        'thợ cắt tóc'
     ],
     '🎪': [
-        'Circus Tent',
+        'Lều rạp xiếc',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'lều',
+        'rạp xiếc'
     ],
     '💢': [
-        'Anger Symbol',
+        'Biểu tượng giận giữ',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'điên',
+        'hài hước',
+        'tức giận'
+    ],
+    '🫯': [
+        'Đám mây chiến đấu',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'bất đồng quan điểm',
+        'cãi nhau',
+        'cãi vã',
+        'đánh nhau',
+        'náo loạn',
+        'tranh luận',
+        'vật lộn'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        'Bong bóng góc phải',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'bong bóng',
+        'điên',
+        'khí cầu',
+        'tức giận'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Bong bóng lời nói trái',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'bài diễn văn',
+        'thoại'
     ],
     '💊': [
-        'Pill',
+        'Viên thuốc',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +17545,102 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'bác sĩ',
+        'bệnh',
+        'thuốc',
+        'vitamin'
     ],
     '🎎': [
-        'Dolls',
+        'Búp bê Nhật Bản',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'búp bê',
+        'kiểu nhật bản',
+        'lễ hội',
+        'lễ kỷ niệm'
     ],
     '🎏': [
-        'Carp Streamer',
+        'Cờ cá chép',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'cá chép',
+        'cờ dải',
+        'lễ kỷ niệm'
     ],
     '🎐': [
-        'Wind Chime',
+        'Chuông gió',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'chuông',
+        'gió',
+        'kêu vang',
+        'lễ kỷ niệm'
     ],
     '🎀': [
-        'Ribbon Bow',
+        'Ruy băng',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'lễ kỷ niệm'
     ],
     '🎁': [
-        'Wrapped Gift',
+        'Gói quà',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'hộp',
+        'lễ kỷ niệm',
+        'quà',
+        'quà tặng'
     ],
     '🎫': [
-        'Ticket',
+        'Vé',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'vào cửa'
     ],
     '🃏': [
-        'Joker',
+        'Quân phăng teo',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'lá bài',
+        'trò chơi'
     ],
     '💡': [
-        'Light Bulb',
+        'Bóng đèn',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'ánh sáng',
+        'điện',
+        'hài hước',
+        'ý tưởng'
     ],
     '🔦': [
-        'Flashlight',
+        'Đèn pin',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'ánh sáng',
+        'điện',
+        'dụng cụ'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        'Đèn lồng giấy màu đỏ',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +17648,414 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'đèn',
+        'đèn lồng',
+        'đỏ',
+        'quán bar'
     ],
     '📦': [
-        'Package',
+        'Gói',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'bưu kiện',
+        'hộp'
     ],
     '📇': [
-        'Index Card',
+        'Chỉ mục thẻ',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'chỉ mục',
+        'hộp danh thiếp',
+        'thẻ'
     ],
     '🕳️': [
-        'Hole',
+        'Lỗ',
         ':hole:',
         ':black:'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        'Mắt trong bong bóng lời nói',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'bong bóng lời nói',
+        'mắt',
+        'nhân chứng'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Hoa diên vĩ',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'hiệp sĩ',
+        'hoa bách hợp'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Bình chưng cất',
+        ':alembic:',
+        'dụng cụ',
+        'hóa học'
     ],
     '🕯️': [
-        'Candle',
+        'Nến',
         ':candle:',
-        ':white:'
+        ':white:',
+        'ánh sáng'
     ],
     '🖼️': [
-        'Framed Picture',
+        'Tranh trong khung',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'bảo tàng',
+        'khung',
+        'nghệ thuật',
+        'tranh'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        'Túi mua sắm',
+        ':shopping_bags:',
+        'khách sạn',
+        'mua sắm',
+        'túi'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Xe mua hàng',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'mua hàng',
+        'xe đẩy'
     ],
     '🎟️': [
-        'Admission Tickets',
+        'Vé vào cửa',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'vào cửa',
+        'vé'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Chuông gọi phục vụ',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'chuông',
+        'khách sạn'
     ],
     '🧾': [
-        'Receipt',
+        'Biên nhận',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'chứng từ',
+        'ghi sổ sách',
+        'giấy tờ chứng thực',
+        'hóa đơn',
+        'kế toán'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Bàn tính',
+        ':abacus:',
+        'tính toán'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Đĩa petri',
+        ':petri_dish:',
+        'nhà sinh vật học',
+        'nuôi cấy',
+        'phòng thí nghiệm',
+        'sinh vật học',
+        'vi khuẩn'
     ],
     '🧹': [
-        'Broom',
+        'Cây chổi',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'làm sạch',
+        'phù thủy',
+        'quét',
+        'quét dọn'
     ],
     '🎰': [
-        'Slot Machine',
+        'Máy giật xèng',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'cờ bạc',
+        'khe',
+        'trò chơi'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        'Xe lăn tay',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'hỗ trợ tiếp cận',
+        'trợ năng'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        'Xe lăn tự động',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'hỗ trợ tiếp cận',
+        'trợ năng'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'Đèn diya',
+        ':diya_lamp:',
+        'dầu',
+        'đèn',
+        'diya'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Gậy dò đường',
+        ':whie_cane:',
+        'hỗ trợ tiếp cận',
+        'khiếm thị',
+        'mù'
     ],
     '🩸': [
-        'Drop of Blood',
+        'Giọt máu',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'chấn thương',
+        'chu kỳ kinh nguyệt',
+        'hiến máu',
+        'thuốc',
+        'y tế'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'Băng dính',
+        ':adhesive_bandage:',
+        'băng dán y tế',
+        'băng vết thương'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'Ống nghe',
+        ':stethoscope:',
+        'bác sĩ',
+        'tim',
+        'y tế'
     ],
     '🪶': [
-        'Feather',
+        'Lông chim',
         ':feather:',
-        'Animal'
+        'Animal',
+        'bộ lông',
+        'chim',
+        'chuyến bay',
+        'nhẹ'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        'Bẫy chuột',
+        ':mouse_trap:',
+        'bẫy',
+        'bẩy',
+        'mồi',
+        'pho mát'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Ấm trà',
+        ':teapot:',
+        'đồ uống',
+        'thực phẩm',
+        'trà',
+        'ủ'
     ],
     '🪨': [
-        'Rock',
+        'Đá',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hòn đá',
+        'nặng',
+        'rắn',
+        'tảng đá'
     ],
     '🪵': [
-        'Wood',
+        'Gỗ',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'gỗ xẻ',
+        'khúc gỗ'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        'Gậy thần',
+        ':magin_wand:',
+        'ma thuật',
+        'phù thủy',
+        'thầy phù thủy'
     ],
     '🔮': [
-        'Crystal Ball',
+        'Quả cầu pha lê',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'dụng cụ',
+        'giả tưởng',
+        'pha lê',
+        'quả bóng',
+        'truyện cổ tích',
+        'vận may'
     ],
     '🪅': [
         'Piñata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'buổi tiệc',
+        'kẹo',
+        'kỷ niệm',
+        'lễ hội',
+        'lễ kỷ niệm',
+        'người Mexico',
+        'pinata'
     ],
     '🪆': [
-        'Nesting Dolls',
+        'Búp bê matryoshka',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'babooshka',
+        'baboushka',
+        'babushka',
+        'búp bê',
+        'búp bê lồng',
+        'lồng nhau',
+        'nước Nga'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        'Kim may',
+        ':swing_needle:',
+        'chỉ khâu',
+        'khâu',
+        'kim',
+        'may',
+        'may đo',
+        'thêu'
     ],
     '🪢': [
-        'Knot',
+        'Nút thắt',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'bện',
+        'buộc',
+        'dây thừng',
+        'rối',
+        'xoắn'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        'Đồng tiền',
+        ':coin:',
+        'bạc',
+        'đô la',
+        'euro',
+        'giàu',
+        'kho báu',
+        'kim loại',
+        'tiền',
+        'vàng'
     ],
     '🪃': [
-        'Boomerang',
+        'Bumơrang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'australia',
+        'bật lại',
+        'boomerang',
+        'dội lại',
+        'thổ dân',
+        'vũ khí'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        'Bàn chải răng',
+        ':toothbrush:',
+        'bàn chải',
+        'nha khoa',
+        'phòng tắm',
+        'răng',
+        'sạch sẽ',
+        'vệ sinh'
     ],
     '🪦': [
-        'Headstone',
+        'Bia mộ',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'an nghỉ',
+        'mộ',
+        'nghĩa địa',
+        'nghĩa trang'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Bảng hiệu',
+        ':placard:',
+        'bảng',
+        'biển hiệu',
+        'cọc',
+        'phản đối',
+        'thẻ',
+        'thể hiện',
+        'thông báo'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Dao cạo',
+        ':razor:',
+        'cạo râu',
+        'dao cạo râu',
+        'sắc'
     ],
     '🫙': [
-        'Jar',
+        'Bình đựng',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'cửa hàng',
+        'gia vị',
+        'nước sốt',
+        'thùng chứa',
+        'trống rỗng'
     ],
     '🛞': [
-        'Wheel',
+        'Bánh xe',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'hình tròn',
+        'lốp xe',
+        'xoay'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Phao cứu sinh',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,7 +18064,12 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'an toàn',
+        'cấp cứu',
+        'cứu hộ',
+        'phao nổi',
+        'phương tiện cứu hộ'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,15 +18084,26 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'bùa hộ mệnh',
+        'Fatima',
+        'Mary',
+        'Miriam',
+        'sự bảo vệ',
+        'tay'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Quả cầu gương',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'buổi tiệc',
+        'disco',
+        'khiêu vũ',
+        'long lanh',
+        'sàn nhảy'
     ],
     '🪫': [
-        'Low Battery',
+        'Pin yếu',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +18111,226 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'điện tử',
+        'năng lượng thấp'
     ],
     '🩻': [
-        'X-Ray',
+        'X-quang',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'bác sĩ',
+        'bộ xương',
+        'xương',
+        'y tế'
     ],
     '🫧': [
-        'Bubbles',
+        'Bong bóng',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'dưới nước',
+        'ợ hơi',
+        'sạch sẽ',
+        'xà phòng'
     ],
     '🪪': [
-        'Identification Card',
+        'Thẻ nhận dạng',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'bảo mật',
+        'căn cước công dân',
+        'cccd',
+        'chứng minh nhân dân',
+        'cmnd',
+        'giấy phép'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Bùa may mắn nazar',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'bùa',
+        'hạt',
+        'mắt ác',
+        'mê hoặc',
+        'nhìn'
     ],
     '🧸': [
-        'Teddy Bear',
+        'Gấu bông',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'đồ chơi',
+        'nhồi bông',
+        'vải lông'
     ],
     '🪽': [
-        'Wing',
+        'Cánh',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'bay',
+        'bay lên',
+        'chim',
+        'hàng không',
+        'thần thoại',
+        'thiên đường',
+        'thiên thần'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Quạt giấy',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'e thẹn',
+        'làm mát',
+        'múa',
+        'nóng',
+        'quạt',
+        'tán tỉnh',
+        'vỗ cánh'
     ],
     '🪮': [
-        'Hair Pick',
+        'Lược Afro Pick',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'Afro',
+        'chải',
+        'kiểu tóc afro',
+        'lược',
+        'pick',
+        'tóc'
     ],
     '🪈': [
-        'Flute',
+        'Sáo',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'âm nhạc',
+        'ban nhạc',
+        'ban nhạc diễu hành',
+        'dàn nhạc giao hưởng',
+        'máy ghi âm',
+        'nhạc',
+        'nhạc cụ',
+        'nhạc cụ hơi bằng gỗ',
+        'ống sáo',
+        'ống tiêu'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Maraca',
+        ':maracas:',
+        'âm nhạc',
+        'lắc',
+        'lục lạc',
+        'nhạc cụ',
+        'nhảy',
+        'tiệc tùng',
+        'trống'
+    ],
+    '🪏': [
+        'Xẻng',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'đào',
+        'lỗ',
+        'thuổng',
+        'xúc'
+    ],
+    '🧨': [
+        'Pháo',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'nổ',
+        'pháo hoa',
+        'thuốc nổ'
+    ],
+    '🧧': [
+        'Bao lì xì',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'chúc may mắn',
+        'hồng bao',
+        'lì xì',
+        'quà tặng',
+        'tiền'
+    ],
+    '📣': [
+        'Loa phóng thanh',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'cổ vũ'
+    ],
+    '🎤': [
+        'Micrô',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'âm thanh',
+        'hát',
+        'nhạc'
+    ],
+    '🎠': [
+        'Ngựa đu quay',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'đu quay ngựa',
+        'giải trí',
+        'ngựa'
     ]
 };

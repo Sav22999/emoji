@@ -1,5 +1,5 @@
 // descriptions took from Emojipedia.org
-lang = 'en';
+lang = 'af';
 //use i18n language code of the browser, more details: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n/LanguageCode
 titles_language[lang] = {
     '🔍': 'Results',
@@ -23,39 +23,84 @@ emojis_language[lang][0] = {};
 /*smileys*/
 emojis_language[lang][2] = {
     '😀': [
-        'Grinning Face',
+        'Grinnikende gesig',
         ':grinning:',
         ':grinning_face:',
         '::):',
         'Happy Face',
-        'Smiley Face'
+        'Smiley Face',
+        'gelukkig',
+        'gesiggie',
+        'glimlag',
+        'glimlaggend',
+        'grinnik',
+        'grinnikend',
+        'lag',
+        'lekker',
+        'opgewek',
+        'tande',
+        'vrolik'
     ],
     '😃': [
-        'Grinning Face with Big Eyes',
+        'Grinnikende gesiggie met groot oë',
         ':smiley:',
         ':grinning_face_with_big_eyes:',
         '::D:',
         'Happy Face',
         'Smiley Face',
-        'Smiling Face with Open Mouth'
+        'Smiling Face with Open Mouth',
+        'fantasties',
+        'gelukkig',
+        'gesig',
+        'glimlag',
+        'glimlaggende gesig met oop mond',
+        'grinnik',
+        'joegaai',
+        'mond',
+        'oop',
+        'tande',
+        'wonderlik'
     ],
     '😄': [
-        'Grinning Face with Smiling Eyes',
+        'Grinnikende gesiggie met glimlaggende oë',
         ':smile:',
         ':grinning_face_with_smiling_eyes:',
         'Happy Face',
         'Smiley Face',
         'Grinning Face With Squinting Eyes',
-        'Smiling Face with Open Mouth and Smiling Eyes'
+        'Smiling Face with Open Mouth and Smiling Eyes',
+        'gelukkig',
+        'gesig',
+        'glimlag',
+        'glimlaggend',
+        'grinnik',
+        'grynslag',
+        'lag',
+        'lol',
+        'mond',
+        'oë',
+        'oog',
+        'oop'
     ],
     '😁': [
-        'Beaming Face with Smiling Eyes',
+        'Stralende gesiggie met glimlaggende oë',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Grinning Face with Smiling Eyes'
+        'Grinning Face with Smiling Eyes',
+        'gelukkig',
+        'gesiggie',
+        'glimlag',
+        'glimlaggend',
+        'grinnik',
+        'grynslag',
+        'oë',
+        'oog',
+        'oulik',
+        'stralend',
+        'tande'
     ],
     '😆': [
-        'Grinning Squinting Face',
+        'Grynslaggesiggie met toegeknypte oë',
         ':grinning_squinting_face:',
         ':xD:',
         ':><:',
@@ -63,94 +108,219 @@ emojis_language[lang][2] = {
         'Closed-Eyes Smile',
         'Laughing',
         'Grinning Face With Tightly Closed Eyes',
-        'Smiling Face with Open Mouth and Tightly-Closed Eyes'
+        'Smiling Face with Open Mouth and Tightly-Closed Eyes',
+        'gelukkig',
+        'gesig',
+        'glimlag',
+        'grynslag',
+        'haha',
+        'hahaha',
+        'lag',
+        'lol',
+        'mond',
+        'oë',
+        'oë op skrefies',
+        'oop',
+        'rol van die lag',
+        'toe'
     ],
     '😅': [
-        'Grinning Face with Sweat',
+        'Lag gesig met sweet',
         ':happy_sweat:',
         'Exercise',
         'Happy Sweat',
         'Grinning Face With Squinting Eyes and Sweat Drop',
-        'Smiling Face with Open Mouth and Cold Sweat'
+        'Smiling Face with Open Mouth and Cold Sweat',
+        'gesig',
+        'glimlag',
+        'glimlaggende gesig met oop mond en koue sweet',
+        'koud',
+        'laggende gesig met sweet',
+        'neerslagtig',
+        'oop',
+        'opgewonde',
+        'senuweeagtig',
+        'stres',
+        'sweet'
     ],
     '🤣': [
-        'ROFL',
+        'Gesig wat hard lag',
         ':rofl:',
-        'Rolling on the Floor Laughing'
+        'Rolling on the Floor Laughing',
+        'gelukkig',
+        'gesig',
+        'haha',
+        'hehe',
+        'huil',
+        'lag',
+        'lag hardop',
+        'lag my gat af',
+        'lag uit my maag uit',
+        'lê soos ek lag',
+        'rol',
+        'skreeusnaaks',
+        'snaaks',
+        'traan',
+        'vloer',
+        'vreugde'
     ],
     '😂': [
-        'Face with Tears of Joy',
+        'Gesig met trane van vreugde',
         ':lol:',
         'Laughing',
         'Laughing Crying',
         'Laughing Tears',
-        'LOL'
+        'LOL',
+        'emosie',
+        'gelukkig',
+        'gesig',
+        'haha',
+        'hehe',
+        'huil',
+        'lag',
+        'lag hardop',
+        'lag my gat af',
+        'lag uit my maag uit',
+        'lê soos ek lag',
+        'skreeusnaaks',
+        'snaaks',
+        'traan',
+        'vreugde'
     ],
     '🙂': [
-        'Slightly Smiling Face',
+        'Gesig wat effens glimlag',
         ':smile:',
         '::):',
         'Slightly Happy',
-        'This Is Fine'
+        'This Is Fine',
+        'gelukkig',
+        'gesig',
+        'glimlag',
+        'glimlaggend',
+        'skaam glimlag'
     ],
     '🙃': [
-        'Upside-Down Face',
+        'Onderstebo gesig',
         ':upside-down_face:',
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Upside Down Face'
+        'Upside Down Face',
+        'gesig',
+        'glimlag',
+        'hehe',
+        'onderstebo'
     ],
     '😉': [
-        'Winking Face',
+        'Gesig wat knipoog',
         ':winking:',
         ':;):',
         'Wink',
         'Wink Face',
-        'Winky Face'
+        'Winky Face',
+        'flankeer',
+        'gesig',
+        'hartebreker',
+        'knipoog',
+        'sexy',
+        'skuif',
+        'terg'
     ],
     '😊': [
-        'Smiling Face with Smiling Eyes',
+        'Glimlaggende gesig met glimlaggende oë',
         ':smiling_face:',
         ':^^:',
         'Happy Face',
         'Smile',
-        'Smiley Face'
+        'Smiley Face',
+        'bloos',
+        'bly',
+        'gesig',
+        'glimlag',
+        'glimlaggend',
+        'oog',
+        'tevrede'
     ],
     '😇': [
-        'Smiling Face with Halo',
+        'Glimlaggende gesig met stralekrans',
         ':smiling_angel:',
         'Angel',
-        'Halo'
+        'Halo',
+        'Bybel',
+        'engel',
+        'engelagtig',
+        'engele',
+        'fantasie',
+        'gees',
+        'gelukkig',
+        'geseën',
+        'gesig',
+        'glimlag',
+        'onskuldig',
+        'sprokie',
+        'stralekrans',
+        'vreedsaam'
     ],
     '🥰': [
-        'Smiling Face with Hearts',
+        'Glimlaggende gesig met 3 hartjies',
         ':smiling_hearts:',
         'In Love Face',
-        'Smiling Face with Smiling Eyes and Three Hearts'
+        'Smiling Face with Smiling Eyes and Three Hearts',
+        'bewonder',
+        'ek is lief vir jou',
+        'geliefd',
+        'gesiggie',
+        'glimlag',
+        'glimlaggende hartjies',
+        'hart',
+        'hartjie',
+        'hartjies',
+        'liefde',
+        'romanse',
+        'verlief'
     ],
     '😍': [
-        'Smiling Face with Heart-Eyes',
+        'Glimlaggende gesig met hartvormige oë',
         'love',
         ':smiling_heart-eyes:',
         ':smiling_heart_eyes:',
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'ek is lief vir jou',
+        'emosioneel',
+        'gesig',
+        'glimlag',
+        'glimlaggende gesig met hartjiesoë',
+        'hart',
+        'liefde',
+        'oog',
+        'romanse',
+        'romanties',
+        'soentjies',
+        'verlief'
     ],
     '🤩': [
-        'Star-Struck',
+        'Sterre in die oë',
         ':star_eyes:',
         'Excited',
         'Star Eyes',
         'Starry Eyed',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'beswymeld',
+        'gesig',
+        'glimlag',
+        'grynslag',
+        'jislaaik',
+        'oë',
+        'opgewonde',
+        'ster'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'Gesig wat ‘n soentjie blaas',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,109 +328,225 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        '143',
+        'ek bewonder jou',
+        'ek is lief vir jou',
+        'flirteer',
+        'gesig',
+        'hart',
+        'hartjie',
+        'liefde',
+        'minnaar',
+        'mis jou',
+        'môre',
+        'nag',
+        'romanse',
+        'romanties',
+        'soen',
+        'soenery',
+        'soentjies'
     ],
     '😗': [
-        'Kissing Face',
+        'Gesig wat soen',
         'kiss',
         ':kissing_face:',
         '::*:',
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'afspraak',
+        'ek is lief vir jou',
+        'flirteer',
+        'gesig',
+        'liefde',
+        'soen',
+        'soenende gesig',
+        'soenery',
+        'soentjies',
+        'vry'
     ],
     '☺️': [
-        'Smiling Face',
+        'Glimlaggende gesig',
         ':smiling_face:',
         'Happy Face',
         'Smiley Face',
         'Smiling',
-        'White Smiling Face'
+        'White Smiling Face',
+        'gelukkig',
+        'gesig',
+        'glimlag',
+        'glimlaggend',
+        'omlyn',
+        'ontspanne'
     ],
     '😚': [
-        'Kissing Face with Closed Eyes',
+        'Gesig wat soen met toe oë',
         ':kissing_face:',
         'Kiss Face',
-        'Kissy Face'
+        'Kissy Face',
+        'afspraak',
+        'bloos',
+        'drukkies',
+        'ek is lief vir jou',
+        'flirteer',
+        'gesig',
+        'gesluit',
+        'oog',
+        'soen',
+        'toe',
+        'uitgaan'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Gesig wat soen met glimlaggende oë',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Whistling'
+        'Whistling',
+        '143',
+        'afspraak',
+        'ek is lief vir jou',
+        'flirteer',
+        'gesig',
+        'glimlag',
+        'liefde',
+        'nag',
+        'oog',
+        'soen',
+        'soentjies',
+        'toe oë'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Gesig wat heerlike kos geniet',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'geniet',
+        'gesig',
+        'geurige kos',
+        'geurigheid',
+        'glimlag',
+        'heerlik',
+        'honger',
+        'lekker',
+        'lippe aflek',
+        'smaak'
     ],
     '😛': [
-        'Face with Tongue',
+        'Gesig met tong wat uitsteek',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'fantasties',
+        'gaaf',
+        'gesig',
+        'partytjie',
+        'tong',
+        'wonderlik'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Gesig met tong wat uitsteek en wat knipoog',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'dol',
+        'epies',
+        'gek',
+        'gesig',
+        'grap',
+        'knipoog',
+        'laf',
+        'oog',
+        'partytjie',
+        'pret',
+        'snaaks',
+        'snaakse ou',
+        'tong',
+        'verspot'
     ],
     '🤪': [
-        'Zany Face',
+        'Mal gesig',
         ':crazy_face:',
         'Crazy Eyes',
         'Excited',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'dol',
+        'gek oë',
+        'groot',
+        'grootoog',
+        'klein',
+        'oë',
+        'oog'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Gesig met tong wat uitsteek en oë styf toe',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'aaklig',
+        'afgryslik',
+        'gesig',
+        'oog',
+        'smaak',
+        'tong',
+        'wat ook al'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Gesig met geldmond',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'betaal',
+        'geld',
+        'gesig',
+        'mond'
     ],
     '🤗': [
-        'Hugging Face',
+        'Gesig wat drukkie gee',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'drukkie',
+        'drukkie gee',
+        'gesig',
+        'omhels'
     ],
     '🤭': [
-        'Oops',
+        'Gesig met hand oor die mond',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'geheim',
+        'giggel',
+        'giggelend',
+        'oeps',
+        'oepsie',
+        'skielike besef',
+        'skok',
+        'verrassing'
     ],
     '🤫': [
-        'Shh',
+        'Stilmaak gesig',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +554,31 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'gesig',
+        'sjt',
+        'sjuut',
+        'stil',
+        'stilmaak'
     ],
     '🤔': [
-        'What',
+        'Gesig wat dink',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        'dink',
+        'gesig',
+        'ken',
+        'oorweeg',
+        'peins',
+        'wonder'
     ],
     '🤐': [
-        'Zip',
+        'Gesig met ritssluitermond',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +586,261 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'geheim',
+        'gesensor',
+        'gesig',
+        'hou my mond toe',
+        'mond',
+        'ritssluiter',
+        'stilbly',
+        'vertel nie oor nie'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'Gesig met geligte wenkbroue',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'afkeer',
+        'afkeuring',
+        'gesig met geligte wenkbrou',
+        'hmm',
+        'ligte verrassing',
+        'ongeloof',
+        'skepties',
+        'skeptisisme',
+        'verrassing',
+        'wantrou',
+        'wantroue',
+        'wat?'
     ],
     '😐': [
-        'Neutral Face',
+        'Neutrale gesig',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'dis nie snaaks nie',
+        'dood',
+        'gesig',
+        'jaloers',
+        'neutraal',
+        'nie beïndruk nie',
+        'ongelukkig',
+        'ongemaklik',
+        'sleg',
+        'uitdrukkingloos',
+        'wat ook al'
     ],
     '😑': [
-        'Expressionless Face',
+        'Uitdrukkinglose gesig',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'dood',
+        'ernstig',
+        'gesig',
+        'jaloers',
+        'koste',
+        'nie beïndruk nie',
+        'ongelukkig',
+        'ongemaklik',
+        'sleg',
+        'uitdrukkingloos',
+        'wat ook al'
     ],
     '😶': [
-        'Face Without Mouth',
+        'Gesig sonder mond',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'geheim',
+        'gesig',
+        'maak stil',
+        'mond',
+        'mondloos',
+        'ongemaklik',
+        'sprakeloos',
+        'stil',
+        'stilte',
+        'uitdrukkingloos'
     ],
     '😏': [
-        'Smirking Face',
+        'Gesig wat grynslag',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'agtermekaar',
+        'baas',
+        'flirteer',
+        'gesig',
+        'grynslag',
+        'huigelagtig',
+        'huisvriend',
+        'oogknip',
+        'selfvoldane glimlag',
+        'slu',
+        'swierig',
+        'wenkbroue'
     ],
     '😒': [
-        'Unamused Face',
+        'Ontevrede gesig',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'dis nie snaaks nie',
+        'eienaardig',
+        'gesig',
+        'jaloers',
+        'nou maar goed',
+        'ongelukkig',
+        'ontevrede',
+        'verveeld',
+        'vreemd'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Gesig met oë wat rol',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'gesig',
+        'oë',
+        'oë wat rol',
+        'rol',
+        'somber',
+        'ugh',
+        'wat ook al'
     ],
     '😬': [
-        'Grimacing Face',
+        'Grynsende gesig',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'gesig',
+        'glimlag',
+        'grinnik',
+        'grynsend',
+        'niks',
+        'ongemaklik',
+        'tandarts'
     ],
     '🤥': [
-        'Lying Face',
+        'Gesig wat jok',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'gesig',
+        'leuen',
+        'leuenaar',
+        'lieg'
     ],
     '😌': [
-        'Relieved Face',
+        'Verligte gesig',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'gesig',
+        'kalm',
+        'verlig',
+        'vrede',
+        'Zen'
     ],
     '😔': [
-        'Sorry',
+        'Peinsende gesig',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'aaklig',
+        'afgehaal',
+        'dood',
+        'gesig',
+        'hartseer',
+        'het verloor',
+        'peinsend',
+        'teleurgesteld',
+        'verloor',
+        'verveeld'
     ],
     '😪': [
-        'Sleepy Face',
+        'Vaak gesig',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'gesig',
+        'hartseer',
+        'huilend',
+        'moeg',
+        'slaap',
+        'slapend',
+        'slaperige gesig'
     ],
     '🤤': [
-        'Saliva',
+        'Gesig wat kwyl',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'gesig',
+        'kwyl'
     ],
     '😴': [
-        'Sleeping Face',
+        'Gesig wat slaap',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'bed',
+        'bedtoegaantyd',
+        'dut',
+        'gaap',
+        'gesig',
+        'goeie nag',
+        'moeg',
+        'slaap',
+        'slapend',
+        'vaak',
+        'wat ook al'
     ],
     '🥱': [
-        'Yawning Face',
+        'Gapende gesig',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'dut',
+        'gaap',
+        'gesig',
+        'goeienag',
+        'moeg',
+        'naand',
+        'nag',
+        'slaap',
+        'slapenstyd',
+        'slaperig',
+        'vaak',
+        'verveeld',
+        'wat ook al',
+        'watookal',
+        'zzz'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Gesig met mediese masker',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +848,30 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'dermatoloog',
+        'dokter',
+        'gesig',
+        'koud',
+        'masker',
+        'medisyne',
+        'siek',
+        'tandarts'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Gesig met koorspen',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'gesig',
+        'koorspen',
+        'olik',
+        'siek'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Gesig met kopverband',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +879,33 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'beseer',
+        'eina',
+        'gesig',
+        'kopverband',
+        'seer',
+        'verband'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Naar gesig',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'gemeen',
+        'gesig',
+        'kots',
+        'naar',
+        'opgooi',
+        'siek',
+        'voel naar'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Gesig wat opgooi',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +914,628 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'afstootlik',
+        'braak',
+        'gooi op',
+        'naar',
+        'opbring',
+        'opgooi',
+        'siek',
+        'walglik'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Gesig wat nies',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'genies',
+        'gesig',
+        'gesondheid',
+        'griep',
+        'koors',
+        'nies',
+        'siek'
     ],
     '🥵': [
-        'Hot Face',
+        'Warm gesig',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'hitte-uitputting',
+        'hyg',
+        'koorsig',
+        'rooi gesig',
+        'siek',
+        'sterwend',
+        'sweet',
+        'swetend',
+        'tong uitsteek',
+        'warm'
     ],
     '🥶': [
-        'Cold Face',
+        'Koue gesig',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'bou gesig',
+        'gesig',
+        'gevries',
+        'koud',
+        'onder vriespunt',
+        'tande',
+        'vriesbrand',
+        'ysblokkies'
     ],
     '🥴': [
-        'Woozy Face',
+        'Dronk gesig',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'beneweld',
+        'dronk',
+        'dronkerig',
+        'duiselig',
+        'gesuip',
+        'lighoofdig',
+        'onewe oë'
     ],
     '😵': [
-        'Dizzy Face',
+        'Duiselig gesig',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'dood',
+        'dronk',
+        'duiselig',
+        'duiselige gesig',
+        'gesig',
+        'naar',
+        'vaak'
     ],
     '🤯': [
-        'Exploding Head',
+        'Kop wat ontplof',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'geensins',
+        'geskok',
+        'glad nie',
+        'ontplof',
+        'ontploffende kop',
+        'verstom'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Gesig met cowboy-hoed',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'cowgirl',
+        'gesig',
+        'hoed'
     ],
     '🥳': [
-        'Partying Face',
+        'Partytjie gesig',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'gelukkig',
+        'gesig',
+        'hoed',
+        'hoera',
+        'horing',
+        'hou partytjie',
+        'opgewonde',
+        'partytjie',
+        'verjaarsdag',
+        'vier',
+        'viering'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Glimlaggende gesig met sonbril',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Sunglasses'
+        'Sunglasses',
+        'bril',
+        'fantasties',
+        'gesig',
+        'glimlag',
+        'helder',
+        'koel',
+        'ontspanne',
+        'oog',
+        'son',
+        'sonbril'
     ],
     '🤓': [
-        'Nerd Face',
+        'Bleeksielgesig',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'bleeksiel',
+        'bril',
+        'gesig',
+        'ghwar',
+        'japie',
+        'kenner',
+        'slimkop',
+        'sukkelaar',
+        'vrotterd'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Gesig met oogglas',
+        ':face_with_monocle:',
+        'bedompig',
+        'deftig',
+        'elegant',
+        'monokel',
+        'ryk',
+        'welgesteld'
     ],
     '😕': [
-        'Confused Face',
+        'Verwarde gesig',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'beneweld',
+        'ek weet nie',
+        'frons',
+        'gesig',
+        'hartseer',
+        'hm',
+        'jammer',
+        'onseker',
+        'verward',
+        'verwarrend'
     ],
     '😟': [
-        'Worried Face',
+        'Bekommerde gesig',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'bekommerd',
+        'gesig',
+        'gespanne',
+        'hartseer',
+        'kommer',
+        'senuweeagtig',
+        'senuwees',
+        'skoenlappers',
+        'stres',
+        'verras'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Gesig wat effens frons',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'effens fronsende gesig',
+        'frons',
+        'gesig',
+        'hartseer'
     ],
     '☹️': [
-        'Frowning Face',
+        'Gesig wat frons',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'frons',
+        'gefrons',
+        'gesig',
+        'hartseer'
     ],
     '😮': [
-        'Wow',
+        'Gesig met oop mond',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'ek glo jou nie',
+        'gesig',
+        'geskok',
+        'mond',
+        'ongelooflik',
+        'onwerklik',
+        'oop',
+        'simpatie',
+        'vergeet',
+        'verras'
     ],
     '😯': [
-        'Hushed Face',
+        'Gedempte gesig',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'epies',
+        'gedemp',
+        'gesig',
+        'stil',
+        'stomgeslaan',
+        'verbaas',
+        'verras'
     ],
     '😲': [
-        'Shocked Face',
+        'Verstomde gesig',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'geensins',
+        'gesig',
+        'geskok',
+        'glad nie',
+        'hoe nou',
+        'verbaas',
+        'verstom'
     ],
     '😳': [
-        'Flushed Face',
+        'Blosende gesig',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'beïndruk',
+        'blaam',
+        'blosend',
+        'deur die wind',
+        'dis gek',
+        'dood',
+        'gesig',
+        'oefening',
+        'ongeloof',
+        'ongemaklik',
+        'stomgeslaan',
+        'verbysterd'
+    ],
+    '🫪': [
+        'Verwronge gesiggie',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'angstigheid',
+        'geskok',
+        'opgeblasenheid',
+        'paniek',
+        'verbaas',
+        'weerloos'
     ],
     '🥺': [
-        'Pleading Face',
+        'Soebat gesig',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'asseblief',
+        'genade',
+        'gesig',
+        'groot asseblief',
+        'groot oë',
+        'grootoog',
+        'hartseer',
+        'hondjie-ogies',
+        'ontferming',
+        'smeek',
+        'smekend',
+        'soebat',
+        'soebatgesig',
+        'waarom nie?'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Fronsende gesig met oop mond',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'bang',
+        'frons',
+        'gesig',
+        'mond',
+        'onverhoeds betrap',
+        'oop',
+        'skrikkerig',
+        'verrassing',
+        'verskrik',
+        'wat'
     ],
     '😧': [
-        'Anguished Face',
+        'Beangste gesig',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'bang',
+        'beangs',
+        'gesig',
+        'gespanne',
+        'het vergeet',
+        'ongelukkig',
+        'verrassing',
+        'vreesaanjaend',
+        'wat'
     ],
     '😨': [
-        'Scared',
+        'Bang gesig',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'angstig',
+        'bang',
+        'bekommerd',
+        'bevrees',
+        'blaam',
+        'gesig',
+        'vrees'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Gesig met oop mond en koue sweet',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'bang',
+        'blou',
+        'eek',
+        'gejaagd',
+        'gesig',
+        'koud',
+        'mond',
+        'oop',
+        'senuweeagtig',
+        'sweet'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Teleurgestelde maar verligte gesig',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'angstig',
+        'gesig',
+        'hartseer',
+        'ingewikkeld',
+        'nou nou nie',
+        'noue ontkoming',
+        'sjoe',
+        'sweet',
+        'teleurgesteld',
+        'verlig'
     ],
     '😢': [
-        'Crying Face',
+        'Gesig wat huil',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'aaklig',
+        'bedroef',
+        'droewig',
+        'emosioneel',
+        'gesig',
+        'hartseer',
+        'huil',
+        'huilend',
+        'huilende gesig',
+        'ongelukkig',
+        'traan',
+        'treurig'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Gesig wat hard huil',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'gesig',
+        'hard',
+        'hartseer',
+        'huil',
+        'huilend',
+        'ongelukkig',
+        'raas',
+        'traan',
+        'trane'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Gesig wat beangs skree',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'bang',
+        'beangs',
+        'bevrees',
+        'epies',
+        'gesig',
+        'geskok',
+        'Munch',
+        'skree',
+        'skreeuer',
+        'verras',
+        'vrees'
     ],
     '😖': [
-        'Confounded Face',
+        'Oorblufte gesig',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'dronkgeslaan',
+        'gefrustreer',
+        'gesig',
+        'hartseer',
+        'ineenkrimp',
+        'kwaad',
+        'oorbluf',
+        'op hol',
+        'radeloos',
+        'verwar',
+        'woedend'
     ],
     '😣': [
-        'Persevering Face',
+        'Gesig wat vasbyt',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'deurdruk',
+        'druk deur',
+        'fokus',
+        'gesig',
+        'hoofpyn',
+        'konsentrasie',
+        'konsentreer'
     ],
     '😞': [
-        'Disappointed Face',
+        'Teleurgestelde gesig',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'aaklig',
+        'afgehaal',
+        'blaam',
+        'gesig',
+        'hartseer',
+        'misluk',
+        'ongelukkig',
+        'teleurgesteld',
+        'verloor'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Gesig met koue sweet',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'bang',
+        'dit was amper',
+        'emosioneel',
+        'gesig',
+        'hartseer',
+        'kopseer',
+        'koud',
+        'senuweeagtig',
+        'sjoe',
+        'sweet'
     ],
     '😩': [
-        'Weary Face',
+        'Uitgeputte gesig',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'emosioneel',
+        'gesig',
+        'hartseer',
+        'honger',
+        'huilend',
+        'kwaad',
+        'misluk',
+        'moeg',
+        'nee',
+        'ongelukkig',
+        'uitgeput',
+        'vaak'
     ],
     '😫': [
-        'Tired Face',
+        'Moeë gesig',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'emosies',
+        'gesig',
+        'hartseer',
+        'koste',
+        'moeg',
+        'nies',
+        'slapie'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Gesig met stoom uit neus',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'briesend',
+        'emosie',
+        'gesig',
+        'gewen',
+        'kwaad',
+        'neus',
+        'ongelukkig',
+        'stoom',
+        'triomf',
+        'woede',
+        'woedend'
     ],
     '😡': [
-        'Pouting Face',
+        'Pruilende gesig',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'emosioneel',
+        'ergerlik',
+        'gesig',
+        'kwaad',
+        'ongelukkig',
+        'ontsteld',
+        'ontstoke',
+        'pruilend',
+        'rooi',
+        'toorn',
+        'woede',
+        'woedeaanval',
+        'woedend'
     ],
     '😠': [
-        'Angry Face',
+        'Kwaai gesig',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'blameer',
+        'emosioneel',
+        'gefrustreerd',
+        'gesig',
+        'kwaad',
+        'ongelukkig',
+        'ontsteld',
+        'woedebui',
+        'woedend'
     ],
     '🤬': [
-        'Swearing',
+        'Gesig met simbole op mond',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1545,239 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'gesensor',
+        'gesig',
+        'gevloek',
+        'mond',
+        'rasend',
+        'simbole',
+        'swets',
+        'vloek',
+        'woedend'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Glimlaggende gesig met traan',
+        ':smiling_face_with_tear:',
+        'aangedaan',
+        'aangeraak',
+        'dankbaar',
+        'diep geroer',
+        'glimlaggend',
+        'lag met ‘n traan',
+        'traan',
+        'trots',
+        'verlig'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Gesig asem uit',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'asem uit',
+        'blaas',
+        'fluister',
+        'fluit',
+        'glimlag',
+        'kreun',
+        'rook',
+        'snak',
+        'uitasem',
+        'uitgeput',
+        'verlig'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Gesig met spiraaloë',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'beneweld',
+        'dof',
+        'dronkerig',
+        'duiselig',
+        'gehipnotiseer',
+        'goeiste',
+        'moeilikheid',
+        'sjoe',
+        'spiraal',
+        'verward'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Gesig in wolke',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'gesig in die mis',
+        'gesig in die wolke',
+        'kop in die wolke',
+        'vestrooid'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Vermomde gesig',
+        ':disguised_face:',
+        'bril',
+        'gesig',
+        'neus',
+        'onder die dekmantel',
+        'persoon',
+        'snor',
+        'spioen',
+        'vermomming',
+        'wenkbroue'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Gesig wat smelt',
+        ':melting_face:',
+        'haha',
+        'hitte',
+        'sarkasme',
+        'sarkasties',
+        'smelt',
+        'smeltend',
+        'verdwyn',
+        'verleë',
+        'warm'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Gesig met hand oor mond',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'genugtig',
+        'geskok',
+        'ongeloof',
+        'skok',
+        'snak na asem',
+        'stom',
+        'verbaas',
+        'verrassing',
+        'verstom'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Gesiggie met een oog wat loer',
+        ':face_with_peeking_eye:',
+        'bang',
+        'kruip weg',
+        'kyk',
+        'loer',
+        'nuuskierig',
+        'skaam',
+        'verleë'
     ],
     '🫡': [
-        'Saluting Face',
+        'Saluut',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'goed gaan',
+        'ja',
+        'ja meneer',
+        'ja mevrou',
+        'respek',
+        'salueer',
+        'troepe',
+        'voorspoed'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Gesig met stippellyn',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'depressief',
+        'introvert',
+        'onsigbaar',
+        'verberg',
+        'verdwyn',
+        'wat ook al',
+        'wegkruip'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Gesig met dwars mond',
+        ':face_with_diagonal_mouth:',
+        'frustrasie',
+        'gefrustreerd',
+        'onseker',
+        'skepties',
+        'teleurgesteld',
+        'twyfel',
+        'verward',
+        'verwarring',
+        'wat ook al'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Gesig wat wil huil',
+        ':face_holding_back_tears:',
+        'ag',
+        'ag tog',
+        'bewondering',
+        'dankbaar',
+        'dankbaarheid',
+        'hartseer',
+        'huil',
+        'kwaad',
+        'trane van vreugde',
+        'trots',
+        'verleë'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Gesig wat skud',
+        ':shaking_face:',
+        'aardbewing',
+        'gek',
+        'gesig',
+        'paniek',
+        'skok',
+        'skud',
+        'verrassing',
+        'vibreer'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Kop wat horisontaal skud',
+        ':head_shaking_horizontally:',
+        'nee',
+        'skud kop'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Kop wat vertikaal skud',
+        ':head_shaking_vertically:',
+        'ja',
+        'knik'
+    ],
+    '🫩': [
+        'Gesig met sakke onder oë',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'moeg',
+        'slaperig',
+        'uitgeput'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Glimlaggende gesig met horings',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'boos',
+        'duiweltjie',
+        'fantasie',
+        'gesig',
+        'glimlag',
+        'horings',
+        'sprokie'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Duiwel',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,248 +1785,481 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'boos',
+        'demoon',
+        'gesig',
+        'kwaai gesig met horings',
+        'kwelgees',
+        'onnutsig',
+        'rakker',
+        'sprokie'
     ],
     '🤡': [
-        'Clown Face',
+        'Hansworsgesig',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'gesig',
+        'hanswors'
     ],
     '👽': [
-        'Alien',
+        'Buiteruimtelike wese',
         ':alien:',
-        'ET'
+        'ET',
+        'boaards',
+        'boaardse wese',
+        'buiteruimtelik',
+        'fantasie',
+        'gesig',
+        'kreatuur',
+        'monster',
+        'ruimte',
+        'sprokie',
+        'vreemde wese',
+        'vvv'
     ],
     '👾': [
-        'Alien Monster',
+        'Buiteruimtelike monster',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'boaards',
+        'boaardse monster',
+        'boaardse wese',
+        'buiteruimtelik',
+        'buiteruimtelike wese',
+        'fantasie',
+        'gesig',
+        'kreatuur',
+        'monster',
+        'ruimte',
+        'speletjie',
+        'sprokie',
+        'vvv'
     ],
     '🤖': [
-        'Robot',
+        'Robotgesig',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'gesig',
+        'monster',
+        'robot'
     ],
     '👹': [
-        'Ogre',
+        'Mensvreter',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'dierasie',
+        'duiwel',
+        'fantasie',
+        'gesig',
+        'japannees',
+        'kreatuur',
+        'masker',
+        'monster',
+        'sprokie',
+        'vreesaanjaend'
     ],
     '👻': [
-        'Ghost',
+        'Spook',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'fantasie',
+        'gesig',
+        'kreatuur',
+        'laf',
+        'monster',
+        'opgewonde',
+        'skrikaanjaend',
+        'spookgesig',
+        'sprokie'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Kop wat praat',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'gesig',
+        'kop',
+        'praat',
+        'pratend',
+        'silhoeët'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Borssilhoeët',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'borsbeeld',
+        'raaiselagtig',
+        'silhoueët',
+        'skadu'
     ],
     '🫂': [
-        'People Hugging',
+        'Mense wat mekaar druk',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'dankie',
+        'druk',
+        'drukkie',
+        'hallo',
+        'omhels',
+        'omhelsing',
+        'totsiens',
+        'troos',
+        'vriendskap'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Borssilhoeëtte',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'almal',
+        'borsbeeld',
+        'borsbeeldsilhoeëtte',
+        'mense',
+        'profiele',
+        'silhoeëtte',
+        'vriend',
+        'vriende'
     ]
 };
 /*people*/
 emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
-        'Baby',
+        'Baba',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'babas',
+        'jonk',
+        'kinders',
+        'pasgebore',
+        'suigeling',
+        'swanger'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Kind',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'geslag-neutraal',
+        'jeug',
+        'jongmens',
+        'meisie',
+        'seun'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Meisie',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'blink oë',
+        'dame',
+        'diereriem',
+        'dogter',
+        'jonk',
+        'kind',
+        'virgo',
+        'vlegsels'
+    ],
+    '👦{{skin_tone}}': [
+        'Seun',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'jonk',
+        'kind',
+        'kindertuin',
+        'kleuter',
+        'laerskoolkind'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Volwassene',
         ':person:',
         'Gender Neutral Adult',
         'Adult',
-        ':person:'
+        'geslagneutraal',
+        'man',
+        'ongespesifiseerde geslag',
+        'persoon',
+        'vrou'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Bebaarde persoon',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'baard',
+        'bakkebaard',
+        'gesnord',
+        'man',
+        'snor',
+        'wangbaard'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Volwassene: rooi hare',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'geslagneutraal',
+        'man',
+        'ongespesifiseerde geslag',
+        'persoon',
+        'rooi hare',
+        'volwassene',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Volwassene: krulhare',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'geslagneutraal',
+        'krulhare',
+        'man',
+        'ongespesifiseerde geslag',
+        'persoon',
+        'volwassene',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Volwassene: wit hare',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'geslagneutraal',
+        'man',
+        'ongespesifiseerde geslag',
+        'persoon',
+        'volwassene',
+        'vrou',
+        'wit hare'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Volwassene: bles',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'bles',
+        'geslagneutraal',
+        'man',
+        'ongespesifiseerde geslag',
+        'persoon',
+        'volwassene',
+        'vrou'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Persoon met blonde hare',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'blond',
+        'blonde kêrel',
+        'blondekop',
+        'Europeër',
+        'hare',
+        'man',
+        'mens',
+        'ou',
+        'plat bokant'
     ],
     '👨{{skin_tone}}': [
         'Man',
         ':man:',
         'Male',
         'Moustache Man',
-        ':man:'
+        'broer',
+        'kêrel',
+        'seun',
+        'volwassene',
+        'vriend'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Man: baard',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'baard',
+        'man'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Man: rooi hare',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'broer',
+        'kêrel',
+        'man',
+        'rooi hare',
+        'seun',
+        'volwassene',
+        'vriend'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Man: krulhare',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'broer',
+        'kêrel',
+        'krulhare',
+        'man',
+        'seun',
+        'volwassene',
+        'vriend'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Man: wit hare',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'broer',
+        'kêrel',
+        'man',
+        'seun',
+        'volwassene',
+        'vriend',
+        'wit hare'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Man: bles',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'bles',
+        'broer',
+        'kêrel',
+        'man',
+        'seun',
+        'volwassene',
+        'vriend'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Blonde man',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'blond',
+        'hare',
+        'man'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
+        'Vrou',
         ':woman:',
         'Female',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'dame',
+        'volwasse',
+        'vroue'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Vrou: baard',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'baard',
+        'vrou'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Vrou: rooi hare',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'dame',
+        'rooi hare',
+        'volwasse',
+        'vroue'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Vrou: krulhare',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'dame',
+        'krulhare',
+        'volwasse',
+        'vroue'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Vrou: wit hare',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'dame',
+        'volwasse',
+        'vroue',
+        'wit hare'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Vrou: bles',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'bles',
+        'dame',
+        'volwasse',
+        'vroue'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Blondine',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'blond',
+        'blonde vrou',
+        'hare',
+        'vrou'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Ou man',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'bejaarde',
+        'bles',
+        'hare val uit',
+        'man',
+        'ouballie',
+        'oud',
+        'oupa',
+        'wys'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Ou vrou',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +2267,590 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'bejaarde',
+        'ou dame',
+        'ouma',
+        'oumatjie',
+        'oumie',
+        'volwassene',
+        'wyse vrou'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Ouer volwassene',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'bejaarde',
+        'grootouer',
+        'oumens',
+        'volwassene',
+        'wys'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Baba-engel',
         ':baby_angel:',
         'Angel',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'baba',
+        'engel',
+        'engeltjie',
+        'fantasie',
+        'gesig',
+        'heilig',
+        'kerk',
+        'sprokie'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Kersvader',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'Kersfees',
+        'sprokie',
+        'vader',
+        'viering'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Moeder Kersfees',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'Kersfees',
+        'Kersmoeder',
+        'mevrou',
+        'moeder',
+        'viering'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Mx claus',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'Claus',
+        'feestyd',
+        'geseënde Kersfees',
+        'geskenke',
+        'Kersboom',
+        'Kersfees',
+        'Kersvader',
+        'mus',
+        'persoon',
+        'Sinterklaas',
+        'vakansie'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Prins',
         ':price:',
-        ':man:'
+        ':man:',
+        'adel',
+        'adellik',
+        'adelstand',
+        'koninkryk'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'Prinses',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'fantasie',
+        'koningin',
+        'kroon',
+        'sprokie'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Persoon met kroon',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'adel',
+        'koning',
+        'koningin',
+        'koninklik',
+        'kroon',
+        'monarg'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Man met tulband',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'tulband'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Vrou met tulband',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'dra',
+        'tulband',
+        'vrou'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Persoon met tulband',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'dra',
+        'persoon',
+        'tulband'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Man met mus',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'hoed',
+        'kaneelbont',
+        'keps',
+        'man',
+        'man met Chinese mus',
+        'mus'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Vrou met kopdoek',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'bandana',
+        'hiijab',
+        'kopdoek',
+        'mantilla'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Vrou in pak',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'pak',
+        'vrou'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Man in pak',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'man',
+        'pak'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Persoon in pak',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'aandpak',
+        'formeel',
+        'persoon',
+        'troue'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Man met sluier',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'man',
+        'sluier'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Vrou met sluier',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'sluier',
+        'vrou'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Persoon met sluier',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'persoon',
+        'sluier',
+        'troue'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Man wat baba voed',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'baba',
+        'iemand wat baba voed',
+        'man',
+        'pa',
+        'pasgebore',
+        'persoon',
+        'suigeling',
+        'vader',
+        'voedend'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Vrou wat baba voed',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'baba',
+        'borsvoed',
+        'ma',
+        'moeder',
+        'oppasser',
+        'pasgebore baba',
+        'voed',
+        'voeding',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Persoon wat baba voed',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'baba',
+        'borsvoedend',
+        'oppasser',
+        'ouer',
+        'pasgebore baba',
+        'voed',
+        'voeding'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'geveg',
+        'kryger',
+        'oorlog',
+        'persoon',
+        'sluipmoordenaar',
+        'stilletjies',
+        'vaardighede',
+        'vegter',
+        'verberg'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Swanger man',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'maag',
+        'man',
+        'ooreet',
+        'opgeblaas',
+        'swanger',
+        'versadig'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Swanger vrou',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'swanger',
+        'vrou'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Swanger persoon',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'maag',
+        'ooreet',
+        'opgeblaas',
+        'swanger',
+        'swanger vrou',
+        'vol'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Borsvoed',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'baba',
+        'bors',
+        'borsvoeding',
+        'ma soog kind',
+        'voeding'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Manlike superheld',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'goeie',
+        'held',
+        'man',
+        'superkrag'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Vroulike superheld',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'goeie',
+        'held',
+        'heldin',
+        'superkrag'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Superheld',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'goed',
+        'held',
+        'superkrag'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Manlike superskurk',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'boos',
+        'krimineel',
+        'man',
+        'skurk',
+        'superkrag'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Vroulike superskurk',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'boos',
+        'krimineel',
+        'skurk',
+        'superkrag',
+        'vrou'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Superskurk',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'boos',
+        'misdadiger',
+        'skurk',
+        'sleg',
+        'superkrag'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Manlike magus',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'towenaar'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Vroulike magus',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'heks',
+        'towenares'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Magus',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'fantasie',
+        'heks',
+        'oproep',
+        'persoonmagus',
+        'rolspel',
+        'toorder',
+        'towenaar',
+        'towenares',
+        'towerspreuk'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Manlike fee',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Oberon',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Vroulike feetjie',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Tatania'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Feetjie',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'fantasie',
+        'feeverhaal',
+        'mistiek',
+        'mite',
+        'Oberan',
+        'persoonfeetjie',
+        'Puck',
+        'Tatania',
+        'vlerkies'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Manlike vampier',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
         ':man:'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Vroulike vampier',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'lewende dooies'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Vampier',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'bloed',
+        'bonatuurlik',
+        'Dracula',
+        'halloween',
+        'ondooie',
+        'oogtande',
+        'tande',
+        'vreesaanjaend'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Meerman',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'Triton'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Meermin',
         ':mermaid:',
         'Mergirl',
         ':woman:'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Meerpersoon',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'drietand',
+        'feeverhaal',
+        'folklore',
+        'Lorelei',
+        'meerman',
+        'meermin',
+        'meervrou',
+        'onder die see',
+        'sirene',
+        'sprokie'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Manlike elf',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'toweragtig'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Vroulike elf',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'toweragtig'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Elf',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'betowerend',
+        'elwe',
+        'fantasie',
+        'folklore',
+        'mistiek',
+        'mities',
+        'persoonelf',
+        'toweragtig'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Manlike towergees',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'djinn'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Vroulike towergees',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'djinn'
     ],
     '🧞': [
-        'Person Genie',
+        'Towergees',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'djinn',
+        'fantasie',
+        'genie',
+        'mistiek',
+        'mities',
+        'vryf die lampie',
+        'wense'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Manlike speurder',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2860,12 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'speurder',
+        'spioen'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Vroulike speurder',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2875,13 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'speurder',
+        'spioen',
+        'vrou'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Speurder',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2891,2166 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'spioen'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Manlike wag',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'wag'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Vroulike wag',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'Buckingham-paleis',
+        'helm',
+        'Londen',
+        'vrou',
+        'wag'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Gardeoffisier',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'Buckingham-paleis',
+        'gardesoldaat',
+        'helm',
+        'Londen',
+        'wag'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Polisieman',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'polisie',
+        'polisiebeampte'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Polisievrou',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'afgetrek',
+        'boetebessie',
+        'dienaar van die wet',
+        'gereg',
+        'geregsdienaar',
+        'konstabel',
+        'offisier',
+        'polisie',
+        'polisiebeampte',
+        'vrou',
+        'wet'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Polisiebeampte',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'aankeer',
+        'afgetrek',
+        'arresteer',
+        'beampte',
+        'beboet',
+        'onder die dekmantel',
+        'oor',
+        'polisie',
+        'wet'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Brandweerman',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'brandweer',
+        'brandweerwa',
+        'man',
+        'nooddiens'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Brandweervrou',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'brandbestryder',
+        'brandweerwa',
+        'vrou',
+        'vuur'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Brandbestryder',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'brandweerwa',
+        'vuur'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Manlike vlieënier',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'man',
+        'vlieënier',
+        'vliegtuig'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Vroulike vlieënier',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'vlieënier',
+        'vliegtuig',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Vlieënier',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'vliegtuig'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Manlike tegnoloog',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'kodeerder',
+        'man',
+        'ontdekker',
+        'ontwikkelaar',
+        'rekenaar',
+        'sagteware',
+        'tegnoloog'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Vroulike tegnoloog',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'kodeerder',
+        'ontdekker',
+        'ontwikkelaar',
+        'rekenaar',
+        'sagteware',
+        'tegnoloog',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Tegnoloog',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'kodeerder',
+        'ontwikkelaar',
+        'sagteware',
+        'skepper'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Manlike sanger',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'akteur',
+        'man',
+        'rock',
+        'rockster',
+        'sanger',
+        'ster',
+        'vermaaklikheidster'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Vroulike sanger',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'aktrise',
+        'rock',
+        'rockster',
+        'sangeres',
+        'ster',
+        'vermaaklikheidster',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Sanger',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'akteur',
+        'ster',
+        'vermaaklikheidster'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Manlike kunstenaar',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'kunstenaar',
+        'man',
+        'palet'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Vroulike kunstenaar',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'kunstenares',
+        'palet',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Kunstenaar',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'palet'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Manlike bouer',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'konstruksie',
+        'man',
+        'werker'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Vroulike bouer',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'bouer',
+        'helm',
+        'konstruksie',
+        'veiligheidshelm',
+        'vrou',
+        'werk',
+        'werker'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Konstruksiewerker',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'bou',
+        'hardehoed',
+        'herbou',
+        'herstel',
+        'hoed',
+        'konstruksie',
+        'maak reg',
+        'man',
+        'vervorm',
+        'werk',
+        'werker'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Manlike ruimtevaarder',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'man',
+        'ruimte',
+        'ruimtetuig',
+        'ruimtevaarder'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Vroulike ruimtevaarder',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'ruimte',
+        'ruimtetuig',
+        'ruimtevaarder',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Ruimtevaarder',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'ruimtetuig'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Manlike wetenskaplike',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'bioloog',
+        'chemikus',
+        'fisikus',
+        'ingenieur',
+        'man',
+        'wetenskaplike',
+        'wiskundige'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Vroulike wetenskaplike',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'bioloog',
+        'chemikus',
+        'fisikus',
+        'ingenieur',
+        'vrou',
+        'wetenskaplike',
+        'wiskundige'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Wetenskaplike',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'bioloog',
+        'chemikus',
+        'fisikus',
+        'ingenieur'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Manlike kantoorwerker',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'argitek',
+        'besigheid',
+        'bestuurder',
+        'kantoor',
+        'man',
+        'werker',
+        'witboordjie'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Vroulike kantoorwerker',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'argitek',
+        'besigheid',
+        'bestuurder',
+        'kantoor',
+        'vrou',
+        'werker',
+        'witboordjie'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Kantoorwerker',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'argitek',
+        'besigheid',
+        'bestuurder',
+        'witboordjiewerker'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Manlike fabriekswerker',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'fabriek',
+        'industrieel',
+        'man',
+        'montering',
+        'werker'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Vroulike fabriekswerker',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'fabriek',
+        'industrieel',
+        'montering',
+        'vrou',
+        'werker'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Fabriekswerker',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'fabriek',
+        'industrieel',
+        'montering',
+        'werker'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Manlike motorwerktuigkundige',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'ambagsman',
+        'elektrisiën',
+        'loodgieter',
+        'man',
+        'werktuigkundige'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Vroulike motorwerktuigkundige',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'ambagsman',
+        'elektrisiën',
+        'loodgieter',
+        'vrou',
+        'werktuigkundige'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Werktuigkundige',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'elektrisiën',
+        'loodgieter'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Manlike kok',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'kok',
+        'man',
+        'sjef'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Vroulike kok',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'kok',
+        'sjef',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Kok',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'sjef'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Manlike boer',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'beesboer',
+        'boer',
+        'man',
+        'tuinier'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Vroulike boer',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'boer',
+        'boerin',
+        'koringaar',
+        'persoon',
+        'plaas',
+        'tuinier',
+        'veeboer',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Boer',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'tuinier'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Manlike regter',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'hof',
+        'landdros',
+        'magistraat',
+        'man',
+        'regter',
+        'skaal'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Vroulike regter',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'hof',
+        'landdros',
+        'magistraat',
+        'onpartydig',
+        'regter',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Regter',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'regtershammer'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Manlike onderwyser',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'instrukteur',
+        'meneer',
+        'onderwyser',
+        'opvoeder',
+        'professor',
+        'skool'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Vroulike onderwyser',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'instrukteur',
+        'juffrou',
+        'onderwyser',
+        'onderwyseres',
+        'opvoeder',
+        'persoon',
+        'professor',
+        'skool'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Onderwyser',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instrukteur',
+        'professor'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Manlike student',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'gegradueerde',
+        'graad',
+        'gradeplegtigheid',
+        'man',
+        'persoon',
+        'student',
+        'toga'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Vroulike student',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'gegradueerde',
+        'graad',
+        'gradeplegtigheid',
+        'persoon',
+        'student',
+        'toga'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Student',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'graad',
+        'gradeplegtigheid',
+        'gradueer'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Manlike gesondheidswerker',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'dokter',
+        'gesondheidsorg',
+        'man',
+        'medies',
+        'mediese sorg',
+        'mediese werker',
+        'terapeut',
+        'verpleër'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Vroulike gesondheidswerker',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'dokter',
+        'gesondheidsorg',
+        'medies',
+        'mediese sorg',
+        'mediese werker',
+        'terapeut',
+        'verpleegster',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Gesondheidswerker',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'dokter',
+        'gesondheidsorg',
+        'terapeut',
+        'verpleegster',
+        'verpleër'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Man skouerophaal',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'Ek weet nie',
+        'man',
+        'man haal skouers op',
+        'onkunde',
+        'onseker',
+        'onverskillig',
+        'skouers',
+        'twyfel',
+        'wat ook al',
+        'weet nie',
+        'wie weet'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Vrou skouerophaal',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'Ek skat so',
+        'Ek weet nie',
+        'miskien',
+        'onkunde',
+        'onseker',
+        'onverskilligheid',
+        'skouers',
+        'twyfel',
+        'vrou',
+        'vrou haal skouers op',
+        'wat ook al',
+        'weet nie',
+        'wie weet'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Persoon skouerophaal',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'miskien',
+        'ongeërg',
+        'onkunde',
+        'onseker',
+        'persoon',
+        'skat so',
+        'skouerophaal',
+        'skouers',
+        'wat ook al',
+        'weet nie',
+        'wie weet'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Man slaan hand teen voorkop',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'al weer',
+        'gesig',
+        'hand teen voorkop',
+        'moedeloos',
+        'nie al weer nie',
+        'ongeloof',
+        'palm',
+        'sjoe',
+        'skok',
+        'verbystering'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Vrou slaan hand teen voorkop',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'al weer',
+        'gesig',
+        'hand teen voorkop',
+        'moedeloos',
+        'nie al weer nie',
+        'ongeloof',
+        'palm',
+        'sjoe',
+        'skok',
+        'verbystering'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Hand teen voorkop slaan',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'al weer',
+        'gesig',
+        'hand teen voorkop',
+        'moedeloos',
+        'nie al weer nie',
+        'ongeloof',
+        'palm',
+        'sjoe',
+        'skok',
+        'verbystering'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Man buig',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'buig',
+        'gebaar',
+        'guns',
+        'jammer',
+        'man',
+        'verskoning'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Vrou buig',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'apologie',
+        'buig',
+        'guns',
+        'jammer',
+        'mediteer',
+        'persoon wat buig',
+        'smeek',
+        'spyt',
+        'vergewe',
+        'verskoning'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Persoon wat buig',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'apologie',
+        'buig',
+        'guns',
+        'jammer',
+        'mediteer',
+        'smeek',
+        'spyt',
+        'vergewe',
+        'verskoning'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Dowe man',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'doof',
+        'man'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Dowe vrou',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'doof',
+        'vrou'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Dowe persoon',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'doof',
+        'gestremde',
+        'hoor',
+        'oor',
+        'toeganklikheid'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Man wat hand opsteek',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'antwoord',
+        'ek',
+        'ek weet',
+        'gebaar',
+        'hierso',
+        'kies my',
+        'omhoog',
+        'persoon wat hand opsteek',
+        'tot siens',
+        'waai'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Vrou wat hand opsteek',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'groet',
+        'lig hand',
+        'vrou lig hand',
+        'waai'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Persoon wat hand opsteek',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'antwoord',
+        'ek',
+        'ek weet',
+        'gebaar',
+        'hierso',
+        'kies my',
+        'omhoog',
+        'tot siens',
+        'waai'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Man hou hand geknak',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'diva',
+        'hand',
+        'hoor hier',
+        'persoon wat hand geknak hou',
+        'sarkasme',
+        'sarkasties',
+        'skinder',
+        'slap hand',
+        'wat ook al'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Vrou hou hand geknak',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'fooitjie',
+        'hand',
+        'help',
+        'inligting',
+        'skrander',
+        'vrou',
+        'vrou wat hand geknak hou'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Persoon hou hand geknak',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'diva',
+        'hand',
+        'hoor hier',
+        'persoon wat hand geknak hou',
+        'sarkasme',
+        'sarkasties',
+        'skinder',
+        'slap hand',
+        'wat ook al'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Man wys als is goed',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'gebaar',
+        'goed',
+        'hand',
+        'man',
+        'man wys OK',
+        'oefening',
+        'ok',
+        'oukei',
+        'wys goed'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Vrou wys als is goed',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'gebaar',
+        'goed',
+        'hand',
+        'ok',
+        'vrou',
+        'wys goed'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Persoon wys als is goed',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'gebaar',
+        'genugtig',
+        'goed',
+        'hand',
+        'oefening',
+        'ok',
+        'oukei',
+        'vrou wys OK',
+        'wys goed'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Man wys NEE',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'gebaar',
+        'hand',
+        'man',
+        'NEE',
+        'nie',
+        'verbied',
+        'verbode'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Vrou wys NEE',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'gebaar',
+        'hand',
+        'NEE',
+        'nie',
+        'verbied',
+        'vrou'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Persoon wat NEE wys',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        '✅️ gebaar',
+        'hand',
+        'keer',
+        'nee',
+        'persoon wys NEE',
+        'uitsluit',
+        'verbied',
+        'verbode',
+        'wys nee'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Dikbek man',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'dikbek',
+        'dikmond',
+        'gebaar',
+        'man maak dikmond',
+        'pruil',
+        'suur gesig'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Dikbek vrou',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'dikbek',
+        'gebaar'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Dikbek persoon',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'dikbek',
+        'dikbekpersoon',
+        'frons',
+        'gebaar',
+        'kerm',
+        'ontsteld',
+        'persoon pruil',
+        'teleurgesteld',
+        'tuitmond',
+        'vrou pruil'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Man wat frons',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'frons',
+        'gebaar',
+        'knorrig',
+        'ongelukkig',
+        'ontevrede'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Vrou wat frons',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'frons',
+        'gebaar',
+        'ongelukkig'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Persoon wat frons',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'brommerig',
+        'frons',
+        'frustrasie',
+        'gebaar',
+        'gefrustreerd',
+        'ongelukkig',
+        'ontevrede',
+        'ontsteld',
+        'persoon frons',
+        'teleurgesteld',
+        'vrou frons'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Manlike zombie',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'lewende dooies',
+        'wandelende dooies'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Vroulike zombie',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'lewende dooies',
+        'wandelende dooies'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombie',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'apokalips',
+        'gruwel',
+        'Halloween',
+        'lewende dooies',
+        'persoonzombie',
+        'vreesaanjaend',
+        'wandelende dooies'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Man stap',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'stap',
+        'voetganger'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Vrou stap',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'lang treë gee',
+        'loop',
+        'slenter',
+        'slentergang',
+        'stap',
+        'stappie',
+        'voetganger',
+        'wandel',
+        'windmakerige stap'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Voetganger',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'gangetjie',
+        'loop',
+        'loopgang',
+        'man',
+        'pas',
+        'persoon',
+        'stap',
+        'treë',
+        'wandel'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Man stap: kyk na regs',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'kyk',
+        'man stap',
+        'na',
+        'regs',
+        'stap',
+        'voetganger'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Vrou stap: kyk na regs',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'kyk',
+        'lang treë gee',
+        'loop',
+        'na',
+        'regs',
+        'slenter',
+        'slentergang',
+        'stap',
+        'stappie',
+        'voetganger',
+        'vrou stap',
+        'wandel',
+        'windmakerige stap'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Voetganger: kyk na regs',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'gangetjie',
+        'kyk',
+        'loop',
+        'loopgang',
+        'man',
+        'na',
+        'pas',
+        'persoon',
+        'regs',
+        'stap',
+        'treë',
+        'voetganger',
+        'wandel'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Man wat staan',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'man',
+        'staan'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Vrou wat staan',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'staan',
+        'vrou'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Persoon wat staan',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'persoon',
+        'regopstaan',
+        'staan'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Man wat kniel',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'kniel',
+        'man'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Vrou wat kniel',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'kniel',
+        'vrou'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Persoon wat kniel',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'knieë',
+        'kniel',
+        'persoon'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Man wat kniel: kyk na regs',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'kniel',
+        'kyk',
+        'man',
+        'man wat kniel',
+        'na',
+        'regs'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Vrou wat kniel: kyk na regs',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'kniel',
+        'kyk',
+        'na',
+        'regs',
+        'vrou',
+        'vrou wat kniel'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Persoon wat kniel: kyk na regs',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'knieë',
+        'kniel',
+        'kyk',
+        'na',
+        'persoon',
+        'regs'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Man met gidsstok',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'blind',
+        'blinde',
+        'gestremde',
+        'man',
+        'toeganklikheid'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Vrou met gidsstok',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'blind',
+        'blinde',
+        'gestremde',
+        'toeganklikheid',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Persoon met gidsstok',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'blind',
+        'toeganklikheid'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Man met gidsstok: kyk na regs',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'blind',
+        'blinde',
+        'gestremde',
+        'kyk',
+        'man',
+        'man met gidsstok',
+        'na',
+        'regs',
+        'toeganklikheid'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Vrou met gidsstok: kyk na regs',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'blind',
+        'blinde',
+        'gestremde',
+        'kyk',
+        'na',
+        'regs',
+        'toeganklikheid',
+        'vrou',
+        'vrou met gidsstok'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Persoon met gidsstok: kyk na regs',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'blind',
+        'kyk',
+        'na',
+        'persoon met gidsstok',
+        'regs',
+        'toeganklikheid'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Man in motoraangedrewe rolstoel',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'gestremde',
+        'man',
+        'rolstoel',
+        'toeganklikheid',
+        'verlam'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Vrou in motoraangedrewe rolstoel',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'gestremde',
+        'rolstoel',
+        'toeganklikheid',
+        'verlam',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Persoon in motoraangedrewe rolstoel',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'rolstoel',
+        'toeganklikheid'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Man in motoraangedrewe rolstoel: kyk na regs',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'gestremde',
+        'kyk',
+        'man',
+        'man in motoraangedrewe rolstoel',
+        'na',
+        'regs',
+        'rolstoel',
+        'toeganklikheid',
+        'verlam'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Vrou in motoraangedrewe rolstoel: kyk na regs',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'gestremde',
+        'kyk',
+        'na',
+        'regs',
+        'rolstoel',
+        'toeganklikheid',
+        'verlam',
+        'vrou',
+        'vrou in motoraangedrewe rolstoel'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Persoon in motoraangedrewe rolstoel: kyk na regs',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'kyk',
+        'na',
+        'persoon in motoraangedrewe rolstoel',
+        'regs',
+        'rolstoel',
+        'toeganklikheid'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Man in handgedrewe rolstoel',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'handmatig',
+        'man',
+        'rolstoel',
+        'toeganklikheid'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Vrou in handgedrewe rolstoel',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'handmatig',
+        'rolstoel',
+        'toeganklikheid',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Persoon in handgedrewe rolstoel',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'rolstoel',
+        'toeganklikheid'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Man in handgedrewe rolstoel: kyk na regs',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'handmatig',
+        'kyk',
+        'man',
+        'na',
+        'regs',
+        'rolstoel',
+        'toeganklikheid'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Vrou in handgedrewe rolstoel: kyk na regs',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'handmatig',
+        'kyk',
+        'na',
+        'regs',
+        'rolstoel',
+        'toeganklikheid',
+        'vrou'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Persoon in handgedrewe rolstoel: kyk na regs',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'kyk',
+        'na',
+        'persoon in handgedrewe rolstoel',
+        'regs',
+        'rolstoel',
+        'toeganklikheid'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Mans met haasore',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'dansers',
+        'haasoor',
+        'haasore',
+        'mans',
+        'partytjie',
+        'partytjie hou'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Vroue met haasore',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'dansers',
+        'partytjie',
+        'vroue'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Mense met haasore',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'beste vriendinne',
+        'danser',
+        'dubbelganger',
+        'haasore',
+        'hasie',
+        'identies',
+        'paartjie',
+        'partytjie',
+        'partytjietyd',
+        'sielsgenoot',
+        'vroue'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Man in sakepak wat sweef',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'besigheid',
+        'man',
+        'pak',
+        'sake',
+        'sakewêreld'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Man in stoomkamer',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'sauna',
+        'stoomkamer'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Vrou in stoomkamer',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'sauna',
+        'stoomkamer'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Persoon in stoomkamer',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'bederf',
+        'dagspa',
+        'luuks',
+        'ontspan',
+        'sauna',
+        'spa',
+        'stomend',
+        'stoomkamer'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'Man en vrou wat hande vashou',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'beste maats',
+        'beste vriende',
+        'flankeer',
+        'hande vashou',
+        'man',
+        'paartjie',
+        'tweeling',
+        'vriende',
+        'vrou'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'Twee mans wat hande vashou',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'beste maats',
+        'beste vriende',
+        'broers',
+        'flankeer',
+        'hande vashou',
+        'mans',
+        'paartjie',
+        'seuns',
+        'tweeling',
+        'vriende'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'Twee vroue wat hande vashou',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'beste vriendinne',
+        'dogters',
+        'gay',
+        'glbt',
+        'glbtq',
+        'hand',
+        'hande vashou',
+        'lesbies',
+        'lgbt',
+        'lgbtq',
+        'paartjie',
+        'queer',
+        'susters',
+        'vriendskap',
+        'vroue'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'Mense wat hande vashou',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'hand',
+        'hande vashou',
+        'hande vat',
+        'handjies vashou',
+        'hou',
+        'paartjie',
+        'persoon',
+        'vashou'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Gesin: grootmens, volwasse, kind',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'gesin',
+        'kind',
+        'volwassene'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Gesin: man, vrou, seun',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'gesin',
+        'kind',
+        'man',
+        'seun',
+        'vrou'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Gesin: man, vrou, meisie',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'gesin',
+        'kind',
+        'man',
+        'meisie',
+        'vrou'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Gesin: man, man, seun',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'seun'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Gesin: man, man, meisie',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Gesin: vrou, vrou, seun',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'seun',
+        'vrou'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Gesin: vrou, vrou, meisie',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'vrou'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Gesin: grootmens, volwasse, kind, kind',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'gesin',
+        'kind',
+        'volwassene'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Gesin: man, vrou, meisie, seun',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'gesin',
+        'kind',
+        'man',
+        'meisie',
+        'seun',
+        'vrou'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Gesin: man, vrou, seun, seun',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'gesin',
+        'kind',
+        'man',
+        'seun',
+        'vrou'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Gesin: man, vrou, meisie, meisie',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'gesin',
+        'kind',
+        'man',
+        'meisie',
+        'vrou'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Gesin: man, man, meisie, seun',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie',
+        'seun'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Gesin: man, man, seun, seun',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'seun'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Gesin: man, man, meisie, meisie',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Gesin: vrou, vrou, meisie, seun',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'seun',
+        'vrou'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Gesin: vrou, vrou, seun, seun',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'seun',
+        'vrou'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Gesin: vrou, vrou, meisie, meisie',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'vrou'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Gesin: grootmens, kind',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'gesin: grootmens',
+        'kind'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Gesin: man, seun',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'seun'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Gesin: man, meisie',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Gesin: vrou, meisie',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'vrou'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Gesin: man, meisie, meisie',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Gesin: grootmens, kind, kind',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'gesin: grootmens',
+        'kind'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Gesin: man, seun, seun',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'seun'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Gesin: man, meisie, seun',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'gesin',
+        'kind',
+        'man',
+        'meisie',
+        'seun'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Gesin: vrou, seun',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'seun',
+        'vrou'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Gesin: vrou, seun, seun',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'seun',
+        'vrou'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Gesin: vrou, meisie, seun',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'seun',
+        'vrou'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Gesin: vrou, meisie, meisie',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'gesin',
+        'kind',
+        'meisie',
+        'vrou'
+    ],
+    '👪': [
+        'Gesin',
+        ':family:',
+        'Families',
+        'child',
+        'kind'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Paartjie met hartjie',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'ek en jy',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'paartjie',
+        'romanse',
+        'soen'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Paartjie met hartjie: vrou, man',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'ek en jy',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'man',
+        'paartjie',
+        'paartjie met hartjie',
+        'romanse',
+        'soen',
+        'vrou'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Paartjie met hartjie: man, man',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'ek en jy',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'man',
+        'paartjie',
+        'paartjie met hartjie',
+        'romanse',
+        'soen'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Paartjie met hartjie: vrou, vrou',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'ek en jy',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'paartjie',
+        'paartjie met hartjie',
+        'romanse',
+        'soen',
+        'vrou'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Soen',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'afspraak',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'paartjie',
+        'romanse',
+        'uitgaan'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Soen: vrou, man',
+        ':man_and_woman_kissing:',
+        'afspraak',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'man',
+        'paartjie',
+        'romanse',
+        'soen',
+        'uitgaan',
+        'vrou'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Soen: man, man',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'afspraak',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'man',
+        'paartjie',
+        'romanse',
+        'soen',
+        'uitgaan'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Soen: vrou, vrou',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'afspraak',
+        'hartjie',
+        'herinneringsdag',
+        'liefde',
+        'paartjie',
+        'romanse',
+        'soen',
+        'uitgaan',
+        'vrou'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Man kry massering',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'gesig',
+        'gesigmassering',
+        'kopseer',
+        'masseer',
+        'ontspan',
+        'ontspanning',
+        'salon',
+        'spanning',
+        'streel'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Vrou kry massering',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'gesigmassering',
+        'masseer'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Persoon kry massering',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'behandeling',
+        'gesig',
+        'gesigmassering',
+        'hoofpyn',
+        'masseer',
+        'ontspan',
+        'ontspanning',
+        'salon',
+        'spa',
+        'spanning',
+        'streel',
+        'terapie',
+        'vrou kry massering'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Man kry haarsny',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'barbier',
+        'haarkapper',
+        'haarsalon',
+        'haarsny',
+        'hare',
+        'salon',
+        'skoonheid'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Vrou kry haarsny',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'haarsalon',
+        'haarsny',
+        'salon'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Haarsny',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'afsny',
+        'hare',
+        'kosmetologie',
+        'manshaarkapper',
+        'persoon',
+        'salon',
+        'skêr',
+        'skoonheid',
+        'stileer',
+        'versorg'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Persoon in bed',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'bed',
+        'dut',
+        'goeie nag',
+        'hotel',
+        'moeg',
+        'naand',
+        'slaap',
+        'slapenstyd',
+        'vaak',
+        'zz'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Persoon wat bad',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,986 +5061,2041 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bad',
+        'badkuip',
+        'persoon'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trol',
+        ':troll:',
+        'fantasie',
+        'feetjie',
+        'monster',
+        'vertelling'
     ],
     '👺': [
-        'Goblin',
+        'Tokkelos',
         ':goblin:',
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'fantasie',
+        'gemeen',
+        'gesig',
+        'japannees',
+        'kreatuur',
+        'masker',
+        'monster',
+        'sprokie',
+        'trol',
+        'woedend'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'Glimlaggende katgesig met oopmond',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'dier',
+        'gesig',
+        'glimlag',
+        'glimlaggende katgesig met oop mond',
+        'kat',
+        'mond',
+        'oop',
+        'oopmond'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'Grinnikende katgesig met glimlaggende oë',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'dier',
+        'gesig',
+        'glimlag',
+        'grinnik',
+        'kat',
+        'oog'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'Katgesig met trane van vreugde',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'dier',
+        'gesig',
+        'kat',
+        'lag',
+        'laggend',
+        'traan',
+        'vreugde'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'Glimlaggende katgesig met hartvormige oë',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'dier',
+        'gesig',
+        'glimlag',
+        'glimlaggende katgesig met hartjiesoë',
+        'hart',
+        'kat',
+        'liefde',
+        'oog'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'Katgesig met wrang glimlag',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'dier',
+        'gesig',
+        'glimlag',
+        'ironies',
+        'kat',
+        'wrang'
     ],
     '😽': [
-        'Kissing Cat',
+        'Katgesig met geslote oë wat soen',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'dier',
+        'gesig',
+        'kat',
+        'oog',
+        'soen',
+        'soenende katgesig met toe oë'
     ],
     '🙀': [
-        'Weary Cat',
+        'Vermoeide katgesig',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'dier',
+        'gesig',
+        'kat',
+        'o',
+        'skrikkerig',
+        'verbaas'
     ],
     '😿': [
-        'Crying Cat',
+        'Katgesig wat huil',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'dier',
+        'gesig',
+        'hartseer',
+        'huil',
+        'huilend',
+        'kat',
+        'traan'
     ],
     '😾': [
-        'Pouting Cat',
+        'Pruilende katgesig',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'dier',
+        'gesig',
+        'kat',
+        'stuurs'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Sien geen kwaad nie',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'aap',
+        'bang',
+        'boos',
+        'dier',
+        'gebaar',
+        'geen',
+        'geheim',
+        'gesig',
+        'kruip weg',
+        'kwaad',
+        'nie',
+        'sien',
+        'verbode',
+        'vergeet',
+        'verleë'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Hoor geen kwaad nie',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'aap',
+        'boos',
+        'dier',
+        'gebaar',
+        'geen',
+        'geheim',
+        'gesig',
+        'hoor',
+        'hoor-geen-kwaad-nie-apie',
+        'luister',
+        'ore',
+        'sjuut',
+        'verbode'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Praat geen kwaad nie',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'aap',
+        'boos',
+        'dier',
+        'gebaar',
+        'geen',
+        'geheim',
+        'geheimhouding',
+        'gesig',
+        'kwaad',
+        'nee',
+        'oeps',
+        'praat',
+        'praat-geen-kwaad-nie-apie',
+        'stilbly',
+        'verbode'
     ],
     '🐵': [
-        'Monkey Face',
+        'Aapgesig',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'aap',
+        'dier',
+        'gesig',
+        'nuuskierig',
+        'nuuskierige agie',
+        'piesang'
     ],
     '🐒': [
-        'Monkey',
+        'Aap',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'apie',
+        'boomklimmer',
+        'dier',
+        'piesang'
     ],
     '🦍': [
         'Gorilla',
-        ':gorilla:'
+        ':gorilla:',
+        'aap',
+        'dier',
+        'gesig',
+        'groot aap',
+        'oerwoud'
     ],
     '🐶': [
-        'Dog Face',
+        'Hondgesig',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'bewonder',
+        'dier',
+        'gesig',
+        'hond',
+        'hondjie',
+        'hondjies',
+        'troeteldier'
     ],
     '🐕': [
-        'Dog',
+        'Hond',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'dier',
+        'diere',
+        'honde',
+        'troeteldier',
+        'waghond'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'Gidshond',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'blind',
+        'gestremde',
+        'gids',
+        'toeganklikheid'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'Dienshond',
+        ':service_dog:',
+        'blinde',
+        'diens',
+        'hond',
+        'hulp',
+        'toeganklikheid',
+        'werkende hond'
     ],
     '🐩': [
-        'Poodle',
+        'Poedel',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'dier',
+        'hond',
+        'troeteldier',
+        'wollerig'
     ],
     '🐺': [
         'Wolf',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'dier',
+        'gesig',
+        'natuur',
+        'wilde dier',
+        'wolfgesig'
     ],
     '🦊': [
-        'Fox',
+        'Jakkals',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'dier',
+        'gesig',
+        'roofdier',
+        'vos'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Wasbeer',
+        ':raccoon:',
+        'dier',
+        'nuuskierig',
+        'slinks',
+        'soogdier'
     ],
     '🐱': [
-        'Cat Face',
+        'Katgesig',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'dier',
+        'gesig',
+        'kat',
+        'katjie',
+        'kietsie',
+        'troeteldier'
     ],
     '🐈': [
-        'Cat',
+        'Kat',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'dier',
+        'diere',
+        'katjie',
+        'katte',
+        'troeteldier'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'Swart kat',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'dier',
+        'Halloween',
+        'heks',
+        'kat',
+        'katagtig',
+        'miau',
+        'ongelukkig',
+        'swart',
+        'troeteldier'
     ],
     '🦁': [
-        'Lion',
+        'Leeugesig',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'brul',
+        'diereriem',
+        'gesig',
+        'horoskoop',
+        'leeu',
+        'Leo',
+        'maanhare',
+        'safari',
+        'sterk'
     ],
     '🐯': [
-        'Tiger Face',
+        'Tiergesig',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'dier',
+        'gesig',
+        'groot kat',
+        'roofdier',
+        'tier'
     ],
     '🐅': [
-        'Tiger',
+        'Tier',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'dier',
+        'diere',
+        'dieretuin',
+        'groot kat',
+        'oerwoud',
+        'roofdier'
     ],
     '🐆': [
-        'Leopard',
+        'Luiperd',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'dier',
+        'diere',
+        'dieretuin',
+        'groot kat',
+        'roofdier',
+        'wildtuin'
     ],
     '🐴': [
-        'Horse Face',
+        'Perdgesig',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'dier',
+        'dressage',
+        'dressuur',
+        'gesig',
+        'perd',
+        'perdesport',
+        'perdry',
+        'plaas'
     ],
     '🐎': [
-        'Horse',
+        'Perd',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'die July',
+        'die Met',
+        'dier',
+        'perdewedrenne',
+        'plaas',
+        'resiesperd',
+        'ruiter',
+        'weddenskappe',
+        'wedren'
     ],
     '🦄': [
-        'Unicorn',
+        'Eenhoringgesig',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'eenhoring',
+        'fantasie',
+        'gelukbringer',
+        'gesig'
     ],
     '🦓': [
-        'Zebra',
+        'Sebra',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'dier',
+        'gestreepte dier',
+        'streep',
+        'wildsbok'
     ],
     '🦌': [
-        'Deer',
+        'Wildsbok',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'bok',
+        'dier',
+        'gesig',
+        'hert',
+        'takbok'
     ],
     '🐮': [
-        'Cow Face',
+        'Koeigesig',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'bees',
+        'bulk',
+        'dier',
+        'gesig',
+        'koei',
+        'melk',
+        'plaas'
     ],
     '🐂': [
-        'Ox',
+        'Os',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'bul',
+        'dier',
+        'diere',
+        'diereriem',
+        'plaas',
+        'stier',
+        'Taurus'
     ],
     '🐃': [
-        'Water Buffalo',
+        'Waterbuffel',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'buffel',
+        'dier',
+        'diere',
+        'dieretuin',
+        'water'
     ],
     '🐄': [
-        'Cow',
+        'Koei',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'bees',
+        'bulk',
+        'dier',
+        'melk',
+        'plaas',
+        'plaasdier'
     ],
     '🐷': [
-        'Pig Face',
+        'Varkgesig',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'dier',
+        'gesig',
+        'plaas',
+        'spek',
+        'vark',
+        'varkvleis'
     ],
     '🐖': [
-        'Pig',
+        'Vark',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'dier',
+        'diere',
+        'plaas',
+        'sog',
+        'spek',
+        'varkvleis',
+        'vet'
     ],
     '🐗': [
-        'Boar',
+        'Varkbeer',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'beer',
+        'dier',
+        'Game of Thrones',
+        'vark',
+        'wildevark'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Varksnoet',
+        ':pig_nose:',
+        'dier',
+        'gesig',
+        'neus',
+        'plaas',
+        'ruik',
+        'snoet',
+        'vark',
+        'varkneus'
     ],
     '🐏': [
         'Ram',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'Aries',
+        'dier',
+        'diere',
+        'diereriem',
+        'dieretuin',
+        'horings',
+        'horoskoop',
+        'skaap'
     ],
     '🐑': [
-        'Ewe',
+        'Skaapooi',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'dier',
+        'lam',
+        'ooi',
+        'plaas',
+        'skaap',
+        'vroulik',
+        'wol',
+        'wollerig'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'Bok',
+        ':goat:',
+        'boerbok',
+        'Capricorn',
+        'Capricornus',
+        'dier',
+        'diere',
+        'diereriem',
+        'melk',
+        'plaas',
+        'Steenbok'
     ],
     '🐪': [
-        'Camel',
+        'Kameel',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'boggel',
+        'bult',
+        'dier',
+        'dromedaris',
+        'een bult',
+        'eenbultkameel',
+        'skip van die woestyn',
+        'woestyn'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'Kameel met twee boggels',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'boggel',
+        'kameel',
+        'tweebult',
+        'tweebultige kameel',
+        'woestyn'
     ],
     '🦙': [
-        'Llama',
+        'Lama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpakka',
+        'dier',
+        'guanaco',
+        'vikoenja',
+        'wol'
     ],
     '🦒': [
-        'Giraffe',
+        'Kameelperd',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'bok',
+        'kolle',
+        'lang nek',
+        'langbeendier',
+        'wildtuin'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'Olifant',
+        ':elephant:',
+        'dier',
+        'ivoor',
+        'ivoortande',
+        'slurp',
+        'yslik groot'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Renoster',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'bedreigde spesie',
+        'dier',
+        'onwettige jagters',
+        'renosterhoring',
+        'wildstropers'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Seekoei',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'dier',
+        'gevaarlik',
+        'gevaarlike dier',
+        'reusedier',
+        'waterdier'
     ],
     '🐭': [
-        'Mouse Face',
+        'Muisgesig',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'dier',
+        'gesig',
+        'knaagdier',
+        'muis',
+        'troetelmuis'
     ],
     '🐁': [
-        'Mouse',
+        'Muis',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'dier',
+        'huisdier',
+        'knaagdier',
+        'plaagdier',
+        'velddier',
+        'witmuis'
     ],
     '🐀': [
-        'Rat',
+        'Rot',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'dier'
     ],
     '🐹': [
-        'Hamster',
+        'Hamstergesig',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'dier',
+        'gesig',
+        'hamster',
+        'troeteldier'
     ],
     '🐰': [
-        'Rabbit Face',
+        'Haasgesig',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'dier',
+        'gesig',
+        'haas',
+        'hasie',
+        'konyn',
+        'troeteldier'
     ],
     '🐇': [
-        'Rabbit',
+        'Haas',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'dier',
+        'hasie',
+        'konyn',
+        'troeteldier'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Grondeekhoring',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'akkers',
+        'blitsig',
+        'eekhorinkie',
+        'neute',
+        'rats'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Krimpvarkie',
+        ':hedgehog:',
+        'dier',
+        'rolvarkie',
+        'skaam diertjie',
+        'stekelrig',
+        'ystervark'
     ],
     '🦇': [
-        'Bat',
+        'Vlermuis',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'dier',
+        'nagdier',
+        'vampier',
+        'vlieënde soogdier',
+        'vrugtevreter'
     ],
     '🐻': [
-        'Bear',
+        'Beergesig',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'beer',
+        'bruinbeer',
+        'dier',
+        'gesig',
+        'grom',
+        'grysbeer',
+        'heuning'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'Australië',
+        'beer',
+        'beertjie',
+        'diertjie',
+        'Doer Onder',
+        'koalabeertjie'
     ],
     '🐼': [
-        'Panda',
+        'Pandagesig',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'bamboes',
+        'bedreigde spesie',
+        'dier',
+        'dieretuin',
+        'gesig',
+        'panda'
     ],
     '🦘': [
-        'Kangaroo',
+        'Kangaroe',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'Australië',
+        'buideldier',
+        'dier',
+        'kangaroetjie',
+        'spring'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'Ratel',
+        ':badger:',
+        'das',
+        'dier',
+        'heuning',
+        'rateltaai',
+        'verpes'
     ],
     '🦃': [
-        'Turkey',
+        'Kalkoen',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'danksegging',
+        'gulsig eet',
+        'voël'
     ],
     '🐔': [
-        'Chicken',
+        'Hoender',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'dier',
+        'haan',
+        'plaas',
+        'pluimvee',
+        'voël'
     ],
     '🐓': [
-        'Cock',
+        'Haan',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'dier',
+        'diere',
+        'kraai',
+        'plaasdier',
+        'pluimvee',
+        'voël',
+        'voëls'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Kuiken wat uitbroei',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'baba',
+        'dier',
+        'eier',
+        'kuiken',
+        'pluimvee',
+        'uitbroei',
+        'voël'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Eier',
+        ':egg:',
+        'kos',
+        'ontbyt',
+        'proteïene',
+        'voedsel'
     ],
     '🐤': [
-        'Baby Chick',
+        'Babakuiken',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'baba',
+        'dier',
+        'kleintjie',
+        'kuiken',
+        'pluimvee',
+        'voël'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Kuiken wat vorentoe kyk',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'baba',
+        'dier',
+        'kuiken',
+        'pas uitgebroei',
+        'pluimvee',
+        'voël'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'Voël',
+        ':bird:',
+        'dier',
+        'sosiale diere',
+        'vlerke',
+        'voëlkunde',
+        'waterdier'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pikkewyn',
+        ':penguin:',
+        'Antarktika',
+        'broei aan land',
+        'visjagter',
+        'voël',
+        'watervoël'
     ],
     '🕊️': [
-        'Dove',
+        'Duif',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'olyftakkie',
+        'vlieg',
+        'voël',
+        'vrede'
     ],
     '🦅': [
-        'Eagle',
+        'Arend',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'adelaar',
+        'dier',
+        'jagvoël',
+        'voël'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'Eend',
+        ':Duck:',
+        'dier',
+        'swemvoël',
+        'voël',
+        'watervoël'
     ],
     '🦢': [
-        'Swan',
+        'Swaan',
         ':swan:',
-        ':white:'
+        ':white:',
+        'dier',
+        'lelike eendjie',
+        'swaankuiken',
+        'voël'
     ],
     '🦉': [
-        'Owl',
+        'Uil',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'dier',
+        'oud',
+        'roofvoël',
+        'voël',
+        'wys'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Pou',
+        ':peacock:',
+        'dier',
+        'kleurvol',
+        'mannetjiepou',
+        'mooi voël',
+        'pouhen',
+        'pronkerig',
+        'spoggerig',
+        'trots',
+        'voël'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'Papegaai',
+        ':parrot:',
+        'dier',
+        'praat',
+        'seerower',
+        'voël'
     ],
     '🐸': [
-        'Frog',
+        'Padda',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'dier',
+        'gesig'
     ],
     '🐊': [
-        'Crocodile',
+        'Krokodil',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'dier',
+        'dieretuin',
+        'krokodilplaas',
+        'reptiel',
+        'roofdier',
+        'vleisvreter',
+        'waterdier'
     ],
     '🐢': [
-        'Turtle',
+        'Waterskilpad',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'dier',
+        'moerasskilpad',
+        'skilpad',
+        'waterskilpaaie'
     ],
     '🦎': [
-        'Lizard',
+        'Akkedis',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'dier',
+        'geitjie',
+        'koudbloedig',
+        'rats',
+        'reptiel'
     ],
     '🐍': [
-        'Snake',
+        'Slang',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'adder',
+        'dier',
+        'diereriem',
+        'draer',
+        'horoskoop',
+        'Ophiochus',
+        'Ophiuchus',
+        'Slangdraer'
     ],
     '🐲': [
-        'Dragon Face',
+        'Draakgesig',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'dier',
+        'draak',
+        'fantasie',
+        'gesig',
+        'sprokie'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'Draak',
+        ':dragon:',
+        'Chinees',
+        'dierasie',
+        'ridders',
+        'sprokie',
+        'vuurspuwend'
     ],
     '🦕': [
-        'Sauropod',
+        'Souropode',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'bragiosourus',
+        'brontosourus',
+        'dinosourus',
+        'diplodicus',
+        'diplodocus',
+        'monster'
     ],
     '🦖': [
         'T-Rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinosourus',
+        'jagter',
+        'monster',
+        'tirannosourus',
+        'Tirannosourus Rex',
+        'vleisvreter'
     ],
     '🐳': [
-        'Spouting Whale',
+        'Walvis wat spuit',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'dier',
+        'gesig',
+        'oseaan',
+        'spuit',
+        'spuitende walvis',
+        'strand',
+        'walvis'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'Walvis',
+        ':whale:',
+        'dier',
+        'Jona',
+        'oseaan',
+        'strand'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Dolfyn',
+        ':dolphin:',
+        'dier',
+        'oseaan',
+        'stertvin',
+        'strand',
+        'vin'
+    ],
+    '🫍': [
+        'Moordvis',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'oseaan',
+        'walvis'
     ],
     '🐟': [
-        'Fish',
+        'Vis',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'aandete',
+        'dier',
+        'diereriem',
+        'Pisces',
+        'visse',
+        'visvang'
     ],
     '🐠': [
-        'Tropical Fish',
+        'Tropiese vis',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'dier',
+        'tropies',
+        'vis',
+        'visse'
     ],
     '🐡': [
-        'Blowfish',
+        'Blaasoppie',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'dier',
+        'giftige vis',
+        'oneetbare vis',
+        'vis'
     ],
     '🦈': [
-        'Shark',
+        'Haai',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'dier',
+        'moordvis',
+        'oseaan',
+        'vis'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'Seekat',
+        ':octopus:',
+        'dier',
+        'kreatuur',
+        'oseaan',
+        'weekdier'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Spiraalskulp',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'dier',
+        'kinkhoring',
+        'seeskulp',
+        'skulp',
+        'skulpdier',
+        'spiraal',
+        'strand'
     ],
     '🐌': [
-        'Snail',
+        'Slak',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'dier',
+        'eetbare slak',
+        'escargot',
+        'natuur',
+        'tuin',
+        'weekdier'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'Skoenlapper',
+        ':butterfly:',
+        'fladder',
+        'insek',
+        'mooi',
+        'papie',
+        'wurm'
     ],
     '🐛': [
-        'Bug',
+        'Gogga',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'dier',
+        'insek',
+        'ruspe',
+        'tuin'
     ],
     '🐜': [
-        'Ant',
+        'Mier',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'dier',
+        'harde werker',
+        'insek',
+        'plaag',
+        'tuin'
     ],
     '🐝': [
-        'Honeybee',
+        'Heuningby',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'by',
+        'dier',
+        'heuning',
+        'hommelby',
+        'insek',
+        'lente',
+        'natuur'
     ],
     '🐞': [
-        'Lady Beetle',
+        'Liewenheersbesie',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'besie',
+        'dier',
+        'insek',
+        'kewer',
+        'natuur',
+        'skilpadbesie',
+        'tuin'
     ],
     '🦗': [
-        'Cricket',
+        'Kriek',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'gogga',
+        'grasvreter',
+        'insek',
+        'plaag',
+        'Regvlerkiges',
+        'sprinkaan'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'Spinnekop',
+        ':spider:',
+        'agtpotige',
+        'aragnied',
+        'gogga',
+        'insek',
+        'jagdier',
+        'spinnerak'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Skerpioen',
+        ':scorpion:',
+        'diereriem',
+        'horoskoop',
+        'Scorpius',
+        'sterrebeeld'
     ],
     '🦟': [
-        'Mosquito',
+        'Muskiet',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'byt',
+        'insek',
+        'koors',
+        'malaria',
+        'siekte',
+        'steek',
+        'virus'
     ],
     '🦀': [
-        'Crab',
+        'Krap',
         ':crab:',
-        ':red:'
+        ':red:',
+        'cancer',
+        'diereriem',
+        'horoskoop',
+        'Kreef',
+        'seedier'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Kreef',
+        ':lobster:',
+        'bisk',
+        'bisque',
+        'dier',
+        'kloue',
+        'rooi kreef',
+        'seedier',
+        'seekos',
+        'stert'
     ],
     '🦐': [
-        'Shrimp',
+        'Garnaal',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'klein',
+        'kos',
+        'lekkerny',
+        'skulpvis'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'Inkvis',
+        ':squid:',
+        'calamari',
+        'kos',
+        'mollusk',
+        'pylinkvis',
+        'seekat',
+        'tjokka',
+        'weekdier'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'Oerangoetang',
+        ':orangutan:',
+        'aap',
+        'bobbejaan',
+        'dier',
+        'grootaap',
+        'oerwoud',
+        'orangoetang'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Luidier',
+        ':sloth:',
+        'lui',
+        'luiaard',
+        'stadig',
+        'traag',
+        'traagheid'
     ],
     '🦦': [
         'Otter',
-        ':otter:'
+        ':otter:',
+        'soogdier',
+        'speel',
+        'speels',
+        'visvang',
+        'waterdier'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Muishond',
+        ':skunk:',
+        'skobbejak',
+        'stink',
+        'stinkdier',
+        'stinkerd',
+        'stinkmuishond'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Amerikaanse buffel',
+        ':bison:',
+        'bedreigde spesie',
+        'bison',
+        'buffel',
+        'dier',
+        'grasvreter',
+        'oeros',
+        'soogdier',
+        'trop',
+        'warmbloedig'
     ],
     '🦣': [
-        'Mammoth',
+        'Mammoet',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'groot',
+        'ivoor',
+        'oerdier',
+        'reusedier',
+        'slagtande',
+        'sneeudier',
+        'tande',
+        'uitgestorwe',
+        'wollerig'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'Bewer',
+        ':beaver:',
+        'dam',
+        'dier',
+        'knaag',
+        'knaagdier',
+        'opdam',
+        'soogdier',
+        'tande',
+        'visvreter',
+        'waterlewend'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'Ysbeer',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'arkties',
+        'beer',
+        'wit'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'dier',
+        'dood en begrawe',
+        'groot',
+        'jagdier',
+        'loopvoël',
+        'Mauritius',
+        'morsdood',
+        'uitgestorwe',
+        'voël'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'Rob',
+        ':seal:',
+        'akwarium',
+        'dier',
+        'oseaan',
+        'see',
+        'seedier',
+        'seeleeu',
+        'soogdier',
+        'visvreter',
+        'waterdier'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'Kewer',
+        ':beetle:',
+        'boorkewer',
+        'dier',
+        'dierasie',
+        'gogga',
+        'insek',
+        'landdier',
+        'miskruier',
+        'pes',
+        'plaag'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'Kakkerlak',
+        ':cockroach:',
+        'aasdier',
+        'dier',
+        'gogga',
+        'grillerig',
+        'insek',
+        'kokkerot',
+        'kruipdier',
+        'pes',
+        'skarrel'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'Vlieg',
+        ':fly:',
+        'aasdier',
+        'dier',
+        'huisvlieg',
+        'insek',
+        'lastig',
+        'maaier',
+        'pes',
+        'plaag',
+        'vuil'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'Wurm',
+        ':worm:',
+        'annelied',
+        'bemesting',
+        'blinde dier',
+        'dier',
+        'eierlêend',
+        'eierpakkie',
+        'erdwurm',
+        'gronddier',
+        'parasiet'
     ],
     '🦩': [
-        'Flamingo',
-        ':flamingo:'
+        'Flamink',
+        ':flamingo:',
+        'flambojant',
+        'pienk',
+        'tropies',
+        'watervoël'
     ],
     '🪹': [
-        'Empty Nest',
+        'Leë nes',
         ':empty_nest:',
         'Birds',
-        'Home'
+        'Home',
+        'nes',
+        'nesmaak',
+        'tak',
+        'tuiste',
+        'voëls'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Nes met eiers',
         ':nest_with_eggs:',
         'Birds',
-        'Home'
+        'Home',
+        'eier',
+        'eiers',
+        'nes',
+        'nesmaak',
+        'tak',
+        'voël'
     ],
     '🫏': [
-        'Donkey',
+        'Donkie',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'dier',
+        'esel',
+        'hardkoppig',
+        'muil',
+        'soogdier'
     ],
     '🫎': [
-        'Moose',
+        'Eland',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'bok',
+        'dier',
+        'elandsleer',
+        'elk',
+        'gewei',
+        'horings',
+        'soogdier'
     ],
     '🪿': [
-        'Goose',
+        'Gans',
         ':goose:',
-        ':white:'
+        ':white:',
+        'pluimvee',
+        'snater',
+        'stuitig',
+        'voël'
     ],
     '🪼': [
-        'Jellyfish',
+        'Jellievis',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'angel',
+        'brand',
+        'eina',
+        'jellie',
+        'marien',
+        'marine',
+        'ongewerweld',
+        'oseaan',
+        'plankton',
+        'seelewe',
+        'tentakels'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Swart voël',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'kraai',
+        'krys',
+        'nes',
+        'raaf',
+        'roek',
+        'snawel',
+        'swart',
+        'voël'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Feniks',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'fantasie',
+        'glorie',
+        'hergeboorte',
+        'herontdek',
+        'onsterflik',
+        'opstyging',
+        'reïnkarnasie',
+        'staan op',
+        'transformasie',
+        'vaar op',
+        'vernuwing',
+        'verskyn',
+        'vuurvoël',
+        'wedergeboorte'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Hartjie met pyl',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        '143',
+        'afspraak',
+        'beminlik',
+        'ek is lief vir jou',
+        'emosie',
+        'hartjie',
+        'Kupido',
+        'liefde',
+        'pyl',
+        'romanse',
+        'valentyn'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Hartjie met lint',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Gift Box',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        '143',
+        'emosie',
+        'hartjie',
+        'herdenking',
+        'lief vir jou',
+        'lint',
+        'soentjies',
+        'valentyn',
+        'xoxo'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Sprankelende hartjie',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'ek is lief vir jou',
+        'emosie',
+        'goeie nag',
+        'hart',
+        'oggend',
+        'opgewonde',
+        'skitter',
+        'soentjies',
+        'vonkelend',
+        'xoxo'
     ],
     '💗': [
-        'Growing Heart',
+        'Groeiende hartjie',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'ek is lief vir jou',
+        'emosie',
+        'groei',
+        'groeiend',
+        'hart',
+        'hartklop',
+        'opgewonde',
+        'senuweeagtig',
+        'soentjies',
+        'xoxo'
     ],
     '💓': [
-        'Beating Heart',
+        'Kloppende hartjie',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'ek is lief vir jou',
+        'emosie',
+        'hart',
+        'hartklop',
+        'klop',
+        'kloppend',
+        'liefde',
+        'pols'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Wentelende hartjies',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'bewonder',
+        'draai',
+        'emosie',
+        'hart',
+        'herinneringsdag',
+        'wentel',
+        'wentelend'
     ],
     '💕': [
-        'Two Hearts',
+        'Twee hartjies',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'afspraak',
+        'ek is lief vir jou',
+        'emosie',
+        'hart',
+        'harte',
+        'herinneringsdag',
+        'liefde',
+        'liefhê',
+        'soentjies'
     ],
     '💟': [
-        'Heart Decoration',
+        'Hartversiering',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'emosie',
+        'hart',
+        'hartjie',
+        'pers hart',
+        'wit hart'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Dik hartuitroepteken',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'hartjie',
+        'leesteken',
+        'merk',
+        'swaar',
+        'uitroep'
     ],
     '💔': [
-        'Broken Heart',
+        'Gebroke hartjie',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'alleen',
+        'breek',
+        'emosie',
+        'gebroke',
+        'hart',
+        'hartseer',
+        'verpletter'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Helende hart',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'genees',
+        'gesond',
+        'gesonder',
+        'helend',
+        'herstel',
+        'verbeterend'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Hart wat brand',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'brand',
+        'hart',
+        'heilige hart',
+        'liefde',
+        'wellus'
     ],
     '❤️': [
-        'I Love You',
+        'Rooi hartjie',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'emosie',
+        'hartjie',
+        'liefde',
+        'rooi'
     ],
     '🧡': [
-        'Orange Heart',
+        'Oranje hartjie',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        '143',
+        'hartjie',
+        'oranje'
     ],
     '💛': [
-        'Yellow Heart',
+        'Geel hartjie',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'ek is lief vir jou',
+        'emosie',
+        'geel',
+        'hart',
+        'liefde'
     ],
     '💚': [
-        'Green Heart',
+        'Groen hartjie',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        '143',
+        'emosie',
+        'groen',
+        'hart',
+        'lief jou',
+        'liefde',
+        'romanties'
     ],
     '💙': [
-        'Blue Heart',
+        'Blou hartjie',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        '143',
+        'blou',
+        'emosie',
+        'hart',
+        'lief jou',
+        'liefde',
+        'romanse'
     ],
     '💜': [
-        'Purple Heart',
+        'Pers hartjie',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'boesemvriend',
+        'ek is lief vir jou',
+        'emosie',
+        'hart',
+        'liefde',
+        'pers'
     ],
     '🖤': [
-        'Black Heart',
+        'Swart hartjie',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'boos',
+        'hartjie',
+        'sleg',
+        'swart'
     ],
     '🤍': [
-        'White Heart',
+        'Wit hartjie',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        '143',
+        'hartjie',
+        'wit'
     ],
     '🤎': [
-        'Brown Heart',
+        'Bruin hartjie',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        '143',
+        'bruin',
+        'hartjie'
     ],
     '🩷': [
-        'Pink Heart',
+        'Pienk hart',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'hart',
+        'hartjie',
+        'hou van',
+        'liefde',
+        'oulik',
+        'pienk',
+        'spesiaal'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Ligblou hart',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'groenblou',
+        'hart',
+        'liefde',
+        'ligblou',
+        'oulik',
+        'siaan',
+        'spesiaal'
     ],
     '🩶': [
-        'Grey Heart',
+        'Grys hart',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        '143',
+        'emosie',
+        'grys',
+        'hart',
+        'leikleurig',
+        'liefde',
+        'silwer',
+        'spesiaal'
     ],
     '💯': [
-        'Hundred Points',
+        'Honderd punte',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        'beslis',
+        'boesemvriend',
+        'duidelik',
+        'getrou',
+        'honderd',
+        'huisvriend',
+        'persent',
+        'stem saam',
+        'telling',
+        'vol',
+        'volpunte'
     ],
     '💬': [
-        'Speech Balloon',
+        'Spraakballon',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'aan die tik',
+        'ballon',
+        'borrel',
+        'dialoog',
+        'praat',
+        'SMS',
+        'spraak',
+        'strokie',
+        'strokiesprent',
+        'teks'
     ],
     '💭': [
-        'Thought Balloon',
+        'Dinkballon',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'ballon',
+        'besluite',
+        'borrel',
+        'dagdroom',
+        'dink',
+        'dinkborrel',
+        'dinkwolkie',
+        'drome',
+        'droom',
+        'idee',
+        'strokie',
+        'strokiesprent',
+        'wolk'
     ],
     '💤': [
         'Zzz',
@@ -3592,118 +7104,225 @@ emojis_language[lang][5] = {
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'goeienag',
+        'moeg',
+        'naand',
+        'slaap',
+        'slapend',
+        'strokie',
+        'strokiesprent',
+        'vaak'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Skoppens',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'kaart',
+        'kaartspeletjie',
+        'skoppenskleur',
+        'speelkaarte',
+        'speletjie'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Harte',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'emosie',
+        'hart',
+        'hartens',
+        'hartenskleur',
+        'kaart',
+        'kaartkleur',
+        'liefde',
+        'speletjie'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Diamante',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'diamantkleur',
+        'kaart',
+        'ruit',
+        'ruitens',
+        'speletjie'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Klawers',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'kaart',
+        'klawer',
+        'klawerskleur',
+        'speletjie'
     ],
     '🏧': [
-        'ATM Sign',
+        'OTM-teken',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'bank',
+        'geld',
+        'kontant',
+        'OTM',
+        'outomaties',
+        'teken',
+        'teller'
     ],
     '🎧': [
-        'Headphone',
+        'Oorfoon',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'klank',
+        'koordloos',
+        'musiek',
+        'oorknoppie',
+        'stilte'
     ],
     '🎵': [
-        'Musical Note',
+        'Musieknoot',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'klank',
+        'klassieke musiek',
+        'musiek',
+        'noot'
     ],
     '🎶': [
-        'Musical Notes',
+        'Musieknote',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'klank',
+        'musiek',
+        'noot',
+        'note'
     ],
     '🔔': [
-        'Bell',
+        'Klokkie',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'beier',
+        'geluid',
+        'kerk',
+        'klank',
+        'klok',
+        'pouse'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Klok verbode',
         ':bell_with_slash:',
         'Notifications',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'gedemp',
+        'klank',
+        'klok',
+        'klok met skuinsstreep',
+        'nee',
+        'nie',
+        'stil',
+        'verbied',
+        'verbode'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Luidspreker sag',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'klank',
+        'luidspreker',
+        'luidspreker lae volume',
+        'sag'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Luidspreker medium volume',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'klank',
+        'klankgolf',
+        'luidspreker',
+        'luidspreker aan',
+        'medium',
+        'volume'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Luidspreker hard',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        '3',
+        'drie',
+        'hard',
+        'harde luidspreker',
+        'hardop',
+        'hoë volume',
+        'klank',
+        'luidspreker',
+        'luidspreker hard speel',
+        'musiek',
+        'volume'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Luidspreker af',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'demp',
+        'gedempte luidspreker',
+        'klank',
+        'luidspreker',
+        'stil',
+        'volume'
     ],
     '📢': [
-        'Loudspeaker',
+        'Aankondigingsluidspreker',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'aankondiging',
+        'afkondiging',
+        'afkondigingstelsel',
+        'hard',
+        'klank',
+        'kommunikasie',
+        'luidspreker',
+        'omroepstelsel'
     ],
     '⛔': [
-        'No Entry',
+        'Geen toegang',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'geen',
+        'moenie ingaan nie',
+        'moenie verbyry nie',
+        'nie',
+        'toegang',
+        'verbode',
+        'verkeer'
     ],
     '🚫': [
-        'Prohibited',
+        'Verbode',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +7330,1210 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'geen',
+        'nee',
+        'nie',
+        'rook',
+        'toegang'
     ],
     '🚳': [
-        'No Bicycles',
+        'Fietse verbode',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'fiets',
+        'geen',
+        'geen fietse',
+        'verbode'
     ],
     '🚭': [
-        'No Smoking',
+        'Rook verbode',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'geen',
+        'nie',
+        'rook',
+        'verbied',
+        'verbode'
     ],
     '🚯': [
-        'No Littering',
+        'Moenie rommel strooi nie',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'nee',
+        'nie',
+        'rommel',
+        'rommelstrooi',
+        'verbied',
+        'verbode'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Niedrinkbare water',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'droog',
+        'niedrinkbaar',
+        'verbode',
+        'water'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Voetgangers verbode',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'geen',
+        'geen voetgangers',
+        'nie',
+        'verbied',
+        'verbode',
+        'voetganger'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        'Jonger as agtien verbode',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'agtien',
+        'minderjarig',
+        'nee',
+        'nie',
+        'niemand jonger as agtien nie',
+        'ouderdomsbeperking',
+        'verbode'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Selfone verbode',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'foon',
+        'geen',
+        'nie',
+        'sel',
+        'selfoon',
+        'telefoon',
+        'verbode'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioaktief',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'teken'
     ],
     '☣️': [
-        'Biohazard',
+        'Biogevaar',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'teken'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Pyl na bo',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'noord',
+        'op',
+        'pyl',
+        'pyl wys na bo',
+        'rigting',
+        'windrigting'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Pyl na regs bo',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'noordoos',
+        'pyl',
+        'rigting',
+        'tussen windrigtings'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Pyl na regs',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'oos',
+        'pyl',
+        'regs',
+        'rigting'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Pyl na regs onder',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'pyl',
+        'rigting',
+        'suidoos',
+        'tussen windstreke'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Pyl na onder',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'af',
+        'afpyl',
+        'pyl',
+        'pyl wys ondertoe',
+        'rigting',
+        'suid',
+        'windrigting'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Pyl na links onder',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'pyl',
+        'rigting',
+        'suidwes',
+        'tussen windrigtings'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Pyl na links',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'links',
+        'linkspyl',
+        'pyl',
+        'rigting',
+        'wes'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Pyl na links bo',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'noordwes',
+        'pyl',
+        'rigting',
+        'tussen windrigtings'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Pyl op en af',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'op-af-pyltjie',
+        'pyl',
+        'pyle',
+        'pyltjies',
+        'pyltjiessleutel',
+        'rigtingaanwyser'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Pyl links en regs',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'aanwyser',
+        'links-regs-pyl',
+        'pyl',
+        'pyle',
+        'sleutel',
+        'wyser'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Pyl na regs buig na links',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'es',
+        'haarnaalddraai',
+        'pyl',
+        'skerp draai'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Pyl na links buig na regs',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'blokkie',
+        'blou',
+        'haarnaalddraai',
+        'kennisgewing',
+        'pyl'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Pyl na regs buig op',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'blokkie',
+        'blou',
+        'boontoe',
+        'kennisgewing',
+        'knoppie',
+        'pyl'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Pyl na regs buig af',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'af',
+        'krulpyl na regs onder',
+        'pyl',
+        'pyl na regs krul af'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Kloksgewyse vertikale pyle',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'herlaai',
+        'kloksgewys',
+        'pyl',
+        'regsom',
+        'verfris'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Knoppie vir teenkloksgewyse pyle',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'antikloksgewys',
+        'deja',
+        'knoppie',
+        'pyl',
+        'pyle',
+        'speel terug',
+        'verfris',
+        'vu',
+        'weet'
     ],
     '🔙': [
-        'Back Arrow',
+        'Terugpyl',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'bord',
+        'kennisgewing',
+        'pyl',
+        'terug',
+        'trutoets'
     ],
     '🔚': [
-        'End Arrow',
+        'Eindpyl',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'aanwysing',
+        'einde',
+        'pyl',
+        'speletjie',
+        'teken'
     ],
     '🔛': [
-        'On! Arrow',
+        'Aan!-pyl',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'aan',
+        'aan die gang',
+        'merk',
+        'pyl'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Binnekortpyl',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'binnekort',
+        'goeie genugtig',
+        'gou',
+        'nou-nou terug',
+        'pyl'
     ],
     '🔝': [
-        'Top Arrow',
+        'Toppyl',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'bopunt',
+        'huisvriend',
+        'op',
+        'pyl'
     ],
     '🛐': [
-        'Place of Worship',
+        'Plek van aanbidding',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'aanbidding',
+        'bid',
+        'gebed',
+        'godsdiens',
+        'kniel'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Atoomsimbool',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateïs',
+        'atoom',
+        'simbool'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'godsdiens',
+        'Hindoe',
+        'kultuur',
+        'meditasie'
     ],
     '✡️': [
-        'Star of David',
+        'Dawidster',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'Dawid',
+        'godsdiens',
+        'Jood',
+        'Joods',
+        'Judaïsme',
+        'ster',
+        'Ster van Dawid'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Dharmawiel',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'Boeddhis',
+        'Boeddhisties',
+        'dharma',
+        'godsdiens',
+        'wiel'
     ],
     '☯️': [
-        'Yin Yang',
+        'Jin-jang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'geloof',
+        'jang',
+        'jin',
+        'jinjang',
+        'lewens',
+        'moeilik',
+        'tao',
+        'taoïs',
+        'totaal'
     ],
     '✝️': [
-        'Latin Cross',
+        'Latynse kruis',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'Christelik',
+        'christen',
+        'Christus',
+        'godsdiens',
+        'kruis'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Ortodokse kruis',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'Christelik',
+        'christen',
+        'Christendom',
+        'godsdiens',
+        'kruis'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Ster en sekelmaan',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'godsdiens',
+        'Islam',
+        'moslem',
+        'Ramadan'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Vredesimbool',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'gebreekte kruis',
+        'heling',
+        'vrede',
+        'vreedsaam'
     ],
     '🕎': [
-        'Menorah',
+        'Menora',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'godsdiens',
+        'Joods',
+        'Judaïsme',
+        'kandelaar',
+        'kandelaber',
+        'kershouer',
+        'kroonkandelaar',
+        'sewearmige kandelaar'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Sespuntster met kol',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'fortuin',
+        'Joods',
+        'Judaïsme',
+        'ster'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'geloof',
+        'godsdiens',
+        'Indië',
+        'Oosters',
+        'Pakistan',
+        'religie',
+        'Sikh'
+    ],
+    '⏸️': [
+        'Onderbreekknoppie',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'dubbel',
+        'onderbreek',
+        'pouseer',
+        'pouseerknoppie',
+        'strepe',
+        'wag'
+    ],
+    '⏺️': [
+        'Opneemknoppie',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'blokkie',
+        'blou',
+        'kring',
+        'opneem',
+        'sirkel'
     ],
     '♈': [
-        'Aries',
+        'Ram-sterrebeeld',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'ram'
     ],
     '♉': [
-        'Taurus',
+        'Bul-sterrebeeld',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bul',
+        'diereriem',
+        'horoskoop',
+        'os',
+        'Taurus'
     ],
     '♊': [
-        'Gemini',
+        'Tweeling-sterrebeeld',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'tweeling'
     ],
     '♋': [
-        'Cancer',
+        'Kreef-sterrebeeld',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'krap'
     ],
     '♌': [
-        'Leo',
+        'Leeu-sterrebeeld',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'leeu'
     ],
     '♍': [
-        'Virgo',
+        'Maagd-sterrebeeld',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'Maagd'
     ],
     '♎': [
-        'Libra',
+        'Weegskaal-sterrebeeld',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'balans',
+        'diereriem',
+        'geregtigheid',
+        'horoskoop',
+        'skale',
+        'Weegskaal'
     ],
     '♏': [
-        'Scorpio',
+        'Skerpioen-sterrebeeld',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'skerpioen'
     ],
     '♐': [
-        'Sagittarius',
+        'Boogskutter-sterrebeeld',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'boogskutter',
+        'diereriem',
+        'horoskoop'
     ],
     '♑': [
-        'Capricorn',
+        'Steenbok-sterrebeeld',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'bok',
+        'diereriem',
+        'horoskoop',
+        'Steenbok'
     ],
     '♒': [
-        'Aquarius',
+        'Waterdraer-sterrebeeld',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'draer',
+        'horoskoop',
+        'water',
+        'Waterdraer'
     ],
     '♓': [
-        'Pisces',
+        'Visse-sterrebeeld',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'horoskoop',
+        'vis'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Slangdraer-sterrebeeld',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'diereriem',
+        'draer',
+        'serpent',
+        'slang'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Volgendesnit-knoppie',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'driehoek',
+        'laaste',
+        'pyl',
+        'pyltjie',
+        'volgende',
+        'volgende snit',
+        'volgende snit-knoppie',
+        'volgende toneel',
+        'volgende toneel-knoppie'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Vorigesnit-knoppie',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'driehoek',
+        'eerste',
+        'pyl',
+        'vorige',
+        'vorige snit',
+        'vorige toneel'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Speel-of-onderbreekknoppie',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'driehoek',
+        'onderbreek',
+        'pouse',
+        'pyl',
+        'regs',
+        'speel',
+        'speel-of-pouseerknoppie',
+        'wag'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Skommelsnitteknoppie',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'gekruis',
+        'kruising',
+        'pyle',
+        'skommel',
+        'skommel snitte-knoppie'
     ],
     '🔁': [
-        'Repeat Button',
+        'Herhaalknoppie',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'blokkie',
+        'blou',
+        'herhaal',
+        'kloksgewys',
+        'pyle',
+        'regsom'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Herhaalsnitknoppie',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'een',
+        'een keer',
+        'enkel',
+        'herhaal een maal',
+        'herhaal snit-knoppie',
+        'kloksgewys',
+        'pyl',
+        'pyle'
     ],
     '▶️': [
-        'Play Button',
+        'Speelknoppie',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'driehoek',
+        'pyl',
+        'regs',
+        'speel'
     ],
     '◀️': [
-        'Reverse Button',
+        'Speelterug-knoppie',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'agteruitspeel',
+        'driehoek',
+        'links',
+        'pyl',
+        'terug',
+        'terugspeelknoppie'
     ],
     '🔼': [
-        'Upwards Button',
+        'Opknoppie',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'driehoek',
+        'knoppie',
+        'op',
+        'pyl',
+        'pyltjie'
     ],
     '🔽': [
-        'Downwards Button',
+        'Afknoppie',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'af',
+        'blou',
+        'driehoek',
+        'knoppie',
+        'pyl',
+        'pyltjie'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Spoelvorentoe-knoppie',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dubbel',
+        'dubbele pyltjies',
+        'pyl',
+        'pyltjies',
+        'spoel vorentoe-knoppie',
+        'vinnig',
+        'vorentoe'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Spoelterug-knoppie',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dubbel',
+        'pyl',
+        'spoel terug',
+        'spoel terug-knoppie',
+        'terug',
+        'vinnige terugspoelknoppie'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Vinnig-op-knoppie',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'dubbel',
+        'op',
+        'opwaarts',
+        'pyl',
+        'vinnigopknoppie'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Vinnig-af-knoppie',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'af',
+        'blou',
+        'dubbel',
+        'pyl',
+        'vinnigaf-knoppie'
     ],
     '⏹️': [
-        'Stop Button',
+        'Stopknoppie',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'blok',
+        'blokkie',
+        'blou',
+        'vierkant'
     ],
     '⏏️': [
-        'Eject Button',
+        'Uitskietknoppie',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'uitskiet'
     ],
     '🎦': [
-        'Cinema',
+        'Bioskoop',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'fliek',
+        'kamera',
+        'rolprent',
+        'silwerdoek'
     ],
     '📶': [
-        'Antenna Bars',
+        'Antennastawe',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'antenna',
+        'balk',
+        'balke',
+        'kommunikasie',
+        'sein',
+        'sel',
+        'selfoon',
+        'telefoon'
     ],
     '✖️': [
-        'Multiply',
+        'Maal',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'dik maalteken',
+        'kanselleer',
+        'skrap',
+        'teken',
+        'verkeerd',
+        'vermenigvuldig',
+        'x'
     ],
     '➕': [
         'Plus',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'dik plusteken',
+        'kruis',
+        'rekenkunde',
+        'teken',
+        'wiskunde'
     ],
     '➖': [
         'Minus',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'aandagstreep',
+        'aftrek',
+        'dik minusteken',
+        'rekenkunde',
+        'somme',
+        'teken',
+        'wiskunde'
     ],
     '➗': [
-        'Divide',
+        'Deel',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'dik deelteken',
+        'rekenkunde',
+        'somme',
+        'teken',
+        'verdeling',
+        'wiskunde'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Gelykaanteken',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'antwoord',
+        'gelyk',
+        'gelyk aan',
+        'gelykheid',
+        'wiskunde'
     ],
     '♾️': [
-        'Infinity',
+        'Oneindigheid',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'ongebonde',
+        'universeel',
+        'vir ewig'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Dubbeluitroepteken',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        'boef baf',
+        'dubbele uitroepteken',
+        'leesteken',
+        'teken',
+        'uitroep',
+        'uitroepteken'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Uitroep-vraagteken',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        'interrobang',
+        'leesteken',
+        'merk',
+        'teken',
+        'uitroep',
+        'vraag'
     ],
     '❓': [
-        'Question Mark',
+        'Rooi vraagteken',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        'leesteken',
+        'punktuasie',
+        'teken',
+        'vraag',
+        'vraagteken'
     ],
     '❔': [
-        'White Question Mark',
+        'Wit vraagteken',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '?',
+        'belyn',
+        'buitelyn',
+        'leesteken',
+        'omlyn',
+        'teken',
+        'vraag',
+        'vraagteken'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Rooi uitroepteken',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'leesteken',
+        'merk',
+        'rooi',
+        'uitroepteken'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Wit uitroepteken',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '!',
+        'buitelyn',
+        'leesteken',
+        'merk',
+        'omlyn',
+        'teken',
+        'uitroep'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Hol rooi sirkel',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'groot',
+        'groot swaar sirkel',
+        'o',
+        'rooi',
+        'sirkel'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Merkblokkie met regmerk',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '✓',
+        'afgemerk',
+        'blokkie',
+        'gedoen',
+        'kassie',
+        'regmerk',
+        'stem'
     ],
     '✔️': [
-        'Check Mark',
+        'Regmerk',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        'dik regmerk',
+        'klaar',
+        'merk',
+        'nagesien',
+        'nasien',
+        'reg'
     ],
     '❌': [
-        'Cross Mark',
+        'Kruismerkie',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        'kanselleer',
+        'kruismerk',
+        'maal',
+        'skrap',
+        'verkeerd',
+        'vermenigvuldig',
+        'vermenigvuldiging'
     ],
     '✅': [
-        'Check Mark Button',
+        'Regmerkknoppie',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '✓',
+        'gedoen',
+        'gemerk',
+        'knoppie',
+        'merk',
+        'merkie',
+        'reggemaak',
+        'regmerk',
+        'voltooi'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Kruismerkknoppie',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        'kanselleer',
+        'kruismerkknopie',
+        'maal',
+        'verkeerd',
+        'vermenigvuldig',
+        'vermenigvuldiging'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Knoppiesimbool: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +8541,322 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'knoppiesimbool'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Knoppiesimbool: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'knoppiesimbool'
     ],
     '0️⃣': [
-        'Number 0',
+        'Knoppiesimbool: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'knoppiesimbool',
+        'nul'
     ],
     '1️⃣': [
-        'Number 1',
+        'Knoppiesimbool: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'een',
+        'knoppiesimbool'
     ],
     '2️⃣': [
-        'Number 2',
+        'Knoppiesimbool: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'knoppiesimbool',
+        'twee'
     ],
     '3️⃣': [
-        'Number 3',
+        'Knoppiesimbool: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'drie',
+        'knoppiesimbool'
     ],
     '4️⃣': [
-        'Number 4',
+        'Knoppiesimbool: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'knoppiesimbool',
+        'vier'
     ],
     '5️⃣': [
-        'Number 5',
+        'Knoppiesimbool: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'knoppiesimbool',
+        'vyf'
     ],
     '6️⃣': [
-        'Number 6',
+        'Knoppiesimbool: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'knoppiesimbool',
+        'ses'
     ],
     '7️⃣': [
-        'Number 7',
+        'Knoppiesimbool: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'knoppiesimbool',
+        'sewe'
     ],
     '8️⃣': [
-        'Number 8',
+        'Knoppiesimbool: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'agt',
+        'knoppiesimbool'
     ],
     '9️⃣': [
-        'Number 9',
+        'Knoppiesimbool: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'knoppiesimbool',
+        'nege'
     ],
     '🔟': [
-        'Number 10',
+        'Knoppiesimbool: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'knoppiesimbool'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Invoer- Latynse bokas',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'bokas',
+        'invoer',
+        'invoer Latynse bokas',
+        'Latyn',
+        'letters',
+        'voer Latynse bokas in'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Invoer- Latynse onderkas',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'invoer',
+        'Latyn',
+        'letters',
+        'onderkas'
     ],
     '🔢': [
-        'Input Numbers',
+        'Invoersyfers',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'invoer',
+        'syfers'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Invoersimbole',
         ':input_symbols:',
         'Symbols',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        '〒♪&%',
+        'invoer',
+        'sleutelbord',
+        'sleutels'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Invoer- Latynse letters',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'alfabet',
+        'invoer',
+        'Latyn',
+        'Latyns',
+        'voer Latynse letters in'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'A-knopie (bloedgroep)',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'A',
+        'A-knopie',
+        'bloedgroep',
+        'blokkie',
+        'knopie'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'AB-knopie (bloedgroep)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'AB',
+        'AB-knopie',
+        'bloedgroep',
+        'knopie'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'B-knopie (bloedgroep)',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'B-knopie',
+        'bloedgroep',
+        'knopie',
+        'rooi'
     ],
     '🆑': [
-        'CL Button',
+        'CL-knopie',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'blokkie',
+        'CL',
+        'knoppie',
+        'rooi'
     ],
     '🆒': [
-        'Cool Button',
+        'COOL-knopie',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'goed so',
+        'knopie',
+        'koel',
+        'rustig'
     ],
     '🆓': [
-        'Free Button',
+        'FREE-knopie',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'gratis',
+        'gratisknopie',
+        'knopie'
     ],
     'ℹ️': [
-        'Information',
+        'Inligting',
         ':info_button:',
         'Info',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'hulp',
+        'i',
+        'inligtingbordjie',
+        'kennisgewing'
     ],
     '🆔': [
-        'ID Button',
+        'ID-knopie',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'identiteit',
+        'knopie',
+        'teken'
     ],
     '🆕': [
-        'New Button',
+        'NEW-knopie',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'blokkie',
+        'blou',
+        'nuut',
+        'nuutknopie'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        'O-knopie (bloedgroep)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'bloedgroep',
+        'bloedtoets',
+        'knopie',
+        'O',
+        'O-knopie'
     ],
     '🆗': [
-        'OK Button',
+        'OK-knopie',
         ':ok_button:',
         'OK',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'knoppie',
+        'oukei'
     ],
     '🅿️': [
-        'P Button',
+        'P-knopie',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'knoppie',
+        'P',
+        'parkering'
     ],
     '🆘': [
-        'SOS Button',
+        'SOS-knopie',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +8864,446 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Help',
-        ':red:'
+        ':red:',
+        'knoppie'
     ],
     '🆙': [
-        'Up! Button',
+        'UP!-knopie',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'blokkie',
+        'blou',
+        'merk',
+        'op',
+        'opknopie'
     ],
     '🆚': [
-        'Vs Button',
+        'VS-knopie',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'knoppie',
+        'teen',
+        'vs'
     ],
     '🆖': [
-        'NG Button',
+        'NG-knopie',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'knoppie',
+        'NG'
     ],
     '🔴': [
-        'Red Circle',
+        'Rooi sirkel',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'geometries',
+        'rooi',
+        'sirkel'
     ],
     '🟠': [
-        'Orange Circle',
+        'Oranje sirkel',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'oranje',
+        'sirkel'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Geel sirkel',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'geel',
+        'sirkel'
     ],
     '🟢': [
-        'Green Circle',
+        'Groen sirkel',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'groen',
+        'sirkel'
     ],
     '🔵': [
-        'Blue Circle',
+        'Blou sirkel',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'geometries',
+        'sirkel'
     ],
     '🟣': [
-        'Purple Circle',
+        'Pers sirkel',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'pers',
+        'sirkel'
     ],
     '🟤': [
-        'Brown Circle',
+        'Bruin sirkel',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'bruin',
+        'sirkel'
     ],
     '⚫': [
-        'Black Circle',
+        'Swart sirkel',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'geometries',
+        'sirkel',
+        'swart'
     ],
     '⚪': [
-        'White Circle',
+        'Wit sirkel',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'geometries',
+        'sirkel',
+        'wit'
     ],
     '🟥': [
-        'Red Square',
+        'Rooi vierkant',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'blokkie',
+        'gevaar',
+        'rooi',
+        'vierkant'
     ],
     '🟧': [
-        'Orange Square',
+        'Oranje vierkant',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'oranje',
+        'vierkant'
     ],
     '🟨': [
-        'Yellow Square',
+        'Geel vierkant',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'blokkie',
+        'geel',
+        'vierkant',
+        'warm'
     ],
     '🟩': [
-        'Green Square',
+        'Groen vierkant',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'groen',
+        'vierkant'
     ],
     '🟦': [
-        'Blue Square',
+        'Blou vierkant',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'vierkant'
     ],
     '🟪': [
-        'Purple Square',
+        'Pers vierkant',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'pers',
+        'vierkant'
     ],
     '🟫': [
-        'Brown Square',
+        'Bruin vierkant',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'bruin',
+        'vierkant'
     ],
     '⬛': [
-        'Black Large Square',
+        'Groot swart vierkant',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'geometries',
+        'groot',
+        'swart',
+        'vierkant'
     ],
     '⬜': [
-        'White Large Square',
+        'Groot wit vierkant',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'geometries',
+        'groot',
+        'vierkant',
+        'wit'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Swart mediumvierkant',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'geometries',
+        'medium',
+        'swart',
+        'vierkant'
     ],
     '◻️': [
-        'White Medium Square',
+        'Wit mediumvierkant',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'geometries',
+        'medium',
+        'vierkant',
+        'wit'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Swart mediumklein vierkant',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'geometries',
+        'mediumklein',
+        'swart',
+        'vierkant'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Wit mediumklein vierkant',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'geometries',
+        'mediumklein',
+        'vierkant',
+        'wit'
     ],
     '▪️': [
-        'Black Small Square',
+        'Klein swart vierkant',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'geometries',
+        'klein',
+        'swart',
+        'vierkant'
     ],
     '▫️': [
-        'White Small Square',
+        'Klein wit vierkant',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'geometries',
+        'klein',
+        'vierkant',
+        'wit'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Diamant met ‘n kol',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'diamant',
+        'geometries',
+        'kol',
+        'strokiesprent'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Groot oranje diamant',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'diamant',
+        'geometries',
+        'groot',
+        'oranje'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Groot blou diamant',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'diamant',
+        'geometries',
+        'groot'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Klein oranje diamant',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'diamant',
+        'geometries',
+        'klein',
+        'oranje'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Klein blou diamant',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'blou',
+        'diamant',
+        'geometries',
+        'klein'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Rooi driehoek wat op wys',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'driehoek',
+        'geometries',
+        'gepunt',
+        'op',
+        'rooi'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Rooi driehoek wat af wys',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'af',
+        'driehoek',
+        'geometries',
+        'gepunt',
+        'rooi'
     ],
     '🔳': [
-        'White Square Button',
+        'Wit vierkant-knoppie',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'buitelyn',
+        'geometries',
+        'knoppie',
+        'vierkant',
+        'wit'
     ],
     '🔲': [
-        'Black Square Button',
+        'Swart vierkant-knoppie',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'geometries',
+        'knoppie',
+        'swart',
+        'vierkant'
     ],
     '©️': [
-        'Copyright',
+        'Kopieregmerk',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        'C',
+        'kopiereg'
     ],
     '®️': [
-        'Registered',
+        'Registrasiemerk',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        'geregistreer',
+        'R'
     ],
     '™️': [
-        'Trade Mark',
+        'Handelmerk',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'handel',
+        'handelsmerk',
+        'merk',
+        'TM'
     ],
     '🛅': [
-        'Left Luggage',
+        'Bagasiesluitkas',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'bagasie',
+        'bagasie gelos',
+        'sluitkas',
+        'tas'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Bagasiesaal',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'aangekom',
+        'bagasie',
+        'bagasie opeis',
+        'eis bagasie op',
+        'haal',
+        'nagegaan',
+        'reis',
+        'sakke',
+        'tas',
+        'verpakking',
+        'vliegtuig'
     ],
     '🛃': [
-        'Customs',
+        'Doeane',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'doeanegeld',
+        'hawe',
+        'inspekteer pakkies',
+        'inspekteur',
+        'lughawe',
+        'pakkies'
     ],
     '🛂': [
-        'Passport Control',
+        'Paspoortkontrole',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'beheer',
+        'doeane',
+        'kontrole',
+        'paspoort',
+        'paspoortbeheer',
+        'paspoortbeheerpunt'
     ],
     '🛜': [
-        'Wireless',
+        'Draadloos',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'breëband',
+        'internet',
+        'koordloos',
+        'netwerk',
+        'rekenaar',
+        'roeteerder',
+        'slimfoon'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Drinkbare water',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'drink',
+        'drinkbare',
+        'water'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +9462,2225 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'Liefdesbrief',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'brief',
+        'hartjie',
+        'liefde',
+        'pos',
+        'romanse',
+        'valentyn'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        '"vullis in drom"-teken',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'moenie rommel strooi nie',
+        'rommel',
+        'rommelblik',
+        'vullis',
+        'vullisblik'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Rolstoel-simbool',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'gestremde',
+        'rolstoel',
+        'toegang',
+        'verlamde'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Manskleedkamer',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'kennisgewing',
+        'kleedkamer',
+        'man',
+        'manstoilet',
+        'toilet'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Vrouekleedkamer',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'kleedkamer',
+        'openbare toilet',
+        'ruskamer',
+        'toilet',
+        'vrou'
     ],
     '🚻': [
-        'Restroom',
+        'Kleedkamer',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'dames en here',
+        'groot nood',
+        'noodverligting',
+        'ruskamer',
+        'toilet'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Babasimbool',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'baba',
+        'doekruil',
+        'simbool'
     ],
     '🚾': [
-        'Water Closet',
-        ':wc:',
         'WC',
+        ':wc:',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'kamer',
+        'kleedkamer',
+        'ruskamer',
+        'spoeltoilet',
+        'toilet',
+        'water'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Waarskuwing',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'padteken',
+        'pasop',
+        'uitroepteken',
+        'wees versigtig'
     ],
     '🚸': [
-        'Children Crossing',
+        'Kinders stap oor',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'kind',
+        'kruising',
+        'stap oor',
+        'verkeer',
+        'voetganger'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'Verdofknoppie',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'dof',
+        'dofknoppie',
+        'flou',
+        'helderheid',
+        'laag',
+        'verdof'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'Helderknoppie',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'helder',
+        'helderheid',
+        'lig',
+        'skerp',
+        'skitterend',
+        'son',
+        'ster'
     ],
     '📳': [
-        'Vibration Mode',
+        'Vibrasiemodus',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'foon',
+        'kommunikasie',
+        'mobiel',
+        'modus',
+        'sel',
+        'selfoon',
+        'telefoon',
+        'vibrasie',
+        'vibreer'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Selfoon af',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'af',
+        'foon',
+        'mobiel',
+        'sel',
+        'selfoon',
+        'telefoon'
     ],
     '〰️': [
-        'Wave',
+        'Golfstreep',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'aandagstreep',
+        'golwend',
+        'leesteken'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Wisselkoers',
+        ':currency_exchange:',
+        'bank',
+        'geld',
+        'geldeenheid',
+        'ruil',
+        'wisselkantoor'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Dik dollarteken',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'betaal',
+        'geld',
+        'geldeenheid',
+        'kontant',
+        'miljard',
+        'miljoen',
+        'valuta',
+        'wisselkoers'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Herwinningsimbool',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'besoedeling',
+        'glas',
+        'herwin',
+        'herwinning',
+        'karton',
+        'metaal',
+        'natuur',
+        'plastiek'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Drietandvurkembleem',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'anker',
+        'drie',
+        'drietandvurk',
+        'embleem',
+        'Poseidon',
+        'skip',
+        'vurk',
+        'werktuig'
     ],
     '📛': [
-        'Name Badge',
+        'Naametiket',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'bekendstelling',
+        'etiket',
+        'naam',
+        'tulp'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'Japanse beginnersimbool',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'beginner',
+        'blaar',
+        'chevron',
+        'geel',
+        'groen',
+        'japannees',
+        'Japannese beginnersimbool',
+        'werktuig'
     ],
     '➰': [
-        'Curly Loop',
+        'Krullus',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'krul',
+        'krullerig',
+        'lus'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Dubbelkrullus',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'dubbel',
+        'krul',
+        'krullerig',
+        'lus'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Stembeginteken',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'afwisselingspunt',
+        'deel',
+        'merk'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Agtspeekasterisk',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'agtspeek',
+        'asterisk'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Agtpuntster',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        '*',
+        'agtpunt',
+        'ster'
     ],
     '❇️': [
-        'Sparkle',
+        'Vonkster',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'skitter'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'M in sirkel',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'blou knopie',
+        'm',
+        'sirkel'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Japannese “hier”-knopie',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        '“hier”',
+        'Japannees',
+        'Japannese “hier”-knoppie',
+        'katakana'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Japannese “diensfooi”-knopie',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        '“diensfooi”',
+        'Japannees',
+        'Japannese “diensfooi”-knoppie',
+        'katakana'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Japannese “maandrekening”-knoppie',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        '“maandrekening”',
+        'ideogram',
+        'Japannees',
+        'Japannese “maandrekening”-knopie'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Japannese “nie gratis nie”-knoppie',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        'fooi',
+        'gratis',
+        'ideogram',
+        'Japannees',
+        'knoppie',
+        'nie'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Japannese “gereserveer”-knoppie',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        '“gereserveer”',
+        'ideogram',
+        'Japannees',
+        'Japannese “gereserveer”-knopie'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Japannese “winskopie”-knoppie',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'Japannees',
+        'knoppie',
+        'winskopie'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Japannese “afslag”-knoppie',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        'afslag',
+        'ideogram',
+        'Japannees',
+        'knoppie'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Japannese “gratis”-knoppie',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        '“gratis”',
+        'ideogram',
+        'Japannees',
+        'Japannese “gratis”-knopie'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Japannese “verbode”-knoppie',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        '“verbode”',
+        'ideogram',
+        'Japannees',
+        'Japannese “verbode”-knopie'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Japannese “aanvaarbaar”-knoppie',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        '“aanvaarbaar”',
+        'ideogram',
+        'Japannees',
+        'Japannese “aanvaarbaar”-knopie'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Japannese "aansoek"-knoppie',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        '"aansoek"',
+        'ideogram',
+        'Japannees',
+        'Japannese "aansoek"-knopie'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Japannese "slaagsyfer"-knoppie',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        'geslaag',
+        'ideogram',
+        'Japannees',
+        'knoppie',
+        'punte'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Japannese "vakant"-knoppie',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        'ideogram',
+        'Japannees',
+        'knoppie',
+        'vakature'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Japannese "veels geluk"-knoppie',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        '"veels geluk"',
+        'ideogram',
+        'Japannees'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Japannese "geheim"-knoppie',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        '"geheim"',
+        'ideogram',
+        'Japannees',
+        'Japannese "geheim"-knopie'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Japannese "oop vir besigheid"-knoppie',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        '"oop vir besigheid"',
+        'ideogram',
+        'Japannees',
+        'Japannese "oop vir besigheid"-knopie'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Japannese "geen vakant"-knoppie',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        'geen',
+        'ideograaf',
+        'Japannees',
+        'knoppie',
+        'poste'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'Radioknoppie',
+        ':radio_button:',
+        'geometries',
+        'knoppie',
+        'radio'
     ],
     '🛑': [
-        'Stop Sign',
+        'Stopteken',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'agthoekig',
+        'gevaar',
+        'rooi',
+        'stop',
+        'teken'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'Mediese simbool',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'eskulaap',
+        'medisyne',
+        'personeel'
     ],
     '🛗': [
-        'Elevator',
+        'Hysbak',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'afsak',
+        'hys',
+        'hyser',
+        'lig',
+        'neerdaal',
+        'oplig',
+        'opstyg',
+        'toeganklikheid',
+        'vervoer'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'Transgendersimbool',
+        ':transgender_sign:',
+        'transgender'
     ],
     '♂️': [
-        'Male Sign',
+        'Manlik-teken',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'manlik'
     ],
     '♀️': [
-        'Female Sign',
+        'Vroulik-teken',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'vroulik'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'Druiwe',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'Dionusos',
+        'druif',
+        'plant',
+        'vrug',
+        'vrugte',
+        'wyn',
+        'wynplaas'
     ],
     '🍈': [
-        'Melon',
+        'Spanspek',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'plant',
+        'soet vrug',
+        'somervrug',
+        'vrug',
+        'vrugteslaai'
     ],
     '🍉': [
-        'Watermelon',
+        'Waatlemoen',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'plant',
+        'soet',
+        'somer',
+        'vrug'
     ],
     '🍊': [
-        'Tangerine',
+        'Nartjie',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'boom',
+        'lemoen',
+        'oranje',
+        'plant',
+        'sitrus',
+        'Vitamien C',
+        'vrug',
+        'winter',
+        'wintervrug'
     ],
     '🍋': [
-        'Lemon',
+        'Suurlemoen',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'boom',
+        'plant',
+        'sitrus',
+        'suur',
+        'vrug'
     ],
     '🍌': [
-        'Banana',
+        'Piesang',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'kalium',
+        'piesangboom',
+        'plant',
+        'vrug'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'Pynappel',
+        ':pineapple:',
+        'plant',
+        'subtropies',
+        'tropies',
+        'vrug'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'gladdejan',
+        'kos',
+        'skommeldrankie',
+        'tropies',
+        'tropiese vrug',
+        'vrug',
+        'vrugte'
     ],
     '🍎': [
-        'Red Apple',
+        'Rooi appel',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'appel',
+        'boom',
+        'dieet',
+        'gesondheid',
+        'kos',
+        'plant',
+        'rooi',
+        'ryp',
+        'vrug'
     ],
     '🍏': [
-        'Green Apple',
+        'Groen appel',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'appel',
+        'boom',
+        'groen',
+        'plant',
+        'vrug'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'Peer',
+        ':pear:',
+        'peerboom',
+        'plant',
+        'somervrug',
+        'vrug'
     ],
     '🍑': [
-        'Peach',
+        'Perske',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'boom',
+        'plant',
+        'sappig',
+        'soet',
+        'somervrug',
+        'vrug'
     ],
     '🍒': [
-        'Cherries',
+        'Kersies',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'boom',
+        'kersie',
+        'plant',
+        'soet',
+        'steenvrug',
+        'vrug',
+        'vrugte'
     ],
     '🍓': [
-        'Strawberry',
+        'Aarbei',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'bessie',
+        'plant',
+        'somervrug',
+        'vitamien C',
+        'vrug'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'Kiwivrug',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'kos',
+        'vitamien C',
+        'vrug',
+        'vrugteslaai'
     ],
     '🍅': [
-        'Tomato',
+        'Tamatie',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'groente',
+        'kos',
+        'plant',
+        'voedsel',
+        'vrug'
     ],
     '🥥': [
-        'Coconut',
+        'Kokosneut',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'palm',
+        'palmboom',
+        'piña colada',
+        'skemerkelkie',
+        'vrug'
     ],
     '🥑': [
-        'Avocado',
+        'Avokado',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'avokadoboom',
+        'kos',
+        'proteïene',
+        'vrug'
     ],
     '🍆': [
-        'Eggplant',
+        'Eiervrug',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'brinjal',
+        'groente',
+        'kos',
+        'plant'
     ],
     '🥔': [
-        'Potato',
+        'Aartappel',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'gebraaide aartappels',
+        'groente',
+        'kapokaartappels',
+        'kos',
+        'skyfies',
+        'stysel'
     ],
     '🥕': [
-        'Carrot',
+        'Wortel',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'bredie',
+        'gekookte wortels',
+        'groente',
+        'kos',
+        'wortelslaai'
     ],
     '🌽': [
-        'Ear of Corn',
+        'Mielie',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'gewasse',
+        'mielie-oes',
+        'mieliekop',
+        'mielies',
+        'oeste',
+        'pitte',
+        'plaas',
+        'plant',
+        'stronk'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'Brandrissie',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'brand',
+        'branderig',
+        'groente',
+        'kerrie',
+        'noedels',
+        'plant',
+        'rissie',
+        'warm'
     ],
     '🥒': [
-        'Cucumber',
+        'Komkommer',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'agurkie',
+        'groente',
+        'kos',
+        'piekels'
     ],
     '🥬': [
-        'Leafy Green',
+        'Groen blare',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'blaarslaai',
+        'burgers',
+        'kool',
+        'koolsop',
+        'krulkool',
+        'slaai',
+        'weikool'
     ],
     '🥦': [
         'Broccoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'gesonde kos',
+        'groente',
+        'koolspruit',
+        'wilde kool',
+        'wildekool'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Lemmetjie',
         ':lime:',
-        ':green:'
+        ':green:',
+        'drankie',
+        'prikkelend',
+        'sap',
+        'sitrus',
+        'skemerkelkie',
+        'suur',
+        'tequila',
+        'tropies',
+        'verfrissend',
+        'vrug'
+    ],
+    '🫜': [
+        'Wortelgroente',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'groente',
+        'raap',
+        'tuin',
+        'wortel'
     ],
     '🍄': [
-        'Mushroom',
+        'Sampioen',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'giftig',
+        'kos',
+        'paddastoel',
+        'plant',
+        'spore',
+        'swam'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Bruin sampioen',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'fungus',
+        'groente',
+        'kos',
+        'natuur',
+        'pizza',
+        'spore',
+        'swam',
+        'truffel',
+        'vegetaries'
     ],
     '🥜': [
-        'Peanuts',
+        'Grondboontjies',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'groente',
+        'grondboontjie',
+        'kos',
+        'neute',
+        'peule',
+        'proteïene'
     ],
     '🌰': [
-        'Chestnut',
+        'Kastaiing',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'amandel',
+        'geroosterde kastaiings',
+        'kastaiingboom',
+        'plant'
     ],
     '🍞': [
-        'Bread',
+        'Brood',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'graan',
+        'koolhidrate',
+        'koring',
+        'kos',
+        'restaurant',
+        'roosterbrood',
+        'sny'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'brood',
+        'frankryk',
+        'Franse rolletjie',
+        'kos',
+        'rolletjie',
+        'sekelrolletjie'
     ],
     '🥖': [
-        'Baguette Bread',
+        'Baguette',
         ':baguette_bread:',
         'French Bread',
-        'Baguette',
-        ':brown:'
+        ':brown:',
+        'brood',
+        'frankryk',
+        'Franse brood',
+        'Franse kos',
+        'kos'
     ],
     '🥨': [
         'Pretzel',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'gevleg',
+        'knibbel',
+        'kronkelend',
+        'southappie',
+        'versnapering'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'bakkery',
+        'broodjie',
+        'broodsmeer',
+        'ontbyt',
+        'smeersel'
     ],
     '🥞': [
-        'Pancakes',
+        'Pannekoeke',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'crêpe',
+        'dik pannekoek',
+        'kos',
+        'ontbytkos',
+        'pannekoek',
+        'plaatkoekie',
+        'plaatkoekies'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'Kaaswiggie',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'kaas',
+        'kaswig',
+        'proteïene',
+        'suiwel',
+        'suiwelproduk'
     ],
     '🍖': [
-        'Meat on Bone',
+        'Vleis aan been',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'been',
+        'braai',
+        'sop',
+        'vleis'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Pluimveeboudjie',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'been',
+        'boudjie',
+        'hoender',
+        'honger',
+        'kalkoen',
+        'pluimvee'
     ],
     '🥩': [
-        'Cut of Meat',
+        'Vleissnit',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'rooivleis',
+        'skaaptjop',
+        'tjop',
+        'varktjop',
+        'vleis'
     ],
     '🥓': [
-        'Bacon',
+        'Spek',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'gerookte vleis',
+        'kos',
+        'ontbyt',
+        'varkvleis',
+        'vleis'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'eet',
+        'honger',
+        'kitskos',
+        'kos',
+        'wegneemete'
     ],
     '🍟': [
-        'French Fries',
+        'Aartappelskyfies',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'aartappel',
+        'kos',
+        'skyfies',
+        'slaptjips',
+        'tjips',
+        'wegneemete'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'honger',
+        'kaas',
+        'kos',
+        'salami',
+        'skyf',
+        'sny pizza'
     ],
     '🌭': [
-        'Hot Dog',
+        'Worsbroodjie',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'brood',
+        'frankfurter',
+        'frankfurtworsie',
+        'knakworsie',
+        'kos',
+        'rolletjie',
+        'wors',
+        'worsrolletjie'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Toebroodjie',
+        ':sandwich:',
+        'brood',
+        'eet',
+        'ete',
+        'kitskos',
+        'pousekos',
+        'wegneemete'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'kos',
+        'meksikaans',
+        'pikant',
+        'rissies',
+        'wegneemete'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'kos',
+        'meksikaans',
+        'Meksikaanse kos',
+        'wegneemete'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'Wrap',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'bunny chow',
+        'falafel',
+        'kebabs',
+        'kos',
+        'opgestop',
+        'platbrood',
+        'vleisbroodjie'
     ],
     '🍳': [
-        'Cooking',
+        'Gebakte eier in pan',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'bak',
+        'braai',
+        'brekfis',
+        'eier',
+        'kook',
+        'net aan een kant gebak',
+        'ontbyt',
+        'pan',
+        'restaurant'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'Vlak pan met kos',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'kasserol',
+        'kos',
+        'oondgereg',
+        'pan',
+        'vlak',
+        'voedsel'
     ],
     '🍲': [
-        'Pot of Food',
+        '‘n pot kos',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'bak',
+        'bredie',
+        'kastrol',
+        'kos',
+        'pot',
+        'pot vol kos',
+        'sop'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'Bakkie met lepel',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'conjee',
+        'graankos',
+        'hawermout',
+        'mieliepap',
+        'ontbyt',
+        'ontbytgraan',
+        'pap',
+        'ryswater'
     ],
     '🥗': [
-        'Green Salad',
+        'Groenslaai',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'blaarslaai',
+        'dieet',
+        'gesonde kos',
+        'kos',
+        'slaai'
     ],
     '🍿': [
-        'Popcorn',
+        'Springmielies',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'bioskoop',
+        'fliek',
+        'happie',
+        'versnapering'
     ],
     '🧂': [
-        'Salt',
+        'Sout',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'geur',
+        'omgekrap',
+        'raserny',
+        'skudder',
+        'smaak',
+        'smaakmiddel',
+        'souterig'
     ],
     '🥫': [
-        'Canned Food',
+        'Geblikte kos',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'blik',
+        'blikkieskos',
+        'gepreserveerde kos',
+        'kampeer',
+        'noodvoorraad',
+        'preserveer',
+        'voorraad'
     ],
     '🍱': [
-        'Bento Box',
+        'Bentoboks',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'bento',
+        'boks',
+        'kos',
+        'wegneemete'
     ],
     '🍘': [
-        'Rice Cracker',
+        'Rysbeskuitjie',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'beskuitjie',
+        'kos',
+        'kraakbeskuitjie',
+        'rys'
     ],
     '🍙': [
-        'Rice Ball',
+        'Rysbal',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'bal',
+        'japannees',
+        'kos',
+        'rys'
     ],
     '🍚': [
-        'Cooked Rice',
+        'Gekookte rys',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'bakkie rys',
+        'ete',
+        'kook',
+        'kos',
+        'rys'
     ],
     '🍛': [
-        'Curry Rice',
+        'Kerrierys',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'kerrie',
+        'kos',
+        'naanbrood',
+        'rissies',
+        'roetie',
+        'rys'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'Stomende bak',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'bak',
+        'eetstokkies',
+        'kos',
+        'noedel',
+        'noedels',
+        'sop',
+        'stomend',
+        'stomende bakkie',
+        'stoom'
     ],
     '🍝': [
         'Spaghetti',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'frikkadelle',
+        'Italiaans',
+        'kos',
+        'restaurant'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'Gebraaide patat',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'braai',
+        'gebakte patat',
+        'gerooster',
+        'geroosterde patat',
+        'kos',
+        'patat',
+        'soet'
     ],
     '🍢': [
         'Oden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'kos',
+        'restaurant',
+        'seekos',
+        'sosatie',
+        'sosatiepen',
+        'stokkie'
     ],
     '🍣': [
-        'Sushi',
+        'Soesji',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'kos',
+        'rys',
+        'vis',
+        'wegneemete'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'Gebraaide garnaal',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'braai',
+        'garnaal',
+        'gebraai',
+        'kos',
+        'krewel',
+        'tempoera'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'Viskoekie met spiraal',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'koekie',
+        'kos',
+        'pastei',
+        'restaurant',
+        'spiraal',
+        'vis'
     ],
     '🥮': [
-        'Moon Cake',
+        'Maankoek',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'fees',
+        'herfs',
+        'vrolikheid',
+        'yuèbǐng'
     ],
     '🍡': [
         'Dango',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'japannees',
+        'kos',
+        'lekker',
+        'nagereg',
+        'soet',
+        'sosatie',
+        'sosatiepen',
+        'stokkie'
     ],
     '🥟': [
-        'Dumpling',
+        'Kluitjie',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'jiaozi',
+        'toevoupasteitjie'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Fortuinkoekie',
+        ':fortune_cookie:',
+        'gelukskoekie',
+        'koekie',
+        'profesie',
+        'voorspelling'
     ],
     '🥡': [
-        'Takeout Box',
+        'Wegneemeteboks',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'afgelewerde kos',
+        'eetstokkies',
+        'oesterboks',
+        'toevouwegneemboks',
+        'wegneemete'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'Sagte roomys',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'draairoomys',
+        'kos',
+        'nagereg',
+        'restaurant',
+        'room',
+        'roomys',
+        'sag',
+        'ys'
     ],
     '🍧': [
-        'Shaved Ice',
+        'Ysskaafsels',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'geskaaf',
+        'kos',
+        'nagereg',
+        'rasper',
+        'restaurant',
+        'skaaf',
+        'soet',
+        'ys'
     ],
     '🍨': [
-        'Ice Cream',
+        'Roomys',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'kos',
+        'nagereg',
+        'restaurant',
+        'room',
+        'soet',
+        'ys'
     ],
     '🍩': [
-        'Doughnut',
+        'Oliebol',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'happie',
+        'kos',
+        'nagereg',
+        'oliering',
+        'soet',
+        'versiersuiker'
     ],
     '🍪': [
-        'Cookie',
+        'Koekie',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'koek',
+        'kos',
+        'nagereg',
+        'sjokoladebrokkies',
+        'soet'
     ],
     '🎂': [
-        'Birthday Cake',
+        'Verjaardagkoek',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'koek',
+        'lekker verjaar',
+        'nagereg',
+        'soet',
+        'soetgebak',
+        'verjaardag',
+        'verjaarsdag',
+        'verjaarsdagkoek',
+        'viering'
     ],
     '🍰': [
-        'Shortcake',
+        'Broskoek',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'fyngebak',
+        'gebak',
+        'kersie op die koek',
+        'koek',
+        'kos',
+        'nagereg',
+        'sny',
+        'soet'
     ],
     '🧁': [
-        'Cupcake',
+        'Kolwyntjie',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'aardigheid',
+        'bakkery',
+        'koek',
+        'nagereg',
+        'onthaal',
+        'soet',
+        'suiker'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'Pastei',
+        ':pie:',
+        'appelpastei',
+        'fyngebak',
+        'pampoenpastei',
+        'skyf pastei',
+        'tertjie',
+        'vleis',
+        'vrugte',
+        'vulsel'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'Sjokoladestaaf',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'blok',
+        'Halloween',
+        'kos',
+        'lekkergoed',
+        'sjokolade',
+        'soet',
+        'soet tand',
+        'staaf'
     ],
     '🍬': [
-        'Candy',
+        'Lekker',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'gaatjies in tande',
+        'Halloween',
+        'lekkerbek',
+        'lekkergoed',
+        'nagereg',
+        'omhulsel',
+        'restaurant',
+        'soet'
     ],
     '🍭': [
-        'Lollipop',
+        'Suiglekker',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'kos',
+        'lekkergoed',
+        'nagereg',
+        'restaurant',
+        'soet',
+        'soetgoed',
+        'suig',
+        'Willy Wonka'
     ],
     '🍮': [
-        'Custard',
+        'Vla',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'kos',
+        'nagereg',
+        'poeding',
+        'soet'
     ],
     '🍯': [
-        'Honey Pot',
+        'Heuningpot',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'balie',
+        'beer',
+        'fles',
+        'heuning',
+        'heuningfles',
+        'kos',
+        'soet'
     ],
     '🍼': [
-        'Baby Bottle',
+        'Bababottel',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'baba',
+        'babas',
+        'bottel',
+        'drink',
+        'geboorte',
+        'gebore',
+        'melk',
+        'suigeling'
     ],
     '🥛': [
-        'Glass of Milk',
+        'Glas melk',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'drankie',
+        'gesond',
+        'glas',
+        'kos',
+        'melk'
     ],
     '☕': [
-        'Hot Beverage',
+        'Warm drankie',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'drankie',
+        'drink',
+        'kafee',
+        'kafeïen',
+        'koffie',
+        'koppie',
+        'oggend',
+        'stomend',
+        'stoom',
+        'tee',
+        'warm'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'Teekoppie sonder handvatsel',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'drankie',
+        'drink',
+        'koppie',
+        'tee',
+        'teekoppie'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'bottel',
+        'drankie',
+        'glas',
+        'koppie',
+        'kroeg',
+        'restaurant',
+        'rysbier'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'Bottel met prop wat uitskiet',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'bottel',
+        'drink',
+        'kroeg',
+        'kurk',
+        'sjampanje',
+        'skiet',
+        'vonkelwyn'
     ],
     '🍷': [
-        'Wine Glass',
+        'Wynglas',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'alkohol',
+        'drank',
+        'drankie',
+        'drankies',
+        'drink',
+        'glas',
+        'klub',
+        'kroeg',
+        'restaurant',
+        'wyn'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'Skemerkelkieglas',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'alkohol',
+        'drankie',
+        'drankies',
+        'drink',
+        'glas',
+        'klub',
+        'kroeg',
+        'lawaaiwater',
+        'mans',
+        'raserny',
+        'skemerkelkie'
     ],
     '🍹': [
-        'Tropical Drink',
+        'Tropiese drankie',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'alkohol',
+        'drank',
+        'drankie',
+        'drink',
+        'dronk',
+        'kroeg',
+        'partytjie',
+        'tropies'
     ],
     '🍺': [
-        'Beer Mug',
+        'Bierbeker',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'alkohol',
+        'beker',
+        'bier',
+        'drank',
+        'drankies',
+        'drink',
+        'Duitsland',
+        'kroeg',
+        'Oktoberfest',
+        'pint'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'Klinkende bierbekers',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'alkohol',
+        'beker',
+        'bier',
+        'drank',
+        'drankies',
+        'drink',
+        'gesondheid',
+        'klink',
+        'kroeg',
+        'tjorts'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'Gesondheid',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'drink',
+        'glas',
+        'glasies klink',
+        'heildronk',
+        'klink',
+        'vier',
+        'vonkelwyn'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'Whiskeyglas',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'Amerikaanse whisky',
+        'bolglas',
+        'dop',
+        'glas',
+        'hardehout',
+        'Ierse whisky',
+        'Skotse whisky',
+        'whiskyglas'
     ],
     '🥤': [
-        'Cup with Straw',
+        'Beker met strooitjie',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'gaskoeldrank',
+        'koeldrank',
+        'koppie met strooitjie',
+        'mout',
+        'papierkoppie',
+        'sap',
+        'water'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'Eetstokkies',
+        ':chopsticks:',
+        'Chinese kos',
+        'chop suey',
+        'eetgerei',
+        'noedels',
+        'wegneemete'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'Bord met mes en vurk',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'aandete',
+        'bord',
+        'eet',
+        'kook',
+        'kos',
+        'mes',
+        'vurk'
     ],
     '🍴': [
-        'Fork and Knife',
+        'Mes en vurk',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'aandete',
+        'brekfis',
+        'eet',
+        'heerlik',
+        'honger',
+        'kook',
+        'kos',
+        'mes',
+        'middagete',
+        'ontbyt',
+        'restaurant',
+        'smaaklik',
+        'voed',
+        'vurk'
     ],
     '🥄': [
-        'Spoon',
+        'Lepel',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'eet',
+        'eetgerei',
+        'messegoed',
+        'pap',
+        'suiker'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'Knoffel',
+        ':garlic:',
+        'geurmiddel',
+        'Italiaanse kos',
+        'knoffelasem',
+        'smaakmiddel'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'Ui',
+        ':onion:',
+        'bredie',
+        'gesond eet',
+        'geurmiddel',
+        'groente'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Wafel',
+        ':waffle:',
+        'nagereg',
+        'onbeslis',
+        'ontbyt',
+        'pan',
+        'wafelpan'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'frikkadel',
+        'keker-ertjie',
+        'veganis',
+        'vegetaries'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'Botter',
+        ':butter:',
+        'broodsmeer',
+        'plaasbotter',
+        'suiwel',
+        'suiwelproduk'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Oester',
+        ':oyster:',
+        'duik',
+        'oestervanger',
+        'oestervisser',
+        'pêrel',
+        'seekos'
     ],
     '🧃': [
-        'Beverage Box',
+        'Koeldrankboksie',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'drankie',
+        'sap',
+        'sapboksie',
+        'soet',
+        'strooitjie'
     ],
     '🧉': [
-        'Mate Drink',
+        'Maté',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'drankie',
+        'geurige drankie',
+        'opkikker',
+        'Suid-Amerika',
+        'tee'
     ],
     '🫒': [
-        'Olive',
+        'Olyf',
         ':olive:',
-        ':green:'
+        ':green:',
+        'Griekse slaai',
+        'kos',
+        'olie',
+        'olyfboom',
+        'olyfolie',
+        'olyftakkie',
+        'olywe',
+        'slaai',
+        'versnapering'
     ],
     '🫐': [
-        'Blueberries',
+        'Bloubessies',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'bessie',
+        'bessiebos',
+        'blou',
+        'bloubessie',
+        'breinkos',
+        'energiekos',
+        'kos',
+        'voedsel',
+        'vrugte',
+        'vrugteslaai'
     ],
     '🫑': [
-        'Bell Pepper',
+        'Soetrissie',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'groente',
+        'Italiaans',
+        'kos',
+        'macaroni',
+        'pizza',
+        'rissie',
+        'rissies',
+        'slaai',
+        'spaghetti',
+        'voedsel'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'Platbrood',
+        ':flatbread:',
+        'arepa',
+        'bakkery',
+        'brood',
+        'focaccia',
+        'gebak',
+        'gordita',
+        'lavash',
+        'meel',
+        'pita',
+        'pizza'
     ],
     '🫔': [
         'Tamale',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'eetgoed',
+        'kookkuns',
+        'kos',
+        'Meksikaans',
+        'omhulsel',
+        'pamona',
+        'smulkos',
+        'spesialiteit',
+        'versnapering'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'diepbraai',
+        'gesmelt',
+        'kaas',
+        'kos',
+        'olie',
+        'pot',
+        'sjokolade',
+        'Switsers',
+        'voedsel'
     ],
     '🧋': [
-        'Bubble Tea',
+        'Borreltee',
         ':boba:',
-        'Boba'
+        'Boba',
+        'borrel',
+        'drankie',
+        'melk',
+        'pêrels',
+        'taiwan',
+        'tee',
+        'verfris',
+        'verversing'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Ysblokkie',
+        ':ice_cube:',
+        'koeldrank',
+        'koud',
+        'ys',
+        'ysberg'
     ],
     '🫘': [
-        'Beans',
+        'Boontjies',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'bone',
+        'klein',
+        'kos',
+        'nierboontjies',
+        'peulgewas',
+        'stapelvoedsel'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Gooi vloeistof',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'drankie',
+        'glas',
+        'leeg',
+        'mors',
+        'oeps',
+        'ongeluk',
+        'skink'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Ruitvlag',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'eindpunt',
+        'geruit',
+        'geruite vlag',
+        'speletjie',
+        'sport',
+        'vlag',
+        'wedren',
+        'wen'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Driehoekige vlag',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'driehoekig',
+        'gholf',
+        'konstruksie',
+        'paal',
+        'vlag'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Gekruiste vlae',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'gekruis',
+        'Japannees',
+        'kruis',
+        'viering',
+        'vlae'
     ],
     '🏴': [
-        'Black Flag',
+        'Swart vlag',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'swart',
+        'vlag',
+        'wapper'
     ],
     '🏳️': [
-        'White Flag',
+        'Wit vlag',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'vlag',
+        'wapper',
+        'wit'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Reënboogvlag',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,1816 +11689,2557 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'biseksueel',
+        'genderqueer',
+        'glbt',
+        'glbtq',
+        'lesbies',
+        'lgbtq',
+        'lgbtqia',
+        'pride',
+        'reënboog',
+        'trans',
+        'vlag'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'Transgendervlag',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'blou',
+        'lig',
+        'pienk',
+        'transgender',
+        'vlak',
+        'wit'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Seerowervlag',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'Jolly',
+        'plunder',
+        'Roger',
+        'seerower',
+        'skat',
+        'vlag'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Vlag: Verenigde Nasies',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'vlag'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Vlag: Europese Unie',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'vlag'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Vlag: Ascensioneiland',
+        ':ac:',
+        'vlag'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Vlag: Andorra',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'vlag'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Vlag: Verenigde Arabiese Emirate',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'vlag'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Vlag: Afganistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'vlag'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Vlag: Antigua en Barbuda',
+        ':ag:',
+        'vlag'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Vlag: Anguilla',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'vlag'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Vlag: Albanië',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'vlag'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Vlag: Armenië',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'vlag'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Vlag: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'vlag'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Vlag: Antarktika',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'vlag'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Vlag: Argentinië',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'vlag'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Vlag: Amerikaanse Samoa',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'vlag'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Vlag: Oostenryk',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'vlag'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Vlag: Australië',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'vlag'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Vlag: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'vlag'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Vlag: Ålandeilande',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'vlag'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Vlag: Azerbeidjan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'vlag'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Vlag: Bosnië en Herzegowina',
+        ':ba:',
+        'vlag'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Vlag: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'vlag'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Vlag: Bangladesj',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'vlag'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Vlag: België',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'vlag'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Vlag: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'vlag'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Vlag: Bulgarye',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'vlag'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Vlag: Bahrein',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'vlag'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Vlag: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'vlag'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Vlag: Benin',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'vlag'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Vlag: Sint Barthélemy',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'vlag'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Vlag: Bermuda',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'vlag'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Vlag: Broenei',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'vlag'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Vlag: Bolivië',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'vlag'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Vlag: Karibiese Nederland',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'vlag'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Vlag: Brasilië',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'vlag'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Vlag: Bahamas',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'vlag'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Vlag: Bhoetan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'vlag'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Vlag: Bouvet-eiland',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'vlag'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Vlag: Botswana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'vlag'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Vlag: Belarus',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'vlag'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Vlag: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'vlag'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Vlag: Kanada',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'vlag'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Vlag: Kokoseilande',
+        ':cc:',
+        'vlag'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Vlag: Demokratiese Republiek van die Kongo',
+        ':cd:',
+        'vlag'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Vlag: Sentraal-Afrikaanse Republiek',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'vlag'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Vlag: Kongo-Brazzaville',
+        ':cg:',
+        'vlag'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Vlag: Switserland',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'vlag'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Vlag: Ivoorkus',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'vlag'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Vlag: Cookeilande',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'vlag'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Vlag: Chili',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'vlag'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Vlag: Kameroen',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'vlag'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Vlag: China',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'vlag'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Vlag: Colombië',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'vlag'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Vlag: Clippertoneiland',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'vlag'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Vlag: Costa Rica',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'vlag'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Vlag: Kuba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'vlag'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Vlag: Kaap Verde',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'vlag'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Vlag: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'vlag'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Vlag: Kerseiland',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'vlag'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Vlag: Siprus',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'vlag'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Vlag: Tsjeggië',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'vlag'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Vlag: Duitsland',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'vlag'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Vlag: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'vlag'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Vlag: Djiboeti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'vlag'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Vlag: Denemarke',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'vlag'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Vlag: Dominica',
+        ':dm:',
+        'vlag'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Vlag: Dominikaanse Republiek',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'vlag'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Vlag: Algerië',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'vlag'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Vlag: Ceuta en Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'vlag'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Vlag: Ecuador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'vlag'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Vlag: Estland',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'vlag'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Vlag: Egipte',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'vlag'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Vlag: Wes-Sahara',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'vlag'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Vlag: Eritrea',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'vlag'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Vlag: Ethiopië',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'vlag'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Vlag: Spanje',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'vlag'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Vlag: Finland',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'vlag'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Vlag: Fidji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'vlag'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Vlag: Falklandeilande',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'vlag'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Vlag: Mikronesië',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'vlag'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Vlag: Faroëreilande',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'vlag'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Vlag: Frankryk',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'vlag'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Vlag: Gaboen',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'vlag'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Vlag: Verenigde Koninkryk',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'vlag'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Vlag: Engeland',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'vlag'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Vlag: Wallis',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'vlag'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Vlag: Skotland',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'vlag'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Vlag: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'vlag'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Vlag: Georgië',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'vlag'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Vlag: Frans-Guyana',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'vlag'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Vlag: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'vlag'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Vlag: Ghana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'vlag'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Vlag: Gibraltar',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'vlag'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Vlag: Groenland',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'vlag'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Vlag: Gambië',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'vlag'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Vlag: Guinee',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'vlag'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Vlag: Guadeloupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'vlag'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Vlag: Ekwatoriaal-Guinee',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'vlag'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Vlag: Griekeland',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'vlag'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Vlag: Suid-Georgië en die Suidelike Sandwicheilande',
+        ':gs:',
+        'vlag'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Vlag: Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'vlag'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Vlag: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'vlag'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Vlag: Guinee-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'vlag'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Vlag: Guyana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'vlag'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Vlag: Hongkong SAS China',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'vlag'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Vlag: Heardeiland en McDonaldeilande',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'vlag'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Vlag: Honduras',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'vlag'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Vlag: Kroasië',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'vlag'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Vlag: Haïti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'vlag'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Vlag: Hongarye',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'vlag'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Vlag: Kanariese Eilande',
+        ':ic:',
+        'vlag'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Vlag: Indonesië',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'vlag'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Vlag: Ierland',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'vlag'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Vlag: Israel',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'vlag'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Vlag: Eiland Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'vlag'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Vlag: Indië',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'vlag'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Vlag: Brits-Indiese Oseaangebied',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'vlag'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Vlag: Irak',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'vlag'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Vlag: Iran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'vlag'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Vlag: Ysland',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'vlag'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Vlag: Italië',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'vlag'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Vlag: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'vlag'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Vlag: Jamaika',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'vlag'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Vlag: Jordanië',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'vlag'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Vlag: Japan',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'vlag'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Vlag: Kenia',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'vlag'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Vlag: Kirgistan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'vlag'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Vlag: Kambodja',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'vlag'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Vlag: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'vlag'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Vlag: Comore',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'vlag'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Vlag: Sint Kitts en Nevis',
+        ':kn:',
+        'vlag'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Vlag: Noord-Korea',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'vlag'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Vlag: Suid-Korea',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'vlag'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Vlag: Koeweit',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'vlag'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Vlag: Kaaimanseilande',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'vlag'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Vlag: Kazakstan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'vlag'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Vlag: Laos',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'vlag'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Vlag: Libanon',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'vlag'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Vlag: Sint Lucia',
+        ':lc:',
+        'vlag'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Vlag: Liechtenstein',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'vlag'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Vlag: Sri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'vlag'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Vlag: Liberië',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'vlag'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Vlag: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'vlag'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Vlag: Litaue',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'vlag'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Vlag: Luxemburg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'vlag'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Vlag: Letland',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'vlag'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Vlag: Libië',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'vlag'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Vlag: Marokko',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'vlag'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Vlag: Monaco',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'vlag'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Vlag: Moldowa',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'vlag'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Vlag: Montenegro',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'vlag'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Vlag: Sint Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'vlag'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Vlag: Madagaskar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'vlag'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Vlag: Marshalleilande',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'vlag'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Vlag: Noord-Macedonië',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'vlag'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Vlag: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'vlag'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Vlag: Mianmar (Birma)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'vlag'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Vlag: Mongolië',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'vlag'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Vlag: Macau SAS China',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'vlag'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Vlag: Noord-Mariane-eilande',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'vlag'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Vlag: Martinique',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'vlag'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Vlag: Mauritanië',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'vlag'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Vlag: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'vlag'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Vlag: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'vlag'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Vlag: Mauritius',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'vlag'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Vlag: Maledive',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'vlag'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Vlag: Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'vlag'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Vlag: Meksiko',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'vlag'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Vlag: Maleisië',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'vlag'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Vlag: Mosambiek',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'vlag'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Vlag: Namibië',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'vlag'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Vlag: Nieu-Kaledonië',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'vlag'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Vlag: Niger',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'vlag'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Vlag: Norfolkeiland',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'vlag'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Vlag: Nigerië',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'vlag'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Vlag: Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'vlag'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Vlag: Nederland',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'vlag'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Vlag: Noorweë',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'vlag'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Vlag: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'vlag'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Vlag: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'vlag'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Vlag: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'vlag'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Vlag: Nieu-Seeland',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'vlag'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Vlag: Oman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'vlag'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Vlag: Panama',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'vlag'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Vlag: Peru',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'vlag'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Vlag: Frans-Polinesië',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'vlag'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Vlag: Papoea-Nieu-Guinee',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'vlag'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Vlag: Filippyne',
+        ':ph:',
+        'vlag'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Vlag: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'vlag'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Vlag: Pole',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'vlag'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Vlag: Sint Pierre en Miquelon',
+        ':pm:',
+        'vlag'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Vlag: Pitcairneilande',
+        ':pn:',
+        'vlag'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Vlag: Puerto Rico',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'vlag'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Vlag: Palestynse Grondgebiede',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'vlag'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Vlag: Portugal',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'vlag'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Vlag: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'vlag'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Vlag: Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'vlag'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Vlag: Katar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'vlag'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Vlag: Réunion',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'vlag'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Vlag: Roemenië',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'vlag'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Vlag: Serwië',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'vlag'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Vlag: Rusland',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'vlag'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Vlag: Rwanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'vlag'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Vlag: Saoedi-Arabië',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'vlag'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Vlag: Salomonseilande',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'vlag'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Vlag: Seychelle',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'vlag'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Vlag: Soedan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'vlag'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Vlag: Swede',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'vlag'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Vlag: Singapoer',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'vlag'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Vlag: Sint Helena',
+        ':sh:',
+        'vlag'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Vlag: Slowenië',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'vlag'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Vlag: Spitsbergen en Jan Mayen',
+        ':sj:',
+        'vlag'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Vlag: Slowakye',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'vlag'
+    ],
+    '🇨🇶': [
+        'Vlag: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'vlag'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Vlag: Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'vlag'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Vlag: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'vlag'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Vlag: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'vlag'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Vlag: Somalië',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'vlag'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Vlag: Suriname',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'vlag'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Vlag: Suid-Soedan',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'vlag'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Vlag: São Tomé en Príncipe',
+        ':st:',
+        'vlag'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Vlag: El Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'vlag'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Vlag: Sint Maarten',
+        ':sx:',
+        'vlag'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Vlag: Sirië',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'vlag'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Vlag: Eswatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'vlag'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Vlag: Tristan da Cunha',
+        ':ta:',
+        'vlag'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Vlag: Turks- en Caicoseilande',
+        ':tc:',
+        'vlag'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Vlag: Tsjad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'vlag'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Vlag: Franse Suidelike Gebiede',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'vlag'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Vlag: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'vlag'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Vlag: Thailand',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'vlag'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Vlag: Tadjikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'vlag'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Vlag: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'vlag'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Vlag: Oos-Timor',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'vlag'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Vlag: Turkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'vlag'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Vlag: Tunisië',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'vlag'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Vlag: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'vlag'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Vlag: Turkye',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'vlag'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Vlag: Trinidad en Tobago',
+        ':tt:',
+        'vlag'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Vlag: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'vlag'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Vlag: Taiwan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'vlag'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Vlag: Tanzanië',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'vlag'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Vlag: Oekraïne',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'vlag'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Vlag: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'vlag'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Vlag: Klein afgeleë eilande van die VSA',
+        ':um:',
+        'vlag'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Vlag: Verenigde State van Amerika',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'vlag'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Vlag: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'vlag'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Vlag: Oesbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'vlag'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Vlag: Vatikaanstad',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'vlag'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Vlag: Sint Vincent en die Grenadine',
+        ':vc:',
+        'vlag'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Vlag: Venezuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'vlag'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Vlag: Britse Maagde-eilande',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'vlag'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Vlag: VSA se Maagde-eilande',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'vlag'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Vlag: Viëtnam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'vlag'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Vlag: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'vlag'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Vlag: Wallis en Futuna',
+        ':wf:',
+        'vlag'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Vlag: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'vlag'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Vlag: Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'vlag'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Vlag: Jemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'vlag'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Vlag: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'vlag'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Vlag: Suid-Afrika',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'vlag'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Vlag: Zambië',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'vlag'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Vlag: Zimbabwe',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'vlag'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Manlike rotsklimmer',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
         'Man Climber',
-        ':man:'
+        ':man:',
+        'rotsklimmer'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Vroulike rotsklimmer',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
         'Woman Climber',
-        ':woman:'
+        ':woman:',
+        'rotsklimmer'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Persoon wat rotsklim',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'berg',
+        'klim',
+        'klim op',
+        'klouter',
+        'rotsklimmer'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'Perdewedrenne',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'jokkie',
+        'perd',
+        'renperd',
+        'resies',
+        'ry',
+        'sport'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Skiër',
+        ':skier:',
+        'ski',
+        'snow',
+        'sneeu'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Sneeuplankryer',
+        ':snowboarder:',
+        'ski',
+        'sneeu',
+        'sneeuplank',
+        'sport'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Manlike gholfspeler',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'gholf'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Vroulike gholfspeler',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'afslaan',
+        'bal',
+        'gholf',
+        'gholfbal',
+        'gholfspeler'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Gholfspeler',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'afslaan',
+        'bal',
+        'dryfhoue slaan',
+        'gholf',
+        'gholfbaan',
+        'gholfjoggie',
+        'gholfspeel',
+        'persoon',
+        'pga',
+        'sethou',
+        'setperk',
+        'voëltjie'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Manlike branderplankryer',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'branderplankry',
+        'man'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Vroulike branderplankryer',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'branderplankry',
+        'branderplankryer',
+        'golwe',
+        'oseaan',
+        'persoon ry branderplank',
+        'sport',
+        'strand',
+        'vrou',
+        'vrou ry branderplank'
+    ],
+    '🛶': [
+        'Kano',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'boot',
+        'riviervaart',
+        'roeiboot',
+        'seevaart'
+    ],
+    '🛹': [
+        'Skaatsplank',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'bord',
+        'skaats',
+        'skaatsplankryer',
+        'wiele'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Branderplankryer',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'branderplankry',
+        'deining',
+        'golwe',
+        'oseaan',
+        'persoon',
+        'sport',
+        'strand'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Man wat roei',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'kano',
+        'roei',
+        'roeiboot'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Vrou wat roei',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'boot',
+        'boottog',
+        'kano',
+        'meer',
+        'rivier',
+        'roei',
+        'roeiboot',
+        'visvang',
+        'vrou roei boot'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Persoon in roeiboot',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'aan die roei',
+        'boot',
+        'kano',
+        'meer',
+        'persoon',
+        'plesiervaart',
+        'rivier',
+        'roei',
+        'roeiboot',
+        'roeispaan',
+        'visvang',
+        'vlot'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Manlike swemmer',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'swem'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Vroulike swemmer',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'sport',
+        'swem',
+        'swemmer',
+        'vrou swem'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Swemmer',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'driekamp',
+        'man swem',
+        'persoon swem',
+        'sport',
+        'swem',
+        'swemmend',
+        'vryslag'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Man hop bal',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'bal',
+        'man'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Vrou hop bal',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'bal',
+        'korfbal',
+        'netbal',
+        'vrou',
+        'vrou laat bal bons'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Persoon hop bal',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'Amerikaanse korfbal',
+        'atletiek',
+        'bal',
+        'basketbal',
+        'dribbel',
+        'kampioenskap',
+        'korfbal',
+        'korfbalspeler',
+        'man bons bal',
+        'persoon bons bal'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Manlike gewigopteller',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'gewigoptel',
+        'sterk'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Vroulike gewigopteller',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'gewigoptel',
+        'sport',
+        'sterk',
+        'vrou'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Gewigopteller',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'gewig',
+        'kragoptel',
+        'liggaamsbouer',
+        'man tel gewigte op',
+        'oefening',
+        'optel',
+        'opteller',
+        'persoon tel gewigte op',
+        'spierpaleis'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Manlike fietsryer',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'fiets',
+        'fietsry',
+        'fietsryer',
+        'man'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Vroulike fietsryer',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'fiets',
+        'fietsry',
+        'fietsryer',
+        'ry',
+        'vrou'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Fietsryer',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'bergfiets',
+        'fiets',
+        'fietsry',
+        'man ry fiets',
+        'persoon ry fiets',
+        'ry',
+        'sport',
+        'wiele'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Manlike bergfietsryer',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'bergfiets',
+        'bergfietsry',
+        'fietsry',
+        'fietsryer',
+        'man'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Vroulike bergfietsryer',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'berg',
+        'bergfiets',
+        'bergfietsry',
+        'fietsry',
+        'fietsryer',
+        'ry',
+        'sport',
+        'vrou'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Bergfietsryer',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'atletiek',
+        'berg',
+        'bergfiets',
+        'fiets',
+        'fietsry',
+        'fietsryer',
+        'man ry bergfiets',
+        'persoon ry bergfiets',
+        'ry',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Man doen wawiel',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'aktief',
+        'bollemakiesie',
+        'gelukkig',
+        'gimnastiek',
+        'omdop',
+        'opgewonde',
+        'persoon doen wawiel',
+        'wawiel'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Vrou doen wawiel',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'aktief',
+        'bollemakiesie',
+        'gimnastiek',
+        'omdop',
+        'persoon',
+        'vrou',
+        'wawiel'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Persoon wat ‘n wawiel doen',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'agteroorslaan',
+        'aktief',
+        'bollemakiesie',
+        'gelukkig',
+        'gimnastiek',
+        'opgewonde',
+        'wawiel'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Manlike stoeiers',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'in die kryt',
+        'mans',
+        'stoei',
+        'stoeiers',
+        'stoeigeveg',
+        'toernooi',
+        'worstel',
+        'worsteling'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Vroulike stoeiers',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'geveg',
+        'in die kryt',
+        'sport',
+        'stoei',
+        'toernooi',
+        'vroue',
+        'worstel'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Stoeiers',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'geveg',
+        'gevegskuns',
+        'in die kryt',
+        'rofstoei',
+        'sport',
+        'stoei',
+        'stoeitoernooi',
+        'toernooi'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Manlike waterpolospeler',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'polo',
+        'sport',
+        'swem',
+        'waterpolo',
+        'waterpolospeler',
+        'watersport'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Vroulike waterpolospeler',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'polo',
+        'sport',
+        'swem',
+        'vrou',
+        'vrou speel waterpolo',
+        'waterpolo',
+        'watersport'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Waterpolo',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'persoon',
+        'polo',
+        'sport',
+        'swem',
+        'toernooi',
+        'watersport',
+        'wedstryd'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Manlike handbalspeler',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'handbal',
+        'man',
+        'sport',
+        'strandspeletjie'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Vroulike handbalspeler',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'atletiek',
+        'bal',
+        'gooi',
+        'handbal',
+        'handbalspeler',
+        'rats',
+        'sport',
+        'vang',
+        'vrou'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Persoon wat handbal speel',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'atletiek',
+        'bal',
+        'gooi',
+        'handbal',
+        'persoon',
+        'sport',
+        'vang'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Manlike jongleur',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'balansering',
+        'hanteer',
+        'jongleer',
+        'jongleur',
+        'man',
+        'manlike jongleer',
+        'sirkus',
+        'towenaar',
+        'veelsydig',
+        'wiggelaar'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Vroulike jongleur',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'jongleer',
+        'jongleur',
+        'sirkus',
+        'veelsydig',
+        'vrou',
+        'vroulike jongleer',
+        'wiggelaar'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Jongleur',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'balanseer',
+        'hanteer',
+        'jongleer',
+        'kunstenaar',
+        'persoon',
+        'toertjie',
+        'vaardigheid',
+        'veelsydig'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Man in lotusposisie',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'joga',
+        'meditasie'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Vrou in lotusposisie',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'joga',
+        'meditasie'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Persoon in die lotusposisie',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'bene gekruis',
+        'joga',
+        'jogi',
+        'kruisbeen',
+        'meditasie',
+        'ontspan',
+        'vrede'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Man hardloop',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'draf',
+        'haastig',
+        'hardloop'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Vrou hardloop',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'draf',
+        'haastig',
+        'hardloop',
+        'hardloper',
+        'marathon',
+        'spoed',
+        'vinnig'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Persoon wat hardloop',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'beweeg',
+        'haastig',
+        'hardloop',
+        'marathon',
+        'persoon',
+        'resies',
+        'spoed',
+        'vinnig'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Man hardloop: kyk na regs',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'draf',
+        'haastig',
+        'hardloop',
+        'kyk',
+        'man hardloop',
+        'na',
+        'regs'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Balletdanser',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'danser'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Vrou hardloop: kyk na regs',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'draf',
+        'haastig',
+        'hardloop',
+        'hardloper',
+        'kyk',
+        'marathon',
+        'na',
+        'regs',
+        'spoed',
+        'vinnig',
+        'vrou hardloop'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Persoon wat hardloop: kyk na regs',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'beweeg',
+        'haastig',
+        'hardloop',
+        'kyk',
+        'marathon',
+        'na',
+        'persoon',
+        'regs',
+        'resies',
+        'spoed',
+        'vinnig'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Man dans',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'dans',
+        'dansend',
+        'dansende man',
+        'danser',
+        'elegant',
+        'feestelik',
+        'flamenco',
+        'kom ons dans',
+        'man',
+        'swier',
+        'tango'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Vrou dans',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'dansend',
+        'elegant',
+        'flair',
+        'flamenco',
+        'kom ons dans',
+        'tango',
+        'vrou'
     ],
     '🤺': [
-        'Person Fencing',
+        'Skermvegter',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'persoon',
+        'skermveg',
+        'swaard'
     ],
     '🏆': [
-        'Trophy',
+        'Trofee',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'beker',
+        'kampioen',
+        'prys',
+        'sege',
+        'sport',
+        'topprestasie',
+        'wen',
+        'wenslag'
     ],
     '🏅': [
-        'Sports Medal',
+        'Sportmedalje',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'atletiek',
+        'goud',
+        'medalje',
+        'sport',
+        'swem',
+        'toekenning',
+        'wenner'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Goudmedalje',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'eerste',
+        'goud',
+        'kampioen',
+        'medalje',
+        'sport',
+        'wenner'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Silwermedalje',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'atletiek',
+        'medalje',
+        'Olimpiese Spele',
+        'silwer',
+        'sport',
+        'tweede'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Bronsmedalje',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'atletiek',
+        'brons',
+        'derde',
+        'medalje',
+        'sport'
     ],
     '⚽': [
-        'Football',
+        'Sokkerbal',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'bal',
+        'Messi',
+        'Ronaldo',
+        'sokker',
+        'sport',
+        'voetbal'
     ],
     '⚾': [
-        'Baseball',
+        'Bofbal',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'Amerika',
+        'Amerikaanse sport',
+        'bal',
+        'sport'
     ],
     '🥎': [
-        'Softball',
+        'Sagtebal',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'Amerika',
+        'Amerikaanse sport',
+        'bal',
+        'handskoen',
+        'onderarm',
+        'sport'
     ],
     '🏀': [
-        'Basketball',
+        'Basketbal',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'Amerikaanse korfbal',
+        'bal',
+        'basket',
+        'hoepel',
+        'korfbal',
+        'ring',
+        'sport'
     ],
     '🏐': [
-        'Volleyball',
+        'Vlugbal',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'bal',
+        'speel',
+        'speletjie',
+        'sport'
     ],
     '🏈': [
-        'American Football',
+        'Amerikaanse voetbal',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'Amerikaans',
+        'bal',
+        'sport',
+        'Super Bowl',
+        'voetbal'
     ],
     '🏉': [
-        'Rugby Football',
+        'Rugbyvoetbal',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'bal',
+        'sport',
+        'voetbal'
     ],
     '🎾': [
         'Tennis',
@@ -8036,557 +14248,1216 @@ emojis_language[lang][8] = {
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'bal',
+        'raket',
+        'sport',
+        'tennisbal',
+        'tennisraket'
     ],
     '🥏': [
-        'Flying Disk',
+        'Diskus',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'diskusgooi',
+        'skyf',
+        'toppunt',
+        'vlieënde piering',
+        'vlieënde skyf'
     ],
     '🎳': [
-        'Bowling',
+        'Kegelbal',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'bal',
+        'kegel',
+        'speel',
+        'speletjie',
+        'sport'
     ],
     '🏏': [
-        'Cricket',
+        'Krieket',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'bal',
+        'gewilde sportsoort',
+        'kolf',
+        'speel',
+        'spel',
+        'sport'
     ],
     '🏑': [
-        'Field Hockey',
+        'Hokkie',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'bal',
+        'speel',
+        'spel',
+        'speletjie',
+        'sport',
+        'stok',
+        'veld'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Yshokkie',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'ghoen',
+        'hokkie',
+        'skyf',
+        'speel',
+        'speletjie',
+        'sport',
+        'stok',
+        'ys',
+        'yshokkiestok en -skyf'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'bal',
+        'doel',
+        'sport',
+        'stok'
     ],
     '🏓': [
-        'Ping Pong',
+        'Tafeltennis',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'bal',
+        'raket',
+        'spaan',
+        'speel',
+        'speletjie',
+        'sport'
     ],
     '🏸': [
-        'Badminton',
+        'Pluimbal',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'pluimpie',
+        'raket',
+        'speel',
+        'spel',
+        'speletjie',
+        'sport',
+        'veer',
+        'veerbal',
+        'voëltjie'
     ],
     '🥊': [
-        'Boxing Glove',
+        'Bokshandskoen',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boks',
+        'bokser',
+        'handskoen',
+        'kryt',
+        'rooi bokshandskoen',
+        'sport'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Gevegskunsuniform',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'gevegskuns',
+        'sport',
+        'taekwondo',
+        'uniform',
+        'vegkuns'
     ],
     '⛳': [
-        'Flag in Hole',
+        'Vlag in putjie',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'gat',
+        'gholf',
+        'kol',
+        'kolhou',
+        'putjie',
+        'sport'
     ],
     '⛸️': [
-        'Ice Skate',
+        'Ysskaats',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'skaats',
+        'sport',
+        'vermaak',
+        'ys'
     ],
     '🎣': [
-        'Fishing',
+        'Visstok',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'hengel',
+        'sport',
+        'stok',
+        'vermaak',
+        'vis'
     ],
     '🎽': [
-        'Running Shirt',
+        'Drafhemp',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'atletiek',
+        'band',
+        'draf',
+        'frokkie',
+        'hardloop',
+        'hemp',
+        'lyfband'
     ],
     '🎿': [
-        'Skis',
+        'Ski’s',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'ski',
+        'sneeu',
+        'sneeupret',
+        'sport',
+        'vakansie'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Slee',
+        ':sled:',
+        'Indiaanse slee',
+        'met ‘n slee jaag',
+        'rodelslee',
+        'slee ry',
+        'sneeu',
+        'ysslee'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'Ysbal',
+        ':curling_stone:',
+        'klip',
+        'krulsteen',
+        'Skotse ysspel',
+        'speletjie',
+        'steen',
+        'ysspel'
     ],
     '🎯': [
-        'Direct Hit',
+        'Kolskoot',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'bord',
+        'direk getref',
+        'kol',
+        'middel',
+        'pyltjie',
+        'speel',
+        'teiken',
+        'trefskoot',
+        'veerpyltjie'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Biljart',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        '8',
+        '8-bal',
+        'agt',
+        'bal',
+        'potspel',
+        'potspel-8-bal',
+        'snoeker',
+        'speel',
+        'speletjie'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Videospeletjie',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'beheer',
+        'beheerder',
+        'kontrole',
+        'speel',
+        'speletjie',
+        'vermaak',
+        'video',
+        'X-box'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'Skaakpion',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'mislei',
+        'opofferbaar',
+        'skaak'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'Pyl en boog',
         ':arch:',
-        'Arch'
+        'Arch',
+        'boog',
+        'boogskiet',
+        'boogskutter',
+        'diereriem',
+        'horoskoop',
+        'pyl',
+        'sagittarius',
+        'wapen',
+        'werktuig'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Doelhok',
+        ':goal_net:',
+        'doel',
+        'doelwit',
+        'net',
+        'sport'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Mahjong rooi draak',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'rooi',
+        'speel',
+        'speletjie'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Blomspeelkaarte',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'blom',
+        'Japannees',
+        'kaart',
+        'speel',
+        'speletjie'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'Lokomotief',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'enjin',
+        'kaboes',
+        'reis',
+        'spoor',
+        'spoorweg',
+        'stoom',
+        'trein',
+        'voertuig'
     ],
     '🚃': [
-        'Railway Car',
+        'Treintrok',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'elektries',
+        'motor',
+        'spoorweg',
+        'trein',
+        'treinspoor',
+        'treinwa',
+        'trem',
+        'trembus'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Sneltrein',
+        ':high_speed_train:',
+        'Amtrak',
+        'snel',
+        'spoed',
+        'spoor',
+        'spoorweg',
+        'supersneltrein',
+        'trein',
+        'voertuig'
     ],
     '🚅': [
-        'Bullet Train',
+        'Supersneltrein',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'Amtrak',
+        'koeël',
+        'reis',
+        'snel',
+        'sneltrein met koeëlneus',
+        'spoed',
+        'spoor',
+        'spoorweg',
+        'trein',
+        'voertuig'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'Trein',
+        ':train:',
+        'aangekom',
+        'sneltrein',
+        'spoor',
+        'spoorweg',
+        'tjoek-tjoek',
+        'treinspoor',
+        'voertuig'
     ],
     '🚇': [
-        'Underground',
+        'Moltrein',
         ':underground:',
         'Tube',
         'Metro',
-        'Subway'
+        'Subway',
+        'mol',
+        'ondergronds',
+        'reis',
+        'trein',
+        'voertuig'
     ],
     '🚈': [
-        'Light Rail',
+        'Smalspoortrein',
         ':light_rail:',
-        'Train'
+        'Train',
+        'aangekom',
+        'enkelspoorbaan',
+        'ligte spoorlyn',
+        'sneltrein',
+        'spoor',
+        'spoorweg',
+        'trein',
+        'voertuig'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Trem',
+        ':tram:',
+        'openbare vervoer',
+        'spoor',
+        'spoorlose trem',
+        'vervoer',
+        'voertuig'
     ],
     '🚝': [
-        'Monorail',
+        'Enkelspoortrein',
         ':monorail:',
-        'Train'
+        'Train',
+        'sneltrein',
+        'spoor',
+        'trein',
+        'voertuig'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Bergtreinspoor',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'berg',
+        'reis',
+        'spoor',
+        'spoorweg',
+        'trein',
+        'treinwa',
+        'voertuig'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Tremwa',
+        ':tram_car:',
+        'bus',
+        'elektries',
+        'spoorlose trem',
+        'trem',
+        'trembus',
+        'voertuig',
+        'wa'
     ],
     '🚌': [
         'Bus',
         ':bus:',
-        'Coach'
+        'Coach',
+        'pendelaars',
+        'skool',
+        'skoolbus',
+        'voertuig'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Aankomende bus',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'aankomend',
+        'bus',
+        'motors',
+        'verkeer',
+        'voertuig'
     ],
     '🚎': [
-        'Trolleybus',
+        'Trembus',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'bus',
+        'openbare vervoer',
+        'trem',
+        'trollie',
+        'voertuig'
     ],
     '🚐': [
         'Minibus',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'bestuur',
+        'bus',
+        'bussie',
+        'taxi',
+        'voertuig'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Ambulans',
+        ':ambulance:',
+        'hospitaal',
+        'nooddienste',
+        'noodgeval',
+        'noodvoertuig',
+        'voertuig'
     ],
     '🚒': [
-        'Fire Engine',
+        'Brandweerwa',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'brand',
+        'brandweer',
+        'enjin',
+        'nooddienste',
+        'trok',
+        'voertuig',
+        'wa'
     ],
     '🚓': [
-        'Police Car',
+        'Polisiemotor',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'geregsdienaars',
+        'kar',
+        'motor',
+        'patrollie',
+        'polisie',
+        'voertuig'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Aankomende polisiemotor',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'aankomend',
+        'gee pad',
+        'kar',
+        'motor',
+        'polisie',
+        'voertuig'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'bestuur',
+        'geel taxi',
+        'keb',
+        'motor',
+        'Uber',
+        'voertuig'
     ],
     '🚖': [
-        'Taxi',
+        'Aankomende taxi',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'aankomend',
+        'geel taxi',
+        'haal ‘n taxi',
+        'roep ‘n taxi',
+        'taxi',
+        'Uber',
+        'voertuig'
     ],
     '🚗': [
-        'Automobile',
+        'Motor',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'bestuur',
+        'kar',
+        'ry',
+        'voertuig'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Aankomende motor',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'aankomend',
+        'bestuur',
+        'het gery',
+        'kar',
+        'motor',
+        'motors',
+        'outomobiel',
+        'voertuig'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Afleweringswa',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'aflewering',
+        'lorrie',
+        'motor',
+        'trok',
+        'voertuig',
+        'vragmotor',
+        'wa'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Gelede voertuig',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'bestuur',
+        'gelede lorrie',
+        'trek',
+        'trok',
+        'voertuig',
+        'voorhaker',
+        'vragmotor'
     ],
     '🚜': [
-        'Tractor',
+        'Trekker',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'plaas',
+        'rowwe terrein',
+        'viertrek',
+        'voertuig'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Bakkie',
+        ':pickup_truck:',
+        'insleepwa',
+        'kap',
+        'lorrie',
+        'outomobiel',
+        'trok',
+        'vervoer',
+        'voertuig',
+        'vrag',
+        'vragmotor'
     ],
     '🏎️': [
-        'Racing Car',
+        'Resiesmotor',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'kar',
+        'motor',
+        'renmotor',
+        'resies',
+        'wedren',
+        'zoem'
     ],
     '🏍️': [
-        'Motorbike',
+        'Motorfiets',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'adrenalien',
+        'jaery',
+        'pret',
+        'wedren'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Bromponie',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'goedkoop vervoer',
+        'motorfiets',
+        'skoeter',
+        'skopfiets',
+        'stadsvervoer'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Outoriksja',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'gemotoriseerde riksja',
+        'motorfiets vir passasiers',
+        'taxi',
+        'toek-toek',
+        'toek-toek-taxi'
     ],
     '🚲': [
-        'Bicycle',
+        'Fiets',
         ':bike:',
-        'Bike'
+        'Bike',
+        'fietsbende',
+        'fietsry',
+        'fietsryer',
+        'ry',
+        'tolklas',
+        'tolling',
+        'voertuig'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        'Skopfiets',
+        ':kick_scooter:',
+        'kinderspeelgoed',
+        'ryplank',
+        'skoeter',
+        'speelgoed'
     ],
     '⛵': [
-        'Sailboat',
+        'Seilboot',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'boot',
+        'jag',
+        'plesierboot',
+        'see',
+        'seevaart',
+        'seil',
+        'seiljag',
+        'voertuig'
     ],
     '🚤': [
-        'Speedboat',
+        'Snelboot',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'boot',
+        'luukse',
+        'meer',
+        'miljardêr',
+        'miljoenêr',
+        'reis',
+        'somer',
+        'vaar',
+        'vaartuig',
+        'voertuig'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'Passasierskip',
+        ':passenger_ship:',
+        'passasier',
+        'plesierboot',
+        'see',
+        'skip',
+        'vaar',
+        'voertuig'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'Veerboot',
+        ':ferry:',
+        'boot',
+        'passasiers',
+        'pont',
+        'skip'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'Motorboot',
+        ':motor_boat:',
+        'boot',
+        'plesierboot',
+        'seevaarder',
+        'voertuig'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'Skip',
+        ':cruise_ship:',
+        'boot',
+        'passasier',
+        'reis',
+        'Titanic',
+        'voertuig'
     ],
     '✈️': [
-        'Airplane',
+        'Vliegtuig',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'passasiers',
+        'passasiervliegtuig',
+        'reis',
+        'straler',
+        'vlieg',
+        'voertuig'
+    ],
+    '🌁': [
+        'Mistig',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'koel weer',
+        'koud',
+        'mis',
+        'toegetrek',
+        'weer'
+    ],
+    '🌉': [
+        'Brug in die aand',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'brug',
+        'nag',
+        'rivier',
+        'sterre',
+        'weer'
+    ],
+    '🚙': [
+        'Ontspanningvoertuig',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'bestuur',
+        'motor',
+        'nutsvoertuig',
+        'ontspanning',
+        'ontspanningsvoertuig',
+        'sportnutsvoertuig',
+        'voertuig'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Klein vliegtuig',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'lugvervoer',
+        'vinnige vervoer',
+        'vliegtuig',
+        'voertuig'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'Helikopter',
+        ':helicopter:',
+        'heli',
+        'reis',
+        'rotor',
+        'voertuig'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Hangspoor',
+        ':suspension_railway:',
+        'hang',
+        'spoor',
+        'spoorweg',
+        'sweeftrein',
+        'voertuig'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Bergkabelspoor',
+        ':mountain_cableway:',
+        'berg',
+        'hang',
+        'kabel',
+        'kabelkarretjie',
+        'skihyser',
+        'spoor',
+        'voertuig'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Sweefspoor',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'hang',
+        'kabel',
+        'kabelkar',
+        'lugtremspoor',
+        'spoor',
+        'sweef',
+        'tremspoor',
+        'voertuig'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'Satelliet',
+        ':satellite:',
+        'ruimte',
+        'ruimtetuig',
+        'voertuig',
+        'waarneming',
+        'wentel om aarde'
     ],
     '🚀': [
-        'Rocket',
+        'Vuurpyl',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'lanseer',
+        'lansering',
+        'reis',
+        'ruimte',
+        'ruimtetuig',
+        'voertuig',
+        'vuurpyle'
     ],
     '🛸': [
-        'Flying Saucer',
+        'Vlieënde piering',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'boaards',
+        'boaardse wesens',
+        'ruimtetuig',
+        'VVV'
     ],
     '🚉': [
-        'Train Station',
+        'Stasie',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'sneltrein',
+        'spoor',
+        'spoorweg',
+        'trein',
+        'voertuig'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Bushalte',
+        ':bus_stop:',
+        'bus',
+        'halte',
+        'stilhouplek',
+        'stop'
     ],
     '🛣️': [
-        'Motorway',
+        'Snelweg',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'grootpad',
+        'hoofweg',
+        'openbare weg',
+        'pad'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'Treinspoor',
+        ':railway_track:',
+        'spoor',
+        'spoorbaan',
+        'spoorweg',
+        'trein'
     ],
     '🛫': [
-        'Airplane Departure',
+        'Vliegtuig styg op',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'lughawe',
+        'opstyg',
+        'teken in',
+        'vertrek',
+        'vliegtuig',
+        'voertuig'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'Vliegtuig land',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'aankoms',
+        'aankomste',
+        'land',
+        'lughawe',
+        'passasiersvliegtuig',
+        'vliegtuig',
+        'voertuig'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'Kaart van Japan',
+        ':map_of_japan:',
+        'eilande',
+        'eilandnasie',
+        'Japan',
+        'kaart',
+        'Tokio'
     ],
     '⛰️': [
-        'Mountain',
-        ':mountain:'
+        'Berg',
+        ':mountain:',
+        'bergklim',
+        'bergspits',
+        'natuur',
+        'voet van berg'
+    ],
+    '🛘': [
+        'Grondstorting',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'aardbewing',
+        'berg',
+        'gevaar',
+        'klippe',
+        'modderstorting',
+        'ramp',
+        'sneeustorting'
     ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'Berg met sneeu op',
+        ':snow_capped_mountain:',
+        'berg',
+        'besneeude berg',
+        'koud',
+        'koue',
+        'sneeu',
+        'sneeubedekte bergpiek'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'Vulkaan',
+        ':volcano:',
+        'berg',
+        'lawa',
+        'natuur',
+        'uitbarsting',
+        'weer'
     ],
     '🗻': [
-        'Mount Fuji',
+        'Berg foedji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'berg',
+        'foedji',
+        'fuji',
+        'japan',
+        'natuur'
     ],
     '🏕️': [
-        'Camping',
+        'Kampeer',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        'naweek',
+        'sterrehemel',
+        'tent',
+        'vakansie',
+        'veld',
+        'wegbreek'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'Strand met sambreel',
+        ':beach_with_umbrella:',
+        'sambreel',
+        'see',
+        'somer',
+        'somerpret',
+        'sonskyn',
+        'strand'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Woestyn',
+        ':desert:',
+        'berg',
+        'kaktus',
+        'sonsondergang',
+        'sonsopkoms'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'Woestyneiland',
+        ':desert_island:',
+        'droomeiland',
+        'eiland',
+        'palm',
+        'verlate',
+        'woestyn'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Nasionale park',
+        ':national_park:',
+        'natuurlewe',
+        'park',
+        'reservaat',
+        'wildtuin'
     ],
     '🏟️': [
-        'Stadium',
+        'Stadion',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        'popkonserte',
+        'rugbystadion',
+        'sokkerstadion',
+        'sport'
     ],
     '🏛️': [
-        'Classical Building',
+        'Klassieke gebou',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'antiek',
+        'antieke gebou',
+        'gebou',
+        'klassiek',
+        'tempel'
     ],
     '🏗️': [
-        'Building Construction',
+        'Konstruksie',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'gebou',
+        'hyskraan',
+        'konstruksie van gebou',
+        'oplig'
+    ],
+    '🧱': [
+        'Baksteenmuur',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'baksteen',
+        'bakstene',
+        'klei',
+        'messel',
+        'muur',
+        'sement'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'Huise',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'buurt',
+        'gebou',
+        'geboue',
+        'huis',
+        'woonbuurt'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Vervalle huis',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'gebou',
+        'huis',
+        'tuiste',
+        'vervalle'
     ],
     '🏠': [
-        'Home',
+        'Huis',
         ':home:',
-        'House Building'
+        'House Building',
+        'eenvoudige huis',
+        'gebou',
+        'plaashuis',
+        'plattelandse huis',
+        'tuiste',
+        'vestig',
+        'voorstedelik',
+        'waar die hart is'
     ],
     '🏡': [
-        'House With Garden',
+        'Huis met tuin',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'eenvoudige huis',
+        'gebou',
+        'huis',
+        'landelike huis',
+        'plaas',
+        'plaashuis',
+        'tuin',
+        'voorstad',
+        'voorstedelik'
     ],
     '🏢': [
-        'Office Building',
+        'Kantoorgebou',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'gebou',
+        'kantoor',
+        'kubusvormig',
+        'stad',
+        'werk'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Japanse poskantoor',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'gebou',
+        'Japannees',
+        'pakkies',
+        'pos',
+        'posstukke'
     ],
     '🏤': [
-        'Post Office',
+        'Poskantoor',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'Europees',
+        'gebou',
+        'outydse gebou',
+        'pos'
     ],
     '🏥': [
-        'Hospital',
+        'Hospitaal',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'dokter',
+        'gebou',
+        'medisyne',
+        'pasiënte'
     ],
     '🏦': [
         'Bank',
@@ -8594,296 +15465,566 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'bankgebou',
+        'deposito',
+        'gebou',
+        'kliëntediens',
+        'onttrekking'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'gebou',
+        'losies',
+        'toeriste',
+        'verblyf'
     ],
     '🏩': [
-        'Love Hotel',
+        'Liefdeshotel',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'gebou',
+        'hotel',
+        'liefde',
+        'oornag',
+        'toeriste',
+        'verblyf'
     ],
     '🏪': [
-        'Convenience Store',
+        'Geriefswinkel',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'dag en nag oop',
+        'gebou',
+        'gerief',
+        'winkel'
     ],
     '🏫': [
-        'School',
+        'Skool',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'gebou',
+        'hoërskool',
+        'kollege',
+        'laerskool',
+        'leerders',
+        'onderwys'
     ],
     '🏬': [
-        'Department Store',
+        'Afdelingswinkel',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'afdeling',
+        'gebou',
+        'groot winkel',
+        'veelvlakkig',
+        'winkel'
     ],
     '🏭': [
-        'Factory',
+        'Fabriek',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'fabrieksgebou',
+        'gebou',
+        'nywerheid',
+        'nywerheidsgebied'
     ],
     '🏯': [
-        'Japanese Castle',
+        'Japanse kasteel',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'gebou',
+        'Japannees',
+        'Japannese kasteel',
+        'kasteel',
+        'vesting'
     ],
     '🏰': [
-        'European Castle',
+        'Kasteel',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'Europees',
+        'gebou',
+        'Middeleeue',
+        'vesting'
     ],
     '💒': [
-        'Church Heart',
+        'Troue',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'afhaak',
+        'bruilof',
+        'gebou',
+        'huwelik',
+        'kapel',
+        'romanse',
+        'trou'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'Tokio-toring',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'hoofstad',
+        'Japan',
+        'Tokio',
+        'toring'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'Vryheidstandbeeld',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'Amerika',
+        'standbeeld',
+        'vryheid'
     ],
     '⛪': [
-        'Church Building',
+        'Kerk',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'christelik',
+        'gebou',
+        'godsdiens',
+        'kapel',
+        'kruis',
+        'seën'
     ],
     '🕌': [
-        'Mosque',
+        'Moskee',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'godsdiens',
+        'islam',
+        'masiet',
+        'moslem'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'Hindoetempel',
+        ':hindu_temple:',
+        'aanbidding',
+        'hindoe',
+        'Indië',
+        'Indies',
+        'tempel'
     ],
     '🕍': [
-        'Synagogue',
+        'Sinagoge',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'godsdiens',
+        'Jood',
+        'joods',
+        'Judaïsme',
+        'tempel'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Sjinto-altaar',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'altaar',
+        'godsdiens',
+        'heiligdom',
+        'sjinto',
+        'tempel'
     ],
     '🕋': [
-        'Kaaba',
+        'Kaäba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'godsdiens',
+        'hadj',
+        'Islam',
+        'moslem',
+        'pelgrims',
+        'pelgrimstog',
+        'umrah'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Stadslandskap',
+        ':cityscape:',
+        'gebou',
+        'geboue',
+        'stad',
+        'stadsprofiel',
+        'torings',
+        'wolkekrabbers'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'Sambreel op die grond',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'reën',
+        'sambreel',
+        'son',
+        'strandsambreel',
+        'weer'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'Sonsopkoms oor berge',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'berg',
+        'oggend',
+        'opkoms',
+        'son',
+        'sonsopkoms',
+        'weer'
     ],
     '🌅': [
-        'Sunrise',
+        'Sonsopkoms',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'natuur',
+        'oggend',
+        'opkoms',
+        'son',
+        'weer'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'Skemer stadslandskap',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'aand',
+        'gebou',
+        'skemer',
+        'son',
+        'sonsondergang',
+        'stad',
+        'stad teen skemer'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'Sonsondergang',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'gebou',
+        'skemer',
+        'son',
+        'stadsprofiel',
+        'weer',
+        'wolkekrabber'
     ],
     '🌃': [
-        'Night with Stars',
+        'Nag met sterre',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'nag',
+        'stad',
+        'stadsprofiel',
+        'ster',
+        'weer'
     ],
     '🗿': [
         'Moai',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'gesig',
+        'klipgesig',
+        'Paaseiland',
+        'reis',
+        'standbeeld',
+        'toerisme'
     ],
     '🌠': [
-        'Shooting Star',
+        'Verskietende ster',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'nag',
+        'ruimte',
+        'skiet',
+        'ster',
+        'val',
+        'verskiet'
     ],
     '🌌': [
-        'Milky Way',
+        'Melkweg',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'galaksie',
+        'ruimte',
+        'sterre',
+        'sterrestelsel',
+        'swerm sterrestelsels'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Maankykseremonie',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'maan',
+        'plegtigheid',
+        'seremonie',
+        'viering'
     ],
     '🛖': [
         'Hut',
-        ':hut:'
+        ':hut:',
+        'afdak',
+        'huis',
+        'huisie',
+        'inboorling',
+        'joert',
+        'rondawel',
+        'selfgebou',
+        'skuiling',
+        'tuiste'
     ],
     '🎢': [
-        'Roller Coaster',
+        'Tuimeltrein',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'adrenalien',
+        'kinderpret',
+        'pretpark',
+        'trein',
+        'tuimel',
+        'waaghalsig'
     ],
     '🛝': [
-        'Playground Slide',
+        'Glyplank',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'gly',
+        'pretpark',
+        'speel',
+        'speelgrond',
+        'speelgrondglybaan',
+        'speelpark'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'Horlosie',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'armhorlosie',
+        'klok',
+        'tyd',
+        'wyserhorlosie'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'Wekker',
+        ':alarm_clock:',
+        'alarmklok',
+        'klok',
+        'laat',
+        'tyd',
+        'ure',
+        'wagtend'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'Stophorlosie',
+        ':stopwatch:',
+        'afteller',
+        'horlosie',
+        'klok',
+        'tyd',
+        'tydmeter'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'Afteller',
+        ':timer_clock:',
+        'aftel',
+        'aftellerklok',
+        'horlosie',
+        'klok',
+        'tyd'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Kaggelklok',
+        ':mantelpiece_clock:',
+        'horlosie',
+        'kaggelrakklok',
+        'klok',
+        'outydse horlosie',
+        'tyd'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'Kompas',
+        ':compass:',
+        'magneties',
+        'navigasie',
+        'oriëntering',
+        'rigting'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Speelstok',
+        ':joystick:',
+        'Playstation',
+        'rekenaarspeletjie',
+        'speel',
+        'speelstang',
+        'stang',
+        'stok',
+        'video',
+        'videospeletjie',
+        'X-Box'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'Ateljeemikrofoon',
+        ':studio_microphone:',
+        'ateljee',
+        'gesels',
+        'mikrofoon',
+        'musiek',
+        'radio',
+        'uitsending'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Vlakglyer',
+        ':level_slider:',
+        'glyer',
+        'instrument',
+        'musiek',
+        'vlak'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Kontroleknoppe',
+        ':control_knobs:',
+        'ateljee',
+        'hoëtrouklank',
+        'knoppe',
+        'knoppies',
+        'kontrole',
+        'kontroleknoppies',
+        'musiek'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'draadloos',
+        'herinnering',
+        'nostalgie',
+        'vermaak'
     ],
     '📱': [
-        'Mobile Phone',
+        'Selfoon',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'foon',
+        'kommunikasie',
+        'mobiel',
+        'sel',
+        'telefoon'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Selfoon met pyl',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'bou',
+        'foon',
+        'kommunikasie',
+        'mobiel',
+        'ontvang',
+        'oproep',
+        'pyl',
+        'sel',
+        'selfoon',
+        'telefoon'
     ],
     '☎️': [
-        'Black Telephone',
+        'Telefoon',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        'foon',
+        'landlyn',
+        'outydse telefoon',
+        'rooi'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Telefoongehoorstuk',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'foon',
+        'gehoorstuk',
+        'kommunikasie',
+        'ontvanger',
+        'telefoon'
     ],
     '📟': [
-        'Pager',
+        'Roeper',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'dokter',
+        'kommunikasie',
+        'nooddiens',
+        'noodgeval',
+        'roepradio'
     ],
     '📠': [
-        'Fax Machine',
+        'Faksmasjien',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'dokumente',
+        'faks',
+        'kommunikasie',
+        'masjien'
     ],
     '🔋': [
         'Battery',
         ':battery:',
         'AA Battery',
-        'Phone Battery'
+        'Phone Battery',
+        'CD-spelerbattery',
+        'giftig',
+        'krag',
+        'radiobattery'
     ],
     '🔌': [
-        'Electric Plug',
+        'Elektriese prop',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'elektries',
+        'elektrisiteit',
+        'prop',
+        'tweepuntprop'
     ],
     '💻': [
-        'Laptop',
+        'Skootrekenaar',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,245 +16032,485 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'kantoor',
+        'persoonlik',
+        'persoonlike rekenaar',
+        'rekenaar',
+        'skoot'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Tafelrekenaar',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'lessenaar',
+        'monitor',
+        'rekenaar',
+        'tafel'
     ],
     '🖨️': [
-        'Printer',
+        'Drukker',
         ':printer:',
-        'Device'
+        'Device',
+        'druk',
+        'ink',
+        'inkkasset',
+        'laserdrukker',
+        'rekenaar'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Sleutelbord',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'rekenaar',
+        'sleutel',
+        'tik',
+        'toets',
+        'toetsbord'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'Rekenaarmuis',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        '3',
+        'drie',
+        'knoppie',
+        'muis',
+        'rekenaar',
+        'skermwyser',
+        'wyser'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'Stuurbal',
+        ':trackball:',
+        'bal',
+        'rekenaar',
+        'spoor',
+        'spoorvolgbal',
+        'stuur',
+        'volg'
     ],
     '💽': [
-        'Computer Disk',
+        'Miniskyf',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'opties',
+        'rekenaar',
+        'rekenaarskyf',
+        'skyf'
     ],
     '💾': [
-        'Floppy Disk',
+        'Slapskyf',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'disket',
+        'floppie',
+        'rekenaar',
+        'skyf',
+        'slap'
     ],
     '💿': [
-        'Optical Disk',
+        'Optiese skyf',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'blu-ray',
+        'dvd',
+        'opties',
+        'rekenaar',
+        'skyf'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'blu-ray',
+        'cd',
+        'opties',
+        'rekenaar',
+        'skyf'
     ],
     '🎥': [
-        'Movie Camera',
+        'Rolprentkamera',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'bioskoop',
+        'Bollywood',
+        'film',
+        'fliek',
+        'kamera',
+        'rekord',
+        'rolprent'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'Filmraampies',
+        ':film_frames:',
+        'bioskoop',
+        'film',
+        'fliek',
+        'raam',
+        'raampies',
+        'rolprent'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'Rolprentprojektor',
+        ':film_projector:',
+        'bioskoop',
+        'fliek',
+        'projektor',
+        'rolprent',
+        'vermaak',
+        'video'
     ],
     '📺': [
-        'Television',
+        'Televisie',
         ':tv:',
-        'TV'
+        'TV',
+        'beeldradio',
+        'kassie',
+        'video'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'Kamera',
+        ':digital_camera:',
+        'foto',
+        'kiek',
+        'reis',
+        'selfie',
+        'toerisme',
+        'video'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'Kamera met flits',
+        ':camera_flash:',
+        'flits',
+        'foto',
+        'kamera',
+        'video',
+        'videokamera'
     ],
     '📹': [
-        'Video Camera',
+        'Videokamera',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'kamera',
+        'kameraopnemer',
+        'nostalgie',
+        'video'
     ],
     '📼': [
-        'Videocassette',
+        'Videokasset',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'band',
+        'kasset',
+        'ouskool',
+        'video'
     ],
     '💳': [
-        'Credit Card',
+        'Kredietkaart',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'bank',
+        'betaal',
+        'betaalmiddel',
+        'bring dit in rekening',
+        'geld',
+        'in rekening bring',
+        'kaart',
+        'kontant',
+        'krediet'
     ],
     '📧': [
-        'E-Mail',
+        'E-pos',
         ':email:',
-        'Email'
+        'Email',
+        'brief',
+        'koevert',
+        'pos',
+        'slakkepos',
+        'vonkpos'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Inkomende koevert',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'aflewering',
+        'brief',
+        'e-pos',
+        'gestuur',
+        'inkomend',
+        'koevert',
+        'ontvang',
+        'pos'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Koevert met pyl',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'af',
+        'brief',
+        'e-pos',
+        'het gestuur',
+        'koevert',
+        'kommunikasie',
+        'pyl',
+        'stuur',
+        'uitgaande'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Uitkassie',
+        ':outbox_tray:',
+        'boks',
+        'brief',
+        'dokumente',
+        'e-pos',
+        'gestuur',
+        'kassie',
+        'pos',
+        'stuur',
+        'werk'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Inkassie',
+        ':inbox_tray:',
+        'boks',
+        'brief',
+        'dokumente',
+        'e-pos',
+        'inboks',
+        'inboks zero',
+        'kassie',
+        'ontvang',
+        'pos',
+        'werk'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Posbus',
+        ':postbox:',
+        'brief',
+        'pos',
+        'rekening',
+        'rooi posbus',
+        'slakkepos'
     ],
     '📁': [
-        'File Folder',
+        'Lêervouer',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'administrasie',
+        'dokumente',
+        'lêer',
+        'vouer'
     ],
     '📂': [
-        'Open File Folder',
+        'Oop lêervouer',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'dokumente',
+        'lêer',
+        'oop',
+        'vouer'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Kaartindeksverdelers',
+        ':card_index_dividers:',
+        'indeks',
+        'kaart',
+        'leggers',
+        'verdelers'
     ],
     '📅': [
-        'Calendar',
+        'Kalender',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'almanak',
+        'dag',
+        'datum',
+        'maand',
+        'naweek',
+        'weeksdag'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Spiraalkalender',
+        ':spiral_calendar_pad:',
+        'almanak',
+        'datum',
+        'kalender',
+        'skryfblok',
+        'spiraal'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Afskeurkalender',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'almanak',
+        'dag',
+        'datum',
+        'kalender'
     ],
     '📈': [
-        'Chart Increasing',
+        'Grafiek wat styg',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'boontoe',
+        'data',
+        'grafiek',
+        'groei',
+        'opwaartse kurwe',
+        'statistiek',
+        'stygende grafiek',
+        'styging',
+        'tendens'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Grafiek wat daal',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'afwaarts',
+        'daling',
+        'grafiek',
+        'negatief',
+        'statistiek',
+        'tendens',
+        'val'
     ],
     '📊': [
-        'Bar Chart',
+        'Staafgrafiek',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'data',
+        'grafiek',
+        'grafiese voorstelling',
+        'staaf',
+        'tabel'
     ],
     '📌': [
-        'Pushpin',
+        'Duimspyker',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'collage',
+        'duim',
+        'speld',
+        'spyker',
+        'vasspeld'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Knypbord',
+        ':clipboard:',
+        'aantekeninge',
+        'bord',
+        'doenlysie',
+        'dokumente',
+        'klembord',
+        'knip',
+        'knyp',
+        'knyperbord',
+        'notas'
     ],
     '📍': [
-        'Round Pushpin',
+        'Ronde duimspyker',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'duim',
+        'duimspyker',
+        'kaart',
+        'ligging',
+        'speld',
+        'spyker'
     ],
     '📎': [
-        'Paperclip',
+        'Skuifspeld',
         ':paperclip:',
         'Clippy'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'Liniaal',
+        ':straight_ruler:',
+        'hoek',
+        'meet',
+        'reguit kant',
+        'reguit liniaal',
+        'reguit rand',
+        'streep',
+        'wiskunde'
     ],
     '📐': [
-        'Triangular Ruler',
+        'Driekantliniaal',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'driehoek',
+        'driehoekige liniaal',
+        'hoek',
+        'liniaal',
+        'meet',
+        'rekenliniaal',
+        'stel',
+        'teken',
+        'wiskunde'
     ],
     '✂️': [
-        'Scissors',
+        'Skêr',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'hulpmiddel',
+        'instrument',
+        'knip',
+        'papier',
+        'sny',
+        'werktuig'
     ],
     '✏️': [
-        'Pencil',
+        'Potlood',
         ':pencil:',
         'Lead Pencil'
     ],
     '✒️': [
-        'Black Nib',
+        'Swart penpunt',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'pen',
+        'punt',
+        'swart'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Vulpen',
         ':fountain_pen:',
         'Lower Left Fountain Pen'
     ],
@@ -9137,325 +16518,664 @@ emojis_language[lang][10] = {
         'Pen',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'bolpunt'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Verfkwas',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'kwas',
+        'verf'
     ],
     '🖍️': [
-        'Crayon',
+        'Vetkryt',
         ':crayon:',
         'Lower Left Crayon'
     ],
     '📝': [
-        'Memo',
+        'Aantekening',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'kommunikasie',
+        'media',
+        'memo',
+        'notas',
+        'potlood'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'Snippermandjie',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
-        'Trash Can'
+        'Trash Can',
+        'blik',
+        'drom',
+        'kantoor',
+        'kantoorafval',
+        'mandjie',
+        'vullis'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'Satellietantenna',
+        ':satellite_antenna:',
+        'antenna',
+        'antenne',
+        'kontak',
+        'satelliet',
+        'satellietantenne',
+        'skottel',
+        'wetenskap'
     ],
     '🔭': [
-        'Telescope',
+        'Teleskoop',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'boaards',
+        'hemelruim',
+        'instrument',
+        'kontak',
+        'sterre',
+        'wetenskap'
     ],
     '🔬': [
-        'Microscope',
+        'Mikroskoop',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'eksperiment',
+        'laboratorium',
+        'ondersoek',
+        'toerusting',
+        'vergroot',
+        'wetenskap'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'Oop posbus met vlag plat',
+        ':open_mailbox_lowered:',
+        'oop',
+        'oopgemaak',
+        'pos',
+        'posbus',
+        'vlag'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'Oop posbos met vlag omhoog',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'oop',
+        'pos',
+        'posbus',
+        'vlag'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'Geslote posbus met vlag plat',
+        ':closed_mailbox_lowered:',
+        'gestryk',
+        'pos',
+        'posbus',
+        'toe',
+        'toe posbus met vlag plat',
+        'vlag'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'Geslote posbus met vlag omhoog',
+        ':closed_mailbox_raised:',
+        'kommunikasie',
+        'pos',
+        'posbus',
+        'toe',
+        'toe posbus met vlag omhoog',
+        'vlag'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'Koerant',
+        ':newspaper:',
+        'kommunikasie',
+        'media',
+        'nuus',
+        'nuusblad'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'Opgerolde koerant',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'gerol',
+        'koerant',
+        'media',
+        'nuus',
+        'nuusblad',
+        'opgerol'
     ],
     '📄': [
-        'Page Facing Up',
+        'Bladsy na bo',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'bladsy',
+        'bokant van bladsy',
+        'dokument',
+        'papier',
+        'voorkant van bladsy'
     ],
     '📜': [
-        'Scroll',
+        'Boekrol',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'antieke geskrifte',
+        'Bybel',
+        'papier',
+        'perkament'
     ],
     '📃': [
-        'Page with Curl',
+        'Bladsy met krul',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'bladsy',
+        'dokument',
+        'krul',
+        'krullende dokument',
+        'papier'
     ],
     '📓': [
-        'Notebook',
+        'Notaboek',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        'aantekeningboek',
+        'aantekeninge',
+        'afsprake',
+        'dagbeplanner',
+        'dagboek'
     ],
     '📔': [
-        'Notebook with Decorative Cover',
-        ':notebook_decorative_cover:'
+        'Notaboek met sieromslag',
+        ':notebook_decorative_cover:',
+        'aantekeningboek',
+        'aantekeninge',
+        'boek',
+        'notaboek',
+        'omslag',
+        'onderwys',
+        'skool',
+        'skryfwerk',
+        'versiering'
     ],
     '📕': [
-        'Closed Book',
+        'Geslote boek',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'boek',
+        'onderwys',
+        'toe'
     ],
     '📖': [
-        'Open Book',
+        'Oop boek',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'biblioteek',
+        'boek',
+        'fantasie',
+        'kennis',
+        'lees',
+        'onderwys',
+        'oop',
+        'romans'
     ],
     '📗': [
-        'Green Book',
+        'Groen boek',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'biblioteek',
+        'boek',
+        'fantasie',
+        'groen',
+        'lees',
+        'onderwys'
     ],
     '📘': [
-        'Blue Book',
+        'Blou boek',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'biblioteek',
+        'blou',
+        'boek',
+        'fantasie',
+        'lees',
+        'onderwys'
     ],
     '📙': [
-        'Orange Book',
+        'Oranje boek',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'biblioteek',
+        'boek',
+        'fantasie',
+        'lees',
+        'onderwys',
+        'oranje'
     ],
     '📚': [
-        'Books',
+        'Boeke',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'biblioteek',
+        'boek',
+        'fantasie',
+        'kennis',
+        'lees',
+        'onderwys',
+        'romans',
+        'skool',
+        'studeer'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Stembus met stembriefie',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'boks',
+        'stembus'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Lêerkabinet',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'kabinet',
+        'lêer',
+        'liasseer',
+        'papier'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'Kaartlêerboks',
+        ':card_file_box:',
+        'boks',
+        'kaart',
+        'lêer'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'Ingehaakte skuifspeld',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'haak',
+        'ingehaakte skuifspelde',
+        'koppel',
+        'skakel',
+        'skuifspeld'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'Voetspore',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'afdruk',
+        'genade',
+        'kaalvoet',
+        'klere',
+        'loop',
+        'voetspoor'
     ],
     '👓': [
-        'Glasses',
+        'Bril',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'brilraam',
+        'klerasie',
+        'klere',
+        'lense',
+        'oog',
+        'oogdrag'
     ],
     '🕶️': [
-        'Sunglasses',
-        ':sunglasses:'
+        'Sonbril',
+        ':sunglasses:',
+        'bril',
+        'donker',
+        'oog',
+        'oogdrag',
+        'son'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Skermbril',
+        ':goggles:',
+        'duik',
+        'oëbeskerming',
+        'oogbeskerming',
+        'skubaduik',
+        'sweis',
+        'swem',
+        'vryduik'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'Laboratoriumjas',
+        ':lab_coat:',
+        'dokter',
+        'doktersjas',
+        'eksperiment',
+        'klere',
+        'wetenskaplike',
+        'wit jas'
     ],
     '👔': [
-        'Necktie',
+        'Das',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'ernstig',
+        'in diens geneem',
+        'kantoorwerker',
+        'klerasie',
+        'klere',
+        'strepieshemp'
     ],
     '👕': [
-        'T-Shirt',
+        'T-hemp',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'aangetrek',
+        'blou',
+        'hemp',
+        'informeel',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'kraag',
+        'naweek',
+        'ontspanningsdrag'
     ],
     '👖': [
-        'Jeans',
+        'Jean',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'aangetrek',
+        'blou',
+        'broek',
+        'informeel',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'langbroek',
+        'naweek'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Serp',
+        ':scarf:',
+        'koue',
+        'modieus',
+        'nek',
+        'opbondel'
     ],
     '🧤': [
-        'Gloves',
-        ':gloves:'
+        'Handskoene',
+        ':gloves:',
+        'beskerm',
+        'beskerming',
+        'bouer',
+        'dokter',
+        'hand',
+        'huishulp'
     ],
     '🧥': [
-        'Coat',
-        ':coat:'
+        'Jas',
+        ':coat:',
+        'baadjie',
+        'brr',
+        'koue',
+        'opbondel',
+        'reënjas'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Sokkies',
+        ':socks:',
+        'bloukous',
+        'kouse',
+        'kousvoete',
+        'sykouse'
     ],
     '👗': [
-        'Dress',
+        'Rok',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'aangetrek',
+        'deftig',
+        'inkopies',
+        'klerasie',
+        'klere'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'gerieflik',
+        'Japanse kleed',
+        'kamerjapon',
+        'klerasie',
+        'klere',
+        'vroulik'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'baaipak',
+        'klerasie',
+        'klere',
+        'strand',
+        'swem',
+        'swembad'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'Eenstukswembroek',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'baaikostuum',
+        'baaipak',
+        'eenstukbaaikostuum',
+        'swembroek',
+        'swempak',
+        'vrouebaaipak'
     ],
     '👚': [
-        'Womans Clothes',
+        'Vroueklere',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'bloes',
+        'dame',
+        'hemp',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'kraag',
+        'rok',
+        'uitgevat',
+        'vrou'
     ],
     '👛': [
-        'Purse',
+        'Beursie',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'bykomstigheid',
+        'deftig',
+        'geld',
+        'handsak',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'munte'
     ],
     '👜': [
-        'Handbag',
-        ':handbag:'
+        'Handsak',
+        ':handbag:',
+        'beursie',
+        'dame',
+        'inkopies',
+        'klere',
+        'sak',
+        'tas'
     ],
     '👝': [
-        'Clutch Bag',
+        'Palmtassie',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'beursie',
+        'handsak',
+        'klerasie',
+        'klere',
+        'palmhandsakkie',
+        'rok',
+        'sak',
+        'sakkie',
+        'tassie'
     ],
     '🎒': [
-        'Backpack',
+        'Rugsak',
         ':backpack:',
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'boeksak',
+        'onderwys',
+        'sak',
+        'skool',
+        'skoolrugsak',
+        'tas'
     ],
     '👞': [
-        'Mans Shoe',
+        'Manskoen',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'bruin',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'man',
+        'skoen',
+        'skoene',
+        'skop',
+        'voet',
+        'voete'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Hardloopskoen',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'atleties',
+        'hardloop',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'skoen',
+        'skoene',
+        'skop',
+        'tekkie',
+        'tennis',
+        'vinnig'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Stapskoen',
+        ':hiking_boot:',
+        'bruin skoen',
+        'buitelewe',
+        'kamp',
+        'kampeer',
+        'rugsakstap',
+        'stap',
+        'stapstewel',
+        'staptog',
+        'stewel'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Plat skoen',
+        ':flat_shoe:',
+        'aanglip',
+        'aanglipskoen',
+        'balletskoen',
+        'gerieflik',
+        'plat'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Hoëhakskoen',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'hak',
+        'hakke',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'mode',
+        'rok',
+        'skoen',
+        'skoene',
+        'stilletto',
+        'vrou'
     ],
     '👡': [
-        'Womans Sandal',
+        'Vrouesandaal',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'klere',
+        'mode',
+        'sandaal',
+        'skoeisel',
+        'skoen',
+        'vrou'
     ],
     '👢': [
-        'Womans Boots',
+        'Vrouestewel',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'inkopies',
+        'klerasie',
+        'klere',
+        'rok',
+        'skoen',
+        'skoene',
+        'stewel',
+        'vrou'
     ],
     '👑': [
-        'Crown',
+        'Kroon',
         ':crown:',
         'King',
         'Queen',
@@ -9463,303 +17183,639 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'adel',
+        'adellik',
+        'klerasie',
+        'klere',
+        'koning',
+        'koningin',
+        'koninklike familie',
+        'Middeleeus'
     ],
     '👒': [
-        'Hat',
+        'Vrouehoed',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'hoed',
+        'hoede',
+        'klerasie',
+        'klere',
+        'tuinparty',
+        'vrou'
     ],
     '🎩': [
-        'Top Hat',
+        'Keil',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'deftig',
+        'formeel',
+        'hoë hoed',
+        'hoed',
+        'klerasie',
+        'klere',
+        'pluiskeil',
+        'towenaar'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Gradeplegtigheidsmus',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'geleerde',
+        'graad',
+        'graduering',
+        'gradueringsmus',
+        'hoed',
+        'klerasie',
+        'klere',
+        'mus',
+        'onderwys',
+        'viering'
     ],
     '🧢': [
-        'Billed Cap',
+        'Hardepuntpet',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'bofbalpet',
+        'keps',
+        'vaderhoed',
+        'vaderpet'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Helm met wit kruis',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'gesig',
+        'helm',
+        'hoed',
+        'hulp',
+        'kruis',
+        'reddingswerker',
+        'reddingswerker se helm'
     ],
     '💼': [
-        'Briefcase',
+        'Aktetas',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'dokumente',
+        'kantoor',
+        'skooltas',
+        'tas',
+        'werk'
     ],
     '🎖️': [
-        'Military Medal',
+        'Militêre medalje',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'medalje',
+        'militêr',
+        'toekenning',
+        'viering',
+        'weermag'
     ],
     '📿': [
-        'Prayer Beads',
+        'Bidkrale',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'gebed',
+        'godsdiens',
+        'halssnoer',
+        'klerasie',
+        'klere',
+        'krale'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Herinneringslint',
+        ':reminder_ribbo:',
+        'herinner',
+        'herinnering',
+        'herinneringlint',
+        'lint',
+        'viering'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Duikmasker',
+        ':diving_mask:',
+        'duik',
+        'onderwaterjag',
+        'skubaduik',
+        'snorkel',
+        'snorkelduik'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Veiligheidsonderbaadjie',
+        ':safety_vest:',
+        'glimbaadjie',
+        'nooddiens',
+        'noodgeval',
+        'onderbaadjie',
+        'veiligheid',
+        'veiligheidsbaadjie',
+        'veiligheidswag'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'Indië',
+        'Indies',
+        'klere',
+        'rok'
     ],
     '🩲': [
-        'Briefs',
+        'Mansportswembroek',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'baaibroek',
+        'baaipak',
+        'eenstuk',
+        'onderklere',
+        'swembroek'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Manswembroek',
+        ':shorts:',
+        'broek',
+        'kortbroek',
+        'onderklere',
+        'swembroek'
     ],
     '🛼': [
-        'Roller Skate',
+        'Rolskaats',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'kinderpret',
+        'lemme',
+        'ontspanning',
+        'pret',
+        'skaats',
+        'speel',
+        'speelgoed',
+        'sport',
+        'voortsnel'
     ],
     '🩴': [
-        'Flip Flop',
+        'Tussentoonplakkie',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'deurtoonplakkies',
+        'klap-klap',
+        'loop in die sand',
+        'plakkies',
+        'sandaal',
+        'stortplakkies',
+        'strand',
+        'strandplakkies',
+        'strandskoen'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'Militêre helm',
+        ':military_helmet:',
+        'helm',
+        'infanterie',
+        'kryger',
+        'leër',
+        'militêr',
+        'oorlog',
+        'soldaat',
+        'soldatehoed',
+        'weermag'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'Balletskoene',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'ballet',
+        'dans',
+        'Swanemeer',
+        'toneeldans'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Kruk',
+        ':crutch:',
+        'beseer',
+        'gestremd',
+        'hulp',
+        'kierie',
+        'mobiliteitshulp',
+        'stok'
     ]
 };
 /*hands and parts of body*/
 emojis_language[lang][12] = {
     '👋{{skin_tone}}': [
-        'Waving Hand Sign',
+        'Wuiwende hand',
         ':wave:',
         ':waving_hand:',
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'haai',
+        'hallo',
+        'hand',
+        'hei',
+        'is jy daar',
+        'later',
+        'liggaam',
+        'sien jou later',
+        'totsiens',
+        'waai',
+        'waaiende hand',
+        'wuif'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Hand in die lug met vingers oopgesprei',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'hand',
+        'liggaam',
+        'oopgesprei',
+        'stop',
+        'vinger'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Handrug',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'agterkant van hand',
+        'hand',
+        'opgelig',
+        'verkeersein'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'Hand in die lug',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'hand',
+        'hoë vyf',
+        'liggaam',
+        'opgeligte hand',
+        'vyf'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Vulkansaluut',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'hand',
+        'hande',
+        'saluut',
+        'vinger',
+        'vulkan'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Ok-handteken',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'daarsy',
+        'drie',
+        'ek het dit',
+        'hand',
+        'liggaam',
+        'ok',
+        'oukei',
+        'piekfyn',
+        'seker',
+        'verseker',
+        'weddenskap',
+        'wonderlik'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Oorwinninghandteken',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'hand',
+        'liggaam',
+        'oorwinning',
+        'oorwinningsteken',
+        'v',
+        'vrede',
+        'vredesteken'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Duim vashou',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'duimvashou',
+        'gekruiste vingers',
+        'geluk',
+        'hand',
+        'hoop',
+        'kruis',
+        'vinger'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Lief-vir-jou-gebaar',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'alles in die haak',
+        'alles reg',
+        'drie vingers',
+        'ek is lief vir jou',
+        'hand',
+        'lvj'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Horingteken',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'hand',
+        'horings',
+        'hou aan rock',
+        'lief vir jou',
+        'liggaam',
+        'rock',
+        'teken van die horings',
+        'veilig',
+        'vinger'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'Bel my hand',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'bel',
+        'bel my met selfoon',
+        'hand',
+        'maak oproep',
+        'selfoon'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Knypende hand',
+        ':pinching_hand:',
+        '‘n bietjie',
+        'klein',
+        'klein hoeveelheid',
+        'soort van',
+        'vingers'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Wysvingerrughand wat links wys',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'hand',
+        'liggaam',
+        'links',
+        'rughand',
+        'vinger',
+        'wys',
+        'wysvinger'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Wysvingerrughand wat regs wys',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'hand',
+        'liggaam',
+        'regs',
+        'rughand',
+        'vinger',
+        'wys',
+        'wysvinger',
+        'wysvingerrughand wys regs'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Wysvingerrughand wat op wys',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'hand',
+        'liggaam',
+        'op',
+        'rughand',
+        'vinger',
+        'wys',
+        'wysvinger',
+        'wysvingerrughand wys op'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Wysvingerrughand wat af wys',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'af',
+        'hand',
+        'liggaam',
+        'rughand',
+        'vinger',
+        'wys',
+        'wysvinger'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Wysvinger wat op wys',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'dit',
+        'hand',
+        'liggaam',
+        'op',
+        'vinger',
+        'wys',
+        'wysvinger',
+        'wysvinger wys na bo'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Middelvinger',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'gaan bars',
+        'hand',
+        'liggaam',
+        'op',
+        'regop middelvinger',
+        'vinger',
+        'vlieg in jou kanon',
+        'wys'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Laaik baie',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        'beslis',
+        'definitief',
+        'duim',
+        'fantasties',
+        'goed',
+        'goedgekeur',
+        'hand',
+        'het jou',
+        'hou van',
+        'liggaam',
+        'o ja',
+        'op',
+        'oukei',
+        'wonderlik'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Laaik niks',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        '-1',
+        'af',
+        'afkeer',
+        'afkeur',
+        'bog',
+        'duim',
+        'hand',
+        'liggaam',
+        'nee',
+        'sleg',
+        'verwerp'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Vuis in die lug',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'gebal',
+        'hand',
+        'liggaam',
+        'slaan',
+        'solidariteit',
+        'vuis'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Vuishou',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'aankomende vuis',
+        'absoluut',
+        'boem',
+        'broer',
+        'gebal',
+        'gesels later met jou',
+        'hand',
+        'kneukel',
+        'korrek',
+        'liggaam',
+        'moker',
+        'rock',
+        'slaan',
+        'stamp',
+        'stem saam',
+        'vuis'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Vuis links',
+        ':left_fist_bump:',
+        'bakleier',
+        'dreigend',
+        'linkerkant',
+        'links',
+        'regtervuis',
+        'vuis',
+        'vuis na links gebal'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Vuis regs',
+        ':right_fist:bump:',
+        'linkervuis',
+        'regs',
+        'regterkant',
+        'vuis',
+        'vuis na regs'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Vingerpunte saamgedruk',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'beklemtoon',
+        'bly stil',
+        'geduld',
+        'handgebaar',
+        'ondervraging',
+        'ontspan',
+        'sarkasties',
+        'vingers',
+        'wat'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'Handeklap',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'applous',
+        'fantasties',
+        'gebid',
+        'goedkeuring',
+        'hand',
+        'huisvriend',
+        'klap',
+        'klappende hande',
+        'knap gedaan',
+        'liggaam',
+        'opgewonde',
+        'veels geluk',
+        'wonderlik'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Persoon met hande in die lug',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,317 +17824,707 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'gebaar',
+        'hand',
+        'hande in die lug',
+        'hoera',
+        'lofprysing',
+        'mens met hande in die lug',
+        'omhoog',
+        'prys',
+        'viering'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Oop hande',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'hand',
+        'jazzhande',
+        'omhels',
+        'oop',
+        'swenk'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Palms op teen mekaar',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'bakhand',
+        'bedel',
+        'bid',
+        'gebed',
+        'palms teenaan langs mekaar',
+        'palms teenaan mekaar',
+        'wens'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Handskud',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'bladskud',
+        'groet',
+        'ontmoeting',
+        'ooreenkoms',
+        'transaksie beklink'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Gevoude hande',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'asseblief',
+        'bid',
+        'buig',
+        'dankie',
+        'gebaar',
+        'gevou',
+        'hand',
+        'komaan',
+        'liggaam',
+        'smeek',
+        'vra',
+        'waardeer'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Hand wat skryf',
+        ':writing_hand:',
+        'hand',
+        'pen',
+        'skryf',
+        'skryfhand',
+        'skrywende hand'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Hand na regs',
+        ':rightwards_hand:',
+        'bereik',
+        'bladskud',
+        'greep',
+        'hand',
+        'hou vas',
+        'regs',
+        'reik uit',
+        'skud blad',
+        'skud hand'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Hand na links',
+        ':leftwards_hand:',
+        'bereik',
+        'bladskud',
+        'greep',
+        'hand',
+        'hou vas',
+        'linkerhand',
+        'links',
+        'skud blad',
+        'skud hand'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Hand met palm ondertoe',
+        ':palm_down_hand:',
+        'hand',
+        'laat val',
+        'optel',
+        'tel op',
+        'val',
+        'wys af'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Hand met palm boontoe',
+        ':palm_up_hand:',
+        'bied aan',
+        'hand',
+        'handpalm na bo',
+        'hou',
+        'kom',
+        'roep',
+        'sê my',
+        'tel op',
+        'vang',
+        'weet nie'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Hand met duim en wysvinger gekruis',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'duur',
+        'geld',
+        'hand',
+        'hart',
+        'knip',
+        'liefde',
+        'vingerklap'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Wysvinger na kyker',
+        ':index_pointing_at_the_viewer:',
+        'aanpor',
+        'hand',
+        'jy',
+        'por',
+        'vinger',
+        'wys'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Handhartjie',
         ':heart_hands:',
-        'Love'
+        'Love',
+        'gebaar',
+        'hande',
+        'hart',
+        'hartjiehande',
+        'lief vir jou',
+        'liefde'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Gebulte biseps',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'biseps',
+        'boarmspier',
+        'bult',
+        'gebulte boarmspier',
+        'gewigoptel',
+        'gim',
+        'komies',
+        'liggaam',
+        'liggaamsbouer',
+        'oefen',
+        'opstote',
+        'spier',
+        'sterk'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Been',
+        ':leg:',
+        'gebuigde been',
+        'knie',
+        'ledemaat',
+        'skop',
+        'voet'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Voet',
+        ':foot:',
+        'enkel',
+        'skop',
+        'stamp',
+        'trap',
+        'voete'
     ],
     '👂{{skin_tone}}': [
-        'Ear',
+        'Oor',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'gehoor',
+        'hoor',
+        'klank',
+        'liggaam',
+        'luister',
+        'luisterend',
+        'ore'
     ],
     '👃{{skin_tone}}': [
-        'Nose',
+        'Neus',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'geur',
+        'liggaam',
+        'neuse',
+        'nuuskierig',
+        'reuk',
+        'reuke'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Oor met gehoorapparaat',
+        ':ear_with_hearing_aid:',
+        'doof',
+        'doofheid',
+        'gehoorprobleme',
+        'gestremde',
+        'hulpmiddel',
+        'toeganklikheid'
     ],
     '🧠': [
-        'Brain',
+        'Brein',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'intelligent',
+        'orgaan',
+        'senuwees',
+        'slim'
     ],
     '🦷': [
-        'Tooth',
+        'Tand',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'byters',
+        'pêrelglans',
+        'spierwit',
+        'tandarts',
+        'tande'
     ],
     '👀': [
-        'Eyes',
+        'Oë',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'gesig',
+        'kyk',
+        'liggaam',
+        'loer',
+        'oog',
+        'sien',
+        'siende'
     ],
     '👁️': [
-        'Eye',
+        'Oog',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        '1 oog',
+        'een oog',
+        'eenoog',
+        'liggaam',
+        'sien',
+        'sig'
     ],
     '👅': [
-        'Tongue Out',
+        'Tong',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'lek',
+        'liggaam',
+        'slurp',
+        'smaakorgaan'
     ],
     '👄': [
-        'Mouth',
+        'Mond',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'liggaam',
+        'lippe',
+        'lipstiffie',
+        'skoonheid',
+        'soen'
     ],
     '🫦': [
-        'Biting Lip',
+        'Byt lip',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'angstig',
+        'bang',
+        'flirteer',
+        'gespanne',
+        'lip',
+        'lipstiffie',
+        'ongemaklik',
+        'oulik',
+        'sexy',
+        'soen'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Orgaanhart',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomie',
+        'bloed',
+        'chirurgie',
+        'hart',
+        'hartklop',
+        'kardiologie',
+        'operasie',
+        'orgaan',
+        'pols',
+        'rooi',
+        'sirkulasie'
     ],
     '🫁': [
-        'Lungs',
+        'Longe',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'asem',
+        'asemhaal',
+        'asemhaling',
+        'inasem',
+        'longblasie',
+        'lugblasie',
+        'lugpyp',
+        'orgaan',
+        'uitasem'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Meganiese arm',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arm afgesit',
+        'gestremde',
+        'hulpmiddel',
+        'kunsarm',
+        'prostese',
+        'toeganklikheid'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Meganiese been',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'been afgesit',
+        'gestremde',
+        'hulpmiddel',
+        'kunsbeen',
+        'prestese',
+        'prostese',
+        'toeganklikheid'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Naellak',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'ek is klaar',
+        'grimering',
+        'kosmetiek',
+        'manikuur',
+        'nael',
+        'naelversorging',
+        'politoer',
+        'verf',
+        'versorg',
+        'verveeld',
+        'wat ook al'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'foon',
+        'kamera',
+        'selfoon',
+        'selfoonkamera'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Regswaarts drukkende hand',
+        ':rightwards_pushing_hand:',
+        'blokkeer',
+        'druk',
+        'klap vyf',
+        'onderbreek',
+        'pouse',
+        'regswaarts',
+        'stoot',
+        'stop',
+        'vatvyf',
+        'wag',
+        'weier'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Hand wat linkswaarts druk',
+        ':leftwards_pushing_hand:',
+        'blokkeer',
+        'druk',
+        'halt',
+        'klap vyf',
+        'linkswaarts',
+        'onderbreek',
+        'stop',
+        'vatvyf',
+        'wag',
+        'weier'
+    ],
+    '🫆': [
+        'Vingerafdruk',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'forensiese bewys',
+        'identiteit',
+        'veiligheid'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Mishoop',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'gesig',
+        'mis',
+        'monster',
+        'poef',
+        'poefhoop',
+        'spotprent',
+        'stank',
+        'stink',
+        'stinkerig',
+        'strokie',
+        'strokiesprent'
     ],
     '💋': [
-        'Kiss Mark',
+        'Soenmerk',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'emosie',
+        'hart',
+        'lippe',
+        'merk',
+        'ontmoet',
+        'romanse',
+        'sexy',
+        'soen',
+        'soentjie'
     ],
     '🦴': [
-        'Bone',
-        ':bone:'
+        'Vleislose been',
+        ':bone:',
+        'been',
+        'beendere',
+        'geraamte',
+        'hond',
+        'skelet',
+        'wensbeentjie'
     ],
     '🧳': [
-        'Luggage',
+        'Bagasie',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'inpak',
+        'pak',
+        'reis',
+        'tas',
+        'tas op wieletjies'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'Opgevoude sambreel',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'bring jou sambreel',
+        'klere',
+        'reën',
+        'sambreel',
+        'voorsorg tref',
+        'weer'
     ],
     '☂️': [
-        'Umbrella',
+        'Sambreel',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'klere',
+        'reën',
+        'reënjas',
+        'reënklere',
+        'weer'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'Sambreel met reëndruppels',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'druppel',
+        'klere',
+        'reën',
+        'sambreel',
+        'weer'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'Garing',
+        ':spool_of_thread:',
+        'gare',
+        'naald',
+        'naaldwerk',
+        'stik',
+        'tol',
+        'tolletjie'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'Wol',
+        ':ball_of_yarn:',
+        'bol wol',
+        'brei',
+        'garing',
+        'hekel',
+        'pienk'
     ],
     '💄': [
-        'Lipstick',
+        'Lipstiffie',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'afspraak',
+        'grimering',
+        'kosmetiek',
+        'mooimaak'
     ],
     '💍': [
         'Ring',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'blink',
+        'diamant',
+        'getroud',
+        'huwelik',
+        'romanse',
+        'troue',
+        'verloof',
+        'verlowing',
+        'vonkelend'
     ],
     '💎': [
-        'Gem stone',
+        'Edelsteen',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'diamant',
+        'geld',
+        'juweel',
+        'romanse',
+        'troue',
+        'verlowing'
     ],
     '💥': [
-        'Collision Symbol',
+        'Botsing',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'boem',
+        'bom',
+        'bots',
+        'ontplof',
+        'strokiesprent'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Duiselig',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'skitter',
+        'ster',
+        'sterre',
+        'strokiesprent',
+        'verskietend'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Sweetdruppels',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'drup',
+        'druppels',
+        'druppeltjie',
+        'druppeltjies',
+        'oefen',
+        'oefening',
+        'spat',
+        'spattend',
+        'strokie',
+        'strokiesprent',
+        'sweet',
+        'water'
     ],
     '💨': [
-        'Dashing Away',
+        'Blitsig',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'blits',
+        'hardloop',
+        'komies',
+        'laat wind',
+        'nood',
+        'rook',
+        'spotprent',
+        'strokie',
+        'strokiesprent',
+        'weg',
+        'wegskiet',
+        'wolk'
     ],
     '🌬️': [
-        'Wind Face',
+        'Windgesig',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'blaas',
+        'gesig',
+        'waai',
+        'weer',
+        'wind',
+        'wolk'
     ],
     '🐾': [
-        'Paw Prints',
+        'Pootafdrukke',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'afdruk',
+        'hondespoor',
+        'poot',
+        'pote',
+        'spoor',
+        'voete'
     ],
     '🕸️': [
-        'Spider Web',
+        'Spinnerak',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'lokval',
+        'spinnekop',
+        'strik'
     ],
     '🦠': [
-        'Microbe',
+        'Mikrobe',
         ':microbe:',
         'Cell',
         'Coronavirus',
@@ -10086,14 +18532,25 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'amoeba',
+        'bakterieë',
+        'mikrobiologie',
+        'wetenskap'
     ],
     '💐': [
-        'Bouquet Of Flowers',
-        ':bouquet_of_flowers:'
+        'Ruiker',
+        ':bouquet_of_flowers:',
+        'afspraak',
+        'blom',
+        'herinneringsdag',
+        'liefde',
+        'plant',
+        'romanse',
+        'verjaardag'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Aardbol met Europa en Afrika',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +18558,32 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'aardbol',
+        'aardbol wys Europa en Afrika',
+        'aarde',
+        'Afrika',
+        'Europa',
+        'wêreld'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Aardbol met Amerikas',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'aardbol',
+        'aarde',
+        'Amerika',
+        'Amerikas',
+        'Noord- en Suid-Amerika',
+        'wêreld'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Aardbol met Asië en Australië',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,455 +18591,897 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'aardbol',
+        'aarde',
+        'Asië',
+        'Australië',
+        'wêreld'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Aardbol met kringlyne',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'aardbol',
+        'aardbol met lengtelyne',
+        'aarde',
+        'kring',
+        'lengtelyne',
+        'lyn',
+        'meridiane',
+        'wêreld',
+        'wêreldwye web'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Nuwemaan',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'donker',
+        'donker nag',
+        'maan',
+        'maansverduistering',
+        'nuwe',
+        'ruimte',
+        'weer'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Groeiende sekelmaan',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'drome',
+        'groei',
+        'groeiend',
+        'maan',
+        'ruimte',
+        'sekel',
+        'weer'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Eerstekwartiermaan',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'eerste',
+        'kwartier',
+        'maan',
+        'naglig',
+        'ruimte',
+        'weer'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Groeiende bolmaan',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'bol',
+        'groei',
+        'ligbron',
+        'maan',
+        'naglig',
+        'ruimte',
+        'weer'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Volmaan',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ligbron',
+        'maan',
+        'naglig',
+        'ruimte',
+        'vol',
+        'weer'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Afnemende bolmaan',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'afneem',
+        'bol',
+        'maan',
+        'ruimte',
+        'weer'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Laastekwartiermaan',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'kwartier',
+        'laaste',
+        'maan',
+        'naglig',
+        'ruimte',
+        'weer'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Afnemende sekelmaan',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'afneem',
+        'afnemend',
+        'maan',
+        'ruimte',
+        'sekel',
+        'sekelmaan',
+        'weer'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Sekelmaan',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'maan',
+        'Ramadan',
+        'ruimte',
+        'sekel',
+        'weer'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Nuwemaangesig',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gesig',
+        'maan',
+        'nuwe',
+        'ruimte',
+        'weer'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Volmaan met gesig',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'gesig',
+        'helder',
+        'maan',
+        'ruimte',
+        'vol',
+        'volmaan'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Eerstekwartiermaan met gesig',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'eerste',
+        'gesig',
+        'kwartier',
+        'maan',
+        'ruimte',
+        'weer'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Laastekwartiermaan met gesig',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'drome',
+        'gesig',
+        'kwartier',
+        'laaste',
+        'maan',
+        'ruimte'
     ],
     '🌞': [
-        'Sun with Face',
+        'Son met gesig',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'dag',
+        'gesig',
+        'helder',
+        'hitte',
+        'ruimte',
+        'skyn',
+        'son',
+        'sonnig',
+        'sonskyn',
+        'strand',
+        'weer'
     ],
     '☀️': [
-        'Sun',
+        'Son',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'helder',
+        'ruimte',
+        'sonnig',
+        'strale',
+        'weer'
     ],
     '⭐': [
-        'Star',
+        'Ster',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'astronomie',
+        'geel',
+        'sterre',
+        'sterrekunde',
+        'wit',
+        'wit mediumster'
     ],
     '🌟': [
-        'Glowing Star',
+        'Gloeiende ster',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'glans',
+        'glansend',
+        'gloei',
+        'nag',
+        'skitter',
+        'skitterend',
+        'skyn',
+        'ster',
+        'vonkel',
+        'wen'
     ],
     '☁️': [
-        'Cloud',
+        'Wolk',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'bewolk',
+        'reënwolk',
+        'toetrek',
+        'weer'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Son agter wolk',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'bewolk',
+        'son',
+        'weer',
+        'wolk'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Wolk met weerlig en reën',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'blits',
+        'donder',
+        'donderstorm',
+        'donderweer',
+        'reën',
+        'weer',
+        'weerlig',
+        'wolk'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Son agter klein wolk',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'bewolk',
+        'son',
+        'weer',
+        'wolk'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Son agter groot wolk',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'bewolk',
+        'son',
+        'weer',
+        'wolk'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Son agter wolk met reën',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'jakkals trou met wolf se vrou',
+        'reën',
+        'son',
+        'weer',
+        'wolk'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Wolk met reën',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'reën',
+        'reënweer',
+        'toegetrek',
+        'weer',
+        'wolk'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Wolk met sneeu',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'koud',
+        'koue',
+        'slegte weer',
+        'sneeu',
+        'weer',
+        'wolk',
+        'yskoud'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Wolk met weerlig',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'blits',
+        'donderweer',
+        'weer',
+        'weerlig',
+        'wolk'
     ],
     '🌪️': [
         'Tornado',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'storm',
+        'warrel',
+        'warrelwind',
+        'weer',
+        'wolk'
     ],
     '🌫️': [
-        'Fog',
+        'Mis',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bewolk',
+        'mistig',
+        'weer',
+        'wolk'
     ],
     '🌈': [
-        'Rainbow',
+        'Reënboog',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'biseksueel',
+        'boog',
+        'gay',
+        'glbt',
+        'glbtq',
+        'lesbies',
+        'lgbt',
+        'lgbtq',
+        'queer',
+        'reën',
+        'trans',
+        'trots',
+        'weer'
     ],
     '❄️': [
-        'Snowflake',
+        'Sneeuvlokkie',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'koud',
+        'sneeu',
+        'vriesend koud',
+        'weer',
+        'yskoud'
     ],
     '🌀': [
-        'Cyclone',
+        'Sikloon',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'duiselig',
+        'storm',
+        'tifoon',
+        'warrelwind',
+        'weer',
+        'werwelwind'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Hoogspanning',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'boodskapper',
+        'donderslag',
+        'donderweer',
+        'elektries',
+        'elektrisiteit',
+        'gevaar',
+        'natuur',
+        'skok',
+        'spanning',
+        'weerlig'
     ],
     '☃️': [
-        'Snowman',
+        'Sneeuman',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'kinderpret',
+        'koud',
+        'man',
+        'pop',
+        'sneeu',
+        'weer'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Sneeuman sonder sneeu',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'kinderpret',
+        'koud',
+        'sneeu',
+        'sneeuman',
+        'weer'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'Komeet',
+        ':comet:',
+        'komeetkop',
+        'komeetstert',
+        'ruimte',
+        'stort neer',
+        'swaartekrag'
     ],
     '🔥': [
-        'Fire',
+        'Vuur',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'brand',
+        'hulpmiddel',
+        'verlig',
+        'vlam',
+        'warm'
     ],
     '💧': [
-        'Droplet',
+        'Druppel',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'druppeltjie',
+        'hartseer',
+        'koud',
+        'natuur',
+        'strokiesprent',
+        'sweet',
+        'traan',
+        'weer'
     ],
     '✨': [
-        'Sparkles',
+        'Vonke',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        'betowerend',
+        'magies',
+        'skitter',
+        'ster',
+        'vonk',
+        'vonkel'
+    ],
+    '🫟': [
+        'Spat',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'spetter',
+        'stort',
+        'verf',
+        'vlek'
     ],
     '🌊': [
-        'Water Wave',
+        'Brander',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'branderplank',
+        'branderplankry',
+        'branderplankryer',
+        'golf',
+        'natuur',
+        'oseaan',
+        'see',
+        'water',
+        'weer'
     ],
     '🎄': [
-        'Christmas Tree',
+        'Kersboom',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'boom',
+        'feestyd',
+        'Kersfees',
+        'viering'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Pampoenlantern',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'allerheiligeaand',
+        'pampoen',
+        'spook'
     ],
     '🌻': [
-        'Sunflower',
+        'Sonneblom',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'blom',
+        'buitelewe',
+        'plaas',
+        'plant',
+        'son',
+        'tuin'
     ],
     '🌼': [
-        'Blossom',
+        'Bloeisel',
         ':blossom:',
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'blom',
+        'botterblom',
+        'magrietjie',
+        'perdeblom',
+        'plant'
     ],
     '🌷': [
-        'Tulip',
+        'Tulp',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'bloeisel',
+        'blom',
+        'groei',
+        'plant'
     ],
     '🌹': [
-        'Rose Flower',
+        'Roos',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'blom',
+        'elegant',
+        'liefdesblom',
+        'liefdesroos',
+        'plant',
+        'rooi',
+        'skoonheid',
+        'Valentyn'
     ],
     '☘️': [
-        'Shamrock',
+        'Klawer',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'Ierland',
+        'Ierse plant',
+        'klawerblaar',
+        'plant'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Vierblaarklawer',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        '4',
+        'blaar',
+        'Ierland',
+        'Iers',
+        'klawer',
+        'plant',
+        'vier'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Kersiebloeisel',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'bloeisel',
+        'blom',
+        'boom',
+        'kersie',
+        'lente',
+        'lentetyd',
+        'plant'
     ],
     '💮': [
-        'White Flower',
+        'Wit blom',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'blom',
+        'wit'
     ],
     '🌺': [
-        'Hibiscus',
+        'Hibiskus',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'blom',
+        'pienk blom',
+        'plant',
+        'struik'
     ],
     '🏵️': [
-        'Rosette',
+        'Roset',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'plant'
+    ],
+    '🥀': [
+        'Verlepte blom',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'blom',
+        'droog',
+        'gaan dood',
+        'verlep',
+        'warm'
     ],
     '🌱': [
-        'Seedling',
+        'Saailing',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'boompie',
+        'jonk',
+        'loot',
+        'plant',
+        'plantjie'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Immergroen boom',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'boom',
+        'denneboom',
+        'immergroen',
+        'Kersboom',
+        'plant',
+        'woud'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Bladwisselende boom',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'bladwisselend',
+        'blare',
+        'boom',
+        'groen',
+        'habitat',
+        'plant',
+        'woud'
+    ],
+    '🪾': [
+        'Blaarlose boom',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'dor',
+        'droogte',
+        'onvrugbaar'
     ],
     '🌴': [
-        'Palm Tree',
+        'Palmboom',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'boom',
+        'palm',
+        'plant',
+        'strand',
+        'tropies'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Tanabataboom',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'banier',
+        'boom',
+        'japannees',
+        'vaandel',
+        'viering'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Denneversiering',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'bamboes',
+        'den',
+        'japannees',
+        'plant',
+        'viering'
     ],
     '🌵': [
-        'Cactus',
+        'Kaktus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'droogte',
+        'natuur',
+        'plant',
+        'woestyn'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Rysgerf',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'gerf',
+        'graan',
+        'korrels',
+        'plant',
+        'rys'
     ],
     '🌿': [
-        'Herb',
+        'Krui',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'blaar',
+        'kruie',
+        'takkie'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Esdoringblaar',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'blaar',
+        'esdoring',
+        'esdoringboom',
+        'Kanada',
+        'plant',
+        'val'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Vallende blaar',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'blaar',
+        'boom',
+        'herfs',
+        'plant',
+        'val',
+        'vallend'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'Blaar wat in die wind fladder',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'blaar',
+        'blaar fladder in wind',
+        'fladder',
+        'plant',
+        'waai',
+        'wind'
     ],
     '🪴': [
-        'Potted Plant',
+        'Potplant',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'dekor',
+        'groei',
+        'huis',
+        'huisplant',
+        'kwekery',
+        'natgooi',
+        'plant',
+        'pot',
+        'vertroetel',
+        'vetplant'
     ],
     '🪸': [
-        'Coral',
+        'Koraal',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'klimaatsverandering',
+        'oseaan',
+        'rif',
+        'see',
+        'seelewe'
     ],
     '🪷': [
         'Lotus',
@@ -10578,150 +19489,313 @@ emojis_language[lang][13] = {
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'Bhoeddisme',
+        'blom',
+        'Boeddhisme',
+        'Hindoeïsme',
+        'Indië',
+        'kalmte',
+        'rein',
+        'skoonheid',
+        'Viëtnam',
+        'vrede'
     ],
     '🪻': [
-        'Hyacinth',
+        'Hiasint',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'blom',
+        'indigo',
+        'koringblom',
+        'laventel',
+        'leeubekkie',
+        'lente',
+        'lupine',
+        'pers',
+        'seringblom',
+        'violet'
     ],
     '🫛': [
-        'Pea Pod',
+        'Ertjiepeul',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'boontjierank',
+        'boontjies',
+        'edamame',
+        'ertjie',
+        'groente',
+        'peul',
+        'peulplant',
+        'sojaboon'
     ],
     '🫚': [
-        'Ginger root',
+        'Gemmerwortel',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'bier',
+        'gesondheid',
+        'kruie',
+        'natuurlik',
+        'speserye',
+        'wortel'
     ],
     '🔑': [
-        'Key',
+        'Sleutel',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'belangrike sleutel',
+        'ontsluit',
+        'slot',
+        'sluit oop',
+        'wagwoord'
     ],
     '🗝️': [
-        'Old Key',
+        'Ou sleutel',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'leidraad',
+        'oud',
+        'sleutel',
+        'slot'
     ],
     '🔨': [
-        'Hammer',
+        'Hamer',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'gereedskap',
+        'herstelwerk',
+        'huisverbetering',
+        'kap',
+        'werktuig'
     ],
     '⛏️': [
-        'Pick',
+        'Pik',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'gereedskap',
+        'hamer',
+        'kap',
+        'myn',
+        'mynbou'
     ],
     '🪓': [
-        'Axe',
+        'Byl',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'handbyl',
+        'hout',
+        'houtkapper',
+        'kap',
+        'kloof'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'Houtsaag',
+        ':carpentry_saw:',
+        'afsaag',
+        'gereedskap',
+        'hout',
+        'houtwerk',
+        'saag',
+        'skrynwerker',
+        'snoei',
+        'timmerhout',
+        'werktuig'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'Skroewedraaier',
+        ':screwdriver:',
+        'gereedskap',
+        'instrument',
+        'losdraai',
+        'nutsding',
+        'nuttig',
+        'plat',
+        'skroef',
+        'vasdraai',
+        'werktuig'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'Hoek',
+        ':hook:',
+        'haak',
+        'hengel',
+        'skerp',
+        'strik',
+        'vang',
+        'vangs',
+        'vashaak',
+        'verkoopspunt',
+        'visvang'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Druksuier',
+        ':plunger:',
+        'dompelaar',
+        'drukker',
+        'duiker',
+        'loodgieter',
+        'pomp',
+        'suier',
+        'suigkrag',
+        'toilet',
+        'verstopping'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'Emmer',
+        ':bucket:',
+        'aandra',
+        'bak',
+        'houer',
+        'huiswerk',
+        'huiswerker',
+        'skoonmaak',
+        'skoonwas',
+        'vat',
+        'water'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Bout en moer',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bout',
+        'gereedskap',
+        'huisverbetering',
+        'hulpmiddel',
+        'moer'
     ],
     '🗜️': [
-        'Clamp',
+        'Klamp',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gereedskap',
+        'klem',
+        'kompressie',
+        'pers',
+        'saampers',
+        'samepersing'
     ],
     '🔒': [
-        'Locked',
+        'Slot',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'gesluit',
+        'privaat',
+        'sekuriteit',
+        'toe'
     ],
     '🔓': [
-        'Unlocked',
+        'Oop slot',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'gekraak',
+        'ontsluit',
+        'oop',
+        'oopgesluit',
+        'slot'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Slot met pen',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'gesluit met pen',
+        'ink',
+        'pen',
+        'privaat',
+        'privaatheid',
+        'slot',
+        'vulpen'
     ],
     '🔐': [
-        'Locked with Key',
+        'Toe slot met sleutel',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'fietsslot',
+        'gesluit',
+        'gesluit met sleutel',
+        'sleutel',
+        'slot',
+        'toe',
+        'veilig'
     ],
     '🗡️': [
-        'Dagger',
+        'Dolk',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mes',
+        'wapen'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'Gekruiste swaarde',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gekruis',
+        'geveg',
+        'swaarde',
+        'wapen'
     ],
     '🔫': [
-        'Pistol',
+        'Rewolwer',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'handwapen',
+        'pistool',
+        'skiet',
+        'vuurwapen',
+        'wapen',
+        'waterpistool',
+        'werktuig'
     ],
     '🧰': [
-        'Toolbox',
+        'Gereedskaptrommel',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'boks',
+        'gereedskap',
+        'kissie',
+        'rooi boks',
+        'trommel',
+        'werktuigkundige'
     ],
     '🧲': [
-        'Magnet',
+        'Magneet',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'aantrekking',
+        'aantrekkingskrag',
+        'hoefyster',
+        'magneties',
+        'positief en negatief',
+        'u-vormig',
+        'wegstoot'
     ],
     '💉': [
-        'Syringe',
+        'Inspuiting',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,51 +19803,122 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'dokter',
+        'griepinspuiting',
+        'inent',
+        'inenting',
+        'inentings',
+        'medisyne',
+        'naald',
+        'siek',
+        'spuitnaald',
+        'werktuig'
     ],
     '🧬': [
-        'DNA',
+        'Dna',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'bioloog',
+        'DNS',
+        'evolusie',
+        'gene',
+        'genetika',
+        'lewe',
+        'lewenskode',
+        'selkern'
     ],
     '🧪': [
-        'Test Tube',
+        'Proefbuis',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'chemie',
+        'chemikus',
+        'eksperiment',
+        'laboratorium',
+        'wetenskap'
     ],
     '🛏️': [
         'Bed',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'gastehuis',
+        'gasteverblyf',
+        'hotel',
+        'oornag',
+        'slaap'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'Rusbank en lamp',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'bank',
+        'hotel',
+        'lamp',
+        'ontspan',
+        'rus'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'Stoel',
+        ':chair:',
+        'houtstoel',
+        'meubelstuk',
+        'sit',
+        'sitplek'
     ],
     '🚪': [
-        'Door',
+        'Deur',
         ':door:',
         'Doorway',
-        'Front Door'
+        'Front Door',
+        'agterdeur',
+        'houtdeur',
+        'kamer',
+        'kosyn',
+        'voordeur'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'Venster',
+        ':window:',
+        'deursigtig',
+        'glas',
+        'opening',
+        'raam',
+        'ruit',
+        'ruitglas',
+        'skuifraam',
+        'uitsig',
+        'vars',
+        'vensterkosyn',
+        'vensterraam'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'Leer',
+        ':ladder:',
+        'houtleer',
+        'klim',
+        'klouter',
+        'opklim',
+        'sporte',
+        'trapleer',
+        'trappie',
+        'uitklim',
+        'verhoog'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'Spieël',
+        ':mirror:',
+        'grimeer',
+        'mooimaak',
+        'netjies',
+        'spektrum',
+        'spieëlbeeld',
+        'spieëlblink',
+        'weerkaats',
+        'weerkaatsing',
+        'weerspieël'
     ],
     '🚽': [
         'Toilet',
@@ -10782,224 +19927,521 @@ emojis_language[lang][13] = {
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'badkamer',
+        'gerief',
+        'privaat',
+        'spoeltoilet',
+        'toiletbak',
+        'troon'
     ],
     '🚿': [
-        'Shower',
+        'Stort',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'water'
     ],
     '🛁': [
-        'Bathtub',
+        'Bad',
         ':bathtub:',
         'Bubble Bath',
         ':shower:'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'Lyfroombottel',
+        ':location_bottle:',
+        'lyfroom',
+        'room',
+        'sjampoe',
+        'sonbrandmiddel',
+        'velmiddel',
+        'velreiniger',
+        'vloeiroom',
+        'vogmiddel'
     ],
     '🧷': [
-        'Safety Pin',
+        'Haakspeld',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'baba',
+        'babadoeke',
+        'doek',
+        'knipspeld',
+        'punk rock'
     ],
     '🧺': [
-        'Basket',
+        'Mandjie',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'boerdery',
+        'oes',
+        'piekniek',
+        'plaas',
+        'wasgoed',
+        'wasgoedmandjie'
     ],
     '🧻': [
-        'Roll of Paper',
+        'Papierrol',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'afvee',
+        'kombuispapier',
+        'opvee',
+        'papierhanddoek',
+        'toiletpapier'
     ],
     '🧼': [
-        'Bar of Soap',
+        'Seep',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'bad',
+        'koekie seep',
+        'seepbakkie',
+        'seepskuim',
+        'skoon',
+        'skoonmaak',
+        'skuim'
     ],
     '🧽': [
-        'Sponge',
+        'Spons',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'absorbeer',
+        'absorberend',
+        'opsuig',
+        'poreus',
+        'skoonmaak',
+        'week'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'Vuurblusser',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'blus',
+        'brand',
+        'brandblusser',
+        'nood',
+        'noodgeval',
+        'uitdoof',
+        'vuur'
     ],
     '🚬': [
-        'Cigarette',
+        'Rook',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'sigaret'
     ],
     '⚰️': [
-        'Coffin',
+        'Doodskis',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'dood',
+        'sterf',
+        'vampier'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'Begrafniskruik',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'as',
+        'begrafnis',
+        'begrafnisvaas',
+        'dood',
+        'kruik',
+        'roudiens',
+        'urn',
+        'vaas',
+        'verassing'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'Skild',
+        ':shield:',
+        'beskerm',
+        'familiewapen',
+        'ridder',
+        'wapen'
     ],
     '⚙️': [
-        'Gear',
+        'Rat',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'enjin',
+        'gereedskap',
+        'masjien',
+        'motor',
+        'tandrat'
+    ],
+    '⚒️': [
+        'Hamer en pik',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'gereedskap',
+        'hamer',
+        'pik',
+        'werktuie'
+    ],
+    '🛠️': [
+        'Hamer en moersleutel',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'gereedskap',
+        'hamer',
+        'moersleutel',
+        'skroefsleutel'
+    ],
+    '🔧': [
+        'Moersleutel',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'gereedskap',
+        'huisverbetering',
+        'selfdoen',
+        'skroefsleutel'
+    ],
+    '📒': [
+        'Lêer',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'aantekeningboek',
+        'dokumente',
+        'grootboek',
+        'notaboek',
+        'omslag',
+        'register'
+    ],
+    '💹': [
+        'Grafiek met stygende jen',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'geld',
+        'geldeenheid',
+        'grafiek',
+        'groei',
+        'jen',
+        'mark',
+        'opwaarts',
+        'styging',
+        'tendens',
+        'wisselkoers'
+    ],
+    '✉️': [
+        'Koevert',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'brief',
+        'e-pos',
+        'pos',
+        'slakkepos',
+        'vonkpos'
+    ],
+    '🗒️': [
+        'Spiraalnotaboek',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'aantekening',
+        'boek',
+        'nota',
+        'skryfblok',
+        'spiraal',
+        'tekenblok'
     ],
     '⚖️': [
-        'Balance Scale',
+        'Weegskaal',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'balans',
+        'diereriem',
+        'geregtigheid',
+        'gewig',
+        'hulpmiddel',
+        'skaal',
+        'skale'
     ],
     '⛓️': [
-        'Chains',
-        ':chains:'
+        'Kettings',
+        ':chains:',
+        'ketting',
+        'skakel',
+        'skakels',
+        'skelms',
+        'staalkettings'
     ],
     '🔗': [
-        'Link',
+        'Skakel',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'skakels'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Gebreekte ketting',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'boeie',
+        'breek',
+        'breek tans',
+        'ketting',
+        'vryheid'
     ],
     '💀': [
-        'Skull',
+        'Kopbeen',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'dood',
+        'ek is dood',
+        'gesig',
+        'liggaam',
+        'monster',
+        'skedel',
+        'sprokie'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'Kopbeen en gekruiste beendere',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'been',
+        'dood',
+        'gekruiste beendere',
+        'gesig',
+        'kopbeen',
+        'monster',
+        'sterf'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Ferriswiel',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'adrenalien',
+        'ferris',
+        'pragtige uitsig',
+        'pretpark',
+        'wiel'
     ],
     '⛽': [
-        'Fuel Pump',
+        'Petrolpomp',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'brandstof',
+        'pomp',
+        'stasie',
+        'vulstasie'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Polisiemotor se lig',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'alarm',
+        'alarmsein',
+        'ambulans',
+        'baken',
+        'brandweer',
+        'draai in die rondte',
+        'flits',
+        'lig',
+        'motor',
+        'nooddiens se lig',
+        'noodgeval',
+        'polisie',
+        'sirene',
+        'voertuig'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Horisontale verkeerslig',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'lig',
+        'sein',
+        'stoplig',
+        'teken',
+        'verkeer'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Vertikale verkeerslig',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'kruising',
+        'lig',
+        'robot',
+        'ry',
+        'sein',
+        'stopteken',
+        'teken',
+        'verkeer',
+        'verkeerslig'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'Anker',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'gereedskap',
+        'skip',
+        'werktuig'
     ],
     '🚧': [
-        'Construction Sign',
+        'Konstruksieteken',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'konstruksie',
+        'padteken',
+        'teken',
+        'versperring'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Valskerm',
+        ':parachute:',
+        'hangsweef',
+        'skermsweef',
+        'sweefseil',
+        'valskermspring',
+        'vlerkswewer',
+        'vryval'
     ],
     '💺': [
-        'Seat',
+        'Sitplek',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'kantoorstoel',
+        'stoel',
+        'tandartsstoel',
+        'vliegtuigstoel'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Planeet met ring om',
+        ':saturn:',
+        'geringde planeet',
+        'ruimte',
+        'ruimtevaart',
+        'saturnies',
+        'saturnus'
     ],
     '🎆': [
-        'Fireworks',
+        'Vuurwerke',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'boem',
+        'Jy leef net een keer',
+        'liggies',
+        'skiet',
+        'vermaak',
+        'viering'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Vonkstok',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'knal',
+        'skitterstokkie',
+        'viering',
+        'vonk',
+        'vonkel',
+        'vuurwerk'
     ],
     '💷': [
-        'Pound Banknote',
+        'Pondbanknoot',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'bank',
+        'banknoot',
+        'geld',
+        'geldeenheid',
+        'kontant',
+        'miljard',
+        'noot',
+        'pond',
+        'ponde'
     ],
     '💶': [
-        'Euro Banknote',
+        'Eurobanknoot',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        '100',
+        'bank',
+        'banknoot',
+        'euro',
+        'geld',
+        'geldeenheid',
+        'noot',
+        'ryk'
     ],
     '💵': [
-        'Dollar Banknote',
+        'Dollarbanknoot',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,237 +20449,541 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'bank',
+        'banknoot',
+        'dollar',
+        'geld',
+        'geldeenheid',
+        'noot'
     ],
     '💴': [
-        'Yen Banknote',
+        'Jenbanknoot',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'bank',
+        'banknoot',
+        'geld',
+        'geldeenheid',
+        'jen',
+        'noot'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'Tent',
+        ':camping_tent:',
+        'buitelug',
+        'kamp hou',
+        'kampeer',
+        'nag',
+        'vakansie'
     ],
     '⛲': [
-        'Fountain',
+        'Fontein',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        'ornament',
+        'spuitfontein',
+        'tuin',
+        'versiering',
+        'waterbron'
     ],
     '💰': [
-        'Money Bag',
+        'Geldsak',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'bank',
+        'betaal',
+        'boerpot',
+        'dollar',
+        'geld',
+        'keer kontant uit',
+        'kontant',
+        'koste',
+        'miljard',
+        'miljoen',
+        'pot goud',
+        'ryk',
+        'sak',
+        'suinig',
+        'wen'
+    ],
+    '🪎': [
+        'Skatkis',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'buit',
+        'edelsteen',
+        'geld',
+        'goud',
+        'juweliersware',
+        'prys',
+        'rykdom',
+        'silwer',
+        'waardevolle items'
     ],
     '💸': [
-        'Money with Wings',
+        'Geld met vlerke',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'bank',
+        'banknoot',
+        'betaal',
+        'dollar',
+        'geld',
+        'kontant',
+        'miljard',
+        'miljoen',
+        'noot',
+        'vlerke',
+        'vlieg'
     ],
     '🏷️': [
-        'Label Tag',
-        ':label_tag:'
+        'Etiket',
+        ':label_tag:',
+        'modehuisetiket',
+        'posetiket',
+        'prysetiket',
+        'vervaardigersetiket'
     ],
     '🔖': [
-        'Bookmark',
+        'Boekmerk',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'biblioteek',
+        'boek',
+        'leser',
+        'merker'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Boekmerkoortjies',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'boekmerk',
+        'merk',
+        'merker',
+        'oortjies',
+        'plekaanwyser'
     ],
     '📯': [
-        'Postal Horn',
+        'Poshoring',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'blaas',
+        'horing',
+        'pos',
+        'poskantoor'
     ],
     '🪁': [
-        'Kite',
+        'Vlieër',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'speletjie',
+        'sweef',
+        'vlieg',
+        'vryheid'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Jojo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'klimtol',
+        'op en af',
+        'speelding',
+        'wissel'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Konfettibal',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'bal',
+        'joegaai',
+        'konfetti',
+        'partytjie',
+        'vier',
+        'viering'
     ],
     '🎉': [
-        'Party Popper',
+        'Partytjieklapper',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'fantasties',
+        'hoera',
+        'joegaai',
+        'klapper',
+        'opgewonde',
+        'partytjie',
+        'verjaardag',
+        'viering'
     ],
     '🎈': [
-        'Balloon',
+        'Ballon',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'rooi ballon',
+        'verjaardag',
+        'vier',
+        'viering'
     ],
     '🌡️': [
-        'Thermometer',
+        'Termometer',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'koue dag',
+        'kwik styg',
+        'temperatuur',
+        'warm dag',
+        'weer'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'Oliedrom',
+        ':oil_drum:',
+        'blik',
+        'drom',
+        'konka',
+        'olie',
+        'oliekonka'
     ],
     '💣': [
-        'Bomb',
+        'Bom',
         ':bomb:',
-        'boom'
+        'boom',
+        'boem',
+        'gevaarlik',
+        'ontploffing',
+        'strokie',
+        'strokiesprent',
+        'warm'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'Kombuismes',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'hotsjo',
+        'kombuis',
+        'kookkuns',
+        'kos',
+        'mes',
+        'sjef',
+        'wapen',
+        'werktuig'
     ],
     '🏺': [
-        'Amphora',
+        'Amfoor',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'aquarius',
+        'diereriem',
+        'drink',
+        'horoskoop',
+        'hulpmiddel',
+        'kook',
+        'kruik',
+        'wapen',
+        'Waterdraer',
+        'werktuig'
     ],
     '🗺️': [
-        'World Map',
-        ':world_map:'
+        'Wêreldkaart',
+        ':world_map:',
+        'kaart',
+        'sewe vastelande',
+        'skematiese voorstelling',
+        'wêreld'
     ],
     '🎼': [
-        'Musical Score',
+        'Musiekbalk',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'balk',
+        'musiek',
+        'noot',
+        'notebalk',
+        'partituur'
     ],
     '🎬': [
-        'Clapper Board',
+        'Klapbord',
         ':clapper_board:',
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'aksie',
+        'bord',
+        'klapper',
+        'rolprent'
     ],
     '🎻': [
-        'Violin',
+        'Viool',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'instrument',
+        'musiek',
+        'Stradivarius',
+        'stryk',
+        'strykstok'
     ],
     '🎺': [
-        'Trumpet',
+        'Trompet',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'blaas',
+        'blaasinstrument',
+        'instrument',
+        'musiek',
+        'orkes'
+    ],
+    '🪊': [
+        'Tromboon',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'geelkoper',
+        'hartseer',
+        'musiek',
+        'skuif'
     ],
     '🎸': [
-        'Guitar',
+        'Kitaar',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'elektriese kitaar',
+        'ghitaar',
+        'instrument',
+        'musiek',
+        'snaarinstrument'
     ],
     '🎷': [
-        'Saxophone',
+        'Saxofoon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'blaasinstrument',
+        'instrument',
+        'koperblaser',
+        'musiek'
     ],
     '🥁': [
-        'Drum',
+        'Trom',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'dansmusiek',
+        'musiek',
+        'ritme',
+        'ritmiese musiek',
+        'rock',
+        'tromme',
+        'tromstokkies'
     ],
     '🎹': [
-        'Piano',
+        'Klawerbord',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'instrument',
+        'klavier',
+        'musiek',
+        'musikale toetsbord',
+        'orrel'
     ],
     '🪕': [
         'Banjo',
-        ':banjo:'
+        ':banjo:',
+        'banjospeler',
+        'musiek',
+        'snaarinstrument',
+        'tokkel'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'Trekklavier',
+        ':accordion:',
+        'akkordion',
+        'instrument',
+        'knorkissie',
+        'konsertina',
+        'krismiswurm',
+        'musiek',
+        'musikant',
+        'pensklavier',
+        'trekorreltjie'
     ],
     '🪘': [
-        'Long Drum',
-        ':long_drum:'
+        'Lang drom',
+        ':long_drum:',
+        'conga',
+        'dans',
+        'drom',
+        'instrument',
+        'maatslag',
+        'musiek',
+        'pols',
+        'ritme',
+        'trom'
+    ],
+    '🪉': [
+        'Harp',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'Kupid',
+        'liefde musiek',
+        'orkes'
+    ],
+    '🫈': [
+        'Harige skepsel',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'grootpoot',
+        'harig',
+        'kriptied',
+        'reus',
+        'woud'
     ],
     '🎨': [
-        'Artist Palette',
+        'Kunstenaarpalet',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'kleurryk',
+        'kreatief',
+        'kuns',
+        'kunstenaarspalet',
+        'kunstig',
+        'museum',
+        'palet',
+        'skilder',
+        'skilderkuns',
+        'verf',
+        'vermaak'
     ],
     '🧩': [
-        'Puzzle Piece',
+        'Legkaartstuk',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'deel',
+        'ineenskakel',
+        'kopkrapper',
+        'legkaart',
+        'pas bymekaar',
+        'skakeling',
+        'wenk'
     ],
     '🎲': [
-        'Game Die',
+        'Dobbelsteen',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'dobbel',
+        'speelgoeddobbelsteen',
+        'speletjie',
+        'vermaak'
     ],
     '🎭': [
-        'Performing Arts',
+        'Uitvoerende kunste',
         'performing_arts',
         'Theatre',
         'Theater',
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'akteur',
+        'aktrise',
+        'drama',
+        'kuns',
+        'masker',
+        'Shakespeare',
+        'teater',
+        'vermaak'
     ],
     '🔍': [
-        'Magnifying Glass Tilted Left',
+        'Vergrootglas na links',
         ':mag:',
         ':magnifying_glass_tilted_left:',
         'Magnifier',
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'glas',
+        'instrument',
+        'laboratorium',
+        'leeshulpmiddel',
+        'soek',
+        'vergroot',
+        'vergrootglas wys na links',
+        'wetenskap'
     ],
     '🔎': [
-        'Magnifying Glass Tilted Right',
+        'Vergrootglas na regs',
         ':mag_right:',
         ':magnifying_glass_tilted_right:',
         'Magnifier',
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'glas',
+        'hulpmiddel',
+        'laboratorium',
+        'soek',
+        'vergroot',
+        'vergrootglas',
+        'vergrootglas wys na regs',
+        'wetenskap'
     ],
     '⌛': [
-        'Hourglass Done',
+        'Leë uurglas',
         ':hourglass:',
         ':hourglass_done:',
         'Hourglass',
@@ -11246,10 +20992,16 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'afteller',
+        'sand',
+        'tyd',
+        'tydhouer',
+        'tydmeter',
+        'uurglas'
     ],
     '⏳': [
-        'Hourglass Not Done',
+        'Uurglas met sand wat uitloop',
         ':hourglass_flowing_sand:',
         ':hourglass_not_done:',
         'Hourglass with Flowing Sand',
@@ -11257,256 +21009,527 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'sand',
+        'tyd',
+        'tydhouer',
+        'uurglas',
+        'val',
+        'wagtend'
     ],
     '🕐': [
-        'One OClock',
+        'Eenuur',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '1',
+        '1:00',
+        'een',
+        'horlosie',
+        'klok',
+        'tydhouer',
+        'uur',
+        'wysers'
     ],
     '🕜': [
-        'Clock Face One-Thirty',
+        'Halftwee',
         ':clock130:',
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        '30',
+        'dertig',
+        'een',
+        'een-dertig',
+        'horlosie',
+        'klok',
+        'tyd'
     ],
     '🕑': [
-        'Two OClock',
+        'Tweeuur',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '2',
+        '2:00',
+        'horlosie',
+        'klok',
+        'twee',
+        'twee-uur',
+        'tyd',
+        'uur'
     ],
     '🕝': [
-        'Clock Face Two-Thirty',
+        'Halfdrie',
         ':clock230:',
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2',
+        '2:30',
+        '30',
+        'dertig',
+        'drie',
+        'half',
+        'horlosie',
+        'klok',
+        'twee',
+        'twee-dertig'
     ],
     '🕒': [
-        'Three OClock',
+        'Drieuur',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '3',
+        '3:00',
+        'drie',
+        'drie-uur',
+        'horlosie',
+        'klok',
+        'middag',
+        'tyd',
+        'uur',
+        'vroegoggend'
     ],
     '🕞': [
-        'Clock Face Three-Thirty',
+        'Halfvier',
         ':clock330:',
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3',
+        '3:30',
+        '30',
+        'dertig',
+        'drie',
+        'half',
+        'horlosie',
+        'klok',
+        'tyd'
     ],
     '🕓': [
-        'Four OClock',
+        'Vieruur',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '4',
+        '4:00',
+        'horlosie',
+        'klok',
+        'tyd',
+        'uur',
+        'vier'
     ],
     '🕟': [
-        'Clock Face Four-Thirty',
+        'Halfvyf',
         ':clock430:',
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '4',
+        '4:30',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'tyd',
+        'vier',
+        'vier-dertig'
     ],
     '🕔': [
-        'Five OClock',
+        'Vyfuur',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '5',
+        '5:00',
+        'horlosie',
+        'klok',
+        'tyd',
+        'uur',
+        'vyf'
     ],
     '🕠': [
-        'Clock Face Five-Thirty',
+        'Halfses',
         ':clock530:',
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '5',
+        '5:30',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'ses',
+        'tyd',
+        'vyf'
     ],
     '🕕': [
-        'Six OClock',
+        'Sesuur',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '6',
+        '6:00',
+        'horlosie',
+        'klok',
+        'ses',
+        'tyd',
+        'uur'
     ],
     '🕡': [
-        'Clock Face Six-Thirty',
+        'Halfsewe',
         ':clock630:',
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '6',
+        '6:30',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'ses',
+        'ses-dertig',
+        'sewe'
     ],
     '🕖': [
-        'Seven OClock',
+        'Seweuur',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '7',
+        '7:00',
+        'horlosie',
+        'klok',
+        'sewe',
+        'sewe-uur',
+        'uur'
     ],
     '🕢': [
-        'Clock Face Seven-Thirty',
+        'Halfagt',
         ':clock730:',
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '7',
+        '7:30',
+        'agt',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'sewe',
+        'sewe-dertig'
     ],
     '🕗': [
-        'Eight OClock',
+        'Agtuur',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '8',
+        '8:00',
+        'agt',
+        'horlosie',
+        'klok',
+        'uur'
     ],
     '🕣': [
-        'Clock Face Eight-Thirty',
+        'Halfnege',
         ':clock830:',
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '8',
+        '8:30',
+        'agt',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'nege',
+        'tyd'
     ],
     '🕘': [
-        'Nine OClock',
+        'Negeuur',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '9',
+        '9:00',
+        'horlosie',
+        'klok',
+        'nege',
+        'nege-uur',
+        'tyd',
+        'uur'
     ],
     '🕤': [
-        'Clock Face Nine-Thirty',
+        'Halftien',
         ':clock930:',
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '30',
+        '9',
+        '9:30',
+        'dertig',
+        'half',
+        'horlosie',
+        'klok',
+        'nege',
+        'nege-dertig',
+        'tien',
+        'tyd'
     ],
     '🕙': [
-        'Ten OClock',
+        'Tienuur',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10',
+        '10:00',
+        'horlosie',
+        'klok',
+        'muurhorlosie',
+        'tien',
+        'uur'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'Halfelf',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        '30',
+        'elf',
+        'half',
+        'horlosie',
+        'klok',
+        'tyd'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Elfuur',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '11',
+        '11:00',
+        'elf',
+        'horlosie',
+        'klok',
+        'tyd',
+        'uur'
     ],
     '🕦': [
-        'Clock Face Eleven-Thirty',
+        'Halftwaalf',
         ':clock1130:',
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        '30',
+        'dertig',
+        'elf',
+        'half',
+        'horlosie',
+        'klok',
+        'twaalf',
+        'tyd'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Twaalfuur',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '12',
+        '12:00',
+        'horlosie',
+        'klok',
+        'twaalf',
+        'tyd',
+        'uur'
     ],
     '🕧': [
-        'Clock Face Twelve-Thirty',
+        'Halfeen',
         ':clock1230:',
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12',
+        '12:30',
+        '30',
+        'een',
+        'half',
+        'horlosie',
+        'klok',
+        'tyd'
     ],
     '♨️': [
-        'Hot Springs',
+        'Warmbron',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'fontein',
+        'stomend',
+        'stoom',
+        'warm',
+        'warmwaterbron',
+        'water'
     ],
     '💈': [
-        'Barber Pole',
+        'Barbierpaal',
         ':barber_pole:',
         'Barber Shop',
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'barbier',
+        'haarkapper',
+        'haarsny',
+        'kortgeskeer',
+        'kortgeskeerde haarstyl',
+        'paal',
+        'skeer'
     ],
     '🎪': [
-        'Circus Tent',
+        'Sirkustent',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'narre',
+        'sirkus',
+        'sweefstokartieste',
+        'tent',
+        'vermaak'
     ],
     '💢': [
-        'Anger Symbol',
+        'Woedesimbool',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'kwaad',
+        'ontsteld',
+        'strokie',
+        'strokiesprent',
+        'woede',
+        'woedend'
+    ],
+    '🫯': [
+        'Bakleiwolkie',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'bakleiery',
+        'debat',
+        'geveg',
+        'meningsverskil',
+        'stoei'
     ],
     '🗯️': [
-        'Right Anger Bubble',
+        'Woedeborrel regs',
         ':right_anger_bubble:',
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'ballon',
+        'borrel',
+        'dol van woede',
+        'kwaad',
+        'woede'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Spraakborrel links',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'dialoog',
+        'spotprent',
+        'spraak',
+        'strokiesprent'
     ],
     '💊': [
-        'Pill',
+        'Pil',
         ':pill:',
         'Capsule',
         'Tablet',
@@ -11514,72 +21537,121 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'behandeling',
+        'dokter',
+        'medisinaal',
+        'medisyne',
+        'pille',
+        'siek',
+        'vitamien'
     ],
     '🎎': [
-        'Dolls',
+        'Japanse poppe',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'fees',
+        'Japannees',
+        'pop',
+        'viering'
     ],
     '🎏': [
-        'Carp Streamer',
+        'Karpbanier',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'banier',
+        'karp',
+        'papierlint',
+        'viering',
+        'wimpel'
     ],
     '🎐': [
-        'Wind Chime',
+        'Windklokkie',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'klok',
+        'klokkie',
+        'versiering',
+        'viering',
+        'wind'
     ],
     '🎀': [
-        'Ribbon Bow',
+        'Lint',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'strik',
+        'versiering',
+        'viering',
+        'vroulik'
     ],
     '🎁': [
-        'Wrapped Gift',
+        'Toegedraaide geskenk',
         ':wrapped_gift:',
         'Birthday Present',
         'Christmas Present',
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'boks',
+        'geskenk',
+        'Kersfees',
+        'lint',
+        'toegedraai',
+        'verjaardag',
+        'verrassing',
+        'viering'
     ],
     '🎫': [
-        'Ticket',
+        'Kaartjie',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'teenblad',
+        'toegang',
+        'toegangsbewys',
+        'toegangskaartjie'
     ],
     '🃏': [
         'Joker',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'kaart',
+        'speelman',
+        'speletjie',
+        'wildekaart'
     ],
     '💡': [
-        'Light Bulb',
+        'Gloeilamp',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'elektries',
+        'idee',
+        'lig',
+        'skyn'
     ],
     '🔦': [
-        'Flashlight',
+        'Flits',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'elektries',
+        'flitslig',
+        'hulpmiddel',
+        'lig'
     ],
     '🏮': [
-        'Red Paper Lantern',
+        'Rooi papierlantern',
         ':izakaya_lantern:',
         ':lantern:',
         ':red_paper_lantern:',
@@ -11587,252 +21659,536 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'japannees',
+        'kroeg',
+        'lantern',
+        'lig',
+        'restaurant',
+        'rooi'
     ],
     '📦': [
-        'Package',
+        'Pakket',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'aflewering',
+        'boks',
+        'kommunikasie',
+        'pakkie',
+        'skeepvaart'
     ],
     '📇': [
-        'Index Card',
+        'Kaartindeks',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'indeks',
+        'kaart',
+        'nommers',
+        'ou skool'
     ],
     '🕳️': [
-        'Hole',
+        'Gat',
         ':hole:',
         ':black:'
     ],
     '👁️‍🗨️': [
-        'I Am A Witness',
+        'Oog in spraakborrel',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'ballon',
+        'borrel',
+        'getuie',
+        'oog',
+        'spraak'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Fleur de lis',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'fleur',
+        'Franse lelie',
+        'kenteken',
+        'lelie',
+        'ridders',
+        'simbool'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Alembiek',
+        ':alembic:',
+        'chemie',
+        'hulpmiddel'
     ],
     '🕯️': [
-        'Candle',
+        'Kers',
         ':candle:',
-        ':white:'
+        ':white:',
+        'beurtkrag',
+        'kragonderbreking',
+        'lig',
+        'vlam'
     ],
     '🖼️': [
-        'Framed Picture',
+        'Raam met prent',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'geraamde prent',
+        'kuns',
+        'museum',
+        'prent',
+        'raam',
+        'skildery'
     ],
     '🛍️': [
-        'Shopping Bags',
-        ':shopping_bags:'
+        'Winkelsakke',
+        ':shopping_bags:',
+        'hotel',
+        'inkopies',
+        'inkopiesakke',
+        'sak',
+        'winkel'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Winkeltrollie',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'groot inkopies',
+        'inkopies',
+        'kruideniersware',
+        'maandelikse inkopies',
+        'trollie'
     ],
     '🎟️': [
-        'Admission Tickets',
+        'Toegangskaartjie',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'bioskoop',
+        'kaartjie',
+        'konsert',
+        'nagklub',
+        'toegang'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Klokkie vir hoteljoggie',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'diens',
+        'diens benodig',
+        'joggie',
+        'klok',
+        'klokkie'
     ],
     '🧾': [
-        'Receipt',
+        'Kwitansie',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'bewys',
+        'bewyse',
+        'boekhou',
+        'faktuur',
+        'koopbewys',
+        'rekeningkunde'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Telraam',
+        ':abacus:',
+        'berekening',
+        'opteller',
+        'somme',
+        'teller'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Petribakkie',
+        ':petri_dish:',
+        'bakterieë',
+        'biologie',
+        'bioloog',
+        'kultuur',
+        'laboratorium',
+        'penisillien'
     ],
     '🧹': [
-        'Broom',
+        'Besem',
         ':broom:',
         'Brush',
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'heks',
+        'heksebesem',
+        'skoonmaak',
+        'skoonvee',
+        'uitvee',
+        'vee'
     ],
     '🎰': [
-        'Slot Machine',
+        'Muntoutomaat',
         ':slot_machine:',
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'dobbel',
+        'dobbelary',
+        'munt',
+        'speletjie'
     ],
     '🦽': [
-        'Manual Wheelchair',
+        'Handgedrewe rolstoel',
         ':manual_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'beweeglikheid',
+        'gestremde',
+        'stootstoel',
+        'toeganklikheid'
     ],
     '🦼': [
-        'Motorized Wheelchair',
+        'Motoraangedrewe rolstoel',
         ':motorized_wheelchair:',
         ':wheelchair:',
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'beweeglikheid',
+        'gemotoriseer',
+        'gestremde',
+        'toeganklikheid',
+        'vervoer'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'Indiese olielamp',
+        ':diya_lamp:',
+        'diya',
+        'Indië',
+        'Indies',
+        'lampie',
+        'olie',
+        'olielamp'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Gidsstok',
+        ':whie_cane:',
+        'beweeglikheid',
+        'blind',
+        'blinde',
+        'gestremde',
+        'toeganklikheid'
     ],
     '🩸': [
-        'Drop of Blood',
+        'Bloeddruppel',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'besering',
+        'bloedskenk',
+        'bloedskenking',
+        'bloei',
+        'medisyne',
+        'menstruasie'
     ],
     '🩹': [
-        'Adhesive Bandage',
-        ':adhesive_bandage:'
+        'Plakpleister',
+        ':adhesive_bandage:',
+        'beskerming',
+        'hegpleister',
+        'kleefpleister',
+        'pleister',
+        'wondbedekking'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'Stetoskoop',
+        ':stethoscope:',
+        'dokter',
+        'hart',
+        'medies',
+        'medisyne',
+        'ondersoek'
     ],
     '🪶': [
-        'Feather',
+        'Veer',
         ':feather:',
-        'Animal'
+        'Animal',
+        'dekveer',
+        'hoender',
+        'lig',
+        'vere',
+        'vlerk',
+        'vlerke',
+        'vliegveer',
+        'vlug',
+        'voël'
     ],
     '🪤': [
-        'Mouse Trap',
-        ':mouse_trap:'
+        'Muisvalletjie',
+        ':mouse_trap:',
+        'kaas',
+        'lokaas',
+        'lokval',
+        'muis',
+        'plaagdier',
+        'strik',
+        'valletjie',
+        'valstrik',
+        'wip'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Teepot',
+        ':teapot:',
+        'brou',
+        'drankie',
+        'drink',
+        'groentee',
+        'kruietee',
+        'lafenis',
+        'pot',
+        'tee',
+        'verfrisser'
     ],
     '🪨': [
-        'Rock',
+        'Rots',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'gruis',
+        'klip',
+        'klipwerk',
+        'moeilik',
+        'rolblok',
+        'rotsblok',
+        'solied',
+        'steen',
+        'swaar'
     ],
     '🪵': [
-        'Wood',
+        'Hout',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'afgesaag',
+        'blok',
+        'boomstomp',
+        'braaihout',
+        'houtblok',
+        'houtstomp',
+        'plank',
+        'stomp',
+        'timmerhout'
     ],
     '🪄': [
-        'Magic Wand',
-        ':magin_wand:'
+        'Towerstaf',
+        ':magin_wand:',
+        'goëlery',
+        'goëlkuns',
+        'heks',
+        'kulkunsies',
+        'magies',
+        'toor',
+        'towenaar',
+        'towerkrag',
+        'towerspreuk'
     ],
     '🔮': [
-        'Crystal Ball',
+        'Kristalbal',
         ':crystal_ball:',
         'Clairvoyant',
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'bal',
+        'fantasie',
+        'fortuin',
+        'fortuinverteller',
+        'instrument',
+        'kristal',
+        'okkulte',
+        'sprokie',
+        'toekoms',
+        'towery'
     ],
     '🪅': [
         'Piñata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'feestelik',
+        'lekkergoed',
+        'Meksikaans',
+        'Meksiko',
+        'partytjie',
+        'verjaarsdag',
+        'viering',
+        'vrolik',
+        'vrolikheid'
     ],
     '🪆': [
-        'Nesting Dolls',
+        'Ineenpassende poppe',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'baboesjka',
+        'ineenpassend',
+        'ineenpassende',
+        'pas ineen',
+        'pop',
+        'poppies',
+        'Rusland',
+        'Russies',
+        'vrou',
+        'vroutjie'
     ],
     '🪡': [
-        'Sewing Needle',
-        ':swing_needle:'
+        'Naaldwerknaald',
+        ':swing_needle:',
+        'borduur',
+        'garing',
+        'herstel',
+        'naai',
+        'naald',
+        'naaldwerk',
+        'regmaak',
+        'steke',
+        'stokperdjie'
     ],
     '🪢': [
-        'Knot',
+        'Knoop',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'kinkel',
+        'koord',
+        'lus',
+        'skuifknoop',
+        'strik',
+        'tou',
+        'verbinding',
+        'verleng',
+        'verstrik'
     ],
     '🪙': [
-        'Coin',
-        ':coin:'
+        'Muntstuk',
+        ':coin:',
+        'betaalmiddel',
+        'dollar',
+        'euro',
+        'geld',
+        'geldstuk',
+        'goud',
+        'munt',
+        'ryk',
+        'silwer',
+        'skat'
     ],
     '🪃': [
-        'Boomerang',
+        'Boemerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'Australië',
+        'gooi',
+        'houtwapen',
+        'inboorling',
+        'inheems',
+        'terugdraai',
+        'terugkeer',
+        'uniek',
+        'wapen'
     ],
     '🪥': [
-        'Toothbrush',
-        ':toothbrush:'
+        'Tandeborsel',
+        ':toothbrush:',
+        'badkamer',
+        'borsel',
+        'higiëne',
+        'skoon',
+        'skoonborsel',
+        'skoonmaak',
+        'tande',
+        'tande oppas',
+        'toiletware'
     ],
     '🪦': [
-        'Headstone',
+        'Grafsteen',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'afskeid',
+        'dood',
+        'eerbewys',
+        'gedenkteken',
+        'graf',
+        'graftombe',
+        'kopsteen',
+        'rus in vrede',
+        'sterf'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Plakkaat',
+        ':placard:',
+        'betoging',
+        'gedenkteken',
+        'inlig',
+        'inligting',
+        'kennisgewing',
+        'padteken',
+        'protes',
+        'teken',
+        'waarskuwing'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Skeermes',
+        ':razor:',
+        'skeer',
+        'skerp'
     ],
     '🫙': [
-        'Jar',
+        'Fles',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'houer',
+        'konfyt',
+        'leeg',
+        'niks',
+        'pot',
+        'sous',
+        'speserye',
+        'winkel'
     ],
     '🛞': [
-        'Wheel',
+        'Wiel',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'band',
+        'draai',
+        'kar',
+        'motor',
+        'sirkel',
+        'velling',
+        'voertuig'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Boei',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,7 +22197,13 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'dryf',
+        'lewensredder',
+        'redding',
+        'ringboei',
+        'swem',
+        'veiligheid'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,15 +22218,30 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'beskerming',
+        'Fatima',
+        'fortuin',
+        'gids',
+        'hand',
+        'Maria',
+        'Miriam',
+        'palm'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Diskobal',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        'bal',
+        'dans',
+        'dansparty',
+        'disko',
+        'partytjie',
+        'spieël'
     ],
     '🪫': [
-        'Low Battery',
+        'Lae battery',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +22249,255 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'battery',
+        'elektronies',
+        'elektronika',
+        'gedreineer',
+        'lae energie',
+        'min energie',
+        'min krag',
+        'pap battery'
     ],
     '🩻': [
-        'X-Ray',
+        'X-straal',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'beendere',
+        'borskas',
+        'dokter',
+        'geraamte',
+        'medies',
+        'skelet'
     ],
     '🫧': [
-        'Bubbles',
+        'Borrels',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'borrel',
+        'dryf',
+        'drywend',
+        'onderwater',
+        'pêrel',
+        'seep',
+        'skoonmaak'
     ],
     '🪪': [
-        'Identification Card',
+        'Id-kaart',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'bewys',
+        'dokument',
+        'identifikasie',
+        'lisensie',
+        'persoonskaart'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazar-gelukbringer',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'blou',
+        'bose oog',
+        'gelukbringer',
+        'kraal',
+        'kraletjie',
+        'nazar',
+        'talisman',
+        'toorgoed',
+        'towermiddel'
     ],
     '🧸': [
-        'Teddy Bear',
+        'Teddiebeer',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'beer',
+        'beertjie',
+        'opgestop',
+        'sag',
+        'sagte speelding',
+        'speelding',
+        'speelgoed',
+        'wolfluweel'
     ],
     '🪽': [
-        'Wing',
+        'Vlerk',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'engelagtig',
+        'hemels',
+        'lugvaart',
+        'mitologie',
+        'opstyg',
+        'vlieg',
+        'voël'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Handwaaier wat vou',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'afkoel',
+        'dans',
+        'fladder',
+        'flirteer',
+        'skaam',
+        'verkoel',
+        'waaier',
+        'warm'
     ],
     '🪮': [
-        'Hair Pick',
+        'Haarnaald',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'Afro',
+        'hare',
+        'kam',
+        'naald',
+        'uitpluis',
+        'versorging'
     ],
     '🪈': [
-        'Flute',
+        'Fluit',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'blokfluit',
+        'dwarsfluit',
+        'houtblasers',
+        'marsorkes',
+        'musiek'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Marakkas',
+        ':maracas:',
+        'dans',
+        'instrument',
+        'musiek',
+        'perkussie',
+        'ratel',
+        'skud',
+        'slaginstrument'
+    ],
+    '🪏': [
+        'Graaf',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'gat',
+        'grawe',
+        'skep',
+        'skop',
+        'skopgraaf',
+        'spitgraaf'
+    ],
+    '🧨': [
+        'Klapper',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'brand',
+        'dinamiet',
+        'klappers',
+        'knal',
+        'lig',
+        'ontploffing',
+        'plofstof',
+        'vonkie',
+        'vuurwerke'
+    ],
+    '🧧': [
+        'Rooi koevert',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'bygeloof',
+        'geld',
+        'geskenk',
+        'goeie geluk',
+        'lai see'
+    ],
+    '📣': [
+        'Megafoon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'aankondiging',
+        'klank',
+        'luidspreker',
+        'toejuiging'
+    ],
+    '🎤': [
+        'Mikrofoon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'klank',
+        'musiek',
+        'sang',
+        'sing self'
+    ],
+    '🎠': [
+        'Mallemeuleperd',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'kinderpret',
+        'mallemeule',
+        'perd',
+        'vermaak'
     ]
 };

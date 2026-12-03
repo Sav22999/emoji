@@ -28,7 +28,14 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Mutlu Yüz',
-        'Gülen Yüz'
+        'Gülen Yüz',
+        'gülme',
+        'keyifli',
+        'lol',
+        'mutlu',
+        'neşeli',
+        'sırıtma',
+        'yüz'
     ],
     '😃': [
         'İri Gözlü Sırıtan Yüz',
@@ -37,7 +44,14 @@ emojis_language[lang][2] = {
         '::D:',
         'Mutlu Yüz',
         'Gülen Yüz',
-        'Ağzı Açık Gülen Yüz'
+        'Ağzı Açık Gülen Yüz',
+        'ağzı açık gülümseme',
+        'ağzı açık sırıtma',
+        'gülme',
+        'gülümseme',
+        'lol',
+        'neşeli',
+        'yüz'
     ],
     '😄': [
         'Gülen Gözlerle Sırıtan Yüz',
@@ -46,13 +60,29 @@ emojis_language[lang][2] = {
         'Mutlu Yüz',
         'Gülen Yüz',
         'Gözleri Kısık Sırıtan Yüz',
-        'Açık Ağızla ve Gülen Gözlerle Gülümseyen Yüz'
+        'Açık Ağızla ve Gülen Gözlerle Gülümseyen Yüz',
+        'ağzı açık gülen gözler',
+        'gülen gözlerle ağzı açık gülümseme',
+        'gülen gözlerle ağzı açık sırıtma',
+        'gülme',
+        'gülümseme',
+        'lol',
+        'neşeli',
+        'yüz'
     ],
     '😁': [
         'Gülen Gözlerle Parlayan Yüz',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Gülen Gözlerle Sırıtan Yüz'
+        'Gülen Gözlerle Sırıtan Yüz',
+        'gülen gözlerle sırıtma',
+        'gülen yüz',
+        'gülme',
+        'gülümseme',
+        'gülümseyen gözler',
+        'lol',
+        'neşeli',
+        'yüz'
     ],
     '😆': [
         'Gözleri Kısık Sırıtan Yüz',
@@ -63,7 +93,18 @@ emojis_language[lang][2] = {
         'Gözler Kapalı Gülümseme',
         'Gülmek',
         'Sıkıca Kapalı Gözlerle Sırıtan Yüz',
-        'Ağzı Açık ve Sıkıca Kapalı Gözlerle Gülümseyen Yüz'
+        'Ağzı Açık ve Sıkıca Kapalı Gözlerle Gülümseyen Yüz',
+        '32 diş',
+        'ağız',
+        'ahaha',
+        'çok komik',
+        'gözler kapalı',
+        'hahaha',
+        'kahkaha',
+        'komik',
+        'lol',
+        'mutlu',
+        'yüz'
     ],
     '😅': [
         'Terli Sırıtan Yüz',
@@ -71,12 +112,29 @@ emojis_language[lang][2] = {
         'Egzersiz',
         'Mutlu Terleme',
         'Kısık Gözlü ve Ter Damlalı Sırıtan Yüz',
-        'Ağzı Açık ve Soğuk Terli Gülümseyen Yüz'
+        'Ağzı Açık ve Soğuk Terli Gülümseyen Yüz',
+        'heyecanlı',
+        'soğuk ter',
+        'soğuk terli ağzı açık gülümseme',
+        'stresli',
+        'yüz'
     ],
     '🤣': [
         'Gülmekten yerlere yatmak',
         ':rofl:',
-        'Gülmekten Yerlerde Yuvarlanmak'
+        'Gülmekten Yerlerde Yuvarlanmak',
+        'ahaha',
+        'çok komik',
+        'gözümden yaş geldi',
+        'gözyaşı',
+        'gülme',
+        'hahaha',
+        'kahkaha',
+        'komik',
+        'mutluluk',
+        'neşe',
+        'yerlere yatmak',
+        'yüz'
     ],
     '😂': [
         'Mutluluk Gözyaşlı Yüz',
@@ -84,14 +142,32 @@ emojis_language[lang][2] = {
         'Gülmek',
         'Ağlayarak Gülmek',
         'Gözyaşlarıyla Gülmek',
-        'Gülme'
+        'Gülme',
+        'ağlamak',
+        'gözyaşı',
+        'gülmekten ağlamak',
+        'haha',
+        'inanılmaz',
+        'kahkaha',
+        'katılmak',
+        'komik',
+        'mutluluk',
+        'neşe',
+        'sevinç'
     ],
     '🙂': [
         'Hafif Gülümseyen Yüz',
         ':smile:',
         '::):',
         'Hafif Mutlu',
-        'Her Şey Yolunda'
+        'Her Şey Yolunda',
+        'gülme',
+        'gülümseme',
+        'hafifçe gülümseme',
+        'hafifçe gülümseyen yüz',
+        'mutlu',
+        'neşeli',
+        'yüz'
     ],
     '🙃': [
         'Ters Dönmüş Yüz',
@@ -99,7 +175,11 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Alay',
         'Şapşal',
-        'Ters Dönmüş Yüz'
+        'gülme',
+        'gülümseme',
+        'hehe',
+        'ters yüz',
+        'yüz'
     ],
     '😉': [
         'Göz Kırpan Yüz',
@@ -107,7 +187,10 @@ emojis_language[lang][2] = {
         ':;):',
         'Göz Kırpmak',
         'Göz Kırpma Yüzü',
-        'Gözü Kırpık Yüz'
+        'Gözü Kırpık Yüz',
+        'cilve',
+        'göz kırpma',
+        'yüz'
     ],
     '😊': [
         'Gülen Gözlerle Gülümseyen Yüz',
@@ -115,19 +198,44 @@ emojis_language[lang][2] = {
         ':^^:',
         'Mutlu Yüz',
         'Gülümsemek',
-        'Gülen Yüz'
+        'Gülen Yüz',
+        'ağzı açık gülme',
+        'gülen gözlerle gülümseme',
+        'gülümseyen gözler',
+        'gülümseyen yüz',
+        'gülümseyen yüz ve gözler',
+        'samimi',
+        'sevecen',
+        'yüz'
     ],
     '😇': [
         'Haleli Gülümseyen Yüz',
         ':smiling_angel:',
         'Melek',
-        'Hale'
+        'Hale',
+        'gülümseme',
+        'hare',
+        'ışık halkalı gülümseme',
+        'ışık halkası',
+        'yüz'
     ],
     '🥰': [
         'Kalpli Gülümseyen Yüz',
         ':smiling_hearts:',
         'Aşık Yüz',
-        'Üç Tane Kalpli ve Gülen Gözlü Gülümseyen Surat'
+        'Üç Tane Kalpli ve Gülen Gözlü Gülümseyen Surat',
+        'aşık',
+        'aşk',
+        'çarpılma',
+        'gülen yüz',
+        'hayranlık',
+        'ilk görüşte aşk',
+        'kalp',
+        'mutluluk',
+        'romantik',
+        'seni seviyorum',
+        'sevgi',
+        'üç kalpli yüz'
     ],
     '😍': [
         'Gülen Gözlerle Gülümseyen Yüz',
@@ -137,7 +245,15 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Heart Eyes',
         'Heart Face',
-        'Smiling Face with Heart-Shaped Eyes'
+        'Smiling Face with Heart-Shaped Eyes',
+        'aşk',
+        'değer verme',
+        'gözler',
+        'kalp',
+        'kalp gözlü gülümseme',
+        'kalpler',
+        'romantik',
+        'yüz'
     ],
     '🤩': [
         'Büyülenmiş',
@@ -147,10 +263,17 @@ emojis_language[lang][2] = {
         'Işıldayan Gözler',
         'Wow Face',
         'Face With Starry Eyes',
-        'Grinning Face with Star Eyes'
+        'Grinning Face with Star Eyes',
+        'gözler',
+        'sırıtan',
+        'surat',
+        'vov',
+        'yıldız',
+        'yıldız çarpmış',
+        'yüz'
     ],
     '😘': [
-        'Face Blowing a Kiss',
+        'Öpücük gönderen yüz',
         'love',
         ':kissing_face:',
         '::*:',
@@ -158,7 +281,14 @@ emojis_language[lang][2] = {
         'Blow A Kiss',
         'Blowing Kiss',
         'Kissing',
-        'Face Throwing a Kiss'
+        'Face Throwing a Kiss',
+        'aşk',
+        'muah',
+        'muck',
+        'öptüm',
+        'romantik',
+        'sevgi',
+        'yüz'
     ],
     '😗': [
         'Öpücük Atan Yüz',
@@ -168,99 +298,171 @@ emojis_language[lang][2] = {
         '::-*:',
         'Duck Face',
         'Kissy Face',
-        'Whistling'
+        'Whistling',
+        'aşk',
+        'cilve',
+        'muah',
+        'muck',
+        'öpen yüz',
+        'öpücük',
+        'sevgi',
+        'yüz'
     ],
     '☺️': [
         'Gülen Yüz',
         ':smiling_face:',
         'Mutlu Yüz',
-        'Gülen Yüz',
         'Gülümsemek',
-        'Hafif Gülümseyen Yüz'
+        'Hafif Gülümseyen Yüz',
+        'içi boş gülen yüz',
+        'masum',
+        'mutlu',
+        'utandım',
+        'utanmış',
+        'yüz'
     ],
     '😚': [
         'Gözleri Kapalı Öpücük',
         ':kissing_face:',
         'Kiss Face',
-        'Öpücük Surat'
+        'Öpücük Surat',
+        'aşk',
+        'gözler kapalı',
+        'gözler kapalı öpüşme',
+        'kapalı gözlerle öpen yüz',
+        'öpücük yollama',
+        'yüz'
     ],
     '😙': [
-        'Kissing Face with Smiling Eyes',
+        'Gülen gözlerle öpen yüz',
         ':kissing_face:',
         'Kiss Face',
         'Kissy',
         'Whistle',
-        'Islık Çalmak'
+        'Islık Çalmak',
+        'gülümseme',
+        'gülümseyen gözler',
+        'gülümseyerek öpen yüz',
+        'öptüm',
+        'öpücük',
+        'yüz'
     ],
     '😋': [
-        'Face Savoring Food',
+        'Lezzetli yiyecek beğenen yüz',
         ':savoring_face:',
         'Goofy',
         'Hungry',
         'Smiling Face Licking Lips',
         'Face Savouring Delicious Food',
-        'Yum Yum'
+        'Yum Yum',
+        'gülümseyen yüz',
+        'harika yemek',
+        'keyifli yemek',
+        'lezzetli',
+        'oh oh harika',
+        'yüz'
     ],
     '😛': [
-        'Face with Tongue',
+        'Dil dışarıda',
         ':tongue_face:',
         '::P:',
         'Cheeky',
         'Tongue Face',
         'Tongue-Out',
-        'Face with Stuck-Out Tongue'
+        'Face with Stuck-Out Tongue',
+        'dil çıkarmış yüz',
+        'dil dışarıda kalmış',
+        'komik',
+        'şapşal',
+        'yüz'
     ],
     '😜': [
-        'Winking Face with Tongue',
+        'Dili dışarda göz kırpma',
         ':winking:',
         ':;P:',
         'Crazy',
         'Crazy Face',
         'Winking Face With Stuck-Out Tongue',
-        'Face with Stuck-Out Tongue and Winking Eye'
+        'Face with Stuck-Out Tongue and Winking Eye',
+        'dil dışardayken göz kırpma',
+        'göz kırpma',
+        'haylaz',
+        'kışkırtma',
+        'şaka',
+        'yaramaz',
+        'yüz'
     ],
     '🤪': [
-        'Zany Face',
+        'Çılgın surat',
         ':crazy_face:',
         'Crazy Eyes',
         'Heyecanlı',
         'Wild',
         'Goofy Face',
-        'Grinning Face with One Large and One Small Eye'
+        'Grinning Face with One Large and One Small Eye',
+        'büyük',
+        'çılgın',
+        'deli',
+        'göz',
+        'gözler',
+        'küçük',
+        'surat'
     ],
     '😝': [
-        'Squinting Face with Tongue',
+        'Dil dışarıda ve gözler kapalı',
         ':tongue_face:',
         ':xP:',
         'Tongue Out',
         'Face With Stuck Out Tongue and Tightly-Closed Eyes',
-        'Face with Stuck-Out Tongue and Tightly-Closed Eyes'
+        'Face with Stuck-Out Tongue and Tightly-Closed Eyes',
+        'dil dışarıda',
+        'gözler kapalı',
+        'gözler kapalı ve dil dışarıda',
+        'iğrenç',
+        'korkunç',
+        'öğk',
+        'yüz'
     ],
     '🤑': [
-        'Money-Mouth Face',
+        'Para ağızlı yüz',
         ':money-mouth_face:',
         ':money_mouth_face:',
         '::$:',
         'Dollar Sign Eyes',
         'Money Face',
-        'Rich'
+        'Rich',
+        'ağız',
+        'gözünü para bürümüş',
+        'para',
+        'para göz',
+        'yüz'
     ],
     '🤗': [
-        'Hugging Face',
+        'Kucaklayarak gülümseme',
         ':hugging_face:',
         'Hug',
         'Hugging',
         'Hugs',
-        'Happy Face With Hugging Hands'
+        'Happy Face With Hugging Hands',
+        'heyecanlı',
+        'kucaklama',
+        'sarılma',
+        'yüz'
     ],
     '🤭': [
-        'Oops',
+        'Eliyle ağzını kapatan yüz',
         ':oops:',
         'Face with Hand Over Mouth',
-        'Smiling Face with Smiling Eyes and Hand Covering Mouth'
+        'Smiling Face with Smiling Eyes and Hand Covering Mouth',
+        'a ah',
+        'sır',
+        'şok olmak',
+        'süpriz',
+        'surat',
+        'tüh'
     ],
     '🤫': [
-        'Shh',
+        'Sus işareti yapan yüz',
         ':shushing_face:',
         'Shush',
         'Shushing Face',
@@ -268,20 +470,26 @@ emojis_language[lang][2] = {
         'Quiet',
         'Silence',
         'Silent',
-        'Face with Finger Covering Closed Lips'
+        'Face with Finger Covering Closed Lips',
+        'sessiz',
+        'şişt',
+        'şş',
+        'surat'
     ],
     '🤔': [
-        'What',
+        'Düşünen yüz',
         ':thinking_face:',
         '?',
         'Hmm',
         'Thinking Face',
         'Chin Thumb',
         'Thinker',
-        'Throwing Shade'
+        'Throwing Shade',
+        'düşünme',
+        'yüz'
     ],
     '🤐': [
-        'Zip',
+        'Ağzı fermuarlı yüz',
         'silent',
         'silence',
         ':zip_face:',
@@ -289,120 +497,221 @@ emojis_language[lang][2] = {
         'Lips Sealed',
         'Sealed Lips',
         'Zip It',
-        'Face With a Zipper Mouth'
+        'Face With a Zipper Mouth',
+        'ağız',
+        'ağzı fermuarlı',
+        'ağzım kapalı',
+        'fermuar',
+        'sır',
+        'yüz'
     ],
     '🤨': [
-        'Face with Raised Eyebrow',
+        'Tek kaşı çatık yüz',
         ':face_with_raised_eyebrow:',
         'Colbert',
         'The Rock',
         'Face With Raised Eyebrow',
-        'Face with One Eyebrow Raised'
+        'Face with One Eyebrow Raised',
+        'güvenmeyen',
+        'şüpheci',
+        'surat',
+        'tek kaşı havada'
     ],
     '😐': [
-        'Neutral Face',
+        'Duygusuz yüz',
         ':neutral_face:',
         ':|',
         'Face With Straight Mouth',
-        'Straight Faced'
+        'Straight Faced',
+        'duygusuz',
+        'etkilenmemiş',
+        'nötr',
+        'umurumda değil',
+        'yorum yok',
+        'yüz'
     ],
     '😑': [
-        'Expressionless Face',
+        'Ifadesiz yüz',
         ':expressionless_face:',
         '-_-',
         'Face With Straight Mouth',
-        'Straight Face'
+        'Straight Face',
+        'ifadesizlik',
+        'kıskanç',
+        'umurumda değil',
+        'yorum yok',
+        'yüz'
     ],
     '😶': [
-        'Face Without Mouth',
+        'Ağzı olmayan yüz',
         ':face_without_mouth:',
         'Blank Face',
         'Mouthless',
         'Silence',
-        'Silent'
+        'Silent',
+        'ağız',
+        'ifadesiz',
+        'sakin',
+        'sesi kesilmiş',
+        'sessiz',
+        'sır',
+        'suskun',
+        'yüz'
     ],
     '😏': [
-        'Smirking Face',
+        'Imalı gülümseme',
         ':smirking_face:',
         'Flirting',
         'Sexual Face',
         'Smug Face',
-        'Suggestive Smile'
+        'Suggestive Smile',
+        'hin',
+        'kuşkucu',
+        'sinsi',
+        'yapmacık gülümseme',
+        'yapmacık gülümseyen',
+        'yapmacık gülümseyen yüz',
+        'yüz'
     ],
     '😒': [
-        'Unamused Face',
+        'Keyifsiz yüz',
         ':unamused_face:',
         'Dissatisfied',
         'Meh',
         'Side-Eye',
-        'Unimpressed'
+        'Unimpressed',
+        'canı sıkkın',
+        'canım sıkıldı',
+        'garip',
+        'keyifsiz',
+        'mutsuz',
+        'neyse',
+        'sıkılmış',
+        'yüz'
     ],
     '🙄': [
-        'Face with Rolling Eyes',
+        'Gözlerini deviren yüz',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Eye Roll'
+        'Eye Roll',
+        'bana ne',
+        'banane',
+        'beni ilgilendirmez',
+        'bilemiyorum',
+        'göz devirme',
+        'her neyse',
+        'hmm',
+        'neyse',
+        'yani',
+        'yüz'
     ],
     '😬': [
-        'Grimacing Face',
+        'Dişlerini gösteren yüz',
         ':awkward:',
         'Awkward',
         'Eek',
         'Foot In Mounth',
         'Nervous',
-        'Snapchat Mutual #1 Best Friend'
+        'Snapchat Mutual #1 Best Friend',
+        'dişçi',
+        'dişlerini sıkmak',
+        'endişeli',
+        'tedirgin',
+        'yüz',
+        'yüzünü ekşitme'
     ],
     '🤥': [
-        'Lying Face',
+        'Yalan söyleyen yüz',
         ':lying_face:',
         'Liar',
         'Long Nose',
-        'Pinocchio'
+        'Pinocchio',
+        'pinokyo',
+        'yalan söyleme',
+        'yüz'
     ],
     '😌': [
-        'Relieved Face',
+        'Rahatlamış yüz',
         ':relieved_face:',
         'Content',
-        'Pleased'
+        'Pleased',
+        'huzur',
+        'rahatlamış',
+        'yüz'
     ],
     '😔': [
-        'Sorry',
+        'Düşünceli yüz',
         ':sad_face:',
         'Pensive Face',
         'Pensive',
         'Sad',
         'Sadface',
         'Sorrowful',
-        'Sad Pensive Face'
+        'Sad Pensive Face',
+        'dargın',
+        'düşünceli',
+        'gemileri batmış',
+        'karamsar',
+        'üzgün',
+        'yüz'
     ],
     '😪': [
-        'Sleepy Face',
+        'Uykulu yüz',
         ':sleepy_face:',
         'Side-Tear',
-        'Snot Bubble'
+        'Snot Bubble',
+        'ağlayan yüz',
+        'yorgun',
+        'yüz'
     ],
     '🤤': [
-        'Saliva',
+        'Salya akıtan yüz',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'ağzı sulanmış',
+        'salya akıtma',
+        'yüz'
     ],
     '😴': [
-        'Sleeping Face',
+        'Uyuyan yüz',
         ':sleeping_face:',
         ':zzz:',
         'Zzz',
         'Sleep Face',
         'Snoring',
-        'Zzz Face'
+        'Zzz Face',
+        'esnemek',
+        'iyi geceler',
+        'iyi uykular',
+        'şekerleme',
+        'tatlı rüyalar',
+        'uyku',
+        'uykulu',
+        'uyumak',
+        'yatak',
+        'yatmak',
+        'yorgun'
     ],
     '🥱': [
-        'Yawning Face',
+        'Esneyen yüz',
         'tired',
-        ':yawning_face:'
+        ':yawning_face:',
+        'esneme',
+        'iyi geceler',
+        'iyi uykular',
+        'sıkıcı',
+        'sıkılmış',
+        'uykulu',
+        'uykusuz',
+        'uyuklama',
+        'uyumak',
+        'yatmak',
+        'yorgun',
+        'zzz'
     ],
     '😷': [
-        'Face with Medical Mask',
+        'Maskeli yüz',
         'sick',
         'doc',
         ':face_with_medical_mask:',
@@ -410,18 +719,32 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Mask Face',
         'Surgical Mask',
-        'ill'
+        'ill',
+        'grip',
+        'hasta',
+        'maske',
+        'nezle',
+        'rahatsız',
+        'soğuk',
+        'tıbbi maske',
+        'yüz'
     ],
     '🤒': [
-        'Face with Thermometer',
+        'Ağzında termometre olan yüz',
         ':face_with_thermometer:',
         ':sick:',
         ':ill:',
         'Ill',
-        'Sick'
+        'Sick',
+        'ateş',
+        'grip',
+        'hasta',
+        'nezle',
+        'termometre',
+        'yüz'
     ],
     '🤕': [
-        'Face with Head-Bandage',
+        'Kafası sarılı yüz',
         'hospital',
         'sick',
         ':face_with_head-bandage:',
@@ -429,20 +752,29 @@ emojis_language[lang][2] = {
         'Bandaged Head',
         'Clumsy',
         'Injured',
-        'ill'
+        'ill',
+        'bandaj',
+        'yara',
+        'yaralı',
+        'yüz'
     ],
     '🤢': [
-        'Nauseated Face',
+        'Kusmak üzere olan yüz',
         'sick',
         ':nauseated_face:',
         'Disgust',
         'Green Face',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'iğrenç',
+        'istifra',
+        'kusmak üzere',
+        'midesi bulanmış',
+        'yüz'
     ],
     '🤮': [
-        'Face Vomiting',
+        'Kusan yüz',
         'sick',
         ':face_vomiting:',
         'Spew',
@@ -451,275 +783,533 @@ emojis_language[lang][2] = {
         'Yuk',
         'Yuck',
         'Ew',
-        'Spew',
         'Throwing Up',
         'Vomit',
         'Face with Open Mouth Vomiting',
-        'ill'
+        'ill',
+        'hasta',
+        'istifra',
+        'kusmak',
+        'kusmuk',
+        'surat'
     ],
     '🤧': [
-        'Sneezing Face',
+        'Hapşıran yüz',
         'sick',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'çok yaşa',
+        'grip',
+        'hapşırma',
+        'hasta',
+        'nezle',
+        'yüz'
     ],
     '🥵': [
-        'Hot Face',
+        'Kızarmış yüz',
         ':hot_face:',
         'Overheated Face',
-        ':red:'
+        ':red:',
+        'ateşlenmek',
+        'çarpıntı',
+        'hararet',
+        'nefes nefese',
+        'sıcak',
+        'sıcak çarpması',
+        'terleme',
+        'tükenmek',
+        'yorgun'
     ],
     '🥶': [
-        'Cold Face',
+        'Üşümüş yüz',
         ':cold_face:',
         'Cool',
         'Chill',
         'Freezing Face',
-        ':blue:'
+        ':blue:',
+        'buz',
+        'buz gibi',
+        'buz kesme',
+        'donma',
+        'kış',
+        'mavi surat',
+        'morarmış yüz',
+        'sıfırın altı',
+        'soğuk',
+        'soğuktan donmak',
+        'titremek',
+        'üşümek'
     ],
     '🥴': [
-        'Woozy Face',
+        'Sarhoş yüz',
         ':woozy_face:',
         'Drunk Face',
-        'Face with Uneven Eyes and Wavy Mouth'
+        'Face with Uneven Eyes and Wavy Mouth',
+        'akşamdan kalma',
+        'alkollü',
+        'baş dönmesi',
+        'çakırkeyif',
+        'kaymış gözler',
+        'sarhoş',
+        'şaşı',
+        'sersemlemiş',
+        'yamuk',
+        'yamuk ağız',
+        'yamulmak',
+        'yüz ifadesi'
     ],
     '😵': [
-        'Dizzy Face',
+        'Sersemlemiş yüz',
         ':dizzy_face:',
         'Cross Eyes Face',
-        'Spiral Eyes Face'
+        'Spiral Eyes Face',
+        'başı dönen',
+        'baygınlık',
+        'hasta',
+        'sersemlemiş',
+        'yüz'
     ],
     '🤯': [
-        'Exploding Head',
+        'Patlayan kafa',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Shocked Face with Exploding Head'
+        'Shocked Face with Exploding Head',
+        'aklını başından almak',
+        'şaşırmış',
+        'şok olmuş',
+        'şoke',
+        'surat'
     ],
     '🤠': [
-        'Cowboy Hat Face',
+        'Kovboy şapkalı yüz',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy Face',
-        'Face with Cowboy Hat'
+        'Face with Cowboy Hat',
+        'kadın kovboy',
+        'kovboy',
+        'kovboy şapkası yüzü',
+        'şapka',
+        'yüz'
     ],
     '🥳': [
-        'Partying Face',
+        'Partide eğlenen yüz',
         ':partying_face:',
         'Party Face',
-        'Face with Party Horn and Party Hat'
+        'Face with Party Horn and Party Hat',
+        'doğum günü',
+        'eğlence',
+        'iyi ki doğdun',
+        'konfeti',
+        'kutlama',
+        'mutlu yıllar',
+        'neşeli',
+        'oley',
+        'parti',
+        'şapka',
+        'yılbaşı'
     ],
     '😎': [
-        'Smiling Face with Sunglasses',
+        'Güneş gözlüklü gülümseme',
         ':smiling_face_with_sunglasses:',
         'Cool',
         'Mutual Best Friends (Snapchat)',
-        'Güneş Gözlüğü'
+        'Güneş Gözlüğü',
+        'gülümseme',
+        'güneş gözlükleri',
+        'güneş gözlükleriyle gülümseme',
+        'havalı',
+        'janti',
+        'kanka',
+        'kanki',
+        'yüz'
     ],
     '🤓': [
-        'Nerd Face',
+        'Ukala yüz',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'akıllı',
+        'bilgili',
+        'bilmiş',
+        'çalışkan',
+        'gözlük',
+        'gözlüklü',
+        'inek öğrenci',
+        'ukala',
+        'yüz',
+        'zeki'
     ],
     '🧐': [
-        'Face with Monocle',
-        ':face_with_monocle:'
+        'Tek cam gözlüklü yüz',
+        ':face_with_monocle:',
+        'havalı',
+        'kendini beğenmiş',
+        'klas',
+        'surat',
+        'tek cam gözlük',
+        'varlıklı',
+        'zengin'
     ],
     '😕': [
-        'Confused Face',
+        'Kafası karışık yüz',
         ':confused_face:',
         '::/:',
         '::S:',
         'Nonplussed',
-        'Puzzled'
+        'Puzzled',
+        'bilmiyorum',
+        'emin olmayan',
+        'kafası karışmış',
+        'yüz'
     ],
     '😟': [
-        'Worried Face',
+        'Endişeli yüz',
         ':worried_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'endişeli',
+        'gergin',
+        'yüz'
     ],
     '🙁': [
-        'Slightly Frowning Face',
+        'Biraz asık surat',
         ':slightly_frowning_face:',
         '::(:',
-        'Slightly Sad'
+        'Slightly Sad',
+        'asık surat',
+        'endişeli',
+        'yüz'
     ],
     '☹️': [
-        'Frowning Face',
+        'Asık surat',
         ':frowning_face:',
         '::(:',
         'Megafrown',
-        'White Frowning Face'
+        'White Frowning Face',
+        'asık',
+        'darılmış',
+        'üzgün',
+        'yüz'
     ],
     '😮': [
-        'Wow',
+        'Ağzı açık yüz',
         ':wow:',
         '::O:',
         'Oh my!',
         'Face with Open Mouth',
         'Open Mouth',
-        'Surprised Face With Open Mouth'
+        'Surprised Face With Open Mouth',
+        'ağız',
+        'ağzı açık',
+        'şaşkın',
+        'şok',
+        'süpriz',
+        'yüz'
     ],
     '😯': [
-        'Hushed Face',
+        'Şaşkın yüz',
         ':husked_face:',
         '::O:',
         'Surprise',
-        'Surprised Face'
+        'Surprised Face',
+        'şaşırmış',
+        'şok olmuş',
+        'yüz'
     ],
     '😲': [
-        'Shocked Face',
+        'Afallamış yüz',
         ':shocked_face:',
         '::O:',
         'Wow',
         'Astonished Face',
         'Drunk Face',
-        'Gasping Face'
+        'Gasping Face',
+        'afallamış',
+        'şaşkın',
+        'şoke olmuş',
+        'tamamen şoke olmuş',
+        'yüz'
     ],
     '😳': [
-        'Flushed Face',
+        'Kızarmış ve şaşkın yüz',
         ':flushed_face:',
         '::$:',
         'Blushing Face',
         'Embarrassed',
         'Shame',
-        'Face With Wide Open Eyes'
+        'Face With Wide Open Eyes',
+        'kızarmış',
+        'şaşırmış',
+        'şaşkınlık içinde',
+        'şok',
+        'tuhaf',
+        'yüz'
+    ],
+    '🫪': [
+        'Biçimsiz yüz',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'kaygı',
+        'panik',
+        'şaşırmış',
+        'şaşkın',
+        'savunmasız',
+        'şişkin'
     ],
     '🥺': [
-        'Pleading Face',
+        'Yalvaran yüz',
         ':pleading_face:',
         '::(:',
         'Begging',
         'Glossy Eyes',
         'Simp',
-        'Face with Pleading Eyes'
+        'Face with Pleading Eyes',
+        'acıklı bakışlar',
+        'af dilemek',
+        'gözleri dolmak',
+        'koca göz',
+        'lütfen',
+        'merhamet',
+        'pişmanlık',
+        'üzgün',
+        'yalvaran gözler',
+        'yalvarırım',
+        'yüz ifadesi'
     ],
     '😦': [
-        'Frowning Face with Open Mouth',
+        'Hoşnutsuz yüz',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Yawning'
+        'Yawning',
+        'açık ağızlı hoşnutsuz yüz',
+        'ağzı açık',
+        'boş bulunmuş',
+        'hoşnutsuz',
+        'korkmuş',
+        'yüz'
     ],
     '😧': [
-        'Anguished Face',
+        'Kederli yüz',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'acı çeken',
+        'kederli',
+        'mutsuz',
+        'şaşkın',
+        'yüz'
     ],
     '😨': [
-        'Scared',
+        'Korkulu yüz',
         ':scared:',
         ':D::',
         'Fearful Face',
-        'Surprised'
+        'Surprised',
+        'endişeli',
+        'korkmuş',
+        'korkulu',
+        'yüz'
     ],
     '😰': [
-        'Anxious Face with Sweat',
+        'Terli ve endişeli yüz',
         ':anxious_face_with_sweat:',
         'Blue Face',
         'Concerned Face',
         'Nervous Face',
-        'Face with Open Mouth and Cold Sweat'
+        'Face with Open Mouth and Cold Sweat',
+        'açık ağız',
+        'endişeli',
+        'korkmuş',
+        'korkulu yüz',
+        'soğuk ter',
+        'soğuk ter döken mavi yüz',
+        'yüz'
     ],
     '😥': [
-        'Sad but Relieved Face',
+        'Üzgün ama rahatlamış yüz',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Disappointed but Relieved Face'
+        'Disappointed but Relieved Face',
+        'canı sıkkın',
+        'canı sıkkın ama rahatlamış',
+        'endişeli',
+        'kafası karışmış',
+        'karışık',
+        'rahatlamış',
+        'üzgün',
+        'yırttık!',
+        'yüz'
     ],
     '😢': [
-        'Crying Face',
+        'Ağlayan yüz',
         ':crying_face:',
         '::(:',
         'Crying',
-        'Tear'
+        'Tear',
+        'ağlama',
+        'gözyaşları',
+        'mutsuz',
+        'üzgün',
+        'üzüntülü',
+        'yüz'
     ],
     '😭': [
-        'Loudly Crying Face',
+        'Avaz avaz ağlayan yüz',
         ':loudly_crying_face:',
         'Bawling',
         'Crying',
         'Sad Tears',
-        'Sobbing'
+        'Sobbing',
+        'ağlama',
+        'avaz avaz ağlama',
+        'gözyaşları',
+        'mutsuz',
+        'üzgün',
+        'yüz'
     ],
     '😱': [
-        'Face Screaming in Fear',
+        'Korkuyla çığlık atan yüz',
         ':face_screaming_in_fear:',
         'Home Alone',
         'Scream',
-        'Screaming Face'
+        'Screaming Face',
+        'korkmuş',
+        'korku',
+        'korku içinde bağıran yüz',
+        'korkunç',
+        'korkuyla haykıran yüz',
+        'yüz'
     ],
     '😖': [
-        'Confounded Face',
+        'Kafası çok karışık yüz',
         ':confounded_face:',
         'Quivering Mouth',
-        'Scrunched Face'
+        'Scrunched Face',
+        'kafası çok karışmış',
+        'kızgın',
+        'pişman',
+        'yüz'
     ],
     '😣': [
-        'Persevering Face',
+        'Kararlı yüz',
         ':persevering_face:',
         'Helpless Face',
-        'Scrunched Eyes'
+        'Scrunched Eyes',
+        'baş ağrısı',
+        'dayanıklı',
+        'dikkatli',
+        'inatçı',
+        'kararlı',
+        'konsantre olmuş',
+        'yüz',
+        'zorlanan yüz'
     ],
     '😞': [
-        'Disappointed Face',
+        'Memnuniyetsiz yüz',
         ':disappointed_face:',
         '::(:',
         'Sad',
-        'Sadface'
+        'Sadface',
+        'kırgın',
+        'kırgınlık',
+        'mutsuz',
+        'umutsuz',
+        'yüz'
     ],
     '😓': [
-        'Downcast Face with Sweat',
+        'Soğuk ter',
         ':downcast_face_with_sweat:',
         'Hard Work',
         'Sad Sweat Face',
-        'Face with Cold Sweat'
+        'Face with Cold Sweat',
+        'baş ağrısı',
+        'endişeli',
+        'soğuk terli yüz',
+        'yüz'
     ],
     '😩': [
-        'Weary Face',
+        'Çok yorgun',
         ':weary_face:',
         'Distraught Face',
-        'Wailing'
+        'Wailing',
+        'acıkmış',
+        'hayır',
+        'olamaz',
+        'pişman',
+        'uykulu',
+        'yorgun yüz',
+        'yorulmuş',
+        'yüz'
     ],
     '😫': [
-        'Tired Face',
+        'Yorgun yüz',
         ':tired_face:',
         'Exhausted',
         'Fed Up',
-        'Distraught Face'
+        'Distraught Face',
+        'hapşuran yüz',
+        'perişan',
+        'pişman',
+        'üzgün',
+        'yorgun',
+        'yüz'
     ],
     '😤': [
-        'Face with Steam From Nose',
+        'Burnundan soluyan yüz',
         ':face_with_steam_from_nose:',
         'Airing of Grievances',
         'Frustrated',
         'Mad Face',
         'Steaming',
-        'Huffing With Anger Face'
+        'Huffing With Anger Face',
+        'ben kazandım',
+        'ben kazandım yüzü',
+        'burnundan soluyan',
+        'kızgın',
+        'mutsuz',
+        'sinirli',
+        'yüz',
+        'zafer'
     ],
     '😡': [
-        'Pouting Face',
+        'Somurtkan yüz',
         'fuck',
         ':pouting_face:',
         'Angry Face',
         'Grumpy Face',
         'Mad Face',
         'Red Face',
-        ':red:'
+        ':red:',
+        'deli gibi',
+        'kırmızı somurtkan yüz',
+        'kırmızı yüz',
+        'öfkeli',
+        'somurtkan',
+        'yüz'
     ],
     '😠': [
-        'Angry Face',
+        'Öfkeli yüz',
         ':angry_face:',
         'Angry',
-        'Grumpy Face'
+        'Grumpy Face',
+        'deli gibi',
+        'kızgın',
+        'mutsuz',
+        'öfkeli',
+        'yüz'
     ],
     '🤬': [
-        'Swearing',
+        'Ağzında semboller olan yüz',
         'fuck',
         ':swearing:',
         '@#$%&!',
@@ -729,91 +1319,260 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Face With Symbols Over Mouth',
         'Serious Face with Symbols Covering Mouth',
-        ':red:'
+        ':red:',
+        'kızgın',
+        'kızmış',
+        'küfür eden',
+        'küfür etmek',
+        'sembol surat',
+        'sensör',
+        'surat'
     ],
     '🥲': [
-        'Smiling Face with Tear',
-        ':smiling_face_with_tear:'
+        'Gözü yaşlı gülümseyen yüz',
+        ':smiling_face_with_tear:',
+        'acı',
+        'duygulanmış',
+        'gözyaşı',
+        'gülümseme',
+        'gururlu',
+        'hislenmiş',
+        'memnun',
+        'minnettar',
+        'mutluluk',
+        'rahatlamış',
+        'sevinç',
+        'yüz ifadesi'
     ],
     '😮‍💨': [
-        'Face Exhaling',
+        'Nefes veren yüz',
         ':face_exhaling:',
-        'Sigh'
+        'Sigh',
+        'bitik',
+        'duman',
+        'fısıldama',
+        'iç çekme',
+        'ıslık',
+        'nefes verme',
+        'off',
+        'rahatlama',
+        'sızlanma',
+        'üfleme',
+        'yorgun'
     ],
     '😵‍💫': [
-        'Face with Spiral Eyes',
+        'Sarmal gözlü yüz',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'aklı karışık',
+        'aman tanrım',
+        'başım döndü',
+        'gülen yüz',
+        'hipnotize',
+        'inanamıyorum',
+        'kafası bulanık',
+        'kafası karışık',
+        'mide bulantısı',
+        'sersem',
+        'sıkıntı',
+        'yüz ifadesi'
     ],
     '😶‍🌫️': [
-        'Face in Clouds',
+        'Bulutlardaki yüz',
         'smoke',
         ':face_in_clouds:',
         'Brain Fog',
         'Forgetful',
-        'Haze'
+        'Haze',
+        'bulutlardaki kafa',
+        'dalgın',
+        'sisler arasındaki yüz'
     ],
     '🥸': [
-        'Disguised Face',
-        ':disguised_face:'
+        'Gizlenmiş yüz',
+        ':disguised_face:',
+        'ajan',
+        'bıyık',
+        'burun',
+        'casus',
+        'gözlük',
+        'kimliğini gizlemek',
+        'kılık değiştirmek',
+        'maskeli',
+        'yüz',
+        'yüz ifadesi'
     ],
     '🫠': [
-        'Melting Face',
-        ':melting_face:'
+        'Eriyen yüz',
+        ':melting_face:',
+        'aşkından erimek',
+        'çözülme',
+        'eridim',
+        'erime',
+        'eriyorum',
+        'ifade',
+        'kaybolma',
+        'sıcak',
+        'sıvılaşma',
+        'utanç',
+        'yüz ifadesi'
     ],
     '🫢': [
-        'Face with Open Eyes and Hand Over Mouth',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        'Gözleri açık ve eliyle ağzını kapatan yüz',
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'hayret',
+        'ifade',
+        'inanamama',
+        'inanılmaz',
+        'korku',
+        'şaşkınlık',
+        'şok',
+        'sürpriz',
+        'utanma',
+        'yüz ifadesi'
     ],
     '🫣': [
-        'Face with Peeking Eye',
-        ':face_with_peeking_eye:'
+        'Gizlice bakan yüz',
+        ':face_with_peeking_eye:',
+        'çaktırmadan',
+        'dikizleme',
+        'gizlice',
+        'gizlice bakma',
+        'gözetleme',
+        'ifade',
+        'korkma',
+        'saklanma',
+        'ürkek',
+        'utanma',
+        'yüz ifadesi'
     ],
     '🫡': [
-        'Saluting Face',
+        'Selamlayan yüz',
         ':saluting_face:',
         'Military',
         'Army',
         'RAF',
-        'Navy'
+        'Navy',
+        'anlaştık',
+        'asker',
+        'başüstüne',
+        'emredersiniz',
+        'güneşli',
+        'ifade',
+        'komutan',
+        'onay',
+        'saygı',
+        'selam',
+        'yüz ifadesi'
     ],
     '🫥': [
-        'Dotted Line Face',
+        'Noktalı çizgili yüz',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'bilinmez',
+        'depresif',
+        'endişe',
+        'gizlenme',
+        'gizli',
+        'görünmez',
+        'içe dönük',
+        'kaybolma',
+        'kaygılı',
+        'yüz ifadesi'
     ],
     '🫤': [
-        'Face with Diagonal Mouth',
-        ':face_with_diagonal_mouth:'
+        'Yamuk ağızlı yüz',
+        ':face_with_diagonal_mouth:',
+        'eh',
+        'hayal kırıklığı',
+        'hüsran',
+        'ifade',
+        'kararsız',
+        'kırgın',
+        'meh',
+        'memnuniyetsiz',
+        'şüpheli',
+        'şüpheli yüz',
+        'yüz ifadesi'
     ],
     '🥹': [
-        'Face Holding Back Tears',
-        ':face_holding_back_tears:'
+        'Gözleri dolmuş yüz',
+        ':face_holding_back_tears:',
+        'ağlamaklı',
+        'direnme',
+        'duygusal',
+        'gözyaşı',
+        'gurur',
+        'ifade',
+        'kızgın',
+        'mutlu',
+        'sevinç gözyaşları',
+        'sulugöz',
+        'üzgün',
+        'yüz ifadesi'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Sallanan yüz',
+        ':shaking_face:',
+        'deprem',
+        'olamaz',
+        'panik',
+        'sallama',
+        'sallanma',
+        'sersemlik',
+        'şok',
+        'sürpriz',
+        'titreme',
+        'titreşim',
+        'titreyen yüz',
+        'yüz'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Yatay olarak sallanan yüz',
+        ':head_shaking_horizontally:',
+        'hayır',
+        'sallama'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Dikey olarak sallanan yüz',
+        ':head_shaking_vertically:',
+        'evet',
+        'onay'
+    ],
+    '🫩': [
+        'Gözlerinin altı torbalı yüz',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'tükenmiş',
+        'uykulu',
+        'yorgun'
     ],
     '😈': [
-        'Smiling Face with Horns',
+        'Boynuzlu gülen yüz',
         ':smiling_face_with_horns:',
         'Devil',
         'Devil Horns',
         'Happy Devil',
         'Purple Devil',
         'Red Devil',
-        ':purple:'
+        ':purple:',
+        'boynuzlar',
+        'boynuzlu gülümseme',
+        'gülümseme',
+        'şeytani gülümseme',
+        'yüz'
     ],
     '👿': [
-        'Angry Face with Horns',
+        'Boynuzlu kızgın yüz',
         ':angry_face_with_horns:',
         'Devil',
         'Devil Horns',
@@ -821,76 +1580,135 @@ emojis_language[lang][2] = {
         'Purple Goblin',
         'Sad Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'kızgın',
+        'küçük şeytan',
+        'şeytan',
+        'şeytani',
+        'yüz'
     ],
     '🤡': [
-        'Clown Face',
+        'Palyaço yüzü',
         ':clown_face:',
         'Creepy Clown',
         'Evil Clown',
-        'Scary Clown'
+        'Scary Clown',
+        'palyaço',
+        'yüz'
     ],
     '👽': [
-        'Alien',
+        'Uzaylı',
         ':alien:',
-        'ET'
+        'ET',
+        'dünya dışı',
+        'fantastik',
+        'peri masalı',
+        'UFO',
+        'yabancı',
+        'yaratık',
+        'yüz'
     ],
     '👾': [
-        'Alien Monster',
+        'Uzaylı canavar',
         ':alien_monster:',
         'Space Invader',
-        'Video Game Monster'
+        'Video Game Monster',
+        'canavar',
+        'dünya dışı',
+        'peri masalı',
+        'UFO',
+        'uzaylı',
+        'yabancı canavar',
+        'yaratık',
+        'yüz'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Robot Face'
+        'Robot Face',
+        'canavar',
+        'yüz'
     ],
     '👹': [
-        'Ogre',
+        'Dev',
         ':ogre:',
         'Mask Face',
         'Oni',
         'Red Monster',
         'Japanese Ogre',
-        ':red:'
+        ':red:',
+        'canavar',
+        'japon',
+        'japon canavarı',
+        'korkunç',
+        'maske',
+        'peri masalı',
+        'yaratık',
+        'yüz'
     ],
     '👻': [
-        'Ghost',
+        'Hayalet',
         ':ghost:',
-        'Cadılar Bayramı'
+        'Cadılar Bayramı',
+        'öcü',
+        'peri masalı',
+        'yüz'
     ],
     '🗣️': [
-        'Speaking Head',
+        'Konuşan kişi',
         ':speaking_head:',
         'Mansplaining',
         'Shout',
         'Shouting',
         'Speaking Head in Silhouette',
-        ':blue:'
+        ':blue:',
+        'bağırma',
+        'kafa',
+        'konuşma',
+        'profil',
+        'siluet',
+        'yüz'
     ],
     '👤': [
-        'Bust in Silhouette',
+        'Siluet büst',
         ':bust_in_silhouette:',
         'Shadow',
         'Silhouette',
         'User',
         'Silhouette of Person',
-        ':blue:'
+        ':blue:',
+        'büst',
+        'kişiler',
+        'siluet'
     ],
     '🫂': [
-        'People Hugging',
+        'Kucaklaşan insanlar',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'aşk',
+        'elveda',
+        'hoşçakal',
+        'insan',
+        'kucaklaşma',
+        'merhaba',
+        'sağol',
+        'sarılma',
+        'sevgi',
+        'teşekkür',
+        'teselli',
+        'veda'
     ],
     '👥': [
-        'Busts in Silhouette',
+        'Siluet büstler',
         ':busts_in_silhouette:',
         'Shadows',
         'Silhouettes',
         'Users',
         'Silhouette of Two People',
-        ':blue:'
+        ':blue:',
+        'büst',
+        'kişiler',
+        'siluet'
     ]
 };
 /*people*/
@@ -899,170 +1717,298 @@ emojis_language[lang][3] = {
         'Bebek',
         ':baby:',
         'Child',
-        'Toddler'
+        'Toddler',
+        'kişiler'
     ],
     '🧒{{skin_tone}}': [
-        'Child',
+        'Çocuk',
         ':child:',
-        'Gender Neutral Child'
+        'Gender Neutral Child',
+        'genç',
+        'insan',
+        'kişi',
+        'küçük çocuk',
+        'surat'
     ],
     '👧{{skin_tone}}': [
-        'Girl',
+        'Kız çocuk',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'genç',
+        'insan',
+        'kişiler',
+        'kız'
+    ],
+    '👦{{skin_tone}}': [
+        'Erkek çocuk',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'erkek',
+        'insan',
+        'kişiler',
+        'oğlan çocuk'
     ],
     '🧑{{skin_tone}}': [
-        'Person',
+        'Yetişkin',
         ':person:',
         'Gender Neutral Adult',
-        'Yetişkin',
-        ':person:'
+        'adam',
+        'insan',
+        'kişi',
+        'yüz'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Sakallı kişi',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'insan',
+        'sakal',
+        'sakallı',
+        'yüz'
     ],
     '🧑{{skin_tone}}‍🦰': [
-        'Person: Red Hair',
+        'Yetişkin: kızıl saç',
         ':person_red_hair:',
         'Ginger Person',
         'Person Redhead',
         'Person With Red Hair',
-        ':person:'
+        ':person:',
+        'adam',
+        'insan',
+        'kişi',
+        'kızıl saç',
+        'yetişkin',
+        'yüz'
     ],
     '🧑{{skin_tone}}‍🦱': [
-        'Person: Curly Hair',
+        'Yetişkin: kıvırcık saç',
         ':person_curly_hair:',
         'Person With Curly Hair',
-        ':person:'
+        ':person:',
+        'adam',
+        'insan',
+        'kişi',
+        'kıvırcık saç',
+        'yetişkin',
+        'yüz'
     ],
     '🧑{{skin_tone}}‍🦳': [
-        'Person: White Hair',
+        'Yetişkin: beyaz saç',
         ':person_white_hair:',
         'Person With Gray Hair',
-        ':person:'
+        ':person:',
+        'adam',
+        'beyaz saç',
+        'insan',
+        'kişi',
+        'yetişkin',
+        'yüz'
     ],
     '🧑{{skin_tone}}‍🦲': [
-        'Person: Bald',
+        'Yetişkin: kel',
         ':person_bald:',
         'Person With No Hair',
-        ':person:'
+        ':person:',
+        'adam',
+        'insan',
+        'kel',
+        'kişi',
+        'yetişkin',
+        'yüz'
     ],
     '👱{{skin_tone}}': [
-        'Person: Blond Hair',
+        'Sarışın kişi',
         ':person_blond_hair:',
         'Person With Blonde Hair',
-        ':person:'
+        ':person:',
+        'erkek',
+        'insan',
+        'kişi',
+        'kişiler',
+        'saç',
+        'sarı saçlı kişi',
+        'sarışın',
+        'yüz'
     ],
     '👨{{skin_tone}}': [
-        'Man',
-        ':man:',
         'Erkek',
+        ':man:',
         'Moustache Man',
-        ':man:'
+        'adam',
+        'insan',
+        'kişiler',
+        'sarışın erkek'
     ],
     '🧔{{skin_tone}}‍♂️': [
-        'Man: Beard',
+        'Erkek: sakal',
         ':man_beard:',
         'Beard',
         'Bearded Man',
         'Bearded Person',
-        ':man:'
+        ':man:',
+        'erkek',
+        'sakal'
     ],
     '👨{{skin_tone}}‍🦰': [
-        'Man: Red Hair',
+        'Erkek: kızıl saç',
         ':man_red_hair:',
         'Ginger Man',
         'Man Redhead',
         'Man With Red Hair',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'insan',
+        'kişiler',
+        'kızıl saç',
+        'sarışın erkek'
     ],
     '👨{{skin_tone}}‍🦱': [
-        'Man: Curly Hair',
+        'Erkek: kıvırcık saç',
         ':man_curly_hair:',
         'Man With Curly Hair',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'insan',
+        'kişiler',
+        'kıvırcık saç',
+        'sarışın erkek'
     ],
     '👨{{skin_tone}}‍🦳': [
-        'Man: White Hair',
+        'Erkek: beyaz saç',
         ':man_white_hair:',
         'Man With Gray Hair',
-        ':man:'
+        ':man:',
+        'adam',
+        'beyaz saç',
+        'erkek',
+        'insan',
+        'kişiler',
+        'sarışın erkek'
     ],
     '👨{{skin_tone}}‍🦲': [
-        'Man: Bald',
+        'Erkek: kel',
         ':man_bald:',
         'Man With No Hair',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'insan',
+        'kel',
+        'kişiler',
+        'sarışın erkek'
     ],
     '👱{{skin_tone}}‍♂️': [
-        'Man: Blond Hair',
+        'Sarışın erkek',
         ':man_blond_hair:',
         'Man With Blonde Hair',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'sarışın'
     ],
     '👩{{skin_tone}}': [
-        'Woman',
-        ':woman:',
         'Kadın',
+        ':woman:',
         'Lady',
         'Yellow Woman',
-        ':woman:'
+        'insan',
+        'kişiler',
+        'sarışın kadın'
     ],
     '🧔{{skin_tone}}‍♀️': [
-        'Woman: Beard',
+        'Kadın: sakal',
         ':woman_beard:',
         'Beard',
         'Bearded Woman',
-        ':woman:'
+        ':woman:',
+        'kadın',
+        'sakal'
     ],
     '👩{{skin_tone}}‍🦰': [
-        'Woman: Red Hair',
+        'Kadın: kızıl saç',
         ':woman_red_hair:',
         'Ginger Woman',
         'Woman Redhead',
         'Woman With Red Hair',
-        ':woman:'
+        ':woman:',
+        'insan',
+        'kadın',
+        'kişiler',
+        'kızıl saç',
+        'sarışın kadın'
     ],
     '👩{{skin_tone}}‍🦱': [
-        'Woman: Curly Hair',
+        'Kadın: kıvırcık saç',
         ':woman_curly_hair:',
         'Woman With Curly Hair',
-        ':woman:'
+        ':woman:',
+        'insan',
+        'kadın',
+        'kişiler',
+        'kıvırcık saç',
+        'sarışın kadın'
     ],
     '👩{{skin_tone}}‍🦳': [
-        'Woman: White Hair',
+        'Kadın: beyaz saç',
         ':woman_white_hair:',
         'Woman With Gray Hair',
-        ':woman:'
+        ':woman:',
+        'beyaz saç',
+        'insan',
+        'kadın',
+        'kişiler',
+        'sarışın kadın'
     ],
     '👩{{skin_tone}}‍🦲': [
-        'Woman: Bald',
+        'Kadın: kel',
         ':woman_bald:',
         'Woman With No Hair',
-        ':woman:'
+        ':woman:',
+        'insan',
+        'kadın',
+        'kel',
+        'kişiler',
+        'sarışın kadın'
     ],
     '👱{{skin_tone}}‍♀️': [
-        'Woman: Blond Hair',
+        'Sarışın kadın',
         ':woman_blond_hair:',
         'Woman With Blonde Hair',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'insan',
+        'kadın',
+        'kız',
+        'sarışın'
     ],
     '👴{{skin_tone}}': [
-        'Older Man',
+        'Yaşlı erkek',
         ':older_man:',
         ':older:',
         'Elderly Man',
         'Grandpa',
         'Old Man',
-        ':man:'
+        ':man:',
+        'büyükbaba',
+        'dede',
+        'erkek',
+        'insan',
+        'kişiler',
+        'yaşlı'
     ],
     '👵{{skin_tone}}': [
-        'Older Woman',
+        'Yaşlı kadın',
         ':older_woman:',
         ':older:',
         'Elderly Woman',
@@ -1070,363 +2016,609 @@ emojis_language[lang][3] = {
         'Nanna',
         'Old Lady',
         'Old Woman',
-        ':woman:'
+        ':woman:',
+        'anneanne',
+        'babaanne',
+        'insan',
+        'kadın',
+        'kişiler',
+        'yaşlı'
     ],
     '🧓{{skin_tone}}': [
-        'Older Person',
+        'Yaşlı yetişkin',
         ':older_person:',
         ':older:',
         'Gender Neutral Older Adult',
-        ':person:'
+        ':person:',
+        'insan',
+        'kişi',
+        'yaşlı'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Bebek melek',
         ':baby_angel:',
         'Melek',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'bebek',
+        'peri masalı',
+        'yüz'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Noel Baba',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'insan',
+        'kutlama',
+        'noel',
+        'santa claus'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Noel Anne',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'anne',
+        'insan',
+        'noel',
+        'noel annesi'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Cinsiyet belirtmeyen noel karakteri',
         ':mx_clause:',
         'Person Christmas',
-        ':person:'
+        ':person:',
+        'christmas',
+        'insan',
+        'mutlu noeller',
+        'mutlu yıllar',
+        'noel',
+        'noel baba',
+        'Noel figürü',
+        'santa claus',
+        'şapka',
+        'tatil',
+        'yılbaşı'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Prens',
         ':price:',
-        ':man:'
+        ':man:',
+        'insan',
+        'kraliyet'
     ],
     '👸{{skin_tone}}': [
-        'Princess',
+        'Prenses',
         ':pricess:',
         'Blonde Girl',
         'Girl With Crown',
         'Girl With Tiara',
-        ':woman:'
+        ':woman:',
+        'insan',
+        'kişiler',
+        'kraliçe',
+        'peri masalı'
     ],
     '🫅{{skin_tone}}': [
-        'Person with Crown',
+        'Taç takmış insan',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'asil',
+        'insan',
+        'kral',
+        'kraliçe',
+        'kraliyet',
+        'soylu',
+        'taç',
+        'taht'
     ],
     '👳{{skin_tone}}‍♂️': [
-        'Man Wearing Turban',
+        'Sarıklı erkek',
         ':man_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'sarık'
     ],
     '👳{{skin_tone}}‍♀️': [
-        'Woman Wearing Turban',
+        'Sarıklı kadın',
         ':woman_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'insan',
+        'kadın',
+        'sarık',
+        'türban',
+        'türbanlı kadın'
     ],
     '👳{{skin_tone}}': [
-        'Person Wearing Turban',
+        'Sarıklı kişi',
         ':person_wearing_turban:',
         ':wearing_turban:',
         'Arab',
         'Muslim',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'başörtüsü',
+        'insan',
+        'kişi',
+        'kişiler',
+        'sarık',
+        'sarıklı erkek',
+        'türban',
+        'türbanlı kişi',
+        'vücut'
     ],
     '👲{{skin_tone}}': [
-        'Person With Skullcap',
+        'Çin şapkalı erkek',
         ':person_with_skullcap:',
         'Asian Man',
         'Man With Chinese Cap',
         'Man with Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'adam',
+        'çinli şapkası olan adam',
+        'erkek',
+        'gua pi mao',
+        'gua pi mao takan erkek',
+        'kişiler',
+        'meslek'
     ],
     '🧕{{skin_tone}}': [
-        'Woman with Headscarf',
+        'Başörtülü kadın',
         ':woman_with_headscarf:',
         'Hijab',
         'Person with Headscarf',
-        ':woman:'
+        ':woman:',
+        'baş örtüsü',
+        'insan',
+        'türban',
+        'türbanlı'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man in Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Damat',
-        'Man In Suit',
-        'Wedding',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
-        'Woman in Tuxedo',
+        'Smokinli kadın',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Damat',
         'Woman In Suit',
         'Wedding',
-        ':woman:'
+        ':woman:',
+        'kadın',
+        'smokin'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Smokinli erkek',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Damat',
+        'Man In Suit',
+        'Wedding',
+        ':man:',
+        'adam',
+        'smokin',
+        'smokinli adam'
     ],
     '🤵{{skin_tone}}': [
-        'Person in Tuxedo',
+        'Smokinli kişi',
         ':person_in_tuxedo:',
         ':tuxedo:',
         'Damat',
         'Person In Suit',
         'Wedding',
-        ':person:'
+        ':person:',
+        'adam',
+        'kişi',
+        'simokin',
+        'smokin',
+        'smokinli adam'
     ],
     '👰{{skin_tone}}‍♂️': [
-        'Man with Veil',
+        'Duvaklı erkek',
         ':man_with_veil:',
         ':veil:',
         'Wedding',
         'Bridegroom',
         'Marriage',
-        ':man:'
+        ':man:',
+        'adam',
+        'duvak',
+        'duvaklı adam'
     ],
     '👰{{skin_tone}}‍♀️': [
-        'Woman with Veil',
+        'Duvaklı kadın',
         ':woman_with_veil:',
         ':veil:',
         'Wedding',
         'Bride',
         'Bride with Veil',
         'Marriage',
-        ':woman:'
+        ':woman:',
+        'duvak',
+        'kadın'
     ],
     '👰{{skin_tone}}': [
-        'Person With Veil',
+        'Duvaklı gelin',
         ':person_with_veil:',
         ':veil:',
         'Wedding',
         'Marriage',
-        ':person:'
+        ':person:',
+        'duvak',
+        'evlilik',
+        'gelin',
+        'kişiler'
     ],
     '👨{{skin_tone}}‍🍼': [
-        'Man Feeding Baby',
+        'Bebek emziren erkek',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'baba',
+        'bakıcı',
+        'bakıcılık',
+        'bebek',
+        'bebek bakıcısı',
+        'beslemek',
+        'emzirme',
+        'erkek',
+        'insan',
+        'kucak',
+        'sevgi',
+        'yenidoğan'
     ],
     '👩{{skin_tone}}‍🍼': [
-        'Woman Feeding Baby',
+        'Bebek emziren kadın',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'anne',
+        'bakıcı',
+        'bakım',
+        'bebek',
+        'bebek bakıcısı',
+        'beslemek',
+        'emzirme',
+        'insan',
+        'kadın',
+        'kucak',
+        'sevgi',
+        'yenidoğan'
     ],
     '🧑{{skin_tone}}‍🍼': [
-        'Person Feeding Baby',
+        'Bebek emziren kişi',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'anne',
+        'baba',
+        'bakıcı',
+        'bakıcılık',
+        'bebek',
+        'bebek bakıcısı',
+        'beslemek',
+        'emzirme',
+        'erkek',
+        'insan',
+        'kadın',
+        'kişi',
+        'yenidoğan'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'asker',
+        'dövüşçü',
+        'gizli',
+        'insan',
+        'katana',
+        'kavga',
+        'kiralık katil',
+        'saklı',
+        'savaş',
+        'suikast'
     ],
     '🫃{{skin_tone}}': [
-        'Pregnant Man',
+        'Hamile adam',
         ':pregnant_man:',
         ':pregnant:',
         'Pregnancy',
-        ':man:'
+        ':man:',
+        'gaz',
+        'göbek',
+        'göbekli',
+        'hamile',
+        'iki canlı',
+        'insan',
+        'karnı şiş',
+        'obur',
+        'şişmiş'
     ],
     '🤰{{skin_tone}}': [
-        'Pregnant Woman',
+        'Hamile kadın',
         ':pregnant_woman:',
         ':pregnant:',
         'Pregnancy',
         'Pregnant Lady',
-        ':woman:'
+        ':woman:',
+        'hamile',
+        'kadın'
     ],
     '🫄{{skin_tone}}': [
-        'Pregnant Person',
+        'Hamile kişi',
         ':pregnant_person:',
         ':pregnant:',
         'Pregnancy',
-        ':person:'
+        ':person:',
+        'çok yemek',
+        'gaz',
+        'göbek',
+        'göbekli',
+        'hamile',
+        'iki canlı',
+        'insan',
+        'karnı şiş',
+        'obur',
+        'şişmiş'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Emziren kadın',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'anne sütü',
+        'bebek',
+        'emzirme',
+        'göğüs',
+        'meme verme',
+        'süt izni'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Erkek süper kahraman',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'erkek',
+        'iyi',
+        'kahraman',
+        'süper güç'
     ],
     '🦸{{skin_tone}}‍♀️': [
-        'Woman Superhero',
+        'Kadın süper kahraman',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'iyi',
+        'kadın',
+        'kahraman',
+        'süper güç'
     ],
     '🦸{{skin_tone}}': [
-        'Person Superhero',
+        'Süper kahraman',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'iyi',
+        'iyilik',
+        'kahraman',
+        'kurtarmak',
+        'pelerin',
+        'süper güç',
+        'uçmak'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Erkek süper kötü',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'erkek',
+        'kötü',
+        'şeytani',
+        'suçlu',
+        'süper güç'
     ],
     '🦹{{skin_tone}}‍♀️': [
-        'Woman Supervillain',
+        'Kadın süper kötü',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'kadın',
+        'kötü',
+        'şeytani',
+        'suçlu',
+        'süper güç'
     ],
     '🦹{{skin_tone}}': [
-        'Person Supervillain',
+        'Süper kötü',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'acımasız',
+        'hain',
+        'kötü',
+        'kötü adam',
+        'pelerin',
+        'şeytani',
+        'suçlu',
+        'süper güç',
+        'süper kahraman',
+        'vampir',
+        'zalim'
     ],
     '🧙{{skin_tone}}‍♂️': [
-        'Man Mage',
+        'Erkek büyücü',
         ':man_mage:',
         ':mage:',
         'Sorcerer',
         'Wizard',
-        ':man:'
+        ':man:',
+        'büyücü',
+        'sihirbaz'
     ],
     '🧙{{skin_tone}}‍♀️': [
-        'Woman Mage',
+        'Kadın büyücü',
         ':woman_mage:',
         ':mage:',
         'Witch',
         'Sorceress',
         'Wizard',
-        ':woman:'
+        ':woman:',
+        'büyücü',
+        'cadı'
     ],
     '🧙{{skin_tone}}': [
-        'Person Mage',
+        'Büyücü',
         ':person_mage:',
         ':mage:',
         'Wizard',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'büyü',
+        'cadı',
+        'sihir',
+        'sihirbaz'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Erkek peri',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'Oberon',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
-        'Woman Fairy',
+        'Kadın peri',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'Titania'
     ],
     '🧚{{skin_tone}}': [
-        'Person Fairy',
+        'Peri',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'kanat',
+        'masal',
+        'mitoloji',
+        'Oberon',
+        'Puck',
+        'Titania'
     ],
     '🧛{{skin_tone}}‍♂️': [
-        'Man Vampire',
+        'Erkek vampir',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'Drakula',
+        'hortlak'
     ],
     '🧛{{skin_tone}}‍♀️': [
-        'Woman Vampire',
+        'Kadın vampir',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'hortlak'
     ],
     '🧛{{skin_tone}}': [
-        'Person Vampire',
+        'Vampir',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'drakula',
+        'hortlak',
+        'kan'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Balık adam',
         ':merman:',
         'Merboy',
         ':man:'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Denizkızı',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'balık kadın'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Balık insan',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'balık kadın',
+        'deniz altı',
+        'deniz kızı',
+        'mitoloji',
+        'peri masalı',
+        'poseidon',
+        'su altı',
+        'üç dişli çatal'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Erkek elf',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'sihirli'
     ],
     '🧝{{skin_tone}}‍♀️': [
-        'Woman Elf',
+        'Kadın elf',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'sihirli'
     ],
     '🧝{{skin_tone}}': [
-        'Person Elf',
+        'Elf',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'legolas',
+        'sihirli',
+        'sivri kulak'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Erkek cin',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'cin'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Kadın cin',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'cin'
     ],
     '🧞': [
-        'Person Genie',
+        'Cin',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'Alaaddin’in sihirli lambası',
+        'Alaaddinin sihirli lambası',
+        'dilek',
+        'lamba',
+        'sihir'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
-        'Man Detective',
+    '🕵{{skin_tone}}‍♂️': [
+        'Erkek dedektif',
         ':man_detective:',
         ':detective:',
         'Private Eye',
@@ -1436,10 +2628,15 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'adam',
+        'casus',
+        'dedektif',
+        'erkek',
+        'hafiye'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
-        'Woman Detective',
+    '🕵{{skin_tone}}‍♀️': [
+        'Kadın dedektif',
         ':woman_detective:',
         ':detective:',
         'Private Eye',
@@ -1449,10 +2646,16 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'casus',
+        'dedektif',
+        'hafiye',
+        'kadın',
+        'meslek'
     ],
     '🕵{{skin_tone}}': [
-        'Person Detective',
+        'Dedektif',
         ':person_detective:',
         ':detective:',
         'Private Eye',
@@ -1462,1138 +2665,2276 @@ emojis_language[lang][3] = {
         'Sleuth or Spy',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'casus',
+        'erkek casus',
+        'hafiye',
+        'meslek'
     ],
     '💂{{skin_tone}}‍♂️': [
-        'Man: Guard',
+        'Erkek muhafız',
         ':man_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'muhafız'
     ],
     '💂{{skin_tone}}‍♀️': [
-        'Woman: Guard',
+        'Kadın muhafız',
         ':woman_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'buckingham sarayı',
+        'kadın',
+        'londra',
+        'muhafız'
     ],
     '💂{{skin_tone}}': [
-        'Person: Guard',
+        'Muhafız',
         ':person_guard:',
         ':guard:',
         'British Guardsman',
         'Foot Guard',
-        ':person:'
+        ':person:',
+        'bekçi',
+        'kişiler',
+        'koruma görevlisi',
+        'londra'
     ],
     '👮{{skin_tone}}‍♂️': [
-        'Police Officer',
+        'Erkek polis memuru',
         ':man_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policeman',
-        ':man:'
+        ':man:',
+        'adam',
+        'aynasız',
+        'erkek',
+        'memur',
+        'polis'
     ],
     '👮{{skin_tone}}‍♀️': [
-        'Woman Police Officer',
+        'Kadın polis memuru',
         ':woman_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
         'Policewoman',
-        ':woman:'
+        ':woman:',
+        'aynasız',
+        'bayan',
+        'ceza',
+        'gözaltı',
+        'kadın',
+        'kanun',
+        'kişi',
+        'kolluk',
+        'memur',
+        'polis',
+        'polis memuru',
+        'tutuklama',
+        'vücut',
+        'yasa'
     ],
     '👮{{skin_tone}}': [
-        'Police Officer',
+        'Polis memuru',
         ':person_police_officer:',
         ':police_officer:',
         'Cop',
         'Police',
-        ':person:'
+        ':person:',
+        'ceza',
+        'erkek polis',
+        'görevli',
+        'gözaltı',
+        'kanun',
+        'kişi',
+        'kişiler',
+        'meslek',
+        'polis',
+        'tutuklama',
+        'yasa'
     ],
     '👨{{skin_tone}}‍🚒': [
-        'Man Firefighter',
+        'Erkek itfaiyeci',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'itfaiye aracı',
+        'itfaiyeci',
+        'meslek'
     ],
     '👩{{skin_tone}}‍🚒': [
-        'Woman Firefighter',
+        'Kadın itfaiyeci',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'itfaiye aracı',
+        'itfaiyeci',
+        'kadın',
+        'meslek'
     ],
     '🧑{{skin_tone}}‍🚒': [
-        'Person Firefighter',
+        'Itfaiyeci',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'itfaiye aracı'
     ],
     '👨{{skin_tone}}‍✈️': [
-        'Man Pilot',
+        'Erkek pilot',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'insan',
+        'meslek',
+        'pilot',
+        'uçak'
     ],
     '👩{{skin_tone}}‍✈️': [
-        'Woman Pilot',
+        'Kadın pilot',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'meslek',
+        'pilot',
+        'uçak'
     ],
     '🧑{{skin_tone}}‍✈️': [
-        'Person Pilot',
+        'Pilot',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'uçak'
     ],
     '👨{{skin_tone}}‍💻': [
-        'Man Technologist',
+        'Erkek teknoloji uzmanı',
         ':man_technologist:',
         ':technologist:',
         'Man Technologist',
-        ':man:'
+        ':man:',
+        'adam',
+        'bilgisayar mühendisi',
+        'erkek',
+        'erkek bilgisayar mühendisi',
+        'geliştirici',
+        'kodlayıcı',
+        'meslek',
+        'mucit',
+        'mühendis',
+        'programlamacı',
+        'teknoloji uzmanı',
+        'yazılım'
     ],
     '👩{{skin_tone}}‍💻': [
-        'Woman Technologist',
+        'Kadın teknoloji uzmanı',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'geliştirici',
+        'kadın',
+        'kadın mühendis',
+        'kodlayıcı',
+        'meslek',
+        'mucit',
+        'teknoloji uzmanı',
+        'yazılım'
     ],
     '🧑{{skin_tone}}‍💻': [
-        'Person Technologist',
+        'Teknoloji uzmanı',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'geliştirici',
+        'kodlayıcı',
+        'mucit',
+        'teknolog',
+        'yazılım',
+        'yazılımcı'
     ],
     '👨{{skin_tone}}‍🎤': [
-        'Man Singer',
+        'Erkek şarkıcı',
         ':man_singer:',
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'adam',
+        'aktör',
+        'erkek',
+        'gösterici',
+        'meslek',
+        'rock',
+        'şarkıcı',
+        'star'
     ],
     '👩{{skin_tone}}‍🎤': [
-        'Woman Singer',
+        'Kadın şarkıcı',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'aktör',
+        'bayan',
+        'gösterici',
+        'kadın',
+        'meslek',
+        'rock',
+        'şarkıcı',
+        'star'
     ],
     '🧑{{skin_tone}}‍🎤': [
-        'Person Singer',
+        'Şarkıcı',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'aktör',
+        'aktris',
+        'gösterici',
+        'star',
+        'yıldız'
     ],
     '👨{{skin_tone}}‍🎨': [
-        'Man Artist',
+        'Erkek ressam',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'meslek',
+        'palet',
+        'ressam',
+        'sanatçı'
     ],
     '👩{{skin_tone}}‍🎨': [
-        'Woman Artist',
+        'Kadın ressam',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'meslek',
+        'palet',
+        'ressam',
+        'sanatçı'
     ],
     '🧑{{skin_tone}}‍🎨': [
-        'Person Artist',
+        'Ressam',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'palet',
+        'sanatçı'
     ],
     '👷{{skin_tone}}‍♂️': [
-        'Man Construction Worker',
+        'Erkek inşaat işçisi',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'inşaat',
+        'işçi'
     ],
     '👷{{skin_tone}}‍♀️': [
-        'Woman Construction Worker',
+        'Kadın inşaat işçisi',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'inşaat',
+        'insan',
+        'işçi',
+        'kadın',
+        'kask',
+        'meslek'
     ],
     '👷{{skin_tone}}': [
-        'Person Construction Worker',
+        'Inşaat işçisi',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'baret',
+        'inşaat',
+        'iş',
+        'işçi',
+        'kişi',
+        'kişiler',
+        'meslek',
+        'onarım',
+        'tadilat',
+        'tamirat',
+        'vücut'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Erkek astronot',
         ':man_astronaut:',
         ':astronaut:',
         'Man Cosmonaut',
-        ':man:'
+        ':man:',
+        'adam',
+        'astronot',
+        'erkek',
+        'meslek',
+        'roket',
+        'uzay'
     ],
     '👩{{skin_tone}}‍🚀': [
-        'Woman Astronaut',
+        'Kadın astronot',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'astronot',
+        'bayan',
+        'kadın',
+        'meslek',
+        'roket',
+        'uzay'
     ],
     '🧑{{skin_tone}}‍🚀': [
-        'Person Astronaut',
+        'Astronot',
         ':person_astronaut:',
         ':astronaut:',
         'Person Cosmonaut',
-        ':person:'
+        ':person:',
+        'roket',
+        'uzay'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Erkek bilim insanı',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'adam',
+        'bilim adamı',
+        'biyolog',
+        'erkek',
+        'fizikçi',
+        'kimyacı',
+        'matematikçi',
+        'meslek',
+        'mühendis'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Kadın bilim insanı',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'bilim adamı',
+        'biyolog',
+        'fizikçi',
+        'kadın',
+        'kimyacı',
+        'matematikçi',
+        'meslek',
+        'mühendis'
     ],
     '🧑{{skin_tone}}‍🔬': [
-        'Person Scientist',
+        'Bilim insanı',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biyolog',
+        'fizikçi',
+        'kimyacı',
+        'kimyager'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Erkek ofis çalışanı',
         ':man_office_worker:',
         ':office_worker:',
         'CEO',
         'Businessman',
-        ':man:'
+        ':man:',
+        'adam',
+        'beyaz yaka',
+        'erkek',
+        'iş',
+        'meslek',
+        'mimar',
+        'ofis',
+        'yönetici'
     ],
     '👩{{skin_tone}}‍💼': [
-        'Woman Office Worker',
+        'Kadın ofis çalışanı',
         ':woman_office_worker:',
         ':office_worker:',
         'Businesswoman',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'beyaz yaka',
+        'iş',
+        'iş kadını',
+        'işkadını',
+        'kadın',
+        'meslek',
+        'mimar',
+        'ofis',
+        'yönetici'
     ],
     '🧑{{skin_tone}}‍💼': [
-        'Person Office Worker',
+        'Ofis çalışanı',
         ':person_office_worker:',
         ':office_worker:',
         'Business',
         'CEO',
-        ':person:'
+        ':person:',
+        'beyaz yakalı',
+        'iş yeri',
+        'mimar',
+        'müdür',
+        'yönetici'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Erkek fabrika işçisi',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'fabrika',
+        'işçi',
+        'meslek',
+        'montaj',
+        'sanayi'
     ],
     '👩{{skin_tone}}‍🏭': [
-        'Woman Factory Worker',
+        'Kadın fabrika işçisi',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'fabrika',
+        'işçi',
+        'kadın',
+        'meslek',
+        'montaj',
+        'sanayi'
     ],
     '🧑{{skin_tone}}‍🏭': [
-        'Person Factory Worker',
+        'Fabrika işçisi',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'endüstri',
+        'fabrika',
+        'işçi',
+        'montaj',
+        'sanayi'
     ],
     '👨{{skin_tone}}‍🔧': [
-        'Man Mechanic',
+        'Erkek tamirci',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'adam',
+        'elektrikçi',
+        'erkek',
+        'esnaf',
+        'meslek',
+        'tamirci',
+        'tesisatçı'
     ],
     '👩{{skin_tone}}‍🔧': [
-        'Woman Mechanic',
+        'Kadın tamirci',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'elektrikçi',
+        'esnaf',
+        'kadın',
+        'meslek',
+        'tamirci',
+        'tesisatçı'
     ],
     '🧑{{skin_tone}}‍🔧': [
-        'Person Mechanic',
+        'Tamirci',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'elektrikçi',
+        'tesisatçı'
     ],
     '👨{{skin_tone}}‍🍳': [
-        'Man Cook',
+        'Erkek aşçı',
         ':man_cook:',
         ':cook:',
         'Man Chef',
         'Male Chef',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'meslek',
+        'şef',
+        'yemek yapma'
     ],
     '👩{{skin_tone}}‍🍳': [
-        'Woman Cook',
+        'Kadın aşçı',
         ':woman_cook:',
         ':cook:',
         'Woman Chef',
         'Female Chef',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'şef',
+        'yemek',
+        'yemek yapma'
     ],
     '🧑{{skin_tone}}‍🍳': [
-        'Person Cook',
+        'Aşçı',
         ':person_cook:',
         ':cook:',
         'Person Chef',
-        ':person:'
+        ':person:',
+        'yemek pişirme'
     ],
     '👨{{skin_tone}}‍🌾': [
-        'Man Farmer',
+        'Erkek çiftçi',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'adam',
+        'bahçıvan',
+        'çiftçi',
+        'çiftlik sahibi',
+        'erkek',
+        'meslek'
     ],
     '👩{{skin_tone}}‍🌾': [
-        'Woman Farmer',
+        'Kadın çiftçi',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'bahçıvan',
+        'bayan',
+        'çiftçi',
+        'çiftlik sahibi',
+        'kadın',
+        'meslek'
     ],
     '🧑{{skin_tone}}‍🌾': [
-        'Person Farmer',
+        'Çiftçi',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'bahçıvan',
+        'rençper'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Erkek hakim',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'adalet',
+        'adam',
+        'erkek',
+        'meslek',
+        'terazi',
+        'yargıç'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Kadın hakim',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'adalet',
+        'bayan',
+        'insan',
+        'kadın',
+        'meslek',
+        'savcı',
+        'terazi'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Hakim',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'adalet',
+        'terazi',
+        'yargıç'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Erkek öğretmen',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'adam',
+        'eğitmen',
+        'erkek',
+        'meslek',
+        'öğretmen',
+        'profesör'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Kadın öğretmen',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'eğitmen',
+        'kadın',
+        'meslek',
+        'öğretmen',
+        'profesör'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Öğretmen',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'doçent',
+        'eğitimci',
+        'profesör'
     ],
     '👨{{skin_tone}}‍🎓': [
-        'Man Student',
+        'Erkek öğrenci',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'mezun',
+        'öğrenci'
     ],
     '👩{{skin_tone}}‍🎓': [
-        'Woman Student',
+        'Kız öğrenci',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'mezun',
+        'öğrenci'
     ],
     '🧑{{skin_tone}}‍🎓': [
-        'Person Student',
+        'Öğrenci',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'mezun',
+        'talebe'
     ],
     '👨{{skin_tone}}‍⚕️': [
-        'Man Health Worker',
+        'Erkek sağlık çalışanı',
         ':man_health_worker:',
         ':health_worker:',
         'Male Doctor',
         'Male Nurse',
-        ':man:'
+        ':man:',
+        'adam',
+        'doktor',
+        'erkek',
+        'hastabakıcı',
+        'meslek',
+        'sağlık',
+        'terapist'
     ],
     '👩{{skin_tone}}‍⚕️': [
-        'Woman Health Worker',
+        'Kadın sağlık çalışanı',
         ':woman_health_worker:',
         ':health_worker:',
         'Female Doctor',
         'Female Nurse',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'doktor',
+        'hemşire',
+        'kadın',
+        'meslek',
+        'sağlık',
+        'terapist'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Sağlık çalışanı',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'doktor',
+        'hasta bakıcı',
+        'hemşire',
+        'sağlık personeli',
+        'terapist'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Omuz silken erkek',
         ':man_shrugging:',
         ':shrugging:',
         'idk man',
         'dunno',
-        ':man:'
+        ':man:',
+        'adam',
+        'belki',
+        'bilmem',
+        'erkek',
+        'her neyse',
+        'ilgisizlik',
+        'kişi',
+        'kuşku',
+        'omuz silkme',
+        'sanırım',
+        'şüphe'
     ],
     '🤷{{skin_tone}}‍♀️': [
-        'Woman Shrugging',
+        'Omuz silken kadın',
         ':woman_shrugging:',
         ':shrugging:',
         'idk woman',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'belki',
+        'bilmem',
+        'cahillik',
+        'cehalet',
+        'her neyse',
+        'ilgisizlik',
+        'kadın',
+        'kişi',
+        'kuşku',
+        'sanırım',
+        'şüphe'
     ],
     '🤷{{skin_tone}}': [
-        'Person Shrugging',
+        'Omuz silkme',
         ':person_shrugging:',
         ':shrugging:',
         'idk person',
         'dunno',
-        ':person:'
+        ':person:',
+        'bilemem',
+        'bilmem',
+        'bilmeme',
+        'bilmiyorum',
+        'ilgisizlik',
+        'kararsız',
+        'kişi',
+        'ne bileyim',
+        'ne yapalım',
+        'sanırım',
+        'vücut'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Eliyle yüzünü kapatan erkek',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'adam',
+        'aman tanrım',
+        'çileden çıkma',
+        'erkek',
+        'inanamıyorum',
+        'inanmama',
+        'öfke',
+        'olamaz',
+        'sinir',
+        'utancından eliyle yüzünü kapatma',
+        'utanma'
     ],
     '🤦{{skin_tone}}‍♀️': [
-        'Woman Facepalming',
+        'Eliyle yüzünü kapatan kadın',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'aman tanrım',
+        'çileden çıkma',
+        'el',
+        'inanamıyorum',
+        'inanmama',
+        'kadın',
+        'öfke',
+        'olamaz',
+        'sinir',
+        'utanç',
+        'utancından eliyle yüzünü kapatma'
     ],
     '🤦{{skin_tone}}': [
-        'Person Facepalming',
+        'Yüzünü eliyle kapama',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'aman tanrım',
+        'çileden çıkma',
+        'inanamıyorum',
+        'inanmama',
+        'inanmıyorum',
+        'kızgınlık',
+        'öfke',
+        'olamaz',
+        'şok'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Başını öne eğen erkek',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'adam',
+        'baş eğme',
+        'erkek',
+        'hareket',
+        'lütuf',
+        'özür'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Başını öne eğen kadın',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'baş eğme',
+        'bayan',
+        'hareket',
+        'kadın',
+        'lütuf',
+        'özür'
     ],
     '🙇{{skin_tone}}': [
-        'Person Bowing',
+        'Başını öne eğme',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'affet',
+        'affetme',
+        'bağışlama',
+        'eğilme',
+        'hareket',
+        'kişi',
+        'merhamet',
+        'özür dilerim',
+        'üzgünüm',
+        'yakarma',
+        'yalvarma'
     ],
     '🧏{{skin_tone}}‍♂️': [
-        'Deaf Man',
+        'Işitme engelli erkek',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'işitme engelli'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Işitme engelli kadın',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'işitme engelli',
+        'kadın'
     ],
     '🧏{{skin_tone}}': [
-        'Deaf Person',
+        'Işitme engelli kişi',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'duyma',
+        'erişilebilirlik',
+        'işitme',
+        'işitme engelli',
+        'kulak'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Elini kaldıran erkek',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'adam',
+        'el hareketi',
+        'el kaldırma',
+        'erkek',
+        'hareket',
+        'insan',
+        'soru'
     ],
     '🙋{{skin_tone}}‍♀️': [
-        'Woman Raising Hand',
+        'Elini kaldıran kadın',
         ':woman_raising_hand:',
         'Happy Woman Raising One Hand',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'el kaldırma',
+        'hareket',
+        'kadın'
     ],
     '🙋{{skin_tone}}': [
-        'Person Raising Hand',
+        'Elini kaldırma',
         ':person_raising_hand:',
         'Happy Person Raising One Hand',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'ben',
+        'burada',
+        'el',
+        'el kaldırma',
+        'hareket',
+        'kalkan el',
+        'kişi',
+        'merhaba',
+        'selam',
+        'soru',
+        'söz isteme'
     ],
     '💁{{skin_tone}}‍♂️': [
-        'Man Tipping Hand',
+        'Elini yana yatıran erkek',
         ':man_tipping_hand:',
         'Information Desk Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'adam',
+        'bilgi',
+        'dedikodu',
+        'erkek',
+        'insan',
+        'küstah',
+        'sarkastik',
+        'yana yatmış el'
     ],
     '💁{{skin_tone}}‍♀️': [
-        'Woman Tipping Hand',
+        'Elini yana yatıran kadın',
         ':woman_tipping_hand:',
         'Information Desk Woman',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'küstah',
+        'yana yatmış el'
     ],
     '💁{{skin_tone}}': [
-        'Person Tipping Hand',
+        'Elini yana yatırma',
         ':person_tipping_hand:',
         'Information Desk Person',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'alaycı',
+        'bilgilendirme',
+        'dedikodu',
+        'el',
+        'keyfin bilir',
+        'kişi',
+        'kişiler',
+        'neyse',
+        'saçını savurma',
+        'sen bilirsin',
+        'umurumda değil'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Tamam hareketi yapan erkek',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'adam',
+        'aman allah',
+        'aman tanrım',
+        'egzersiz',
+        'el',
+        'eller',
+        'eller yukarı',
+        'erkek',
+        'hareket',
+        'insan',
+        'tamam'
     ],
     '🙆{{skin_tone}}‍♀️': [
-        'Woman Gesturing OK',
+        'Tamam hareketi yapan kadın',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'el',
+        'hareket',
+        'kadın',
+        'tamam'
     ],
     '🙆{{skin_tone}}': [
-        'Person Gesturing OK',
+        'Tamam hareketi',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'aman tanrım',
+        'egzersiz',
+        'el',
+        'hareket',
+        'kişi',
+        'kocaman',
+        'oldu',
+        'tamam',
+        'vücut',
+        'yüz'
     ],
     '🙅{{skin_tone}}‍♂️': [
-        'Man Gesturing No',
+        'Hayır hareketi yapan erkek',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'el',
+        'erkek',
+        'hareket',
+        'hayır',
+        'insan',
+        'iyi değil',
+        'yasak',
+        'yok'
     ],
     '🙅{{skin_tone}}‍♀️': [
-        'Woman Gesturing No',
+        'Hayır hareketi yapan kadın',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'el',
+        'hareket',
+        'hayır',
+        'iyi değil',
+        'kadın',
+        'yasak'
     ],
     '🙅{{skin_tone}}': [
-        'Person Gesturing No',
+        'Hayır hareketi',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'asla',
+        'hareket',
+        'hayır',
+        'insan',
+        'iyi değil',
+        'izin vermiyorum',
+        'izinsiz',
+        'kişi',
+        'olmaz',
+        'vücut',
+        'yasak',
+        'yüz'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Darılan erkek',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'adam',
+        'darılma',
+        'erkek',
+        'mimik'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Darılan kadın',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'darılma',
+        'kadın',
+        'mimik'
     ],
     '🙎{{skin_tone}}': [
-        'Person Pouting',
+        'Darılma',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'darılan kişi',
+        'hareket',
+        'hayal kırıklığı',
+        'kişi',
+        'kırgın',
+        'küsme',
+        'mimik',
+        'öfkeli',
+        'somurtma',
+        'surat asma',
+        'üzgün'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Somurtan erkek',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'insan',
+        'mimik',
+        'mutsuz',
+        'somurtma'
     ],
     '🙍{{skin_tone}}‍♀️': [
-        'Woman Frowning',
+        'Somurtan kadın',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'mimik',
+        'somurtma'
     ],
     '🙍{{skin_tone}}': [
-        'Person Frowning',
+        'Somurtma',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'beğenmeme',
+        'hareket',
+        'hayal kırıklığı',
+        'kişi',
+        'mimik',
+        'öfkeli',
+        'rahatsız',
+        'sıkkın',
+        'somurtan kişi',
+        'surat asma'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Erkek zombi',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'hortlak',
+        'yürüyen ölü'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Kadın zombi',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'hortlak',
+        'yürüyen ölü'
     ],
     '🧟': [
-        'Person Zombie',
+        'Zombi',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'hortlak',
+        'kişi',
+        'kıyamet',
+        'korku',
+        'korkunç',
+        'ürkünç',
+        'yaşayan ölü',
+        'yürüyen ölü'
     ],
     '🚶{{skin_tone}}‍♂️': [
-        'Man Walking',
+        'Yürüyen erkek',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'adam',
+        'dolaşma',
+        'erkek',
+        'yürüme'
     ],
     '🚶{{skin_tone}}‍♀️': [
-        'Woman Walking',
+        'Yürüyen kadın',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'dolaşma',
+        'kadın',
+        'yaya',
+        'yürüme'
     ],
     '🚶{{skin_tone}}': [
-        'Person Walking',
+        'Yürüyen kişi',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'aylak',
+        'gezinti',
+        'kişi',
+        'salınma',
+        'tempo',
+        'vücut',
+        'yaya',
+        'yürüme',
+        'yürüyen',
+        'yürüyen adam',
+        'yürüyüş'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Yürüyen erkek: sağa dönük',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'adam',
+        'dolaşma',
+        'dönük',
+        'erkek',
+        'sağa',
+        'yürüme',
+        'yürüyen erkek'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Yürüyen kadın: sağa dönük',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'bayan',
+        'dolaşma',
+        'dönük',
+        'kadın',
+        'sağa',
+        'yaya',
+        'yürüme',
+        'yürüyen kadın'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Yürüyen kişi: sağa dönük',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'aylak',
+        'dönük',
+        'gezinti',
+        'kişi',
+        'sağa',
+        'salınma',
+        'tempo',
+        'vücut',
+        'yaya',
+        'yürüme',
+        'yürüyen',
+        'yürüyen adam',
+        'yürüyüş'
     ],
     '🧍{{skin_tone}}‍♂️': [
-        'Man Standing',
+        'Ayakta duran erkek',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'adam',
+        'ayakta duran',
+        'erkek'
     ],
     '🧍{{skin_tone}}‍♀️': [
-        'Woman Standing',
+        'Ayakta duran kadın',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'ayakta duran',
+        'kadın'
     ],
     '🧍{{skin_tone}}': [
-        'Person Standing',
+        'Ayakta duran kişi',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'ayakta duran',
+        'ayakta durma'
     ],
     '🧎{{skin_tone}}‍♂️': [
-        'Man Kneeling',
+        'Diz çöken erkek',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'adam',
+        'diz çöken',
+        'erkek'
     ],
     '🧎{{skin_tone}}‍♀️': [
-        'Woman Kneeling',
+        'Diz çöken kadın',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'diz çöken',
+        'kadın'
     ],
     '🧎{{skin_tone}}': [
-        'Person Kneelink',
+        'Diz çöken kişi',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'diz çöken',
+        'diz çökme',
+        'dizler'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Diz çöken erkek: sağa dönük',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'adam',
+        'diz çöken',
+        'diz çöken erkek',
+        'dönük',
+        'erkek',
+        'sağa'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Diz çöken kadın: sağa dönük',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'diz çöken',
+        'diz çöken kadın',
+        'dönük',
+        'kadın',
+        'sağa'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Diz çöken kişi: sağa dönük',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'diz çöken',
+        'diz çöken kişi',
+        'diz çökme',
+        'dizler',
+        'dönük',
+        'sağa'
     ],
     '👨{{skin_tone}}‍🦯': [
-        'Man with White Cane',
+        'Görme engelli bastonlu erkek',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'erişilebilirlik',
+        'erkek',
+        'görme engelli'
     ],
     '👩{{skin_tone}}‍🦯': [
-        'Woman with White Cane',
+        'Görme engelli bastonlu kadın',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'erişilebilirlik',
+        'görme engelli',
+        'kadın'
     ],
     '🧑{{skin_tone}}‍🦯': [
-        'Person with White Cane',
+        'Görme engelli bastonlu kişi',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'erişilebilirlik',
+        'görme engelli',
+        'kör'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Görme engelli bastonlu erkek: sağa dönük',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'dönük',
+        'erişilebilirlik',
+        'erkek',
+        'görme engelli',
+        'görme engelli bastonlu erkek',
+        'sağa'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Görme engelli bastonlu kadın: sağa dönük',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'dönük',
+        'erişilebilirlik',
+        'görme engelli',
+        'görme engelli bastonlu kadın',
+        'kadın',
+        'sağa'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Görme engelli bastonlu kişi: sağa dönük',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'dönük',
+        'erişilebilirlik',
+        'görme engelli',
+        'görme engelli bastonlu kişi',
+        'kör',
+        'sağa'
     ],
     '👨{{skin_tone}}‍🦼': [
-        'Man in Motorized Wheelchair',
+        'Elektrikli tekerlekli sandalyede erkek',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'erişilebilirlik',
+        'erkek',
+        'tekerlekli sandalye'
     ],
     '👩{{skin_tone}}‍🦼': [
-        'Woman in Motorized Wheelchair',
+        'Elektrikli tekerlekli sandalyede kadın',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'erişilebilirlik',
+        'kadın',
+        'tekerlekli sandalye'
     ],
     '🧑{{skin_tone}}‍🦼': [
-        'Person in Motorized Wheelchair',
+        'Elektrikli tekerlekli sandalyede kişi',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'erişilebilirlik',
+        'tekerlekli sandalye'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Elektrikli tekerlekli sandalyede erkek: sağa dönük',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'dönük',
+        'elektrikli tekerlekli sandalyede erkek',
+        'erişilebilirlik',
+        'erkek',
+        'sağa',
+        'tekerlekli sandalye'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Elektrikli tekerlekli sandalyede kadın: sağa dönük',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'dönük',
+        'elektrikli tekerlekli sandalyede kadın',
+        'erişilebilirlik',
+        'kadın',
+        'sağa',
+        'tekerlekli sandalye'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Elektrikli tekerlekli sandalyede kişi: sağa dönük',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'dönük',
+        'elektrikli tekerlekli sandalyede kişi',
+        'erişilebilirlik',
+        'sağa',
+        'tekerlekli sandalye'
     ],
     '👨{{skin_tone}}‍🦽': [
-        'Man in Manual Wheelchair',
+        'Tekerlekli sandalyede erkek',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'erişilebilirlik',
+        'erkek',
+        'tekerlekli sandalye'
     ],
     '👩{{skin_tone}}‍🦽': [
-        'Woman in Manual Wheelchair',
+        'Tekerlekli sandalyede kadın',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'erişilebilirlik',
+        'kadın',
+        'tekerlekli sandalye'
     ],
     '🧑{{skin_tone}}‍🦽': [
-        'Person in Manual Wheelchair',
+        'Tekerlekli sandalyede kişi',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'erişilebilirlik',
+        'tekerlekli sandalye'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Tekerlekli sandalyede erkek: sağa dönük',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'dönük',
+        'erişilebilirlik',
+        'erkek',
+        'sağa',
+        'tekerlekli sandalye',
+        'tekerlekli sandalyede erkek'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Tekerlekli sandalyede kadın: sağa dönük',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'dönük',
+        'erişilebilirlik',
+        'kadın',
+        'sağa',
+        'tekerlekli sandalye',
+        'tekerlekli sandalyede kadın'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Tekerlekli sandalyede kişi: sağa dönük',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'dönük',
+        'erişilebilirlik',
+        'sağa',
+        'tekerlekli sandalye',
+        'tekerlekli sandalyede kişi'
     ],
-    '👯‍♂️': [
-        'Men with Bunny Ears',
+    '👯{{skin_tone}}‍♂️': [
+        'Tavşan kulaklı erkekler',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'adam',
+        'dans eden erkekler',
+        'dansçı',
+        'erkek',
+        'partiye katılan erkek',
+        'partiye katılma',
+        'tavşan kulak',
+        'tavşan kulaklı erkek'
     ],
-    '👯‍♀️': [
-        'Women with Bunny Ears',
+    '👯{{skin_tone}}‍♀️': [
+        'Tavşan kulaklı kadınlar',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'dansçı',
+        'kadın',
+        'partiye katılma',
+        'tavşan kulak',
+        'tavşan kulaklı kadın'
     ],
-    '👯': [
-        'People with Bunny Ears',
+    '👯{{skin_tone}}': [
+        'Tavşan kulaklı kişiler',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'aynısı',
+        'dans',
+        'dansçı',
+        'ikiz',
+        'kadın',
+        'parti',
+        'ruh ikizi',
+        'tavşan kulak',
+        'tavşan kulaklar',
+        'vücut'
     ],
-    '🕴️{{skin_tone}}': [
-        'Person in Suit Levitating',
+    '🕴{{skin_tone}}': [
+        'Havalanan takım elbiseli adam',
         ':person_in_suit_levitating:',
         'Hovering Man',
         'Rude Boy',
         'Walt Jabsco',
         'Man in Business Suit Levitating',
-        ':person:'
+        ':person:',
+        'erkek',
+        'iş',
+        'işadamı',
+        'takım elbise',
+        'yukarıda süzülen takım elbiseli iş adamı'
     ],
     '🧖{{skin_tone}}‍♂️': [
-        'Man in Steamy Room',
+        'Buhar odasındaki erkek',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man in Sauna',
-        ':man:'
+        ':man:',
+        'buhar odası',
+        'sauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
-        'Woman in Steamy Room',
+        'Buhar odasındaki kadın',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Woman in Sauna',
-        ':woman:'
+        ':woman:',
+        'buhar odası',
+        'sauna'
     ],
     '🧖{{skin_tone}}': [
-        'Person in Steamy Room',
+        'Buhar odasındaki kişi',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Person in Sauna',
-        ':person:'
+        ':person:',
+        'buhar banyosu',
+        'buhar odası',
+        'hamam',
+        'rahatlamak',
+        'sauna'
     ],
     '👫{{skin_tone}}': [
-        'Woman and Man Holding Hands',
+        'El ele tutuşan erkek ve kadın',
         ':woman_and_man_holding_hands:',
         ':holding_hands:',
         'Heterosexual Couple',
         'Straight Couple',
         'Man and Woman Holding Hands',
-        ':woman:'
+        ':woman:',
+        'çift',
+        'el ele tutuşan',
+        'el ele tutuşan kız ve erkek',
+        'erkek',
+        'kadın',
+        'kişiler',
+        'sevgili'
     ],
     '👬{{skin_tone}}': [
-        'Men Holding Hands',
+        'El ele tutuşan erkekler',
         ':holding_hands:',
         ':men_holding_hands:',
         'Gay Couple',
         'Two Men Holding Hands',
-        ':man:'
+        ':man:',
+        'çift',
+        'el ele tutuşan',
+        'el ele tutuşan iki erkek',
+        'erkek',
+        'ikizler',
+        'kişiler'
     ],
     '👭{{skin_tone}}': [
-        'Women Holding Hands',
+        'El ele tutuşan kadınlar',
         ':holding_hands:',
         ':women_holding_hands:',
         'Lesbian Couple',
         'Two Women Holding Hands',
-        ':woman:'
+        ':woman:',
+        'arkadaş',
+        'çift',
+        'dost',
+        'el',
+        'el ele tutuşan',
+        'el ele tutuşan iki kadın',
+        'kadın',
+        'kadınlar',
+        'kanki',
+        'kişiler',
+        'kızkardeşler'
     ],
-    '🧑‍🤝‍🧑': [
-        'People Holding Hands',
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
+        'El ele tutuşan insanlar',
         ':holding_hands:',
         ':people_holding_hands:',
         'Two People Holding Hands',
         'Gender Inclusive Couple',
         'Gender Neutral Couple',
         'Gender Nonconforming Couple',
-        ':person:'
+        ':person:',
+        'çift',
+        'el',
+        'el ele',
+        'kişi',
+        'tutmak',
+        'tutuşan eller'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Aile: yetişkin, yetişkin, çocuk',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'aile',
+        'çocuk',
+        'yetişkin'
     ],
     '👨‍👩‍👦': [
-        'Family With Mother, Father and Son',
+        'Aile: erkek kadın erkek çocuk',
         ':family_with_mother_father_and_son:',
-        'Family: Man, Woman, Boy'
+        'Family: Man, Woman, Boy',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kadın',
+        'kişiler'
     ],
     '👨‍👩‍👧': [
-        'Family With Mother, Father and Daughter',
+        'Aile: erkek kadın kız çocuk',
         ':family_with_mother_father_and_daughter:',
-        'Family: Man, Woman, Girl'
+        'Family: Man, Woman, Girl',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👨‍👨‍👦': [
-        'Family With Two Fathers and Son',
+        'Aile: erkek erkek erkek çocuk',
         ':family_with_two_fathers_and_son:',
         'Family: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler'
     ],
     '👨‍👨‍👧': [
-        'Family With Two Fathers and Daughter',
+        'Aile: erkek erkek kız çocuk',
         ':family_with_two_fathers_and_daughter:',
         'Family: Man, Man, Girl',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👩‍👦': [
-        'Family With Two Mothers and Son',
+        'Aile: kadın kadın erkek çocuk',
         ':family_with_two_mothers_and_son:',
         'Family: Woman, Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler'
     ],
     '👩‍👩‍👧': [
-        'Family With Two Mothers and Daughter',
+        'Aile: kadın kadın kız çocuk',
         ':family_with_two_mothers_and_daughter:',
         'Family: Woman, Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Aile: yetişkin, yetişkin, çocuk, çocuk',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'aile',
+        'çocuk',
+        'yetişkin'
     ],
     '👨‍👩‍👧‍👦': [
-        'Family With Mother, Father, Son and Daughter',
+        'Aile: erkek kadın kız çocuk erkek çocuk',
         ':family_with_mother_father_son_and_daughter:',
-        'Family: Man, Woman, Girl, Boy'
+        'Family: Man, Woman, Girl, Boy',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👨‍👩‍👦‍👦': [
-        'Family With Mother, Father and Two Sons',
+        'Aile: erkek kadın erkek çocuk erkek çocuk',
         ':family_with_mother_father_and_two_sons:',
-        'Family: Man, Woman, Boy, Boy'
+        'Family: Man, Woman, Boy, Boy',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kadın',
+        'kişiler'
     ],
     '👨‍👩‍👧‍👧': [
-        'Family With Mother, Father and Two Daughters',
+        'Aile: erkek kadın kız çocuk kız çocuk',
         ':family_with_mother_father_and_two_daughters:',
-        'Family: Man, Woman, Girl, Girl'
+        'Family: Man, Woman, Girl, Girl',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👨‍👨‍👧‍👦': [
-        'Family With Two Fathers, Son and Daughter',
+        'Aile: erkek erkek kız çocuk erkek çocuk',
         ':family_with_two_fathers_son_and_daughter:',
         'Family: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '👨‍👨‍👦‍👦': [
-        'Family With Two Fathers and Two Sons',
+        'Aile: erkek erkek erkek çocuk erkek çocuk',
         ':family_with_two_fathers_and_two_sons:',
         'Family: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler'
     ],
     '👨‍👨‍👧‍👧': [
-        'Family With Two Fathers and Two Daughters',
+        'Aile: erkek erkek kız çocuk kız çocuk',
         ':family_with_two_fathers_and_two_daughters:',
         'Family: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👩‍👧‍👦': [
-        'Family With Two Mothers, Son and Daughter',
+        'Aile: kadın kadın kız çocuk erkek çocuk',
         ':family_with_two_mothers_son_and_daughter:',
         'Family: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👩‍👦‍👦': [
-        'Family With Two Mothers and Two Sons',
+        'Aile: kadın kadın erkek çocuk erkek çocuk',
         ':family_with_two_mothers_and_two_sons:',
         'Family: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler'
     ],
     '👩‍👩‍👧‍👧': [
-        'Family With Two Mothers and Two Daughters',
+        'Aile: kadın kadın kız çocuk kız çocuk',
         ':family_with_two_mothers_and_two_daughters:',
         'Family: Woman, Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Aile: yetişkin, çocuk',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'aile',
+        'çocuk',
+        'yetişkin'
     ],
     '👨‍👦': [
-        'Family With Father and Son',
+        'Aile: erkek erkek çocuk',
         ':family_with_father_and_son:',
         'Family: Man, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler'
     ],
     '👨‍👧': [
-        'Family With Father and Daughter',
+        'Aile: erkek kız çocuk',
         ':family_with_father_and_daughter:',
         'Family: Man, Girl',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👧': [
-        'Family With Mother and Daughter',
+        'Aile: kadın kız çocuk',
         ':family_with_mother_and_daughter:',
         'Family: Woman, Girl',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👨‍👧‍👧': [
-        'Family With Father and Two Daughters',
+        'Aile: erkek kız çocuk kız çocuk',
         ':family_with_father_and_two_daughters:',
         'Family: Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Aile: yetişkin, çocuk, çocuk',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'aile',
+        'çocuk',
+        'yetişkin'
     ],
     '👨‍👦‍👦': [
-        'Family With Father and Two Sons',
+        'Aile: erkek erkek çocuk erkek çocuk',
         ':family_with_father_and_two_sons:',
         'Family: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler'
     ],
     '👨‍👧‍👦': [
-        'Family With Father, Son and Daughter',
+        'Aile: erkek kız çocuk erkek çocuk',
         ':family_with_father_son_and_daughter:',
         'Family: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👦': [
-        'Family With Mother and Son',
+        'Aile: kadın erkek çocuk',
         ':family_with_mother_and_son:',
         'Family: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler'
     ],
     '👩‍👦‍👦': [
-        'Family With Mother and Two Sons',
+        'Aile: kadın erkek çocuk erkek çocuk',
         ':family_with_mother_and_two_sons:',
         'Family: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler'
     ],
     '👩‍👧‍👦': [
-        'Family With Mother, Son and Daughter',
+        'Aile: kadın kız çocuk erkek çocuk',
         ':family_with_mother_son_and_daughter:',
         'Family: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
     ],
     '👩‍👧‍👧': [
-        'Family With Mother and Two Daughters',
+        'Aile: kadın kız çocuk kız çocuk',
         ':family_with_mother_and_two_daughters:',
         'Family: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'aile',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kadın',
+        'kişiler',
+        'kız çocuk'
+    ],
+    '👪': [
+        'Aile',
+        ':family:',
+        'Families',
+        'child',
+        'anne',
+        'baba',
+        'bir erkek bir kadın bir erkek çocuk',
+        'çocuk',
+        'erkek çocuk',
+        'kişiler'
     ],
     '💑{{skin_tone}}': [
-        'Couple With Heart',
+        'Kalpli çift',
         ':couple_with_heart:',
         'Couple In Love',
         'Loving Couple',
         'Gender Neutral Couple',
-        ':person:'
+        ':person:',
+        'aşk',
+        'kadın erkek',
+        'kalp',
+        'kişiler',
+        'romantizm'
     ],
-    '👩‍❤️‍👨': [
-        'Man and Woman With Heart',
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Kalpli çift: kadın erkek',
         ':man_and_woman_with_heart:',
         'Couple In Love',
         'Loving Couple',
-        'Couple With Heart'
+        'Couple With Heart',
+        'aşk',
+        'erkek',
+        'kadın',
+        'kalp',
+        'kalpli çift',
+        'kişiler',
+        'romantizm'
     ],
-    '👨‍❤️‍👨': [
-        'Two Men With Heart',
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
+        'Kalpli çift: erkek erkek',
         ':two_men_with_heart:',
         'Couple with Heart: Man, Man',
-        ':man:'
+        ':man:',
+        'aşk',
+        'erkek',
+        'kadın erkek',
+        'kalp',
+        'kalpli çift',
+        'kişiler',
+        'romantizm'
     ],
-    '👩‍❤️‍👩': [
-        'Two Women With Heart',
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
+        'Kalpli çift: kadın kadın',
         ':two_women_with_heart:',
         'Couple with Heart: Woman, Woman',
-        ':woman:'
+        ':woman:',
+        'aşk',
+        'kadın',
+        'kadın erkek',
+        'kalp',
+        'kalpli çift',
+        'kişiler',
+        'romantizm'
     ],
     '💏{{skin_tone}}': [
-        'Couple Kissing',
+        'Öpücük',
         ':couple_kissing:',
         'Kiss',
         'Gender Neutral Couple Kissing',
-        ':person:'
+        ':person:',
+        'aşk',
+        'kişiler',
+        'öpüşme',
+        'romantizm',
+        'seni seviyorum',
+        'yıldönümü'
     ],
-    '👩‍❤️‍💋‍👨': [
-        'Man and Woman Kissing',
-        ':man_and_woman_kissing:'
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Öpücük: kadın erkek',
+        ':man_and_woman_kissing:',
+        'aşk',
+        'erkek',
+        'kadın',
+        'kişiler',
+        'öpücük',
+        'öpüşme',
+        'romantizm',
+        'seni seviyorum',
+        'yıldönümü'
     ],
-    '👨‍❤️‍💋‍👨': [
-        'Two Men Kissing',
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
+        'Öpücük: erkek erkek',
         ':two_men_kissing:',
         'Man and Man Kissing',
-        ':man:'
+        ':man:',
+        'aşk',
+        'erkek',
+        'kişiler',
+        'öpücük',
+        'öpüşme',
+        'romantizm',
+        'seni seviyorum',
+        'yıldönümü'
     ],
-    '👩‍❤️‍💋‍👩': [
-        'Two Women Kissing',
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
+        'Öpücük: kadın kadın',
         ':two_women_kissing:',
         'Woman and Woman Kissing',
-        ':woman:'
+        ':woman:',
+        'aşk',
+        'kadın',
+        'kişiler',
+        'öpücük',
+        'öpüşme',
+        'romantizm',
+        'seni seviyorum',
+        'yıldönümü'
     ],
     '💆{{skin_tone}}‍♂️': [
-        'Man Getting Head Massage',
+        'Yüz masajı yaptıran erkek',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'masaj',
+        'yüz'
     ],
     '💆{{skin_tone}}‍♀️': [
-        'Woman Getting Head Massage',
+        'Yüz masajı yaptıran kadın',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'masaj',
+        'yüz'
     ],
     '💆{{skin_tone}}': [
-        'Person Getting Head Massage',
+        'Yüz masajı',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'baş ağrısı',
+        'gerginlik',
+        'kişi',
+        'masaj',
+        'masaj yaptıran kişi',
+        'rahatlama',
+        'salon',
+        'spa',
+        'terapi'
     ],
     '💇{{skin_tone}}‍♂️': [
-        'Man Getting Haircut',
+        'Saç kestiren erkek',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'adam',
+        'berber',
+        'erkek',
+        'insan',
+        'saç kesimi',
+        'saç kestirmek'
     ],
     '💇{{skin_tone}}‍♀️': [
-        'Woman Getting Haircut',
+        'Saç kestiren kadın',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'saç kesimi'
     ],
     '💇{{skin_tone}}': [
-        'Person Getting Haircut',
+        'Saç kesimi',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'bakım',
+        'güzellik',
+        'güzellik salonu',
+        'kes',
+        'kişi',
+        'kuaför',
+        'makas',
+        'saç kestirme',
+        'saç stili',
+        'salon',
+        'tarz'
     ],
     '🛌{{skin_tone}}': [
-        'Sleeping Accommodation',
+        'Yatakta yatan kişi',
         'tired',
         ':sleeping_accommodation:',
         'Person in Bed',
-        'Person Sleeping'
+        'Person Sleeping',
+        'gece',
+        'insan',
+        'iyi geceler',
+        'iyi uykular',
+        'kestirme',
+        'otel',
+        'uyku',
+        'uyku saati',
+        'uyumak',
+        'yatan insan',
+        'yatmak',
+        'zzz'
     ],
     '🛀{{skin_tone}}': [
-        'Person Taking Bath',
+        'Banyo yapan kişi',
         'Bathing',
         ':bath:',
         ':person_taking_bath:',
@@ -2604,11 +4945,23 @@ emojis_language[lang][3] = {
         'Soap',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'banyo',
+        'küvet'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trol',
+        ':troll:',
+        'canavar',
+        'dev',
+        'fantezi',
+        'gerçek dışı',
+        'hayali',
+        'hulk',
+        'ork',
+        'peri masalı',
+        'yaratık',
+        'yeşil dev'
     ],
     '👺': [
         'Goblin',
@@ -2616,974 +4969,1775 @@ emojis_language[lang][3] = {
         'Long Nose Face',
         'Red Mask',
         'Tengu',
-        'Japanese Goblin'
+        'Japanese Goblin',
+        'canavar',
+        'cin',
+        'japon',
+        'japon cini',
+        'maske',
+        'peri masalı',
+        'yaratık',
+        'yüz'
     ]
 };
 /*animals*/
 emojis_language[lang][4] = {
     '😺': [
-        'Grinning Cat',
+        'Sırıtan kedi',
         ':happy_cat:',
         ':smiling_cat:',
         '::):',
         'Happy Cat',
         'Smiling Cat',
         'Happy Cat Face',
-        'Smiling Cat Face with Open Mouth'
+        'Smiling Cat Face with Open Mouth',
+        'açık',
+        'ağız',
+        'gülümseme',
+        'gülümseyen kedi yüzü',
+        'gülümseyen ve ağzı açık kedi yüzü',
+        'kedi',
+        'kedi yüzü',
+        'sırıtan',
+        'yüz'
     ],
     '😸': [
-        'Grinning Cat with Smiling Eyes',
+        'Gülen gözlerle sırıtan kedi',
         ':grinning_cat:',
         '::D:',
         'Grinning Cat',
         'Happy Cat',
-        'Grinning Cat Face'
+        'Grinning Cat Face',
+        'göz',
+        'gülümseme',
+        'kedi',
+        'kedi yüzü',
+        'sırıtan kedi yüzü',
+        'sırıtan ve gözleri gülümseyen kedi yüzü',
+        'sırıtma',
+        'yüz'
     ],
     '😹': [
-        'Cat with Tears of Joy',
+        'Sevinç gözyaşları döken kedi',
         ':laughing_cat:',
         '::):',
         'Happy Tears Cat',
-        'Laughing Cat'
+        'Laughing Cat',
+        'göz yaşı',
+        'gülen kedi',
+        'kahkaha atan kedi',
+        'kedi',
+        'kedi yüzü',
+        'komik kedi',
+        'sevinç',
+        'sevinç gözyaşları döken kedi yüzü',
+        'yüz'
     ],
     '😻': [
-        'Smiling Cat with Heart-Eyes',
+        'Kalp gözlü gülümseyen kedi',
         ':heart_eyes_cat:',
         ':*.*:',
         'Heart Eyes Cat',
         'Loving Cat',
-        'Smiling Cat Face with Heart-Shaped Eyes'
+        'Smiling Cat Face with Heart-Shaped Eyes',
+        'aşık',
+        'aşk',
+        'gözler',
+        'gülümseme',
+        'gülümseyen ve kalp şeklinde gözleri olan kedi yüzü',
+        'kalp',
+        'kalp gözlü gülümseyen kedi yüzü',
+        'kedi',
+        'kedi yüzü',
+        'sevgi',
+        'yüz'
     ],
     '😼': [
-        'Cat with Wry Smile',
+        'Iğneleyici kedi yüzü',
         ':cat_with_wry_smile:',
         'Smirking Cat',
         'Smirking Cat Face',
-        'Cat Face with Wry Smile'
+        'Cat Face with Wry Smile',
+        'iğneleyici',
+        'iğneleyici gülümseme',
+        'ironik',
+        'kedi',
+        'kedi yüzü',
+        'kurnaz',
+        'muzır',
+        'yüz'
     ],
     '😽': [
-        'Kissing Cat',
+        'Öpen kedi',
         ':kissing_cat:',
         '::*:',
         'Kissing Cat Face',
-        'Kissing Cat Face with Closed Eyes'
+        'Kissing Cat Face with Closed Eyes',
+        'göz',
+        'gözler',
+        'kapalı',
+        'kedi',
+        'öpen',
+        'öptüm',
+        'öpücük',
+        'yüz'
     ],
     '🙀': [
-        'Weary Cat',
+        'Korkuyla bağıran kedi',
         ':weary_cat:',
         '::O:',
         'Scared Cat',
         'Screaming Cat',
         'Cat Face Screaming in Fear',
-        'Weary Cat Face'
+        'Weary Cat Face',
+        'aman tanrım',
+        'kedi',
+        'sahiden şaşırmış',
+        'şaşkın kedi yüzü',
+        'yüz'
     ],
     '😿': [
-        'Crying Cat',
+        'Ağlayan kedi',
         ':crying_cat:',
         '::(:',
         'Sad Cat',
-        'Crying Cat Face'
+        'Crying Cat Face',
+        'ağlama',
+        'ağlayan kedi yüzü',
+        'göz yaşı',
+        'kedi',
+        'kedi yüzü',
+        'üzgün',
+        'yüz'
     ],
     '😾': [
-        'Pouting Cat',
+        'Somurtan kedi',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Pouting Cat Face'
+        'Pouting Cat Face',
+        'kedi',
+        'kedi yüzü',
+        'somurtan',
+        'somurtan kedi yüzü',
+        'somurtma',
+        'yüz'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Görmedim',
         'Monkey',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizaru',
-        'Monkey Covering Eyes'
+        'Monkey Covering Eyes',
+        'görmeyen maymun',
+        'hayvan',
+        'komik',
+        'maymun',
+        'oyun',
+        'saklambaç'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Duymadım',
         'Monkey',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Monkey Covering Ears'
+        'Monkey Covering Ears',
+        'duymayan maymun',
+        'hayvan',
+        'kulak',
+        'maymun',
+        'üç maymun'
     ],
     '🙊': [
-        'Speak-No-Evil Monkey',
+        'Bilmiyorum',
         'Monkey',
         ':speak-no-evil_monkey:',
         ':speak_no_evil_monkey:',
         ':monkey:',
         'Iwazaru',
         'Monkey Covering Mouth',
-        'No Speaking'
+        'No Speaking',
+        'ağzı kapalı maymun',
+        'hayvan',
+        'konuşma',
+        'konuşmadım',
+        'maymun',
+        'söylemedim',
+        'söylemeyen maymun',
+        'sus',
+        'üç maymun'
     ],
     '🐵': [
-        'Monkey Face',
+        'Maymun yüzü',
         ':monkey_face:',
         'Monkey',
-        'Monkey Head'
+        'Monkey Head',
+        'hayvan',
+        'komik',
+        'maymun',
+        'meraklı maymun',
+        'muz',
+        'neşeli',
+        'yüz'
     ],
     '🐒': [
-        'Monkey',
+        'Maymun',
         ':monkey:',
-        'Cheeky Monkey'
+        'Cheeky Monkey',
+        'hayvan',
+        'muz',
+        'orman'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Goril',
+        ':gorilla:',
+        'hayvan'
     ],
     '🐶': [
-        'Dog Face',
+        'Köpek yüzü',
         ':dog_face:',
         'Dog',
-        'Puppy'
+        'Puppy',
+        'hayvan',
+        'köpek',
+        'yüz'
     ],
     '🐕': [
-        'Dog',
+        'Köpek',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'hav hav',
+        'hayvan',
+        'kuçu kuçu',
+        'süs köpeği'
     ],
     '🦮': [
-        'Seeing Eye Dog',
+        'Rehber köpek',
         ':seeing_eye_dog:',
-        'Guide Dog'
+        'Guide Dog',
+        'erişilebilirlik',
+        'görme engelli',
+        'rehber'
     ],
     '🐕‍🦺': [
-        'Service Dog',
-        ':service_dog:'
+        'Yardımcı köpek',
+        ':service_dog:',
+        'erişilebilirlik',
+        'köpek',
+        'rehber köpek',
+        'rehberlik',
+        'yardım'
     ],
     '🐩': [
-        'Poodle',
+        'Kaniş',
         ':poodle:',
         'Dog',
         'Miniature Poodle',
         'Standard Poodle',
-        'Toy Poodle'
+        'Toy Poodle',
+        'hayvan',
+        'köpek'
     ],
     '🐺': [
-        'Wolf',
+        'Kurt',
         ':wolf:',
         'Wolf Face',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hayvan',
+        'kurt yüzü',
+        'orman',
+        'yüz'
     ],
     '🦊': [
-        'Fox',
+        'Tilki',
         ':fox:',
         'Fox Face',
-        ':orange:'
+        ':orange:',
+        'akıllı',
+        'hayvan',
+        'kurnaz',
+        'tilki yüzü',
+        'yüz'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Rakun',
+        ':raccoon:',
+        'gri',
+        'hayvan',
+        'meraklı',
+        'sinsi'
     ],
     '🐱': [
-        'Cat Face',
+        'Kedi yüzü',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'ev hayvanı',
+        'hayvan',
+        'kedi',
+        'miyav',
+        'mındık',
+        'mırnav',
+        'pisi pisi',
+        'şirin',
+        'yüz'
     ],
     '🐈': [
-        'Cat',
+        'Kedi',
         ':cat:',
         'Domestic Cat',
         'Feline',
-        'Housecat'
+        'Housecat',
+        'hayvan',
+        'pisi pisi',
+        'sarman'
     ],
     '🐈‍⬛': [
-        'Black Cat',
+        'Kara kedi',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'cadılar bayramı',
+        'halloween',
+        'hayvan',
+        'kara',
+        'kedi',
+        'miyav',
+        'uğursuz'
     ],
     '🦁': [
-        'Lion',
+        'Aslan',
         ':lion:',
-        'Lion Face'
+        'Lion Face',
+        'aslan yüzü',
+        'burç',
+        'hayvan',
+        'ormanların kralı',
+        'yüz'
     ],
     '🐯': [
-        'Tiger Face',
+        'Kaplan yüzü',
         ':tiger_face:',
-        'Cute Tiger'
+        'Cute Tiger',
+        'büyük kedi',
+        'etobur',
+        'hayvan',
+        'kaplan',
+        'kedigiller',
+        'vahşi',
+        'yüz'
     ],
     '🐅': [
-        'Tiger',
+        'Kaplan',
         ':tiger:',
-        'Bengal Tiger'
+        'Bengal Tiger',
+        'büyük kedi',
+        'etobur',
+        'hayvanat bahçesi',
+        'kedigiller',
+        'vahşi'
     ],
     '🐆': [
-        'Leopard',
+        'Leopar',
         ':leopard:',
         'African Leopard',
-        'Jaguar'
+        'Jaguar',
+        'büyük kedi',
+        'hayvan',
+        'hayvanat bahçesi',
+        'kedigiller',
+        'vahşi'
     ],
     '🐴': [
-        'Horse Face',
+        'At yüzü',
         ':horse_face:',
-        'Horse Head'
+        'Horse Head',
+        'at',
+        'hayvan',
+        'yüz'
     ],
     '🐎': [
-        'Horse',
+        'At',
         ':horse:',
         'Galloping Horse',
-        'Racehorse'
+        'Racehorse',
+        'hayvan',
+        'yarış',
+        'yarış atı'
     ],
     '🦄': [
-        'Unicorn',
+        'Tek boynuzlu at',
         ':unicorn:',
-        'Unicorn Face'
+        'Unicorn Face',
+        'hayal',
+        'hayvan',
+        'sihirli',
+        'tek boynuz',
+        'unicorn',
+        'yüz'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebra Face',
         ':white:',
-        ':black:'
+        ':black:',
+        'çizgili',
+        'hayvan',
+        'hızlı',
+        'şeritli'
     ],
     '🦌': [
-        'Deer',
+        'Geyik',
         ':deer:',
         'Buck',
         'Reindeer',
-        'Stag'
+        'Stag',
+        'boynuz',
+        'hayvan',
+        'orman',
+        'ren geyiği'
     ],
     '🐮': [
-        'Cow Face',
+        'Inek yüzü',
         ':cow_face:',
         'Cow',
-        'Happy Cow'
+        'Happy Cow',
+        'hayvan',
+        'inek',
+        'yüz'
     ],
     '🐂': [
-        'Ox',
+        'Öküz',
         ':ox:',
         'Bull',
         'Bullock',
         'Oxen',
-        'Steer'
+        'Steer',
+        'boğa',
+        'boğa burcu',
+        'burçlar',
+        'çiftlik',
+        'hayvan'
     ],
     '🐃': [
-        'Water Buffalo',
+        'Manda',
         ':water_buffalo:',
         'Buffalo',
-        'Domestic Water Buffalo'
+        'Domestic Water Buffalo',
+        'hayvan',
+        'su'
     ],
     '🐄': [
-        'Cow',
+        'Inek',
         ':cow:',
-        'Dairy Cow'
+        'Dairy Cow',
+        'büyükbaş hayvan',
+        'çiftlik',
+        'siyah beyaz',
+        'süt'
     ],
     '🐷': [
-        'Pig Face',
+        'Domuz yüzü',
         ':pig_fase:',
         'Pig',
         'Pig Head',
-        ':pink:'
+        ':pink:',
+        'domuz',
+        'hayvan',
+        'yüz'
     ],
     '🐖': [
-        'Pig',
+        'Domuz',
         ':pig:',
         'Hog',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'çiftlik',
+        'dişi domuz',
+        'pembe domuz',
+        'şişko'
     ],
     '🐗': [
-        'Boar',
+        'Yaban domuzu',
         ':boar:',
         'Warthog',
         'Wild Boar',
-        'Wild Pig'
+        'Wild Pig',
+        'domuz',
+        'hayvan',
+        'inatçı'
     ],
     '🐽': [
-        'Pig Nose',
-        ':pig_nose:'
+        'Domuz burnu',
+        ':pig_nose:',
+        'burun',
+        'domuz',
+        'hayvan',
+        'yüz'
     ],
     '🐏': [
-        'Ram',
+        'Koç',
         ':ram:',
-        'Sheep'
+        'Sheep',
+        'burç',
+        'hayvan',
+        'koç burcu',
+        'orman'
     ],
     '🐑': [
-        'Ewe',
+        'Koyun',
         ':ewe:',
         'Lamb',
-        'Sheep'
+        'Sheep',
+        'çiftlik',
+        'dişi koyun',
+        'küçük baş hayvan',
+        'yün'
     ],
     '🐐': [
-        'Goat',
-        ':goat:'
+        'Keçi',
+        ':goat:',
+        'burçlar',
+        'çiftlik',
+        'hayvan',
+        'koç',
+        'oğlak',
+        'oğlak burcu',
+        'oğlak burcu burçlar',
+        'peynir',
+        'süt'
     ],
     '🐪': [
-        'Camel',
+        'Deve',
         ':camel:',
         'Arabian Camel',
         'Dromedary Camel',
-        'One-Bump Camel'
+        'One-Bump Camel',
+        'hayvan',
+        'hecin devesi',
+        'hörgüç'
     ],
     '🐫': [
-        'Two-Hump Camel',
+        'Iki hörgüçlü deve',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Asian Camel',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'çöl',
+        'deve',
+        'hayvan',
+        'hörgüç',
+        'kinci',
+        'sahara'
     ],
     '🦙': [
-        'Llama',
+        'Lama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpaka',
+        'beyaz',
+        'guanako',
+        'hayvan',
+        'sevimli',
+        'tatlı',
+        'vikunya',
+        'yün'
     ],
     '🦒': [
-        'Giraffe',
+        'Zürafa',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'hayvan',
+        'noktalar',
+        'puanlar',
+        'uzun'
     ],
     '🐘': [
-        'Elephant',
-        ':elephant:'
+        'Fil',
+        ':elephant:',
+        'hayvan',
+        'safari'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Gergedan',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'afrika',
+        'hayvan',
+        'safari'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hipopotam',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'çamur',
+        'hayvan',
+        'hipo',
+        'mor hayvan',
+        'sevimli',
+        'su aygırı'
     ],
     '🐭': [
-        'Mouse Face',
+        'Fare yüzü',
         ':mouse_face:',
-        'Mouse'
+        'Mouse',
+        'fare',
+        'hayvan',
+        'sıçan',
+        'yüz'
     ],
     '🐁': [
-        'Mouse',
+        'Fare',
         ':mouse:',
         'Dormouse',
         'Rodent',
-        'Mice'
+        'Mice',
+        'beyaz fare',
+        'fil',
+        'hayvan',
+        'kemirgen'
     ],
     '🐀': [
-        'Rat',
+        'Sıçan',
         ':rat:',
-        'Rodent'
+        'Rodent',
+        'hayvan',
+        'kemirgen',
+        'lağım faresi'
     ],
     '🐹': [
         'Hamster',
         ':hamster:',
-        'Hamster Face'
+        'Hamster Face',
+        'evcil hayvan',
+        'hamster yüzü',
+        'hayvan',
+        'kemirgen',
+        'yüz'
     ],
     '🐰': [
-        'Rabbit Face',
+        'Tavşan yüzü',
         ':rabbit_face:',
-        'Easter Bunny'
+        'Easter Bunny',
+        'havuç',
+        'hayvan',
+        'kemirgen',
+        'tavşan',
+        'yüz'
     ],
     '🐇': [
-        'Rabbit',
+        'Tavşan',
         'Bunny',
         ':rabbit:',
-        'Bunny Rabbit'
+        'Bunny Rabbit',
+        'diş',
+        'havuç',
+        'hayvan',
+        'kemirgen',
+        'pamuk',
+        'şirin',
+        'zıp zıp'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Sincap',
         ':chipmunk:',
-        'Squirrel'
+        'Squirrel',
+        'fındık'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Kirpi',
+        ':hedgehog:',
+        'diken',
+        'dikenli',
+        'hayvan',
+        'şirin'
     ],
     '🦇': [
-        'Bat',
+        'Yarasa',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'drakula',
+        'hayvan',
+        'kan emen',
+        'kanatlı',
+        'kuş',
+        'mağara',
+        'siyah',
+        'vampir'
     ],
     '🐻': [
-        'Bear',
+        'Ayı',
         ':bear:',
         'Bear Face',
         'Teddy Bear',
-        ':brown:'
+        ':brown:',
+        'ayı yüzü',
+        'hayvan',
+        'orman',
+        'yüz'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Koala Face'
+        'Koala Face',
+        'hayvan',
+        'koala ayısı'
     ],
     '🐼': [
         'Panda',
         ':panda:',
-        'Panda Face'
+        'Panda Face',
+        'bambu',
+        'hayvan',
+        'panda yüzü',
+        'tembel',
+        'yüz'
     ],
     '🦘': [
-        'Kangaroo',
+        'Kanguru',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'avustralya',
+        'hayvan',
+        'kese',
+        'keseli',
+        'kulak',
+        'memeli',
+        'otçul',
+        'sıçrama',
+        'yavru',
+        'zıplamak'
     ],
     '🦡': [
-        'Badger',
-        ':badger:'
+        'Porsuk',
+        ':badger:',
+        'bal porsuğu',
+        'bela',
+        'hayvan',
+        'sevimli'
     ],
     '🦃': [
-        'Turkey',
+        'Hindi',
         ':turkey:',
         'Thanksgiving Turkey',
-        'Wild Turkey'
+        'Wild Turkey',
+        'hayvan',
+        'kuş',
+        'şükran günü'
     ],
     '🐔': [
-        'Chicken',
+        'Tavuk',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'hayvan',
+        'kuş'
     ],
     '🐓': [
-        'Cock',
+        'Horoz',
         ':cock:',
         'Rooster',
-        'Cockerel'
+        'Cockerel',
+        'hayvan',
+        'kuş'
     ],
     '🐣': [
-        'Hatching Chick',
+        'Yumurtadan çıkan civciv',
         ':hatching_chick:',
         'Baby Chicken',
         'Chick Hatching',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'civciv',
+        'hayvan',
+        'kuluçka',
+        'kuluçka tavuğu',
+        'piliç',
+        'tavuk',
+        'yavru'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Yumurta',
+        ':egg:',
+        'gıda',
+        'kahvaltı',
+        'tavuk',
+        'yiyecek'
     ],
     '🐤': [
-        'Baby Chick',
+        'Civciv',
         ':baby_chick:',
         'Yellow Bird',
-        ':yellow:'
+        ':yellow:',
+        'civciv başı',
+        'hayvan',
+        'piliç',
+        'tavuk',
+        'yavru'
     ],
     '🐥': [
-        'Front-Facing Baby Chick',
+        'Önden civciv',
         ':front_baby_chick:',
         'Baby Chick',
         'Standing Chick',
-        ':yellow:'
+        ':yellow:',
+        'civciv',
+        'hayvan',
+        'piliç',
+        'sarı civciv',
+        'şirin',
+        'tavuk',
+        'yavru',
+        'yüzü dönük civciv'
     ],
     '🐦': [
-        'Bird',
-        ':bird:'
+        'Kuş',
+        ':bird:',
+        'hayvan'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Penguen',
+        ':penguin:',
+        'antartika',
+        'buz',
+        'hayvan',
+        'soğuk'
     ],
     '🕊️': [
-        'Dove',
+        'Güvercin',
         ':Dove:',
         'Dove of Peace',
-        ':white:'
+        ':white:',
+        'barış',
+        'beyaz güvercin',
+        'kuş',
+        'uçma'
     ],
     '🦅': [
-        'Eagle',
+        'Kartal',
         ':Eagle:',
-        'Bald Eagle'
+        'Bald Eagle',
+        'amerika',
+        'beşiktaş',
+        'beyaz başlı kartal',
+        'hayvan',
+        'kara kartal',
+        'kuş'
     ],
     '🦆': [
-        'Duck',
-        ':Duck:'
+        'Ördek',
+        ':Duck:',
+        'hayvan',
+        'kuş',
+        'suna'
     ],
     '🦢': [
-        'Swan',
+        'Kuğu',
         ':swan:',
-        ':white:'
+        ':white:',
+        'beyaz',
+        'çirkin ördek',
+        'çirkin ördek yavrusu',
+        'gaga',
+        'göl',
+        'hayvan',
+        'kuğu yavrusu',
+        'kuş',
+        'ördek'
     ],
     '🦉': [
-        'Owl',
+        'Baykuş',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'bilge',
+        'hayvan',
+        'kuş'
     ],
     '🦚': [
-        'Peacock',
-        ':peacock:'
+        'Tavus kuşu',
+        ':peacock:',
+        'dişi tavus kuşu',
+        'gösterişli',
+        'gururlu',
+        'hayvan',
+        'kuş',
+        'mavi kuş',
+        'renkli',
+        'tavuskuşu',
+        'züppe'
     ],
     '🦜': [
-        'Parrot',
-        ':parrot:'
+        'Papağan',
+        ':parrot:',
+        'hayvan',
+        'kırmızı kuş',
+        'kırmızı papağan',
+        'konuşma',
+        'korsan',
+        'kuş',
+        'renkli kuş'
     ],
     '🐸': [
-        'Frog',
+        'Kurbağa',
         ':frog:',
         'Toad',
         'Frog Face',
-        ':green:'
+        ':green:',
+        'hayvan',
+        'kurbağa yüzü',
+        'vırak',
+        'yüz',
+        'zıp zıp'
     ],
     '🐊': [
-        'Crocodile',
+        'Timsah',
         ':crocodile:',
         'Alligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'hayvan'
     ],
     '🐢': [
-        'Turtle',
+        'Kaplumbağa',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'hayvan'
     ],
     '🦎': [
-        'Lizard',
+        'Kertenkele',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'hayvan',
+        'sürüngen'
     ],
     '🐍': [
-        'Snake',
+        'Yılan',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'hayvan'
     ],
     '🐲': [
-        'Dragon Face',
+        'Ejderha yüzü',
         ':dragon_face:',
-        'Dragon Head'
+        'Dragon Head',
+        'ejderha',
+        'hayvan',
+        'masal',
+        'yüz'
     ],
     '🐉': [
-        'Dragon',
-        ':dragon:'
+        'Ejderha',
+        ':dragon:',
+        'çin',
+        'efsane',
+        'hayvan',
+        'masal'
     ],
     '🦕': [
-        'Sauropod',
+        'Soropod',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'brontozor',
+        'dinazor',
+        'diplodocus',
+        'hayvan',
+        'korkunç'
     ],
     '🦖': [
         'T-Rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinazor',
+        'hayvan',
+        'korkunç'
     ],
     '🐳': [
-        'Spouting Whale',
+        'Su püskürten balina',
         ':spouting_whale:',
-        'Cute Whale'
+        'Cute Whale',
+        'balina',
+        'deniz',
+        'hayvan',
+        'mavi balina',
+        'okyanus',
+        'su püskürten'
     ],
     '🐋': [
-        'Whale',
-        ':whale:'
+        'Balina',
+        ':whale:',
+        'hayvan',
+        'okyanus'
     ],
     '🐬': [
-        'Dolphin',
-        ':dolphin:'
+        'Yunus',
+        ':dolphin:',
+        'balık',
+        'deniz',
+        'hayvan',
+        'mavi yunus',
+        'okyanus'
+    ],
+    '🫍': [
+        'Orka',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'balina',
+        'deniz',
+        'okyanus'
     ],
     '🐟': [
-        'Fish',
+        'Balık',
         ':fish:',
-        'Freshwater Fish'
+        'Freshwater Fish',
+        'burç',
+        'deniz',
+        'hayvan',
+        'mavi balık'
     ],
     '🐠': [
-        'Tropical Fish',
+        'Tropikal balık',
         ':tropical_fish:',
         'Fish',
-        'Yellow-Blue Fish'
+        'Yellow-Blue Fish',
+        'balık',
+        'hayvan',
+        'okyanus'
     ],
     '🐡': [
-        'Blowfish',
+        'Balon balığı',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'balık',
+        'hayvan'
     ],
     '🦈': [
-        'Shark',
+        'Köpek balığı',
         ':shark:',
-        'Great White Shark'
+        'Great White Shark',
+        'balık',
+        'deniz',
+        'hayvan',
+        'jaws',
+        'okyanus'
     ],
     '🐙': [
-        'Octopus',
-        ':octopus:'
+        'Ahtapot',
+        ':octopus:',
+        'hayvan',
+        'okyanus'
     ],
     '🐚': [
-        'Spiral Shell',
+        'Deniz kabuğu',
         ':spiral_shell:',
         'Seashell',
-        'Shell'
+        'Shell',
+        'deniz',
+        'deniz sesi',
+        'hayvan',
+        'midye',
+        'okyanus',
+        'spiral deniz kabuğu'
     ],
     '🐌': [
-        'Snail',
+        'Salyangoz',
         ':snail:',
         'Slug',
-        'Garden Snail'
+        'Garden Snail',
+        'böcek',
+        'hayvan',
+        'sümüklü böcek',
+        'yavaş'
     ],
     '🦋': [
-        'Butterfly',
-        ':butterfly:'
+        'Kelebek',
+        ':butterfly:',
+        'böcek',
+        'şirin'
     ],
     '🐛': [
-        'Bug',
+        'Tırtıl',
         ':bug:',
         'Caterpillar',
-        'Insect'
+        'Insect',
+        'böcek',
+        'hayvan',
+        'kırkayak'
     ],
     '🐜': [
-        'Ant',
+        'Karınca',
         ':ant:',
         'Bug',
-        'Insect'
+        'Insect',
+        'bahçe',
+        'böcek',
+        'çalışkan',
+        'hayvan'
     ],
     '🐝': [
-        'Honeybee',
+        'Bal arısı',
         ':honeybee:',
         'Bee',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'arı',
+        'hayvan',
+        'iğne',
+        'vız vız'
     ],
     '🐞': [
-        'Lady Beetle',
+        'Uğur böceği',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'benekli',
+        'böcek',
+        'hanım',
+        'hanımböceği',
+        'hayvan'
     ],
     '🦗': [
-        'Cricket',
+        'Cırcır böceği',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'böcek',
+        'çekirge',
+        'hayvan'
     ],
     '🕷️': [
-        'Spider',
-        ':spider:'
+        'Örümcek',
+        ':spider:',
+        'böcek'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Akrep',
+        ':scorpion:',
+        'burç',
+        'hayvan',
+        'iğne',
+        'zehir'
     ],
     '🦟': [
-        'Mosquito',
+        'Sivrisinek',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'ateş',
+        'böcek',
+        'hastalık',
+        'sıtma',
+        'virüs'
     ],
     '🦀': [
-        'Crab',
+        'Yengeç',
         ':crab:',
-        ':red:'
+        ':red:',
+        'burç',
+        'deniz',
+        'ıstakoz'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Istakoz',
+        ':lobster:',
+        'bisque',
+        'deniz ürünü',
+        'hayvan',
+        'ıstakoz',
+        'kabuklu',
+        'kırmızı',
+        'kıskaç'
     ],
     '🦐': [
-        'Shrimp',
+        'Karides',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'deniz',
+        'deniz mahsulü',
+        'kabuklu deniz hayvanı',
+        'küçük',
+        'okyanus',
+        'yiyecek'
     ],
     '🦑': [
-        'Squid',
-        ':squid:'
+        'Mürekkep balığı',
+        ':squid:',
+        'okyanus',
+        'yiyecek',
+        'yumuşakçalar sınıfı'
     ],
     '🦧': [
         'Orangutan',
-        ':orangutan:'
+        ':orangutan:',
+        'hayvan',
+        'maymun'
     ],
     '🦥': [
-        'Sloth',
-        ':sloth:'
+        'Tembel hayvan',
+        ':sloth:',
+        'tembel',
+        'yavaş'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Su samuru',
+        ':otter:',
+        'balık avlayan',
+        'oyuncu'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Kokarca',
+        ':skunk:',
+        'kokan'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Bizon',
+        ':bison:',
+        'boynuz',
+        'bufalo',
+        'hayvan',
+        'sürü'
     ],
     '🦣': [
-        'Mammoth',
+        'Mamut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'büyük',
+        'diş',
+        'fil dişi',
+        'hayvan',
+        'nesli tükenen',
+        'soyu tükenen',
+        'yünlü mamut'
     ],
     '🦫': [
-        'Beaver',
-        ':beaver:'
+        'Kunduz',
+        ':beaver:',
+        'baraj',
+        'diş',
+        'hayvan',
+        'kemirgen',
+        'kemirmek',
+        'kuyruk'
     ],
     '🐻‍❄️': [
-        'Polar Bear',
+        'Kutup ayısı',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'arktik',
+        'ayı',
+        'beyaz'
     ],
     '🦤': [
-        'Dodo',
-        ':dodo:'
+        'Dodo kuşu',
+        ':dodo:',
+        'büyük',
+        'dodo',
+        'hayvan',
+        'kuş',
+        'Mauritius',
+        'nesli tükenmiş',
+        'soyu tükenmiş'
     ],
     '🦭': [
-        'Seal',
-        ':seal:'
+        'Fok',
+        ':seal:',
+        'ayı balığı',
+        'balık',
+        'bıyıklı',
+        'deniz',
+        'deniz aslanı',
+        'denizaslanı',
+        'fok balığı',
+        'hayvan',
+        'okyanus'
     ],
     '🪲': [
-        'Beetle',
-        ':beetle:'
+        'Böcek',
+        ':beetle:',
+        'haşere',
+        'hayvan'
     ],
     '🪳': [
-        'Cockroach',
-        ':cockroach:'
+        'Hamam böceği',
+        ':cockroach:',
+        'böcek',
+        'haşere',
+        'hayvan',
+        'iğrenç',
+        'kabuklu',
+        'karafatma'
     ],
     '🪰': [
-        'Fly',
-        ':fly:'
+        'Karasinek',
+        ':fly:',
+        'at sineği',
+        'böcek',
+        'çürüme',
+        'hastalık',
+        'hayvan',
+        'kurt sineği',
+        'larva',
+        'sinek',
+        'uçmak'
     ],
     '🪱': [
-        'Worm',
-        ':worm:'
+        'Solucan',
+        ':worm:',
+        'hayvan',
+        'kurt',
+        'kurtçuk',
+        'parazit',
+        'sürüngen'
     ],
     '🦩': [
         'Flamingo',
-        ':flamingo:'
+        ':flamingo:',
+        'gösterişli',
+        'tropikal'
     ],
     '🪹': [
-        'Empty Nest',
+        'Boş yuva',
         ':empty_nest:',
         'Birds',
-        'Ana Sayfa'
+        'Ana Sayfa',
+        'dal',
+        'doğa',
+        'ev',
+        'kuş',
+        'yuva'
     ],
     '🪺': [
-        'Nest with Eggs',
+        'Yumurta bulunan yuva',
         ':nest_with_eggs:',
         'Birds',
-        'Ana Sayfa'
+        'Ana Sayfa',
+        'dal',
+        'doğa',
+        'hayvan',
+        'huzur',
+        'kuş',
+        'kuş yuvası',
+        'yavru kuş',
+        'yumurta',
+        'yuva'
     ],
     '🫏': [
-        'Donkey',
+        'Eşek',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'hayvan',
+        'inatçı',
+        'katır',
+        'memeli',
+        'merkep',
+        'sıpa'
     ],
     '🫎': [
-        'Moose',
+        'Sığın',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'boynuz',
+        'boynuzlar',
+        'elk',
+        'geyik',
+        'geyik boynuzları',
+        'hayvan',
+        'memeli',
+        'mus'
     ],
     '🪿': [
-        'Goose',
+        'Kaz',
         ':goose:',
-        ':white:'
+        ':white:',
+        'hayvan',
+        'kaz sesi',
+        'kümes',
+        'kümes hayvanı',
+        'kuş',
+        'ördek',
+        'paytak',
+        'şapşal',
+        'vak'
     ],
     '🪼': [
-        'Jellyfish',
+        'Denizanası',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'ahh',
+        'akvaryum',
+        'çarpma',
+        'deniz',
+        'dokunaç',
+        'hayvan',
+        'iğne',
+        'medüz',
+        'okyanus',
+        'omurgasız',
+        'plankton',
+        'sokma',
+        'yanma'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Siyah kuş',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'gaga',
+        'gak',
+        'hayvan',
+        'hilebaz',
+        'kara',
+        'karga',
+        'kargagil',
+        'kuş',
+        'kuzgun',
+        'siyah'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Anka',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'ateş kuşu',
+        'dönüşüm',
+        'fantezi',
+        'hayvan',
+        'küllerinden doğmak',
+        'ölümsüz',
+        'reenkarnasyon',
+        'yeniden doğuş',
+        'yenilenme',
+        'zafer'
     ]
 };
 /*symbols*/
 emojis_language[lang][5] = {
     '💘': [
-        'Heart with Arrow',
+        'Ok saplanmış kalp',
         ':heart_with_arrow:',
         'Cupid Arrow',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'aşk',
+        'duygu',
+        'kalp',
+        'ok'
     ],
     '💝': [
-        'Heart with Ribbon',
+        'Kurdeleli kalp',
         ':heart_with_ribbon:',
         'Chocolate Box',
         'Hediye Kutusu',
         'Gift Heart',
-        ':red:'
+        ':red:',
+        'duygu',
+        'kalp',
+        'kurdele',
+        'sevgililer günü'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Pırıldayan kalp',
         ':sparkling_heart:',
         'Sparkle Heart',
         'Sparkly Heart',
         'Stars Heart',
-        ':pink:'
+        ':pink:',
+        'duygu',
+        'heyecanlı',
+        'kalp',
+        'pembe kalp',
+        'pırıldayan'
     ],
     '💗': [
-        'Growing Heart',
+        'Büyüyen kalp',
         ':growing_heart:',
         'Multiple Heart',
         'Triple Heart',
-        ':pink:'
+        ':pink:',
+        'aşk',
+        'coşkulu',
+        'duygu',
+        'kalp',
+        'sinirli'
     ],
     '💓': [
-        'Beating Heart',
+        'Çarpan kalp',
         ':beating_heart:',
         'Heart Alarm',
         'Heartbeat',
         'Wifi Heart',
-        ':pink:'
+        ':pink:',
+        'aşk',
+        'duygu',
+        'heyecan',
+        'kalp',
+        'kalp atışı'
     ],
     '💞': [
-        'Revolving Hearts',
+        'Dönen kalpler',
         ':revolving_hearts:',
         'Two Hearts',
-        ':pink:'
+        ':pink:',
+        'aşk',
+        'dönen',
+        'kalp',
+        'kawaii',
+        'sevimli'
     ],
     '💕': [
-        'Two Hearts',
+        'Iki kalp',
         ':two_hearts:',
         'Small Hearts',
         'Two Pink Hearts',
-        ':pink:'
+        ':pink:',
+        'aşıklar',
+        'aşk',
+        'duygu',
+        'evlilik yıldönümü',
+        'seni seviyorum',
+        'sevgili'
     ],
     '💟': [
-        'Heart Decoration',
+        'Kalpli dekorasyon',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'kalp'
     ],
     '❣️': [
-        'Heart Exclamation',
+        'Kalp şeklinde ünlem işareti',
         ':heart_exclamation:',
         'Heart Above Dot',
         'Red Heart As an Exclamation Mark',
         'Heavy Heart Exclamation Mark Ornament',
-        ':red:'
+        ':red:',
+        'işaret',
+        'kalp',
+        'noktalama',
+        'ünlem işareti'
     ],
     '💔': [
-        'Broken Heart',
+        'Kırık kalp',
         ':broken_heart:',
         'Breaking Heart',
         'Brokenhearted',
         'Heart Broken',
-        ':red:'
+        ':red:',
+        'duygu',
+        'hüsran',
+        'kalp',
+        'kırılmış',
+        'kırma'
     ],
     '❤️‍🩹': [
-        'Mending Heart',
+        'Iyileşen kalp',
         ':mending_heart:',
         'Bandaged Heart',
         'Healing Heart',
         'Unbroken Heart',
-        ':red:'
+        ':red:',
+        'daha sağlıklı',
+        'iyi',
+        'iyileşen',
+        'onarılan'
     ],
     '❤️‍🔥': [
-        'Heart on Fire',
+        'Ateşli kalp',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'alev',
+        'arzu',
+        'aşk',
+        'kalp',
+        'kutsal kalp',
+        'tutku'
     ],
     '❤️': [
-        'I Love You',
+        'Kırmızı kalp',
         ':red_heart:',
         'Red Heart',
         'Heart',
         'Love Heart',
-        'Red Heart',
-        ':red:'
+        ':red:',
+        'aşk',
+        'kalp'
     ],
     '🧡': [
-        'Orange Heart',
+        'Turuncu kalp',
         ':orange_heart:',
         'I Love You',
-        ':orange:'
+        ':orange:',
+        'kalp',
+        'portakal',
+        'turuncu'
     ],
     '💛': [
-        'Yellow Heart',
+        'Sarı kalp',
         ':yellow_heart:',
         '#1 BF Snapchat',
         'Gold Heart',
         'I Love You',
-        ':yellow:'
+        ':yellow:',
+        'duygu',
+        'kalp',
+        'sarı'
     ],
     '💚': [
-        'Green Heart',
+        'Yeşil kalp',
         ':green_heart:',
         'Jealous Heart',
         'I Love You',
-        ':green:'
+        ':green:',
+        'duygu',
+        'kalp',
+        'yeşil'
     ],
     '💙': [
-        'Blue Heart',
+        'Mavi kalp',
         ':blue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'duygu',
+        'kalp',
+        'mavi'
     ],
     '💜': [
-        'Purple Heart',
+        'Mor kalp',
         ':purple_heart:',
         'I Love You',
-        ':purple:'
+        ':purple:',
+        'duygu',
+        'kalp',
+        'mor'
     ],
     '🖤': [
-        'Black Heart',
+        'Siyah kalp',
         ':black_heart:',
         'Dark Heart',
         'I Love You',
-        ':black:'
+        ':black:',
+        'fena',
+        'kalp',
+        'kötü',
+        'siyah'
     ],
     '🤍': [
-        'White Heart',
+        'Beyaz kalp',
         ':white_heart:',
         'I Love You',
-        ':white:'
+        ':white:',
+        'beyaz',
+        'kalp'
     ],
     '🤎': [
-        'Brown Heart',
+        'Kahverengi kalp',
         ':brown_heart:',
         'I Love You',
-        ':brown:'
+        ':brown:',
+        'kahverengi',
+        'kalp'
     ],
     '🩷': [
-        'Pink Heart',
+        'Pembe kalp',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'aşk',
+        'beğen',
+        'duygu',
+        'kalp',
+        'özel kişi',
+        'pembe',
+        'seni seviyorum',
+        'sevgi',
+        'sevimli',
+        'şirin'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Açık mavi kalp',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'açık mavi',
+        'aşk',
+        'camgöbeği',
+        'deniz mavisi',
+        'duygu',
+        'gökyüzü mavisi',
+        'kalp',
+        'özel kişi',
+        'sevgi'
     ],
     '🩶': [
-        'Grey Heart',
+        'Gri kalp',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'aşk',
+        'duygu',
+        'gri',
+        'gümüş',
+        'kalp',
+        'kurşun',
+        'özel kişi',
+        'sevgi',
+        'taş'
     ],
     '💯': [
-        'Hundred Points',
+        'Yüz puan',
         ':hundred_points:',
         '100',
         '%',
         'Keep It 100',
         'Perfect Score',
-        'Hundred Points Symbol'
+        'Hundred Points Symbol',
+        '100 puan',
+        'skor',
+        'yuz'
     ],
     '💬': [
-        'Speech Balloon',
+        'Konuşma balonu',
         ':speech_balloon:',
         'Chat Bubble',
         'Speech Bubble',
-        ':white:'
+        ':white:',
+        'balon',
+        'çizgi roman',
+        'iletişim',
+        'iletişim balonu'
     ],
     '💭': [
-        'Thought Balloon',
+        'Düşünce balonu',
         ':thought_balloon:',
         'Thinking Bubble',
         'Thought Bubble',
-        ':white:'
+        ':white:',
+        'balon',
+        'bulut',
+        'çizgi roman',
+        'düşünce',
+        'fikir'
     ],
     '💤': [
         'Zzz',
@@ -3592,118 +6746,174 @@ emojis_language[lang][5] = {
         'Boring',
         'Sleep',
         'Sleeping Sign',
-        'Sleeping Symbol'
+        'Sleeping Symbol',
+        'çizgi roman',
+        'gece',
+        'iyi geceler',
+        'iyi uykular',
+        'uyku',
+        'uyuklama',
+        'uyuma',
+        'yorgun'
     ],
-    '♠': [
-        'Spade Suit',
+    '♠️': [
+        'Maça',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'iskambil',
+        'kart',
+        'pik'
     ],
-    '♥': [
-        'Heart Suit',
+    '♥️': [
+        'Kupa',
         ':heart_suit:',
         'Card With Heart',
         'Hearts',
-        'Black Heart Suit'
+        'Black Heart Suit',
+        'iskambil',
+        'kart',
+        'kör'
     ],
-    '♦': [
-        'Diamond Suit',
+    '♦️': [
+        'Karo',
         ':diamond_suit:',
         'Diamonds',
-        'Black Diamond Suit'
+        'Black Diamond Suit',
+        'baklava',
+        'iskambil',
+        'kart',
+        'kırmızı'
     ],
-    '♣': [
-        'Club Suit',
+    '♣️': [
+        'Sinek',
         ':club_suit:',
         'Clubs',
-        'Black Club Suit'
+        'Black Club Suit',
+        'iskambil',
+        'kart',
+        'trefl'
     ],
     '🏧': [
-        'ATM Sign',
+        'ATM işareti',
         ':atm_sign:',
         'ATM',
         'Automated Telleer Machine',
-        ':blue:'
+        ':blue:',
+        'otomatik',
+        'vezne'
     ],
     '🎧': [
-        'Headphone',
+        'Kulaklık',
         ':headphone:',
         'Earphone',
         'iPod',
-        'Headphones'
+        'Headphones',
+        'eğlence',
+        'müzik'
     ],
     '🎵': [
-        'Musical Note',
+        'Müzik notası',
         ':musical_note:',
         'Beamed Pair Of Eighth Notes',
         'Beamed Pair Of Quavers',
-        'Music Note'
+        'Music Note',
+        'müzik',
+        'nota'
     ],
     '🎶': [
-        'Musical Notes',
+        'Müzik notaları',
         ':musical_notes:',
         'Music',
         'Music Notes',
         'Singing',
-        'Multiple Musical Notes'
+        'Multiple Musical Notes',
+        'müzik',
+        'nota',
+        'notalar'
     ],
     '🔔': [
-        'Bell',
+        'Zil',
         ':bell:',
         'Liberty Bell',
         'Ringer',
         'Wedding Bell',
-        ':yellow:'
+        ':yellow:',
+        'çan',
+        'kilise',
+        'ses',
+        'tenefüs'
     ],
     '🔕': [
-        'Bell with Slash',
+        'Üzeri çizili zil',
         ':bell_with_slash:',
         'Bildirimler',
         'Ringer Disabled',
         'Muted Bell',
         'Bell with Cancellation Stroke',
-        ':yellow:'
+        ':yellow:',
+        'çan',
+        'çan yok',
+        'iptal işaretli çan',
+        'ses yok',
+        'sessiz'
     ],
     '🔈': [
-        'Speaker Low Volume',
+        'Kısık ses',
         ':speaker_low_volum:',
         'Volume',
-        'Speaker'
+        'Speaker',
+        'hoparlör ses düzeyi',
+        'ses düzeyi'
     ],
     '🔉': [
-        'Speaker Medium Volume',
+        'Ses açık',
         ':speaker_medium_volume:',
         'Reduce Volume',
         'Speaker With Medium Volume',
-        'Speaker with One Sound Wave'
+        'Speaker with One Sound Wave',
+        'düşük',
+        'düşük ses',
+        'düşük sesli hoparlör'
     ],
     '🔊': [
-        'Speaker High Volume',
+        'Yüksek ses',
         ':speaker_high_volume:',
         'Increase Volume',
-        'Speaker with Three Sound Waves'
+        'Speaker with Three Sound Waves',
+        'yüksek',
+        'yüksek sesli hoparlör'
     ],
     '🔇': [
-        'Muted Speaker',
+        'Ses kapalı',
         ':muted_speaker:',
         'Mute Volume',
-        'Speaker with Cancellation Stroke'
+        'Speaker with Cancellation Stroke',
+        'iptal işaretli hoparlör',
+        'lütfen sessiz olun',
+        'sessiz olun'
     ],
     '📢': [
-        'Loudspeaker',
+        'Hoparlör',
         ':loudspeaker:',
         'Announcement',
         'PA System',
-        'Public Address Loudspeaker'
+        'Public Address Loudspeaker',
+        'halka hitap',
+        'iletişim',
+        'megafon'
     ],
     '⛔': [
-        'No Entry',
+        'Girilmez',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'girilmez işareti',
+        'hayır',
+        'işaret',
+        'yasak'
     ],
     '🚫': [
-        'Prohibited',
+        'Girmek yasak',
         ':prohibited:',
         'Banned',
         'Circle Backslash',
@@ -3711,693 +6921,1028 @@ emojis_language[lang][5] = {
         'Red Circle Crossed',
         'Restricted',
         'No Entry Sign',
-        ':red:'
+        ':red:',
+        'Girilmez',
+        'işaret'
     ],
     '🚳': [
-        'No Bicycles',
+        'Bisiklet yasak',
         ':no_bicycles:',
         'No Bikes Sign',
         ':red:',
-        ':black:'
+        ':black:',
+        'bisiklet',
+        'bisiklet giremez',
+        'taşıt'
     ],
     '🚭': [
-        'No Smoking',
+        'Sigara içilmez',
         ':no_smoking:',
         'No Smoking Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'duman',
+        'sigara içilmez işareti',
+        'tütün',
+        'yasak'
     ],
     '🚯': [
-        'No Littering',
+        'Çöp atılmaz',
         ':no_littering:',
         'Do Not No Litter Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'çöp atmayın',
+        'çöp atmayın işareti',
+        'işaret'
     ],
     '🚱': [
-        'Non-Potable Water',
+        'Içilmeyen su',
         ':non-potable_water:',
         ':non_potable_water:',
         'No Water',
         'No Drinking Water',
         'Non-Potable Water Symbol',
         ':red:',
-        ':black:'
+        ':black:',
+        'içilmeyen',
+        'içilmez',
+        'su'
     ],
     '🚷': [
-        'No Pedestrians',
+        'Yayalara yasak',
         ':no_pedestrians:',
         'No People',
         'No Walking',
         ':red:',
-        ':black:'
+        ':black:',
+        'işaret',
+        'yaya',
+        'yayalar giremez',
+        'yürüyen'
     ],
     '🔞': [
-        'No One Under Eighteen',
+        '18 yaş altı yasak',
         ':no_one_under_18:',
         'NSFW',
         'No One Under Eighteen Symbol',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        '18 yaş altı',
+        '18 yaş altı yasaktır',
+        '18‘den küçükler giremez'
     ],
     '📵': [
-        'No Mobile Phones',
+        'Cep telefonu yasak',
         ':no_mobile_phones:',
         'No Cell Phones',
         'No Phones',
         'No Smartphones',
         ':red:',
-        ':black:'
+        ':black:',
+        'çağrı yapılmaz',
+        'mobil',
+        'telefon'
     ],
     '☢️': [
-        'Radioactive',
+        'Radyoaktif',
         ':radioactive:',
         'International Radiation Symbol',
         'Nuclear',
         'Radioactive Sign',
-        ':orange:'
+        ':orange:',
+        'nükleer'
     ],
     '☣️': [
-        'Biohazard',
+        'Biyolojik tehlike',
         ':biohazard:',
         'Biohazard Sign',
-        ':orange:'
+        ':orange:',
+        'sembol'
     ],
     '⬆️': [
-        'Up Arrow Button',
+        'Yukarı ok',
         ':up_arrow_button:',
         'Arrow Pointing Up',
         'Upwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'ana yön',
+        'kuzey',
+        'ok',
+        'yön',
+        'yukarı yönlü ok'
     ],
     '↗️': [
-        'Up-Right Arrow Button',
+        'Sağ yukarı ok',
         ':up-right_arrow_button:',
         ':up_right_arrow_button:',
         'Diagonal Up-Right Arrow',
         'North East Arrow',
-        ':blue:'
+        ':blue:',
+        'ara yön',
+        'kuzey doğu',
+        'ok',
+        'yön'
     ],
     '➡️': [
-        'Right Arrow Button',
+        'Sağ ok',
         ':right_arrow_button:',
         'Arrow Pointing Right',
         'Black Rightwards Arrow',
-        ':blue:'
+        ':blue:',
+        'ana yön',
+        'doğu',
+        'ok',
+        'yön'
     ],
     '↘️': [
-        'Down-Right Arrow Button',
+        'Sağ aşağı ok',
         ':down-right_arrow_button:',
         ':down_right_arrow_button:',
         'Diagonal Down-Right Arrow',
         'South East Arrow',
-        ':blue:'
+        ':blue:',
+        'ara yön',
+        'güney doğu',
+        'ok',
+        'yön'
     ],
     '⬇️': [
-        'Down Arrow Button',
+        'Aşağı ok',
         ':down_arrow_button:',
         'Arrow Pointing Down',
         'Downwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'ana yön',
+        'aşağı',
+        'aşağı yönlü ok',
+        'güney',
+        'ok',
+        'yön'
     ],
     '↙️': [
-        'Down-Left Arrow Button',
+        'Sol aşağı ok',
         ':down-left_arrow_button:',
         ':down_left_arrow_button:',
         'Diagonal Down-Left Arrow',
         'South West Arrow',
-        ':blue:'
+        ':blue:',
+        'ara yön',
+        'güney batı',
+        'ok',
+        'yön'
     ],
     '⬅️': [
-        'Left Arrow Button',
+        'Sol ok',
         ':left_arrow_button:',
         'Arrow Pointing Left',
         'Leftwards Black Arrow',
-        ':blue:'
+        ':blue:',
+        'ana yön',
+        'batı',
+        'ok',
+        'yön'
     ],
     '↖️': [
-        'Up-Left Arrow Button',
+        'Sol yukarı ok',
         ':up-left_arrow_button:',
         ':up_left_arrow_button:',
         'Diagonal Up-Left Arrow',
         'North West Arrow',
-        ':blue:'
+        ':blue:',
+        'ara yön',
+        'kuzey batı',
+        'ok',
+        'yön'
     ],
     '↕️': [
-        'Up-Down Arrow Button',
+        'Yukarı ve aşağı ok',
         ':up-down_arrow_button:',
         ':up_down_arrow_button:',
         'Vertical Arrows',
         'Up Down Arrow',
-        ':blue:'
+        ':blue:',
+        'ok'
     ],
     '↔️': [
-        'Left-Right Arrow Button',
+        'Sol ve sağ ok',
         ':left-right_arrow_button:',
         ':left_right_arrow_button:',
         'Horizontal Arrows',
         'Sideways Arrows',
         'Left Right Arrow',
-        ':blue:'
+        ':blue:',
+        'ok'
     ],
     '↩️': [
-        'Right Arrow Curving Left Button',
+        'Sola kıvrımlı sağ ok',
         ':right_arrow_curving_left_button:',
         'Email Reply',
         'Left Curved Arrow',
         'Leftwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'ok'
     ],
     '↪️': [
-        'Left Arrow Curving Right Button',
+        'Sağa kıvrımlı sol ok',
         ':left_arrow_curving_right_button:',
         'Email Forward',
         'Right Curved Arrow',
         'Rightwards Arrow with Hook',
-        ':blue:'
+        ':blue:',
+        'ok'
     ],
     '⤴️': [
-        'Right Arrow Curving Up Button',
+        'Yukarı kıvrımlı sağ ok',
         ':right_arrow_curving_up_button:',
         'Arrow Pointing Rightwards Then Curving Upwards',
-        ':blue:'
+        ':blue:',
+        'ok'
     ],
     '⤵️': [
-        'Right Arrow Curving Down Button',
+        'Aşağı kıvrımlı sağ ok',
         ':right_arrow_curving_down_button:',
         'Curved Down Arrow',
         'Arrow Pointing Rightwards Then Curving Downwards',
-        ':blue:'
+        ':blue:',
+        'aşağı',
+        'ok'
     ],
     '🔃': [
-        'Clockwise Vertical Arrows Button',
+        'Saat yönünde dönen oklar',
         ':clockwise_vertical_button:',
         'Clockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'oklar',
+        'saat yönünde dikey oklar',
+        'saat yönüne dönen oklar',
+        'yeniden yükle işareti'
     ],
     '🔄': [
-        'Counterclockwise Arrows Button',
+        'Saat yönünün tersinde dönen oklar',
         ':counterclockwise_button:',
         'Refresh',
         'Rotate',
         'Switch',
         'Counter-Clockwise Arrows',
         'Anticlockwise Downwards and Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'oklar',
+        'saat yönünün tersine',
+        'saat yönünün tersine dönen oklar'
     ],
     '🔙': [
-        'Back Arrow',
+        'Geri oku',
         ':back_arrow:',
         'Back',
         'Back with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'geri ok',
+        'ok',
+        'sol geri ok',
+        'sol ok'
     ],
     '🔚': [
-        'End Arrow',
+        'Bitiş oku',
         ':end_arrow:',
         'End',
         'End with Leftwards Arrow Above',
-        ':black:'
+        ':black:',
+        'ok',
+        'sol bitiş oku',
+        'sol ok'
     ],
     '🔛': [
-        'On! Arrow',
+        'Açık oku',
         ':on_arrow:',
         'On',
         'On with Exclamation Mark with Left Right Arrow Above',
-        ':black:'
+        ':black:',
+        'ok',
+        'ünlem',
+        'ünlem işareti',
+        'ünlem işareti ve okla AÇIK'
     ],
     '🔜': [
-        'Soon Arrow',
+        'Yakında işareti',
         ':soon_arrow:',
         'Soon',
         'Soon with Rightwards Arrow Above',
-        ':black:'
+        ':black:',
+        'ok',
+        'sağ okla Yakında',
+        'Yakında'
     ],
     '🔝': [
-        'Top Arrow',
+        'Yukarı oku',
         ':top_arrow:',
         'Top',
         'Top with Upwards Arrow Above',
-        ':black:'
+        ':black:',
+        'yukarı',
+        'yukarı işareti',
+        'yukarı ok',
+        'yukarı okla Yukarı'
     ],
     '🛐': [
-        'Place of Worship',
+        'Ibadethane',
         ':place_of_worship:',
         'Religious Building',
-        ':purple:'
+        ':purple:',
+        'din',
+        'tapınma'
     ],
     '⚛️': [
-        'Atom Symbol',
+        'Atom sembolü',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateist',
+        'atom'
     ],
     '🕉️': [
-        'Om Symbol',
-        ':om_symbol:',
         'Om',
+        ':om_symbol:',
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'din',
+        'hinduizm'
     ],
     '✡️': [
-        'Star of David',
+        'Davut yıldızı',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'davut',
+        'din',
+        'yahudi',
+        'yıldız'
     ],
     '☸️': [
-        'Wheel of Dharma',
+        'Darma çemberi',
         ':wheel_of_dharma:',
         'Helm',
-        ':purple:'
+        ':purple:',
+        'budist',
+        'çember',
+        'darma',
+        'dharma',
+        'dharma tekeri',
+        'din'
     ],
     '☯️': [
-        'Yin Yang',
+        'Yin yang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'din',
+        'tao',
+        'taocu',
+        'yang',
+        'yin'
     ],
     '✝️': [
-        'Latin Cross',
+        'Latin haçı',
         ':latin_cross:',
         'Christian Cross',
-        ':purple:'
+        ':purple:',
+        'din',
+        'haç',
+        'Hristiyan',
+        'isa',
+        'İsa'
     ],
     '☦️': [
-        'Orthodox Cross',
+        'Ortodoks haçı',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'din',
+        'haç',
+        'Hristiyan',
+        'isa',
+        'İsa'
     ],
     '☪️': [
-        'Star and Crescent',
+        'Ay yıldız',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'din',
+        'islam',
+        'İslam',
+        'müslüman'
     ],
     '☮️': [
-        'Peace Symbol',
+        'Barış sembolü',
         ':peace:',
         'Peace Sign',
-        ':purple:'
+        ':purple:',
+        'barış'
     ],
     '🕎': [
-        'Menorah',
+        'Yahudi şamdanı',
         ':menorah:',
         'Candelabrum',
         'Candles',
         'Chanukiah',
         'Menorah',
         'Menorah with Nine Branches',
-        ':purple:'
+        ':purple:',
+        'din',
+        'menora',
+        'mum',
+        'mumluk',
+        'şamdan'
     ],
     '🔯': [
-        'Dotted Six-Pointed Star',
+        'Altı köşeli yıldız',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Six Pointed Star with Middle Dot',
-        ':purple:'
+        ':purple:',
+        'altı köşeli',
+        'fal',
+        'fal bakma',
+        'yıldız'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'deg tegh fateh',
+        'din',
+        'inanç',
+        'khalsa',
+        'sih',
+        'sihizm'
+    ],
+    '⏸️': [
+        'Duraklatma düğmesi',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'çift çizgi',
+        'çubuk',
+        'dikey',
+        'duraklatma'
+    ],
+    '⏺️': [
+        'Kayıt düğmesi',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'daire',
+        'kayıt'
     ],
     '♈': [
-        'Aries',
+        'Koç burcu',
         ':aries:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♉': [
-        'Taurus',
+        'Boğa burcu',
         ':taurus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♊': [
-        'Gemini',
+        'Ikizler burcu',
         ':gemini:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♋': [
-        'Cancer',
+        'Yengeç burcu',
         ':cancer:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♌': [
-        'Leo',
+        'Aslan burcu',
         ':leo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♍': [
-        'Virgo',
+        'Başak burcu',
         ':virgo:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♎': [
-        'Libra',
+        'Terazi burcu',
         ':libra:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♏': [
-        'Scorpio',
+        'Akrep burcu',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♐': [
-        'Sagittarius',
+        'Yay burcu',
         ':sagittarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♑': [
-        'Capricorn',
+        'Oğlak burcu',
         ':capricorn:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♒': [
-        'Aquarius',
+        'Kova burcu',
         ':aquarius:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '♓': [
-        'Pisces',
+        'Balık burcu',
         ':pisces:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Yılancı',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiac',
-        ':purple:'
+        ':purple:',
+        'burçlar',
+        'hain',
+        'iblis',
+        'yılan',
+        'zodyak'
     ],
     '⏭️': [
-        'Skip Forward Symbol',
+        'Sonraki parça düğmesi',
         'Black Right-Pointing Double Triangle with Vertical Bar',
         ':skip_forward_button:',
         'Next Track Button',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'sonraki parça',
+        'sonraki sahne',
+        'üçgen'
     ],
     '⏮️': [
-        'Skip Backward Symbol',
+        'Son parça düğmesi',
         'Black Left-Pointing Double Triangle with Vertical Bar',
         ':skip_backward_button:',
         'Last Track Button',
         'Previous Track',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'önceki parça',
+        'önceki sahne',
+        'parça atlama düğmesi',
+        'üçgen'
     ],
     '⏯️': [
-        'Play or Pause Button',
+        'Oynatma veya duraklatma düğmesi',
         'Black Right-Pointing Triangle with Double Vertical Bar',
         ':play_button:',
         ':pause_button:',
         ':play_or_pause_button:',
         'Play Symbol',
         'Pause Symbol',
-        ':blue:'
+        ':blue:',
+        'duraklatma',
+        'ok',
+        'oynatma',
+        'sağ',
+        'üçgen'
     ],
     '🔀': [
-        'Shuffle Tracks Button',
+        'Parça karıştırma düğmesi',
         ':shuffle_tracks_button:',
         'Twisted Rightwards Arrows',
-        ':blue:'
+        ':blue:',
+        'çapraz sağ oklar',
+        'oklar'
     ],
     '🔁': [
-        'Repeat Button',
+        'Tekrarlama düğmesi',
         ':repeat_button:',
         'Loop Symbol',
         'Retweet',
         'Clockwise Rightwards and Leftwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'oklar',
+        'saat yönünde'
     ],
     '🔂': [
-        'Repeat Single Button',
+        'Tek parça tekrarlama düğmesi',
         ':repeat_single_button:',
         'Circle Arrows With Number 1',
         'Loop Once Symbol',
         'Repeat Single Track Symbol',
         'Clockwise Rightwards and Leftwards Open Circle Arrows with Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        '1 sayısı',
+        '1 sayısı olan saat yönünde oklar',
+        'oklar',
+        'saat yönünde'
     ],
     '▶️': [
-        'Play Button',
+        'Oynatma düğmesi',
         ':play_button:',
         'Right Triangle',
         'Right-Pointing Triangle',
         'Black Right-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'oynatma',
+        'sağ',
+        'üçgen'
     ],
     '◀️': [
-        'Reverse Button',
+        'Geri düğmesi',
         ':reverse_button:',
         'Left Triangle',
         'Left-Pointing Triangle',
         'Black Left-Pointing Triangle',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'sol',
+        'ters',
+        'üçgen'
     ],
     '🔼': [
-        'Upwards Button',
+        'Yukarı düğmesi',
         ':upwards_button:',
         'Up Triangle',
         'Up-Pointing Triangle',
         'Up-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'düğme',
+        'üçgen',
+        'yukarı üçgen düğmesi'
     ],
     '🔽': [
-        'Downwards Button',
+        'Aşağı düğmesi',
         ':downwards_button:',
         'Down Triangle',
         'Down-Pointing Triangle',
         'Down-Pointing Small Red Triangle',
-        ':blue:'
+        ':blue:',
+        'aşağı üçgen düğmesi',
+        'düğme',
+        'üçgen'
     ],
     '⏩': [
-        'Fast-Forward Button',
+        'Ileri sarma düğmesi',
         ':fast-forward_button:',
         ':fast_forward_button:',
         'Fast Forward',
         'Fast Forward Symbol',
         'Black Right-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'sağ',
+        'sağa çift ok'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Hızlı geri düğmesi',
         ':fast_reverse_button:',
         'Rewind',
         'Rewind Symbol',
         'Black Left-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'geri sarma düğmesi',
+        'ok',
+        'sol',
+        'sola çift ok'
     ],
     '⏫': [
-        'Fast Up Button',
+        'Hızlı yukarı düğmesi',
         ':fast_up_button:',
         'Up-Pointing Double Triangle',
         'Black Up-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'ok',
+        'yukarı',
+        'yukarı çift ok'
     ],
     '⏬': [
-        'Fast Down Button',
+        'Hızlı aşağı düğmesi',
         ':fast_down_button:',
         'Down-Pointing Double Triangle',
         'Black Down-Pointing Double Triangle',
-        ':blue:'
+        ':blue:',
+        'aşağı',
+        'aşağı çift ok',
+        'ok'
     ],
     '⏹️': [
-        'Stop Button',
+        'Durdurma düğmesi',
         ':stop_button:',
         'Stop',
         'Stop Symbol',
         'Black Square for Stop',
-        ':blue:'
+        ':blue:',
+        'durdur',
+        'kare'
     ],
     '⏏️': [
-        'Eject Button',
+        'Çıkarma düğmesi',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'çıkar'
     ],
     '🎦': [
-        'Cinema',
+        'Sinema',
         ':cinema_button:',
         'Cinema Screen',
         'Movies',
         'Film',
         'Cinema Symbol',
         'Recording',
-        ':blue:'
+        ':blue:',
+        'eğlence',
+        'film işareti'
     ],
     '📶': [
-        'Antenna Bars',
+        'Sinyal gücü',
         ':antenna_bars_button:',
         'Reception Bars',
         'Signal Strength',
         'Stairs',
         'Signal Strength Symbol',
         'Antenna with Bars',
-        ':blue:'
+        ':blue:',
+        'anten',
+        'çubuk işaretli anten',
+        'mobil',
+        'sinyal',
+        'telefon'
     ],
     '✖️': [
-        'Multiply',
+        'Çarpım işareti',
         ':multiply:',
         'Times',
         'Multiplication Symbol',
         'Heavy Multiplication X',
-        ':black:'
+        ':black:',
+        '×',
+        'çarpı',
+        'çarpım',
+        'çarpma',
+        'iptal',
+        'işaret',
+        'kalın çarpı işareti',
+        'x'
     ],
     '➕': [
-        'Plus',
+        'Artı',
         ':plus:',
         'Plus Symbol',
         'Heavy Plus Sign',
-        ':black:'
+        ':black:',
+        '+',
+        'artı işareti',
+        'işaret',
+        'koyu renk artı işareti',
+        'matematik'
     ],
     '➖': [
-        'Minus',
+        'Eksi',
         ':minus:',
         'Minus Symbol',
         'Heavy Minus Sign',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'eksi işareti',
+        'işaret',
+        'koyu renk eksi işareti',
+        'matematik'
     ],
     '➗': [
-        'Divide',
+        'Bölü işareti',
         ':divide:',
         'Division Symbol',
         'Heavy Division Sign',
-        ':black:'
+        ':black:',
+        '÷',
+        'bölü',
+        'işaret',
+        'koyu renk bölü işareti',
+        'matematik'
     ],
     '🟰': [
-        'Heavy Equals Sign',
+        'Kalın eşittir işareti',
         ':heavy_equals_sign:',
         'Equals',
         'Result',
-        ':black:'
+        ':black:',
+        'eşit',
+        'eşitlik',
+        'eşittir',
+        'eşittir işareti',
+        'işaret',
+        'matematik',
+        'sembol'
     ],
     '♾️': [
-        'Infinity',
+        'Sonsuz',
         ':infinity:',
-        'Permanent Paper Sign'
+        'Permanent Paper Sign',
+        'evrensel',
+        'sınırsız',
+        'sonsuzluk'
     ],
     '‼️': [
-        'Double Exclamation Mark',
+        'Çift ünlem',
         ':double_exclamation_mark:',
         'Red Double Exclamation Mark',
-        ':red:'
+        ':red:',
+        '!',
+        '!!',
+        'işaret',
+        'noktalama',
+        'ünlem'
     ],
     '⁉️': [
-        'Exclamation Question Mark',
+        'Ünlemli soru işareti',
         ':exclamation_question_mark:',
         'Red Exclamation Mark and Question Mark',
-        ':red:'
+        ':red:',
+        '!',
+        '!?',
+        '?',
+        'işaret',
+        'noktalama',
+        'soru',
+        'ünlem'
     ],
     '❓': [
-        'Question Mark',
+        'Kırmızı soru işareti',
         ':question_mark:',
         'Red Question Mark',
         'Black Question Mark Ornament',
-        ':red:'
+        ':red:',
+        '?',
+        'işaret',
+        'noktalama',
+        'soru',
+        'soru işareti'
     ],
     '❔': [
-        'White Question Mark',
+        'Beyaz soru işareti',
         ':white_question_mark:',
         ':question_mark:',
         'White Question Mark',
         'White Question Mark Ornament',
-        ':white:'
+        ':white:',
+        '?',
+        'işaret',
+        'noktalama',
+        'soru'
     ],
     '❗': [
-        'Exclamation Mark',
+        'Kırmızı ünlem işareti',
         ':exclamation_mark:',
         'Red Exclamation Mark',
         'Heavy Exclamation Mark Symbol',
-        ':red:'
+        ':red:',
+        '!',
+        'işaret',
+        'noktalama',
+        'ünlem',
+        'ünlem işareti'
     ],
     '❕': [
-        'White Exclamation Mark',
+        'Beyaz ünlem işareti',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'White Exclamation Mark Ornament',
-        ':white:'
+        ':white:',
+        '!',
+        'işaret',
+        'noktalama',
+        'ünlem'
     ],
     '⭕': [
-        'Hollow Red Circle',
+        'Kalın kırmızı çember',
         ':hollow_red_circle:',
         'Circle',
         'Correct',
         'Red Circle',
         'Circle Mark',
         'Heavy Large Circle',
-        ':red:'
+        ':red:',
+        'çember',
+        'kalın çember',
+        'o'
     ],
     '☑️': [
-        'Check Box with Check',
+        'Seçilmiş onay kutusu',
         ':check_box_with_check:',
         'V',
         'Checkbox',
         'Check Mark In Box',
-        'Ballot Box with Check'
+        'Ballot Box with Check',
+        '✓',
+        'kutu',
+        'kutulu',
+        'kutulu onay işareti',
+        'onay',
+        'seçili onay işareti'
     ],
     '✔️': [
-        'Check Mark',
+        'Onay işareti',
         ':check_mark:',
         'V',
         'Check',
         'Tick',
         'Checkmark',
         'Heavy Check Mark',
-        ':black:'
+        ':black:',
+        '✓',
+        'işaret',
+        'kalın onay işareti',
+        'onay'
     ],
     '❌': [
-        'Cross Mark',
+        'Çarpı işareti',
         ':cross_mark:',
         'Cross',
         'X',
-        ':red:'
+        ':red:',
+        '×',
+        'çarpı',
+        'çarpma',
+        'iptal',
+        'işaret'
     ],
     '✅': [
-        'Check Mark Button',
+        'Onay işareti düğmesi',
         ':check_mark_button:',
         'V',
         'Green Check Mark',
         'Green Tick',
         'Check Mark',
         'White Heavy Check Mark',
-        ':green:'
+        ':green:',
+        '✓',
+        'düğme',
+        'işaret',
+        'kalın onay işareti',
+        'onay',
+        'onay işareti'
     ],
     '❎': [
-        'Cross Mark Button',
+        'Çarpı işareti düğmesi',
         ':cross_mark_button:',
         'Cross',
         'X',
         'X Mark',
         'Negative Squared Cross Mark',
-        ':green:'
+        ':green:',
+        '×',
+        'çarpım',
+        'çarpma',
+        'kare',
+        'X kare içinde'
     ],
     '#️⃣': [
-        'Keycap Number Sign',
+        'Tuş: #',
         ':hash_key:',
         '#',
         'Hash Key',
@@ -4405,221 +7950,312 @@ emojis_language[lang][5] = {
         'Octothorpe',
         'Pound Key',
         'Number Sign',
-        ':blue:'
+        ':blue:',
+        'tuş'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Tuş: *',
         ':asterisk:',
         'Star Keycap',
-        ':blue:'
+        ':blue:',
+        'tuş'
     ],
     '0️⃣': [
-        'Number 0',
+        'Tuş: 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'sıfır',
+        'tuş'
     ],
     '1️⃣': [
-        'Number 1',
+        'Tuş: 1',
         ':number_1:',
-        'Keycap Digit One'
+        'Keycap Digit One',
+        '1',
+        'bir',
+        'tuş'
     ],
     '2️⃣': [
-        'Number 2',
+        'Tuş: 2',
         ':number_2:',
-        'Keycap Digit Two'
+        'Keycap Digit Two',
+        '2',
+        'iki',
+        'tuş'
     ],
     '3️⃣': [
-        'Number 3',
+        'Tuş: 3',
         ':number_3:',
-        'Keycap Digit Three'
+        'Keycap Digit Three',
+        '3',
+        'tuş',
+        'üç'
     ],
     '4️⃣': [
-        'Number 4',
+        'Tuş: 4',
         ':number_4:',
-        'Keycap Digit Four'
+        'Keycap Digit Four',
+        '4',
+        'dört',
+        'tuş'
     ],
     '5️⃣': [
-        'Number 5',
+        'Tuş: 5',
         ':number_5:',
-        'Keycap Digit Five'
+        'Keycap Digit Five',
+        '5',
+        'beş',
+        'tuş'
     ],
     '6️⃣': [
-        'Number 6',
+        'Tuş: 6',
         ':number_6:',
-        'Keycap Digit Six'
+        'Keycap Digit Six',
+        '6',
+        'altı',
+        'tuş'
     ],
     '7️⃣': [
-        'Number 7',
+        'Tuş: 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'tuş',
+        'yedi'
     ],
     '8️⃣': [
-        'Number 8',
+        'Tuş: 8',
         ':number_8:',
-        'Keycap Digit Eight'
+        'Keycap Digit Eight',
+        '8',
+        'sekiz',
+        'tuş'
     ],
     '9️⃣': [
-        'Number 9',
+        'Tuş: 9',
         ':number_9:',
-        'Keycap Digit Nine'
+        'Keycap Digit Nine',
+        '9',
+        'dokuz',
+        'tuş'
     ],
     '🔟': [
-        'Number 10',
+        'Tuş: 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Keycap Digit Ten'
+        'Keycap Digit Ten',
+        'tuş'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Büyük harfler',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Input Symbol for Uppercase Letters',
         'Input Symbol for Latin Capital Letters',
-        ':blue:'
+        ':blue:',
+        'büyük harf',
+        'Latin',
+        'Latin büyük harfleri',
+        'Latin büyük harfleriyle giriş'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Küçük harfler',
         ':input_latin_lowercase:',
         'abcd',
         'Lowercase',
         'Input Symbol for Lowercase Letters',
         'Input Symbol for Latin Small Letters',
-        ':blue:'
+        ':blue:',
+        'alfabe',
+        'küçük harf',
+        'Latin',
+        'Latin küçük harfleri',
+        'Latin küçük harfleriyle giriş'
     ],
     '🔢': [
-        'Input Numbers',
+        'Sayılar',
         ':input_numbers:',
         '1234',
         'Numbers',
         'Numeric Input',
         'Input Symbol for Numbers',
-        ':blue:'
+        ':blue:',
+        'sayı girişi'
     ],
     '🔣': [
-        'Input Symbol for Symbols',
+        'Işaretler',
         ':input_symbols:',
         'Semboller',
         'Symbol Input',
-        ':blue:'
+        ':blue:',
+        'işaret girişi'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Latin alfabesi',
         ':input_latin_letters:',
         'abc',
         'Alphabet',
         'Letters',
         'Input Symbol for Letters',
         'Input Symbol for Latin Letters',
-        ':blue:'
+        ':blue:',
+        'İngilizce',
+        'Latin',
+        'Latin alfabesiyle giriş'
     ],
     '🅰️': [
-        'A Button (Blood Type)',
+        'A düğmesi (kan grubu)',
         ':a_blood:',
         'Blood Type A',
         'Letter A',
         'Negative Squared Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'A',
+        'A grubu kan',
+        'kan',
+        'kan grubu',
+        'kan grubu A',
+        'kırmızı kutuda A harfi'
     ],
     '🆎': [
-        'AB Button (Blood Type)',
+        'AB düğmesi (kan grubu)',
         ':ab_blood:',
         'Letters AB',
         'Blood Type AB',
         'Negative Squared AB',
-        ':red:'
+        ':red:',
+        'AB',
+        'AB grubu kan',
+        'kan',
+        'kan grubu',
+        'kan grubu AB'
     ],
     '🅱️': [
-        'B Button (Blood Type)',
+        'B grubu (kan grubu)',
         ':b_blood:',
         'Letter B',
         'Blood Type B',
         'Negative Squared Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'B',
+        'B grubu kan',
+        'B tuşu',
+        'kan',
+        'kan grubu',
+        'kan grubu B',
+        'kırmızı kutuda B harfi'
     ],
     '🆑': [
-        'CL Button',
+        'CL düğmesi',
         ':cl_button:',
         'Clear',
         'Clear Button',
         'CL Sign',
         'Squared CL',
         'Letters CL',
-        ':red:'
+        ':red:',
+        'CL',
+        'CL işareti',
+        'sil'
     ],
     '🆒': [
-        'Cool Button',
+        'COOL düğmesi',
         ':cool_button:',
         'Cool Square',
         'Cool Sign',
         'Squared Cool',
-        ':blue:'
+        ':blue:',
+        'harika',
+        'hoş',
+        'serin',
+        'serin işareti'
     ],
     '🆓': [
-        'Free Button',
+        'FREE düğmesi',
         ':free_button:',
         'Free',
         'Free Sign',
         'Squared Free',
-        ':blue:'
+        ':blue:',
+        'bedava',
+        'bedelsiz',
+        'işaret',
+        'ücretsiz',
+        'ücretsiz işareti'
     ],
     'ℹ️': [
-        'Information',
-        ':info_button:',
         'Bilgi',
+        ':info_button:',
         'Lowercase I',
         'Tourist Information',
         'Information Source',
-        ':blue:'
+        ':blue:',
+        'i harfi'
     ],
     '🆔': [
-        'ID Button',
+        'ID düğmesi',
         ':id_button:',
         'ID',
         'Identification',
         'Identification Sign',
         'Squared ID',
-        ':purple:'
+        ':purple:',
+        'işaret',
+        'kimlik',
+        'kimlik işareti'
     ],
     '🆕': [
-        'New Button',
+        'NEW düğmesi',
         ':new_button:',
         'New',
         'New Sign',
         'Squared New',
-        ':blue:'
+        ':blue:',
+        'işaret',
+        'yeni',
+        'Yeni işareti'
     ],
     '🅾️': [
-        'O Button (Blood Type)',
+        '0 düğmesi (kan grubu)',
         ':0_blood:',
         'Blood Type O',
         '0',
         'Negative Squared Latin Capital Letter',
         'Letter O',
-        ':red:'
+        ':red:',
+        'kan',
+        'kan grubu',
+        'kan grubu O',
+        'O',
+        'O grubu kan'
     ],
     '🆗': [
-        'OK Button',
+        'OK düğmesi',
         ':ok_button:',
         'Tamam',
         'Okay',
         'Square',
         'OK Sign',
         'Squared OK',
-        ':blue:'
+        ':blue:',
+        'OK işareti',
+        'tamam işareti'
     ],
     '🅿️': [
-        'P Button',
+        'P düğmesi',
         ':p_button:',
         ':parking_sign:',
         'Parking Sign',
         'Negative Squared Latin Capital Letter',
         'Letter P',
-        ':blue:'
+        ':blue:',
+        'park yeri'
     ],
     '🆘': [
-        'SOS Button',
+        'SOS düğmesi',
         ':sos_button:',
         'Distress Signal',
         'Emergency',
@@ -4627,279 +8263,402 @@ emojis_language[lang][5] = {
         'SOS Sign',
         'Squared SOS',
         'Yardım',
-        ':red:'
+        ':red:',
+        'işaret',
+        'SOS işareti'
     ],
     '🆙': [
-        'Up! Button',
+        'UP! düğmesi',
         ':up_button:',
         'Level Up',
         'Up',
         'Up Sign',
         'Squared Up with Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'işaret',
+        'YUKARI!',
+        'YUKARI! işareti'
     ],
     '🆚': [
-        'Vs Button',
+        'VS düğmesi',
         ':vs_button:',
         'Squared Vs',
-        ':orange:'
+        ':orange:',
+        'işaret',
+        'karşılaştırma',
+        'karşılaştırma işareti',
+        'vs'
     ],
     '🆖': [
-        'NG Button',
+        'NG düğmesi',
         ':ng_button:',
         'Squared NG',
         'No Good Sign',
         'No Good',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'işaret',
+        'ng',
+        'NG işareti'
     ],
     '🔴': [
-        'Red Circle',
+        'Kırmızı daire',
         ':red_circle:',
         'Large Red Circle',
-        ':red:'
+        ':red:',
+        'büyük kırmızı çember',
+        'çember',
+        'kırmızı'
     ],
     '🟠': [
-        'Orange Circle',
+        'Turuncu daire',
         ':orange_circle:',
         'Large Orange Circle',
-        ':orange:'
+        ':orange:',
+        'daire',
+        'turuncu'
     ],
     '🟡': [
-        'Yellow Circle',
+        'Sarı daire',
         ':yellow_circle:',
         'Large Yellow Circle',
-        ':yellow:'
+        ':yellow:',
+        'daire',
+        'sarı'
     ],
     '🟢': [
-        'Green Circle',
+        'Yeşil daire',
         ':green_circle:',
         'Large Green Circle',
-        ':green:'
+        ':green:',
+        'daire',
+        'yeşil'
     ],
     '🔵': [
-        'Blue Circle',
+        'Mavi daire',
         ':blue_circle:',
         'Large Blue Circle',
-        ':blue:'
+        ':blue:',
+        'büyük mavi çember',
+        'çember',
+        'mavi'
     ],
     '🟣': [
-        'Purple Circle',
+        'Mor daire',
         ':purple_circle:',
         'Large Purple Circle',
-        ':purple:'
+        ':purple:',
+        'daire',
+        'mor'
     ],
     '🟤': [
-        'Brown Circle',
+        'Kahverengi daire',
         ':brown_circle:',
         'Large Brown Circle',
-        ':brown:'
+        ':brown:',
+        'daire',
+        'kahverengi'
     ],
     '⚫': [
-        'Black Circle',
+        'Siyah daire',
         ':black_circle:',
         'Medium Black Circle',
-        ':black:'
+        ':black:',
+        'daire',
+        'geometri'
     ],
     '⚪': [
-        'White Circle',
+        'Beyaz daire',
         ':white_circle:',
         'Medium White Circle',
-        ':white:'
+        ':white:',
+        'daire',
+        'geometri'
     ],
     '🟥': [
-        'Red Square',
+        'Kırmızı kare',
         ':red_square:',
         'Large Red Square',
-        ':red:'
+        ':red:',
+        'kare',
+        'kırmızı'
     ],
     '🟧': [
-        'Orange Square',
+        'Turuncu kare',
         ':orange_square:',
         'Large Orange Square',
-        ':orange:'
+        ':orange:',
+        'kare',
+        'turuncu'
     ],
     '🟨': [
-        'Yellow Square',
+        'Sarı kare',
         ':yellow_square:',
         'Large Yellow Square',
-        ':yellow:'
+        ':yellow:',
+        'kare',
+        'sarı'
     ],
     '🟩': [
-        'Green Square',
+        'Yeşil kare',
         ':green_square:',
         'Large Green Square',
-        ':green:'
+        ':green:',
+        'kare',
+        'yeşil'
     ],
     '🟦': [
-        'Blue Square',
+        'Mavi kare',
         ':blue_square:',
         'Large Blue Square',
-        ':blue:'
+        ':blue:',
+        'kare',
+        'mavi'
     ],
     '🟪': [
-        'Purple Square',
+        'Mor kare',
         ':purple_square:',
         'Large Purple Square',
-        ':purple:'
+        ':purple:',
+        'kare',
+        'mor'
     ],
     '🟫': [
-        'Brown Square',
+        'Kahverengi kare',
         ':brown_square:',
         'Large Brown Square',
-        ':brown:'
+        ':brown:',
+        'kahverengi',
+        'kare'
     ],
     '⬛': [
-        'Black Large Square',
+        'Büyük siyah kare',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'geometri',
+        'kare',
+        'siyah kare'
     ],
     '⬜': [
-        'White Large Square',
+        'Büyük beyaz kare',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'geometri',
+        'kare'
     ],
     '◼️': [
-        'Black Medium Square',
+        'Orta boy siyah kare',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'geometri',
+        'kare',
+        'siyah'
     ],
     '◻️': [
-        'White Medium Square',
+        'Orta boy beyaz kare',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'geometri',
+        'gri',
+        'kare'
     ],
     '◾': [
-        'Black Medium Small Square',
+        'Küçük-orta siyah kare',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'geometri',
+        'kare'
     ],
     '◽': [
-        'White Medium Small Square',
+        'Küçük-orta beyaz kare',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'geometri',
+        'gri',
+        'kare'
     ],
     '▪️': [
-        'Black Small Square',
+        'Küçük siyah kare',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'geometri',
+        'kare'
     ],
     '▫️': [
-        'White Small Square',
+        'Küçük beyaz kare',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'geometri',
+        'kare'
     ],
     '💠': [
-        'Diamond Shape with a Dot Inside',
+        'Içinde noktalı karo',
         ':diamond_shape_with_dot:',
         'Cuteness',
         'Diamond Flower',
-        'Kawaii'
+        'Kawaii',
+        'baklava',
+        'çizgi roman',
+        'elmas',
+        'elmas biçimli',
+        'geometrik',
+        'içinde noktalı baklava şekli',
+        'içinde noktalı elmas biçimi',
+        'karo'
     ],
     '🔶': [
-        'Large Orange Diamond',
+        'Büyük turuncu karo',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'karo',
+        'turuncu'
     ],
     '🔷': [
-        'Large Blue Diamond',
+        'Büyük mavi karo',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'karo',
+        'mavi'
     ],
     '🔸': [
-        'Small Orange Diamond',
+        'Küçük turuncu karo',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'karo',
+        'turuncu'
     ],
     '🔹': [
-        'Small Blue Diamond',
+        'Küçük mavi karo',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'karo',
+        'mavi'
     ],
     '🔺': [
-        'Red Triangle Pointed Up',
+        'Yukarı bakan kırmızı üçgen',
         ':red_triangle_pointed_up:',
         'Up-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'kırmızı',
+        'üçgen',
+        'yukarı kırmızı üçgen'
     ],
     '🔻': [
-        'Red Triangle Pointed Down',
+        'Aşağı bakan kırmızı üçgen',
         ':red_triangle_pointed_down:',
         'Down-Pointing Red Triangle',
-        ':red:'
+        ':red:',
+        'aşağı kırmızı üçgen',
+        'kırmızı',
+        'üçgen'
     ],
     '🔳': [
-        'White Square Button',
+        'Beyaz kare düğme',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'düğme',
+        'kare'
     ],
     '🔲': [
-        'Black Square Button',
+        'Siyah kare düğme',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'düğme',
+        'kare'
     ],
     '©️': [
-        'Copyright',
+        'Telif hakkı işareti',
         ':copyright:',
         ':c:',
-        'Copyright Sign'
+        'Copyright Sign',
+        'c',
+        'telif hakkı'
     ],
     '®️': [
-        'Registered',
+        'Tescil işareti',
         ':registered:',
         ':r:',
-        'Registered Sign'
+        'Registered Sign',
+        'r',
+        'tescilli',
+        'tescilli işareti'
     ],
     '™️': [
-        'Trade Mark',
+        'Ticari marka işareti',
         ':trade_mark:',
         ':tm:',
         'Trademark',
-        'Trade Mark Sign'
+        'Trade Mark Sign',
+        'işaret',
+        'ticari marka'
     ],
     '🛅': [
-        'Left Luggage',
+        'Eşya emanet',
         ':left_luggage:',
         'Bag With Key',
         'Locked Suitcase',
-        ':blue:'
+        ':blue:',
+        'bagaj',
+        'bagaj hizmeti',
+        'kasa',
+        'kayıp bagaj'
     ],
     '🛄': [
-        'Baggage Claim',
+        'Bagaj teslim',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'bagaj',
+        'bagaj alma yeri',
+        'bavul',
+        'çanta',
+        'seyahat'
     ],
     '🛃': [
-        'Customs',
+        'Gümrük',
         ':customs:',
         ':blue:'
     ],
     '🛂': [
-        'Passport Control',
+        'Pasaport kontrolü',
         ':passport_control:',
         'Border Control',
-        ':blue:'
+        ':blue:',
+        'kontrol',
+        'pasaport'
     ],
     '🛜': [
-        'Wireless',
+        'Kablosuz',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'ağ',
+        'akıllı telefon',
+        'bağlantı',
+        'bilgisayar',
+        'geniş bant',
+        'internet',
+        'modem',
+        'wlan'
     ],
     '🚰': [
-        'Potable Water Symbol',
+        'Içilebilir su',
         ':potable_water_symbol:',
         'Thirst',
         'Thirsty',
         'Water Tap',
-        'Water Faucet'
+        'Water Faucet',
+        'içme suyu',
+        'işaret',
+        'musluk',
+        'musluk ve bardak',
+        'su'
     ],
     '🇦': [
         'Letter A',
@@ -5058,1158 +8817,2019 @@ emojis_language[lang][5] = {
         'Regional Indicator Symbol Letter Z'
     ],
     '💌': [
-        'Love Letter',
+        'Aşk mektubu',
         ':love_letter:',
         'Heart Envelope',
-        'Love Note'
+        'Love Note',
+        'kalp',
+        'kalpli mektup',
+        'mektup',
+        'romantizm'
     ],
     '🚮': [
-        'Put Litter in Its Place Symbol',
+        'Çöp kutusu işareti',
         ':put_litter_in_bing_sign:',
         'Litter in Bin Sign',
         'Put Litter In Trash',
-        'Person With Trash'
+        'Person With Trash',
+        'çöp kutusu',
+        'çöpü yerine atın',
+        'işaret'
     ],
     '♿': [
-        'Wheelchair Symbol',
+        'Tekerlekli sandalye sembolü',
         ':wheelchair_symbol:',
-        'Accessible Bathroom'
+        'Accessible Bathroom',
+        'erişim',
+        'işaret',
+        'tekerlekli sandalye',
+        'tekerlekli sandalye erişimi',
+        'tekerlekli sandalye simgesi'
     ],
     '🚹': [
-        'Mens Symbol',
+        'Erkekler tuvaleti',
         ':mens_symbol:',
         'Mens Symbol',
         'Mens Toilet',
         'Male Restroom',
         'Male WC',
-        ':blue:'
+        ':blue:',
+        'işaret',
+        'tuvalet'
     ],
     '🚺': [
-        'Womens Symbol',
+        'Kadınlar tuvaleti',
         ':womens_symbol:',
         'Womens Symbol',
         'Womens Toilet',
         'Female Restroom',
         'Famale WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'bayanlar tuvaleti',
+        'işaret',
+        'tuvalet'
     ],
     '🚻': [
-        'Restroom',
+        'Tuvalet',
         ':restroom:',
         'Bathroom Sign',
         'Toilet Sign',
         'WC Sign',
-        ':blue:'
+        ':blue:',
+        'lavabo',
+        'wc'
     ],
     '🚼': [
-        'Baby Symbol',
+        'Bebek işareti',
         ':baby_symbol:',
         'Baby Change Station',
         'Baby Change Symbol',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'bebek',
+        'bebek alt değiştirme yeri',
+        'bebek teknede'
     ],
     '🚾': [
-        'Water Closet',
+        'Wc',
         ':wc:',
-        'WC',
         'Toilet WC',
-        ':blue:'
+        ':blue:',
+        'lavabo',
+        'tuvalet'
     ],
     '⚠️': [
-        'Warning Sign',
+        'Uyarı işareti',
         ':warning_sign:',
         'Alert Symbol',
-        ':yellow:'
+        ':yellow:',
+        'dikkat',
+        'işaret',
+        'uyarı'
     ],
     '🚸': [
-        'Children Crossing',
+        'Karşıya geçen çocuklar',
         ':children_crossing:',
         'Kids Crossing',
         'School Crossing',
-        ':yellow:'
+        ':yellow:',
+        'çocuklar',
+        'işaret',
+        'karşıya geçiş'
     ],
     '🔅': [
-        'Low Brightness Symbol',
+        'Düşük parlaklık',
         ':low_brightness_symbol:',
         'Dim Button',
-        'Decrease Brightness'
+        'Decrease Brightness',
+        'düşük',
+        'düşük parlaklık işareti',
+        'karanlık',
+        'parlaklık'
     ],
     '🔆': [
-        'High Brightness Symbol',
+        'Yüksek parlaklık',
         ':high_brightness_symbol:',
         'Increase Brightness',
-        'Bright Button'
+        'Bright Button',
+        'parlak',
+        'parlaklık',
+        'yüksek parlaklık işareti'
     ],
     '📳': [
-        'Vibration Mode',
+        'Titreşim modu',
         ':vibration_mode:',
         'Phone Heart',
         'Silent Mode',
-        ':orange:'
+        ':orange:',
+        'cep telefonu',
+        'mobil',
+        'mod',
+        'telefon'
     ],
     '📴': [
-        'Mobile Phone Off',
+        'Cep telefonu kapalı',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'cep telefonu',
+        'kapalı',
+        'mobil',
+        'telefon'
     ],
     '〰️': [
-        'Wave',
+        'Dalgalı çizgi',
         'Wavy Dash',
-        ':wave:'
+        ':wave:',
+        'çizgi',
+        'dalgalı',
+        'uzun ses işareti'
     ],
     '💱': [
-        'Currency Exchange',
-        ':currency_exchange:'
+        'Kambiyo',
+        ':currency_exchange:',
+        'bozdurma',
+        'döviz',
+        'para'
     ],
     '💲': [
-        'Heavy Dollar Sign',
+        'Dolar işareti',
         ':dollar_symbol:',
         'Dollar',
-        'Dollar Sign'
+        'Dollar Sign',
+        'dolar',
+        'koyu renk dolar işareti',
+        'para'
     ],
     '♻️': [
-        'Black Universal Recycling Symbol',
+        'Geri dönüşüm simgesi',
         ':recycling_symbol:',
         'Recycling Symbol',
         'Recycle Logo',
-        ':green:'
+        ':green:',
+        'evrensel',
+        'geri dönüşüm',
+        'işaret',
+        'koyu renk evrensel geri dönüşüm simgesi'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Üçlü çatal işareti',
         ':trident_emblem:',
         'Pitchfork',
-        'Trident'
+        'Trident',
+        'amblem',
+        'çıpa',
+        'üçlü çatal'
     ],
     '📛': [
-        'Name Badge',
+        'Ad rozeti',
         ':name_badge:',
         'Tofu On Fire',
         'Name Tag',
-        'Fire Tag'
+        'Fire Tag',
+        'ad',
+        'rozet'
     ],
     '🔰': [
-        'Japanese Symbol for Beginner',
+        'Japonca yeni başlayan sembolü',
         ':japanese_symbol_beginner:',
         'Shoshinsha Mark',
         'Yellow Green Shield',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'Japonca',
+        'yeni başlayan',
+        'yeşil ve sarı',
+        'yeşil ve sarı yaprak'
     ],
     '➰': [
-        'Curly Loop',
+        'Kıvrık döngü',
         ':curly_loop:',
         'Curling Loop',
-        'Loop'
+        'Loop',
+        'döngü',
+        'dönüş'
     ],
     '➿': [
-        'Double Curly Loop',
+        'Çift kıvrık döngü',
         ':double_curly_loop:',
         'Double Curling Loop',
-        'Voicemail'
+        'Voicemail',
+        'Japonya',
+        'kıvrık döngü',
+        'ücretsiz numara'
     ],
     '〽️': [
-        'Part Alternation Mark',
+        'Parça değiştirme işareti',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'bölüm değiştirme işareti',
+        'işaret',
+        'parça'
     ],
     '✳️': [
-        'Eight Spoked Asterisk',
+        'Sekiz uçlu yıldız',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'asterisk',
+        'yıldız'
     ],
     '✴️': [
-        'Eight Pointed Black Star',
+        'Sekiz noktalı yıldız',
         ':eight_pointed_star:',
         'Orange Star',
         'Eight Pointed Star',
-        ':orange:'
+        ':orange:',
+        '*',
+        'yıldız'
     ],
     '❇️': [
-        'Sparkle',
+        'Parlama',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'pırıltı'
     ],
     'Ⓜ️': [
-        'Circled M',
+        'Daire içinde M harfi',
         'Circled Latin Capital Letter M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'daire',
+        'm'
     ],
     '🈁': [
-        'Japanese Word Sign Meaning Here',
+        'Japonca "burada" düğmesi',
         'Squared Katakana Koko',
         ':japanese_here:',
         'Here',
         'Destination',
-        ':blue:'
+        ':blue:',
+        'burada',
+        'japonca',
+        'japonca burada işareti'
     ],
     '🈂️': [
-        'Japanese Sign Meaning Service or Service Charge',
+        'Japonca "servis ücreti" düğmesi',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'japonca',
+        'japonca "servis ücreti" simgesi',
+        'servis ücreti'
     ],
     '🈷️': [
-        'Japanese Sign Meaning Monthly Amount',
+        'Japonca "aylık ücret" düğmesi',
         'Squared CJK Unified Ideograph-6708',
         ':japanese_monthly_amouny:',
         'Radical 74',
         '月',
-        ':orange:'
+        ':orange:',
+        'aylık',
+        'japonca',
+        'japonca "aylık" düğmesi',
+        'japonca "aylık" sembolü'
     ],
     '🈶': [
-        'Japanese Sign Meaning Not Free of Charge',
+        'Japonca "ücretsiz değil" düğmesi',
         'Squared CJK Unified Ideograph-6709',
         ':japanese_own:',
         'Own',
         '有',
-        ':orange:'
+        ':orange:',
+        'bedava değil',
+        'japonca',
+        'japonca "bedava değil" düğmesi',
+        'japonca "bedava değil" simgesi'
     ],
     '🈯': [
-        'Japanese Sign Meaning Reserved',
+        'Japonca "rezerve" düğmesi',
         'Squared CJK Unified Ideograph-6307',
         ':japanese_reserved:',
         'Finger Point',
         '指',
-        ':green:'
+        ':green:',
+        'japonca',
+        'japonca rezerve sembolü',
+        'rezerve',
+        'rezerve düğmesi'
     ],
     '🉐': [
-        'Japanese Sign Meaning Bargain',
+        'Japonca "avantaj" düğmesi',
         'Circled Ideograph Advantage',
         ':japanese_acquire:',
         'Acquire',
         '得',
-        ':red:'
+        ':red:',
+        'indirim',
+        'japonca',
+        'japonca "indirim" düğmesi',
+        'japonca "indirim" simgesi'
     ],
     '🈹': [
-        'Japanese Sign Meaning Discount',
+        'Japonca "indirim" düğmesi',
         'Squared CJK Unified Ideograph-5272',
         ':japanese_discount:',
         'Bargain Sale',
         '割',
-        ':red:'
+        ':red:',
+        'indirim',
+        'japonca',
+        'japonca "indirim" sembolü'
     ],
     '🈚': [
-        'Japanese Sign Meaning Free of Charge',
+        'Japonca "ücretsiz" düğmesi',
         'Squared CJK Unified Ideograph-7121',
         ':japanese_lacking:',
         'Lacking',
         '無',
-        ':orange:'
+        ':orange:',
+        'bedava işareti',
+        'japonca',
+        'japonca bedava düğmesi'
     ],
     '🈲': [
-        'Japanese Sign Meaning Prohibited',
+        'Japonca "yasak" düğmesi',
         'Squared CJK Unified Ideograph-7981',
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'japon "yasak" düğmesi',
+        'japon "yasak" sembolü',
+        'Japonca'
     ],
     '🉑': [
-        'Japanese Sign Meaning Acceptable',
+        'Japonca "kabul edilebilir" düğmesi',
         'Circled Ideograph Accept',
         ':japanese_accept:',
         'Accept',
-        ':orange:'
+        ':orange:',
+        'japonca',
+        'japonca "kabul edilebilir" işareti',
+        'kabul edilebilir'
     ],
     '🈸': [
-        'Japanese Sign Meaning Application',
+        'Japonca "uygulama" düğmesi',
         'Squared CJK Unified Ideograph-7533',
         ':japanese_application_form:',
         'Application Form',
         'Monkey',
         'Request',
         '申',
-        ':orange:'
+        ':orange:',
+        'başvuru',
+        'japonca',
+        'japonca "başvuru" düğmesi',
+        'japonca "başvuru" simgesi'
     ],
     '🈴': [
-        'Japanese Sign Meaning Passing (Grade)',
+        'Japonca "geçer not" düğmesi',
         'Squared CJK Unified Ideograph-5408',
         ':japanese_agreement:',
         'Agreement',
         '合',
-        ':red:'
+        ':red:',
+        'geçer not',
+        'Japonca'
     ],
     '🈳': [
-        'Japanese Sign Meaning Vacancy',
+        'Japonca "yer var" düğmesi',
         'Squared CJK Unified Ideograph-7a7a',
         ':japanese_available:',
         'Empty and Available',
         '空',
-        ':blue:'
+        ':blue:',
+        'çince',
+        'Japonca'
     ],
     '㊗️': [
-        'Japanese Sign Meaning Congratulations',
+        'Japonca "tebrikler" düğmesi',
         'Circled Ideograph Congratulation',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'japonca',
+        'kutlama',
+        'sembol',
+        'tebrik',
+        'tebrik sembolü'
     ],
     '㊙️': [
-        'Circled Ideograph Secret',
+        'Japonca "sır" düğmesi',
         ':japanese_secret:',
         'Japanese Sign Meaning Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        'japonca',
+        'japonca "sır" simgesi',
+        'sembol',
+        'sır'
     ],
     '🈺': [
-        'Japanese Sign Meaning Open for Business',
+        'Japonca "hizmete hazır" düğmesi',
         'Squared CJK Unified Ideograph-55b6',
         ':japanese_open_for_business:',
         'Work',
         '営',
-        ':orange:'
+        ':orange:',
+        'işletme açık',
+        'japinca "işletme açık" düğmesi',
+        'japonca',
+        'japonca "işletme açık" sembolü'
     ],
     '🈵': [
-        'Japanese Sign Meaning Full; No Vacancy',
+        'Japonca "yer yok" düğmesi',
         'Squared CJK Unified Ideograph-6e80',
         ':japanese_full:',
         'Full',
         '満',
-        ':red:'
+        ':red:',
+        'Japonca',
+        'yer yok'
     ],
     '🔘': [
-        'Radio Button',
-        ':radio_button:'
+        'Radyo düğmesi',
+        ':radio_button:',
+        'düğme',
+        'radyo'
     ],
     '🛑': [
-        'Stop Sign',
+        'Dur işareti',
         ':stop_sign:',
         'Octagonal Sign',
-        ':red:'
+        ':red:',
+        'dur',
+        'işaret',
+        'sekizgen'
     ],
     '⚕️': [
-        'Medical Symbol',
+        'Tıp sembolü',
         ':medical_symbol:',
         'Aesculapius',
         'Asklepios',
         'Rod of Asclepius',
-        'Staff of Aesculapius'
+        'Staff of Aesculapius',
+        'medikal sembol',
+        'medikal sembolü',
+        'personel',
+        'tıbbi sembol',
+        'tıp',
+        'tıp çalışanı'
     ],
     '🛗': [
-        'Elevator',
+        'Asansör',
         ':elevator:',
         ':lift:',
-        'Lift'
+        'Lift',
+        'alt kat',
+        'aşağı',
+        'çağırmak',
+        'çıkmak',
+        'erişilebilirlik',
+        'eşya',
+        'inmek',
+        'üst kat',
+        'yukarı'
     ],
     '⚧️': [
-        'Transgender Symbol',
-        ':transgender_sign:'
+        'Transgender sembolü',
+        ':transgender_sign:',
+        'transgender',
+        'transseksüel'
     ],
     '♂️': [
-        'Male Sign',
+        'Erkek sembolü',
         ':male_sign:',
         'Man Symbol',
-        'Mars Symbol'
+        'Mars Symbol',
+        'adam',
+        'erkek'
     ],
     '♀️': [
-        'Female Sign',
+        'Kadın sembolü',
         ':female_sign:',
         'Woman Symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'bayan',
+        'kadın'
     ]
 };
 /*food and drinks*/
 emojis_language[lang][6] = {
     '🍇': [
-        'Grapes',
+        'Üzüm',
         ':grapes:',
         'Grape',
-        ':purple:'
+        ':purple:',
+        'gıda',
+        'meyve',
+        'salkım'
     ],
     '🍈': [
-        'Melon',
+        'Kavun',
         ':melon:',
         'Cantaloupe',
         'Honeydew',
-        'Muskmelon'
+        'Muskmelon',
+        'gıda',
+        'meyve',
+        'meze',
+        'rakı',
+        'yemek'
     ],
     '🍉': [
-        'Watermelon',
+        'Karpuz',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'gıda',
+        'meyve'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandalina',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'gıda',
+        'meyve',
+        'portakal',
+        'turunç'
     ],
     '🍋': [
-        'Lemon',
+        'Limon',
         ':lemon:',
         'Lemonade',
-        ':yellow:'
+        ':yellow:',
+        'gıda',
+        'meyve',
+        'narenciye'
     ],
     '🍌': [
-        'Banana',
+        'Muz',
         ':banana:',
         'Plantain',
-        ':yellow:'
+        ':yellow:',
+        'gıda',
+        'maymun',
+        'meyve'
     ],
     '🍍': [
-        'Pineapple',
-        ':pineapple:'
+        'Ananas',
+        ':pineapple:',
+        'gıda',
+        'meyve',
+        'tropik'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'meyve',
+        'tropik',
+        'tropikal',
+        'yiyecek'
     ],
     '🍎': [
-        'Red Apple',
+        'Kırmızı elma',
         ':red_apple:',
         ':apple:',
         'Red Delicious Apple',
-        ':red:'
+        ':red:',
+        'elma',
+        'gıda',
+        'kırmızı',
+        'meyve'
     ],
     '🍏': [
-        'Green Apple',
+        'Yeşil elma',
         ':green_apple:',
         ':apple:',
         'Golden Delicious Apple',
         'Granny Smith Apple',
-        ':green:'
+        ':green:',
+        'ekşi elma',
+        'elma',
+        'gıda',
+        'meyve',
+        'yeşil',
+        'yiyecek'
     ],
     '🍐': [
-        'Pear',
-        ':pear:'
+        'Armut',
+        ':pear:',
+        'ayı',
+        'gıda',
+        'meyve'
     ],
     '🍑': [
-        'Peach',
+        'Şeftali',
         ':peach:',
         'Bottom',
         'Butt',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'gıda',
+        'meyve'
     ],
     '🍒': [
-        'Cherries',
+        'Kiraz',
         ':cherry:',
         'Cherry',
         'Wild Cherry',
-        ':red:'
+        ':red:',
+        'gıda',
+        'meyve'
     ],
     '🍓': [
-        'Strawberry',
+        'Çilek',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'gıda',
+        'meyve',
+        'yumuşak meyve'
     ],
     '🥝': [
-        'Kiwi Fruit',
+        'Kivi',
         ':kiwi:',
         'Chinese Gooseberry',
         'Kiwi',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'gıda',
+        'meyve',
+        'yiyecek'
     ],
     '🍅': [
-        'Tomato',
+        'Domates',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'gıda',
+        'meyve',
+        'sebze'
     ],
     '🥥': [
-        'Coconut',
+        'Hindistan cevizi',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'gıda',
+        'maymun',
+        'palmiye',
+        'pina colada',
+        'tropikal'
     ],
     '🥑': [
-        'Avocado',
+        'Avokado',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'gıda',
+        'meyve',
+        'tropik',
+        'yiyecek'
     ],
     '🍆': [
-        'Eggplant',
+        'Patlıcan',
         ':eggplant:',
         ':aubergine:',
         'Aubergine',
         'Phallic',
         'Purple Vegetable',
-        ':purple:'
+        ':purple:',
+        'gıda',
+        'sebze',
+        'yemek'
     ],
     '🥔': [
-        'Potato',
+        'Patates',
         ':potato:',
         'Baked Potato',
-        'Idaho Potato'
+        'Idaho Potato',
+        'gıda',
+        'sebze',
+        'yiyecek'
     ],
     '🥕': [
-        'Carrot',
+        'Havuç',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'gıda',
+        'sebze',
+        'tavşan',
+        'yiyecek'
     ],
     '🌽': [
-        'Ear of Corn',
+        'Mısır koçanı',
         ':ear_of_corn:',
         'Corn',
         'Corn On The Cob',
         'Maize',
-        'Ear of Maize'
+        'Ear of Maize',
+        'başak',
+        'gıda',
+        'mısır',
+        'mısır başağı'
     ],
     '🌶️': [
-        'Hot Pepper',
+        'Acı biber',
         ':hot_pepper:',
         'Chili Pepper',
         'Spicy',
-        ':red:'
+        ':red:',
+        'acı',
+        'biber',
+        'bitki',
+        'gıda',
+        'kırmızı biber'
     ],
     '🥒': [
-        'Cucumber',
+        'Salatalık',
         ':cucumber:',
         'Gherkin',
         'Pickle',
-        ':green:'
+        ':green:',
+        'gıda',
+        'hıyar',
+        'sebze',
+        'turşu',
+        'yiyecek'
     ],
     '🥬': [
-        'Leafy Green',
+        'Yeşil yapraklı sebze',
         ':leafy_green:',
         'Bok Choy',
         'Chinese Cabbage',
         'Cos Lettuce',
         'Romaine Lettuce',
         'Leafy Greens',
-        ':green:'
+        ':green:',
+        'çin lahanası',
+        'karalahana',
+        'lahana',
+        'marul',
+        'salata',
+        'sebze',
+        'yaprak',
+        'yemek',
+        'yeşil',
+        'yeşillik',
+        'yiyecek'
     ],
     '🥦': [
-        'Broccoli',
+        'Brokoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'bitki',
+        'gıda',
+        'sebze',
+        'yabani lahana',
+        'yemek',
+        'yeşil'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Misket limonu',
         ':lime:',
-        ':green:'
+        ':green:',
+        'lim',
+        'limon',
+        'limonlu turta',
+        'margarita',
+        'meyve',
+        'narenciye',
+        'salsa',
+        'tekila',
+        'tropik',
+        'yeşil',
+        'yiyecek'
+    ],
+    '🫜': [
+        'Kök sebze',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'bahçe',
+        'kök',
+        'pancar',
+        'sebze',
+        'turp'
     ],
     '🍄': [
-        'Mushroom',
+        'Mantar',
         ':mushroom:',
         'Shroom',
-        'Toadstool'
+        'Toadstool',
+        'bitki',
+        'kırmızı mantar',
+        'masal'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Kahverengi mantar',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'doğa',
+        'gıda',
+        'mantar',
+        'pizza malzemesi',
+        'portobello',
+        'sebze',
+        'şitaki',
+        'trüf',
+        'yiyecek'
     ],
     '🥜': [
-        'Peanuts',
+        'Yer fıstığı',
         ':peanuts:',
         'Nuts',
-        ':brown:'
+        ':brown:',
+        'fındık',
+        'fıstık',
+        'gıda',
+        'kuruyemiş',
+        'sebze',
+        'yiyecek'
     ],
     '🌰': [
-        'Chestnut',
+        'Kestane',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'ağaç',
+        'bitki',
+        'gıda'
     ],
     '🍞': [
-        'Bread',
+        'Ekmek',
         ':bread:',
         'Loaf Of Bread',
-        ':brown:'
+        ':brown:',
+        'ekmek dilimi',
+        'gıda',
+        'kahvaltı',
+        'restoran',
+        'yemek'
     ],
     '🥐': [
-        'Croissant',
+        'Kruvasan',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'ay çöreği',
+        'ekmek',
+        'fransız',
+        'gıda',
+        'pastane',
+        'yiyecek'
     ],
     '🥖': [
-        'Baguette Bread',
+        'Baget ekmek',
         ':baguette_bread:',
         'French Bread',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'baget',
+        'ekmek',
+        'fransız',
+        'gıda',
+        'yiyecek'
     ],
     '🥨': [
         'Pretzel',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'burgu',
+        'çubuk kraker',
+        'gıda'
     ],
     '🥯': [
-        'Bagel',
+        'Simit',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'bagel',
+        'donut',
+        'ekmek',
+        'fırın',
+        'kahvaltı',
+        'pasta',
+        'peynirli simit',
+        'sürme peynir'
     ],
     '🥞': [
-        'Pancakes',
+        'Krep',
         ':pancakes:',
         'Crêpes',
         'Hotcakes',
-        ':yellow:'
+        ':yellow:',
+        'gıda',
+        'gözleme',
+        'kahvaltı',
+        'pancake',
+        'pankek',
+        'yiyecek'
     ],
     '🧀': [
-        'Cheese Wedge',
+        'Peynir dilimi',
         ':cheese_wedge:',
         'Cheese',
-        ':yellow:'
+        ':yellow:',
+        'fare',
+        'gıda',
+        'peynir'
     ],
     '🍖': [
-        'Meat on Bone',
+        'Kemikli et',
         ':meat_on_bone:',
         'BBQ',
         'Barbecue',
         'Manga Meat',
-        ':red:'
+        ':red:',
+        'et',
+        'gıda',
+        'restoran',
+        'yemek'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Tavuk butu',
         ':poultry_leg:',
         'Drumstick',
         'Turkey Leg',
-        ':red:'
+        ':red:',
+        'but',
+        'gıda',
+        'restoran',
+        'tavuk',
+        'yemek'
     ],
     '🥩': [
-        'Cut of Meat',
+        'Parça et',
         ':cut_of_meat:',
         'Meat',
         'Steak',
-        ':red:'
+        ':red:',
+        'biftek',
+        'bonfile',
+        'et',
+        'gıda',
+        'ızgara',
+        'kırmızı et',
+        'kuşbaşı',
+        'sote',
+        'yemek'
     ],
     '🥓': [
-        'Bacon',
+        'Domuz pastırması',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'bacon',
+        'et',
+        'gıda',
+        'kahvaltı',
+        'yiyecek'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeseburger'
+        'Cheeseburger',
+        'çizburger',
+        'gıda',
+        'restoran',
+        'yemek',
+        'yiyecek'
     ],
     '🍟': [
-        'French Fries',
+        'Patates kızartması',
         ':french_fries:',
         'Chips',
         'Fries',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'gıda',
+        'kızartma patates',
+        'McDonald’s',
+        'restoran'
     ],
     '🍕': [
-        'Pizza',
+        'Pizza dilimi',
         ':pizza:',
         'Pepperoni Pizza',
         'Slice of Pizza',
-        ':red:'
+        ':red:',
+        'dilim',
+        'gıda',
+        'peynirli pizza',
+        'pizza',
+        'restoran',
+        'yiyecek'
     ],
     '🌭': [
-        'Hot Dog',
+        'Sosisli sandviç',
         ':hot_dog:',
         'Hotdog',
         'Sausage',
-        ':red:'
+        ':red:',
+        'gıda',
+        'hot dog',
+        'sosis'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Sandviç',
+        ':sandwich:',
+        'ekmek',
+        'gıda',
+        'tost',
+        'yemek'
     ],
     '🌮': [
-        'Taco',
-        ':taco:'
+        'Tako',
+        ':taco:',
+        'gıda',
+        'meksika sandviçi'
     ],
     '🌯': [
-        'Burrito',
+        'Burito',
         ':burrito:',
-        'Wrap'
+        'Wrap',
+        'dürüm',
+        'gıda',
+        'meksika dürümü',
+        'yemek'
     ],
     '🥙': [
-        'Stuffed Flatbread',
+        'Dürüm',
         ':stuffed_flatbread:',
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'döner',
+        'ekmek arası',
+        'falafel',
+        'gıda',
+        'kebap',
+        'pide',
+        'pide arası',
+        'sarma',
+        'yiyecek'
     ],
     '🍳': [
-        'Cooking',
+        'Yemek pişirme',
         ':cooking:',
         'Breakfast',
         'Fried Egg',
-        'Frying Pan'
+        'Frying Pan',
+        'gıda',
+        'kahvaltı',
+        'kızartma tavası',
+        'pişirme',
+        'restoran',
+        'sahanda yumurta',
+        'tavada yumurta',
+        'yemek',
+        'yiyecek',
+        'yumurta'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'Sahanda yemek',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan of Food'
+        'Pan of Food',
+        'gıda',
+        'güveç',
+        'kahvaltı',
+        'krep tavası',
+        'küçük',
+        'menemen',
+        'tava',
+        'yemek',
+        'yiyecek'
     ],
     '🍲': [
-        'Pot of Food',
+        'Yemek tenceresi',
         ':pot_of_food:',
         'Bowl Of Food',
         'Soup',
-        'Stew'
+        'Stew',
+        'gıda',
+        'restoran',
+        'tencere yemeği',
+        'yahni',
+        'yemek',
+        'yiyecek'
     ],
     '🥣': [
-        'Bowl with Spoon',
+        'Kaşıklı kase',
         ':bowl_with_spoon:',
-        'Cereal Bowl'
+        'Cereal Bowl',
+        'çorba',
+        'gıda',
+        'kahvaltı',
+        'kase',
+        'pirinç lapası',
+        'tahıl gevreği',
+        'yemek'
     ],
     '🥗': [
-        'Green Salad',
+        'Yeşil salata',
         ':green_salad:',
         'Salad',
-        ':green:'
+        ':green:',
+        'gıda',
+        'sağlıklı',
+        'salata',
+        'yemek',
+        'yeşil',
+        'yiyecek'
     ],
     '🍿': [
-        'Popcorn',
+        'Patlamış mısır',
         ':popcorn:',
-        'Popping Corn'
+        'Popping Corn',
+        'gıda',
+        'mısır',
+        'sinema'
     ],
     '🧂': [
-        'Salt',
+        'Tuz',
         ':salt:',
         'Salt Shaker',
-        ':white:'
+        ':white:',
+        'baharat',
+        'baharatlık',
+        'beyaz',
+        'çeşni',
+        'tuzlu',
+        'tuzluk',
+        'yemek'
     ],
     '🥫': [
-        'Canned Food',
+        'Konserve gıda',
         ':canned_food:',
         'Can of Food',
         'Tin Can',
-        'Tinned Food'
+        'Tinned Food',
+        'konserve',
+        'konserve domates'
     ],
     '🍱': [
-        'Bento Box',
+        'Bento',
         ':bento_box:',
-        'Lunch Box'
+        'Lunch Box',
+        'bento paketi',
+        'gıda',
+        'paket',
+        'restoran',
+        'sushi',
+        'yemek'
     ],
     '🍘': [
-        'Rice Cracker',
+        'Pirinç gevreği',
         ':rice_cracker:',
-        'Cracker'
+        'Cracker',
+        'gıda',
+        'pirinç',
+        'yemek'
     ],
     '🍙': [
-        'Rice Ball',
+        'Pirinç topu',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'gıda',
+        'pirinç',
+        'restoran',
+        'yemek',
+        'yiyecek'
     ],
     '🍚': [
-        'Cooked Rice',
+        'Pilav',
         ':cooked_rice:',
         'Boiled Rice',
         'Rice',
         'Bowl Of Rice',
-        'Steamed Rice'
+        'Steamed Rice',
+        'gıda',
+        'pirinç',
+        'restoran'
     ],
     '🍛': [
-        'Curry Rice',
+        'Körili pilav',
         ':curry_rice:',
         'Curry',
         'Indian Food',
-        'Curry and Rice'
+        'Curry and Rice',
+        'gıda',
+        'köri',
+        'pirinç',
+        'restoran',
+        'yemek'
     ],
     '🍜': [
-        'Steaming Bowl',
+        'Erişte',
         ':steaming_bowl:',
         'Noodles',
         'Noodles With Chopsticks',
-        'Ramen'
+        'Ramen',
+        'buharda pişmiş',
+        'gıda',
+        'makarna',
+        'noodle',
+        'noodle tabağı',
+        'restoran',
+        'tabak'
     ],
     '🍝': [
-        'Spaghetti',
+        'Spagetti',
         ':spaghetti:',
-        'Pasta'
+        'Pasta',
+        'gıda',
+        'makarna',
+        'restoran',
+        'yemek'
     ],
     '🍠': [
-        'Roasted Sweet Potato',
+        'Fırınlanmış patates',
         ':roasted_sweet_potato:',
         'Sweet Potato',
-        'Yam'
+        'Yam',
+        'fırınlanmış tatlı patates',
+        'gıda',
+        'restoran',
+        'tatlı',
+        'tatlı patates',
+        'tırınlanmış'
     ],
     '🍢': [
         'Oden',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'çubuk',
+        'çubukta deniz ürünleri',
+        'gıda',
+        'kebap',
+        'restoran',
+        'şiş kebap'
     ],
     '🍣': [
-        'Sushi',
+        'Suşi',
         ':sushi:',
         'Sashimi',
         'Seafood',
-        ':pink:'
+        ':pink:',
+        'çiğ balık',
+        'gıda',
+        'japon',
+        'restoran',
+        'sushi',
+        'suşi nigiri'
     ],
     '🍤': [
-        'Fried Shrimp',
+        'Kızarmış karides',
         ':fried_shrimp:',
         'Fried Prawn',
-        'Shrimp Tempura'
+        'Shrimp Tempura',
+        'deniz ürünü',
+        'gıda',
+        'karides',
+        'restoran',
+        'yiyecek'
     ],
     '🍥': [
-        'Fish Cake with Swirl',
+        'Balık köftesi',
         ':fish_cake_with_swirl:',
         'Fishcake',
-        'Pink Swirl'
+        'Pink Swirl',
+        'balık',
+        'çörek',
+        'gıda',
+        'restoran',
+        'rulo balık köftesi',
+        'yiyecek'
     ],
     '🥮': [
-        'Moon Cake',
+        'Ay pastası',
         ':moon_cake:',
-        'Mooncake'
+        'Mooncake',
+        'çörek',
+        'festival',
+        'kek',
+        'pasta',
+        'sonbahar',
+        'tatlı',
+        'yemek',
+        'yiyecek',
+        'yuèbǐng'
     ],
     '🍡': [
-        'Dango',
+        'Pirinç tatlısı',
         ':dango:',
         'Dessert Stick',
-        'Pink White Green Balls'
+        'Pink White Green Balls',
+        'çubukta pirinç tatlısı topları',
+        'dango',
+        'gıda',
+        'Japon pirinç tatlısı',
+        'pirinç tatlısı topları',
+        'restoran',
+        'tatlı'
     ],
     '🥟': [
-        'Dumpling',
+        'Mantı',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'gıda',
+        'gyōza',
+        'hamur köftesi',
+        'haşlanmış içli hamur',
+        'jiaozi',
+        'potsticker'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Fal kurabiyesi',
+        ':fortune_cookie:',
+        'gıda',
+        'içinden fal çıkan çin kurabiye',
+        'kehanet',
+        'şans kurabiyesi',
+        'talih kurabiyesi'
     ],
     '🥡': [
-        'Takeout Box',
+        'Yiyecek paketi',
         ':takeout_box:',
         'Chinese Food Box',
-        'Oyster Pail'
+        'Oyster Pail',
+        'çin yemeği',
+        'eve servis',
+        'gıda',
+        'kutu',
+        'paket yemek',
+        'yemek',
+        'yiyecek'
     ],
     '🍦': [
-        'Soft Ice Cream',
+        'Yumuşak dondurma',
         ':soft_ice_cream:',
         'Mr Whippy',
-        'Soft Serve'
+        'Soft Serve',
+        'dondurma',
+        'dondurma külahı',
+        'gıda',
+        'krema',
+        'külah',
+        'restoran',
+        'vanilyalı dondurma'
     ],
     '🍧': [
-        'Shaved Ice',
+        'Meyveli buz',
         ':shaved_ice:',
-        'Snow Cone'
+        'Snow Cone',
+        'buz',
+        'meyveli',
+        'restoran'
     ],
     '🍨': [
-        'Ice Cream',
+        'Dondurma',
         ':ice_cream:',
         'Bowl Of Ice Cream',
-        'Dessert'
+        'Dessert',
+        'buz',
+        'gıda',
+        'krema',
+        'kup',
+        'restoran',
+        'tatlı'
     ],
     '🍩': [
-        'Doughnut',
+        'Donut',
         ':doughnut:',
-        'Donut'
+        'çikolatalı donut',
+        'çikolatalı lokma',
+        'donat',
+        'doughnut',
+        'gıda',
+        'restoran',
+        'tatlı',
+        'yiyecek'
     ],
     '🍪': [
-        'Cookie',
+        'Kurabiye',
         ':cookie:',
         'Biscuit',
         'Chocolate Chip Cookie',
-        ':brown:'
+        ':brown:',
+        'çikolatalı kurabiye',
+        'cookie',
+        'gıda',
+        'restoran'
     ],
     '🎂': [
-        'Birthday Cake',
+        'Doğum günü pastası',
         ':birthday_cake:',
         'Birthday',
         'Cake',
-        'Cake With Candles'
+        'Cake With Candles',
+        'dilek',
+        'doğum günü',
+        'gıda',
+        'iyi ki doğdun',
+        'kek',
+        'krema',
+        'kutlama',
+        'mum',
+        'mutlu yıllar',
+        'nice senelere',
+        'parti',
+        'pasta',
+        'tatlı',
+        'üflemek',
+        'yaş günü',
+        'yemek',
+        'yiyecek'
     ],
     '🍰': [
-        'Shortcake',
+        'Pasta dilimi',
         ':shortcake:',
         'Cake',
         'Piece Of Cake',
-        'Strawberry Shortcake'
+        'Strawberry Shortcake',
+        'dilim pasta',
+        'doğum günü',
+        'gıda',
+        'pasta',
+        'restoran'
     ],
     '🧁': [
         'Cupcake',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'fırın',
+        'kapkek',
+        'kek',
+        'krema',
+        'muffin',
+        'pasta',
+        'pembe krema',
+        'şekerli',
+        'tatlı',
+        'top kek',
+        'yemek'
     ],
     '🥧': [
-        'Pie',
-        ':pie:'
+        'Tart',
+        ':pie:',
+        'elmalı pay',
+        'gıda',
+        'pasta',
+        'pay',
+        'poğaça',
+        'şeftalili pay',
+        'tatlı',
+        'yemek'
     ],
     '🍫': [
-        'Chocolate Bar',
+        'Çikolata',
         ':chocolate_bar:',
         'Candy Bar',
         'Chocolate',
-        ':brown:'
+        ':brown:',
+        'bar',
+        'çikolata barı',
+        'gıda',
+        'restoran',
+        'tatlı'
     ],
     '🍬': [
-        'Candy',
+        'Şekerleme',
         ':candy:',
         'Lolly',
-        'Sweet'
+        'Sweet',
+        'bayram',
+        'restoran',
+        'şeker'
     ],
     '🍭': [
-        'Lollipop',
+        'Lolipop',
         ':lollipop:',
-        'Sucker'
+        'Sucker',
+        'bayram',
+        'çocuk',
+        'gıda',
+        'restoran',
+        'şeker',
+        'şekerleme'
     ],
     '🍮': [
-        'Custard',
+        'Krem karamel',
         ':custard:',
         'Creme Caramel',
         'Dessert',
         'Flan',
-        'Pudding'
+        'Pudding',
+        'gıda',
+        'puding',
+        'restoran',
+        'tatlı'
     ],
     '🍯': [
-        'Honey Pot',
+        'Bal kabı',
         ':honey_pot:',
         'Honey',
         'Pot',
-        ':yellow:'
+        ':yellow:',
+        'bal',
+        'gıda',
+        'kahvaltı',
+        'kap',
+        'restoran',
+        'tatlı'
     ],
     '🍼': [
-        'Baby Bottle',
+        'Biberon',
         ':baby_bottle:',
-        'Bottle Feeding'
+        'Bottle Feeding',
+        'bebek',
+        'içecek',
+        'küçük şişe',
+        'şişe',
+        'süt'
     ],
     '🥛': [
-        'Glass of Milk',
+        'Süt bardağı',
         ':glass_of_milk:',
         'Milk',
-        ':white:'
+        ':white:',
+        'bardak',
+        'gıda',
+        'içecek',
+        'süt'
     ],
     '☕': [
-        'Hot Beverage',
+        'Sıcak içecek',
         ':hot_beverage:',
         'Coffee',
         'Espresso',
         'Hot Chocolate',
-        'Tea'
+        'Tea',
+        'çay',
+        'dumanı tüten',
+        'içecek',
+        'kahve',
+        'sıcak'
     ],
     '🍵': [
-        'Teacup Without Handle',
+        'Çay fincanı',
         ':green_tea:',
         'Green Tea',
         'Matcha',
         'Matcha Green Tea',
-        ':green:'
+        ':green:',
+        'çay',
+        'içecek',
+        'yeşil çay'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Bottle',
         'Rice Wine',
-        'Sake Bottle and Cup'
+        'Sake Bottle and Cup',
+        'bar',
+        'fincan',
+        'içecek',
+        'restoran',
+        'sake şişesi ve fincanı',
+        'şişe'
     ],
     '🍾': [
-        'Bottle with Popping Cork',
+        'Patlayan mantarlı şişe',
         ':champagne:',
         'Celebration',
         'Champagne',
-        'Sparkling Wine'
+        'Sparkling Wine',
+        'bar',
+        'içki',
+        'kutlama',
+        'mantar',
+        'şampanya',
+        'şişe'
     ],
     '🍷': [
-        'Wine Glass',
+        'Şarap kadehi',
         ':wine_glass:',
         'Alcohol',
         'Red Wine',
-        'Wine'
+        'Wine',
+        'bar',
+        'bardak',
+        'bardak şarap',
+        'içecek',
+        'içedek',
+        'kadeh',
+        'kırmızı şarap',
+        'restoran',
+        'şarap bardağı'
     ],
     '🍸': [
-        'Cocktail Glass',
+        'Kokteyl kadehi',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'bar',
+        'kokteyl',
+        'kokteyl bardağı',
+        'restoran'
     ],
     '🍹': [
-        'Tropical Drink',
+        'Tropik içecek',
         ':tropical_drink:',
         'Fruit Punch',
-        'Tiki Drink'
+        'Tiki Drink',
+        'bar',
+        'içecek',
+        'kokteyl',
+        'restoran',
+        'tropik'
     ],
     '🍺': [
-        'Beer Mug',
+        'Bira kupası',
         ':beer_mug:',
         'Beer',
         'Beer Stein',
-        ':yellow:'
+        ':yellow:',
+        'bar',
+        'kupa',
+        'restoran'
     ],
     '🍻': [
-        'Clinking Beer Mugs',
+        'Bira kupaları tokuşturma',
         ':clinking_beer_mugs:',
         'Beers',
-        'Cheers'
+        'Cheers',
+        'bar',
+        'bira',
+        'içki',
+        'kupa',
+        'kupalar',
+        'restoran'
     ],
     '🥂': [
-        'Clinking Glasses',
+        'Kadeh tokuşturma',
         ':clinking_glasses:',
         'Celebration',
         'Champagne Glasses',
-        'Cheers'
+        'Cheers',
+        'bardak',
+        'içecek',
+        'kutlama',
+        'şampanya',
+        'tokuşturma'
     ],
     '🥃': [
-        'Tumbler Glass',
+        'Kısa ve geniş bardak',
         ':tumbler_glass:',
         'Bourbon',
         'Liquor',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'bardak',
+        'içki',
+        'kısa ve geniş',
+        'likör',
+        'tek içki',
+        'viski'
     ],
     '🥤': [
-        'Cup with Straw',
+        'Pipetli bardak',
         ':cup_with_straw:',
         'Milkshake',
         'Smoothie',
         'Soda Pop',
-        'Soft Drink'
+        'Soft Drink',
+        'ayran',
+        'gazoz',
+        'içecek',
+        'kamışlı bardak',
+        'kola',
+        'plastik bardak'
     ],
     '🥢': [
-        'Chopsticks',
-        ':chopsticks:'
+        'Yemek çubukları',
+        ':chopsticks:',
+        'chopsticks',
+        'çin yemek çubuğu',
+        'yemek çubuğu'
     ],
     '🍽️': [
-        'Fork and Knife with Plate',
+        'Tabakla birlikte çatal ve bıçak',
         ':fork_and_knife_with_plate:',
         'Dinner',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bıçak',
+        'çatal',
+        'tabak',
+        'yemek'
     ],
     '🍴': [
-        'Fork and Knife',
+        'Çatal ve bıçak',
         ':fork_and_knife:',
         'Cutlery',
         'Knife And Fork',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'aç',
+        'akşam yemeği',
+        'beslenmek',
+        'bıçak',
+        'brunch',
+        'çatal',
+        'eline sağlık',
+        'kahvaltı',
+        'leziz',
+        'meyhane',
+        'mutfak',
+        'öğle yemeği',
+        'pişirmek',
+        'restoran',
+        'yemek',
+        'yiyecek'
     ],
     '🥄': [
-        'Spoon',
+        'Kaşık',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'yemek',
+        'yemek takımı'
     ],
     '🧄': [
-        'Garlic',
-        ':garlic:'
+        'Sarımsak',
+        ':garlic:',
+        'baharat'
     ],
     '🧅': [
-        'Onion',
-        ':onion:'
+        'Soğan',
+        ':onion:',
+        'baharat',
+        'sebze',
+        'yiyecek'
     ],
     '🧇': [
         'Waffle',
-        ':waffle:'
+        ':waffle:',
+        'hamur',
+        'kahvaltı',
+        'vafıl'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'köfte',
+        'nohut'
     ],
     '🧈': [
-        'Butter',
-        ':butter:'
+        'Tereyağı',
+        ':butter:',
+        'süt ürünü',
+        'tereyağ'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Istiridye',
+        ':oyster:',
+        'dalma',
+        'inci'
     ],
     '🧃': [
-        'Beverage Box',
+        'Içecek kutusu',
         ':beverage_box:',
-        'Juice Box'
+        'Juice Box',
+        'içecek',
+        'kutu',
+        'kutu meyve suyu',
+        'meyve suyu',
+        'pipet'
     ],
     '🧉': [
-        'Mate Drink',
+        'Mate çayı',
         ':mate_drink:',
         'Chimarrão',
         'Cimarrón',
-        'Yerba Mate'
+        'Yerba Mate',
+        'içecek'
     ],
     '🫒': [
-        'Olive',
+        'Zeytin',
         ':olive:',
-        ':green:'
+        ':green:',
+        'dal',
+        'yemek',
+        'yeşil zeytin',
+        'yiyecek',
+        'zeytin dalı'
     ],
     '🫐': [
-        'Blueberries',
+        'Yaban mersini',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'dağ mersini',
+        'likapa',
+        'mavi',
+        'mersin',
+        'meyve',
+        'orman meyvesi',
+        'yemek',
+        'yiyecek'
     ],
     '🫑': [
-        'Bell Pepper',
+        'Dolma biber',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'biber',
+        'dolma',
+        'dolmalık biber',
+        'sebze',
+        'yemek',
+        'yeşil biber',
+        'yiyecek'
     ],
     '🫓': [
-        'Flatbread',
-        ':flatbread:'
+        'Yassı ekmek',
+        ':flatbread:',
+        'bazlama',
+        'ekmek',
+        'lavaş',
+        'naan',
+        'pide',
+        'pita',
+        'yemek',
+        'yiyecek'
     ],
     '🫔': [
         'Tamale',
         ':tamale:',
-        'Tamal'
+        'Tamal',
+        'dürüm',
+        'Meksika yemeği',
+        'yemek',
+        'yiyecek'
     ],
     '🫕': [
-        'Fondue',
-        ':fondue:'
+        'Fondü',
+        ':fondue:',
+        'çikolata',
+        'çubuk',
+        'erimiş',
+        'kap',
+        'kayak',
+        'peynir',
+        'raklet',
+        'yemek',
+        'yiyecek'
     ],
     '🧋': [
-        'Bubble Tea',
+        'Bubble tea',
         ':boba:',
-        'Boba'
+        'Boba',
+        'baloncuk',
+        'çay',
+        'içecek',
+        'inci',
+        'inci çayı',
+        'süt',
+        'tayvan'
     ],
     '🧊': [
-        'Ice Cube',
-        ':ice_cube:'
+        'Buz küpü',
+        ':ice_cube:',
+        'aysberg',
+        'buz',
+        'soğuk'
     ],
     '🫘': [
-        'Beans',
+        'Fasulye',
         'Flatulence',
         ':beans:',
         'Coffee beans',
-        'Spill the beans'
+        'Spill the beans',
+        'baklagil',
+        'barbunya',
+        'bitki',
+        'gıda',
+        'tohum',
+        'vegan',
+        'vejetaryen',
+        'yiyecek'
     ],
     '🫗': [
-        'Pouring Liquid',
+        'Dökülen sıvı',
         ':puring_liquid:',
         'Pouring Drink',
-        'Water'
+        'Water',
+        'bardak',
+        'boş',
+        'cam',
+        'dök',
+        'dökme',
+        'dökmek',
+        'içecek',
+        'kaza',
+        'sıvı'
     ]
 };
 /*flags*/
 emojis_language[lang][7] = {
     '🏁': [
-        'Chequered Flag',
+        'Damalı bayrak',
         ':chequered_flag:',
         'Checkered Flag',
         'Grid Girl',
         'Racing Flag',
         ':black:',
-        ':white:'
+        ':white:',
+        'bayrak',
+        'bitiş',
+        'damalı',
+        'ralli',
+        'spor',
+        'yarış'
     ],
     '🚩': [
-        'Triangular Flag',
+        'Üçgen bayrak',
         ':triangular_flag:',
         'Flag on Pole',
         'Red Flag',
         'Triangular Flag on Post',
-        ':red:'
+        ':red:',
+        'bayrak',
+        'işaret',
+        'kırmızı bayrak',
+        'konum',
+        'konum bilgisi işareti',
+        'konum işareti',
+        'üçgen işaret',
+        'üçgen konum işareti'
     ],
     '🎌': [
-        'Crossed Flags',
+        'Çapraz bayraklar',
         ':crossed_flags:',
-        'Two Flags'
+        'Two Flags',
+        'bayraklar',
+        'çapraz',
+        'çapraz Japon bayrakları',
+        'japon',
+        'kutlama'
     ],
     '🏴': [
-        'Black Flag',
+        'Siyah bayrak',
         ':black_flag:',
         'Waving Black Flag',
-        ':black:'
+        ':black:',
+        'bayrak',
+        'dalgalanan siyah bayrak'
     ],
     '🏳️': [
-        'White Flag',
+        'Beyaz bayrak',
         ':white_flag:',
         'Waving White Flag',
-        ':white:'
+        ':white:',
+        'bayrak',
+        'dalgalanan bayrak'
     ],
     '🏳️‍🌈': [
-        'Rainbow Flag',
+        'Gökkuşağı bayrağı',
         ':rainbow_flag:',
         'Pride Flag',
         'LGBT',
@@ -6218,1345 +10838,1627 @@ emojis_language[lang][7] = {
         'Transgender',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'bayrak',
+        'biseksüel',
+        'gökkuşağı',
+        'homoseksüel',
+        'lezbiyen',
+        'trans'
     ],
     '🏳️‍⚧️': [
-        'Transgender Flag',
+        'Transgender bayrağı',
         ':transgender_flag:',
         'Blue, Pink, and White Flag',
         'Trans Flag',
         'Blue',
-        'Pink'
+        'Pink',
+        'açık mavi',
+        'bayrak',
+        'beyaz',
+        'pembe',
+        'transgender'
     ],
     '🏴‍☠️': [
-        'Pirate Flag',
+        'Korsan bayrağı',
         ':pirate_flag:',
         'Jolly Roger',
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'hazine',
+        'korsan',
+        'yağmacı'
     ],
     '🇺🇳': [
-        'Flag of United Nations',
+        'Bayrak: Birleşmiş Milletler',
         ':un:',
-        'Flag: United Nations'
+        'Flag: United Nations',
+        'bayrak'
     ],
     '🇪🇺': [
-        'Flag of European Union',
+        'Bayrak: Avrupa Birliği',
         ':eu:',
         'Flag: European Union',
-        'EU Flag'
+        'EU Flag',
+        'bayrak'
     ],
     '🇦🇨': [
-        'Flag of Ascension Island',
-        ':ac:'
+        'Bayrak: Ascension Adası',
+        ':ac:',
+        'bayrak'
     ],
     '🇦🇩': [
-        'Flag of Andorra',
+        'Bayrak: Andorra',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'bayrak'
     ],
     '🇦🇪': [
-        'Flag of United Arab Emirates',
+        'Bayrak: Birleşik Arap Emirlikleri',
         ':ae:',
         'Emirati Flag',
-        'UAE Flag'
+        'UAE Flag',
+        'bayrak'
     ],
     '🇦🇫': [
-        'Flag of Afghanistan',
+        'Bayrak: Afganistan',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'bayrak'
     ],
     '🇦🇬': [
-        'Flag of Antigua & Barbuda',
-        ':ag:'
+        'Bayrak: Antigua ve Barbuda',
+        ':ag:',
+        'bayrak'
     ],
     '🇦🇮': [
-        'Flag of Anguilla',
+        'Bayrak: Anguilla',
         ':ai:',
-        'Anguillan Flag'
+        'Anguillan Flag',
+        'bayrak'
     ],
     '🇦🇱': [
-        'Flag of Albania',
+        'Bayrak: Arnavutluk',
         ':al:',
-        'Albanian Flag'
+        'Albanian Flag',
+        'bayrak'
     ],
     '🇦🇲': [
-        'Flag of Armenia',
+        'Bayrak: Ermenistan',
         ':am:',
-        'Armenia Flag'
+        'Armenia Flag',
+        'bayrak'
     ],
     '🇦🇴': [
-        'Flag of Angola',
+        'Bayrak: Angola',
         ':ao:',
-        'Angolan Flag'
+        'Angolan Flag',
+        'bayrak'
     ],
     '🇦🇶': [
-        'Flag of Antarctica',
+        'Bayrak: Antarktika',
         ':aq:',
-        'Antarctic Flag'
+        'Antarctic Flag',
+        'bayrak'
     ],
     '🇦🇷': [
-        'Flag of Argentina',
+        'Bayrak: Arjantin',
         ':ar:',
-        'Argentinian Flag'
+        'Argentinian Flag',
+        'bayrak'
     ],
     '🇦🇸': [
-        'Flag of American Samoa',
+        'Bayrak: Amerikan Samoası',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'bayrak'
     ],
     '🇦🇹': [
-        'Flag of Austria',
+        'Bayrak: Avusturya',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'bayrak'
     ],
     '🇦🇺': [
-        'Flag of Australia',
+        'Bayrak: Avustralya',
         ':au:',
         'Aussie Flag',
-        'Australian Flag'
+        'Australian Flag',
+        'bayrak'
     ],
     '🇦🇼': [
-        'Flag of Aruba',
+        'Bayrak: Aruba',
         ':aw:',
-        'Aruban Flag'
+        'Aruban Flag',
+        'bayrak'
     ],
     '🇦🇽': [
-        'Flag of Åland Islands',
+        'Bayrak: Åland Adaları',
         ':ax:',
-        'Åland Flag'
+        'Åland Flag',
+        'bayrak'
     ],
     '🇦🇿': [
-        'Flag of Azerbaijan',
+        'Bayrak: Azerbaycan',
         ':az:',
-        'Azerbaijani Flag'
+        'Azerbaijani Flag',
+        'bayrak'
     ],
     '🇧🇦': [
-        'Flag of Bosnia & Herzegovina',
-        ':ba:'
+        'Bayrak: Bosna-Hersek',
+        ':ba:',
+        'bayrak'
     ],
     '🇧🇧': [
-        'Flag of Barbados',
+        'Bayrak: Barbados',
         ':bb:',
         'Barbadian Flag',
-        'Bajan Flag'
+        'Bajan Flag',
+        'bayrak'
     ],
     '🇧🇩': [
-        'Flag of Bangladesh',
+        'Bayrak: Bangladeş',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'bayrak'
     ],
     '🇧🇪': [
-        'Flag of Belgium',
+        'Bayrak: Belçika',
         ':be:',
-        'Belgian Flag'
+        'Belgian Flag',
+        'bayrak'
     ],
     '🇧🇫': [
-        'Flag of Burkina Faso',
+        'Bayrak: Burkina Faso',
         ':bf:',
-        'Burkinabe Flag'
+        'Burkinabe Flag',
+        'bayrak'
     ],
     '🇧🇬': [
-        'Flag of Bulgaria',
+        'Bayrak: Bulgaristan',
         ':bg:',
-        'Bulgarian Flag'
+        'Bulgarian Flag',
+        'bayrak'
     ],
     '🇧🇭': [
-        'Flag of Bahrain',
+        'Bayrak: Bahreyn',
         ':bh:',
         'Bahrani Flag',
-        'Bahrainian Flag'
+        'Bahrainian Flag',
+        'bayrak'
     ],
     '🇧🇮': [
-        'Flag of Burundi',
+        'Bayrak: Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'bayrak'
     ],
     '🇧🇯': [
-        'Flag of Benin',
+        'Bayrak: Benin',
         ':bj:',
-        'Beninese Flag'
+        'Beninese Flag',
+        'bayrak'
     ],
     '🇧🇱': [
-        'Flag of Saint Barthélemy',
+        'Bayrak: Saint Barthelemy',
         ':bl:',
-        'Flag: St. Barthélemy'
+        'Flag: St. Barthélemy',
+        'bayrak'
     ],
     '🇧🇲': [
-        'Flag of Bermuda',
+        'Bayrak: Bermuda',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'bayrak'
     ],
     '🇧🇳': [
-        'Flag of Brunei',
+        'Bayrak: Brunei',
         ':bn:',
-        'Bruneian Flag'
+        'Bruneian Flag',
+        'bayrak'
     ],
     '🇧🇴': [
-        'Flag of Bolivia',
+        'Bayrak: Bolivya',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'bayrak'
     ],
     '🇧🇶': [
-        'Flag of Caribbean Netherlands',
+        'Bayrak: Karayip Hollandası',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'bayrak'
     ],
     '🇧🇷': [
-        'Flag of Brazil',
+        'Bayrak: Brezilya',
         ':br:',
-        'Brazilian Flag'
+        'Brazilian Flag',
+        'bayrak'
     ],
     '🇧🇸': [
-        'Flag of Bahamas',
+        'Bayrak: Bahamalar',
         ':bs:',
-        'Bahamian Flag'
+        'Bahamian Flag',
+        'bayrak'
     ],
     '🇧🇹': [
-        'Flag of Bhutan',
+        'Bayrak: Butan',
         ':bt:',
-        'Bhutanese Flag'
+        'Bhutanese Flag',
+        'bayrak'
     ],
     '🇧🇻': [
-        'Flag of Bouvet Island',
+        'Bayrak: Bouvet Adası',
         ':bv:',
-        'Flag: Bouvet Island'
+        'Flag: Bouvet Island',
+        'bayrak'
     ],
     '🇧🇼': [
-        'Flag of Botswana',
+        'Bayrak: Botsvana',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'bayrak'
     ],
     '🇧🇾': [
-        'Flag of Belarus',
+        'Bayrak: Belarus',
         ':by:',
-        'Belarusian Flag'
+        'Belarusian Flag',
+        'bayrak'
     ],
     '🇧🇿': [
-        'Flag of Belize',
+        'Bayrak: Belize',
         ':bz:',
-        'Belizean Flag'
+        'Belizean Flag',
+        'bayrak'
     ],
     '🇨🇦': [
-        'Flag of Canada',
+        'Bayrak: Kanada',
         'Canadian Flag',
-        ':ca:'
+        ':ca:',
+        'bayrak'
     ],
     '🇨🇨': [
-        'Flag of Cocos (Keeling) Islands',
-        ':cc:'
+        'Bayrak: Cocos (Keeling) Adaları',
+        ':cc:',
+        'bayrak'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Bayrak: Kongo - Kinşasa',
+        ':cd:',
+        'bayrak'
     ],
     '🇨🇫': [
-        'Flag of Central African Republic',
+        'Bayrak: Orta Afrika Cumhuriyeti',
         ':cf:',
-        'Central African Flag'
+        'Central African Flag',
+        'bayrak'
     ],
     '🇨🇬': [
-        'Flag of Congo - Brazzaville',
-        ':cg:'
+        'Bayrak: Kongo - Brazavil',
+        ':cg:',
+        'bayrak'
     ],
     '🇨🇭': [
-        'Flag of Switzerland',
+        'Bayrak: İsviçre',
         ':ch:',
         'Red Cross',
-        'Swiss Flag'
+        'Swiss Flag',
+        'bayrak'
     ],
     '🇨🇮': [
-        'Flag of Ivory Coast',
+        'Bayrak: Côte d’Ivoire',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'bayrak'
     ],
     '🇨🇰': [
-        'Flag of Cook Islands',
+        'Bayrak: Cook Adaları',
         ':ck:',
-        'Cook Islander Flag'
+        'Cook Islander Flag',
+        'bayrak'
     ],
     '🇨🇱': [
-        'Flag of Chile',
+        'Bayrak: Şili',
         ':cl:',
-        'Chilean Flag'
+        'Chilean Flag',
+        'bayrak'
     ],
     '🇨🇲': [
-        'Flag of Cameroon',
+        'Bayrak: Kamerun',
         ':cm:',
-        'Cameroonian Flag'
+        'Cameroonian Flag',
+        'bayrak'
     ],
     '🇨🇳': [
-        'Flag of China',
+        'Bayrak: Çin',
         ':cn:',
-        'Chinese Flag'
+        'Chinese Flag',
+        'bayrak'
     ],
     '🇨🇴': [
-        'Flag of Colombia',
+        'Bayrak: Kolombiya',
         ':co:',
-        'Colombian Flag'
+        'Colombian Flag',
+        'bayrak'
     ],
     '🇨🇵': [
-        'Flag of Clipperton Island',
+        'Bayrak: Clipperton Adası',
         ':cp:',
-        'Flag: Clipperton Island'
+        'Flag: Clipperton Island',
+        'bayrak'
     ],
     '🇨🇷': [
-        'Flag of Costa Rica',
+        'Bayrak: Kosta Rika',
         ':cr:',
-        'Costa Rican Flag'
+        'Costa Rican Flag',
+        'bayrak'
     ],
     '🇨🇺': [
-        'Flag of Cuba',
+        'Bayrak: Küba',
         ':cu:',
-        'Cuban Flag'
+        'Cuban Flag',
+        'bayrak'
     ],
     '🇨🇻': [
-        'Flag of Cape Verde',
+        'Bayrak: Cabo Verde',
         ':cv:',
-        'Cape Verdian Flag'
+        'Cape Verdian Flag',
+        'bayrak'
     ],
     '🇨🇼': [
-        'Flag of Curaçao',
+        'Bayrak: Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'bayrak'
     ],
     '🇨🇽': [
-        'Flag of Christmas Island',
+        'Bayrak: Christmas Adası',
         ':cx:',
-        'Christmas Island Flag'
+        'Christmas Island Flag',
+        'bayrak'
     ],
     '🇨🇾': [
-        'Flag of Cyprus',
+        'Bayrak: Kıbrıs',
         ':cy:',
-        'Cypriot Flag'
+        'Cypriot Flag',
+        'bayrak'
     ],
     '🇨🇿': [
-        'Flag of Czechia',
+        'Bayrak: Çekya',
         ':cz:',
-        'Czech Flag'
+        'Czech Flag',
+        'bayrak'
     ],
     '🇩🇪': [
-        'Flag of Germany',
+        'Bayrak: Almanya',
         ':de:',
         'Deutsch Flag',
-        'German Flag'
+        'German Flag',
+        'bayrak'
     ],
     '🇩🇬': [
-        'Flag of Diego Garcia',
+        'Bayrak: Diego Garcia',
         ':dg:',
-        'Flag: Diego Garcia'
+        'Flag: Diego Garcia',
+        'bayrak'
     ],
     '🇩🇯': [
-        'Flag of Djibouti',
+        'Bayrak: Cibuti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'bayrak'
     ],
     '🇩🇰': [
-        'Flag of Denmark',
+        'Bayrak: Danimarka',
         ':dk:',
-        'Danish Flag'
+        'Danish Flag',
+        'bayrak'
     ],
     '🇩🇲': [
-        'Flag of Dominica',
-        ':dm:'
+        'Bayrak: Dominika',
+        ':dm:',
+        'bayrak'
     ],
     '🇩🇴': [
-        'Flag of Dominican Republic',
+        'Bayrak: Dominik Cumhuriyeti',
         ':do:',
         'Dom Rep Flag',
-        'Dominican Flag'
+        'Dominican Flag',
+        'bayrak'
     ],
     '🇩🇿': [
-        'Flag of Algeria',
+        'Bayrak: Cezayir',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'bayrak'
     ],
     '🇪🇦': [
-        'Flag of Ceuta & Melilla',
+        'Bayrak: Ceuta ve Melilla',
         ':ea:',
         'Flag of Melilla',
         'Flag of Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'bayrak'
     ],
     '🇪🇨': [
-        'Flag of Ecuador',
+        'Bayrak: Ekvador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'bayrak'
     ],
     '🇪🇪': [
-        'Flag of Estonia',
+        'Bayrak: Estonya',
         ':ee:',
-        'Estonian Flag'
+        'Estonian Flag',
+        'bayrak'
     ],
     '🇪🇬': [
-        'Flag of Egypt',
+        'Bayrak: Mısır',
         ':eg:',
-        'Egyptian Flag'
+        'Egyptian Flag',
+        'bayrak'
     ],
     '🇪🇭': [
-        'Flag of Western Sahara',
+        'Bayrak: Batı Sahra',
         ':eh:',
-        'Western Saharan Flag'
+        'Western Saharan Flag',
+        'bayrak'
     ],
     '🇪🇷': [
-        'Flag of Eritrea',
+        'Bayrak: Eritre',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'bayrak'
     ],
     '🇪🇹': [
-        'Flag of Ethiopia',
+        'Bayrak: Etiyopya',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'bayrak'
     ],
     '🇪🇸': [
-        'Flag of Spain',
+        'Bayrak: İspanya',
         ':es:',
-        'Spanish Flag'
+        'Spanish Flag',
+        'bayrak'
     ],
     '🇫🇮': [
-        'Flag of Finland',
+        'Bayrak: Finlandiya',
         ':fi:',
-        'Finnish Flag'
+        'Finnish Flag',
+        'bayrak'
     ],
     '🇫🇯': [
-        'Flag of Fiji',
+        'Bayrak: Fiji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'bayrak'
     ],
     '🇫🇰': [
-        'Flag of Falkland Islands',
+        'Bayrak: Falkland Adaları',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'bayrak'
     ],
     '🇫🇲': [
-        'Flag of Micronesia',
+        'Bayrak: Mikronezya',
         ':fm:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bayrak'
     ],
     '🇫🇴': [
-        'Flag of Faroe Islands',
+        'Bayrak: Faroe Adaları',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'bayrak'
     ],
     '🇫🇷': [
-        'Flag of France',
+        'Bayrak: Fransa',
         ':fr:',
-        'French Flag'
+        'French Flag',
+        'bayrak'
     ],
     '🇬🇦': [
-        'Flag of Gabon',
+        'Bayrak: Gabon',
         ':ga:',
-        'Gabonese Flag'
+        'Gabonese Flag',
+        'bayrak'
     ],
     '🇬🇧': [
-        'Flag of Great Britain',
+        'Bayrak: Birleşik Krallık',
         ':gb:',
         'British Flag',
         'United Kingdom',
         'Union Jack',
-        'UK'
+        'UK',
+        'bayrak'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Bayrak: İngiltere',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'bayrak'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Bayrak: Galler',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'bayrak'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Bayrak: İskoçya',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'bayrak'
     ],
     '🇬🇩': [
-        'Flag of Grenada',
+        'Bayrak: Grenada',
         ':gd:',
-        'Grenadian Flag'
+        'Grenadian Flag',
+        'bayrak'
     ],
     '🇬🇪': [
-        'Flag of Georgia',
+        'Bayrak: Gürcistan',
         ':ge:',
-        'Georgian Flag'
+        'Georgian Flag',
+        'bayrak'
     ],
     '🇬🇫': [
-        'Flag of French Guiana',
+        'Bayrak: Fransız Guyanası',
         ':gf:',
-        'French Guinean Flag'
+        'French Guinean Flag',
+        'bayrak'
     ],
     '🇬🇬': [
-        'Flag of Guernsey',
+        'Bayrak: Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'bayrak'
     ],
     '🇬🇭': [
-        'Flag of Ghana',
+        'Bayrak: Gana',
         ':gh:',
-        'Ghanaian Flag'
+        'Ghanaian Flag',
+        'bayrak'
     ],
     '🇬🇮': [
-        'Flag of Gibraltar',
+        'Bayrak: Cebelitarık',
         ':gi:',
-        'Gibraltarian Flag'
+        'Gibraltarian Flag',
+        'bayrak'
     ],
     '🇬🇱': [
-        'Flag of Greenland',
+        'Bayrak: Grönland',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'bayrak'
     ],
     '🇬🇲': [
-        'Flag of Gambia',
+        'Bayrak: Gambiya',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'bayrak'
     ],
     '🇬🇳': [
-        'Flag of Guinea',
+        'Bayrak: Gine',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'bayrak'
     ],
     '🇬🇵': [
-        'Flag of Guadeloupe',
+        'Bayrak: Guadeloupe',
         ':gp:',
-        'Guadeloupean Flag'
+        'Guadeloupean Flag',
+        'bayrak'
     ],
     '🇬🇶': [
-        'Flag of Equatorial Guinea',
+        'Bayrak: Ekvator Ginesi',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Equatoguinean Flag'
+        'Equatoguinean Flag',
+        'bayrak'
     ],
     '🇬🇷': [
-        'Flag of Greece',
+        'Bayrak: Yunanistan',
         ':gr:',
-        'Greek Flag'
+        'Greek Flag',
+        'bayrak'
     ],
     '🇬🇸': [
-        'Flag of South Georgia & the South Sandwich Islands',
-        ':gs:'
+        'Bayrak: Güney Georgia ve Güney Sandwich Adaları',
+        ':gs:',
+        'bayrak'
     ],
     '🇬🇹': [
-        'Flag of Guatemala',
+        'Bayrak: Guatemala',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'bayrak'
     ],
     '🇬🇺': [
-        'Flag of Guam',
+        'Bayrak: Guam',
         ':gu:',
         'Guamanian Flag',
-        'Chamorro Flag'
+        'Chamorro Flag',
+        'bayrak'
     ],
     '🇬🇼': [
-        'Flag of Guinea-Bissau',
+        'Bayrak: Gine-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'bayrak'
     ],
     '🇬🇾': [
-        'Flag of Guyana',
+        'Bayrak: Guyana',
         ':gy:',
-        'Guyanese Flag'
+        'Guyanese Flag',
+        'bayrak'
     ],
     '🇭🇰': [
-        'Flag of Hong Kong SAR China',
+        'Bayrak: Çin Hong Kong ÖİB',
         ':hk:',
-        'Hong Kong Flag'
+        'Hong Kong Flag',
+        'bayrak'
     ],
     '🇭🇲': [
-        'Flag of Heard & McDonald Islands',
+        'Bayrak: Heard Adası ve McDonald Adaları',
         ':hm:',
-        'Flag: Heard & McDonald Islands'
+        'Flag: Heard & McDonald Islands',
+        'bayrak'
     ],
     '🇭🇳': [
-        'Flag of Honduras',
+        'Bayrak: Honduras',
         ':hn:',
-        'Honduran Flag'
+        'Honduran Flag',
+        'bayrak'
     ],
     '🇭🇷': [
-        'Flag of Croatia',
+        'Bayrak: Hırvatistan',
         ':hr:',
-        'Croatian Flag'
+        'Croatian Flag',
+        'bayrak'
     ],
     '🇭🇹': [
-        'Flag of Haiti',
+        'Bayrak: Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'bayrak'
     ],
     '🇭🇺': [
-        'Flag of Hungary',
+        'Bayrak: Macaristan',
         ':hu:',
-        'Hungarian Flag'
+        'Hungarian Flag',
+        'bayrak'
     ],
     '🇮🇨': [
-        'Flag of Canary Islands',
-        ':ic:'
+        'Bayrak: Kanarya Adaları',
+        ':ic:',
+        'bayrak'
     ],
     '🇮🇩': [
-        'Flag of Indonesia',
+        'Bayrak: Endonezya',
         ':id:',
-        'Indonesian Flag'
+        'Indonesian Flag',
+        'bayrak'
     ],
     '🇮🇪': [
-        'Flag of Ireland',
+        'Bayrak: İrlanda',
         ':ie:',
-        'Irish Flag'
+        'Irish Flag',
+        'bayrak'
     ],
     '🇮🇱': [
-        'Flag of Israel',
+        'Bayrak: İsrail',
         ':il:',
-        'Israeli Flag'
+        'Israeli Flag',
+        'bayrak'
     ],
     '🇮🇲': [
-        'Flag of Isle of Man',
+        'Bayrak: Man Adası',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'bayrak'
     ],
     '🇮🇳': [
-        'Flag of India',
+        'Bayrak: Hindistan',
         ':in:',
-        'Indian Flag'
+        'Indian Flag',
+        'bayrak'
     ],
     '🇮🇴': [
-        'Flag of British Indian Ocean Territory',
+        'Bayrak: Britanya Hint Okyanusu Toprakları',
         ':io:',
-        'British Indian Ocean Territory Flag'
+        'British Indian Ocean Territory Flag',
+        'bayrak'
     ],
     '🇮🇶': [
-        'Flag of Iraq',
+        'Bayrak: Irak',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'bayrak'
     ],
     '🇮🇷': [
-        'Flag of Iran',
+        'Bayrak: İran',
         ':ir:',
-        'Iranian Flag'
+        'Iranian Flag',
+        'bayrak'
     ],
     '🇮🇸': [
-        'Flag of Iceland',
+        'Bayrak: İzlanda',
         ':is:',
-        'Icelandic Flag'
+        'Icelandic Flag',
+        'bayrak'
     ],
     '🇮🇹': [
-        'Flag of Italy',
+        'Bayrak: İtalya',
         ':it:',
-        'Italian Flag'
+        'Italian Flag',
+        'bayrak'
     ],
     '🇯🇪': [
-        'Flag of Jersey',
+        'Bayrak: Jersey',
         ':je:',
-        'Jersey Flag'
+        'Jersey Flag',
+        'bayrak'
     ],
     '🇯🇲': [
-        'Flag of Jamaica',
+        'Bayrak: Jamaika',
         ':jm:',
-        'Jamaican Flag'
+        'Jamaican Flag',
+        'bayrak'
     ],
     '🇯🇴': [
-        'Flag of Jordan',
+        'Bayrak: Ürdün',
         ':jo:',
-        'Jordanian Flag'
+        'Jordanian Flag',
+        'bayrak'
     ],
     '🇯🇵': [
-        'Flag of Japan',
+        'Bayrak: Japonya',
         ':jp:',
-        'Japanese Flag'
+        'Japanese Flag',
+        'bayrak'
     ],
     '🇰🇪': [
-        'Flag of Kenya',
+        'Bayrak: Kenya',
         ':ke:',
-        'Kenyan Flag'
+        'Kenyan Flag',
+        'bayrak'
     ],
     '🇰🇬': [
-        'Flag of Kyrgyzstan',
+        'Bayrak: Kırgızistan',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'bayrak'
     ],
     '🇰🇭': [
-        'Flag of Cambodia',
+        'Bayrak: Kamboçya',
         ':kh:',
-        'Cambodian Flag'
+        'Cambodian Flag',
+        'bayrak'
     ],
     '🇰🇮': [
-        'Flag of Kiribati',
+        'Bayrak: Kiribati',
         ':ki:',
-        'I-Kiribati Flag'
+        'I-Kiribati Flag',
+        'bayrak'
     ],
     '🇰🇲': [
-        'Flag of Comoros',
+        'Bayrak: Komorlar',
         ':km:',
-        'Comoran Flag'
+        'Comoran Flag',
+        'bayrak'
     ],
     '🇰🇳': [
-        'Flag of Saint Kitts & Nevis',
-        ':kn:'
+        'Bayrak: Saint Kitts ve Nevis',
+        ':kn:',
+        'bayrak'
     ],
     '🇰🇵': [
-        'Flag of North Korea',
+        'Bayrak: Kuzey Kore',
         ':kp:',
-        'North Korean Flag'
+        'North Korean Flag',
+        'bayrak'
     ],
     '🇰🇷': [
-        'Flag of South Korea',
+        'Bayrak: Güney Kore',
         ':kr:',
-        'South Korean Flag'
+        'South Korean Flag',
+        'bayrak'
     ],
     '🇰🇼': [
-        'Flag of Kuwait',
+        'Bayrak: Kuveyt',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'bayrak'
     ],
     '🇰🇾': [
-        'Flag of Cayman Islands',
+        'Bayrak: Cayman Adaları',
         ':ky:',
-        'Caymanian Flag'
+        'Caymanian Flag',
+        'bayrak'
     ],
     '🇰🇿': [
-        'Flag of Kazakhstan',
+        'Bayrak: Kazakistan',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'bayrak'
     ],
     '🇱🇦': [
-        'Flag of Laos',
+        'Bayrak: Laos',
         ':la:',
         'Laotian Flag',
-        'Lao Flag'
+        'Lao Flag',
+        'bayrak'
     ],
     '🇱🇧': [
-        'Flag of Lebanon',
+        'Bayrak: Lübnan',
         ':lb:',
-        'Lebanese Flag'
+        'Lebanese Flag',
+        'bayrak'
     ],
     '🇱🇨': [
-        'Flag of Saint Lucia',
-        ':lc:'
+        'Bayrak: Saint Lucia',
+        ':lc:',
+        'bayrak'
     ],
     '🇱🇮': [
-        'Flag of Liechtenstein',
+        'Bayrak: Liechtenstein',
         ':lt:',
-        'Liechtensteiner Flag'
+        'Liechtensteiner Flag',
+        'bayrak'
     ],
     '🇱🇰': [
-        'Flag of Sri Lanka',
+        'Bayrak: Sri Lanka',
         ':lk:',
-        'Sri Lankan Flag'
+        'Sri Lankan Flag',
+        'bayrak'
     ],
     '🇱🇷': [
-        'Flag of Liberia',
+        'Bayrak: Liberya',
         ':lr:',
-        'Liberian Flag'
+        'Liberian Flag',
+        'bayrak'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Bayrak: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'bayrak'
     ],
     '🇱🇹': [
-        'Flag of Lithuania',
+        'Bayrak: Litvanya',
         ':lt:',
-        'Lithuanian Flag'
+        'Lithuanian Flag',
+        'bayrak'
     ],
     '🇱🇺': [
-        'Flag of Luxembourg',
+        'Bayrak: Lüksemburg',
         ':lu:',
-        'Luxembourger Flag'
+        'Luxembourger Flag',
+        'bayrak'
     ],
     '🇱🇻': [
-        'Flag of Latvia',
+        'Bayrak: Letonya',
         ':lv:',
-        'Latvian Flag'
+        'Latvian Flag',
+        'bayrak'
     ],
     '🇱🇾': [
-        'Flag of Libya',
+        'Bayrak: Libya',
         ':ly:',
-        'Libyan Flag'
+        'Libyan Flag',
+        'bayrak'
     ],
     '🇲🇦': [
-        'Flag of Morocco',
+        'Bayrak: Fas',
         ':ma:',
-        'Moroccan Flag'
+        'Moroccan Flag',
+        'bayrak'
     ],
     '🇲🇨': [
-        'Flag of Monaco',
+        'Bayrak: Monako',
         ':mc:',
-        'Monégasque Flag'
+        'Monégasque Flag',
+        'bayrak'
     ],
     '🇲🇩': [
-        'Flag of Moldova',
+        'Bayrak: Moldova',
         ':md:',
-        'Moldovan Flag'
+        'Moldovan Flag',
+        'bayrak'
     ],
     '🇲🇪': [
-        'Flag of Montenegro',
+        'Bayrak: Karadağ',
         ':me:',
-        'Montenegrin Flag'
+        'Montenegrin Flag',
+        'bayrak'
     ],
     '🇲🇫': [
-        'Flag of Saint Martin',
+        'Bayrak: Saint Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'bayrak'
     ],
     '🇲🇬': [
-        'Flag of Madagascar',
+        'Bayrak: Madagaskar',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'bayrak'
     ],
     '🇲🇭': [
-        'Flag of Marshall Islands',
+        'Bayrak: Marshall Adaları',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'bayrak'
     ],
     '🇲🇰': [
-        'Flag of Macedonia',
+        'Bayrak: Kuzey Makedonya',
         ':mk:',
-        'Macedonian Flag'
+        'Macedonian Flag',
+        'bayrak'
     ],
     '🇲🇱': [
-        'Flag of Mali',
+        'Bayrak: Mali',
         ':ml:',
-        'Malian Flag'
+        'Malian Flag',
+        'bayrak'
     ],
     '🇲🇲': [
-        'Flag of Myanmar (Burma)',
+        'Bayrak: Myanmar (Burma)',
         ':mm:',
         'Myanmarese Flag',
         'Flag For Burma',
-        'Burmese Flag'
+        'Burmese Flag',
+        'bayrak'
     ],
     '🇲🇳': [
-        'Flag of Mongolia',
+        'Bayrak: Moğolistan',
         ':mn:',
-        'Mongolian Flag'
+        'Mongolian Flag',
+        'bayrak'
     ],
     '🇲🇴': [
-        'Flag of Macau Sar China',
+        'Bayrak: Çin Makao ÖİB',
         ':mo:',
-        'Macanese Flag'
+        'Macanese Flag',
+        'bayrak'
     ],
     '🇲🇵': [
-        'Flag of Northern Mariana Islands',
+        'Bayrak: Kuzey Mariana Adaları',
         ':mp:',
-        'Micronesian Flag'
+        'Micronesian Flag',
+        'bayrak'
     ],
     '🇲🇶': [
-        'Flag of Martinique',
+        'Bayrak: Martinik',
         ':mq:',
         'Snake Flag of Martinique',
-        'Martiniquais Flag'
+        'Martiniquais Flag',
+        'bayrak'
     ],
     '🇲🇷': [
-        'Flag of Mauritania',
+        'Bayrak: Moritanya',
         ':mr:',
-        'Mauritanian Flag'
+        'Mauritanian Flag',
+        'bayrak'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Bayrak: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'bayrak'
     ],
     '🇲🇹': [
-        'Flag of Malta',
+        'Bayrak: Malta',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'bayrak'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Bayrak: Mauritius',
         ':mu:',
-        'Mauritian Flag'
+        'Mauritian Flag',
+        'bayrak'
     ],
     '🇲🇻': [
-        'Flag of Maldives',
+        'Bayrak: Maldivler',
         ':mv:',
-        'Maldivian Flag'
+        'Maldivian Flag',
+        'bayrak'
     ],
     '🇲🇼': [
-        'Flag of Malawi',
+        'Bayrak: Malavi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'bayrak'
     ],
     '🇲🇽': [
-        'Flag of Mexico',
+        'Bayrak: Meksika',
         ':mx:',
-        'Mexican Flag'
+        'Mexican Flag',
+        'bayrak'
     ],
     '🇲🇾': [
-        'Flag of Malaysia',
+        'Bayrak: Malezya',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'bayrak'
     ],
     '🇲🇿': [
-        'Flag of Mozambique',
+        'Bayrak: Mozambik',
         ':mz:',
-        'Mozambican Flag'
+        'Mozambican Flag',
+        'bayrak'
     ],
     '🇳🇦': [
-        'Flag of Namibia',
+        'Bayrak: Namibya',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'bayrak'
     ],
     '🇳🇨': [
-        'Flag of New Caledonia',
+        'Bayrak: Yeni Kaledonya',
         ':nc:',
-        'New Caledonian Flag'
+        'New Caledonian Flag',
+        'bayrak'
     ],
     '🇳🇪': [
-        'Flag of Niger',
+        'Bayrak: Nijer',
         ':ne:',
-        'Nigerien Flag'
+        'Nigerien Flag',
+        'bayrak'
     ],
     '🇳🇫': [
-        'Flag of Norfolk Island',
+        'Bayrak: Norfolk Adası',
         ':nf:',
-        'Norfolk Island Flag'
+        'Norfolk Island Flag',
+        'bayrak'
     ],
     '🇳🇬': [
-        'Flag of Nigeria',
+        'Bayrak: Nijerya',
         ':ng:',
-        'Nigerian Flag'
+        'Nigerian Flag',
+        'bayrak'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Bayrak: Nikaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'bayrak'
     ],
     '🇳🇱': [
-        'Flag of Netherlands',
+        'Bayrak: Hollanda',
         ':nl:',
         'Dutch Flag',
-        'Holland'
+        'Holland',
+        'bayrak'
     ],
     '🇳🇴': [
-        'Flag of Norway',
+        'Bayrak: Norveç',
         ':no:',
-        'Norwegian Flag'
+        'Norwegian Flag',
+        'bayrak'
     ],
     '🇳🇵': [
-        'Flag of Nepal',
+        'Bayrak: Nepal',
         ':np:',
-        'Nepalese Flag'
+        'Nepalese Flag',
+        'bayrak'
     ],
     '🇳🇷': [
-        'Flag of Nauru',
+        'Bayrak: Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'bayrak'
     ],
     '🇳🇺': [
-        'Flag of Niue',
+        'Bayrak: Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'bayrak'
     ],
     '🇳🇿': [
-        'Flag of New Zealand',
+        'Bayrak: Yeni Zelanda',
         ':nz:',
-        'Kiwi Flag'
+        'Kiwi Flag',
+        'bayrak'
     ],
     '🇴🇲': [
-        'Flag of Oman',
+        'Bayrak: Umman',
         ':om:',
-        'Omani Flag'
+        'Omani Flag',
+        'bayrak'
     ],
     '🇵🇦': [
-        'Flag of Panama',
+        'Bayrak: Panama',
         ':pa:',
-        'Panamanian Flag'
+        'Panamanian Flag',
+        'bayrak'
     ],
     '🇵🇪': [
-        'Flag of Peru',
+        'Bayrak: Peru',
         ':pe:',
-        'Peruvian Flag'
+        'Peruvian Flag',
+        'bayrak'
     ],
     '🇵🇫': [
-        'Flag of French Polynesia',
+        'Bayrak: Fransız Polinezyası',
         ':pf:',
-        'French Polynesian Flag'
+        'French Polynesian Flag',
+        'bayrak'
     ],
     '🇵🇬': [
-        'Flag of Papua New Guinea',
+        'Bayrak: Papua Yeni Gine',
         ':pg:',
         'PNG Flag',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'bayrak'
     ],
     '🇵🇭': [
-        'Flag of Philippines',
-        ':ph:'
+        'Bayrak: Filipinler',
+        ':ph:',
+        'bayrak'
     ],
     '🇵🇰': [
-        'Flag of Pakistan',
+        'Bayrak: Pakistan',
         ':pk:',
-        'Pakistani Flag'
+        'Pakistani Flag',
+        'bayrak'
     ],
     '🇵🇱': [
-        'Flag of Poland',
+        'Bayrak: Polonya',
         ':pl:',
-        'Polish Flag'
+        'Polish Flag',
+        'bayrak'
     ],
     '🇵🇲': [
-        'Flag of Saint Pierre & Miquelon',
-        ':pm:'
+        'Bayrak: Saint Pierre ve Miquelon',
+        ':pm:',
+        'bayrak'
     ],
     '🇵🇳': [
-        'Flag of Pitcairn',
-        ':pn:'
+        'Bayrak: Pitcairn Adaları',
+        ':pn:',
+        'bayrak'
     ],
     '🇵🇷': [
-        'Flag of Puerto Rico',
+        'Bayrak: Porto Riko',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'bayrak'
     ],
     '🇵🇸': [
-        'Flag of Palestinian Territories',
+        'Bayrak: Filistin Bölgeleri',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'bayrak'
     ],
     '🇵🇹': [
-        'Flag of Portugal',
+        'Bayrak: Portekiz',
         ':pt:',
-        'Portugese Flag'
+        'Portugese Flag',
+        'bayrak'
     ],
     '🇵🇼': [
-        'Flag of Palau',
+        'Bayrak: Palau',
         ':pw:',
-        'Palauan Flag'
+        'Palauan Flag',
+        'bayrak'
     ],
     '🇵🇾': [
-        'Flag of Paraguay',
+        'Bayrak: Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'bayrak'
     ],
     '🇶🇦': [
-        'Flag of Qatar',
+        'Bayrak: Katar',
         ':qa:',
-        'Qatari Flag'
+        'Qatari Flag',
+        'bayrak'
     ],
     '🇷🇪': [
-        'Flag of Réunion',
+        'Bayrak: Reunion',
         ':re:',
-        'Réunionnais Flag'
+        'Réunionnais Flag',
+        'bayrak'
     ],
     '🇷🇴': [
-        'Flag of Romania',
+        'Bayrak: Romanya',
         ':ro:',
-        'Romanian Flag'
+        'Romanian Flag',
+        'bayrak'
     ],
     '🇷🇸': [
-        'Flag of Serbia',
+        'Bayrak: Sırbistan',
         ':rs:',
-        'Serbian Flag'
+        'Serbian Flag',
+        'bayrak'
     ],
     '🇷🇺': [
-        'Flag of Russia',
+        'Bayrak: Rusya',
         ':ru:',
-        'Russian Flag'
+        'Russian Flag',
+        'bayrak'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Bayrak: Ruanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'bayrak'
     ],
     '🇸🇦': [
-        'Flag of Saudi Arabia',
+        'Bayrak: Suudi Arabistan',
         ':sa:',
-        'Saudi Arabian Flag'
+        'Saudi Arabian Flag',
+        'bayrak'
     ],
     '🇸🇧': [
-        'Flag of Solomon Islands',
+        'Bayrak: Solomon Adaları',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'bayrak'
     ],
     '🇸🇨': [
-        'Flag of Seychelles',
+        'Bayrak: Seyşeller',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'bayrak'
     ],
     '🇸🇩': [
-        'Flag of Sudan',
+        'Bayrak: Sudan',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'bayrak'
     ],
     '🇸🇪': [
-        'Flag of Sweden',
+        'Bayrak: İsveç',
         ':se:',
-        'Swedish Flag'
+        'Swedish Flag',
+        'bayrak'
     ],
     '🇸🇬': [
-        'Flag of Singapore',
+        'Bayrak: Singapur',
         ':sg:',
-        'Singaporean Flag'
+        'Singaporean Flag',
+        'bayrak'
     ],
     '🇸🇭': [
-        'Flag of Saint Helena',
-        ':sh:'
+        'Bayrak: Saint Helena',
+        ':sh:',
+        'bayrak'
     ],
     '🇸🇮': [
-        'Flag of Slovenia',
+        'Bayrak: Slovenya',
         ':si:',
-        'Slovenian Flag'
+        'Slovenian Flag',
+        'bayrak'
     ],
     '🇸🇯': [
-        'Flag of Svalbard & Jan Mayen',
-        ':sj:'
+        'Bayrak: Svalbard ve Jan Mayen',
+        ':sj:',
+        'bayrak'
     ],
     '🇸🇰': [
-        'Flag of Slovakia',
+        'Bayrak: Slovakya',
         ':sk:',
         'Slovak Flag',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'bayrak'
+    ],
+    '🇨🇶': [
+        'Bayrak: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'bayrak'
     ],
     '🇸🇱': [
-        'Flag of Sierra Leone',
+        'Bayrak: Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'bayrak'
     ],
     '🇸🇲': [
-        'Flag of San Marino',
+        'Bayrak: San Marino',
         ':sm:',
-        'Sammarinese Flag'
+        'Sammarinese Flag',
+        'bayrak'
     ],
     '🇸🇳': [
-        'Flag of Senegal',
+        'Bayrak: Senegal',
         ':sn:',
-        'Sengalese Flag'
+        'Sengalese Flag',
+        'bayrak'
     ],
     '🇸🇴': [
-        'Flag of Somalia',
+        'Bayrak: Somali',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'bayrak'
     ],
     '🇸🇷': [
-        'Flag of Suriname',
+        'Bayrak: Surinam',
         ':sr:',
-        'Surinamer Flag'
+        'Surinamer Flag',
+        'bayrak'
     ],
     '🇸🇸': [
-        'Flag of South Sudan',
+        'Bayrak: Güney Sudan',
         ':ss:',
-        'South Sudanese Flag'
+        'South Sudanese Flag',
+        'bayrak'
     ],
     '🇸🇹': [
-        'Flag of São Tomé & Príncipe',
-        ':st:'
+        'Bayrak: Sao Tome ve Principe',
+        ':st:',
+        'bayrak'
     ],
     '🇸🇻': [
-        'Flag of El Salvador',
+        'Bayrak: El Salvador',
         ':sv:',
-        'El Salvadoran Flag'
+        'El Salvadoran Flag',
+        'bayrak'
     ],
     '🇸🇽': [
-        'Flag of Sint Maarten',
-        ':sx:'
+        'Bayrak: Sint Maarten',
+        ':sx:',
+        'bayrak'
     ],
     '🇸🇾': [
-        'Flag of Syria',
+        'Bayrak: Suriye',
         ':sy:',
-        'Syrian Flag'
+        'Syrian Flag',
+        'bayrak'
     ],
     '🇸🇿': [
-        'Flag of Swaziland',
+        'Bayrak: Esvatini',
         ':sz:',
-        'Eswatini Flag'
+        'Eswatini Flag',
+        'bayrak'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Bayrak: Tristan da Cunha',
+        ':ta:',
+        'bayrak'
     ],
     '🇹🇨': [
-        'Flag of Turks & Caicos Islands',
-        ':tc:'
+        'Bayrak: Turks ve Caicos Adaları',
+        ':tc:',
+        'bayrak'
     ],
     '🇹🇩': [
-        'Flag of Chad',
+        'Bayrak: Çad',
         ':td:',
-        'Chadian Flag'
+        'Chadian Flag',
+        'bayrak'
     ],
     '🇹🇫': [
-        'Flag of French Southern Territories',
+        'Bayrak: Fransız Güney Toprakları',
         ':tf:',
-        'French Southern Lands Flag'
+        'French Southern Lands Flag',
+        'bayrak'
     ],
     '🇹🇬': [
-        'Flag of Togo',
+        'Bayrak: Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'bayrak'
     ],
     '🇹🇭': [
-        'Flag of Thailand',
+        'Bayrak: Tayland',
         ':th:',
-        'Thai Flag'
+        'Thai Flag',
+        'bayrak'
     ],
     '🇹🇯': [
-        'Flag of Tajikistan',
+        'Bayrak: Tacikistan',
         ':tj:',
-        'Tajik Flag'
+        'Tajik Flag',
+        'bayrak'
     ],
     '🇹🇰': [
-        'Flag of Tokelau',
+        'Bayrak: Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'bayrak'
     ],
     '🇹🇱': [
-        'Flag of Timor-Leste',
+        'Bayrak: Timor-Leste',
         ':tl:',
         'Timor-Leste Flag',
-        'East Timorese Flag'
+        'East Timorese Flag',
+        'bayrak'
     ],
     '🇹🇲': [
-        'Flag of Turkmenistan',
+        'Bayrak: Türkmenistan',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'bayrak'
     ],
     '🇹🇳': [
-        'Flag of Tunisia',
+        'Bayrak: Tunus',
         ':tn:',
-        'Tunisian Flag'
+        'Tunisian Flag',
+        'bayrak'
     ],
     '🇹🇴': [
-        'Flag of Tonga',
+        'Bayrak: Tonga',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'bayrak'
     ],
     '🇹🇷': [
-        'Flag of Turkey',
+        'Bayrak: Türkiye',
         ':tr:',
-        'Turkish Flag'
+        'Turkish Flag',
+        'bayrak'
     ],
     '🇹🇹': [
-        'Flag of Trinidad & Tobago',
-        ':tt:'
+        'Bayrak: Trinidad ve Tobago',
+        ':tt:',
+        'bayrak'
     ],
     '🇹🇻': [
-        'Flag of Tuvalu',
+        'Bayrak: Tuvalu',
         ':tv:',
-        'Tuvaluan Flag'
+        'Tuvaluan Flag',
+        'bayrak'
     ],
     '🇹🇼': [
-        'Flag of Taiwan',
+        'Bayrak: Tayvan',
         ':tw:',
-        'Taiwanese Flag'
+        'Taiwanese Flag',
+        'bayrak'
     ],
     '🇹🇿': [
-        'Flag of Tanzania',
+        'Bayrak: Tanzanya',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'bayrak'
     ],
     '🇺🇦': [
-        'Flag of Ukraine',
+        'Bayrak: Ukrayna',
         ':ua:',
-        'Ukrainian Flag'
+        'Ukrainian Flag',
+        'bayrak'
     ],
     '🇺🇬': [
-        'Flag of Uganda',
+        'Bayrak: Uganda',
         ':ug:',
-        'Ugandan Flag'
+        'Ugandan Flag',
+        'bayrak'
     ],
     '🇺🇲': [
-        'Flag: U.S. Outlying Islands',
-        ':um:'
+        'Bayrak: ABD Küçük Harici Adaları',
+        ':um:',
+        'bayrak'
     ],
     '🇺🇸': [
-        'Flag of United States',
+        'Bayrak: Amerika Birleşik Devletleri',
         ':us:',
         'American Flag',
-        'USA Flag'
+        'USA Flag',
+        'bayrak'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Bayrak: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'bayrak'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Bayrak: Özbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'bayrak'
     ],
     '🇻🇦': [
-        'Flag of Holy See',
+        'Bayrak: Vatikan',
         ':va:',
-        'Vanticanien Flag'
+        'Vanticanien Flag',
+        'bayrak'
     ],
     '🇻🇨': [
-        'Flag of Saint Vincent & Grenadines',
-        ':vc:'
+        'Bayrak: Saint Vincent ve Grenadinler',
+        ':vc:',
+        'bayrak'
     ],
     '🇻🇪': [
-        'Flag of Venezuela',
+        'Bayrak: Venezuela',
         ':ve:',
-        'Venezuelan Flag'
+        'Venezuelan Flag',
+        'bayrak'
     ],
     '🇻🇬': [
-        'Flag of British Virgin Islands',
+        'Bayrak: Britanya Virjin Adaları',
         ':vg:',
-        'British Virgin Islander Flag'
+        'British Virgin Islander Flag',
+        'bayrak'
     ],
     '🇻🇮': [
-        'Flag of US Virgin Islands',
+        'Bayrak: ABD Virjin Adaları',
         ':vi:',
-        'US Virgin Islander Flag'
+        'US Virgin Islander Flag',
+        'bayrak'
     ],
     '🇻🇳': [
-        'Flag of Vietnam',
+        'Bayrak: Vietnam',
         ':vn:',
-        'Vietnamese Flag'
+        'Vietnamese Flag',
+        'bayrak'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Bayrak: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'bayrak'
     ],
     '🇼🇫': [
-        'Flag of Wallis & Futuna',
-        ':wf:'
+        'Bayrak: Wallis ve Futuna',
+        ':wf:',
+        'bayrak'
     ],
     '🇼🇸': [
-        'Flag of Samoa',
+        'Bayrak: Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'bayrak'
     ],
     '🇽🇰': [
-        'Flag of Kosovo',
+        'Bayrak: Kosova',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'bayrak'
     ],
     '🇾🇪': [
-        'Flag of Yemen',
+        'Bayrak: Yemen',
         ':ye:',
-        'Yemeni Flag'
+        'Yemeni Flag',
+        'bayrak'
     ],
     '🇾🇹': [
-        'Flag of Mayotte',
+        'Bayrak: Mayotte',
         ':yt:',
-        'Mayotte Flag'
+        'Mayotte Flag',
+        'bayrak'
     ],
     '🇿🇦': [
-        'Flag of South Africa',
+        'Bayrak: Güney Afrika',
         ':za:',
-        'South African Flag'
+        'South African Flag',
+        'bayrak'
     ],
     '🇿🇲': [
-        'Flag of Zambia',
+        'Bayrak: Zambiya',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'bayrak'
     ],
     '🇿🇼': [
-        'Flag of Zimbabwe',
+        'Bayrak: Zimbabve',
         ':zw:',
         'Zimbabwean Flag',
-        'Zim Flag'
+        'Zim Flag',
+        'bayrak'
     ]
 };
 /*sports*/
 emojis_language[lang][8] = {
     '🧗{{skin_tone}}‍♂️': [
-        'Man Climbing',
+        'Dağcı erkek',
         ':man_climbing:',
         ':climbing:',
         'Male Rock Climber',
@@ -7564,7 +12466,7 @@ emojis_language[lang][8] = {
         ':man:'
     ],
     '🧗{{skin_tone}}‍♀️': [
-        'Woman Climbing',
+        'Dağcı kadın',
         ':woman_climbing:',
         ':climbing:',
         'Female Rock Climber',
@@ -7572,1318 +12474,2391 @@ emojis_language[lang][8] = {
         ':woman:'
     ],
     '🧗{{skin_tone}}': [
-        'Person Climbing',
+        'Dağcı kişi',
         ':person_climbing:',
         ':climbing:',
         'Person Rock Climber',
         'Person Climber',
-        ':person:'
+        ':person:',
+        'dağ',
+        'kaya',
+        'kaya tırmanışı',
+        'tırmanıcı',
+        'tırmanmak'
     ],
     '🏇{{skin_tone}}': [
-        'Horse Racing',
+        'At yarışı',
         ':horse_racing:',
         'Horse Race',
-        'Jockey'
+        'Jockey',
+        'at',
+        'jokey',
+        'spor',
+        'yarış',
+        'yarış atı'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Skier',
-        ':skier:'
+    '⛷️': [
+        'Kayakçı',
+        ':skier:',
+        'ski',
+        'snow',
+        'kar',
+        'kayak'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Snowbordçu',
+        ':snowboarder:',
+        'kar kayağı yapan',
+        'snowboard',
+        'snowboard yapmak',
+        'spor'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Golf oynayan erkek',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'golf'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
-        'Woman Golfer',
+    '🏌{{skin_tone}}‍♀️': [
+        'Golf oynayan kadın',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'gol oynayan kadın',
+        'golf',
+        'kadın'
     ],
-    '🏌️{{skin_tone}}': [
-        'Person Golfer',
+    '🏌{{skin_tone}}': [
+        'Golf oynayan kişi',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'golf',
+        'golf sahası',
+        'golf sopası',
+        'golfçü',
+        'kişi',
+        'top',
+        'vücut',
+        'vuruş'
     ],
     '🏄{{skin_tone}}‍♂️': [
-        'Man Surfer',
+        'Sörf yapan erkek',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'sörf'
     ],
     '🏄{{skin_tone}}‍♀️': [
-        'Woman Surfer',
+        'Sörf yapan kadın',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'sörf'
+    ],
+    '🛶': [
+        'Kano',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'bot',
+        'kayık',
+        'tekne'
+    ],
+    '🛹': [
+        'Kaykay',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'kaykaycı',
+        'kaymak',
+        'rampa',
+        'spor',
+        'tahta',
+        'tekerlek'
     ],
     '🏄{{skin_tone}}': [
-        'Person Surfer',
+        'Sörf yapan kişi',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'dalga',
+        'dalga sörfü',
+        'erkek sörfçü',
+        'kişi',
+        'okyanus',
+        'plaj',
+        'sahil',
+        'sörfçü',
+        'spor',
+        'vücut'
     ],
     '🚣{{skin_tone}}‍♂️': [
-        'Man Rowing Boat',
+        'Sandalda kürek çeken erkek',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'kayık',
+        'sandal'
     ],
     '🚣{{skin_tone}}‍♀️': [
-        'Woman Rowing Boat',
+        'Sandalda kürek çeken kadın',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'kayık',
+        'sandal'
     ],
     '🚣{{skin_tone}}': [
-        'Person Rowing Boat',
+        'Sandalda kürek çeken kişi',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'göl',
+        'ırmak',
+        'kano',
+        'kayık',
+        'kürek',
+        'kürek çeken erkek',
+        'nehir',
+        'sandal',
+        'taşıt',
+        'tekne'
     ],
     '🏊{{skin_tone}}‍♂️': [
-        'Man Swimming',
+        'Yüzen erkek',
         ':man_swimming:',
         ':swimming:',
         'Man Swimmer',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'yüzme'
     ],
     '🏊{{skin_tone}}‍♀️': [
-        'Woman Swimming',
+        'Yüzen kadın',
         ':woman_swimming:',
         ':swimming:',
         'Woman Swimmer',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'yüzme'
     ],
     '🏊{{skin_tone}}': [
-        'Person Swimming',
+        'Yüzen kişi',
         ':person_swimming:',
         ':swimming:',
         'Person Swimmer',
-        ':person:'
+        ':person:',
+        'antrenman',
+        'hareket',
+        'havuz',
+        'kişi',
+        'serbest stil',
+        'spor',
+        'triatlon',
+        'vücut',
+        'yüzme',
+        'yüzücü'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
-        'Man Bouncing Ball',
+    '⛹{{skin_tone}}‍♂️': [
+        'Top sektiren erkek',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketball Player',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'top'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
-        'Woman Bouncing Ball',
+    '⛹{{skin_tone}}‍♀️': [
+        'Top sektiren kadın',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Woman Basketball Player',
-        ':woman:'
+        ':woman:',
+        'basketbol',
+        'basketbolcu',
+        'bayan',
+        'kadın',
+        'top'
     ],
-    '⛹️{{skin_tone}}': [
-        'Person Bouncing Ball',
+    '⛹{{skin_tone}}': [
+        'Top sektiren kişi',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Person Basketball Player',
-        ':person:'
+        ':person:',
+        'atletik',
+        'basketbol',
+        'basketbolcu',
+        'kişi',
+        'spor',
+        'sporcu',
+        'top',
+        'top sürme',
+        'vücut'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
-        'Man Lifting Weights',
+    '🏋{{skin_tone}}‍♂️': [
+        'Ağırlık kaldıran erkek',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Weightlifter',
-        ':man:'
+        ':man:',
+        'adam',
+        'ağırlık kaldıran',
+        'erkek'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
-        'Woman Lifting Weights',
+    '🏋{{skin_tone}}‍♀️': [
+        'Ağırlık kaldıran kadın',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Woman Weightlifter',
-        ':woman:'
+        ':woman:',
+        'ağırlık kaldıran',
+        'bayan',
+        'halter',
+        'kadın'
     ],
-    '🏋️{{skin_tone}}': [
-        'Person Lifting Weights',
+    '🏋{{skin_tone}}': [
+        'Ağırlık kaldıran kişi',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Person Weightlifter',
-        ':person:'
+        ':person:',
+        'ağırlık',
+        'ağırlık kaldırma',
+        'antrenman',
+        'erkek halterci',
+        'halter',
+        'halterci',
+        'kişi',
+        'vücut'
     ],
     '🚴{{skin_tone}}‍♂️': [
-        'Man Biking',
+        'Bisiklet süren erkek',
         ':man_biking:',
         ':biking:',
         'Man Cyclist',
         'Male Cyclist',
-        ':man:'
+        ':man:',
+        'adam',
+        'bisiklet',
+        'bisiklet sürme',
+        'bisikletçi',
+        'erkek'
     ],
     '🚴{{skin_tone}}‍♀️': [
-        'Woman Biking',
+        'Bisiklet süren kadın',
         ':woman_biking:',
         ':biking:',
         'Woman Cyclist',
         'Female Cyclist',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'bisiklet',
+        'bisiklet sürme',
+        'bisikletçi',
+        'kadın'
     ],
     '🚴{{skin_tone}}': [
-        'Person Biking',
+        'Bisiklet süren kişi',
         ':person_biking:',
         ':biking:',
         'Person Cyclist',
-        'Person Cyclist',
-        ':person:'
+        ':person:',
+        'antrenman',
+        'bisiklet',
+        'bisiklet sürücüsü',
+        'bisikletçi',
+        'hareket',
+        'kişi',
+        'spor',
+        'vücut'
     ],
     '🚵{{skin_tone}}‍♂️': [
-        'Man Mountain Biking',
+        'Dağ bisikleti süren erkek',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man Mountain Biker',
-        ':man:'
+        ':man:',
+        'adam',
+        'bisiklet',
+        'bisiklet sürme',
+        'bisikletçi',
+        'dağ',
+        'erkek'
     ],
     '🚵{{skin_tone}}‍♀️': [
-        'Woman Mountain Biking',
+        'Dağ bisikleti süren kadın',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Woman Mountain Biker',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'bisiklet',
+        'bisiklet sürme',
+        'bisikletçi',
+        'dağ',
+        'kadın'
     ],
     '🚵{{skin_tone}}': [
-        'Person Mountain Biking',
+        'Dağ bisikletçisi',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Person Mountain Biker',
-        ':person:'
+        ':person:',
+        'antrenman',
+        'atletik',
+        'bisiklet',
+        'bisikletçi',
+        'dağ',
+        'kişi',
+        'spor',
+        'sürüş',
+        'vücut'
     ],
     '🤸{{skin_tone}}‍♂️': [
-        'Man Cartwheeling',
+        'Perende atan erkek',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Man Doing Cartwheel',
-        ':man:'
+        ':man:',
+        'adam',
+        'çember hareketi',
+        'erkek',
+        'jimnastik',
+        'kişi',
+        'spor'
     ],
     '🤸{{skin_tone}}‍♀️': [
-        'Woman Cartwheeling',
+        'Perende atan kadın',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Woman Doing Cartwheel',
-        ':woman:'
+        ':woman:',
+        'aktif',
+        'bayan',
+        'çember hareketi',
+        'heyecanlı',
+        'jimnastik',
+        'kadın',
+        'kişi',
+        'mutlu',
+        'neşe',
+        'oyun',
+        'perende',
+        'sevinç',
+        'spor'
     ],
     '🤸{{skin_tone}}': [
-        'Person Cartwheeling',
+        'Perende atan kişi',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Person Doing Cartwheel',
-        ':person:'
+        ':person:',
+        'aktif',
+        'birey',
+        'jimnastik',
+        'spor',
+        'yanlamasına takla'
     ],
-    '🤼‍♂️': [
-        'Men Wrestling',
+    '🤼{{skin_tone}}‍♂️': [
+        'Güreş yapan erkek',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':man:'
+        ':man:',
+        'adam',
+        'antrenman',
+        'dövüş',
+        'düello',
+        'er meydanı',
+        'erkek',
+        'güreş',
+        'kişi',
+        'kırkpınar',
+        'spor'
     ],
-    '🤼‍♀️': [
-        'Women Wrestling',
+    '🤼{{skin_tone}}‍♀️': [
+        'Güreş yapan kadın',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'dövüş',
+        'er meydanı',
+        'güreş',
+        'güreş turnuvası',
+        'güreşçi',
+        'kadın',
+        'kişi',
+        'kırkpınar',
+        'spor',
+        'vücut'
     ],
-    '🤼': [
-        'People Wrestling',
+    '🤼{{skin_tone}}': [
+        'Güreşen kişiler',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Wrestlers',
-        ':person:'
+        ':person:',
+        'birey',
+        'dövüş',
+        'düello',
+        'güreş',
+        'güreş minderi',
+        'güreşçi',
+        'güreşçilik',
+        'kişi',
+        'spor',
+        'vücut'
     ],
     '🤽{{skin_tone}}‍♂️': [
-        'Man Playing Water Polo',
+        'Su topu oynayan erkek',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'adam',
+        'antrenman',
+        'erkek',
+        'havuz',
+        'kişi',
+        'spor',
+        'su sporu',
+        'su topu',
+        'top',
+        'vücut'
     ],
     '🤽{{skin_tone}}‍♀️': [
-        'Woman Playing Water Polo',
+        'Su topu oynayan kadın',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'antrenman',
+        'bayan',
+        'havuz',
+        'kadın',
+        'kişi',
+        'spor',
+        'su sporları',
+        'su topu',
+        'vücut',
+        'yüzme'
     ],
     '🤽{{skin_tone}}': [
-        'Person Playing Water Polo',
+        'Su topu',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'antrenman',
+        'birey',
+        'havuz',
+        'kişi',
+        'spor',
+        'su',
+        'su sporları',
+        'top',
+        'vücut',
+        'yüzme'
     ],
     '🤾{{skin_tone}}‍♂️': [
-        'Man Playing Handball',
+        'Hentbol oynayan erkek',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'hentbol',
+        'spor'
     ],
     '🤾{{skin_tone}}‍♀️': [
-        'Woman Playing Handball',
+        'Hentbol oynayan kadın',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'antrenman',
+        'atış',
+        'atletik',
+        'bayan',
+        'hentbol',
+        'kadın',
+        'kişi',
+        'spor',
+        'top',
+        'vücut'
     ],
     '🤾{{skin_tone}}': [
-        'Person Playing Handball',
+        'Hentbol',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'atış',
+        'atletik',
+        'birey',
+        'el',
+        'kişi',
+        'spor',
+        'top',
+        'vücut'
     ],
     '🤹{{skin_tone}}‍♂️': [
-        'Man Juggling',
+        'Jonglör erkek',
         ':man_juggling:',
         ':juggling:',
         'Male Juggler',
-        ':man:'
+        ':man:',
+        'adam',
+        'aynı anda birçok iş',
+        'denge',
+        'erkek',
+        'hokkabaz',
+        'hokkabazlık',
+        'jonglör',
+        'top çevirme',
+        'vücut'
     ],
     '🤹{{skin_tone}}‍♀️': [
-        'Woman Juggling',
+        'Jonglör kadın',
         ':woman_juggling:',
         ':juggling:',
         'Female Juggler',
-        ':woman:'
+        ':woman:',
+        'aynı anda birçok iş',
+        'bayan',
+        'hokkabazlık',
+        'hokkabazlık yapan kadın',
+        'kadın'
     ],
     '🤹{{skin_tone}}': [
-        'Person Juggling',
+        'Jonglör',
         ':person_juggling:',
         ':juggling:',
         'Person Juggler',
-        ':person:'
+        ':person:',
+        'aynı anda birçok iş yapma',
+        'denge',
+        'el becerisi',
+        'hokkabaz',
+        'hokkabazlık',
+        'jonglörlük',
+        'kişi',
+        'top çeviren erkek',
+        'top çevirme',
+        'vücut',
+        'yetenek'
     ],
     '🧘{{skin_tone}}‍♂️': [
-        'Man in Lotus Position',
+        'Lotus pozisyonundaki erkek',
         ':man_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':man:'
+        ':man:',
+        'meditasyon'
     ],
     '🧘{{skin_tone}}‍♀️': [
-        'Woman in Lotus Position',
+        'Lotus pozisyonundaki kadın',
         ':woman_lotus_position:',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'meditasyon'
     ],
     '🧘{{skin_tone}}': [
-        'Person in Lotus Position',
+        'Lotus pozisyonundaki kişi',
         ':person_lotus:_position',
         ':lotus_position:',
         'Meditation',
         'Zen',
         'Cross legged',
         'Yoga',
-        ':person:'
+        ':person:',
+        'bağdaş kurmak',
+        'lotus pozisyonu',
+        'meditasyon',
+        'rahatlamak'
     ],
     '🏃{{skin_tone}}‍♂️': [
-        'Man Running',
+        'Koşan erkek',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'adam',
+        'erkek',
+        'koşma',
+        'maraton',
+        'yarış'
     ],
     '🏃{{skin_tone}}‍♀️': [
-        'Woman Running',
+        'Koşan kadın',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'kadın',
+        'koşma',
+        'maraton',
+        'yarış'
     ],
     '🏃{{skin_tone}}': [
-        'Person Running',
+        'Koşan kişi',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'acele',
+        'çabuk',
+        'hızlı',
+        'kişi',
+        'koşu',
+        'koşucu',
+        'maraton',
+        'spor',
+        'vücut',
+        'yarış'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Koşan erkek: sağa dönük',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'adam',
+        'dönük',
+        'erkek',
+        'koşan erkek',
+        'koşma',
+        'maraton',
+        'sağa',
+        'yarış'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Bale dansçısı',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'bale',
+        'dansçı'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Koşan kadın: sağa dönük',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'bayan',
+        'dönük',
+        'kadın',
+        'koşan kadın',
+        'koşma',
+        'maraton',
+        'sağa',
+        'yarış'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Koşan kişi: sağa dönük',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'acele',
+        'çabuk',
+        'dönük',
+        'hızlı',
+        'kişi',
+        'koşan kişi',
+        'koşu',
+        'koşucu',
+        'maraton',
+        'sağa',
+        'spor',
+        'vücut',
+        'yarış'
     ],
     '🕺{{skin_tone}}': [
-        'Man Dancing',
+        'Dans eden adam',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'adam',
+        'dans',
+        'meslek'
     ],
     '💃{{skin_tone}}': [
-        'Woman Dancing',
+        'Dans eden kadın',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'dansçı',
+        'festival',
+        'kadın dansçı',
+        'kişiler',
+        'meslek',
+        'tango'
     ],
     '🤺': [
-        'Person Fencing',
+        'Eskrimci',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'birey',
+        'eskrim',
+        'kılıç',
+        'spor'
     ],
     '🏆': [
-        'Trophy',
+        'Zafer kupası',
         ':trophy:',
         'Championship',
         'Winner',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'kupa',
+        'ödül'
     ],
     '🏅': [
-        'Sports Medal',
+        'Spor madalyası',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'altın madalya',
+        'madalya'
     ],
     '🥇': [
-        '1st Place Medal',
+        'Birincilik madalyası',
         ':first_place_medal:',
         ':gold_medal:',
         'First Place Medal',
         'Gold Medal',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'altın',
+        'birinci',
+        'madalya'
     ],
     '🥈': [
-        '2nd Place Medal',
+        'Ikincilik madalyası',
         ':second_place_medal:',
         ':silver_medal:',
         'Second Place Medal',
         'Silver Medal',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'gümüş',
+        'ikinci',
+        'İkincilik madalyası',
+        'madalya'
     ],
     '🥉': [
-        '3rd Place Medal',
+        'Üçüncülük madalyası',
         ':third_place_medal:',
         ':bronze_medal:',
         'Third Place Medal',
         'Bronze Medal',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronz',
+        'madalya',
+        'üçüncü'
     ],
     '⚽': [
-        'Football',
+        'Futbol topu',
         ':football:',
         'Soccer',
         ':white:',
-        ':black:'
+        ':black:',
+        'futbol',
+        'spor',
+        'top',
+        'topu'
     ],
     '⚾': [
-        'Baseball',
+        'Beyzbol',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'beyzbol topu',
+        'spor',
+        'top'
     ],
     '🥎': [
         'Softball',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'beyzbol',
+        'beyzbol eldiveni',
+        'eldiven',
+        'kol',
+        'oyun',
+        'spor',
+        'tenis topu',
+        'top',
+        'top oynamak',
+        'yuvarlak'
     ],
     '🏀': [
-        'Basketball',
+        'Basketbol',
         ':basketball:',
         ':orange:',
-        'Basketball and Hoop'
+        'Basketball and Hoop',
+        'basketbol potası',
+        'basketbol topu',
+        'pota',
+        'spor',
+        'top'
     ],
     '🏐': [
-        'Volleyball',
+        'Voleybol',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'maç',
+        'top',
+        'voleybol topu'
     ],
     '🏈': [
-        'American Football',
+        'Amerikan futbolu',
         ':american_football:',
         'Football',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'amerikan',
+        'spor',
+        'top'
     ],
     '🏉': [
-        'Rugby Football',
+        'Ragbi',
         ':rugby:',
         'Football',
         'League',
         'Rugby',
-        'Union'
+        'Union',
+        'futbol topu',
+        'ragbi futbolu',
+        'Ragbi topu',
+        'spor',
+        'top'
     ],
     '🎾': [
-        'Tennis',
+        'Tenis',
         ':tennis:',
         ':ball:',
         'Ball',
         'Racket',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'spor',
+        'tenis raketi ve topu',
+        'tenis topu',
+        'top'
     ],
     '🥏': [
-        'Flying Disk',
+        'Frizbi',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'atmak',
+        'disk',
+        'fırlatmak',
+        'oynamak',
+        'oyuncak',
+        'turuncu',
+        'tutmak',
+        'ultimate'
     ],
     '🎳': [
-        'Bowling',
+        'Bovling',
         ':bowling:',
         'Pins',
         'Skittles',
-        'Ten Pin Bowling'
+        'Ten Pin Bowling',
+        'bovling ekipmanı',
+        'bovling topu',
+        'oyun',
+        'top'
     ],
     '🏏': [
-        'Cricket',
+        'Kriket',
         ':cricket:',
         'Bat',
-        'Ball'
+        'Ball',
+        'maç',
+        'sopa',
+        'top'
     ],
     '🏑': [
-        'Field Hockey',
+        'Çim hokeyi',
         ':field_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'hokey',
+        'maç',
+        'saha',
+        'sopa',
+        'top'
     ],
     '🏒': [
-        'Ice Hockey',
+        'Buz hokeyi',
         ':ice_hockey:',
         'Ball',
-        'Stick'
+        'Stick',
+        'buz',
+        'buz hokeyi ve disk',
+        'disk',
+        'hokey',
+        'maç',
+        'sopa'
     ],
     '🥍': [
-        'Lacrosse',
+        'Lakros',
         ':lacrosse:',
         'Ball',
         'Stick',
-        ':red:'
+        ':red:',
+        'atış',
+        'gol',
+        'maç',
+        'oyun',
+        'raket',
+        'sayı',
+        'sopa',
+        'spor',
+        'top',
+        'vurmak'
     ],
     '🏓': [
-        'Ping Pong',
+        'Masa tenisi',
         ':ping_pong:',
         ':table_tennis:',
         'Table Tennis',
         'Ball',
-        'Paddle'
+        'Paddle',
+        'maç',
+        'pinpon',
+        'raket',
+        'top'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Shuttlecock',
-        'Racquet'
+        'Racquet',
+        'maç',
+        'raket',
+        'tüylü top'
     ],
     '🥊': [
-        'Boxing Glove',
+        'Boks eldiveni',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'boks',
+        'eldiven',
+        'spor'
     ],
     '🥋': [
-        'Martial Arts Uniform',
+        'Dövüş sporu forması',
         ':martial_arts_uniform:',
         ':judo:',
         ':karate:',
         ':kung_fu:',
         'Judo',
         'Karate',
-        'Kung fu'
+        'Kung fu',
+        'dövüş sporu',
+        'forma',
+        'spor',
+        'tekvando'
     ],
     '⛳': [
-        'Flag in Hole',
+        'Delikteki bayrak',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golf Flag'
+        'Golf Flag',
+        'delik',
+        'golf',
+        'golf bayrağı'
     ],
     '⛸️': [
-        'Ice Skate',
+        'Buz pateni',
         ':ice_skate:',
-        'Skating'
+        'Skating',
+        'buz',
+        'paten'
     ],
     '🎣': [
-        'Fishing',
+        'Olta',
         ':fishing:',
         'Pole',
         'Fish',
-        'Fishing Rod'
+        'Fishing Rod',
+        'balık',
+        'balıkçı',
+        'dinlenme',
+        'eğlence',
+        'kamış',
+        'kamış olta ve balık'
     ],
     '🎽': [
-        'Running Shirt',
+        'Koşu tişörtü',
         ':running_shirt:',
         'Singlet',
-        'Sash'
+        'Sash',
+        'çizgi',
+        'çizgili koşu tişörtü',
+        'koşu',
+        'spor',
+        'tişört'
     ],
     '🎿': [
-        'Skis',
+        'Kayak',
         ':skis:',
         'Skiing',
-        'Boot'
+        'Boot',
+        'bot',
+        'kayak ve bot',
+        'spor'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Kızak',
+        ':sled:',
+        'kar',
+        'kaymak'
     ],
     '🥌': [
-        'Curling Stone',
-        ':curling_stone:'
+        'Curling taşı',
+        ':curling_stone:',
+        'körling',
+        'körling oyunu',
+        'körling taşı',
+        'oyun',
+        'taş'
     ],
     '🎯': [
-        'Direct Hit',
+        'Tam isabet',
         ':direct_hit:',
         'Archery',
         'Bullseye',
-        'Darts'
+        'Darts',
+        'hedef',
+        'hedefe isabet',
+        'isabet',
+        'on ikiden vurma',
+        'oyun'
     ],
     '🎱': [
-        'Pool 8 Ball',
+        'Bilardo',
         ':pool_8_ball:',
         'Cue Ball',
         'Snooker',
         'Billiards',
-        ':black:'
+        ':black:',
+        'oyun',
+        'sekiz top'
     ],
     '🎮': [
-        'Video Game Controller',
+        'Video oyunu',
         ':video_game_controller:',
         ':playstation:',
         ':xbox:',
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'kontrol cihazı',
+        'oyun',
+        'oyun konsolu',
+        'oyun kontrol cihazı'
     ],
     '♟️': [
-        'Black Chess Pawn',
+        'Piyon',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'harcanabilir',
+        'kullanılma',
+        'satranç'
     ],
     '🏹': [
-        'Bow and Arrow',
+        'Ok ve yay',
         ':arch:',
-        'Arch'
+        'Arch',
+        'araç',
+        'burç',
+        'ok',
+        'okçu',
+        'silah',
+        'yay'
     ],
     '🥅': [
-        'Goal Net',
-        ':goal_net:'
+        'Kale ağı',
+        ':goal_net:',
+        'ağ',
+        'kale',
+        'spor'
     ],
     '🀄': [
-        'Mahjong Red Dragon',
+        'Kızıl ejder mahjong taşı',
         ':mahjong:',
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'Ejderha',
+        'Kızıl Ejder',
+        'taş'
     ],
     '🎴': [
-        'Flower Playing Cards',
+        'Çiçekli oyun kağıtları',
         ':flower_playing_cards:',
         'Deck Of Cards',
         'Hanafuda',
         'Hwatu',
-        'Playing Cards'
+        'Playing Cards',
+        'çiçek',
+        'çiçekli kart',
+        'kağıt oyunu',
+        'kart',
+        'oyun'
     ]
 };
 /*travel and places*/
 emojis_language[lang][9] = {
     '🚂': [
-        'Steam Locomotive',
+        'Buharlı lokomotif',
         ':steam_train:',
         'Steam Train',
-        'Railway Locomotive'
+        'Railway Locomotive',
+        'buhar',
+        'lokomotif',
+        'seyahat',
+        'taşıt',
+        'tren',
+        'tren yolu'
     ],
     '🚃': [
-        'Railway Car',
+        'Vagon',
         ':railway_car:',
         'Railcar',
         'Railroad Car',
         'Railway Carriage',
-        'Railway Wagon'
+        'Railway Wagon',
+        'demir yolu',
+        'demiryolu',
+        'elektrik',
+        'elektrikli tren',
+        'taşıt',
+        'toplu taşıma',
+        'tramvay'
     ],
     '🚄': [
-        'High-Speed Train',
-        ':high_speed_train:'
+        'Yüksek hızlı tren',
+        ':high_speed_train:',
+        'hızlı tren',
+        'marmaray',
+        'metro',
+        'shinkansen',
+        'taşıt',
+        'tren'
     ],
     '🚅': [
-        'Bullet Train',
+        'Yuvarlak uçlu yüksek hızlı tren',
         ':bullet_train:',
         'Shinkansen',
-        'High-Speed Train with Bullet Nose'
+        'High-Speed Train with Bullet Nose',
+        'hızlı tren',
+        'mermi burunlu',
+        'mermi burunlu shinkansen',
+        'taşıt',
+        'tren'
     ],
     '🚆': [
-        'Train',
-        ':train:'
+        'Tren',
+        ':train:',
+        'demiryolu',
+        'taşıt'
     ],
     '🚇': [
-        'Underground',
+        'Metro',
         ':underground:',
         'Tube',
-        'Metro',
-        'Subway'
+        'Subway',
+        'marmaray',
+        'taşıt',
+        'toplu taşıma',
+        'tren',
+        'ulaşım'
     ],
     '🚈': [
-        'Light Rail',
+        'Hafif raylı',
         ':light_rail:',
-        'Train'
+        'Train',
+        'demiryolu',
+        'hafif',
+        'taşıt',
+        'tren',
+        'tren yolculuğu',
+        'tren yolu'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Tramvay',
+        ':tram:',
+        'metrobüs',
+        'taşıt'
     ],
     '🚝': [
-        'Monorail',
+        'Monoray',
         ':monorail:',
-        'Train'
+        'Train',
+        'araç',
+        'metro',
+        'taşıt',
+        'tramvay'
     ],
     '🚞': [
-        'Mountain Railway',
+        'Dağ demiryolu',
         ':mountain_railway:',
         'Funicular',
-        'Train And Mountain'
+        'Train And Mountain',
+        'dağ',
+        'dağ teleferiği',
+        'demiryolu',
+        'taşıt',
+        'teleferik',
+        'tren',
+        'vagon',
+        'yolculuk'
     ],
     '🚋': [
-        'Tram Car',
-        ':tram_car:'
+        'Tramvay vagonu',
+        ':tram_car:',
+        'taşıt',
+        'toplu taşıma',
+        'tramvay',
+        'vagon'
     ],
     '🚌': [
-        'Bus',
+        'Otobüs',
         ':bus:',
-        'Coach'
+        'Coach',
+        'minibüs',
+        'taşıt',
+        'toplu taşıma'
     ],
     '🚍': [
-        'Oncoming Bus',
+        'Yaklaşan otobüs',
         ':front_of_bus:',
-        'Front Of Bus'
+        'Front Of Bus',
+        'araba',
+        'otobüs',
+        'servis',
+        'taşıt',
+        'toplu taşıma',
+        'yaklaşan'
     ],
     '🚎': [
-        'Trolleybus',
+        'Troleybüs',
         ':trolleybus:',
-        'Electical Bus'
+        'Electical Bus',
+        'otobüs',
+        'taşıt',
+        'toplu taşıma',
+        'troley'
     ],
     '🚐': [
-        'Minibus',
+        'Minibüs',
         ':minibus:',
         'Minivan',
-        'People-Mover'
+        'People-Mover',
+        'otobüs',
+        'taşıt',
+        'toplu taşıma'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Ambulans',
+        ':ambulance:',
+        'acil',
+        'taşıt'
     ],
     '🚒': [
-        'Fire Engine',
+        'Itfaiye arabası',
         ':fire_engine:',
         'Fire Department',
-        'Fire Truck'
+        'Fire Truck',
+        'araba',
+        'itfaiye',
+        'itfaiye kamyonu',
+        'taşıt',
+        'yangın'
     ],
     '🚓': [
-        'Police Car',
+        'Polis arabası',
         ':police_car:',
         'Cop Car',
-        'Side Of Police Car'
+        'Side Of Police Car',
+        'araba',
+        'devriye arabası',
+        'polis',
+        'taşıt'
     ],
     '🚔': [
-        'Oncoming Police Car',
+        'Yaklaşan polis arabası',
         ':front_of_police_car:',
         'Front of Police Car',
-        'Cop Car'
+        'Cop Car',
+        'polis',
+        'polis arabası',
+        'taşıt'
     ],
     '🚕': [
-        'Taxi',
+        'Taksi',
         ':taxi:',
         'New York Taxi',
-        'Side Of Taxi'
+        'Side Of Taxi',
+        'araba',
+        'sarı taksi',
+        'taşıt'
     ],
     '🚖': [
-        'Taxi',
+        'Yaklaşan taksi',
         ':front_of_taxi:',
         'Oncoming Taxi',
-        'Front of Taxi'
+        'Front of Taxi',
+        'taksi',
+        'taşıt'
     ],
     '🚗': [
-        'Automobile',
+        'Araba',
         ':car:',
         'Red Car',
         'Side Of Car',
-        'Car'
+        'Car',
+        'araç',
+        'otomobil',
+        'taşıt'
     ],
     '🚘': [
-        'Oncoming Automobile',
+        'Yaklaşan araba',
         ':front_of_car:',
         'Red Car',
-        'Front Of Car'
+        'Front Of Car',
+        'araba',
+        'araç',
+        'otomobil',
+        'taşıt',
+        'yaklaşan'
     ],
     '🚚': [
-        'Delivery Truck',
+        'Nakliye kamyonu',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'eve servis',
+        'kamyon',
+        'taşıt',
+        'teslimat kamyonu',
+        'ulaştırma'
     ],
     '🚛': [
-        'Articulated Lorry',
+        'Tır',
         ':articulated_lorry:',
-        'Green Truck'
+        'Green Truck',
+        'araba',
+        'araç',
+        'çekici',
+        'kamyon',
+        'taşıt',
+        'treyler'
     ],
     '🚜': [
-        'Tractor',
+        'Traktör',
         ':tractor:',
-        'Farm'
+        'Farm',
+        'taşıt'
     ],
     '🛻': [
-        'Pickup Truck',
-        ':pickup_truck:'
+        'Pikap',
+        ':pickup_truck:',
+        'araba',
+        'araç',
+        'gitmek',
+        'kamyon',
+        'kamyonet',
+        'otomobil',
+        'seyahat',
+        'ulaşım',
+        'yol'
     ],
     '🏎️': [
-        'Racing Car',
+        'Yarış arabası',
         ':racing_car:',
         'F1',
         'Formula One',
-        'Race Car'
+        'Race Car',
+        'araba',
+        'gokart',
+        'yarış'
     ],
     '🏍️': [
-        'Motorbike',
+        'Motosiklet',
         ':motorbike:',
-        'Motorcycle'
+        'Motorcycle',
+        'motor',
+        'yarış'
     ],
     '🛵': [
-        'Motor Scooter',
+        'Motorlu skuter',
         ':motor_scooter:',
         'Vespa',
         'Motor Bike',
-        'Motor Bike'
+        'motor',
+        'skuter'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Elektrikli çekçek',
         ':auto_rickshaw:',
         'Tuk Tuk'
     ],
     '🚲': [
-        'Bicycle',
+        'Bisiklet',
         ':bike:',
-        'Bike'
+        'Bike',
+        'bisiklete binmek',
+        'cycling',
+        'sürüş',
+        'taşıt'
     ],
     '🛴': [
-        'Kick Scooter',
-        ':kick_scooter:'
+        'Ayakla sürülen skuter',
+        ':kick_scooter:',
+        'ayak',
+        'skuter'
     ],
     '⛵': [
-        'Sailboat',
+        'Yelkenli tekne',
         ':sailboat:',
         'Dinghy',
-        'Yacht'
+        'Yacht',
+        'deniz tatil yeri',
+        'deniz tatili',
+        'tatil yeri',
+        'tekne',
+        'yat'
     ],
     '🚤': [
-        'Speedboat',
+        'Sürat teknesi',
         ':speedboat:',
         'Motorboat',
-        'Powerboat'
+        'Powerboat',
+        'bot',
+        'taşıt',
+        'tekne'
     ],
     '🛳️': [
-        'Passenger Ship',
-        ':passenger_ship:'
+        'Yolcu gemisi',
+        ':passenger_ship:',
+        'gemi',
+        'motor',
+        'taşıt',
+        'tekne',
+        'vapur',
+        'yolcu'
     ],
     '⛴️': [
-        'Ferry',
-        ':ferry:'
+        'Feribot',
+        ':ferry:',
+        'arabalı vapur',
+        'gemi',
+        'tekne',
+        'vapur'
     ],
     '🛥️': [
-        'Motor Boat',
-        ':motor_boat:'
+        'Motorlu tekne',
+        ':motor_boat:',
+        'motor',
+        'taşıt',
+        'tekne',
+        'toplu taşıma',
+        'vapur',
+        'yat'
     ],
     '🚢': [
-        'Cruise Ship',
-        ':cruise_ship:'
+        'Gemi',
+        ':cruise_ship:',
+        'seyahat',
+        'taşıt',
+        'titanik',
+        'toplu taşıma',
+        'tur',
+        'vapur'
     ],
     '✈️': [
-        'Airplane',
+        'Uçak',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'jet',
+        'seyahat',
+        'taşıt',
+        'uçmak',
+        'yolculuk'
+    ],
+    '🌁': [
+        'Sisli',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'sis'
+    ],
+    '🌉': [
+        'Gece vakti köprü',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'boğaz',
+        'gece',
+        'golden gate',
+        'köprü',
+        'manzara'
+    ],
+    '🚙': [
+        'Cip',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'aile arabası',
+        'araba',
+        'eğlence taşıtı',
+        'karavan',
+        'mavi araba',
+        'minivan',
+        'spor araba',
+        'taşıt'
     ],
     '🛩️': [
-        'Small Airplane',
+        'Küçük uçak',
         ':small_airplane:',
-        'Small Aeroplane'
+        'Small Aeroplane',
+        'taşıt',
+        'uçak'
     ],
     '🚁': [
-        'Helicopter',
-        ':helicopter:'
+        'Helikopter',
+        ':helicopter:',
+        'taşıt'
     ],
     '🚟': [
-        'Suspension Railway',
-        ':suspension_railway:'
+        'Asma demiryolu',
+        ':suspension_railway:',
+        'asma',
+        'demiryolu',
+        'taşıt'
     ],
     '🚠': [
-        'Mountain Cableway',
-        ':mountain_cableway:'
+        'Dağ teleferik hattı',
+        ':mountain_cableway:',
+        'dağ',
+        'dağ teleferiği',
+        'kablo',
+        'taşıt',
+        'teleferik',
+        'telesiyej',
+        'vagon'
     ],
     '🚡': [
-        'Aerial Tramway',
+        'Teleferik',
         ':aerial_tramway:',
         'Cable Car',
         'Gondola',
-        'Ropeway'
+        'Ropeway',
+        'gondol',
+        'hava tramvayı',
+        'havadan yol',
+        'kablo yolu',
+        'taşıt',
+        'tramvay'
     ],
     '🛰️': [
-        'Satellite',
-        ':satellite:'
+        'Uydu',
+        ':satellite:',
+        'araç',
+        'uzay'
     ],
     '🚀': [
-        'Rocket',
+        'Roket',
         ':rocket:',
-        'Space Shuttle'
+        'Space Shuttle',
+        'çıkış',
+        'taşıt',
+        'uzay',
+        'yolculuk'
     ],
     '🛸': [
-        'Flying Saucer',
+        'Uçan daire',
         ':flying_saucer:',
-        'UFO'
+        'UFO',
+        'uzaylı'
     ],
     '🚉': [
-        'Train Station',
+        'Tren istasyonu',
         ':train_station:',
-        'Train Platform'
+        'Train Platform',
+        'istasyon',
+        'taşıt',
+        'tren',
+        'tren yolu'
     ],
     '🚏': [
-        'Bus Stop',
-        ':bus_stop:'
+        'Otobüs durağı',
+        ':bus_stop:',
+        'durak',
+        'minibüs durağı',
+        'otobüs',
+        'toplu taşıma'
     ],
     '🛣️': [
-        'Motorway',
+        'Otoban',
         ':motorway:',
         'Road',
         'Highway',
-        'Interstate'
+        'Interstate',
+        'anayol',
+        'cadde',
+        'çevre yolu',
+        'otoyol'
     ],
     '🛤️': [
-        'Railway Track',
-        ':railway_track:'
+        'Tren yolu',
+        ':railway_track:',
+        'demiryolu',
+        'tren'
     ],
     '🛫': [
-        'Airplane Departure',
+        'Kalkan uçak',
         ':airplane_departure:',
-        'Taking Off'
+        'Taking Off',
+        'check in',
+        'chek in',
+        'kalkış',
+        'taşıt',
+        'uçak'
     ],
     '🛬': [
-        'Airplane Arrival',
+        'Inen uçak',
         ':airplane_arrival:',
         'Airplane Arriving',
-        'Landing'
+        'Landing',
+        'iniş',
+        'inme',
+        'inmek',
+        'taşıt',
+        'uçak',
+        'varış',
+        'varmak'
     ],
     '🗾': [
-        'Map of Japan',
-        ':map_of_japan:'
+        'Japonya haritası',
+        ':map_of_japan:',
+        'harita',
+        'Japonya'
     ],
     '⛰️': [
-        'Mountain',
+        'Dağ',
         ':mountain:'
     ],
+    '🛘': [
+        'Heyelan',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'çığ',
+        'dağ',
+        'deprem',
+        'felaket',
+        'kayalar',
+        'taşlar',
+        'tehlike',
+        'toprak kayması'
+    ],
     '🏔️': [
-        'Snow Capped Mountain',
-        ':snow_capped_mountain:'
+        'Karla kaplı dağ',
+        ':snow_capped_mountain:',
+        'dağ',
+        'kar',
+        'soğuk',
+        'uludağ'
     ],
     '🌋': [
-        'Volcano',
-        ':volcano:'
+        'Yanardağ',
+        ':volcano:',
+        'dağ',
+        'doğa',
+        'volkan',
+        'yanardağ patlaması'
     ],
     '🗻': [
-        'Mount Fuji',
+        'Fuji Dağı',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'dağ'
     ],
     '🏕️': [
-        'Camping',
+        'Kamp',
         ':camping:',
-        'Campsite'
+        'Campsite',
+        'kamp yapma'
     ],
     '🏖️': [
-        'Beach With Umbrella',
-        ':beach_with_umbrella:'
+        'Plaj ve şemsiye',
+        ':beach_with_umbrella:',
+        'ada',
+        'kumsal',
+        'plaj',
+        'şemsiye',
+        'tatil'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Çöl',
+        ':desert:',
+        'güneş',
+        'sıcak'
     ],
     '🏝️': [
-        'Desert Island',
-        ':desert_island:'
+        'Issız ada',
+        ':desert_island:',
+        'ada',
+        'çöl',
+        'ıssız ada'
     ],
     '🏞️': [
-        'National Park',
-        ':national_park:'
+        'Milli park',
+        ':national_park:',
+        'açık hava',
+        'doğa',
+        'orman',
+        'park',
+        'ulusal park'
     ],
     '🏟️': [
-        'Stadium',
+        'Stadyum',
         ':stadium:',
         'Grandstand',
-        'Sport Stadium'
+        'Sport Stadium',
+        'maç'
     ],
     '🏛️': [
-        'Classical Building',
+        'Tarihi yapı',
         ':classical_building:',
         'Greek',
-        'Rome'
+        'Rome',
+        'bina',
+        'klasik',
+        'tarihi'
     ],
     '🏗️': [
-        'Building Construction',
+        'Bina inşaatı',
         ':building_construction:',
-        'Crane'
+        'Crane',
+        'bina',
+        'inşaat',
+        'iş makinası',
+        'vinç'
+    ],
+    '🧱': [
+        'Tuğla',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'duvar',
+        'duvar örmek',
+        'harç',
+        'inşaat',
+        'kil',
+        'kiremit',
+        'kırmızı',
+        'seramik',
+        'taş',
+        'tuğlalar'
     ],
     '🏘️': [
-        'Houses Buildings',
+        'Evler',
         ':houses_building:',
-        'Group of Houses'
+        'Group of Houses',
+        'bina',
+        'ev',
+        'komşu',
+        'konut',
+        'site'
     ],
     '🏚️': [
-        'Derelict House Building',
+        'Terkedilmiş ev',
         ':old_house:',
         'Abandoned House',
         'Old House',
-        'Haunted House'
+        'Haunted House',
+        'bina',
+        'ev',
+        'harabe'
     ],
     '🏠': [
         'Ana Sayfa',
         ':home:',
-        'House Building'
+        'House Building',
+        'bina',
+        'ev',
+        'konut',
+        'yuva'
     ],
     '🏡': [
-        'House With Garden',
+        'Bahçeli ev',
         ':house_with_garden:',
-        'House And Tree'
+        'House And Tree',
+        'bahçe',
+        'bina',
+        'ev',
+        'evim evim güzel evim',
+        'yazlık'
     ],
     '🏢': [
-        'Office Building',
+        'Ofis binası',
         ':office_building:',
         'City Building',
-        'High-Rise Building'
+        'High-Rise Building',
+        'belediye',
+        'bina',
+        'devlet dairesi',
+        'ofis'
     ],
     '🏣': [
-        'Japanese Post Office',
+        'Japon postanesi',
         ':japanese_post_office:',
-        'Japanese Postal Mark'
+        'Japanese Postal Mark',
+        'bina',
+        'Japon',
+        'posta',
+        'postane'
     ],
     '🏤': [
-        'Post Office',
+        'Postane',
         ':european_post_office:',
-        'European Post Office'
+        'European Post Office',
+        'Avrupa',
+        'Avrupa postanesi',
+        'bina',
+        'posta'
     ],
     '🏥': [
-        'Hospital',
+        'Hastane',
         ':hospital:',
         'ER',
         'A&E',
         'Emergency Room',
         'Accident And Emergency',
         'Red Cross',
-        'Medical'
+        'Medical',
+        'bina',
+        'klinik',
+        'sağlık ocağı'
     ],
     '🏦': [
-        'Bank',
+        'Banka',
         ':bank:',
         'BK',
         'Bakkureru',
         'Bank Branch',
-        'Bakkureru'
+        'bina',
+        'dolar',
+        'para'
     ],
     '🏨': [
-        'Hotel',
+        'Otel',
         ':hotel:',
         'Accommodation',
-        'H Building'
+        'H Building',
+        'bina',
+        'kalacak yer'
     ],
     '🏩': [
-        'Love Hotel',
+        'Aşk oteli',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'aşk',
+        'bina',
+        'otel'
     ],
     '🏪': [
-        'Convenience Store',
+        'Sürekli açık market',
         ':convenience_store:',
         '24-Hour Store',
         '7-Eleven',
         'Corner Shop',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24 saat açık',
+        'bina',
+        'market',
+        'sürekli açık'
     ],
     '🏫': [
-        'School',
+        'Okul',
         ':school:',
         'Clock Tower',
-        'Elementary High Middle'
+        'Elementary High Middle',
+        'bina',
+        'ilkokul',
+        'lise',
+        'okul binası'
     ],
     '🏬': [
-        'Department Store',
+        'Çok katlı mağaza',
         ':department_store:',
         'Shopping Center',
-        'Shop'
+        'Shop',
+        'büyük mağaza',
+        'çok katlı',
+        'mağaza'
     ],
     '🏭': [
-        'Factory',
+        'Fabrika',
         ':factory:',
         'Industrial',
         'Industry',
         'Pollution',
-        'Smog'
+        'Smog',
+        'bina',
+        'sanayi'
     ],
     '🏯': [
-        'Japanese Castle',
+        'Japon şatosu',
         ':japanese_castle:',
-        'Fortress'
+        'Fortress',
+        'bina',
+        'japon kalesi',
+        'kale',
+        'şato'
     ],
     '🏰': [
-        'European Castle',
+        'Şato',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'avrupalı',
+        'bina',
+        'kale'
     ],
     '💒': [
-        'Church Heart',
+        'Düğün',
         ':church_heart:',
         'Church Wedding',
-        'Marriage'
+        'Marriage',
+        'evlenme',
+        'kilise',
+        'kilisede evlenme',
+        'romantizm'
     ],
     '🗼': [
-        'Tokyo Tower',
+        'Tokyo kulesi',
         ':tokyo_tower:',
         'Eiffel Tower',
-        'Red Tower'
+        'Red Tower',
+        'kule',
+        'Tokyo'
     ],
     '🗽': [
-        'Statue of Liberty',
+        'Özgürlük Heykeli',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'heykel',
+        'nyc',
+        'özgürlük'
     ],
     '⛪': [
-        'Church Building',
+        'Kilise',
         ':church_building:',
-        'Cross'
+        'Cross',
+        'bina',
+        'din',
+        'haç',
+        'hristiyan',
+        'papaz'
     ],
     '🕌': [
-        'Mosque',
+        'Cami',
         ':mosque:',
         'Domed Roof',
-        'Minaret'
+        'Minaret',
+        'din',
+        'ibadet',
+        'ibadethane',
+        'islam',
+        'İslam',
+        'mescit',
+        'müslüman'
     ],
     '🛕': [
-        'Hindu Temple',
-        ':hindu_temple:'
+        'Hindu tapınağı',
+        ':hindu_temple:',
+        'hindu',
+        'tapınak'
     ],
     '🕍': [
-        'Synagogue',
+        'Sinagog',
         ':synagogue:',
         'Jewish',
         'Synagog',
-        'Temple'
+        'Temple',
+        'din',
+        'musevi',
+        'tapınak',
+        'yahudi'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Şinto tapınağı',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'din',
+        'şinto',
+        'tapınak'
     ],
     '🕋': [
-        'Kaaba',
+        'Kâbe',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'din',
+        'islam',
+        'kabe',
+        'müslüman'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Şehir manzarası',
+        ':cityscape:',
+        'bina',
+        'gökdelen',
+        'şehir'
     ],
     '⛱️': [
-        'Umbrella on Ground',
+        'Sabit şemsiye',
         ':beach_umbrella:',
-        'Beach Umbrella'
+        'Beach Umbrella',
+        'gölge',
+        'güneş',
+        'hava durumu',
+        'kumsal',
+        'plaj',
+        'şemsiye',
+        'yağmur'
     ],
     '🌄': [
-        'Sunrise Over Mountains',
+        'Dağların arasından güneşin doğuşu',
         ':sunrise_over_mountains:',
         'Morning',
-        'Sunrise'
+        'Sunrise',
+        'dağ',
+        'dağların ardında güneş',
+        'güneş',
+        'sabah güneşi'
     ],
     '🌅': [
-        'Sunrise',
+        'Güneşin doğuşu',
         ':sunrise:',
         ':sunset:',
-        'Sunset'
+        'Sunset',
+        'gün doğumu',
+        'güneş',
+        'sabah',
+        'sabah güneşi',
+        'şafak'
     ],
     '🌆': [
-        'Cityscape at Dusk',
+        'Şehirde alacakaranlık',
         ':cityscape_at_dusk:',
         'Orange Sky City',
-        'Dusk City'
+        'Dusk City',
+        'akşam',
+        'alacakaranlık',
+        'bina',
+        'gün batımı',
+        'manzara',
+        'şehir'
     ],
     '🌇': [
-        'Sunset Over Buildings',
+        'Gün batımı',
         ':sunset_over_buildings:',
-        'City Sunset'
+        'City Sunset',
+        'alacakaranlık',
+        'bina',
+        'binaların üzerinden gün batımı',
+        'gökdelen',
+        'maslak',
+        'new york',
+        'şehir'
     ],
     '🌃': [
-        'Night with Stars',
+        'Yıldızlı gece',
         ':night_with_stars:',
         'City At Night',
-        'Starry Night'
+        'Starry Night',
+        'gece',
+        'şehir',
+        'yıldızlar'
     ],
     '🗿': [
-        'Moai',
+        'Moyai heykeli',
         ':moai:',
         'Easter Island Statue',
         'Human Rock Carving',
-        'Moyai Statue'
+        'Moyai Statue',
+        'heykel',
+        'Moyai',
+        'taştan surat'
     ],
     '🌠': [
-        'Shooting Star',
+        'Yıldız kayması',
         ':shooting_star:',
         'When You Wish Upon A Star',
-        'Meteoroid'
+        'Meteoroid',
+        'gece',
+        'kayan',
+        'meteor yağmuru',
+        'uzay',
+        'yıldız'
     ],
     '🌌': [
-        'Milky Way',
+        'Samanyolu',
         ':milky_way:',
         'Galaxy',
         'Night Sky',
         'Space',
         'Stars',
-        'Universe'
+        'Universe',
+        'gökyüzü',
+        'uzay'
     ],
     '🎑': [
-        'Moon Viewing Ceremony',
+        'Ay izleme',
         ':moon_viewing_ceremony:',
         'Grass, Dumplings and Moon',
         'Harvest Moon',
         'Mid-Autumn Festival',
-        'Tsukimi'
+        'Tsukimi',
+        'ay',
+        'ay izleme töreni',
+        'izleme',
+        'kutlama'
     ],
     '🛖': [
-        'Hut',
-        ':hut:'
+        'Kulübe',
+        ':hut:',
+        'baraka',
+        'ev',
+        'seyahat',
+        'sığınak',
+        'yer',
+        'yurt'
     ],
     '🎢': [
-        'Roller Coaster',
+        'Hız treni',
         ':roller_coaster:',
         'Rollercoaster',
-        'Theme Park'
+        'Theme Park',
+        'eğlence',
+        'eğlence parkı',
+        'hız',
+        'lunapark',
+        'roller coaster',
+        'tren'
     ],
     '🛝': [
-        'Playground Slide',
+        'Kaydırak',
         ':playground_slide:',
         'Baby',
-        'Children'
+        'Children',
+        'çocuk',
+        'çocuk parkı',
+        'eğlence',
+        'eğlence parkı',
+        'kaymak',
+        'oyun',
+        'park'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
 emojis_language[lang][10] = {
     '⌚': [
-        'Watch',
+        'Kol saati',
         ':watch:',
         'Timepiece',
-        'Apple Watch'
+        'Apple Watch',
+        'saat'
     ],
     '⏰': [
-        'Alarm Clock',
-        ':alarm_clock:'
+        'Çalar saat',
+        ':alarm_clock:',
+        'alarm',
+        'saat'
     ],
     '⏱️': [
-        'Stopwatch',
-        ':stopwatch:'
+        'Kronometre',
+        ':stopwatch:',
+        'saat'
     ],
     '⏲️': [
-        'Timer Clock',
-        ':timer_clock:'
+        'Alarm',
+        ':timer_clock:',
+        'saat',
+        'zamanlayıcı'
     ],
     '🕰️': [
-        'Mantelpiece Clock',
-        ':mantelpiece_clock:'
+        'Raf saati',
+        ':mantelpiece_clock:',
+        'saat'
     ],
     '🧭': [
-        'Compass',
-        ':compass:'
+        'Pusula',
+        ':compass:',
+        'hedef bulma',
+        'kaybolmak',
+        'manyetik',
+        'navigasyon',
+        'oryantiring',
+        'yön bulma'
     ],
     '🕹️': [
-        'Joystick',
-        ':joystick:'
+        'Oyun çubuğu',
+        ':joystick:',
+        'oyun',
+        'video oyunu'
     ],
     '🎙️': [
-        'Studio Microphone',
-        ':studio_microphone:'
+        'Stüdyo mikrofonu',
+        ':studio_microphone:',
+        'mikrofon',
+        'müzik',
+        'stüdyo'
     ],
     '🎚️': [
-        'Level Slider',
-        ':level_slider:'
+        'Ayarlama çubuğu',
+        ':level_slider:',
+        'ayar çubuğu',
+        'kol',
+        'müzik'
     ],
     '🎛️': [
-        'Control Knobs',
-        ':control_knobs:'
+        'Kontrol düğmeleri',
+        ':control_knobs:',
+        'düğme',
+        'kontrol',
+        'müzik'
     ],
     '📻': [
-        'Radio',
+        'Radyo',
         ':radio:',
         'Digital Radio',
-        'Wireless'
+        'Wireless',
+        'video'
     ],
     '📱': [
-        'Mobile Phone',
+        'Cep telefonu',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
         'Cell Phone',
-        'Device'
+        'Device',
+        'mobil telefon',
+        'telefon'
     ],
     '📲': [
-        'Mobile Phone with Rightwards Arrow at Left',
+        'Ok işaretli cep telefonu',
         ':phone_call:',
         'Phone Call',
-        'Pointing To Phone'
+        'Pointing To Phone',
+        'çağrı yapmak',
+        'cep telefonu',
+        'mobil telefon',
+        'telefon'
     ],
     '☎️': [
-        'Black Telephone',
+        'Telefon',
         ':rotary_phone:',
         'Rotary Phone',
-        ':red:'
+        ':red:',
+        'kırmızı telefon'
     ],
     '📞': [
-        'Telephone Receiver',
+        'Ahize',
         ':phone:',
         'Handset',
         'Phone',
         ':black:',
-        'Device'
+        'Device',
+        'alıcı',
+        'telefon'
     ],
     '📟': [
-        'Pager',
+        'Çağrı cihazı',
         ':pager:',
         'Beeper',
-        'Bleeper'
+        'Bleeper',
+        'iletişim'
     ],
     '📠': [
-        'Fax Machine',
+        'Faks makinesi',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'iletişim'
     ],
     '🔋': [
-        'Battery',
+        'Pil',
         ':battery:',
         'AA Battery',
         'Phone Battery'
     ],
     '🔌': [
-        'Electric Plug',
+        'Elektrik fişi',
         ':power_cable:',
         'AC Adaptor',
         'Power Cable',
-        'Power Plug'
+        'Power Plug',
+        'elektrik'
     ],
     '💻': [
-        'Laptop',
+        'Dizüstü bilgisayar',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,461 +14866,708 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'bilgisayar',
+        'kişisel'
     ],
     '🖥️': [
-        'Desktop Computer',
+        'Masaüstü bilgisayar',
         ':desktop_computer:',
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'bilgisayar',
+        'masaüstü'
     ],
     '🖨️': [
-        'Printer',
+        'Yazıcı',
         ':printer:',
-        'Device'
+        'Device',
+        'bilgisayar'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Klavye',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'bilgisayar'
     ],
     '🖱️': [
-        'Computer Mouse',
+        'Bilgisayar faresi',
         ':computer_mouse:',
-        'Three Button Mouse'
+        'Three Button Mouse',
+        'bilgisayar',
+        'düğme',
+        'fare'
     ],
     '🖲️': [
-        'Trackball',
-        ':trackball:'
+        'Iz topu',
+        ':trackball:',
+        'bilgisayar'
     ],
     '💽': [
-        'Computer Disk',
+        'Mini disk',
         ':blu_ray:',
         'Minidisc',
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'bilgisayar',
+        'disk'
     ],
     '💾': [
-        'Floppy Disk',
+        'Disket',
         ':floppy_disk:',
         '3.5″ Disk',
-        'Disk'
+        'Disk',
+        'floppy'
     ],
     '💿': [
-        'Optical Disk',
+        'Optik disk',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Compact Disc'
+        'Compact Disc',
+        'disk',
+        'DVD'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD Video'
+        'DVD Video',
+        'blu-ray',
+        'CD',
+        'disk',
+        'müzik'
     ],
     '🎥': [
-        'Movie Camera',
+        'Film kamerası',
         ':movie_camera:',
         'Film Camera',
         'Hollywood',
-        'Movie'
+        'Movie',
+        'eğlence',
+        'film',
+        'sinema'
     ],
     '🎞️': [
-        'Film Frames',
-        ':film_frames:'
+        'Film kareleri',
+        ':film_frames:',
+        'film',
+        'film karesi',
+        'sinema'
     ],
     '📽️': [
-        'Film Projector',
-        ':film_projector:'
+        'Film projektörü',
+        ':film_projector:',
+        'film',
+        'projektör',
+        'sinema',
+        'video'
     ],
     '📺': [
-        'Television',
+        'Televizyon',
         ':tv:',
-        'TV'
+        'TV',
+        'video'
     ],
     '📷': [
-        'Digital Camera',
-        ':digital_camera:'
+        'Fotoğraf makinesi',
+        ':digital_camera:',
+        'video'
     ],
     '📸': [
-        'Camera with Flash',
-        ':camera_flash:'
+        'Flaşlı fotoğraf makinesi',
+        ':camera_flash:',
+        'flaş',
+        'kamera',
+        'video'
     ],
     '📹': [
-        'Video Camera',
+        'Video kamera',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'kamera',
+        'video'
     ],
     '📼': [
-        'Videocassette',
+        'Videokaset',
         ':vhs:',
         'VHS',
         'VCR',
         'Video Tape',
-        'Videocassette'
+        'Videocassette',
+        'teyp',
+        'video',
+        'video kaseti'
     ],
     '💳': [
-        'Credit Card',
+        'Kredi kartı',
         ':credit_card:',
         'Debit Card',
         'AMEX',
         'Diners Club',
         'American Express',
         'Mastercard',
-        'VISA Card'
+        'VISA Card',
+        'kart',
+        'kredi'
     ],
     '📧': [
         'E-Posta',
         ':email:',
-        'Email'
+        'Email',
+        'ileti',
+        'iletişim',
+        'mektup',
+        'posta'
     ],
     '📨': [
-        'Incoming Envelope',
+        'Gelen zarf',
         ':incoming_envelope:',
         'Envelope With Lines',
-        'Fast Envelope'
+        'Fast Envelope',
+        'alınan posta',
+        'e-posta',
+        'gelen',
+        'iletişim',
+        'mektup',
+        'posta',
+        'zarf'
     ],
     '📩': [
-        'Envelope with Downwards Arrow Above',
+        'Oklu zarf',
         ':insert_in_envelope:',
         'Down Arrow Envelope',
-        'Insert In Envelope'
+        'Insert In Envelope',
+        'e-posta',
+        'giden',
+        'gönderilen posta',
+        'iletişim',
+        'mektup',
+        'posta',
+        'zarf'
     ],
     '📤': [
-        'Outbox Tray',
-        ':outbox_tray:'
+        'Giden kutusu',
+        ':outbox_tray:',
+        'giden',
+        'iletişim',
+        'kutu',
+        'posta',
+        'tepsi'
     ],
     '📥': [
-        'Inbox Tray',
-        ':inbox_tray:'
+        'Gelen kutusu',
+        ':inbox_tray:',
+        'gelen',
+        'iletişim',
+        'kutu',
+        'posta',
+        'tepsi'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Posta kutusu',
+        ':postbox:',
+        'posta'
     ],
     '📁': [
-        'File Folder',
+        'Dosya klasörü',
         ':file_folder:',
         'Folder',
         'Directory',
-        'Closed File Folder'
+        'Closed File Folder',
+        'dosya',
+        'klasör'
     ],
     '📂': [
-        'Open File Folder',
+        'Açık dosya klasörü',
         ':open_file_folder:',
-        'Directory'
+        'Directory',
+        'açık',
+        'dosya',
+        'klasör'
     ],
     '🗂️': [
-        'Card Index Dividers',
-        ':card_index_dividers:'
+        'Dosya ayırıcı',
+        ':card_index_dividers:',
+        'ayırıcı',
+        'dizin',
+        'dosya',
+        'kart'
     ],
     '📅': [
-        'Calendar',
+        'Takvim',
         ':calendar:',
         'July 17',
-        'World Emoji Day'
+        'World Emoji Day',
+        'tarih'
     ],
     '🗓️': [
-        'Spiral Calendar Pad',
-        ':spiral_calendar_pad:'
+        'Spiral takvim',
+        ':spiral_calendar_pad:',
+        'defter',
+        'spiral',
+        'takvim'
     ],
     '📆': [
-        'Tear-Off Calendar',
+        'Koparmalı takvim',
         ':day_calendar:',
         'Day Calendar',
-        'Desk Calendar'
+        'Desk Calendar',
+        'takvim',
+        'takvim sayfası',
+        'tarih'
     ],
     '📈': [
-        'Chart Increasing',
+        'Artış grafiği',
         ':increasing_chart:',
         'Positive Chart',
         'Up Pointing Graph',
-        'Chart with Upwards Trend'
+        'Chart with Upwards Trend',
+        'grafik',
+        'yukarı yönlü',
+        'yükselen grafik'
     ],
     '📉': [
-        'Chart Decreasing',
+        'Iniş grafiği',
         ':decreasing_chart:',
         'Negative Chart',
         'Down Pointing Graph',
-        'Chart with Downwards Trend'
+        'Chart with Downwards Trend',
+        'alçalan grafik',
+        'aşağı yönlü',
+        'grafik'
     ],
     '📊': [
-        'Bar Chart',
+        'Çubuk grafiği',
         ':bar_chart:',
-        'Bar Graph'
+        'Bar Graph',
+        'grafik'
     ],
     '📌': [
-        'Pushpin',
+        'Raptiye',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'iğne'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Pano',
+        ':clipboard:',
+        'duyuru'
     ],
     '📍': [
-        'Round Pushpin',
+        'Yuvarlak raptiye',
         ':round_pushpin:',
         'Dropped Pin',
         'Map Pin',
         'Pin',
         'Red Pin',
-        ':red:'
+        ':red:',
+        'iğne',
+        'raptiye'
     ],
     '📎': [
-        'Paperclip',
+        'Ataş',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'klips'
     ],
     '📏': [
-        'Straight Ruler',
-        ':straight_ruler:'
+        'Düz cetvel',
+        ':straight_ruler:',
+        'cetvel'
     ],
     '📐': [
-        'Triangular Ruler',
+        'Gönye',
         ':triangular_ruler:',
-        'Triangle Ruler'
+        'Triangle Ruler',
+        'cetvel',
+        'üçgen'
     ],
     '✂️': [
-        'Scissors',
+        'Makas',
         ':scissors:',
-        'Cutting'
+        'Cutting',
+        'alet'
     ],
     '✏️': [
-        'Pencil',
+        'Kurşun kalem',
         ':pencil:',
         'Lead Pencil'
     ],
     '✒️': [
-        'Black Nib',
+        'Siyah uç',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'dolma kalem',
+        'kalem'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Dolma kalem',
         ':fountain_pen:',
-        'Lower Left Fountain Pen'
+        'Lower Left Fountain Pen',
+        'kalem',
+        'mürekkepli kalem'
     ],
     '🖊️': [
-        'Pen',
+        'Kalem',
         ':pen:',
         'Lower Left Ballpoint Pen',
-        'Ballpoint Pen'
+        'Ballpoint Pen',
+        'tükenmez kalem'
     ],
     '🖌️': [
-        'Paintbrush',
+        'Boya fırçası',
         ':paintbrush:',
         'Brush',
-        'Lower Left Paintbrush'
+        'Lower Left Paintbrush',
+        'boyama',
+        'fırça'
     ],
     '🖍️': [
-        'Crayon',
+        'Pastel boya',
         ':crayon:',
-        'Lower Left Crayon'
+        'Lower Left Crayon',
+        'boya',
+        'mum',
+        'pastel'
     ],
     '📝': [
-        'Memo',
+        'Not',
         ':memo:',
         'Memorandum',
         'Note',
-        'Pencil And Paper'
+        'Pencil And Paper',
+        'ders',
+        'iletişim',
+        'kalem',
+        'kalem kağıt',
+        'not defteri'
     ],
     '🗑️': [
-        'Wastepaper Basket',
+        'Çöp sepeti',
         ':wastepaper_basket:',
         'Garbage Can',
         'Rubbish Bin',
         'Trash Can'
     ],
     '📡': [
-        'Satellite Antenna',
-        ':satellite_antenna:'
+        'Uydu anteni',
+        ':satellite_antenna:',
+        'anten',
+        'çanak',
+        'iletişim',
+        'uydu'
     ],
     '🔭': [
-        'Telescope',
+        'Teleskop',
         ':telescope:',
-        'Stargazing'
+        'Stargazing',
+        'alet',
+        'uzay',
+        'uzay gözlemleme'
     ],
     '🔬': [
-        'Microscope',
+        'Mikroskop',
         ':microscope:',
         'Magnify',
-        'Science'
+        'Science',
+        'alet',
+        'bilim',
+        'labrotuar',
+        'test'
     ],
     '📭': [
-        'Open Mailbox with Lowered Flag',
-        ':open_mailbox_lowered:'
+        'Işareti aşağıda açık posta kutusu',
+        ':open_mailbox_lowered:',
+        'açık',
+        'işaret',
+        'işareti indirilmiş açık posta kutusu',
+        'posta'
     ],
     '📬': [
-        'Open Mailbox with Raised Flag',
+        'Işareti yukarıda açık posta kutusu',
         ':open_mailbox_raised:',
-        'Open Mailbox'
+        'Open Mailbox',
+        'açık',
+        'işaret',
+        'işareti kaldırılmış açık posta kutusu',
+        'posta'
     ],
     '📪': [
-        'Closed Mailbox with Lowered Flag',
-        ':closed_mailbox_lowered:'
+        'Işareti aşağıda kapalı posta kutusu',
+        ':closed_mailbox_lowered:',
+        'işaret',
+        'işareti indirilmiş posta kutusu',
+        'kapalı',
+        'posta'
     ],
     '📫': [
-        'Closed Mailbox with Raised Flag',
-        ':closed_mailbox_raised:'
+        'Işareti yukarıda kapalı posta kutusu',
+        ':closed_mailbox_raised:',
+        'işaret',
+        'işareti kaldırılmış posta kutusu',
+        'kapalı',
+        'posta'
     ],
     '📰': [
-        'Newspaper',
-        ':newspaper:'
+        'Gazete',
+        ':newspaper:',
+        'haber',
+        'kağıt',
+        'kâğıt'
     ],
     '🗞️': [
-        'Rolled-Up Newspaper',
+        'Rulo gazete',
         ':rolled_up_newspaper:',
-        'Newspaper Delivery'
+        'Newspaper Delivery',
+        'gazete',
+        'haber',
+        'kağıt',
+        'rulo'
     ],
     '📄': [
-        'Page Facing Up',
+        'Yüzü yukarıda sayfa',
         ':printed_page:',
-        'Printed Page'
+        'Printed Page',
+        'doküman',
+        'ön yüz',
+        'ön yüzü görünen sayfa',
+        'sayfa'
     ],
     '📜': [
-        'Scroll',
+        'Parşömen',
         ':scroll:',
         'Degree',
-        'Parchment'
+        'Parchment',
+        'bildiri',
+        'kağıt'
     ],
     '📃': [
-        'Page with Curl',
+        'Kıvrık sayfa',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'kenarı kıvrılmış sayfa',
+        'sayfa'
     ],
     '📓': [
         'Defter',
         ':notebook:',
-        'Black And White Book'
+        'Black And White Book',
+        'not defteri'
     ],
     '📔': [
         'Desenli Kapaklı Defter',
-        ':notebook_decorative_cover:'
+        ':notebook_decorative_cover:',
+        'dekorasyonlu not defteri',
+        'kapak',
+        'not defteri',
+        'süslü not defteri'
     ],
     '📕': [
         'Kapalı Kitap',
         ':closed_book:',
         'Red Book',
         'Red Textbook',
-        ':red:'
+        ':red:',
+        'kitap',
+        'kırmızı kitap'
     ],
     '📖': [
         'Açık Kitap',
         ':open_book:',
         'Book',
-        'Novel'
+        'Novel',
+        'açık defter',
+        'defter',
+        'kitap',
+        'okul'
     ],
     '📗': [
         'Yeşil Kitap',
         ':green_book:',
         'Green Textbook',
-        ':green:'
+        ':green:',
+        'eğitim',
+        'kitap',
+        'kütüphane',
+        'okul'
     ],
     '📘': [
         'Mavi Kitap',
         ':blue_book:',
         'Blue Textbook',
-        ':blue:'
+        ':blue:',
+        'kitap'
     ],
     '📙': [
         'Turuncu Kitap',
         ':orange_book:',
         'Orange Textbook',
-        ':orange:'
+        ':orange:',
+        'kitap'
     ],
     '📚': [
         'Kitaplar',
         ':books:',
         'Pile Of Books',
-        'Stack Of Books'
+        'Stack Of Books',
+        'kitap'
     ],
     '🗳️': [
-        'Ballot Box with Ballot',
+        'Oy sandığı',
         ':ballot_box:',
         'Vote Box',
-        'Voting'
+        'Voting',
+        'kutu',
+        'sandık',
+        'seçim'
     ],
     '🗄️': [
-        'File Cabinet',
+        'Dosya dolabı',
         ':file_cabinet:',
-        'Filing Cabinet'
+        'Filing Cabinet',
+        'dolap',
+        'dosya'
     ],
     '🗃️': [
-        'Card File Box',
-        ':card_file_box:'
+        'Dosya kutusu',
+        ':card_file_box:',
+        'dosya',
+        'kart',
+        'kart kutusu',
+        'kutu'
     ],
     '🖇️': [
-        'Linked Paperclips',
+        'Iç içe geçmiş ataşlar',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ataş',
+        'bağlantı'
     ]
 };
 /*clothes and accessories*/
 emojis_language[lang][11] = {
     '👣': [
-        'Footprints',
+        'Ayak izi',
         ':footprints:',
         'Feet',
-        'Footsteps'
+        'Footsteps',
+        'ayak',
+        'gövde',
+        'iz'
     ],
     '👓': [
         'Gözlük',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'giyim'
     ],
     '🕶️': [
         'Güneş Gözlüğü',
-        ':sunglasses:'
+        ':sunglasses:',
+        'göz',
+        'gözlük',
+        'kara',
+        'siyah gözlük'
     ],
     '🥽': [
-        'Goggles',
-        ':goggles:'
+        'Koruyucu gözlük',
+        ':goggles:',
+        'dalgıç gözlüğü',
+        'dalış gözlüğü',
+        'dalmak',
+        'emniyet gözlüğü',
+        'göz koruması',
+        'gözlük',
+        'iş gözlüğü',
+        'kar gözlüğü',
+        'kayak',
+        'kayak gözlüğü',
+        'kaynak',
+        'kaynak gözlüğü',
+        'kaynakçı gözlüğü',
+        'koruma gözlüğü',
+        'yüzme',
+        'yüzücü gözlüğü'
     ],
     '🥼': [
-        'Lab Coat',
-        ':lab_coat:'
+        'Laboratuvar önlüğü',
+        ':lab_coat:',
+        'beyaz önlük',
+        'bilim insanı',
+        'deney',
+        'doktor',
+        'doktor önlüğü',
+        'dr',
+        'giysi',
+        'gömlek',
+        'hasta bakıcı',
+        'hastane',
+        'laboratuvar',
+        'önlük'
     ],
     '👔': [
-        'Necktie',
+        'Kravat',
         ':necktie:',
         'Business Shirt',
-        'Shirt And Tie'
+        'Shirt And Tie',
+        'giyim',
+        'gömlek',
+        'iş adamı',
+        'takım kıyafet'
     ],
     '👕': [
-        'T-Shirt',
+        'Tişört',
         ':t_shirt:',
         ':t-shirt:',
         'Tee Shirt',
-        'Polo Shirt'
+        'Polo Shirt',
+        'alışveriş',
+        'giyim',
+        'gömlek'
     ],
     '👖': [
-        'Jeans',
+        'Kot',
         ':jeans:',
         'Denim',
         'Pants',
-        'Trousers'
+        'Trousers',
+        'blucin',
+        'blue jean',
+        'bluejean',
+        'giyim',
+        'kot pantalon',
+        'pantolon'
     ],
     '🧣': [
         'Atkı',
-        ':scarf:'
+        ':scarf:',
+        'sıkı giyinmek',
+        'soğuk',
+        'yaka'
     ],
     '🧤': [
         'Eldiven',
-        ':gloves:'
+        ':gloves:',
+        'el',
+        'mavi eldiven'
     ],
     '🧥': [
         'Mont',
-        ':coat:'
+        ':coat:',
+        'ceket',
+        'kaban',
+        'manto',
+        'sıkı giyinmek',
+        'soğuk'
     ],
     '🧦': [
         'Çorap',
@@ -9355,48 +15577,76 @@ emojis_language[lang][11] = {
         'Elbise',
         ':dress:',
         'Skirt',
-        'Gown'
+        'Gown',
+        'alışveriş',
+        'giyim',
+        'Kokteyl elbisesi',
+        'şık',
+        'tek parça'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Dressing Gown',
-        'Japanese Dress'
+        'Japanese Dress',
+        'elbise',
+        'giyim'
     ],
     '👙': [
         'Bikini',
         ':bikini:',
         'Bathers',
-        'Swimsuit'
+        'Swimsuit',
+        'benekli bikini',
+        'deniz',
+        'deniz giysisi',
+        'giyim',
+        'havuz',
+        'kumsal',
+        'tatil',
+        'yaz'
     ],
     '🩱': [
-        'One-Piece Swimsuit',
+        'Tek parça mayo',
         'one_piece_swimsuit',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'mayo'
     ],
     '👚': [
-        'Womans Clothes',
+        'Kadın giysisi',
         ':womans_clothes:',
         'Womans Clothes',
         'Blouse',
         'Pink Shirt',
-        'Blouse'
+        'alışveriş',
+        'bluz',
+        'giyim',
+        'giysiler'
     ],
     '👛': [
         'Çanta',
         ':purse:',
-        'Wallet'
+        'Wallet',
+        'bozuk para',
+        'bozuk para çantası',
+        'cüzdan',
+        'giyim'
     ],
     '👜': [
         'El Çantası',
-        ':handbag:'
+        ':handbag:',
+        'çanta',
+        'giyim',
+        'kadın el çantası'
     ],
     '👝': [
-        'Clutch Bag',
+        'Para kesesi',
         ':clutch_bag:',
         'Clutch',
         'Small Bag',
-        'Pouch'
+        'Pouch',
+        'çanta',
+        'giyim'
     ],
     '🎒': [
         'Sırt Çantası',
@@ -9404,58 +15654,106 @@ emojis_language[lang][11] = {
         'Bag',
         'School Bag',
         'School Satchel',
-        'Rucksack'
+        'Rucksack',
+        'kırmızı sırt çantası',
+        'okul',
+        'okul çantası',
+        'okul sırt çantası'
     ],
     '👞': [
-        'Mans Shoe',
+        'Erkek ayakkabısı',
         ':mans_shoe:',
         'Mans Shoe',
         'Shoe',
         'Brown Show',
-        'Dress Show'
+        'Dress Show',
+        'ayakkabı',
+        'giyim'
     ],
     '👟': [
-        'Athletic Shoe',
+        'Koşu ayakkabısı',
         ':athletic_shoe:',
         'Running Shoe',
         'Sneaker',
         'Runner',
         'Trainer',
-        'Tennis Shoe'
+        'Tennis Shoe',
+        'ayakkabı',
+        'bez ayakkabı',
+        'giyim',
+        'spor'
     ],
     '🥾': [
-        'Hiking Boot',
-        ':hiking_boot:'
+        'Yürüyüş botu',
+        ':hiking_boot:',
+        'ayakkabı',
+        'bot',
+        'dağcılık',
+        'kamp',
+        'kar botu',
+        'kış',
+        'kışlık',
+        'sırt çantası',
+        'yürümek',
+        'yürüyüş'
     ],
     '🥿': [
-        'Flat Shoe',
-        ':flat_shoe:'
+        'Düz ayakkabı',
+        ':flat_shoe:',
+        'ayakkabı',
+        'babet',
+        'bale',
+        'bale ayakkabısı',
+        'dans',
+        'pabuç',
+        'patik',
+        'puant',
+        'rahat',
+        'terlik',
+        'topuksuz',
+        'yeşil ayakkabı',
+        'yürümek',
+        'yürüyüş'
     ],
     '👠': [
-        'High-Heeled Shoe',
+        'Yüksek topuklu ayakkabı',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'High Heels'
+        'High Heels',
+        'ayakkabı',
+        'giyim',
+        'kırmızı ayakkabı',
+        'topuklu ayakkabı'
     ],
     '👡': [
-        'Womans Sandal',
+        'Kadın sandaleti',
         ':womans_sandal:',
         'Womans Sandal',
         'Heeled Sandal',
         'Sandals',
-        'Sandal'
+        'Sandal',
+        'ayakkabı',
+        'giyim',
+        'kadın',
+        'sandalet',
+        'topuklu ayakkabı'
     ],
     '👢': [
-        'Womans Boots',
+        'Kadın botu',
         ':womans_boots_',
         'Womans Boots',
         'Cowgirl Boots',
         'Knee High Boots',
-        'Heeled Boots'
+        'Heeled Boots',
+        'bot',
+        'çizme',
+        'giyim',
+        'kadın',
+        'kadın çizmesi'
     ],
     '👑': [
-        'Crown',
+        'Taç',
         ':crown:',
         'King',
         'Queen',
@@ -9463,120 +15761,217 @@ emojis_language[lang][11] = {
         'Royal',
         'Princess',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'giyim',
+        'kral',
+        'kraliçe',
+        'kraliyet'
     ],
     '👒': [
         'Şapka',
         ':hat:',
         'Womans Hat',
         'Hat With Bow',
-        'Ladies Hat'
+        'Ladies Hat',
+        'giyim',
+        'kadın şapkası'
     ],
     '🎩': [
         'Yüksek Şapka',
         ':top_hat:',
         'Formal Wear',
         'Groom',
-        ':black:'
+        ':black:',
+        'eğlence',
+        'şapka',
+        'sihirbaz',
+        'silindir şapka'
     ],
     '🎓': [
-        'Graduation Cap',
+        'Mezuniyet kepi',
         ':graduation_cap:',
         'College',
         'Graduate',
         'Mortar Board',
         'University',
         'Square Academic Cap',
-        ':black:'
+        ':black:',
+        'kep',
+        'kutlama',
+        'mezuniyet'
     ],
     '🧢': [
-        'Billed Cap',
+        'Siperli şapka',
         ':billed_cap:',
-        'Baseball Cap'
+        'Baseball Cap',
+        'beyzbol şapkası',
+        'şapka'
     ],
     '⛑️': [
-        'Helmet with White Cross',
+        'Yardım ekibi kaskı',
         ':helmet_with_white_cross:',
         ':helmet_with_cross:',
         ':rescue_worker_helmet:',
         ':rescue_workers_helmet:',
         'Rescue Workers Helmet',
         ':red:',
-        ':white:'
+        ':white:',
+        'beyaz haçlı kask',
+        'haç',
+        'kask',
+        'meslek',
+        'şapka',
+        'yardım',
+        'yüz'
     ],
     '💼': [
-        'Briefcase',
+        'Evrak çantası',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'müfettiş',
+        'ofis'
     ],
     '🎖️': [
-        'Military Medal',
+        'Askeri madalya',
         ':military_medal:',
         ':medal:',
         'Medal',
         'Medallion',
-        'Military Decoration'
+        'Military Decoration',
+        'askeri',
+        'kutlama',
+        'madalya'
     ],
     '📿': [
-        'Prayer Beads',
+        'Tespih',
         ':prayer_beads:',
         'Dhikr Beads',
-        'Rosary Beads'
+        'Rosary Beads',
+        'boncuk',
+        'din',
+        'dua',
+        'giyim',
+        'kolye',
+        'tesbih'
     ],
     '🎗️': [
-        'Reminder Ribbo',
-        ':reminder_ribbo:'
+        'Anma kurdelesi',
+        ':reminder_ribbo:',
+        'anma',
+        'kurdele',
+        'kutlama'
     ],
     '🤿': [
-        'Diving Mask',
-        ':diving_mask:'
+        'Dalgıç maskesi',
+        ':diving_mask:',
+        'aletli dalış',
+        'dalış',
+        'dalış maskesi',
+        'skuba',
+        'şnorkelle dalış'
     ],
     '🦺': [
-        'Safety Vest',
-        ':safety_vest:'
+        'Güvenlik yeleği',
+        ':safety_vest:',
+        'acil durum',
+        'güvenlik',
+        'yelek'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shari'
+        'Shari',
+        'elbise',
+        'giysi'
     ],
     '🩲': [
-        'Briefs',
+        'Slip mayo',
         ':briefs:',
         'Undies',
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'alt',
+        'iç çamaşırı',
+        'mayo',
+        'slip',
+        'tek parça'
     ],
     '🩳': [
-        'Shorts',
-        ':shorts:'
+        'Şort',
+        ':shorts:',
+        'alt',
+        'iç çamaşırı',
+        'mayo'
     ],
     '🛼': [
-        'Roller Skate',
+        'Paten',
         ':roller_skate:',
         'Inline Skate',
-        'Roller Derby'
+        'Roller Derby',
+        'paten kaymak',
+        'patenle kaymak',
+        'roller blade',
+        'roller skate',
+        'seyahat',
+        'spor',
+        'tekerlek',
+        'tekerlekli paten',
+        'tekerlekli patenler'
     ],
     '🩴': [
-        'Flip Flop',
+        'Parmak arası terlik',
         ':flip_flop:',
-        'Thong Sandal'
+        'Thong Sandal',
+        'ayakkabı',
+        'deniz terliği',
+        'eşya',
+        'flip flop',
+        'kumsal',
+        'kumsal terliği',
+        'parmak arası',
+        'sahil',
+        'sandalet',
+        'terlik',
+        'zori'
     ],
     '🪖': [
-        'Military Helmet',
-        ':military_helmet:'
+        'Asker kaskı',
+        ':military_helmet:',
+        'asker',
+        'askerlik',
+        'eşya',
+        'kafa',
+        'kask',
+        'miğfer',
+        'ordu',
+        'savaş',
+        'savaşçı'
     ],
     '🩰': [
-        'Ballet Shoes',
+        'Bale ayakkabıları',
         ':ballet_shoes:',
-        'Pointe Shoe'
+        'Pointe Shoe',
+        'bale',
+        'bale pabucu',
+        'dans'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Koltuk değneği',
+        ':crutch:',
+        'araç',
+        'baston',
+        'değnek',
+        'engelli',
+        'engellilik',
+        'kırık',
+        'nesne',
+        'sakatlanmak',
+        'yaralı',
+        'yürüme engelli',
+        'yürüme yardımı'
     ]
 };
 /*hands and parts of body*/
@@ -9588,178 +15983,328 @@ emojis_language[lang][12] = {
         'Goodbye',
         'Hand Wave',
         'Hello',
-        'Hi'
+        'Hi',
+        'bay bay',
+        'bye',
+        'el',
+        'görüşürüz',
+        'güle güle',
+        'hey',
+        'merhaba',
+        'orada mısın',
+        'sallama',
+        'sallamak',
+        'selam'
     ],
-    '🖐️{{skin_tone}}': [
-        'Hand with Fingers Splayed',
+    '🖐{{skin_tone}}': [
+        'Parmaklar açık el kaldırma',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Five Hand',
         'Splayed Hand',
-        'Raised Hand with Fingers Splayed'
+        'Raised Hand with Fingers Splayed',
+        'avuç',
+        'beden',
+        'dur',
+        'el',
+        'izin isteme',
+        'parmak'
     ],
     '🤚{{skin_tone}}': [
-        'Raised Back of Hand',
+        'Elinin tersini kaldırma',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Backhand'
+        'Backhand',
+        'el',
+        'elinin tersi',
+        'kaldırma'
     ],
     '✋{{skin_tone}}': [
-        'Raised Hand',
+        'El kaldırma',
         ':raised_hand:',
         ':hand:',
         'High Five',
-        'Stop'
+        'Stop',
+        'beş parmak',
+        'dur',
+        'dur işareti',
+        'el',
+        'havada el'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Vulkan selamı',
         ':vulcan_salute:',
         'Spock',
         'Star Trek',
-        'Raised Hand with Part Between Middle and Ring Fingers'
+        'Raised Hand with Part Between Middle and Ring Fingers',
+        'beden',
+        'el',
+        'parmak',
+        'uzay yolu',
+        'volkan',
+        'volkanlı selamı',
+        'vulcan selamı',
+        'vulkan'
     ],
     '👌{{skin_tone}}': [
-        'OK Hand Sign',
+        'Tamam işareti',
         ':ok_hand:',
         'Okay',
         'Perfect',
-        'Yes'
+        'Yes',
+        'anlaştık',
+        'el',
+        'harika',
+        'işaret',
+        'işte bu',
+        'mükemmel',
+        'müthiş',
+        'ok',
+        'süper',
+        'tam olarak',
+        'Tamam',
+        'tamamdır'
     ],
-    '✌️{{skin_tone}}': [
-        'Victory Hand',
+    '✌{{skin_tone}}': [
+        'Zafer işareti',
         ':victory_hand:',
         'Air Quotes',
         'Peace Sign',
-        'V Sign'
+        'V Sign',
+        'barış',
+        'el',
+        'oleey',
+        'zafer',
+        'zafer eli'
     ],
     '🤞{{skin_tone}}': [
-        'Crossed Fingers',
+        'Şans dileme',
         ':crossed_fingers:',
         'Fingers Crossed',
         'Good Luck',
-        'Hand with Index and Middle Fingers Crossed'
+        'Hand with Index and Middle Fingers Crossed',
+        'çapraz',
+        'el',
+        'parmak',
+        'şans',
+        'söz verme'
     ],
     '🤟{{skin_tone}}': [
-        'Love-You Gesture',
+        'Seni seviyorum işareti',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'I Love You Hand Sign'
+        'I Love You Hand Sign',
+        'el',
+        'seni seviyorum',
+        'SS'
     ],
     '🤘{{skin_tone}}': [
-        'Sign of the Horns',
+        'Boynuz işareti',
         ':the_horns:',
         ':sign_of_the_horns:',
         ':metal:',
         'Devil Fingers',
         'Heavy Metal',
-        'Rock On'
+        'Rock On',
+        'beden',
+        'boynuz',
+        'el',
+        'metal',
+        'metalci',
+        'parmak',
+        'rock',
+        'süper',
+        'yeah',
+        'yes'
     ],
     '🤙{{skin_tone}}': [
-        'Call Me Hand Sign',
+        'Beni ara işareti',
         ':call_me_hand:',
         ':call_me:',
         'Phone Hand',
-        'Shaka'
+        'Shaka',
+        'ara',
+        'el',
+        'elle beni ara işareti'
     ],
     '🤏{{skin_tone}}': [
-        'Pinching Hand',
-        ':pinching_hand:'
+        'Kıstırma hareketi yapan el',
+        ':pinching_hand:',
+        'azıcık',
+        'bir tutam',
+        'biraz',
+        'kıstırma hareketi yapan parmaklar',
+        'küçük',
+        'parmaklar'
     ],
     '👈{{skin_tone}}': [
-        'Backhand Index Pointing Left',
+        'Elinin tersiyle solu gösteren işaret parmağı',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'White Left Pointing Backhand Index'
+        'White Left Pointing Backhand Index',
+        'el',
+        'elin arkası',
+        'işaret parmağı',
+        'parmak',
+        'solu gösteren parmak'
     ],
     '👉{{skin_tone}}': [
-        'Backhand Index Pointing Right',
+        'Elinin tersiyle sağı gösteren işaret parmağı',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'White Right Pointing Backhand Index'
+        'White Right Pointing Backhand Index',
+        'el',
+        'elin arkası',
+        'işaret parmağı',
+        'parmak',
+        'sağı gösteren parmak'
     ],
     '👆{{skin_tone}}': [
-        'Backhand Index Pointing Up',
+        'Elinin tersiyle yukarıyı gösteren işaret parmağı',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'White Up Pointing Backhand Index',
-        'Middle Finger'
+        'Middle Finger',
+        'el',
+        'elin arkası',
+        'işaret parmağı',
+        'parmak',
+        'yukarıyı gösteren parmak'
     ],
     '👇{{skin_tone}}': [
-        'Backhand Index Pointing Down',
+        'Elinin tersiyle aşağıyı gösteren işaret parmağı',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'White Down Pointing Backhand Index',
-        'Pointing Down'
+        'Pointing Down',
+        'aşağıyı gösteren parmak',
+        'el',
+        'elin arkası',
+        'işaret parmağı',
+        'parmak'
     ],
     '☝{{skin_tone}}': [
-        'Index Finger Pointing Up',
+        'Yukarıyı gösteren işaret parmağı',
         ':point_up:',
         ':index_pointing_up:',
         'White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'beden',
+        'el',
+        'gösterme',
+        'işaret parmağı',
+        'izin isteme',
+        'parmak',
+        'yukarı'
     ],
     '🖕{{skin_tone}}': [
-        'Middle Finger',
+        'Orta parmak',
         ':middle_finger:',
         'Flipping The Bird',
         'Rude Finger',
-        'Reversed Hand with Middle Finger Extended'
+        'Reversed Hand with Middle Finger Extended',
+        'beden',
+        'el',
+        'parmak'
     ],
     '👍{{skin_tone}}': [
-        'Thumbs Up Sign',
+        'Baş parmak yukarıda',
         ':thumbs_up_sign:',
         'Like',
-        'Yes'
+        'Yes',
+        '+1',
+        'anlaştık',
+        'beğendim',
+        'bence de',
+        'el',
+        'iyi',
+        'onay',
+        'tamam'
     ],
     '👎{{skin_tone}}': [
-        'Thumbs Down Sign',
+        'Baş parmak aşağıda',
         ':thumbs_down_sign:',
         'Bad',
         'Dislike',
-        'No'
+        'No',
+        'aşağı',
+        'baş parmak',
+        'el',
+        'işaret'
     ],
     '✊{{skin_tone}}': [
-        'Raised Fist',
+        'Yumruk kaldırma',
         ':raised_fist:',
-        'Fist Pump'
+        'Fist Pump',
+        'el',
+        'havada yumruk',
+        'yumruk'
     ],
     '👊{{skin_tone}}': [
-        'Oncoming Fist',
+        'Yaklaşan yumruk',
         ':oncoming_fist:',
         'Bro Fist',
         'Brofist',
         'Fist Bump',
         'Punch',
         'Closed Fist',
-        'Fisted Hand Sign'
+        'Fisted Hand Sign',
+        'anlaştık',
+        'bam',
+        'el',
+        'katılıyorum',
+        'tamam',
+        'yumruk'
     ],
     '🤛{{skin_tone}}': [
-        'Left Fist Bump',
-        ':left_fist_bump:'
+        'Sola bakan yumruk',
+        ':left_fist_bump:',
+        'el',
+        'güm',
+        'sola doğru',
+        'yumruk'
     ],
     '🤜{{skin_tone}}': [
-        'Right Fist Bump',
-        ':right_fist:bump:'
+        'Sağa bakan yumruk',
+        ':right_fist:bump:',
+        'el',
+        'güm',
+        'sağa doğru',
+        'yumruk'
     ],
     '🤌{{skin_tone}}': [
-        'Pinched Fingers',
+        'Kıstırma hareketi yapan parmaklar',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Finger Purse'
+        'Finger Purse',
+        'bravo',
+        'çok güzel',
+        'el',
+        'el hareketleri',
+        'harika',
+        'lezzetli',
+        'parmaklar'
     ],
     '👏{{skin_tone}}': [
-        'Clapping Hands Sign',
+        'El çırpma',
         ':cap:',
         ':clapping_hands:',
         'Applause',
         'Clap',
         'Clapping',
         'Golf Clap',
-        'Round Of Applause'
+        'Round Of Applause',
+        'alkış',
+        'bravo',
+        'çırpma',
+        'el',
+        'eller',
+        'işaret',
+        'tebrik'
     ],
     '🙌{{skin_tone}}': [
-        'Person Raising Both Hands in Celebration',
+        'Eller havaya',
         ':raised_hands:',
         ':raising_hands:',
         'Raising Hands',
@@ -9768,314 +16313,643 @@ emojis_language[lang][12] = {
         'Festivus Miracle',
         'Hallelujah',
         'Praise Hands',
-        'Two Hands'
+        'Two Hands',
+        'çak',
+        'her iki el',
+        'kutlama',
+        'kutlamak için iki eli birden kaldırma',
+        'tebrikler'
     ],
     '👐{{skin_tone}}': [
-        'Open Hands Sign',
+        'Eller açık',
         ':open_hands_sign:',
         'Hug',
-        'Jazz Hands'
+        'Jazz Hands',
+        'açık',
+        'el',
+        'eller açık işareti',
+        'işaret'
     ],
     '🤲{{skin_tone}}': [
-        'Palms Up Together',
+        'Iki avuç açık',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'dilek',
+        'dua eden eller',
+        'dua etmek',
+        'ellerini açmak'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'El sıkışma',
         ':handshake:',
-        'Shaking Hands'
+        'Shaking Hands',
+        'anlaşma',
+        'el',
+        'sallama',
+        'toplantı'
     ],
     '🙏{{skin_tone}}': [
-        'Folded Hands',
+        'Birleşen eller',
         ':folded_hands:',
         'Namaste',
         'Please',
         'Prayer',
         'Thank You',
-        'Person with Folded Hands'
+        'Person with Folded Hands',
+        'dua',
+        'dua etme',
+        'el',
+        'hareket'
     ],
     '✍{{skin_tone}}': [
-        'Writing Hand',
-        ':writing_hand:'
+        'Yazı yazan el',
+        ':writing_hand:',
+        'beden',
+        'el',
+        'kalem tutma',
+        'yazma'
     ],
     '🫱{{skin_tone}}': [
-        'Rightwards Hand',
-        ':rightwards_hand:'
+        'Sağa bakan el',
+        ':rightwards_hand:',
+        'anlaşma',
+        'dokun',
+        'el',
+        'el uzatma',
+        'merhaba',
+        'sağ',
+        'selam',
+        'temas',
+        'tokalaşmak'
     ],
     '🫲{{skin_tone}}': [
-        'Leftwards Hand',
-        ':leftwards_hand:'
+        'Sola bakan el',
+        ':leftwards_hand:',
+        'anlaşma',
+        'dokun',
+        'el',
+        'el uzatma',
+        'merhaba',
+        'selam',
+        'sol',
+        'temas',
+        'tokalaşma'
     ],
     '🫳{{skin_tone}}': [
-        'Palm Down Hand',
-        ':palm_down_hand:'
+        'Avuç içi aşağı bakan el',
+        ':palm_down_hand:',
+        'al',
+        'atmak',
+        'avuç',
+        'bırak',
+        'düşürmek',
+        'el',
+        'kışkışlamak',
+        'uzanmak',
+        'uzat'
     ],
     '🫴{{skin_tone}}': [
-        'Palm Up Hand',
-        ':palm_up_hand:'
+        'Avuç içi yukarı bakan el',
+        ':palm_up_hand:',
+        'çağırmak',
+        'çağrı',
+        'davet',
+        'el',
+        'el etmek',
+        'el uzatmak',
+        'gel',
+        'sunmak',
+        'teklif',
+        'yakalamak',
+        'yardım'
     ],
     '🫰{{skin_tone}}': [
-        'Hand with Index Finger and Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        'Işaret parmağı ve baş parmak birbirine geçmiş el',
+        ':hand_with_index_finger_and_thumb_crossed:',
+        '<3',
+        'aşk',
+        'borç',
+        'el',
+        'hesap',
+        'kalp',
+        'nakit',
+        'pahalı',
+        'para',
+        'parmak',
+        'sevgi'
     ],
     '🫵{{skin_tone}}': [
-        'Index Pointing at the Viewer',
-        ':index_pointing_at_the_viewer:'
+        'Karşıyı işaret eden işaret parmağı',
+        ':index_pointing_at_the_viewer:',
+        'dürtmek',
+        'el',
+        'göstermek',
+        'işaret',
+        'işaret parmağı',
+        'onlar',
+        'orası',
+        'parmak',
+        'sen'
     ],
     '🫶{{skin_tone}}': [
-        'Heart Hands',
+        'Kalp oluşturan eller',
         ':heart_hands:',
-        'Love'
+        'Love',
+        '<3',
+        'aşk',
+        'birlikte',
+        'biz',
+        'el',
+        'kalp',
+        'sevgi',
+        'seviyorum'
     ],
     '💪{{skin_tone}}': [
-        'Flexed Biceps',
+        'Pazı',
         ':flexed_biceps:',
         'Flexing Arm Muscles',
         'Musle',
-        'Strong'
+        'Strong',
+        'çizgi roman',
+        'esnek',
+        'güçlü',
+        'kas',
+        'kas esnetme',
+        'vücutcu'
     ],
     '🦵{{skin_tone}}': [
-        'Leg',
-        ':leg:'
+        'Bacak',
+        ':leg:',
+        'ayak',
+        'diz',
+        'tekme',
+        'tekme atmak',
+        'uzuv'
     ],
     '🦶{{skin_tone}}': [
-        'Foot',
-        ':foot:'
+        'Ayak',
+        ':foot:',
+        'bilek',
+        'parmak',
+        'tekme',
+        'topuk'
     ],
     '👂{{skin_tone}}': [
         'Kulak',
         ':ear:',
         'Ears',
         'Hearing',
-        'Listening'
+        'Listening',
+        'dinlemek',
+        'gövde',
+        'gürültü',
+        'ses'
     ],
     '👃{{skin_tone}}': [
         'Burun',
         ':nose:',
         'Smelling',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'gövde',
+        'koklamak',
+        'koku',
+        'nefes',
+        'yüz'
     ],
     '🦻{{skin_tone}}': [
-        'Ear with Hearing Aid',
-        ':ear_with_hearing_aid:'
+        'Işitme cihazı olan kulak',
+        ':ear_with_hearing_aid:',
+        'erişilebilirlik',
+        'işitme güçlüğü'
     ],
     '🧠': [
         'Beyin',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'akıllı',
+        'zeka',
+        'zeki'
     ],
     '🦷': [
         'Diş',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'ağız',
+        'ağrı',
+        'azı dişi',
+        'beyaz',
+        'diş ağrısı',
+        'diş hekimi',
+        'diş perisi',
+        'dişçi',
+        'inci gibi',
+        'köpek dişi',
+        'süt dişi'
     ],
     '👀': [
         'Göz',
         ':eyes:',
         'Eyeballs',
         'Shifty Eyes',
-        'Wise Eyes'
+        'Wise Eyes',
+        'bakmak',
+        'görmek',
+        'gözcü',
+        'gözetlemek',
+        'gözler',
+        'yüz'
     ],
     '👁️': [
-        'Eye',
+        'Göz',
         ':eye:',
-        'Single Eye'
+        'Single Eye',
+        'beden',
+        'kahverengi göz'
     ],
     '👅': [
-        'Tongue Out',
+        'Dil',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'ağız',
+        'gövde',
+        'yalamak',
+        'yüz'
     ],
     '👄': [
-        'Mouth',
+        'Ağız',
         ':mouth:',
         'Kissing Lips',
         'Lips',
-        ':red:'
+        ':red:',
+        'aşk',
+        'dudaklar',
+        'gövde',
+        'öpme',
+        'öptüm',
+        'öpücük',
+        'yüz'
     ],
     '🫦': [
-        'Biting Lip',
+        'Isırılan dudak',
         ':biting_lip:',
         'Lips',
-        ':red:'
+        ':red:',
+        'davetkar',
+        'davetkâr',
+        'dudak',
+        'endişeli',
+        'flört',
+        'gergin',
+        'ısırılan dudak',
+        'korku',
+        'öpücük',
+        'rahatsız',
+        'seksi',
+        'tutku'
     ],
     '🫀': [
-        'Anatomical Heart',
+        'Kalp',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomi',
+        'kalp atışı',
+        'kan',
+        'kardiyoloji',
+        'kırmızı',
+        'merkez',
+        'nabız',
+        'organ'
     ],
     '🫁': [
-        'Lungs',
+        'Akciğer',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'beden',
+        'ciğerler',
+        'nefes',
+        'nefes almak',
+        'organ',
+        'soluk',
+        'solumak',
+        'solunum',
+        'vücut'
     ],
     '🦾': [
-        'Mechanical Arm',
+        'Mekanik kol',
         ':mechanical_arm:',
         'Strong',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'erişilebilirlik',
+        'protez'
     ],
     '🦿': [
-        'Mechanical Leg',
+        'Mekanik bacak',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'erişilebilirlik',
+        'protez'
     ],
     '💅{{skin_tone}}': [
-        'Nail Polish',
+        'Oje sürme',
         ':nail_polish:',
         'Fingers',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'kozmetik',
+        'manikür',
+        'oje',
+        'tırnak',
+        'tırnak bakımı'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Phone Camera',
-        'Selfie Hand'
+        'Selfie Hand',
+        'kamera',
+        'kendi çekim',
+        'öz çekim',
+        'özçekim',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Sağa iten el',
+        ':rightwards_pushing_hand:',
+        'bekle',
+        'bekletme',
+        'çak',
+        'çakma',
+        'dur',
+        'durdurma',
+        'itme',
+        'reddetme',
+        'sağa'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Sola iten el',
+        ':leftwards_pushing_hand:',
+        'bekle',
+        'bekletme',
+        'çak',
+        'çakma',
+        'dur',
+        'durdurma',
+        'itme',
+        'reddetme',
+        'sola'
+    ],
+    '🫆': [
+        'Parmak izi',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'adli tıp',
+        'güvenlik',
+        'kimlik'
     ]
 };
 /*other*/
 emojis_language[lang][13] = {
     '💩': [
-        'Pile of Poo',
+        'Kaka',
         ':pile_of_poo:',
         'Dog Dirt',
         'Smiling Poop',
-        ':brown:'
+        ':brown:',
+        'kaka yığını',
+        'leş',
+        'pislik',
+        'yığın'
     ],
     '💋': [
-        'Kiss Mark',
+        'Öpücük izi',
         ':kiss_mark:',
         'Kissing Lips',
-        ':red:'
+        ':red:',
+        'aşk',
+        'dudak',
+        'dudaklar',
+        'öpücük',
+        'romantizm',
+        'seksi'
     ],
     '🦴': [
         'Kemik',
-        ':bone:'
+        ':bone:',
+        'iskelet',
+        'köpek',
+        'köpek kemiği',
+        'mama'
     ],
     '🧳': [
-        'Luggage',
+        'Bavul',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'bagaj',
+        'çanta',
+        'seyahat',
+        'tatil',
+        'valiz',
+        'yol',
+        'yolculuk'
     ],
     '🌂': [
-        'Closed Umbrella',
+        'Kapalı şemsiye',
         ':closed_umbrella:',
         'Collapsed Umbrella',
         'Pink Umbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'şemsiye',
+        'yağmur',
+        'yağmurlu'
     ],
     '☂️': [
-        'Umbrella',
+        'Şemsiye',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'giyim',
+        'hava durumu',
+        'mor şemsiye',
+        'yağmur'
     ],
     '☔': [
-        'Umbrella with Rain Drops',
+        'Yağmur damlalı şemsiye',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Raining',
-        'Rainy'
+        'Rainy',
+        'giyim',
+        'hava durumu',
+        'ıslak',
+        'mor şemsiye',
+        'şemsiye',
+        'yağmur',
+        'yağmurlu'
     ],
     '🧵': [
-        'Spool of Thread',
-        ':spool_of_thread:'
+        'Iplik',
+        ':spool_of_thread:',
+        'dikiş',
+        'dikmek',
+        'iğne',
+        'ip',
+        'kırmızı ip',
+        'makara',
+        'terzi'
     ],
     '🧶': [
-        'Ball of Yarn',
-        ':ball_of_yarn:'
+        'Iplik yumağı',
+        ':ball_of_yarn:',
+        'ip',
+        'kedi',
+        'kroşe',
+        'örgü',
+        'örgü ipi',
+        'tığ',
+        'top',
+        'yumak',
+        'yün'
     ],
     '💄': [
-        'Lipstick',
+        'Ruj',
         ':lipstick:',
         'Lip Gloss',
         'Makeup',
-        ':red:'
+        ':red:',
+        'kırmızı ruj',
+        'kozmetik',
+        'makyaj'
     ],
     '💍': [
-        'Ring',
+        'Yüzük',
         ':ring:',
         'Diamond Ring',
-        'Engagement Ring'
+        'Engagement Ring',
+        'alyans',
+        'evlilik',
+        'nikah',
+        'nişan',
+        'pırlanta yüzük',
+        'romantizm',
+        'tek taş'
     ],
     '💎': [
-        'Gem stone',
+        'Mücevher',
         ':gem_stone:',
         'Diamond',
         'Gem',
         'Gemstone',
         'Jewel',
-        ':blue:'
+        ':blue:',
+        'elmas',
+        'mücevher taşı',
+        'pırlanta',
+        'romantizm'
     ],
     '💥': [
-        'Collision Symbol',
+        'Çarpışma',
         ':collision_symbol:',
         'Bang',
         'Explode',
         'Impact',
         'Red Spark',
-        'Explosion'
+        'Explosion',
+        'bomba',
+        'bum',
+        'çarpışma işareti',
+        'çizgi roman',
+        'duygu',
+        'patlama'
     ],
     '💫': [
-        'Dizzy Symbol',
+        'Baş dönmesi',
         ':dizzy_symbol:',
         'Circle And Star',
-        ':yellow:'
+        ':yellow:',
+        'çizgi roman',
+        'dilek',
+        'duygu',
+        'gece',
+        'gökyüzü',
+        'kayan yıldız',
+        'uzay',
+        'yıldızlar',
+        'yıldızları görme'
     ],
     '💦': [
-        'Splashing Sweat Symbol',
+        'Ter damlası',
         'sweat_drops',
         'sweat_droplets',
         'Plewds',
         'Splashing Water',
         'Water Drops',
-        ':blue:'
+        ':blue:',
+        'çizgi roman',
+        'damla',
+        'duygu',
+        'fışkır',
+        'su',
+        'ter',
+        'terli'
     ],
     '💨': [
-        'Dashing Away',
+        'Hızla fırlama',
         ':dashing_away:',
         'Fast',
         'Steam',
         'Vaping',
         'Wind',
         'Dash Symbol',
-        'Gust of Wind'
+        'Gust of Wind',
+        'çizgi roman',
+        'duygu',
+        'fırla',
+        'gaz çıkarma',
+        'hızlı',
+        'kaçma',
+        'koş',
+        'koşma',
+        'rüzgar'
     ],
     '🌬️': [
-        'Wind Face',
+        'Rüzgar',
         ':wind_face:',
         'Blowing Wind',
         'Mother Nature',
         'Wind Blowing Face',
-        ':white:'
+        ':white:',
+        'esme',
+        'hava durumu'
     ],
     '🐾': [
-        'Paw Prints',
+        'Pençe izi',
         ':paw_prints:',
         'Cat Paw Prints',
         'Dog Paw Prints',
         'Kitten Paw Prints',
-        'Puppy Paw Prints'
+        'Puppy Paw Prints',
+        'hayvan',
+        'iz',
+        'pati izi'
     ],
     '🕸️': [
         'Örümcek Ağı',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Spiderweb'
+        'Spiderweb',
+        'örümcek'
     ],
     '🦠': [
         'Mikrop',
@@ -10086,14 +16960,29 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'amip',
+        'bakteri',
+        'bilim',
+        'deney',
+        'hastalık',
+        'hücre',
+        'laboratuvar',
+        'tek hücreli',
+        'virüs'
     ],
     '💐': [
         'Çiçek Buketi',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'aşk',
+        'buket',
+        'çiçek',
+        'doğum günü',
+        'gül',
+        'romantizm'
     ],
     '🌍': [
-        'Globe Showing Europe-Africa',
+        'Yerkürede Avrupa-Afrika',
         ':globe_showing_europe_africa:',
         ':earth_africa:',
         'Earth',
@@ -10101,20 +16990,28 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Europe and Africa',
-        ':blue:'
+        ':blue:',
+        'Afrika',
+        'Avrupa',
+        'dünya',
+        'yerküre'
     ],
     '🌎': [
-        'Globe Showing Americas',
+        'Yerkürede Amerika',
         ':globe_showing_americas:',
         ':earth_americas:',
         'Earth',
         'Globe',
         'Planet',
         'World',
-        ':blue:'
+        ':blue:',
+        'Amerika',
+        'Amerika bölgeleri',
+        'dünya',
+        'yerküre'
     ],
     '🌏': [
-        'Globe Showing Asia-Australia',
+        'Yerkürede Asya-Avustralya',
         ':globe_showing_asia_australia:',
         ':earth_asia:',
         'Earth',
@@ -10122,297 +17019,514 @@ emojis_language[lang][13] = {
         'Planet',
         'World',
         'Globe Showing Asia and Australia',
-        ':blue:'
+        ':blue:',
+        'Asya',
+        'Avustralya',
+        'dünya',
+        'yerküre'
     ],
     '🌐': [
-        'Globe with Meridians',
+        'Meridyenli yerküre',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'boylamlar',
+        'dünya',
+        'meridyen',
+        'yerküre'
     ],
     '🌑': [
-        'New Moon Symbol',
+        'Yeni ay',
         ':new_moon:',
         'Dark Moon',
         'Shadow Moon',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'ay',
+        'karanlık',
+        'yeni'
     ],
     '🌒': [
-        'Waxing Crescent Moon Symbol',
+        'Büyüyen ay',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'hilal',
+        'yükselen'
     ],
     '🌓': [
-        'First Quarter Moon Symbol',
+        'Ilk dördün',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'uzay'
     ],
     '🌔': [
-        'Waxing Gibbous Moon Symbol',
+        'Geniş ay',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'şişkin',
+        'yükselen'
     ],
     '🌕': [
-        'Full Moon Symbol',
+        'Dolunay',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ay',
+        'dolu',
+        'parlak',
+        'tam ay'
     ],
     '🌖': [
-        'Waning Gibbous Moon Symbol',
+        'Küçülen ay',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'şişkin',
+        'solgun',
+        'uzay'
     ],
     '🌗': [
-        'Last Quarter Moon Symbol',
+        'Son dördün',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'dördün'
     ],
     '🌘': [
-        'Waning Crescent Moon Symbol',
+        'Ince ay',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'ay',
+        'ay kararması',
+        'ay tutulması',
+        'gece',
+        'gökyüzü',
+        'hilal',
+        'solgun',
+        'uzay'
     ],
     '🌙': [
-        'Crescent Moon',
+        'Hilal',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'ay',
+        'dilek',
+        'gece',
+        'gökyüzü',
+        'uzay',
+        'yeni ay'
     ],
     '🌚': [
-        'New Moon with Face',
+        'Yeni ay yüzü',
         ':new_moon_with_face:',
         'Creepy Moon',
         'Dark Moon Face',
         'Molester Moon',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ay',
+        'gece',
+        'yeni ay',
+        'yüz',
+        'yüzü olan yeni ay'
     ],
     '🌝': [
-        'Full Moon with Face',
+        'Dolunay yüzü',
         ':full_moon_with_face:',
         'Moonface',
         'Smiley Moon',
         'Smiling Moon',
-        ':yellow:'
+        ':yellow:',
+        'ay',
+        'dolu',
+        'dolunay',
+        'yüz',
+        'yüzü olan ay',
+        'yüzü olan dolunay'
     ],
     '🌛': [
-        'First Quarter Moon with Face',
+        'Ilk dördün ay yüzü',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'ay',
+        'dördün',
+        'ilk dördün',
+        'yüz',
+        'yüzü olan ay',
+        'yüzü olan ilk dördün'
     ],
     '🌜': [
-        'Last Quarter Moon with Face',
+        'Son dördün ay yüzü',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'ay',
+        'dördün',
+        'son dördün',
+        'yüz',
+        'yüzü olan ay',
+        'yüzü olan son dördün'
     ],
     '🌞': [
-        'Sun with Face',
+        'Güneş yüz',
         ':sun_with_face:',
         'Smiley Sun',
         'Sunface',
         'Smiling Sun',
-        ':yellow:'
+        ':yellow:',
+        'güneş',
+        'parlak',
+        'sıcak',
+        'yaz',
+        'yüz'
     ],
     '☀️': [
-        'Sun',
+        'Güneş',
         ':sun:',
         'Sunshine',
-        ':yellow:'
+        ':yellow:',
+        'aydınlık',
+        'güneşli',
+        'hava durumu',
+        'ışık',
+        'sıcak',
+        'uzay'
     ],
     '⭐': [
-        'Star',
+        'Yıldız',
         ':star:',
         'White Medium Star',
-        ':yellow:'
+        ':yellow:',
+        'beyaz orta yıldız',
+        'gece',
+        'gökyüzü',
+        'kutup yıldızı'
     ],
     '🌟': [
-        'Glowing Star',
+        'Parıldayan yıldız',
         ':glowing_star:',
         'Shining Star',
-        ':yellow:'
+        ':yellow:',
+        'dilek',
+        'dilek yıldızı',
+        'kıvılcım',
+        'kutup yıldızı',
+        'parıldama',
+        'parlak',
+        'parlayan yıldız',
+        'pırıltı',
+        'yıldız'
     ],
     '☁️': [
-        'Cloud',
+        'Bulut',
         ':cloud:',
         'Cloudy',
         'Overcast',
-        ':white:'
+        ':white:',
+        'hava durumu'
     ],
     '⛅': [
-        'Sun Behind Cloud',
+        'Bulutlar ardındaki güneş',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'bulutlu güneş',
+        'güneş',
+        'hava',
+        'parçalı bulutlu'
     ],
     '⛈️': [
-        'Cloud with Lightning and Rain',
+        'Şimşek ve yağmurlu bulut',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud and Rain',
-        ':white:'
+        ':white:',
+        'bulut',
+        'gökgürültüsü',
+        'hava durumu',
+        'yağmur'
     ],
     '🌤️': [
-        'White Sun with Small Cloud',
+        'Bulutun arkasındaki güneş',
         ':mostly_sunny:',
         ':sun_behind_small_cloud:',
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'güneş',
+        'hava durumu',
+        'parçalı bulutlu'
     ],
     '🌥️': [
-        'Sun Behind Large Cloud',
+        'Bulutta kaybolan güneş',
         ':sun_behind_large_cloud:',
         'White Sun Behind Cloud',
-        ':white:'
+        ':white:',
+        'bulut',
+        'güneş',
+        'hava durumu',
+        'parçalı bulutlu'
     ],
     '🌦️': [
-        'White Sun Behind Cloud with Rain',
+        'Yağmur bulutunun arkasındaki güneş',
         ':sun_behind_rain_cloud:',
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'güneş',
+        'hava durumu',
+        'parçalı bulutlu',
+        'yağmur',
+        'yer yer yağmur'
     ],
     '🌧️': [
-        'Cloud with Rain',
+        'Yağmur bulutu',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'hava durumu',
+        'yağmur'
     ],
     '🌨️': [
-        'Cloud with Snow',
+        'Kar bulutu',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'hava durumu',
+        'kar',
+        'soğuk'
     ],
     '🌩️': [
-        'Cloud with Lightning',
+        'Şimşek bulutu',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'bulut',
+        'fırtına',
+        'hava durumu',
+        'şimşek',
+        'yıldırım'
     ],
     '🌪️': [
-        'Tornado',
+        'Hortum',
         ':tornado:',
-        'Cloud with Tornado'
+        'Cloud with Tornado',
+        'bulut',
+        'fırtına',
+        'hava durumu',
+        'tayfun'
     ],
     '🌫️': [
-        'Fog',
+        'Sis',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bulut',
+        'gökyüzü',
+        'hava durumu'
     ],
     '🌈': [
-        'Rainbow',
+        'Gökkuşağı',
         ':rainbow:',
         'Gay Pride',
         'Primary Rainbow',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'biseksüel',
+        'gay',
+        'hava durumu',
+        'lezbiyen',
+        'yağmur'
     ],
     '❄️': [
-        'Snowflake',
+        'Kar tanesi',
         ':snowflake:',
         'Snow',
         'Snowing',
-        ':white:'
+        ':white:',
+        'buz',
+        'hava durumu',
+        'kar',
+        'kış',
+        'soğuk'
     ],
     '🌀': [
-        'Cyclone',
+        'Siklon',
         ':cyclone:',
         'Hurricane',
         'Spiral',
         'Swirl',
-        'Tornado'
+        'Tornado',
+        'baş dönmesi',
+        'hortum',
+        'tayfun'
     ],
     '⚡': [
-        'High Voltage Sign',
+        'Yüksek voltaj',
         ':high_voltage_sign:',
         'Lightning Bolt',
         'Thunderbolt',
-        'High Voltage'
+        'High Voltage',
+        'doğa',
+        'elektrik',
+        'fırtına',
+        'işaret',
+        'şimşek',
+        'tehlike',
+        'voltaj',
+        'yıldırım',
+        'yüksek',
+        'yüksek voltaj işareti',
+        'yüksek voltaj tehlikesi'
     ],
     '☃️': [
-        'Snowman',
+        'Kardan adam',
         ':snowman:',
         'Snowman With Snowflakes',
-        ':white:'
+        ':white:',
+        'hava durumu',
+        'kar',
+        'kış',
+        'soğuk'
     ],
     '⛄': [
-        'Snowman Without Snow',
+        'Kar yağmadan kardan adam',
         'snowman_without_snow',
         ':snowman:',
         'Frosty The Snowman',
         'Olaf',
         'Snowman',
-        ':white:'
+        ':white:',
+        'kar',
+        'kardan adam',
+        'karsız kardan adam',
+        'kış',
+        'soğuk'
     ],
     '☄️': [
-        'Comet',
-        ':comet:'
+        'Kuyruklu yıldız',
+        ':comet:',
+        'uzay'
     ],
     '🔥': [
-        'Fire',
+        'Ateş',
         ':fire:',
         'Flame',
         'Hot',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'alev',
+        'sıcak',
+        'yakmak'
     ],
     '💧': [
-        'Droplet',
+        'Damlacık',
         ':droplet:',
         'Water',
         'Water Drop',
-        ':blue:'
+        ':blue:',
+        'çizgi roman',
+        'damla',
+        'su',
+        'ter',
+        'terli'
     ],
     '✨': [
-        'Sparkles',
+        'Parıltılar',
         ':sparkles:',
         'Glitter',
         'Shiny',
-        'New'
+        'New',
+        '*',
+        'mucize',
+        'parıldayan yıldızlar',
+        'parıltı',
+        'pırıldayan yıldızlar',
+        'pırıltı',
+        'sihir',
+        'yıldız',
+        'yıldızlar'
+    ],
+    '🫟': [
+        'Sıçratma',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'boya',
+        'dökmek',
+        'leke',
+        'lekelemek',
+        'sıçratmak'
     ],
     '🌊': [
-        'Water Wave',
+        'Dalga',
         ':water_wave:',
         'Beach',
         'Ocean Wave',
         'Sea',
-        ':blue:'
+        ':blue:',
+        'okyanus dalgası',
+        'sörf',
+        'su dalgası'
     ],
     '🎄': [
         'Noel Ağacı',
         'christmas_tree',
         'Christmas',
         'Xmas Tree',
-        ':green:'
+        ':green:',
+        'ağaç',
+        'çam',
+        'kutlama',
+        'süs',
+        'yılbaşı'
     ],
     '🎃': [
-        'Jack-O-Lantern',
+        'Kabak fener',
         'jack_o_lantern',
         'Halloween',
         'Pumpkin',
-        ':orange:'
+        ':orange:',
+        'cadılar bayramı',
+        'fener',
+        'jack',
+        'kabak',
+        'kutlama'
     ],
     '🌻': [
         'Ayçiçeği',
         ':sunflower:',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'bitki',
+        'çiçek',
+        'güneş'
     ],
     '🌼': [
         'Çiçek',
@@ -10420,308 +17534,590 @@ emojis_language[lang][13] = {
         'Blossoming Flower',
         'Daisy',
         'Yellow Flower',
-        ':yellow:'
+        ':yellow:',
+        'bitki',
+        'çiçek açma',
+        'sarı çiçek'
     ],
     '🌷': [
         'Lale',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'bitki',
+        'çiçek',
+        'kırmızı lale'
     ],
     '🌹': [
         'Gül',
         ':rose_flower:',
         'Red Rose',
-        ':red:'
+        ':red:',
+        'aşk',
+        'bitki',
+        'çiçek',
+        'kırmızı gül'
     ],
     '☘️': [
-        'Shamrock',
+        'Yonca',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'bitki',
+        'yeşil yaprak'
     ],
     '🍀': [
-        'Four Leaf Clover',
+        'Dört yapraklı yonca',
         ':four_leaf_clover:',
         'Clover',
         'Ireland',
         'Lucky',
         'Fortune',
-        ':green:'
+        ':green:',
+        'bitki',
+        'dört',
+        'iskoç',
+        'şans',
+        'şanslı',
+        'yaprak',
+        'yeşil',
+        'yonca'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Kiraz çiçeği',
         ':cherry_blossom:',
         'Pink Flower',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'bahar',
+        'çiçek',
+        'çiçek izleme',
+        'kiraz'
     ],
     '💮': [
-        'White Flower',
+        'Beyaz çiçek',
         ':white_flower:',
         'Cherry Blossom',
         'Paper Doily',
         'Well Done Stamp',
-        ':white:'
+        ':white:',
+        'çiçek',
+        'çiçek damgası',
+        'damga',
+        'iyi çalışma damgası'
     ],
     '🌺': [
-        'Hibiscus',
+        'Çingülü',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'Atatürk çiçeği',
+        'bitki',
+        'çiçek',
+        'hatmi çiçeği'
     ],
     '🏵️': [
-        'Rosette',
+        'Çiçek rozet',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'bitki',
+        'çiçek',
+        'gülce',
+        'sarı çiçek'
+    ],
+    '🥀': [
+        'Solmuş çiçek',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'boynu bükük',
+        'çiçek',
+        'gül',
+        'kırgın',
+        'kırmızı gül',
+        'solmuş',
+        'üzgün'
     ],
     '🌱': [
-        'Seedling',
+        'Filizlenme',
         ':seedling:',
         'Spring',
         'Sprout',
         'Sprouting',
-        ':green:'
+        ':green:',
+        'fide',
+        'filiz',
+        'genç',
+        'genç bitki',
+        'yeşil'
     ],
     '🌲': [
-        'Evergreen Tree',
+        'Yaprak dökmeyen ağaç',
         ':evergreen_tree:',
         'Fir Tree',
         'Pine Tree',
-        ':green:'
+        ':green:',
+        'ağaç',
+        'çam',
+        'noel ağacı',
+        'orman',
+        'yaprak dökmeyen',
+        'yeni yıl',
+        'yeşil'
     ],
     '🌳': [
-        'Deciduous Tree',
+        'Yaprak döken ağaç',
         ':deciduous_tree:',
         'Rounded Tree',
-        ':green:'
+        ':green:',
+        'ağaç',
+        'orman',
+        'yaprak döken',
+        'yeşil ağaç'
+    ],
+    '🪾': [
+        'Yapraksız ağaç',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'çorak',
+        'kış',
+        'kurak'
     ],
     '🌴': [
-        'Palm Tree',
+        'Palmiye ağacı',
         ':palm_tree:',
         'Coconut Tree',
-        ':green:'
+        ':green:',
+        'ağaç',
+        'palmiye',
+        'yaz',
+        'yeşil'
     ],
     '🎋': [
-        'Tanabata Tree',
+        'Tanabata ağacı',
         ':tanabata_tree:',
         'Tanabata',
-        'Wish Tree'
+        'Wish Tree',
+        'ağaç',
+        'ağaç ve kağıt şeritler',
+        'japon',
+        'kağıt şeritler',
+        'kutlama',
+        'Star Festivali'
     ],
     '🎍': [
-        'Pine Decoration',
+        'Çam süsleme',
         ':pine_decoration:',
         'Bamboo',
         'Kadomatsu',
-        'New Year Decoration'
+        'New Year Decoration',
+        'bambu',
+        'çam',
+        'Japon',
+        'kutlama',
+        'Yeni Yıl'
     ],
     '🌵': [
-        'Cactus',
+        'Kaktüs',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'bitki',
+        'çöl',
+        'diken'
     ],
     '🌾': [
-        'Sheaf of Rice',
+        'Pirinç bitkisi',
         ':sheaf_of_rice:',
         'Crop',
         'Farming',
         'Wheat',
-        'Ear of Rice'
+        'Ear of Rice',
+        'başak',
+        'pirinç',
+        'pirinç başağı'
     ],
     '🌿': [
-        'Herb',
+        'Ot',
         ':herb:',
         'Crop',
         'Plant',
-        ':green:'
+        ':green:',
+        'bitki',
+        'yaprak'
     ],
     '🍁': [
-        'Maple Leaf',
+        'Akçaağaç yaprağı',
         ':maple_leaf:',
         'Canada',
         'Canadian',
         'Maple',
-        ':brown:'
+        ':brown:',
+        'düşen yaprak',
+        'kırmızı yaprak',
+        'sarı yaprak',
+        'sonbahar',
+        'turuncu yaprak',
+        'yaprak'
     ],
     '🍂': [
-        'Fallen Leaf',
+        'Düşen yapraklar',
         ':fallen_leaf:',
         'Autumn Leaf',
         'Autumn Leaves',
         'Brown Leaves',
         'Fall Leaves',
         'Fallen Leaves',
-        ':brown:'
+        ':brown:',
+        'düşen',
+        'düşmüş',
+        'güz',
+        'sonbahar',
+        'yaprak',
+        'yapraklar'
     ],
     '🍃': [
-        'Leaf Fluttering in Wind',
+        'Rüzgardaki yaprak',
         ':leaf_fluttering_in_wind:',
         ':leaves:',
         'Green Leaves',
         'Spring',
-        ':green:'
+        ':green:',
+        'esen',
+        'rüzgar',
+        'yaprak'
     ],
     '🪴': [
-        'Potted Plant',
+        'Saksı bitkisi',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'bitki',
+        'çiçek',
+        'dekor',
+        'doğa',
+        'ev',
+        'ev bitkisi',
+        'saksı',
+        'yeşil',
+        'yetiştirme'
     ],
     '🪸': [
-        'Coral',
+        'Mercan',
         ':coral:',
-        'Climate change'
+        'Climate change',
+        'canlı',
+        'dalış',
+        'deniz',
+        'doğa',
+        'hayvan',
+        'iklim değişikliği',
+        'okyanus',
+        'resif',
+        'su altı'
     ],
     '🪷': [
-        'Lotus',
+        'Nilüfer',
         ':lotus:',
         'Purity',
         'Beauty',
         'Calmness',
-        'Serenity'
+        'Serenity',
+        'bitki',
+        'Budizm',
+        'çiçek',
+        'Hinduizm',
+        'huzur',
+        'lotus',
+        'namaste',
+        'saflık',
+        'sakin',
+        'yoga'
     ],
     '🪻': [
-        'Hyacinth',
+        'Sümbül',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'acı bakla',
+        'aslanağzı',
+        'bahar',
+        'bitki',
+        'çiçek',
+        'doğa',
+        'eflatun',
+        'lavanta',
+        'lila',
+        'lupin',
+        'mor'
     ],
     '🫛': [
-        'Pea Pod',
+        'Kabuklu bezelye',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'bakla',
+        'baklagil',
+        'barbunya',
+        'bezelye',
+        'edamame',
+        'fasulye',
+        'fasulye sırığı',
+        'kabuk',
+        'sebze',
+        'vejetaryen'
     ],
     '🫚': [
-        'Ginger root',
+        'Kök zencefil',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'baharat',
+        'bira',
+        'bitki',
+        'çeşni',
+        'doğal',
+        'kök',
+        'sağlık',
+        'şifalı',
+        'yiyecek',
+        'yumru',
+        'zencefil'
     ],
     '🔑': [
-        'Key',
+        'Anahtar',
         ':key:',
         'Gold Key',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'kilit',
+        'parola',
+        'şifre'
     ],
     '🗝️': [
-        'Old Key',
+        'Eski anahtar',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'anahtar',
+        'eski',
+        'ipucu',
+        'kilit'
     ],
     '🔨': [
-        'Hammer',
+        'Çekiç',
         ':hammer:',
         'Claw Hammer',
         'Handyman',
-        'Tool'
+        'Tool',
+        'araç'
     ],
     '⛏️': [
-        'Pick',
+        'Kazma',
         ':pick:',
-        'Pickaxe'
+        'Pickaxe',
+        'alet',
+        'maden'
     ],
     '🪓': [
-        'Axe',
+        'Balta',
         ':axe:',
-        'firefighter'
+        'firefighter',
+        'ağaç',
+        'kesme',
+        'kısa balta',
+        'odun',
+        'yarma'
     ],
     '🪚': [
-        'Carpentry Saw',
-        ':carpentry_saw:'
+        'Testere',
+        ':carpentry_saw:',
+        'alet',
+        'eşya',
+        'kereste',
+        'kesmek',
+        'marangoz',
+        'odun'
     ],
     '🪛': [
-        'Screwdriver',
-        ':screwdriver:'
+        'Tornavida',
+        ':screwdriver:',
+        'alet',
+        'düz uçlu',
+        'eşya',
+        'montaj',
+        'sıkıştırmak',
+        'sıkma',
+        'tamir',
+        'tamirci',
+        'usta',
+        'vida'
     ],
     '🪝': [
-        'Hook',
-        ':hook:'
+        'Çengel',
+        ':hook:',
+        'askı',
+        'asmak',
+        'çengellemek',
+        'eğri',
+        'eşya',
+        'kanca'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Lavabo pompası',
+        ':plunger:',
+        'açıcı',
+        'çekme',
+        'eşya',
+        'lavabo açıcı',
+        'pompa',
+        'tuvalet',
+        'vakum'
     ],
     '🪣': [
-        'Bucket',
-        ':bucket:'
+        'Kova',
+        ':bucket:',
+        'bakraç',
+        'eşya',
+        'fıçı',
+        'gerdel',
+        'kap',
+        'kepçe',
+        'sap',
+        'silmek',
+        'temizlik'
     ],
     '🔩': [
-        'Nut and Bolt',
+        'Somun ve vida',
         ':nut_and_bolt:',
         'Bolt',
         'Screw',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'araç',
+        'somun',
+        'vida'
     ],
     '🗜️': [
-        'Clamp',
+        'Mengene',
         ':clamp:',
         'Table Vice',
         'WinZip',
         'Compression',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'alet',
+        'sıkıştırma'
     ],
     '🔒': [
-        'Locked',
+        'Kilit',
         ':locked:',
         'Closed Lock',
-        'Padlock'
+        'Padlock',
+        'kapalı kilit'
     ],
     '🔓': [
-        'Unlocked',
+        'Açık kilit',
         ':unlocked:',
         'Open Padlock',
-        'Open Lock'
+        'Open Lock',
+        'açık',
+        'kilidini açma',
+        'kilit'
     ],
     '🔏': [
-        'Locked with Pen',
+        'Kilit ve kalem',
         ':locked_with_pen:',
         'Lock And Pen',
         'Lock With Fountain Pen',
-        'Lock with Ink Pen'
+        'Lock with Ink Pen',
+        'gizlilik',
+        'mürekkepli kalem',
+        'mürekkepli kalemli kilit'
     ],
     '🔐': [
-        'Locked with Key',
+        'Anahtarlı kapalı kilit',
         ':locked_with_key:',
-        'Closed Lock with Key'
+        'Closed Lock with Key',
+        'anahtarlı kilit',
+        'güvenli'
     ],
     '🗡️': [
-        'Dagger',
+        'Hançer',
         ':dagger:',
         'Knife Weapon',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bıçak',
+        'silah'
     ],
     '⚔️': [
-        'Crossed Swords',
+        'Çapraz kılıçlar',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'çapraz',
+        'çarpı',
+        'çatma',
+        'kılıç',
+        'silah'
     ],
     '🔫': [
-        'Pistol',
+        'Su tabancası',
         ':pistol:',
         'Gun',
         'Revolver',
         'Squirt Gun',
         'Water Gun',
-        'Water Pistol'
+        'Water Pistol',
+        'silah',
+        'tabanca'
     ],
     '🧰': [
-        'Toolbox',
+        'Alet çantası',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'alet',
+        'alet kutusu',
+        'çanta',
+        'ingiliz anahtarı',
+        'kırmızı',
+        'kutu',
+        'onarmak',
+        'sandık',
+        'tamir',
+        'tamirat',
+        'tamirci'
     ],
     '🧲': [
-        'Magnet',
+        'Mıknatıs',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'at nalı',
+        'çekim',
+        'çekmek',
+        'elektrik yükü',
+        'eş kutuplar',
+        'manyetik',
+        'pozitif negatif',
+        'zıt kutuplar'
     ],
     '💉': [
-        'Syringe',
+        'Şırınga',
         ':syringe:',
         'Blood Donation',
         'Blood Test',
@@ -10729,277 +18125,578 @@ emojis_language[lang][13] = {
         'Vaccination',
         'blood',
         'sick',
-        'ill'
+        'ill',
+        'doktor',
+        'iğne',
+        'ilaç'
     ],
     '🧬': [
-        'DNA',
+        'Dna',
         ':dna:',
-        'DNA Double Helix'
+        'DNA Double Helix',
+        'biyolog',
+        'biyoloji',
+        'evrim',
+        'gen',
+        'genetik',
+        'sarmal',
+        'yaşam'
     ],
     '🧪': [
-        'Test Tube',
+        'Deney tüpü',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'bilim',
+        'deney',
+        'kimya',
+        'kimyacı',
+        'laboratuvar'
     ],
     '🛏️': [
-        'Bed',
+        'Yatak',
         ':bed:',
-        'Bedroom'
+        'Bedroom',
+        'otel',
+        'uyku',
+        'uyuma'
     ],
     '🛋️': [
-        'Couch and Lamp',
+        'Kanepe ve lamba',
         ':couch_and_lamp:',
         'Lounge',
         'Settee',
-        'Sofa'
+        'Sofa',
+        'kanepe',
+        'koltuk',
+        'lamba',
+        'otel'
     ],
     '🪑': [
-        'Chair',
-        ':chair:'
+        'Sandalye',
+        ':chair:',
+        'iskemle',
+        'oturma'
     ],
     '🚪': [
-        'Door',
+        'Kapı',
         ':door:',
         'Doorway',
         'Front Door'
     ],
     '🪟': [
-        'Window',
-        ':window:'
+        'Pencere',
+        ':window:',
+        'cam',
+        'çerçeve',
+        'dışarı bakmak',
+        'eşya',
+        'izlemek',
+        'manzara',
+        'saydam',
+        'şeffaf',
+        'temiz hava'
     ],
     '🪜': [
-        'Ladder',
-        ':ladder:'
+        'Merdiven',
+        ':ladder:',
+        'adım',
+        'aşağı',
+        'ayaklı merdiven',
+        'basamak',
+        'çıkmak',
+        'eşya',
+        'tırmanış',
+        'tırmanmak',
+        'yukarı'
     ],
     '🪞': [
-        'Mirror',
-        ':mirror:'
+        'Ayna',
+        ':mirror:',
+        'eşya',
+        'görüntü',
+        'makyaj',
+        'reflektör',
+        'spekulum',
+        'yansıma',
+        'yansıtıcı'
     ],
     '🚽': [
-        'Toilet',
+        'Klozet',
         ':toilet:',
         'Bathroom',
         'Loo',
         'Restroom',
         'WC',
-        ':white:'
+        ':white:',
+        'alafranga tuvalet',
+        'tuvalet'
     ],
     '🚿': [
-        'Shower',
+        'Duş',
         ':shower:',
         'Shower Head',
-        ':shower:'
+        'su'
     ],
     '🛁': [
-        'Bathtub',
+        'Banyo küveti',
         ':bathtub:',
         'Bubble Bath',
-        ':shower:'
+        ':shower:',
+        'banyo',
+        'köpük',
+        'köpüklü banyo'
     ],
     '🧴': [
-        'Lotion Bottle',
-        ':location_bottle:'
+        'Losyon şişesi',
+        ':location_bottle:',
+        'güneş koruyucu',
+        'güneş kremi',
+        'krem',
+        'losyon',
+        'nemlendirici',
+        'saç kremi',
+        'şampuan',
+        'şampuan şişesi',
+        'şişe'
     ],
     '🧷': [
-        'Safety Pin',
+        'Çengelli iğne',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bebek bezi',
+        'çengel',
+        'çengelli',
+        'dikiş',
+        'iğne',
+        'iğne kancası',
+        'iğnelemek',
+        'kanca',
+        'punk rock',
+        'tutturmak'
     ],
     '🧺': [
-        'Basket',
+        'Sepet',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'çamaşır',
+        'çamaşır sepeti',
+        'çiftçilik',
+        'hasır',
+        'piknik',
+        'piknik sepeti'
     ],
     '🧻': [
-        'Roll of Paper',
+        'Kağıt rulosu',
         ':roll_of_paper:',
         'Toilet Paper',
-        ':white:'
+        ':white:',
+        'banyo',
+        'emici',
+        'havlu',
+        'kağıt',
+        'rulo',
+        'silmek',
+        'temizlik',
+        'tuvalet',
+        'tuvalet kağıdı'
     ],
     '🧼': [
-        'Bar of Soap',
+        'Sabun',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'banyo',
+        'banyo yapmak',
+        'el yıkamak',
+        'köpük',
+        'köpürmek',
+        'sabun köpüğü',
+        'sabunlamak',
+        'temiz',
+        'temizlik',
+        'yıkamak',
+        'yıkanmak'
     ],
     '🧽': [
-        'Sponge',
+        'Sünger',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'banyo',
+        'banyo yapmak',
+        'emici',
+        'emmek',
+        'gözenek',
+        'gözenekli',
+        'keselemek',
+        'köpürtmek',
+        'temizlik',
+        'yıkamak',
+        'yıkanmak'
     ],
     '🧯': [
-        'Fire Extinguisher',
+        'Yangın söndürücü',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'ateş',
+        'söndürme',
+        'söndürmek',
+        'yangın',
+        'yangın tüpü'
     ],
     '🚬': [
-        'Cigarette',
+        'Sigara',
         ':cigarette:',
-        'Smoke Symbol'
+        'Smoke Symbol',
+        'duman',
+        'işaret',
+        'sigara içilebilir',
+        'sigara içme',
+        'sigara içme işareti'
     ],
     '⚰️': [
-        'Coffin',
+        'Tabut',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'cenaze',
+        'ölüm'
     ],
     '⚱️': [
-        'Funeral Urn',
+        'Kül kavanozu',
         ':funeral_urn:',
-        'Vase'
+        'Vase',
+        'cenaze',
+        'kül',
+        'ölüm',
+        'vazo'
     ],
     '🛡️': [
-        'Shield',
-        ':shield:'
+        'Kalkan',
+        ':shield:',
+        'silah'
     ],
     '⚙️': [
-        'Gear',
+        'Dişli',
         ':gear:',
         'Settings',
         'Options',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'alet'
+    ],
+    '⚒️': [
+        'Çekiç ve kazma',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'alet',
+        'çekiç',
+        'inşaat',
+        'kazma'
+    ],
+    '🛠️': [
+        'Çekiç ve somun anahtarı',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'alet',
+        'çekiç',
+        'çekiç ve ingiliz anahtarı',
+        'ingiliz anahtarı'
+    ],
+    '🔧': [
+        'Somun anahtarı',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'araç',
+        'ingiliz anahtarı'
+    ],
+    '📒': [
+        'Resmi defter',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'not defteri'
+    ],
+    '💹': [
+        'Yen simgeli artış grafiği',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'banka',
+        'grafik',
+        'para',
+        'piyasa',
+        'yukarı giden grafik',
+        'yukarı yönlü'
+    ],
+    '✉️': [
+        'Zarf',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'e-posta',
+        'mektup'
+    ],
+    '🗒️': [
+        'Spiral not defteri',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'defter',
+        'not'
     ],
     '⚖️': [
-        'Balance Scale',
+        'Terazi',
         ':balance_scale:',
-        'Scales of Justice'
+        'Scales of Justice',
+        'adalet',
+        'ağırlık',
+        'alet',
+        'burç',
+        'denge',
+        'ölçek'
     ],
     '⛓️': [
-        'Chains',
+        'Zincir',
         ':chains:'
     ],
     '🔗': [
-        'Link',
+        'Bağlantı işareti',
         ':link:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bağlantılar',
+        'iki halka'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Zincirleri kırmak',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'kelepçe',
+        'kırık zincir',
+        'kırmak',
+        'özgürlük',
+        'patlama',
+        'zincir',
+        'zincirler'
     ],
     '💀': [
-        'Skull',
+        'Kafatası',
         ':skull:',
         'Death',
         'Grey Skull',
         'Skeleton',
-        ':white:'
+        ':white:',
+        'cadılar bayramı',
+        'canavar',
+        'iskelet',
+        'masal',
+        'ölüm',
+        'yüz'
     ],
     '☠️': [
-        'Skull and Crossbones',
+        'Kuru kafa',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'canavar',
+        'iskelet',
+        'kemik',
+        'ölüm',
+        'tehlike',
+        'yüz'
     ],
     '🎡': [
-        'Ferris Wheel',
+        'Dönme dolap',
         ':ferris_wheel:',
         'Big Wheel',
         'Fairgroundl',
-        'Observation Wheel'
+        'Observation Wheel',
+        'dolap',
+        'dönme',
+        'eğlence',
+        'eğlence parkı',
+        'lunapark'
     ],
     '⛽': [
-        'Fuel Pump',
+        'Akaryakıt istasyonu',
         'fuel_pump:',
         'Oil',
         'Petrol',
         'Gas',
-        ':red:'
+        ':red:',
+        'benzin',
+        'benzin istasyonu',
+        'benzinci',
+        'gaz',
+        'istasyon',
+        'pompa',
+        'yakıt',
+        'yakıt pompası'
     ],
     '🚨': [
-        'Police Cars Revolving Light',
+        'Polis lambası',
         ':rotating_light:',
         ':police_police_car:',
         'Emergency Light',
         'Flashing Light',
         'Siren',
-        ':red:'
+        ':red:',
+        'alarm',
+        'araba',
+        'polis arabası',
+        'polis tepe lambası',
+        'tepe lambası'
     ],
     '🚥': [
-        'Horizontal Traffic Light',
+        'Yatay trafik ışıkları',
         ':horizontal_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'ışık',
+        'trafik',
+        'trafik lambası',
+        'trafik sinyalleri',
+        'yatay trafik ışığı'
     ],
     '🚦': [
-        'Vertical Traffic Light',
+        'Dikey trafik ışıkları',
         ':vertical_traffic_light:',
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'dikey trafik ışığı',
+        'ışık',
+        'trafik',
+        'trafik ışıkları',
+        'trafik lambası',
+        'trafik sinyalleri'
     ],
     '⚓': [
-        'Admiralty Pattern Anchor',
+        'Çıpa',
         ':anchor:',
-        'Fisherman'
+        'Fisherman',
+        'çapa',
+        'denizci',
+        'denizcilik',
+        'gemi',
+        'işaret',
+        'tekne'
     ],
     '🚧': [
-        'Construction Sign',
+        'Inşaat',
         ':construction_sign:',
         'Black And Yellow Striped Sign',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'inşaat işareti',
+        'işaret'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Paraşüt',
+        ':parachute:',
+        'delta kanat',
+        'deniz paraşütü',
+        'paraşütle atlama'
     ],
     '💺': [
-        'Seat',
+        'Koltuk',
         ':seat:',
-        'Bus Airplane Train Aeroplane'
+        'Bus Airplane Train Aeroplane',
+        'sandalye'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Halkalı gezegen',
+        ':saturn:',
+        'satürn'
     ],
     '🎆': [
-        'Fireworks',
+        'Havai fişek',
         ':fireworks:',
-        'Explosion'
+        'Explosion',
+        'eğlence',
+        'ışık',
+        'kutlama'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Fişek',
         ':senko_hanabi:',
-        'Firework Sparkler'
+        'Firework Sparkler',
+        'havai fişek',
+        'kıvılcım',
+        'kutlama',
+        'patlama'
     ],
     '💷': [
-        'Pound Banknote',
+        'Sterlin banknot',
         ':pound:',
         ':pound_banknote:',
         '£20 Note',
         'Twenty Quid Note',
         'Banknote with Pound Sign',
         ':purple:',
-        'Money'
+        'Money',
+        'banknot',
+        'döviz',
+        'para',
+        'sterlin'
     ],
     '💶': [
-        'Euro Banknote',
+        'Euro banknot',
         ':euro:',
         ':euro_banknote:',
         '€100 Note',
         'Banknote with Euro Sign',
         ':blue:',
-        'Money'
+        'Money',
+        'avro',
+        'banknot',
+        'döviz',
+        'euro',
+        'fatura',
+        'para'
     ],
     '💵': [
-        'Dollar Banknote',
+        'Dolar banknot',
         ':dollar:',
         ':dollar_banknote:',
         '$1 Note',
@@ -11007,129 +18704,219 @@ emojis_language[lang][13] = {
         'Dollar Bill',
         'American Dollar',
         ':green:',
-        'Money'
+        'Money',
+        'banknot',
+        'dolar',
+        'döviz',
+        'fatura',
+        'para'
     ],
     '💴': [
-        'Yen Banknote',
+        'Yen banknot',
         ':yen:',
         ':yen_banknote:',
         '¥1000 Note',
         'Yen Note',
         'Banknote with Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'banknot',
+        'döviz',
+        'para',
+        'yen'
     ],
     '⛺': [
-        'Camping Tent',
-        ':camping_tent:'
+        'Çadır',
+        ':camping_tent:',
+        'kamp',
+        'kamp yeri'
     ],
     '⛲': [
-        'Fountain',
+        'Fıskiye',
         ':fountain:',
         'Water Feature',
         'Water Fountain',
-        'Park'
+        'Park',
+        'çeşme',
+        'süs havuzu'
     ],
     '💰': [
-        'Money Bag',
+        'Para torbası',
         ':money_bag:',
         'Moneybags',
         'Rich',
-        '$'
+        '$',
+        'çanta',
+        'dolar çantası',
+        'para',
+        'para çuvalı',
+        'zengin'
+    ],
+    '🪎': [
+        'Hazine sandığı',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'altın',
+        'değerli',
+        'ganimet',
+        'gümüş',
+        'mücevher',
+        'ödül',
+        'para',
+        'zenginlik'
     ],
     '💸': [
-        'Money with Wings',
+        'Kanatlı para',
         ':money_with_wings:',
         'Flying Money',
-        ' Losing Money'
+        ' Losing Money',
+        'banka',
+        'banknot',
+        'para',
+        'uçan banknot'
     ],
     '🏷️': [
-        'Label Tag',
+        'Etiket',
         ':label_tag:'
     ],
     '🔖': [
-        'Bookmark',
+        'Yer işareti',
         ':bookmark:',
         'Price Tag',
-        'Tag'
+        'Tag',
+        'defter',
+        'işaret',
+        'kitap',
+        'not'
     ],
     '📑': [
-        'Bookmark Tabs',
+        'Sayfa ayraçları',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'ayraçlar',
+        'işaretçi',
+        'sayfa işareti'
     ],
     '📯': [
-        'Postal Horn',
+        'Posta klaksonu',
         ':postal_horn:',
         'Bugle',
-        'French Horn'
+        'French Horn',
+        'borozan',
+        'klakson',
+        'posta'
     ],
     '🪁': [
-        'Kite',
+        'Uçurtma',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'süzülme',
+        'uçma'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Yoyo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'inip çıkma',
+        'oyuncak'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Konfeti',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'konfeti topu',
+        'kutlama',
+        'top'
     ],
     '🎉': [
-        'Party Popper',
+        'Parti konfetisi',
         ':party_popper:',
         'Celebration',
-        'Party Hat'
+        'Party Hat',
+        'harika',
+        'konfeti',
+        'kutlama',
+        'parti',
+        'tebrikler'
     ],
     '🎈': [
-        'Balloon',
+        'Balon',
         ':balloon:',
         'Party',
         'Red Balloon',
-        ':red:'
+        ':red:',
+        'doğumgünü',
+        'kırmızı balon',
+        'kutlama',
+        'parti'
     ],
     '🌡️': [
-        'Thermometer',
+        'Termometre',
         ':thermometer:',
         'Hot Weather',
         'Temperature',
-        ':red:'
+        ':red:',
+        'derece',
+        'hava durumu'
     ],
     '🛢️': [
-        'Oil Drum',
-        ':oil_drum:'
+        'Petrol varili',
+        ':oil_drum:',
+        'benzin',
+        'benzin fıçısı',
+        'fıçı',
+        'petrol',
+        'varil'
     ],
     '💣': [
-        'Bomb',
+        'Bomba',
         ':bomb:',
-        'boom'
+        'boom',
+        'çizgi roman',
+        'duygu'
     ],
     '🔪': [
-        'Kitchen Knife',
+        'Mutfak bıçağı',
         ':kitchen_knife:',
         'Knife',
         'Butchers Knife',
-        'Hocho'
+        'Hocho',
+        'bıçak'
     ],
     '🏺': [
-        'Amphora',
+        'Amfora',
         ':amphora:',
         'Jar',
-        'Vase'
+        'Vase',
+        'alet',
+        'antika',
+        'içecek',
+        'kap',
+        'silah'
     ],
     '🗺️': [
         'Dünya Haritası',
-        ':world_map:'
+        ':world_map:',
+        'dünya',
+        'harita'
     ],
     '🎼': [
         'Müzik Notası',
         ':musical_score:',
         'Sheet Music',
-        'Treble Clef'
+        'Treble Clef',
+        'müzik',
+        'müzik partisyonu',
+        'partisyon',
+        'sol anahtarı'
     ],
     '🎬': [
         'Klaket Tahtası',
@@ -11137,74 +18924,194 @@ emojis_language[lang][13] = {
         'Cut',
         'Action',
         'Director',
-        'Film Slate'
+        'Film Slate',
+        'eğlence',
+        'film',
+        'film tahtası',
+        'tahta'
     ],
     '🎻': [
         'Keman',
         ':violin:',
         'String Quartet',
-        'Worlds Smallest Violin'
+        'Worlds Smallest Violin',
+        'alet',
+        'müzik',
+        'müzik aleti'
     ],
     '🎺': [
         'Trompet',
         ':trumpet:',
         'Horn',
-        'Jazz'
+        'Jazz',
+        'alet',
+        'müzik',
+        'müzik aleti'
+    ],
+    '🪊': [
+        'Trombon',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'bakır',
+        'çalgı',
+        'caz',
+        'enstrüman',
+        'hüzünlü',
+        'müzik',
+        'sürgü',
+        'üzgün'
     ],
     '🎸': [
         'Gitar',
         ':guitar:',
         'Acoustic Guitar',
         'Bass Guitar',
-        'Electric Guitar'
+        'Electric Guitar',
+        'alet',
+        'elektrik gitar',
+        'müzik',
+        'müzik aleti'
     ],
     '🎷': [
         'Saksafon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'alet',
+        'müzik',
+        'müzik aleti'
     ],
     '🥁': [
         'Davul',
         ':drum:',
-        'Drum with Drumsticks'
+        'Drum with Drumsticks',
+        'bateri',
+        'müzik',
+        'ramazan davulu',
+        'tokmak'
     ],
     '🎹': [
         'Piyano',
         ':piano:',
         'Musical Keyboard',
         ':white:',
-        ':black:'
+        ':black:',
+        'alet',
+        'klavye',
+        'müzik',
+        'müzik aleti',
+        'müzik klavyesi'
     ],
     '🪕': [
         'Banjo',
-        ':banjo:'
+        ':banjo:',
+        'müzik',
+        'yaylı'
     ],
     '🪗': [
         'Akordeon',
-        ':accordion:'
+        ':accordion:',
+        'akordiyon',
+        'armonika',
+        'çalmak',
+        'enstrüman',
+        'eşya',
+        'körük',
+        'müzik',
+        'müzik aleti',
+        'tuş'
     ],
     '🪘': [
         'Uzun Davul',
-        ':long_drum:'
+        ':long_drum:',
+        'conga',
+        'davul',
+        'davul çalmak',
+        'enstrüman',
+        'eşya',
+        'müzik aleti',
+        'perküsyon',
+        'ritim',
+        'ritm',
+        'tempo',
+        'tumba',
+        'vurmak',
+        'vuruş'
+    ],
+    '🪉': [
+        'Arp',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'aşk',
+        'enstrüman',
+        'eros',
+        'müzik',
+        'orkestra'
+    ],
+    '🫈': [
+        'Tüylü yaratık',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'dev',
+        'efsanevi yaratık',
+        'koca ayak',
+        'orman',
+        'tüylü'
     ],
     '🎨': [
         'Sanatçı Paleti',
         ':artist_palette:',
         'Art',
-        'Painting'
+        'Painting',
+        'boya',
+        'boya paleti',
+        'palet',
+        'ressam',
+        'sanat',
+        'sanatçı'
     ],
     '🧩': [
         'Bulmaca Parçası',
         ':puzzle_piece:',
         'Jigsaw Puzzle Piece',
-        ':green:'
+        ':green:',
+        'bulmaca',
+        'ipucu',
+        'karmaşık',
+        'kenetleme',
+        'oyun',
+        'parça',
+        'puzzle',
+        'yap boz',
+        'yapboz',
+        'yapboz parçası'
     ],
     '🎲': [
         'Oyun Zarı',
         ':game_die:',
         'Dice',
-        ':white:'
+        ':white:',
+        'oyun',
+        'tavla',
+        'zar'
     ],
     '🎭': [
         'Performans Sanatları',
@@ -11214,7 +19121,13 @@ emojis_language[lang][13] = {
         'Drama Masks',
         'Greek Theatre Masks',
         'Tragedy and Comedy Masks',
-        'Venice'
+        'Venice',
+        'eğlence',
+        'performans',
+        'performans sanatı',
+        'sahne sanatları',
+        'sanat',
+        'tiyatro'
     ],
     '🔍': [
         'Sola Eğilmiş Büyüteç',
@@ -11224,7 +19137,13 @@ emojis_language[lang][13] = {
         'Search Icon',
         'Left-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'arama',
+        'büyüteç',
+        'cam',
+        'sola dönük büyüteç',
+        'solu gösteren',
+        'solu gösteren büyüteç'
     ],
     '🔎': [
         'Sağa Eğilmiş Büyüteç',
@@ -11234,7 +19153,13 @@ emojis_language[lang][13] = {
         'Search Icon',
         'Right-Pointing Magnifying Glass',
         'Find',
-        ':transparent:'
+        ':transparent:',
+        'arama',
+        'büyüteç',
+        'cam',
+        'sağa dönük büyüteç',
+        'sağı gösteren',
+        'sağı gösteren büyüteç'
     ],
     '⌛': [
         'Tamamlanmış Kum Saati',
@@ -11246,7 +19171,9 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'kum',
+        'kum saati'
     ],
     '⏳': [
         'Tamamlanmamış Kum Saati',
@@ -11257,16 +19184,24 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'akan kum saati',
+        'kum akan kum saati',
+        'kum saati',
+        'sayaç',
+        'zamanlayıcı'
     ],
     '🕐': [
-        'One OClock',
+        'Saat 1',
         ':clock1:',
         ':one_oclock:',
         'Clock Face One OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1:00',
+        'bir',
+        'saat'
     ],
     '🕜': [
         'Bir Buçuğu Gösteren Saat',
@@ -11274,16 +19209,22 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1:30',
+        'bir buçuk',
+        'saat'
     ],
     '🕑': [
-        'Two OClock',
+        'Saat 2',
         ':clock2:',
         ':two_oclock:',
         'Clock Face Two OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2:00',
+        'iki',
+        'saat'
     ],
     '🕝': [
         'İki Buçuğu Gösteren Saat',
@@ -11291,16 +19232,22 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '2:30',
+        'iki buçuk',
+        'saat'
     ],
     '🕒': [
-        'Three OClock',
+        'Saat 3',
         ':clock3:',
         ':three_oclock:',
         'Clock Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3:00',
+        'saat',
+        'üç'
     ],
     '🕞': [
         'Üç Buçuğu Gösteren Saat',
@@ -11308,16 +19255,22 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '3:30',
+        'saat',
+        'üç buçuk'
     ],
     '🕓': [
-        'Four OClock',
+        'Saat 4',
         ':clock4:',
         ':four_oclock:',
         'Clock Face Four OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '4:00',
+        'dört',
+        'saat'
     ],
     '🕟': [
         'Dört Buçuğu Gösteren Saat',
@@ -11325,16 +19278,22 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '4:30',
+        'dört buçuk',
+        'saat'
     ],
     '🕔': [
-        'Five OClock',
+        'Saat 5',
         ':clock5:',
         ':five_oclock:',
         'Clock Face Five OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '5:00',
+        'beş',
+        'saat'
     ],
     '🕠': [
         'Beş Buçuğu Gösteren Saat',
@@ -11342,16 +19301,22 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '5:30',
+        'beş buçuk',
+        'saat'
     ],
     '🕕': [
-        'Six OClock',
+        'Saat 6',
         ':clock6:',
         ':size_oclock:',
         'Clock Face Six OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '6:00',
+        'altı',
+        'saat'
     ],
     '🕡': [
         'Altı Buçuğu Gösteren Saat',
@@ -11359,16 +19324,22 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '6:30',
+        'altı buçuk',
+        'saat'
     ],
     '🕖': [
-        'Seven OClock',
+        'Saat 7',
         ':clock7:',
         ':seven_oclock:',
         'Clock Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '7:00',
+        'saat',
+        'yedi'
     ],
     '🕢': [
         'Yedi Buçuğu Gösteren Saat',
@@ -11376,16 +19347,22 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '7:30',
+        'saat',
+        'yedi buçuk'
     ],
     '🕗': [
-        'Eight OClock',
+        'Saat 8',
         ':clock8:',
         ':eight_oclock:',
         'Clock Face Eight OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '8:00',
+        'saat',
+        'sekiz'
     ],
     '🕣': [
         'Sekiz Buçuğu Gösteren Saat',
@@ -11393,16 +19370,22 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '8:30',
+        'saat',
+        'sekiz buçuk'
     ],
     '🕘': [
-        'Nine OClock',
+        'Saat 9',
         ':clock9:',
         ':nine_clock:',
         'Clock Face Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '9:00',
+        'dokuz',
+        'saat'
     ],
     '🕤': [
         'Dokuz Buçuğu Gösteren Saat',
@@ -11410,16 +19393,22 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '9:30',
+        'dokuz buçuk',
+        'saat'
     ],
     '🕙': [
-        'Ten OClock',
+        'Saat 10',
         ':clock10:',
         ':ten_oclock:',
         'Clock Face Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10:00',
+        'on',
+        'saat'
     ],
     '🕥': [
         'On Buçuğu Gösteren Saat',
@@ -11427,16 +19416,22 @@ emojis_language[lang][13] = {
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10:30',
+        'on buçuk',
+        'saat'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Saat 11',
         ':click11:',
         ':eleven_oclock:',
         'Clock Face Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:00',
+        'on bir',
+        'saat'
     ],
     '🕦': [
         'On Bir Buçuğu Gösteren Saat',
@@ -11444,16 +19439,22 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:30',
+        'on bir buçuk',
+        'saat'
     ],
     '🕛': [
-        'Twelve OClock',
+        'Saat 12',
         ':clock12:',
         ':twelve_oclock:',
         'Clock Face Twelve OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12:00',
+        'on iki',
+        'saat'
     ],
     '🕧': [
         'On İki Buçuğu Gösteren Saat',
@@ -11461,14 +19462,23 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12:30',
+        'on iki buçuk',
+        'on iki otuz',
+        'saat',
+        'yarım'
     ],
     '♨️': [
         'Kaplıcalar',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'hamam',
+        'ılıca',
+        'kaplıca',
+        'sıcak'
     ],
     '💈': [
         'Berber Direği',
@@ -11477,20 +19487,51 @@ emojis_language[lang][13] = {
         'Barbers Stripes',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'berber',
+        'berber dükkanı',
+        'berber işareti',
+        'işaret'
     ],
     '🎪': [
         'Sirk Çadırı',
         ':circus_tent:',
         'Big Top',
-        'Circus'
+        'Circus',
+        'çadır',
+        'eğlence',
+        'sirk'
     ],
     '💢': [
         'Kızgınlık Sembolü',
         ':anger_symbol:',
         'Anger Sign',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'çizgi roman',
+        'duygu',
+        'öfke',
+        'öfke işareti',
+        'öfke simgesi',
+        'öfkeli'
+    ],
+    '🫯': [
+        'Dövüş bulutu',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'anlaşmazlık',
+        'arbede',
+        'çekişme',
+        'dövüş',
+        'güreş',
+        'kavga',
+        'tartışma'
     ],
     '🗯️': [
         'Sağ Kızgın Konuşma Balonu',
@@ -11498,12 +19539,18 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Angry Speech Bubble',
-        ':white:'
+        ':white:',
+        'balon',
+        'kızgın',
+        'öfke',
+        'sağ öfke balonu'
     ],
     '🗨️': [
-        'Left Speech Bubble',
+        'Sol konuşma balonu',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'diyalog',
+        'konuşma'
     ],
     '💊': [
         'Hap',
@@ -11514,35 +19561,50 @@ emojis_language[lang][13] = {
         'Sick',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'doktor',
+        'ilaç'
     ],
     '🎎': [
         'Oyuncak Bebekler',
         ':dolls:',
         'Hinamatsuri',
         'Imperial Dolls',
-        'Japanese Dolls'
+        'Japanese Dolls',
+        'Bebek Festivali',
+        'festival',
+        'Japon',
+        'japon oyuncak bebekleri',
+        'kutlama'
     ],
     '🎏': [
         'Sazan Flama',
         ':carp_streamer:',
         'Fish Flag',
         'Koinobori',
-        'Wind Socks'
+        'Wind Socks',
+        'flama',
+        'kutlama',
+        'sazan şekilli flama'
     ],
     '🎐': [
         'Rüzgar Çanı',
         ':wind_chime:',
         'Furin',
         'Jellyfish',
-        'Wind Bell'
+        'Wind Bell',
+        'çan'
     ],
     '🎀': [
         'Kurdele Fiyongu',
         ':ribbon_bow:',
         'Pink Bow',
         'Bow',
-        ':pink:'
+        ':pink:',
+        'kız',
+        'kurdele',
+        'kutlama',
+        'pembe kurdele'
     ],
     '🎁': [
         'Hediye Paketi',
@@ -11552,31 +19614,46 @@ emojis_language[lang][13] = {
         'Gift',
         'Gift Box',
         'Present',
-        'Wrapped Present'
+        'Wrapped Present',
+        'doğum günü',
+        'hediye',
+        'kutlama',
+        'paketlenmiş hediye',
+        'paketli'
     ],
     '🎫': [
         'Bilet',
         ':ticket:',
         'Ticket Stub',
-        'World Tour Ticket'
+        'World Tour Ticket',
+        'eğlence',
+        'giriş'
     ],
     '🃏': [
         'Joker',
         ':joker:',
         'Joker Card',
-        'Playing Card Black Joker'
+        'Playing Card Black Joker',
+        'iskambil kartı',
+        'kart'
     ],
     '💡': [
         'Ampul',
         ':light_bulb:',
         'Idea',
-        'Electric Light Bulb'
+        'Electric Light Bulb',
+        'bir fikrim var',
+        'çizgi roman',
+        'elektrik',
+        'ışık'
     ],
     '🔦': [
         'El Feneri',
         ':flashlight:',
         'Torch',
-        'Electric Torch'
+        'Electric Torch',
+        'elektrik',
+        'ışık'
     ],
     '🏮': [
         'Kırmızı Kağıt Fener',
@@ -11587,75 +19664,116 @@ emojis_language[lang][13] = {
         'Japanese Lantern',
         'Red Lantern',
         'Izakaya Lantern',
-        ':red:'
+        ':red:',
+        'bar',
+        'fener',
+        'izakaya',
+        'kırmızı',
+        'restoran'
     ],
     '📦': [
         'Paket',
         ':package:',
         'Box',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'kutu',
+        'posta'
     ],
     '📇': [
         'Dizin Kartı',
         ':card_index:',
         'Rolodex',
         'System Card',
-        'Card Index'
+        'Card Index',
+        'dizin',
+        'kart dizini',
+        'rolodeks'
     ],
     '🕳️': [
         'Delik',
         ':hole:',
-        ':black:'
+        ':black:',
+        'çukur'
     ],
     '👁️‍🗨️': [
         'Görgü Tanığıyım',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Eye in Speech Bubble'
+        'Eye in Speech Bubble',
+        'göz',
+        'göz boncuğu',
+        'konuşma balonu',
+        'konuşma balonunda göz',
+        'nazar',
+        'tanıklık'
     ],
     '⚜️': [
         'Zambak Şeklinde Arma',
         ':fleur_de_lis:',
         'Scouts',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'fleur-de-lis',
+        'zambak'
     ],
     '⚗️': [
         'İmbik',
-        ':alembic:'
+        ':alembic:',
+        'alet',
+        'damıtıcı',
+        'imbik',
+        'kimya'
     ],
     '🕯️': [
         'Mum',
         ':candle:',
-        ':white:'
+        ':white:',
+        'ışık'
     ],
     '🖼️': [
         'Çerçeveli Resim',
         ':framed_picture:',
         'Painting',
         'Picture Frame',
-        'Frame with Picture'
+        'Frame with Picture',
+        'çerçeve',
+        'müze',
+        'resim',
+        'resimli çerçeve',
+        'sanat',
+        'yağlı boya'
     ],
     '🛍️': [
         'Alışveriş Çantaları',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'alışveriş',
+        'alışveriş çantası',
+        'çanta',
+        'hediye',
+        'otel',
+        'paket'
     ],
     '🛒': [
-        'Shopping Cart',
+        'Alışveriş arabası',
         ':shopping_cart:',
         'Shopping Trolley',
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'alışveriş',
+        'araba',
+        'pazar arabası'
     ],
     '🎟️': [
         'Giriş Bileti',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'bilet',
+        'giriş'
     ],
     '🛎️': [
         'Belboy Zili',
@@ -11663,21 +19781,45 @@ emojis_language[lang][13] = {
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'çan',
+        'otel',
+        'resepsiyon zili',
+        'zil'
     ],
     '🧾': [
         'Fiş',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'belge',
+        'defter tutma',
+        'dekont',
+        'ekstre',
+        'evrak',
+        'fatura',
+        'hesap',
+        'kanıt',
+        'maliye',
+        'muhasebe',
+        'senet'
     ],
     '🧮': [
         'Abaküs',
-        ':abacus:'
+        ':abacus:',
+        'çocuk',
+        'hesap',
+        'hesaplama',
+        'renkli abaküs'
     ],
     '🧫': [
         'Petri Kabı',
-        ':petri_dish:'
+        ':petri_dish:',
+        'bakteri',
+        'biyolog',
+        'biyoloji',
+        'kültür',
+        'laboratuvar'
     ],
     '🧹': [
         'Süpürge',
@@ -11686,7 +19828,15 @@ emojis_language[lang][13] = {
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'büyücü',
+        'cadı',
+        'ev işi',
+        'harry potter',
+        'süpürme',
+        'süpürmek',
+        'temizlik',
+        'uçmak'
     ],
     '🎰': [
         'Kumar Makinesi',
@@ -11694,7 +19844,11 @@ emojis_language[lang][13] = {
         'Casino',
         'Fruit Machine',
         'Gambling',
-        'Poker Machine'
+        'Poker Machine',
+        'kollu makina',
+        'kumar',
+        'oyun',
+        'şans oyunu'
     ],
     '🦽': [
         'Manuel Tekerlekli Sandalye',
@@ -11703,7 +19857,9 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'erişilebilirlik',
+        'tekerlekli sandalye'
     ],
     '🦼': [
         'Motorlu Tekerlekli Sandalye',
@@ -11712,56 +19868,124 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'akülü tekerlekli sandalye',
+        'elektrikli tekerlekli sandalye',
+        'erişilebilirlik'
     ],
     '🪔': [
-        'Diya Lamp',
-        ':diya_lamp:'
+        'Diya lamba',
+        ':diya_lamp:',
+        'diya',
+        'lamba',
+        'yağ'
     ],
     '🦯': [
         'Beyaz Baston',
-        ':whie_cane:'
+        ':whie_cane:',
+        'erişilebilirlik',
+        'görme engelli',
+        'görme engelli bastonu'
     ],
     '🩸': [
         'Kan Damlası',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'âdet',
+        'aybaşı',
+        'ilaç',
+        'kan bağışı',
+        'mens',
+        'menstrüasyon',
+        'regl',
+        'tıp',
+        'yaralanma'
     ],
     '🩹': [
         'Yara Bandı',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'bandaj',
+        'bant',
+        'yapışkanlı bandaj'
     ],
     '🩺': [
         'Stetoskop',
-        ':stethoscope:'
+        ':stethoscope:',
+        'doktor',
+        'kalp',
+        'tıp'
     ],
     '🪶': [
         'Tüy',
         ':feather:',
-        'Animal'
+        'Animal',
+        'gıdıklamak',
+        'hafif',
+        'hayvan',
+        'kuş',
+        'kuş tüyü',
+        'tüylü',
+        'uçma'
     ],
     '🪤': [
         'Fare Kapanı',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'eşya',
+        'fare',
+        'kapan',
+        'kıskaç',
+        'kıstırmak',
+        'peynir',
+        'tuzak',
+        'yem'
     ],
     '🫖': [
         'Demlik',
-        ':teapot:'
+        ':teapot:',
+        'çay',
+        'çay demlemek',
+        'çaydanlık',
+        'demleme',
+        'içecek'
     ],
     '🪨': [
         'Taş',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ağır',
+        'büyük kaya',
+        'çakıl',
+        'katı',
+        'kaya',
+        'kayalık',
+        'sert',
+        'seyahat'
     ],
     '🪵': [
         'Odun',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'ağaç',
+        'ahşap',
+        'kereste',
+        'kütük',
+        'seyahat',
+        'tomruk'
     ],
     '🪄': [
         'Sihirli Değnek',
-        ':magin_wand:'
+        ':magin_wand:',
+        'aktivite',
+        'asa',
+        'büyü',
+        'büyücü',
+        'cadı',
+        'değnek',
+        'etkinlik',
+        'sihir',
+        'sihirbaz',
+        'sihirli asa'
     ],
     '🔮': [
         'Kristal Küre',
@@ -11770,69 +19994,184 @@ emojis_language[lang][13] = {
         'Fortune Teller',
         'Psychic',
         'Purple Crystal',
-        ':purple:'
+        ':purple:',
+        'fal',
+        'fal bakma',
+        'kristal',
+        'küre'
     ],
     '🪅': [
-        'Piñata',
+        'Pinyata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'aktivite',
+        'cinco de mayo',
+        'etkinlik',
+        'kutlama',
+        'meksika',
+        'parti',
+        'pinata',
+        'şapka',
+        'şeker'
     ],
     '🪆': [
         'İç İçe Geçen Oyuncak Bebek',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'aktivite',
+        'babuşka',
+        'bebek',
+        'bebekler',
+        'etkinlik',
+        'iç içe',
+        'matruşka',
+        'matruşka bebekleri',
+        'oyuncak',
+        'rus',
+        'Rusya'
     ],
     '🪡': [
         'Dikiş İğnesi',
-        ':swing_needle:'
+        ':swing_needle:',
+        'aktivite',
+        'dikiş',
+        'dikiş iğnesi',
+        'dikme',
+        'etkinlik',
+        'iğne',
+        'iplik',
+        'nakış',
+        'sökük',
+        'terzi'
     ],
     '🪢': [
         'Düğüm',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'aktivite',
+        'bağ',
+        'bağlama',
+        'bağlı',
+        'denizci düğümü',
+        'dolaşık',
+        'halat',
+        'sicim'
     ],
     '🪙': [
         'Madeni Para',
-        ':coin:'
+        ':coin:',
+        'altın',
+        'avro',
+        'bozuk para',
+        'dolar',
+        'gümüş',
+        'hazine',
+        'jeton',
+        'metal',
+        'para',
+        'sikke',
+        'zengin'
     ],
     '🪃': [
         'Bumerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'aborjin',
+        'atmak',
+        'boomerang',
+        'eşya',
+        'fırlatmak',
+        'geri gelmek',
+        'geri tepme',
+        'oyun',
+        'sekme',
+        'silah',
+        'tepki'
     ],
     '🪥': [
         'Diş Fırçası',
-        ':toothbrush:'
+        ':toothbrush:',
+        'ağız',
+        'banyo',
+        'dental',
+        'diş',
+        'eşya',
+        'fırça',
+        'hijyen',
+        'lavabo',
+        'oral hijyen',
+        'temizlik'
     ],
     '🪦': [
         'Mezar Taşı',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cenaze',
+        'defin',
+        'defnetmek',
+        'eşya',
+        'huzur içinde uyu',
+        'huzur içinde yat',
+        'mezar',
+        'mezarlık',
+        'nur içinde yat',
+        'ölüm'
     ],
     '🪧': [
         'Pankart',
-        ':placard:'
+        ':placard:',
+        'bildiri',
+        'döviz',
+        'eşya',
+        'gösteri',
+        'işaret',
+        'levha',
+        'plaka',
+        'protesto',
+        'tabela'
     ],
     '🪒': [
         'Jilet',
-        ':razor:'
+        ':razor:',
+        'keskin',
+        'tıraş',
+        'ustura'
     ],
     '🫙': [
-        'Jar',
+        'Kavanoz',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'baharatlık',
+        'bitmiş',
+        'boş',
+        'cam',
+        'kap',
+        'mutfak',
+        'saklama kabı',
+        'sos',
+        'tamtakır'
     ],
     '🛞': [
-        'Wheel',
+        'Tekerlek',
         ':wheel:',
         'Vehicles',
         'Cars',
-        ':black:'
+        ':black:',
+        'araba',
+        'çark',
+        'dönüş',
+        'jant',
+        'lastik',
+        'oto',
+        'otomobil',
+        'seyahat',
+        'yedek parça',
+        'yolculuk'
     ],
     '🛟': [
-        'Ring Buoy',
+        'Cankurtaran simidi',
         ':ring_buoy:',
         'Life Preserver',
         'Life Ring',
@@ -11841,10 +20180,20 @@ emojis_language[lang][13] = {
         'Water',
         'Lifesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'can simidi',
+        'cankurtaran',
+        'deniz',
+        'güvenlik',
+        'havuz',
+        'hayat kurtaran',
+        'kurtarmak',
+        'önlem',
+        'simit',
+        'yüzme'
     ],
     '🪬': [
-        'Hamsa',
+        'Fatıma’nın Eli',
         ':hamsa:',
         'Islam',
         'Judaism',
@@ -11856,15 +20205,35 @@ emojis_language[lang][13] = {
         'Guidance',
         'Feminine Power',
         'Faith',
-        ':blue:'
+        ':blue:',
+        'Fatıma',
+        'Fatma',
+        'Fatma Ana’nın Eli',
+        'Fatma’nın eli',
+        'Hamsa',
+        'koruyucu',
+        'Meryem',
+        'muska',
+        'nazarlık',
+        'şans',
+        'sembol'
     ],
     '🪩': [
-        'Mirror Ball',
+        'Aynalı küre',
         ':mirror_ball:',
-        'Disco Ball'
+        'Disco Ball',
+        '90‘lar',
+        'dans',
+        'disko',
+        'disko topu',
+        'eğlence',
+        'gece hayatı',
+        'gece kulübü',
+        'parlak',
+        'parti'
     ],
     '🪫': [
-        'Low Battery',
+        'Düşük pil',
         ':low_battery:',
         ':red:',
         'Energy',
@@ -11872,79 +20241,282 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'az şarj',
+        'batarya',
+        'düşük enerji',
+        'elektronik',
+        'güçsüz',
+        'nesne',
+        'pil',
+        'şarj'
     ],
     '🩻': [
-        'X-Ray',
+        'X ışını',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'doktor',
+        'film',
+        'iskelet',
+        'kaburga',
+        'kemik',
+        'medikal',
+        'muayene',
+        'nesne',
+        'röntgen',
+        'tıbbi'
     ],
     '🫧': [
-        'Bubbles',
+        'Baloncuk',
         ':bubbles:',
         'Soap Suds',
         'Carbonation',
         'Effervescent Personality',
-        ':transparent:'
+        ':transparent:',
+        'hava kabarcığı',
+        'kabarcık',
+        'köpük',
+        'nesne',
+        'sabun',
+        'su',
+        'su altı',
+        'temiz'
     ],
     '🪪': [
-        'Identification Card',
+        'Kimlik kartı',
         ':identification_card:',
         'Identity',
         'Passport',
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'belge',
+        'ehliyet',
+        'güvenlik',
+        'kart',
+        'kimlik',
+        'kimlik bilgisi',
+        'lisans',
+        'nesne',
+        'nüfus cüzdanı'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Nazarlık',
         ':nazar_amulet:',
         'Evil Eye',
-        ':blue:'
+        ':blue:',
+        'boncuk',
+        'maşallah',
+        'mavi',
+        'muska',
+        'nazar',
+        'tılsım'
     ],
     '🧸': [
-        'Teddy Bear',
+        'Oyuncak ayı',
         ':teddy_bear:',
         'Toy',
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'ayı',
+        'ayıcık',
+        'çocuk',
+        'dolgu',
+        'oyun',
+        'oyuncak',
+        'peluş',
+        'pelüş',
+        'sevimli',
+        'uyku'
     ],
     '🪽': [
-        'Wing',
+        'Kanat',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'cennet',
+        'havacılık',
+        'kuş',
+        'kutsal',
+        'melek',
+        'melek gibi',
+        'mitoloji',
+        'semavi',
+        'uçma',
+        'uçuş'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Yelpaze',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'çırpma',
+        'dans',
+        'flört',
+        'heyecan',
+        'nesne',
+        'şak',
+        'serinletme',
+        'sıcak',
+        'utangaç',
+        'yelleme'
     ],
     '🪮': [
-        'Hair Pick',
+        'Perma tarağı',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'Afro saç',
+        'kıvırcık saç',
+        'nesne',
+        'saç',
+        'seçme',
+        'tarak',
+        'tarama',
+        'toka'
     ],
     '🪈': [
-        'Flute',
+        'Flüt',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'ahşap üflemeli',
+        'bando',
+        'blokflüt',
+        'boru',
+        'enstrüman',
+        'fife',
+        'fifre',
+        'kaval',
+        'müzik',
+        'nefesli',
+        'orkestra',
+        'recorder',
+        'üflemeli'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Marakas',
+        ':maracas:',
+        'alet',
+        'çaça',
+        'çıngırak',
+        'dans',
+        'enstrüman',
+        'müzik',
+        'müzik aleti',
+        'nesne',
+        'parti',
+        'perküsyon',
+        'sallama',
+        'sallamalı',
+        'vurmalı'
+    ],
+    '🪏': [
+        'Kürek',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'çukur',
+        'kazı',
+        'kazmak'
+    ],
+    '🧨': [
+        'Maytap',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'ateş',
+        'bomba',
+        'dinamit',
+        'havai fişek',
+        'kırmızı',
+        'kıvılcım',
+        'patlama',
+        'patlayıcı'
+    ],
+    '🧧': [
+        'Kırmızı zarf',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'çin hediyesi',
+        'hediye',
+        'iyi şans',
+        'iyi şanslar',
+        'kırmızı kağıt',
+        'lai see',
+        'para',
+        'uzak doğu',
+        'zarf'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'iletişim',
+        'karşılama'
+    ],
+    '🎤': [
+        'Mikrofon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'eğlence',
+        'müzik',
+        'şarkı',
+        'şarkıcı'
+    ],
+    '🎠': [
+        'Atlıkarınca',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'at',
+        'atlı karınca',
+        'atlıkarınca atı',
+        'eğlence',
+        'karusel'
     ]
 };

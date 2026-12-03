@@ -28,7 +28,23 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Šťastná tvář',
-        'Smajlík tvář'
+        'Smajlík tvář',
+        'obličej',
+        'radostný',
+        'smajlík',
+        'smát se',
+        'smích',
+        'spokojený',
+        'šťastný',
+        'tvář',
+        'úšklebek',
+        'úsměv',
+        'veselý',
+        'výraz',
+        'výraz se širokým úsměvem',
+        'vysmátý',
+        'zubící se obličej',
+        'zuby'
     ],
     '😃': [
         'Opotřebení obličeje s velkými oky',
@@ -37,7 +53,23 @@ emojis_language[lang][2] = {
         '::D:',
         'Šťastná tvář',
         'Smajlík tvář',
-        'Zkosení obličeje s otevřeným myším'
+        'Zkosení obličeje s otevřeným myším',
+        'hlasitý smích',
+        'jupí',
+        'obličej',
+        'otevřený',
+        'paráda',
+        'smajlík',
+        'spokojený',
+        'šťastný',
+        'super',
+        'tvář',
+        'úsměv',
+        'ústa',
+        'výraz',
+        'výraz s úsměvem s otevřenou pusou',
+        'zubící se obličej s velkýma očima',
+        'zuby'
     ],
     '😄': [
         'Omáčecí obličej',
@@ -46,13 +78,42 @@ emojis_language[lang][2] = {
         'Šťastná tvář',
         'Smajlík tvář',
         'Oděvní obličej se zbarvením očí',
-        'Smažení obličeje s otevřeným myším a mletím okem'
+        'Smažení obličeje s otevřeným myším a mletím okem',
+        'hlasitý smích',
+        'křenit se',
+        'lol',
+        'obličej',
+        'oko',
+        'otevřený',
+        'řehtat se',
+        'smajlík',
+        'smát se',
+        'tvář',
+        'úsměv',
+        'ústa',
+        'výraz',
+        'výraz s úsměvem s otevřenou pusou a rozzářenýma očima',
+        'zubící se obličej s usměvavýma očima'
     ],
     '😁': [
         'Lití obličeje se šlechtěním očí',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Omáčecí obličej'
+        'Omáčecí obličej',
+        'křenit se',
+        'obličej',
+        'oči',
+        'oko',
+        'řehtat se',
+        'rozzářený obličej s usměvavýma očima',
+        'smajlík',
+        'smát se',
+        'tvář',
+        'úšklebek',
+        'úsměv',
+        'výraz',
+        'výraz se širokým úsměvem s rozzářenýma očima',
+        'zuby'
     ],
     '😆': [
         'Omáčecí tvář',
@@ -63,7 +124,27 @@ emojis_language[lang][2] = {
         'Uzavřený úklid očí',
         'Hloubka',
         'Oděvní obličej s těsně uzavřeným okem',
-        'Smilování obličeje s otevřeným myším a těsně uzavřeným okem'
+        'Smilování obličeje s otevřeným myším a těsně uzavřeným okem',
+        'chacha',
+        'haha',
+        'hehe',
+        'hlasitý',
+        'křenit',
+        'lol',
+        'mžourající',
+        'obličej',
+        'otevřený',
+        'řehtat',
+        'rofl',
+        'smajlík',
+        'smích',
+        'spokojený',
+        'tlemit',
+        'tvář',
+        'úsměv',
+        'ústa',
+        'výraz',
+        'zubící'
     ],
     '😅': [
         'Obličej se Sweatem',
@@ -71,12 +152,46 @@ emojis_language[lang][2] = {
         'Cvičení',
         'Šťastný Sweat',
         'Grilovací tvář se Squiningovými oky a Sweat Drop',
-        'Smažení obličeje s otevřeným myším a studeným Sweatem'
+        'Smažení obličeje s otevřeným myším a studeným Sweatem',
+        'nervózní',
+        'nervózní smích',
+        'obličej',
+        'otevřený',
+        'pot',
+        'rozrušený',
+        'smajlík',
+        'stres',
+        'studený',
+        'tvář',
+        'úsměv',
+        'výraz',
+        'výraz s úsměvem s otevřenou pusou a studeným potem',
+        'zubící se obličej s kapkou potu'
     ],
     '🤣': [
-        'ROFL',
+        'Obličej válející se smíchy',
         ':rofl:',
-        'Rolování na podlaze'
+        'Rolování na podlaze',
+        'brečet',
+        'haha',
+        'hehe',
+        'lol',
+        'obličej',
+        'popukání',
+        'řehtat',
+        'rozesmátý',
+        'se',
+        'slza',
+        'slzet',
+        'smajlík',
+        'smích',
+        'smíchy',
+        'sranda',
+        'šťastný',
+        'tvář',
+        'válet',
+        'veselý',
+        'výraz'
     ],
     '😂': [
         'Obličej se sluchem radosti',
@@ -84,14 +199,45 @@ emojis_language[lang][2] = {
         'Hloubka',
         'Sváření',
         'Slyšení',
-        'ÚROVEŇ'
+        'ÚROVEŇ',
+        'brečet',
+        'haha',
+        'hehe',
+        'lol',
+        'obličej',
+        'řehtat',
+        'rozesmátý',
+        'se',
+        'slza',
+        'slzet',
+        'slzící',
+        'smajlík',
+        'smích',
+        'smíchy',
+        'sranda',
+        'šťastný',
+        'tvář',
+        'válet',
+        'veselý',
+        'výraz'
     ],
     '🙂': [
         'Mírně mletí tvář',
         ':smile:',
         '::):',
         'Mírně šťastný',
-        'To je pěkné'
+        'To je pěkné',
+        'obličej',
+        'obličej s mírným úsměvem',
+        'pousmát se',
+        'smajlík',
+        'spokojený',
+        'šťastný',
+        'tvář',
+        'úsměv',
+        'veselý',
+        'výraz',
+        'výraz mírného úsměvu'
     ],
     '🙃': [
         'Plocha vzhůru dolů',
@@ -99,7 +245,20 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Horní plocha'
+        'Horní plocha',
+        'haha',
+        'hehe',
+        'hlavou dolů',
+        'obličej',
+        'obrácený',
+        'převrácený',
+        'smajlík',
+        'tvář',
+        'tvář vzhůru nohama',
+        'úsměv',
+        'usmívat se',
+        'výraz',
+        'vzhůru nohama'
     ],
     '😉': [
         'Okovací tvář',
@@ -107,7 +266,20 @@ emojis_language[lang][2] = {
         ':;):',
         'Výhra',
         'Vrchní tvář',
-        'Vtipná tvář'
+        'Vtipná tvář',
+        'flirt',
+        'flirtovat',
+        'mrk mrk',
+        'mrkající obličej',
+        'mrkající smajlík',
+        'mrknout',
+        'mrknutí',
+        'obličej',
+        'škádlení',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zamrkat'
     ],
     '😊': [
         'Lití obličeje se sekáním očí',
@@ -115,19 +287,73 @@ emojis_language[lang][2] = {
         ':^^:',
         'Šťastná tvář',
         'Úsměv',
-        'Smajlík tvář'
+        'Smajlík tvář',
+        'červenání',
+        'červenat se',
+        'milý',
+        'obličej',
+        'oko',
+        'radost',
+        'ruměnec',
+        'smajlík',
+        'smějící se obličej s usměvavýma očima',
+        'spokojený',
+        'tvář',
+        'usměvavý',
+        'výraz',
+        'výraz s úsměvem se smějícíma se očima',
+        'zardění',
+        'zářit štěstím',
+        'zrudnutí'
     ],
     '😇': [
         'Obličej s Halo',
         ':smiling_angel:',
         'Úhelník',
-        'HALO'
+        'HALO',
+        'anděl',
+        'andílek',
+        'duše',
+        'dušička',
+        'fantasy',
+        'mírumilovný',
+        'nevinný',
+        'obličej',
+        'pohádka',
+        'smajlík',
+        'spokojený',
+        'šťastný',
+        'svatoušek',
+        'svatozář',
+        'svatý',
+        'tvář',
+        'úsměv',
+        'výraz'
     ],
     '🥰': [
         'Mletí tváří se srdci',
         ':smiling_hearts:',
         'V zamilované tváři',
-        'Lití obličeje se sekáním očí a třemi srdci'
+        'Lití obličeje se sekáním očí a třemi srdci',
+        'láska',
+        'mám tě rád',
+        'mám tě ráda',
+        'milovat',
+        'miluji tě',
+        'mít rád',
+        'obličej',
+        'romantika',
+        'smajlík',
+        'srdce',
+        'srdíčka',
+        'úsměv',
+        'usmívající se obličej se třemi srdíčky',
+        'zakoukaný',
+        'zaláskovaný',
+        'zamilovanost',
+        'zamilovaný',
+        'zbožňování',
+        'zbožňovat'
     ],
     '😍': [
         'Mletí obličeje se srdcem',
@@ -137,7 +363,25 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Srdeční oči',
         'Čtverce srdce',
-        'Mletí tváří se zaoblenými hranami'
+        'Mletí tváří se zaoblenými hranami',
+        'miluji tě',
+        'miluju tě',
+        'nádhera',
+        'obličej',
+        'oči',
+        'oko',
+        'polibek',
+        'pusa',
+        'romantika',
+        'smajlík',
+        'srdce',
+        'srdíčka',
+        'tvář',
+        'úsměv',
+        'usmívající se obličej se srdíčky místo očí',
+        'úsmívající se tvář s očima ve tvaru srdíček',
+        'výraz',
+        'zamilovaný'
     ],
     '🤩': [
         'Stolní pás',
@@ -147,7 +391,21 @@ emojis_language[lang][2] = {
         'Hvězdička snědá',
         'Wow tvář',
         'Tváří v tvář hvězdným očím',
-        'Omítání tváře hvězdami'
+        'Omítání tváře hvězdami',
+        'hvězda',
+        'nadšený',
+        'obličej',
+        'obličej s hvězdami v očích',
+        'oči',
+        'páni',
+        'paráda',
+        'šklebící',
+        'smajlík',
+        'tvář',
+        'tyjo',
+        'úsměv',
+        'výraz',
+        'wow'
     ],
     '😘': [
         'bubble raider',
@@ -155,10 +413,28 @@ emojis_language[lang][2] = {
         ':kissing_face:',
         '::*:',
         '::-*:',
-        'bubble raider',
         'Šípky',
         'Šíření',
-        'Šíření obličeje'
+        'Šíření obličeje',
+        'chybíš',
+        'flirt',
+        'mi',
+        'miluji',
+        'miluju',
+        'muck',
+        'obličej',
+        'polibek',
+        'posílající',
+        'pusa',
+        'pusinka',
+        'pusu',
+        'ráno',
+        'romantika',
+        'rozkošný',
+        'smajlík',
+        'srdce',
+        'tvář',
+        'výraz'
     ],
     '😗': [
         'Šíření obličeje',
@@ -168,7 +444,21 @@ emojis_language[lang][2] = {
         '::-*:',
         'Kachní plocha',
         'Kissy Face',
-        'Pískování'
+        'Pískování',
+        'flirtovat',
+        'láska',
+        'líbající obličej',
+        'miluji tě',
+        'miluju tě',
+        'muck',
+        'obličej',
+        'pusa',
+        'pusinka',
+        'rande',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'výraz polibku'
     ],
     '☺️': [
         'Prošívání tváře',
@@ -176,13 +466,47 @@ emojis_language[lang][2] = {
         'Šťastná tvář',
         'Smajlík tvář',
         'Smažení',
-        'Bílé mletí tváře'
+        'Bílé mletí tváře',
+        'obličej',
+        'obrys',
+        'pohoda',
+        'potěšený',
+        'silueta',
+        'smajlík',
+        'šťastný',
+        'tvář',
+        'úsměv',
+        'usměvavý',
+        'usmívající se obličej',
+        'uvolněný',
+        'výraz',
+        'výraz úsměvu'
     ],
     '😚': [
         'Líbí se tváří v tvář s uzavřeným okem',
         ':kissing_face:',
         'Poličená tvář',
-        'Kissy Face'
+        'Kissy Face',
+        'červenat se',
+        'flirt',
+        'láska',
+        'líbající obličej se zavřenýma očima',
+        'miluji tě',
+        'miluju tě',
+        'obličej',
+        'oči',
+        'oko',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'ruměnec',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'výraz polibku se zavřenýma očima',
+        'zardění',
+        'zavřený',
+        'zrudnutí'
     ],
     '😙': [
         'Šíření obličeje se sekáním očí',
@@ -190,7 +514,26 @@ emojis_language[lang][2] = {
         'Poličená tvář',
         'Kissy',
         'Pískat',
-        'Pískování'
+        'Pískování',
+        'dobrou noc',
+        'flirt',
+        'ily',
+        'láska',
+        'líbající obličej s usměvavýma očima',
+        'miluji tě',
+        'miluju tě',
+        'obličej',
+        'oko',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'rande',
+        'smajlík',
+        'tvář',
+        'úsměv',
+        'výraz',
+        'výraz polibku s úsměvem',
+        'zavřené oči'
     ],
     '😋': [
         'Tváří v tvář zachraňování jídla',
@@ -199,7 +542,27 @@ emojis_language[lang][2] = {
         'Lovný',
         'Lipce pro zvedání obličeje',
         'Obličej se zachraňuje skvělé jídlo',
-        'Mléčný albumin'
+        'Mléčný albumin',
+        'chutný',
+        'hladový',
+        'jídlo',
+        'jíst',
+        'lahodný',
+        'mňam',
+        'ňam',
+        'obličej',
+        'olizující se obličej',
+        'olizující se tvář',
+        'rozpustilý',
+        'smajlík',
+        'sytý',
+        'tvář',
+        'úsměv',
+        'výborný',
+        'vychutnávat',
+        'vynikající',
+        'vypláznutý jazyk',
+        'výraz'
     ],
     '😛': [
         'Tváří v tvář s Tongue',
@@ -208,7 +571,18 @@ emojis_language[lang][2] = {
         'Cheky',
         'Čelní obličej',
         'Tongue-Out',
-        'Obličej s nevykrvenou horečkou'
+        'Obličej s nevykrvenou horečkou',
+        'jazyk',
+        'obličej',
+        'obličej s vyplazeným jazykem',
+        'paráda',
+        'párty',
+        'smajlík',
+        'super',
+        'tvář',
+        'tvář s vyplazeným jazykem',
+        'vypláznutý jazyk',
+        'výraz'
     ],
     '😜': [
         'Odemykání tváře s horečkou',
@@ -217,16 +591,47 @@ emojis_language[lang][2] = {
         'Bludný',
         'Bludná tvář',
         'Odemykání tváře s nevykostěnou ovcí',
-        'Obličej s lesknáčkem a okem'
+        'Obličej s lesknáčkem a okem',
+        'bláznivý',
+        'jazyk',
+        'legrace',
+        'mrkající obličej s vypláznutým jazykem',
+        'mrknout',
+        'mrknutí',
+        'obličej',
+        'oko',
+        'potrhlý',
+        'praštěný',
+        'smajlík',
+        'sranda',
+        'tvář',
+        'tvář s vyplazeným jazykem a mrkajícím okem',
+        'ujetý',
+        'vtip',
+        'výraz',
+        'ztřeštěný'
     ],
     '🤪': [
-        'Zany Face',
+        'Šílený obličej',
         ':crazy_face:',
         'Zdravé oči',
         'Rozšířené',
         'Volně žijící',
         'Goofy Face',
-        'Grilovací obličej s jedním velkým a jedním malým okem'
+        'Grilovací obličej s jedním velkým a jedním malým okem',
+        'blázen',
+        'jedno oko větší než druhé',
+        'malé',
+        'obličej',
+        'oči',
+        'oko',
+        'šílenec',
+        'šílený výraz',
+        'smajlík',
+        'tvář',
+        'velké',
+        'výraz',
+        'zbláznit se'
     ],
     '😝': [
         'Čtvereční tvář s Tongue',
@@ -234,7 +639,23 @@ emojis_language[lang][2] = {
         ':xP:',
         'Vyjmout Tongue',
         'Obličej se zaseknutou horečkou a těsně zavřenými oči',
-        'Tváří v tvář s nevyříznutými horečkami a těsně uzavřenými oči'
+        'Tváří v tvář s nevyříznutými horečkami a těsně uzavřenými oči',
+        'ble',
+        'chuť',
+        'děs',
+        'fuj',
+        'jazyk',
+        'mžourající obličej s vypláznutým jazykem',
+        'nechutné',
+        'obličej',
+        'oko',
+        'omg',
+        'smajlík',
+        'tvář',
+        'tvář s vyplazeným jazykem a zavřenýma očima',
+        'vypláznutý jazyk',
+        'výraz',
+        'zavřené oči'
     ],
     '🤑': [
         'Měsíční tvář myši',
@@ -243,7 +664,20 @@ emojis_language[lang][2] = {
         '::$:',
         'Dolarová značka očí',
         'Peníze',
-        'Bohatý'
+        'Bohatý',
+        'boháč',
+        'bohatství',
+        'dolar',
+        'obličej',
+        'obličej s penězi na jazyku',
+        'prachy',
+        'pusa',
+        'smajlík',
+        'tvář',
+        'tvář s penězi na jazyku',
+        'ústa',
+        'výplata',
+        'výraz'
     ],
     '🤗': [
         'Obrovská tvář',
@@ -251,13 +685,42 @@ emojis_language[lang][2] = {
         'Tlumení',
         'Hloubení',
         'Hřebeny',
-        'Šťastná tvář s drtícími rudy'
+        'Šťastná tvář s drtícími rudy',
+        'gesto objetí',
+        'obejmout',
+        'objetí',
+        'obličej',
+        'obličej s otevřenou náručí',
+        'ruce',
+        'ruka',
+        'smajlík',
+        'tvář',
+        'výraz'
     ],
     '🤭': [
         'Jejda',
         ':oops:',
         'Obličej se s myší na ruce',
-        'Prolínání obličeje se sekáním očí a zakrytím myší'
+        'Prolínání obličeje se sekáním očí a zakrytím myší',
+        'aha',
+        'ajaj',
+        'chichotání',
+        'hihňat se',
+        'jéje',
+        'obličej',
+        'obličej s dlaní před pusou',
+        'obličej s rukou na ústech',
+        'oj',
+        'oops',
+        'ouha',
+        'překvapení',
+        'ruka',
+        'smajlík',
+        'šok',
+        'tajemství',
+        'tvář',
+        'ups',
+        'výraz'
     ],
     '🤫': [
         'Šh',
@@ -268,7 +731,22 @@ emojis_language[lang][2] = {
         'Tichý režim',
         'Ticho',
         'Tichý',
-        'Obličej s uzavřenými okraji prstu'
+        'Obličej s uzavřenými okraji prstu',
+        'buď potichu',
+        'obličej',
+        'obličej s prsem na ústech',
+        'obličej s prstem na puse',
+        'pst',
+        'pšt',
+        'ruka',
+        'smajlík',
+        'ššš',
+        'tiše',
+        'tišit',
+        'tvář',
+        'utišit',
+        'výraz',
+        'zticha'
     ],
     '🤔': [
         'Co',
@@ -278,18 +756,46 @@ emojis_language[lang][2] = {
         'Myslející se tvář',
         'Chin Thumb',
         'Intenzita',
-        'Vrhací stín'
+        'Vrhací stín',
+        'hloubat',
+        'obličej',
+        'přemítat',
+        'přemýšlet',
+        'smajlík',
+        'tvář',
+        'uvažovat',
+        'výraz',
+        'zadumaný',
+        'zamyšlení',
+        'zamyšlený obličej',
+        'zvažovat'
     ],
     '🤐': [
         'PSČ',
-        'ticho',
         'ticho',
         ':zip_face:',
         'Obličej Zippera',
         'Lipce zapečetěné',
         'Seed Lippy',
         'Zip',
-        'Obličej se zipperem'
+        'Obličej se zipperem',
+        'ani muk',
+        'držet jazyk za zuby',
+        'jako ryba',
+        'mlčet',
+        'mlčím',
+        'nepovím',
+        'neřeknu',
+        'obličej',
+        'obličej s pusou na zip',
+        'pst',
+        'pšt',
+        'smajlík',
+        'tajemství',
+        'tvář',
+        'tvář s pusou na zip',
+        'ústa',
+        'výraz'
     ],
     '🤨': [
         'Obličej se zvednutou obličejem',
@@ -297,21 +803,67 @@ emojis_language[lang][2] = {
         'Kolbert',
         'Kámen',
         'Tváří v tvář s vyzdviženým obdélníkem',
-        'Obličej s jednou obočí zvýšenou'
+        'Obličej s jednou obočí zvýšenou',
+        'co',
+        'cože',
+        'hmm',
+        'mírné překvapení',
+        'nedůvěra',
+        'nedůvěřivý',
+        'nesouhlas',
+        'nevěřícný',
+        'nevěřit',
+        'obličej',
+        'obličej se zvednutým obočím',
+        'překvapení',
+        'skepse',
+        'skeptický',
+        'smajlík',
+        'tvář',
+        'výraz'
     ],
     '😐': [
         'Neutrální tvář',
         ':neutral_face:',
         ':|',
         'Obličej s rovným úderem',
-        'Rovný tvář'
+        'Rovný tvář',
+        'bez výrazu',
+        'kamenná tvář',
+        'kamenný výraz',
+        'neutrální',
+        'nezábavný',
+        'nezájem',
+        'nezajímavý',
+        'nudný',
+        'obličej',
+        'obličej s neutrálním výrazem',
+        'prázdný výraz',
+        'smajlík',
+        'trapné',
+        'tvář',
+        'výraz',
+        'závist'
     ],
     '😑': [
         'Bezvýrazná tvář',
         ':expressionless_face:',
         '-_-',
         'Obličej s rovným úderem',
-        'Rovná tvář'
+        'Rovná tvář',
+        'bez výrazu',
+        'kamenný výraz',
+        'mrtvý',
+        'obličej',
+        'obličej bez výrazu',
+        'omg',
+        'prázdný výraz',
+        'smajlík',
+        'tvář',
+        'tvář bez výrazu',
+        'výraz',
+        'wtf',
+        'závist'
     ],
     '😶': [
         'Obličej bez myši',
@@ -319,7 +871,25 @@ emojis_language[lang][2] = {
         'Prázdná tvář',
         'Bez myši',
         'Ticho',
-        'Tichý'
+        'Tichý',
+        'bez výrazu',
+        'beze slov',
+        'nemám slov',
+        'němý',
+        'nepříjemné',
+        'obličej',
+        'obličej bez úst',
+        'oněmělý',
+        'prázdný výraz',
+        'prekérní situace',
+        'smajlík',
+        'tajemství',
+        'tajný',
+        'trapné',
+        'tvář',
+        'tvář bez úst',
+        'ústa',
+        'výraz'
     ],
     '😏': [
         'Tváření tváře',
@@ -327,7 +897,27 @@ emojis_language[lang][2] = {
         'Flirtování',
         'Sexuální tvář',
         'Smug tvář',
-        'Navrhovat úsměv'
+        'Navrhovat úsměv',
+        'drzost',
+        'drzý',
+        'flirt',
+        'floutek',
+        'lstivý',
+        'mazaný',
+        'mrkat',
+        'obličej',
+        'poťouchlý',
+        'přidrzlý',
+        'prohnaný',
+        'samolibý',
+        'smajlík',
+        'tvář',
+        'úlisný',
+        'úšklebek',
+        'úsměv',
+        'vilný',
+        'vychytralý',
+        'výraz'
     ],
     '😒': [
         'Nevyužitá tvář',
@@ -335,13 +925,43 @@ emojis_language[lang][2] = {
         'Šíření',
         'Meh',
         'Boční oči',
-        'Nedotkovaný'
+        'Nedotkovaný',
+        'divný',
+        'dobře',
+        'fajn',
+        'naštvaný',
+        'nešťastný',
+        'nevěřícný',
+        'nuda',
+        'obličej',
+        'obličej se znuděným výrazem',
+        'smajlík',
+        'to je fuk',
+        'tvář',
+        'výraz',
+        'wtf',
+        'závist',
+        'znuděný'
     ],
     '🙄': [
         'Tváří v tvář vroucímu oka',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Válka na oči'
+        'Válka na oči',
+        'ježišmarja',
+        'koulející',
+        'koulet očima',
+        'koulí očima',
+        'obličej s očima v sloup',
+        'obracet oči',
+        'oči',
+        'oči v sloup',
+        'smajlík',
+        'to je fuk',
+        'tvář',
+        'tvář s očima v sloup',
+        'v sloup',
+        'výraz'
     ],
     '😬': [
         'Mýlení obličeje',
@@ -350,20 +970,58 @@ emojis_language[lang][2] = {
         'Eek',
         'Noha v horním terénu',
         'Nervový',
-        'Vzájemný Snapchat #1 nejlepší přítel'
+        'Vzájemný Snapchat #1 nejlepší přítel',
+        'grimasa',
+        'grimasa s vyceněnými zuby',
+        'křenit se',
+        'nepříjemný',
+        'obličej',
+        'prekérní',
+        'šklebit se',
+        'smajlík',
+        'trapný',
+        'tvář',
+        'tvář s krokodýlím úsměvem',
+        'úsměv',
+        'výraz',
+        'zubař',
+        'zuby'
     ],
     '🤥': [
         'Líbí se tvář',
         ':lying_face:',
         'Lékař',
         'Dlouhé nohy',
-        'Pinocchio'
+        'Pinocchio',
+        'lež',
+        'lhář',
+        'lhát',
+        'lži',
+        'lživá tvář s dlouhým nosem',
+        'obličej',
+        'obličej lháře',
+        'podvodník',
+        'prolhaný',
+        'smajlík',
+        'tvář',
+        'výraz'
     ],
     '😌': [
         'Uložená tvář',
         ':relieved_face:',
         'Obsah',
-        'Pronájem'
+        'Pronájem',
+        'klid',
+        'klidný',
+        'obličej',
+        'obličej s výrazem úlevy',
+        'smajlík',
+        'tvář',
+        'úleva',
+        'výraz',
+        'výraz úlevy',
+        'vyrovnaný',
+        'zen'
     ],
     '😔': [
         'Omlouváme se',
@@ -373,19 +1031,69 @@ emojis_language[lang][2] = {
         'Špatné',
         'Sadface',
         'Tříštivé',
-        'Smyčka senzitivní tvář'
+        'Smyčka senzitivní tvář',
+        'deprimovaný',
+        'hrozný',
+        'obličej',
+        'obličej se skleslým výrazem',
+        'skleslý',
+        'sklíčený',
+        'smajlík',
+        'smutný',
+        'trudnomyslný',
+        'trudomyslný',
+        'tvář',
+        'výraz',
+        'zadumaný',
+        'zádumčivý',
+        'zahloubaný',
+        'zamyšlený',
+        'zklamaný',
+        'znuděný',
+        'ztracený'
     ],
     '😪': [
         'Spánek obličej',
         ':sleepy_face:',
         'Boční slýza',
-        'bubble raider'
+        'bubble raider',
+        'brečet',
+        'nachlazený',
+        'obličej',
+        'ospalý obličej',
+        'ospalý výraz',
+        'plakat',
+        'rozespalý',
+        'smajlík',
+        'smutný',
+        'spánek',
+        'tvář',
+        'unavený',
+        'uplakaný',
+        'výraz'
     ],
     '🤤': [
         'Slaniny',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'bryndat',
+        'chutné',
+        'cintat',
+        'hlad',
+        'obličej',
+        'slina',
+        'slinit',
+        'slintající obličej',
+        'slintající tvář',
+        'slintání',
+        'slintat',
+        'slintat blahem',
+        'sliny',
+        'smajlík',
+        'tvář',
+        'vynikající',
+        'výraz'
     ],
     '😴': [
         'Spící tvář',
@@ -394,12 +1102,42 @@ emojis_language[lang][2] = {
         'Zzz',
         'Spánek',
         'Šnoručně',
-        'Zzz tvář'
+        'Zzz tvář',
+        'chrnět',
+        'chrr',
+        'dobrou',
+        'noc',
+        'obličej',
+        'ospalý',
+        'pochrupovat',
+        'postel',
+        'šlofík',
+        'spát',
+        'spící',
+        'tvář',
+        'unavený',
+        'usínat',
+        'utahaný',
+        'výraz',
+        'zdřímnout',
+        'zívat'
     ],
     '🥱': [
         'Vytváření tváře',
         'unavený',
-        ':yawning_face:'
+        ':yawning_face:',
+        'dobrou noc',
+        'nuda',
+        'ospalý',
+        'smajlík',
+        'utahaný',
+        'výraz',
+        'zdřímnout si',
+        'zívající',
+        'zívající obličej',
+        'zívat',
+        'znuděný',
+        'zzz'
     ],
     '😷': [
         'Tváří v tvář lékařskému masku',
@@ -410,7 +1148,25 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Maska obličej',
         'Chirurgická maska',
-        'ill'
+        'ill',
+        'bacily',
+        'bakterie',
+        'dermatolog',
+        'doktor',
+        'lék',
+        'lékař',
+        'maska',
+        'nachlazený',
+        'obličej',
+        'obličej s lékařskou rouškou',
+        'prevence',
+        'rouška',
+        'rýma',
+        'smajlík',
+        'tvář',
+        'tvář s doktorskou rouškou',
+        'výraz',
+        'zubař'
     ],
     '🤒': [
         'Obličej s teploměrem',
@@ -418,7 +1174,17 @@ emojis_language[lang][2] = {
         ':sick:',
         ':ill:',
         'Ill',
-        'Nemocný'
+        'Nemocný',
+        'angína',
+        'chřipka',
+        'horečka',
+        'obličej',
+        'smajlík',
+        'teploměr',
+        'teplota',
+        'tvář',
+        'tvář s teploměrem v puse',
+        'výraz'
     ],
     '🤕': [
         'Obličej s hlavou',
@@ -429,7 +1195,21 @@ emojis_language[lang][2] = {
         'Hlava pruhovaná',
         'Česnek',
         'Podrážděný',
-        'ill'
+        'ill',
+        'au',
+        'bolest',
+        'bolí',
+        'boule',
+        'obličej',
+        'obličej s ovázanou hlavou',
+        'obvaz',
+        'ofačovaná hlava',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zafačovaný',
+        'zranění',
+        'zraněný'
     ],
     '🤢': [
         'Nauseated Obličej',
@@ -439,7 +1219,20 @@ emojis_language[lang][2] = {
         'Zelená tvář',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'ble',
+        'blinkat',
+        'fuj',
+        'nechutný',
+        'nevolno',
+        'obličej',
+        'obličej se znechuceným výrazem',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'znechucení',
+        'znechucený výraz',
+        'zvracet'
     ],
     '🤮': [
         'Odraz obličeje',
@@ -451,24 +1244,70 @@ emojis_language[lang][2] = {
         'Vejce',
         'Kokosové ořechy',
         'Ew',
-        'Oštěp',
         'Vrhání nahoru',
         'Vomit',
         'Obličej s otevřeným otvorem myši',
-        'ill'
+        'ill',
+        'ble',
+        'blít',
+        'fuj',
+        'nechutný',
+        'nevolnost',
+        'obličej',
+        'smajlík',
+        'špatně',
+        'tvář',
+        'výraz',
+        'žaludek',
+        'zvracející obličej',
+        'zvracet',
+        'zvratky'
     ],
     '🤧': [
         'Plížení tváře',
         'nemocný',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'chřipka',
+        'horečka',
+        'kapesník',
+        'kýchající obličej',
+        'kýchat',
+        'na zdraví',
+        'nachlazený',
+        'obličej',
+        'rýma',
+        'smajlík',
+        'smrkat',
+        'tvář',
+        'výraz',
+        'zdravíčko'
     ],
     '🥵': [
         'Horký obličej',
         ':hot_face:',
         'Přehřátá tvář',
-        ':red:'
+        ':red:',
+        'červený obličej',
+        'horečka',
+        'horečnatý',
+        'horko',
+        'obličej',
+        'pocení',
+        'přehřátý',
+        'rozpálený obličej',
+        'rudý obličej',
+        'smajlík',
+        'umírat',
+        'úpal',
+        'uřícený',
+        'úžeh',
+        'vedro',
+        'vypláznutý jazyk',
+        'zadýchaný',
+        'zpocený',
+        'ztěžka oddechovat'
     ],
     '🥶': [
         'Studená tvář',
@@ -476,55 +1315,184 @@ emojis_language[lang][2] = {
         'Chladný',
         'Chlad',
         'Zmrazení obličeje',
-        ':blue:'
+        ':blue:',
+        'drkotat zuby',
+        'modrý',
+        'mráz',
+        'mrzne',
+        'námraza',
+        'obličej',
+        'omrzliny',
+        'pod nulou',
+        'promodralý',
+        'promrzlý',
+        'rampouchy',
+        'smajlík',
+        'sníh',
+        'studený',
+        'zamrzlý',
+        'zasněžený',
+        'zima',
+        'zledovatělý',
+        'zmrzlý'
     ],
     '🥴': [
         'Woozy tvář',
         ':woozy_face:',
         'Úzká tvář',
-        'Obličej s Unevenovými oči a těžkou myší'
+        'Obličej s Unevenovými oči a těžkou myší',
+        'dezorientovaný',
+        'líznutý',
+        'malátný',
+        'mít závrať',
+        'motá se mi hlava',
+        'omámený',
+        'opilost',
+        'opilý',
+        'pod vlivem',
+        'přiopilý',
+        'různě velké oči',
+        'šilhající',
+        'závrať',
+        'zpitomělý obličej',
+        'zvlněná pusa'
     ],
     '😵': [
-        'Dizzy Face',
+        'Obličej s výrazem závrati',
         ':dizzy_face:',
         'Křížová obličej',
-        'Spirální oko tvář'
+        'Spirální oko tvář',
+        'mrtvý',
+        'nevolnost',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'unavený',
+        'výraz',
+        'výraz závrati',
+        'závrať'
     ],
     '🤯': [
         'Výbušná hlava',
         'boom',
         ':exploding_head:',
         'Mind Blown',
-        'Střílení obličeje s explozivní hlavou'
+        'Střílení obličeje s explozivní hlavou',
+        'explodující hlava',
+        'nemožné',
+        'není možné',
+        'neuvěřitelné',
+        'obličej',
+        'smajlík',
+        'šok',
+        'tvář',
+        'výbuch',
+        'vybuchující hlava',
+        'výraz'
     ],
     '🤠': [
         'Cowboy čepice',
         ':cowboy_hat_face:',
         'Cowboy',
         'Cowboy tvář',
-        'Obličej s Cowboy čepicí'
+        'Obličej s Cowboy čepicí',
+        'klobouk',
+        'kovboj',
+        'kovbojka',
+        'obličej',
+        'obličej s kovbojským kloboukem',
+        'smajlík',
+        'tvář',
+        'tvář s kovbojským kloboukem',
+        'výraz'
     ],
     '🥳': [
         'Partypová tvář',
         ':partying_face:',
         'Párty',
-        'Tvář s rohem strany a kloboukem strany'
+        'Tvář s rohem strany a kloboukem strany',
+        'čepička',
+        'frkačka',
+        'gratulace',
+        'hurá',
+        'jupí',
+        'konfety',
+        'nadšení',
+        'narozeniny',
+        'narozky',
+        'nejlepší',
+        'obličej',
+        'oslava',
+        'pařit',
+        'radost',
+        'sláva',
+        'slavit',
+        'smajlík',
+        'všechno',
+        'zábava'
     ],
     '😎': [
         'Mletí tváří se slunečním sklem',
         ':smiling_face_with_sunglasses:',
         'Chladný',
         'Vzájemní nejlepší přátelé (chat)',
-        'Sluneční brýle'
+        'Sluneční brýle',
+        'brýle',
+        'cool',
+        'fešák',
+        'fešanda',
+        'frajer',
+        'jasno',
+        'naparovat',
+        'obličej',
+        'oči',
+        'oko',
+        'paráda',
+        'pláž',
+        'rebel',
+        'sluneční',
+        'smajlík',
+        'stylový',
+        'úsměv',
+        'uvolněný',
+        'vítěz',
+        'výraz'
     ],
     '🤓': [
         'Obličej',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'brýle',
+        'chytrý',
+        'geek',
+        'inteligentní',
+        'nerd',
+        'nešika',
+        'obličej šprta',
+        'smajlík',
+        'šplhoun',
+        'šprt',
+        'tvář',
+        'výraz'
     ],
     '🧐': [
         'Obličej s monoclem',
-        ':face_with_monocle:'
+        ':face_with_monocle:',
+        'boháč',
+        'bohatý',
+        'fajnový',
+        'konvenční',
+        'luxusní',
+        'monokl',
+        'nóbl',
+        'obličej s brýlovým monoklem',
+        'obličej s monoklem',
+        'prudérní',
+        'smajlík',
+        'staromódní',
+        'tvář',
+        'výraz',
+        'zámožný'
     ],
     '😕': [
         'Zmatená tvář',
@@ -532,43 +1500,127 @@ emojis_language[lang][2] = {
         '::/:',
         '::S:',
         'Nebělené',
-        'Puzzle'
+        'Puzzle',
+        'hm',
+        'matoucí',
+        'meh',
+        'nejistý',
+        'nevím',
+        'obličej',
+        'popletený',
+        'promiň',
+        'smajlík',
+        'smutný',
+        'tvář',
+        'výraz',
+        'zmatený'
     ],
     '😟': [
         'Obtížná tvář',
         ':worried_face:',
         '::(:',
         'Špatné',
-        'Sadface'
+        'Sadface',
+        'bát se',
+        'nervozita',
+        'nervózní',
+        'obavy',
+        'obličej',
+        'překvapený',
+        'smajlík',
+        'smutný',
+        'starost',
+        'starosti',
+        'strachovat se',
+        'stres',
+        'tvář',
+        'ustaraný obličej',
+        'úzkostlivý',
+        'výraz',
+        'výraz obav'
     ],
     '🙁': [
         'Mírně zvětšená tvář',
         ':slightly_frowning_face:',
         '::(:',
-        'Mírně špatný'
+        'Mírně špatný',
+        'mírně zamračený obličej',
+        'obličej',
+        'smajlík',
+        'smutek',
+        'smutný',
+        'tvář',
+        'výraz',
+        'výraz mírného zamračení',
+        'zamračení'
     ],
     '☹️': [
         'Tvářecí tvář',
         ':frowning_face:',
         '::(:',
         'Megfrown',
-        'Bílá tvář'
+        'Bílá tvář',
+        'mračit se',
+        'obličej',
+        'smajlík',
+        'smutek',
+        'smutný',
+        'tvář',
+        'výraz',
+        'zamračení',
+        'zamračený obličej',
+        'zamračený výraz'
     ],
     '😮': [
-        'Wow',
+        'Obličej s otevřenou pusou',
         ':wow:',
         '::O:',
         'Oh já!',
         'Obličej s otevřeným myším',
         'Otevřené myši',
-        'Překvapená tvář s otevřenou myší'
+        'Překvapená tvář s otevřenou myší',
+        'dokořán',
+        'kecáš',
+        'nekecej',
+        'neuvěřitelné',
+        'nevěřím',
+        'obličej',
+        'omg',
+        'otevřená',
+        'páni',
+        'překvapený',
+        'pusa',
+        'smajlík',
+        'šok',
+        'soucit',
+        'tvář',
+        'tyjo',
+        'ústa',
+        'vážně',
+        'výraz',
+        'wow'
     ],
     '😯': [
         'Ztišená tvář',
         ':husked_face:',
         '::O:',
         'Překvapení',
-        'Překvapená tvář'
+        'Překvapená tvář',
+        'obličej',
+        'obličej se zaraženým výrazem',
+        'ohromený',
+        'omg',
+        'páni',
+        'překvapený',
+        'smajlík',
+        'šokovaný',
+        'tichý',
+        'tvář',
+        'tyjo',
+        'výraz',
+        'výraz tváře beze slov',
+        'wow',
+        'zaražený'
     ],
     '😲': [
         'Šokovaná tvář',
@@ -577,7 +1629,27 @@ emojis_language[lang][2] = {
         'Wow',
         'Astonovaná tvář',
         'Úzká tvář',
-        'Zplyňovací tvář'
+        'Zplyňovací tvář',
+        'naprosto',
+        'nekecej',
+        'nemožné',
+        'není možné',
+        'nevěřícný',
+        'obličej',
+        'ohromený',
+        'omg',
+        'smajlík',
+        'šok',
+        'to snad ne',
+        'tvář',
+        'udivený',
+        'úplně',
+        'úžas',
+        'užaslý',
+        'výraz',
+        'výraz ohromení',
+        'wtf',
+        'zaskočený'
     ],
     '😳': [
         'Prohodit obličej',
@@ -586,7 +1658,44 @@ emojis_language[lang][2] = {
         'Blushing',
         'bubble raider',
         'Stín',
-        'Obličej se širokým otevřeným okem'
+        'Obličej se širokým otevřeným okem',
+        'bože',
+        'červenat',
+        'cože',
+        'ohromený',
+        'páni',
+        'překvapení',
+        'překvapený',
+        'provinilý',
+        'rozpaky',
+        'šílené',
+        'stydět',
+        'stydlivý',
+        'trapas',
+        'trapné',
+        'údiv',
+        'udivený',
+        'výraz',
+        'wow',
+        'zrudnout'
+    ],
+    '🫪': [
+        'Pokřivený obličej',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'nafouklý',
+        'obličej',
+        'panika',
+        'překvapený',
+        'smajlík',
+        'šokovaný',
+        'úzkost',
+        'zranitelný'
     ],
     '🥺': [
         'Předchozí tvář',
@@ -595,27 +1704,95 @@ emojis_language[lang][2] = {
         'Začátek',
         'Oka glosy',
         'Simp',
-        'Tváří v tvář s úvodními oči'
+        'Tváří v tvář s úvodními oči',
+        'milost',
+        'obličej',
+        'pěkně prosím',
+        'proč ne',
+        'prosba',
+        'prosebný obličej',
+        'prosící',
+        'prosit',
+        'psí oči',
+        'škemrat',
+        'slitování',
+        'smajlík',
+        'smutné oči',
+        'smutný',
+        'žadonění',
+        'žadonit'
     ],
     '😦': [
         'Tváří v tvář otevřenému myši',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Vytápění'
+        'Vytápění',
+        'co',
+        'cože',
+        'obličej',
+        'otevřený',
+        'polekat se',
+        'překvapení',
+        'smajlík',
+        'tvář',
+        'úlek',
+        'ústa',
+        'vyděšený',
+        'vylekaný',
+        'výraz',
+        'výraz zamračení s otevřenou pusou',
+        'vystrašený',
+        'zamračení',
+        'zamračený',
+        'zamračený obličej s otevřenou pusou',
+        'zaražený',
+        'zděšený'
     ],
     '😧': [
-        'Anguished Face',
+        'Obličej s úzkostným výrazem',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'cože',
+        'nepříjemný',
+        'nešťastný',
+        'obličej',
+        'páni',
+        'překvapení',
+        'šok',
+        'strašidelný',
+        'stres',
+        'tvář',
+        'utrápený',
+        'úzkost',
+        'vyděšený',
+        'výraz',
+        'wow',
+        'zmučený',
+        'ztrápený'
     ],
     '😨': [
         'Oblíbený',
         ':scared:',
         ':D::',
         'Bojivá tvář',
-        'Překročení'
+        'Překročení',
+        'bát se',
+        'děs',
+        'obavy',
+        'obličej',
+        'smajlík',
+        'strach',
+        'tvář',
+        'ustrašený',
+        'úzkost',
+        'úzkostlivý',
+        'vyděšený',
+        'výraz',
+        'výraz strachu',
+        'znepokojený',
+        'ztrápený'
     ],
     '😰': [
         'Nepříjemná tvář se Sweatem',
@@ -623,21 +1800,70 @@ emojis_language[lang][2] = {
         'Modrá tvář',
         'Dotčená obličej',
         'Nervózní tvář',
-        'Obličej s otevřenou myší a studeným Sweatem'
+        'Obličej s otevřenou myší a studeným Sweatem',
+        'chladno',
+        'jejda',
+        'modrá',
+        'nervózní',
+        'obličej',
+        'otevřený',
+        'pot',
+        'smajlík',
+        'spěchat',
+        'studený',
+        'tvář',
+        'tvář s otevřenou pusou zalitá studeným potem',
+        'uspěchaný',
+        'ústa',
+        'uštvaný',
+        'úzkostný obličej se studeným potem',
+        'vyděšený',
+        'vylekaný',
+        'výraz'
     ],
     '😥': [
         'Smutná, ale Relieved Face',
         ':sad_but_relieved_face:',
         '::(:',
         'Eyebrow Sweat',
-        'Zklamaná, ale Relieved Face'
+        'Zklamaná, ale Relieved Face',
+        'o chlup',
+        'obličej',
+        'smajlík',
+        'smutný',
+        'smutný obličej s výrazem úlevy',
+        'tvář',
+        'údiv',
+        'uf',
+        'úleva',
+        'úzkost',
+        'výraz',
+        'výraz zklamání a úlevy',
+        'zklamání'
     ],
     '😢': [
         'Smaže tvář',
         ':crying_face:',
         '::(:',
         'Sušení',
-        'Slza'
+        'Slza',
+        'brečet',
+        'chybět',
+        'hrozný',
+        'nešťastný',
+        'obličej',
+        'pláč',
+        'plačící obličej',
+        'plačící výraz',
+        'plakat',
+        'ronit slzy',
+        'slzička',
+        'smajlík',
+        'smutek',
+        'stýská se mi',
+        'tvář',
+        'výraz',
+        'zkroušený'
     ],
     '😭': [
         'Hlasité sušení tváří',
@@ -645,53 +1871,182 @@ emojis_language[lang][2] = {
         'Bawling',
         'Sušení',
         'Špatné trhliny',
-        'Sobbing'
+        'Sobbing',
+        'brečet',
+        'nářek',
+        'naříkat',
+        'nešťastný',
+        'obličej',
+        'pláč',
+        'plakat',
+        'potoky slz',
+        'řvát',
+        'slza',
+        'smajlík',
+        'smutek',
+        'tvář',
+        'výraz',
+        'vzlykat',
+        'zoufale plačící obličej',
+        'zoufale plačící výraz'
     ],
     '😱': [
         'Obrazovka obličeje v strachu',
         ':face_screaming_in_fear:',
         'Domovská stránka',
         'Obrazovky',
-        'Obličej obrazovky'
+        'Obličej obrazovky',
+        'bát se',
+        'děs',
+        'Edvard Munch',
+        'hrůza',
+        'křičet strachy',
+        'munch',
+        'obličej',
+        'obličej křičící hrůzou',
+        'překvapený',
+        'smajlík',
+        'šok',
+        'šokovaný',
+        'strach',
+        'tvář',
+        'vyděšený',
+        'výkřik',
+        'výraz',
+        'výraz strachu',
+        'vystrašený',
+        'zděšený'
     ],
     '😖': [
         'Založená tvář',
         ':confounded_face:',
         'Čtvereční myši',
-        'Scrunched Face'
+        'Scrunched Face',
+        'frustrovaný',
+        'mrzutý',
+        'naštvaný',
+        'obličej',
+        'obličej s pláčem na krajíčku',
+        'otrávený',
+        'pocit',
+        'podrážděný',
+        'překvapený',
+        'rozpačitý',
+        'rozrušený',
+        'škleb',
+        'smajlík',
+        'smutný',
+        'tvář',
+        'výraz',
+        'výraz rozpaků',
+        'zatraceně',
+        'zmatený',
+        'znechucený'
     ],
     '😣': [
         'Trvalá tvář',
         ':persevering_face:',
         'Helpless obličej',
-        'Scrunched Oči'
+        'Scrunched Oči',
+        'bolest hlavy',
+        'koncentrace',
+        'migréna',
+        'obličej',
+        'obličej s umíněným výrazem',
+        'šklebit se',
+        'smajlík',
+        'soustředit se',
+        'tvář',
+        'umíněnost',
+        'výraz',
+        'vytrvalost',
+        'vytrvalý výraz'
     ],
     '😞': [
         'Zklamaná tvář',
         ':disappointed_face:',
         '::(:',
         'Špatné',
-        'Sadface'
+        'Sadface',
+        'deprimovaný',
+        'hrůza',
+        'nešťastný',
+        'obličej',
+        'prohrát',
+        'provinilý',
+        'selhání',
+        'skleslý',
+        'sklíčený',
+        'smajlík',
+        'tvář',
+        'vina',
+        'výraz',
+        'zklamání',
+        'zklamaný',
+        'zkroušený',
+        'ztráta'
     ],
     '😓': [
         'Odpojit tvář se Sweatem',
         ':downcast_face_with_sweat:',
         'Tvrdá práce',
         'Špatná Sweat tvář',
-        'Tváří v tvář studenému Sweatu'
+        'Tváří v tvář studenému Sweatu',
+        'bolest hlavy',
+        'chladno',
+        'nervózní',
+        'obličej',
+        'pot',
+        'sklíčený obličej se studeným potem',
+        'smajlík',
+        'smutný',
+        'studený',
+        'to bylo o chlup',
+        'tvář',
+        'tvář zalitá studeným potem',
+        'vyděšený',
+        'výraz'
     ],
     '😩': [
         'Těžká tvář',
         ':weary_face:',
         'Obličej',
-        'Ovládání'
+        'Ovládání',
+        'brečet',
+        'hladový',
+        'naštvaný',
+        'ne',
+        'neštastný',
+        'ospalý',
+        'plakat',
+        'selhání',
+        'smajlík',
+        'smutný',
+        'tvář',
+        'únava',
+        'unavený',
+        'utahaný',
+        'vyčerpání',
+        'vyčerpaný obličej',
+        'výraz',
+        'zkroušený'
     ],
     '😫': [
         'Postavená tvář',
         ':tired_face:',
         'Vyčerpán',
         'Fed nahoru',
-        'Obličej'
+        'Obličej',
+        'kýchat',
+        'kýchnutí',
+        'smajlík',
+        'smutný',
+        'tvář',
+        'únava',
+        'unavený obličej',
+        'unavený výraz',
+        'výraz',
+        'zdřímnutí'
     ],
     '😤': [
         'Obličej se Steam from Nose',
@@ -700,7 +2055,26 @@ emojis_language[lang][2] = {
         'Zmrzlina',
         'Špatná tvář',
         'Pára',
-        'Zaměření s rozzlobenou tváří'
+        'Zaměření s rozzlobenou tváří',
+        'funět',
+        'hněv',
+        'naštvaný',
+        'navztekaný',
+        'obličej',
+        'odfouknutí',
+        'rozčilený',
+        'rozhněvaný',
+        'rozhořčení',
+        'rozlícený',
+        'rozzuřený',
+        'triumf',
+        'vítězství',
+        'vyfouknutí',
+        'výraz',
+        'vztek',
+        'zloba',
+        'zlost',
+        'zuřit'
     ],
     '😡': [
         'Drůbeží tvar',
@@ -710,13 +2084,52 @@ emojis_language[lang][2] = {
         'Grumfatická tvář',
         'Špatná tvář',
         'Červená tvář',
-        ':red:'
+        ':red:',
+        'běsnit',
+        'červená',
+        'červený',
+        'hněv',
+        'naštvaný',
+        'nazlobený',
+        'obličej',
+        'obličej s podrážděným výrazem',
+        'podrážděný',
+        'rozhněvaný',
+        'rozzuřený',
+        'rudý',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'vztek',
+        'zloba',
+        'zlost',
+        'zuřivost',
+        'zuřivý'
     ],
     '😠': [
         'Rozzlobená tvář',
         ':angry_face:',
         'Rozzlobený',
-        'Grumfatická tvář'
+        'Grumfatická tvář',
+        'frustrovaný',
+        'hněv',
+        'hněvivý',
+        'naštvaný',
+        'nešťastný',
+        'obličej',
+        'rozčilený',
+        'rozhněvaný',
+        'rozrušený',
+        'rozzuřený',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'vztek',
+        'vzteklý',
+        'zloba',
+        'zlost',
+        'zuřivost',
+        'zuřivý'
     ],
     '🤬': [
         'Obuv',
@@ -729,21 +2142,87 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Obličej se symboly nad myší',
         'Vážná tvář se symboly pokrytí myší',
-        ':red:'
+        ':red:',
+        'cenzura',
+        'klení',
+        'klít',
+        'lát',
+        'láteřit',
+        'nadávající',
+        'nadávat',
+        'nadávka',
+        'naštvaný',
+        'neslušný',
+        'obličej',
+        'obličej se symboly na puse',
+        'obličej se symboly přes ústa',
+        'rozzlobený',
+        'smajlík',
+        'spílat',
+        'tvář',
+        'vulgarismy',
+        'vulgární',
+        'výraz'
     ],
     '🥲': [
         'Obličej se slzou',
-        ':smiling_face_with_tear:'
+        ':smiling_face_with_tear:',
+        'dojatý',
+        'dojetí',
+        'hrdý',
+        'slza',
+        'slzy radosti',
+        'slzy štěstí',
+        'smajlík',
+        'tvář',
+        'úleva',
+        'úsměv',
+        'usmívající',
+        'usmívající se obličej se slzou',
+        'vděčný',
+        'výraz'
     ],
     '😮‍💨': [
         'Ohebné tváře',
         ':face_exhaling:',
-        'Prasata'
+        'Prasata',
+        'foukat',
+        'kouřit',
+        'lapání po dechu',
+        'obličej',
+        'oddechnutí',
+        'pískání',
+        'povzdech',
+        'šepot',
+        'smajlík',
+        'uf',
+        'úleva',
+        'vyčerpaný',
+        'výdech',
+        'vydechnutí',
+        'vydechující',
+        'vyfukující',
+        'výraz'
     ],
     '😵‍💫': [
         'Obličej se spirálovými oky',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'hypnotizovaný',
+        'motat se',
+        'no páni',
+        'obličej',
+        'obličej se spirálami místo očí',
+        'páni',
+        'potíže',
+        'smajlík',
+        'spirála',
+        'spirály',
+        'spirály místo očí',
+        'výraz',
+        'závrať',
+        'zhypnotizovaný',
+        'zmatený'
     ],
     '😶‍🌫️': [
         'Obličej v mrakech',
@@ -751,23 +2230,87 @@ emojis_language[lang][2] = {
         ':face_in_clouds:',
         'Brain Fog',
         'Zapomenutý',
-        'Haze'
+        'Haze',
+        'duchem nepřítomný',
+        'hlava v oblacích',
+        'nepřítomný',
+        'obličej v mlze',
+        'obličej v oblacích',
+        'smajlík',
+        'tvář'
     ],
     '🥸': [
         'Přestavěná tvář',
-        ':disguised_face:'
+        ':disguised_face:',
+        'brýle',
+        'incognito',
+        'inkognito',
+        'knír',
+        'maskovaný',
+        'obličej v přestrojení',
+        'obočí',
+        'přestrojení',
+        'převlek',
+        'smajlík',
+        'špehovat',
+        'špion',
+        'tvář',
+        'výraz'
     ],
     '🫠': [
         'Tavá tvář',
-        ':melting_face:'
+        ':melting_face:',
+        'horko',
+        'mizení',
+        'rozpaky',
+        'rozpouštění',
+        'rozpuštění',
+        'rozpustit se',
+        'roztékání',
+        'spokojenost',
+        'tající obličej',
+        'tání'
     ],
     '🫢': [
         'Obličej s otevřenými oči a myší',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'mlčet',
+        'neuvěřitelné',
+        'nevěřícnost',
+        'nevíra',
+        'obličej s otevřenýma očima a dlaní před pusou',
+        'omg',
+        'pohoršení',
+        'překvapení',
+        'proboha',
+        'šok',
+        'šokovaný',
+        'trapas',
+        'údiv',
+        'úlek',
+        'úžas'
     ],
     '🫣': [
         'Tváří v tvář mírumilovnému oku',
-        ':face_with_peeking_eye:'
+        ':face_with_peeking_eye:',
+        'bát se',
+        'bojím',
+        'koukat',
+        'kuk',
+        'nakukování',
+        'obličej vykukující jedním okem',
+        'rozpaky',
+        'schovávat se',
+        'šmírování',
+        'špehovat',
+        'stud',
+        'stydět se',
+        'stydlivost',
+        'stydlivý',
+        'uchvácení',
+        'vykouknutí',
+        'zaujetí',
+        'zírání'
     ],
     '🫡': [
         'Oslavovací tvář',
@@ -775,32 +2318,133 @@ emojis_language[lang][2] = {
         'Vojenské',
         'Armáda',
         'RAF',
-        'Námořní loď'
+        'Námořní loď',
+        'ano',
+        'ano pane',
+        'ano paní',
+        'být v pozoru',
+        'pozdrav',
+        'pozor',
+        'rozkaz',
+        'salutování',
+        'salutovat',
+        'salutující obličej',
+        'slunečno',
+        'vojenský pozdrav',
+        'vojsko',
+        'vyhlížet',
+        'zastíněné oči',
+        'zastínit oči před sluncem'
     ],
     '🫥': [
         'Tečkovaná čára',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'deprese',
+        'introvert',
+        'já tu nejsem',
+        'mizící',
+        'neviditelný',
+        'obličej s tečkovaným obrysem',
+        'schovaný',
+        'skrytý',
+        'stud',
+        'zmizet'
     ],
     '🫤': [
         'Obličej s úhlopříčným úderem',
-        ':face_with_diagonal_mouth:'
+        ':face_with_diagonal_mouth:',
+        'ech',
+        'frustrovaný',
+        'meh',
+        'na pochybách',
+        'nejistý',
+        'nerozhodný',
+        'nic moc',
+        'obličej s pusou našikmo',
+        'pf',
+        'pochyby',
+        'skeptický',
+        'zklamání',
+        'zmatený'
     ],
     '🥹': [
         'Tváří v tvář zadním rytím',
-        ':face_holding_back_tears:'
+        ':face_holding_back_tears:',
+        'aww',
+        'dojetí',
+        'emoce',
+        'hněv',
+        'hrdost',
+        'obdiv',
+        'obličej se slzami na krajíčku',
+        'pěkně prosím',
+        'pláč',
+        'pocity',
+        'prosík',
+        'psí oči',
+        'rozpaky',
+        'sebeovládání',
+        'slzičky',
+        'slzy na krajíčku',
+        'slzy štěstí',
+        'smutek',
+        'vděčnost'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Třesoucí se obličej',
+        ':shaking_face:',
+        'obličej',
+        'panika',
+        'překvapení',
+        'šok',
+        'třas',
+        'třesavka',
+        'tvář',
+        'vibrace',
+        'výraz',
+        'zemětřesení'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Kroucení hlavou ze strany na stranu',
+        ':head_shaking_horizontally:',
+        'kroucení',
+        'ne',
+        'nesouhlas',
+        'vrtění'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Kývání hlavou nahoru a dolů',
+        ':head_shaking_vertically:',
+        'ano',
+        'kývání',
+        'kývnutí',
+        'přikývnutí',
+        'přikyvování',
+        'souhlas'
+    ],
+    '🫩': [
+        'Obličej s kruhy pod očima',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'kruhy',
+        'obličej',
+        'oči',
+        'ospalost',
+        'pozdě',
+        'únava',
+        'váčky',
+        'vyčerpanost',
+        'znuděnost'
     ],
     '😈': [
         'Obličej se rohy',
@@ -810,7 +2454,24 @@ emojis_language[lang][2] = {
         'Šťastný Devil',
         'Fialový Devil',
         'Červený Devil',
-        ':purple:'
+        ':purple:',
+        'čert',
+        'ďábel',
+        'ďáblík',
+        'démon',
+        'fantasy',
+        'fialový čert',
+        'obličej',
+        'pohádka',
+        'rohatý',
+        'rohy',
+        'škodolibý',
+        'smajlík',
+        'tvář',
+        'úsměv',
+        'úsměv s rohy',
+        'usmívající se obličej s rohy',
+        'výraz'
     ],
     '👿': [
         'Rozzlobená tvář s rohy',
@@ -821,44 +2482,137 @@ emojis_language[lang][2] = {
         'Fialový goblin',
         'Smutný Devil',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'čert',
+        'ďábel',
+        'démon',
+        'fantasy',
+        'naštvaný',
+        'navztekaný',
+        'obličej',
+        'pohádka',
+        'rohy',
+        'rozzlobený',
+        'škodolibý',
+        'skřet',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'vztek',
+        'zákeřný',
+        'zlomyslný',
+        'zlý'
     ],
     '🤡': [
         'Květinová tvář',
         ':clown_face:',
         'Kreepy klauny',
         'Zlý klaunn',
-        'Děsivý klaunn'
+        'Děsivý klaunn',
+        'kašpar',
+        'klaun',
+        'klaunský obličej',
+        'obličej',
+        'šašek',
+        'smajlík',
+        'tvář',
+        'tvář klauna',
+        'výraz'
     ],
     '👽': [
         'mimozemšťan',
         ':alien:',
-        'ET'
+        'ET',
+        'bytost',
+        'fantasy',
+        'obličej',
+        'pohádka',
+        'příšera',
+        'sci-fi',
+        'smajlík',
+        'tvář',
+        'ufo',
+        'ufon',
+        'ufoun',
+        'vesmír',
+        'výraz'
     ],
     '👾': [
         'Alien monstrum',
         ':alien_monster:',
         'Vnitřní vesmír',
-        'Video hry monstrum'
+        'Video hry monstrum',
+        'bytost',
+        'fantasy',
+        'hra',
+        'marťan',
+        'mimozemská příšera',
+        'mimozemšťan',
+        'obličej',
+        'pixely',
+        'pohádka',
+        'příšera',
+        'smajlík',
+        'space invaders',
+        'tvář',
+        'ufo',
+        'vesmír',
+        'vetřelec',
+        'výraz'
     ],
     '🤖': [
-        'Robot',
+        'Obličej robota',
         ':robot:',
-        'Robot tvář'
+        'Robot tvář',
+        'automat',
+        'obličej',
+        'příšera',
+        'robot',
+        'smajlík',
+        'tvář',
+        'výraz'
     ],
     '👹': [
-        'Ogre',
+        'Zlobr',
         ':ogre:',
         'Maska obličej',
         'Oni',
         'Červená monstrum',
         'Japonština',
-        ':red:'
+        ':red:',
+        'bytost',
+        'ďábel',
+        'fantasy',
+        'japonský',
+        'lidožrout',
+        'maska',
+        'monstrum',
+        'obličej',
+        'obr',
+        'pohádka',
+        'příšera',
+        'smajlík',
+        'strašák',
+        'strašidlo',
+        'tvář',
+        'výraz'
     ],
     '👻': [
         'Duch',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'bubák',
+        'bububu',
+        'bytost',
+        'fantasy',
+        'obličej',
+        'pohádka',
+        'příšera',
+        'smajlík',
+        'strašidelný',
+        'strašidlo',
+        'tvář',
+        'výraz'
     ],
     '🗣️': [
         'Řečnická hlava',
@@ -867,7 +2621,22 @@ emojis_language[lang][2] = {
         'Zpráva',
         'Vykřikování',
         'Řečnická hlava v Silhouette',
-        ':blue:'
+        ':blue:',
+        'hlava',
+        'mluvící hlava',
+        'mluvit',
+        'obličej',
+        'obrys',
+        'povídat',
+        'přednáška',
+        'proslov',
+        'řeč',
+        'řečník',
+        'silueta',
+        'smajlík',
+        'tvář',
+        'vyprávět',
+        'výraz'
     ],
     '👤': [
         'Prach v Silhouetě',
@@ -876,12 +2645,32 @@ emojis_language[lang][2] = {
         'Silhouette',
         'Uživatel',
         'Siluet osoby',
-        ':blue:'
+        ':blue:',
+        'busta',
+        'bysta',
+        'obrys',
+        'osoba',
+        'silueta',
+        'silueta busty',
+        'silueta bysty',
+        'tajemný',
+        'záhada'
     ],
     '🫂': [
         'Hloubání lidí',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'člověk',
+        'díky',
+        'loučení',
+        'náruč',
+        'objetí',
+        'objímající se lidé',
+        'osoba',
+        'pozdrav',
+        'přátelství',
+        'sbohem',
+        'vděčnost'
     ],
     '👥': [
         'Útoky v Silhouette',
@@ -890,7 +2679,19 @@ emojis_language[lang][2] = {
         'Silhouettes',
         'Uživatelé',
         'Silueta dvou lidí',
-        ':blue:'
+        ':blue:',
+        'busta',
+        'bysta',
+        'hlavy',
+        'kamarád',
+        'lidé',
+        'nejlepší kamarádi',
+        'obrysy lidí',
+        'osoby',
+        'přátelé',
+        'silueta',
+        'silueta dvojice bust',
+        'siluety byst'
     ]
 };
 /*people*/
@@ -899,32 +2700,89 @@ emojis_language[lang][3] = {
         'Děti',
         ':baby:',
         'Dítě',
-        'Dnešní'
+        'Dnešní',
+        'batole',
+        'člověk',
+        'kojenec',
+        'malé dítě',
+        'malý',
+        'miminko',
+        'mimino',
+        'nemluvně',
+        'novorozeně',
+        'těhotenství',
+        'těhotná',
+        'žvatlat'
     ],
     '🧒{{skin_tone}}': [
         'Dítě',
         ':child:',
-        'Pohlaví neutrální dítě'
+        'Pohlaví neutrální dítě',
+        'člověk',
+        'děcko',
+        'genderově neutrální',
+        'malé',
+        'mladý',
+        'neutrální',
+        'ratolest'
     ],
     '👧{{skin_tone}}': [
         'Dívka',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'copatá',
+        'copy',
+        'culíky',
+        'dcera',
+        'děvče',
+        'holčička',
+        'holka',
+        'malá',
+        'panna',
+        'zvěrokruh'
+    ],
+    '👦{{skin_tone}}': [
+        'Chlapec',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'hoch',
+        'kluk',
+        'malý'
     ],
     '🧑{{skin_tone}}': [
         'Osoba',
         ':person:',
         'Pohlaví neutrální dospělý',
         'Dospělý',
-        ':person:'
+        'člověk',
+        'dospělák',
+        'neutrální'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Osoba s plnovousem',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'brada',
+        'člověk',
+        'člověk s vousy',
+        'plnovous',
+        'vous',
+        'vousáč',
+        'vousatý',
+        'vousy'
     ],
     '🧑{{skin_tone}}‍🦰': [
         'Osoba: Červené vlasy',
@@ -932,38 +2790,79 @@ emojis_language[lang][3] = {
         'Perník perličky',
         'Čelní hlava',
         'Osoba s červenými vlasy',
-        ':person:'
+        ':person:',
+        'člověk',
+        'dospělák',
+        'dospělý',
+        'neutrální',
+        'osoba',
+        'zrzavé vlasy'
     ],
     '🧑{{skin_tone}}‍🦱': [
         'Osoba: Curly vlasy',
         ':person_curly_hair:',
         'Osoba s Curly vlasy',
-        ':person:'
+        ':person:',
+        'člověk',
+        'dospělák',
+        'dospělý',
+        'kudrnaté vlasy',
+        'neutrální',
+        'osoba'
     ],
     '🧑{{skin_tone}}‍🦳': [
         'Osoba: Bílé vlasy',
         ':person_white_hair:',
         'Osoba s šedými vlasy',
-        ':person:'
+        ':person:',
+        'bílé vlasy',
+        'člověk',
+        'dospělák',
+        'dospělý',
+        'neutrální',
+        'osoba'
     ],
     '🧑{{skin_tone}}‍🦲': [
         'Osoba: Plemeno',
         ':person_bald:',
         'Osoba bez vlasů',
-        ':person:'
+        ':person:',
+        'bez vlasů',
+        'člověk',
+        'dospělák',
+        'dospělý',
+        'neutrální',
+        'osoba'
     ],
     '👱{{skin_tone}}': [
         'Osoba: Klondýnské vlasy',
         ':person_blond_hair:',
         'Osoba s Blondýnskými vlasy',
-        ':person:'
+        ':person:',
+        'blond',
+        'blond vlasy',
+        'blonďák',
+        'blondýn',
+        'člověk',
+        'člověk s blond vlasy',
+        'muž',
+        'muž s blond vlasy',
+        'plavovlasý',
+        'světlé vlasy'
     ],
     '👨{{skin_tone}}': [
         'Pán',
         ':man:',
         'Muž',
         'Moustache Man',
-        ':man:'
+        'brácha',
+        'bratr',
+        'chlap',
+        'chlapec',
+        'člověk',
+        'kamarád',
+        'kluk',
+        'přítel'
     ],
     '🧔{{skin_tone}}‍♂️': [
         'Člověk',
@@ -971,7 +2870,11 @@ emojis_language[lang][3] = {
         'Beard',
         'Beed Man',
         'Bezdrátová osoba',
-        ':man:'
+        ':man:',
+        'muž s plnovousem',
+        'plnovous',
+        'vous',
+        'vousáč'
     ],
     '👨{{skin_tone}}‍🦰': [
         'Man: Červené vlasy',
@@ -979,31 +2882,75 @@ emojis_language[lang][3] = {
         'Česnek',
         'Man Redhead',
         'Člověk s červenými vlasy',
-        ':man:'
+        ':man:',
+        'brácha',
+        'bratr',
+        'chlap',
+        'chlapec',
+        'člověk',
+        'kamarád',
+        'kluk',
+        'muž',
+        'přítel',
+        'zrzavé vlasy'
     ],
     '👨{{skin_tone}}‍🦱': [
         'Člověk: Křivky',
         ':man_curly_hair:',
         'Člověk s Curly Vlasy',
-        ':man:'
+        ':man:',
+        'brácha',
+        'bratr',
+        'chlap',
+        'chlapec',
+        'člověk',
+        'kamarád',
+        'kluk',
+        'kudrnaté vlasy',
+        'muž',
+        'přítel'
     ],
     '👨{{skin_tone}}‍🦳': [
         'Muž: Bílé vlasy',
         ':man_white_hair:',
         'Man s šedými vlasy',
-        ':man:'
+        ':man:',
+        'bílé vlasy',
+        'brácha',
+        'bratr',
+        'chlap',
+        'chlapec',
+        'člověk',
+        'kamarád',
+        'kluk',
+        'muž',
+        'přítel'
     ],
     '👨{{skin_tone}}‍🦲': [
         'Člověk',
         ':man_bald:',
         'Člověk bez vlasů',
-        ':man:'
+        ':man:',
+        'bez vlasů',
+        'brácha',
+        'bratr',
+        'chlap',
+        'chlapec',
+        'kamarád',
+        'kluk',
+        'muž',
+        'přítel'
     ],
     '👱{{skin_tone}}‍♂️': [
         'Člověk: Klondýnské vlasy',
         ':man_blond_hair:',
         'Man s blondýnskými vlasy',
-        ':man:'
+        ':man:',
+        'blond',
+        'blonďák',
+        'muž',
+        'plavovlasý',
+        'světlovlasý'
     ],
     '👩{{skin_tone}}': [
         'Žena',
@@ -1011,14 +2958,27 @@ emojis_language[lang][3] = {
         'Samice',
         'Lady',
         'Žlutá žena',
-        ':woman:'
+        'blond',
+        'blonďatá',
+        'blondýna',
+        'člověk',
+        'dívka',
+        'paní',
+        'plavovlasá',
+        'sestřih',
+        'účes'
     ],
     '🧔{{skin_tone}}‍♀️': [
         'Ženský: Beard',
         ':woman_beard:',
         'Beard',
         'Bezdrátová žena',
-        ':woman:'
+        ':woman:',
+        'plnovous',
+        'vous',
+        'vousatá žena',
+        'žena',
+        'žena s plnovousem'
     ],
     '👩{{skin_tone}}‍🦰': [
         'Ženský: Červené vlasy',
@@ -1026,58 +2986,145 @@ emojis_language[lang][3] = {
         'Ženka',
         'Woman Redhead',
         'Žena s červeným vlasem',
-        ':woman:'
+        ':woman:',
+        'blond',
+        'blonďatá',
+        'blondýna',
+        'člověk',
+        'dívka',
+        'paní',
+        'plavovlasá',
+        'sestřih',
+        'účes',
+        'žena',
+        'zrzavé vlasy'
     ],
     '👩{{skin_tone}}‍🦱': [
         'Ženský: Curly Vlasy',
         ':woman_curly_hair:',
         'Žena s Curly Vlasy',
-        ':woman:'
+        ':woman:',
+        'blond',
+        'blonďatá',
+        'blondýna',
+        'člověk',
+        'dívka',
+        'kudrnaté vlasy',
+        'paní',
+        'plavovlasá',
+        'sestřih',
+        'účes',
+        'žena'
     ],
     '👩{{skin_tone}}‍🦳': [
         'Ženský: Bílé vlasy',
         ':woman_white_hair:',
         'Žena se šedými vlasy',
-        ':woman:'
+        ':woman:',
+        'bílé vlasy',
+        'blond',
+        'blonďatá',
+        'blondýna',
+        'člověk',
+        'dívka',
+        'paní',
+        'plavovlasá',
+        'sestřih',
+        'účes',
+        'žena'
     ],
     '👩{{skin_tone}}‍🦲': [
         'Ženský: Plád',
         ':woman_bald:',
         'Žena bez vlasů',
-        ':woman:'
+        ':woman:',
+        'bez vlasů',
+        'blond',
+        'blonďatá',
+        'blondýna',
+        'člověk',
+        'dívka',
+        'paní',
+        'plavovlasá',
+        'sestřih',
+        'účes',
+        'žena'
     ],
     '👱{{skin_tone}}‍♀️': [
         'Ženský: Klondýnská vlasy',
         ':woman_blond_hair:',
         'Žena s blondýnskými vlasy',
-        ':woman:'
+        ':woman:',
+        'blond',
+        'blondýna',
+        'blondýnka',
+        'člověk',
+        'osoba',
+        'plavovláska',
+        'světlovláska',
+        'žena'
     ],
     '👴{{skin_tone}}': [
         'Starší muž',
         ':older_man:',
         ':older:',
-        'Starší muž',
         'Grandpa',
         'Starý muž',
-        ':man:'
+        ':man:',
+        'člověk',
+        'děda',
+        'dědeček',
+        'důchodce',
+        'moudrý',
+        'muž',
+        'pán',
+        'plešatět',
+        'plešatý',
+        'senior',
+        'stařec',
+        'starý',
+        'vševěd'
     ],
     '👵{{skin_tone}}': [
         'Starší žena',
         ':older_woman:',
         ':older:',
-        'Starší žena',
         'Prach',
         'Nanna',
         'Stará dáma',
         'Stará žena',
-        ':woman:'
+        ':woman:',
+        'babička',
+        'blond',
+        'blondýna',
+        'člověk',
+        'moudrá',
+        'paní',
+        'seniorka',
+        'špatný účes',
+        'stará',
+        'stařena',
+        'stařenka',
+        'staromódní',
+        'starý',
+        'žena'
     ],
     '🧓{{skin_tone}}': [
         'Starší osoba',
         ':older_person:',
         ':older:',
         'Pohlaví neutrální starší dospělí',
-        ':person:'
+        ':person:',
+        'člověk',
+        'důchodce',
+        'neutrální',
+        'osoba',
+        'postarší',
+        'šedovlasý',
+        'stará',
+        'starší člověk',
+        'starší dospělý člověk',
+        'starý'
     ],
     '👼{{skin_tone}}': [
         'Dětský anděl',
@@ -1085,7 +3132,20 @@ emojis_language[lang][3] = {
         'Úhelník',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'anděl',
+        'andílek',
+        'člověk',
+        'dítě',
+        'fantasy',
+        'kostel',
+        'miminko',
+        'obličej',
+        'pohádka',
+        'smajlík',
+        'tvář',
+        'víra',
+        'výraz'
     ],
     '🎅{{skin_tone}}': [
         'Santa Claus',
@@ -1093,24 +3153,66 @@ emojis_language[lang][3] = {
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'člověk',
+        'Děda Mráz',
+        'fantasy',
+        'Mikuláš',
+        'oslava',
+        'otec',
+        'pohádka',
+        'santa',
+        'vánoce'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Santa Clausová',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'babička',
+        'člověk',
+        'fantasy',
+        'matka',
+        'oslava',
+        'pohádka',
+        'santa',
+        'stará',
+        'stařenka',
+        'vánoce',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Santa',
         ':mx_clause:',
         'Vánoce člověka',
-        ':person:'
+        ':person:',
+        'čepice',
+        'člověk',
+        'fantasy',
+        'Ježíšek',
+        'oslava',
+        'osoba',
+        'pohádka',
+        'santa claus',
+        'santovská čepice',
+        'slavit',
+        'svátky',
+        'vánoce',
+        'vánoční'
     ],
     '🤴{{skin_tone}}': [
-        'Prince',
+        'Princ',
         ':price:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'fantasy',
+        'koruna',
+        'král',
+        'královský',
+        'panovník',
+        'pohádka',
+        'vládce',
+        'vznešený'
     ],
     '👸{{skin_tone}}': [
         'Princezna',
@@ -1118,12 +3220,29 @@ emojis_language[lang][3] = {
         'Blondýnská žirla',
         'Cívka s korunou',
         'Dívka s Tiara',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'fantasy',
+        'koruna',
+        'královna',
+        'pohádka',
+        'vládkyně'
     ],
     '🫅{{skin_tone}}': [
         'Osoba s korunou',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'člověk s korunou na hlavě',
+        'korunovaný',
+        'král',
+        'královna',
+        'královský',
+        'monarcha',
+        'panovník',
+        'šlechta',
+        'veličenstvo',
+        'vládce',
+        'vznešený'
     ],
     '👳{{skin_tone}}‍♂️': [
         'Člověk s Turbínem',
@@ -1133,7 +3252,10 @@ emojis_language[lang][3] = {
         'muslimština',
         'Sikh',
         'Turbán',
-        ':man:'
+        ':man:',
+        'muž',
+        'muž s turbanem',
+        'turban'
     ],
     '👳{{skin_tone}}‍♀️': [
         'Ženská zimní Turbanština',
@@ -1143,7 +3265,12 @@ emojis_language[lang][3] = {
         'muslimština',
         'Sikh',
         'Turbán',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'osoba',
+        'turban',
+        'žena',
+        'žena s turbanem'
     ],
     '👳{{skin_tone}}': [
         'Osoba Wearing Turban',
@@ -1153,7 +3280,13 @@ emojis_language[lang][3] = {
         'muslimština',
         'Sikh',
         'Turbán',
-        ':person:'
+        ':person:',
+        'člověk',
+        'člověk s turbanem',
+        'muž',
+        'muž v turbanu',
+        'pokrývka hlavy',
+        'turban'
     ],
     '👲{{skin_tone}}': [
         'Osoba s lebkou',
@@ -1161,32 +3294,54 @@ emojis_language[lang][3] = {
         'Asijský muž',
         'Člověk s čínskou čepicí',
         'Man s Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'čepice',
+        'člověk',
+        'gua pi mao',
+        'kua pchi mao',
+        'muž',
+        'muž s čínskou čepicí'
     ],
     '🧕{{skin_tone}}': [
         'Žena se šátkem',
         ':woman_with_headscarf:',
         'Hijab',
         'Osoba se šátkem',
-        ':woman:'
+        ':woman:',
+        'bandana',
+        'člověk',
+        'hidžáb',
+        'mantila',
+        'šátek',
+        'tichel',
+        'závoj',
+        'žena s šátkem na hlavě',
+        'žena v šátku'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Člověk v Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Člověk v obleku',
-        'Svatba',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
         'Žena v Tuxedu',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Dámský oblek',
         'Svatba',
-        ':woman:'
+        ':woman:',
+        'smoking',
+        'žena',
+        'žena ve smokingu'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Člověk v Tuxedo',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Člověk v obleku',
+        'Svatba',
+        ':man:',
+        'muž',
+        'muž ve smokingu',
+        'smoking',
+        'ženich'
     ],
     '🤵{{skin_tone}}': [
         'Osoba v Tuxedu',
@@ -1195,7 +3350,20 @@ emojis_language[lang][3] = {
         'Groom',
         'Osoba v obleku',
         'Svatba',
-        ':person:'
+        ':person:',
+        'člověk',
+        'formální',
+        'motýlek',
+        'muž',
+        'muž ve smokingu',
+        'oblek',
+        'osoba',
+        'osoba ve smokingu',
+        'sako',
+        'smoking',
+        'smokink',
+        'společenský oděv',
+        'ženich'
     ],
     '👰{{skin_tone}}‍♂️': [
         'Člověk se závojem',
@@ -1204,7 +3372,11 @@ emojis_language[lang][3] = {
         'Svatba',
         'Mostěnka',
         'Manželství',
-        ':man:'
+        ':man:',
+        'muž',
+        'muž se závojem',
+        'závoj',
+        'ženich'
     ],
     '👰{{skin_tone}}‍♀️': [
         'Žena se závojem',
@@ -1214,7 +3386,10 @@ emojis_language[lang][3] = {
         'Prostor',
         'Ořeď se závojí',
         'Manželství',
-        ':woman:'
+        ':woman:',
+        'nevěsta',
+        'závoj',
+        'žena'
     ],
     '👰{{skin_tone}}': [
         'Osoba se závojem',
@@ -1222,36 +3397,109 @@ emojis_language[lang][3] = {
         ':veil:',
         'Svatba',
         'Manželství',
-        ':person:'
+        ':person:',
+        'člověk',
+        'nevěsta',
+        'nevěsta se závojem',
+        'osoba',
+        'svatební',
+        'vdavky',
+        'závoj'
     ],
     '👨{{skin_tone}}‍🍼': [
         'Člověk krmení dítěte',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'chůva',
+        'člověk',
+        'dítě',
+        'kojenec',
+        'kojení',
+        'krmení',
+        'krmící tatínek',
+        'krmit',
+        'muž',
+        'muž krmící dítě z lahve',
+        'nemluvně',
+        'novorozenec',
+        'osoba',
+        'otec',
+        'táta',
+        'tatínek'
     ],
     '👩{{skin_tone}}‍🍼': [
         'Ženské krmné dítě',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'chůva',
+        'dítě',
+        'kojenec',
+        'kojení',
+        'kojící maminka',
+        'kojit',
+        'krmení',
+        'krmící maminka',
+        'krmit',
+        'maminka',
+        'mamka',
+        'matka',
+        'matka s dítětem',
+        'nemluvně',
+        'novorozenec',
+        'osoba',
+        'rodiče',
+        'žena',
+        'žena krmící dítě z lahve'
     ],
     '🧑{{skin_tone}}‍🍼': [
         'Osoba krmit dítě',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'chůva',
+        'člověk',
+        'dítě',
+        'kojenec',
+        'kojení',
+        'krmení',
+        'krmit',
+        'nemluvně',
+        'novorozenec',
+        'osoba',
+        'osoba krmící dítě z lahve',
+        'rodiče'
     ],
-    '🥷': [
-        'Ninja',
-        ':ninja:'
+    '🥷{{skin_tone}}': [
+        'Nindža',
+        ':ninja:',
+        'bojovník',
+        'člověk',
+        'kradmý',
+        'kukla',
+        'nájemný vrah',
+        'nenápadný',
+        'ninja',
+        'osoba',
+        'plížit se',
+        'přikrást se',
+        'špion',
+        'tajný'
     ],
     '🫃{{skin_tone}}': [
         'Březí muž',
         ':pregnant_man:',
         ':pregnant:',
         'těhotenství',
-        ':man:'
+        ':man:',
+        'břicho',
+        'člověk',
+        'nadmutý',
+        'plný',
+        'přejezený',
+        'těhotný',
+        'těhotný muž'
     ],
     '🤰{{skin_tone}}': [
         'Těhotná žena',
@@ -1259,56 +3507,134 @@ emojis_language[lang][3] = {
         ':pregnant:',
         'těhotenství',
         'Březí dáma',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'gravidní',
+        'těhotná',
+        'žena'
     ],
     '🫄{{skin_tone}}': [
         'Březí osoba',
         ':pregnant_person:',
         ':pregnant:',
         'těhotenství',
-        ':person:'
+        ':person:',
+        'břicho',
+        'člověk',
+        'nadmutá',
+        'nadmutý',
+        'plná',
+        'plný',
+        'přejezený',
+        'těhotná',
+        'těhotná osoba',
+        'těhotný'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Kojení',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'člověk',
+        'dítě',
+        'kojenec',
+        'kojit',
+        'krmení',
+        'maminka',
+        'mamka',
+        'matka',
+        'miminko',
+        'mimino',
+        'nemluvně',
+        'novorozeně',
+        'prsa',
+        'prso'
     ],
     '🦸{{skin_tone}}‍♂️': [
-        'Man Superhero',
+        'Superhrdina',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'hrdina',
+        'kladná postava',
+        'muž',
+        'superschopnost'
     ],
     '🦸{{skin_tone}}‍♀️': [
         'Žena Superhero',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'hrdinka',
+        'kladná postava',
+        'superhrdina',
+        'superhrdinka',
+        'superschopnost',
+        'žena'
     ],
     '🦸{{skin_tone}}': [
         'Osoba Superhero',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'Batwoman',
+        'dobro',
+        'dobrý člověk',
+        'hrdina',
+        'hrdinka',
+        'klaďas',
+        'kladná postava',
+        'superhrdina',
+        'superhrdinka',
+        'superhrdinská postava',
+        'superschopnost',
+        'superschopnosti',
+        'superžena',
+        'Wonderwoman'
     ],
     '🦹{{skin_tone}}‍♂️': [
-        'Man Supervillain',
+        'Superpadouch',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'muž',
+        'padouch',
+        'superschopnost',
+        'superzločinec',
+        'záporná postava'
     ],
     '🦹{{skin_tone}}‍♀️': [
         'Ženský dohled',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'padouška',
+        'superpadouška',
+        'superschopnost',
+        'superzloduška',
+        'záporná postava',
+        'žena'
     ],
     '🦹{{skin_tone}}': [
         'Osoba dohlížející',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'darebák',
+        'lotr',
+        'lump',
+        'muž',
+        'padouch',
+        'superpadouch',
+        'superschopnost',
+        'superzločinec',
+        'superzloduch',
+        'záporák',
+        'záporná postava',
+        'záporný hrdina',
+        'zločinec',
+        'zloduch',
+        'zlý'
     ],
     '🧙{{skin_tone}}‍♂️': [
         'Můh',
@@ -1316,7 +3642,11 @@ emojis_language[lang][3] = {
         ':mage:',
         'Sorcerer',
         'Průvodce',
-        ':man:'
+        ':man:',
+        'čaroděj',
+        'čarodějník',
+        'kouzelník',
+        'mág'
     ],
     '🧙{{skin_tone}}‍♀️': [
         'Ženská matka',
@@ -1325,107 +3655,222 @@ emojis_language[lang][3] = {
         'Česnek',
         'Sorcert',
         'Průvodce',
-        ':woman:'
+        ':woman:',
+        'čarodějka',
+        'čarodějnice',
+        'kouzelnice',
+        'mágyně',
+        'vědma'
     ],
     '🧙{{skin_tone}}': [
         'Osobní Mage',
         ':person_mage:',
         ':mage:',
         'Průvodce',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'čaroděj',
+        'čarodějník',
+        'čarovat',
+        'černokněžník',
+        'člověk',
+        'kouzelník',
+        'kouzlo',
+        'mág',
+        'magie',
+        'RPG',
+        'zaklínadlo'
     ],
     '🧚{{skin_tone}}‍♂️': [
-        'Man Fairy',
+        'Okřídlený skřítek',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'oberon',
+        'puk',
+        'vílák'
     ],
     '🧚{{skin_tone}}‍♀️': [
         'Ženská žilka',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'divoženka',
+        'elfka',
+        'okřídlená víla',
+        'rusalka',
+        'titánie'
     ],
     '🧚{{skin_tone}}': [
         'Osoba Fairy',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'duch',
+        'fantasy',
+        'křídla',
+        'oberon',
+        'puk',
+        'skřítek',
+        'titánie',
+        'víla',
+        'víla s křídly',
+        'vílák'
     ],
     '🧛{{skin_tone}}‍♂️': [
         'Man upíří',
         ':man_vampire:',
         ':vampire:',
         'Dracula',
-        ':man:'
+        ':man:',
+        'drákula',
+        'nemrtvý',
+        'upír',
+        'vampýr'
     ],
     '🧛{{skin_tone}}‍♀️': [
         'Ženský upír',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'nemrtvá',
+        'upírka',
+        'vampýrka'
     ],
     '🧛{{skin_tone}}': [
         'Osoba upíří',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'drákula',
+        'krev',
+        'nemrtvý',
+        'Nosferatu',
+        'obličej upíra',
+        'sát',
+        'špičáky',
+        'tesáky',
+        'upír',
+        'vampýr'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Mořský muž',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'mořský',
+        'nymfa',
+        'panic',
+        'poseidón',
+        'tritón'
     ],
     '🧜{{skin_tone}}‍♀️': [
-        'Mermaid',
+        'Mořská panna',
         ':mermaid:',
         'Mergirl',
-        ':woman:'
+        ':woman:',
+        'mořská',
+        'nymfa',
+        'víla',
+        'žena'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Mořská bytost',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'ariel',
+        'moře',
+        'mořská',
+        'mořská víla',
+        'mořská žena',
+        'mořský',
+        'muž',
+        'nymfa',
+        'panic',
+        'panna',
+        'postava',
+        'siréna',
+        'trojzubec'
     ],
     '🧝{{skin_tone}}‍♂️': [
-        'Man Elf',
+        'Elf',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'kouzelná',
+        'les',
+        'lesní',
+        'magie',
+        'muž',
+        'postava'
     ],
     '🧝{{skin_tone}}‍♀️': [
         'Ženský Elf',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'divoženka',
+        'elfka',
+        'kouzelná',
+        'les',
+        'magie',
+        'postava'
     ],
     '🧝{{skin_tone}}': [
         'Osoba Elf',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'elf',
+        'fantasy',
+        'kouzelná',
+        'Legolas',
+        'les',
+        'LOTR',
+        'magie',
+        'obličej elfa',
+        'Pán prstenů',
+        'postava',
+        'RPG'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Džin',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'aladin',
+        'duch',
+        'lahev',
+        'lampa',
+        'muž'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Džinka',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'aladin',
+        'duch',
+        'džin',
+        'lahev',
+        'lampa',
+        'žena'
     ],
     '🧞': [
         'Genie osoby',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'aladin',
+        'duch',
+        'duch z lahve',
+        'džin',
+        'džin z lampy',
+        'kouzelná lampa',
+        'lahev',
+        'lampa',
+        'přání'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
+    '🕵{{skin_tone}}‍♂️': [
         'Člověk detekoval',
         ':man_detective:',
         ':detective:',
@@ -1436,9 +3881,18 @@ emojis_language[lang][3] = {
         'Spánek nebo Spy',
         '007',
         'Inspektor',
-        ':man:'
+        ':man:',
+        'agent',
+        'čmuchal',
+        'detektiv',
+        'kriminální inspektor',
+        'muž',
+        'očko',
+        'špeh',
+        'špión',
+        'vyšetřovatel'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
+    '🕵{{skin_tone}}‍♀️': [
         'Detekční žena',
         ':woman_detective:',
         ':detective:',
@@ -1449,7 +3903,19 @@ emojis_language[lang][3] = {
         'Spánek nebo Spy',
         '007',
         'Inspektor',
-        ':woman:'
+        ':woman:',
+        'agentka',
+        'člověk',
+        'čmuchalka',
+        'detektivka',
+        'inspektorka',
+        'kriminální inspektorka',
+        'očko',
+        'špehyně',
+        'špiónka',
+        'utajení',
+        'vyšetřovatelka',
+        'žena'
     ],
     '🕵{{skin_tone}}': [
         'Detekce osoby',
@@ -1462,7 +3928,20 @@ emojis_language[lang][3] = {
         'Spánek nebo Spy',
         '007',
         'Inspektor',
-        ':person:'
+        ':person:',
+        'agent',
+        'člověk',
+        'čmuchal',
+        'detektiv',
+        'muž',
+        'očko',
+        'povolání',
+        'práce',
+        'slídit',
+        'špeh',
+        'špión',
+        'utajení',
+        'vyšetřovatel'
     ],
     '💂{{skin_tone}}‍♂️': [
         'Člověk: Strážce',
@@ -1470,7 +3949,10 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britský strážce',
         'Nozová ochrana',
-        ':man:'
+        ':man:',
+        'muž',
+        'stráž',
+        'strážce'
     ],
     '💂{{skin_tone}}‍♀️': [
         'Žena: Strážce',
@@ -1478,7 +3960,19 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britský strážce',
         'Nozová ochrana',
-        ':woman:'
+        ':woman:',
+        'Buckinghamský palác',
+        'člověk',
+        'garda',
+        'helma',
+        'hlídka',
+        'Londýn',
+        'povolání',
+        'práce',
+        'přilba',
+        'stráž',
+        'strážkyně',
+        'žena'
     ],
     '💂{{skin_tone}}': [
         'Osoba: Strážce',
@@ -1486,7 +3980,19 @@ emojis_language[lang][3] = {
         ':guard:',
         'Britský strážce',
         'Nozová ochrana',
-        ':person:'
+        ':person:',
+        'Buckinghamský palác',
+        'člověk',
+        'garda',
+        'gardista',
+        'hlídač',
+        'hlídka',
+        'Londýn',
+        'povolání',
+        'práce',
+        'přilba',
+        'stráž',
+        'strážce'
     ],
     '👮{{skin_tone}}‍♂️': [
         'Policejní důstojník',
@@ -1495,7 +4001,11 @@ emojis_language[lang][3] = {
         'Cop',
         'Policie',
         'Politika',
-        ':man:'
+        ':man:',
+        'muž',
+        'policajt',
+        'policista',
+        'strážník'
     ],
     '👮{{skin_tone}}‍♀️': [
         'Policejní důstojník pro ženy',
@@ -1504,7 +4014,16 @@ emojis_language[lang][3] = {
         'Cop',
         'Policie',
         'Politika',
-        ':woman:'
+        ':woman:',
+        'důstojnice',
+        'policajtka',
+        'policejní',
+        'policistka',
+        'povolání',
+        'strážnice',
+        'zákon',
+        'zatknout',
+        'žena'
     ],
     '👮{{skin_tone}}': [
         'Policejní důstojník',
@@ -1512,62 +4031,160 @@ emojis_language[lang][3] = {
         ':police_officer:',
         'Cop',
         'Policie',
-        ':person:'
+        ':person:',
+        'důstojník',
+        'polda',
+        'policajt',
+        'policista',
+        'povolání',
+        'strážník',
+        'zákon',
+        'zatknout',
+        'zločin'
     ],
     '👨{{skin_tone}}‍🚒': [
         'Člověk hasič',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'hasič',
+        'hasičské auto',
+        'muž',
+        'povolání',
+        'požár',
+        'požární hadice',
+        'požárník',
+        'práce',
+        'stříkačka'
     ],
     '👩{{skin_tone}}‍🚒': [
         'Ženský hasič',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'hasička',
+        'hasičské auto',
+        'povolání',
+        'požár',
+        'požární hadice',
+        'požárnice',
+        'práce',
+        'stříkačka',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🚒': [
         'Osoba hasiče',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'hasič',
+        'hasič/hasička',
+        'hasička',
+        'hasičské auto',
+        'požár',
+        'požárnice',
+        'požárník',
+        'stříkačka'
     ],
     '👨{{skin_tone}}‍✈️': [
         'Mužský pilot',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'letadlo',
+        'letec',
+        'muž',
+        'pilot',
+        'povolání',
+        'práce'
     ],
     '👩{{skin_tone}}‍✈️': [
         'Pilotka žen',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'letadlo',
+        'letec',
+        'pilotka',
+        'povolání',
+        'práce',
+        'žena'
     ],
     '🧑{{skin_tone}}‍✈️': [
         'Osoba pilota',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'letadlo',
+        'pilot',
+        'pilot/pilotka',
+        'pilotka'
     ],
     '👨{{skin_tone}}‍💻': [
         'Man Technologista',
         ':man_technologist:',
         ':technologist:',
-        'Man Technologista',
-        ':man:'
+        ':man:',
+        'ajťák',
+        'člověk',
+        'developer',
+        'inženýr',
+        'IT',
+        'kodér',
+        'muž',
+        'notebook',
+        'počítač',
+        'počítačový software',
+        'povolání',
+        'práce',
+        'programátor',
+        'programování',
+        'software',
+        'technik',
+        'technologie',
+        'vynálezce',
+        'vývoj',
+        'vývojář'
     ],
     '👩{{skin_tone}}‍💻': [
         'Ženský Technologista',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'kodérka',
+        'notebook',
+        'počítač',
+        'povolání',
+        'práce',
+        'programátorka',
+        'programování',
+        'software',
+        'softwarová developerka',
+        'technologie',
+        'vynálezkyně',
+        'vývoj',
+        'vývojářka',
+        'žena'
     ],
     '🧑{{skin_tone}}‍💻': [
         'Osoba Technologista',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'kodér',
+        'kodérka',
+        'programátor/programátorka',
+        'software',
+        'technologie',
+        'vynálezce',
+        'vynálezkyně',
+        'vývojář',
+        'vývojářka'
     ],
     '👨{{skin_tone}}‍🎤': [
         'Člověk nezadávající',
@@ -1575,102 +4192,258 @@ emojis_language[lang][3] = {
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'bavič',
+        'člověk',
+        'herec',
+        'hvězda',
+        'muž',
+        'povolání',
+        'práce',
+        'punker',
+        'rock',
+        'rocker',
+        'zábava',
+        'zpěvák'
     ],
     '👩{{skin_tone}}‍🎤': [
         'Zpěvačka',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'bavička',
+        'člověk',
+        'herečka',
+        'hvězda',
+        'povolání',
+        'práce',
+        'punkerka',
+        'rock',
+        'rockerka',
+        'zábava',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎤': [
         'Osoba nezadávající',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'bavič',
+        'bavička',
+        'herec',
+        'herečka',
+        'hvězda',
+        'rocker',
+        'rockerka',
+        'zpěvačka',
+        'zpěvák',
+        'zpěvák/zpěvačka'
     ],
     '👨{{skin_tone}}‍🎨': [
         'Člověk interpreta',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'malíř',
+        'muž',
+        'paleta',
+        'povolání',
+        'práce',
+        'umělec',
+        'umění'
     ],
     '👩{{skin_tone}}‍🎨': [
         'Ženský umělec',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'malířka',
+        'malovat',
+        'paleta',
+        'povolání',
+        'práce',
+        'umělkyně',
+        'umění',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎨': [
         'Osobní interpret',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'malíř',
+        'malíř/malířka',
+        'malířka',
+        'paleta',
+        'umělec',
+        'umělkyně',
+        'umění'
     ],
     '👷{{skin_tone}}‍♂️': [
         'Man stavební pracovník',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'dělník',
+        'muž',
+        'stavař',
+        'stavba',
+        'stavební dělník'
     ],
     '👷{{skin_tone}}‍♀️': [
         'Ženský stavební pracovník',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'bezpečnostní přilba',
+        'člověk',
+        'dělnice',
+        'helma',
+        'povolání',
+        'práce',
+        'přilba',
+        'stavařka',
+        'stavba',
+        'stavební dělnice',
+        'žena'
     ],
     '👷{{skin_tone}}': [
         'Osoba ve stavebnictví',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'bezpečnostní přilba',
+        'dělník',
+        'dělník na stavbě',
+        'helma',
+        'muž',
+        'ochranná přilba',
+        'povolání',
+        'rekonstrukce',
+        'stavba',
+        'stavební dělník'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Kosmonaut',
         ':man_astronaut:',
         ':astronaut:',
         'Man kosmonaut',
-        ':man:'
+        ':man:',
+        'astronaut',
+        'člověk',
+        'muž',
+        'povolání',
+        'práce',
+        'raketa',
+        'věda',
+        'vesmír'
     ],
     '👩{{skin_tone}}‍🚀': [
         'Žena Astronaut',
         ':woman_astronaut:',
         ':astronaut:',
         'Žena kokosmonaut',
-        ':woman:'
+        ':woman:',
+        'astronautka',
+        'člověk',
+        'kosmonautka',
+        'povolání',
+        'práce',
+        'raketa',
+        'vesmír',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🚀': [
         'Osoba Astronaut',
         ':person_astronaut:',
         ':astronaut:',
         'Osoba Cosmonaut',
-        ':person:'
+        ':person:',
+        'astronaut',
+        'astronautka',
+        'kosmonaut',
+        'kosmonaut/kosmonautka',
+        'kosmonautka',
+        'raketa',
+        'vesmíír'
     ],
     '👨{{skin_tone}}‍🔬': [
         'Člověk',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'biolog',
+        'chemik',
+        'fyzik',
+        'inženýr',
+        'matematik',
+        'muž',
+        'povolání',
+        'práce',
+        'věda',
+        'vědec',
+        'vynálezce',
+        'výzkum',
+        'výzkumník'
     ],
     '👩{{skin_tone}}‍🔬': [
         'Ženský vědec',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'bioložka',
+        'chemička',
+        'člověk',
+        'experimentátorka',
+        'fyzička',
+        'inženýrka',
+        'matematička',
+        'povolání',
+        'práce',
+        'věda',
+        'vědkyně',
+        'výzkum',
+        'výzkumnice',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🔬': [
         'Osoba vědce',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biolog',
+        'bioložka',
+        'chemička',
+        'chemik',
+        'fyzička',
+        'fyzik',
+        'inženýr',
+        'inženýrka',
+        'matematička',
+        'matematik',
+        'vědec',
+        'vědec/vědkyně',
+        'vědkyně'
     ],
     '👨{{skin_tone}}‍💼': [
-        'Man Office Worker',
+        'Manažer',
         ':man_office_worker:',
         ':office_worker:',
         'generální ředitel',
         'Podnikatel',
-        ':man:'
+        ':man:',
+        'architekt',
+        'bílé límečky',
+        'bílý límeček',
+        'byznys',
+        'člověk',
+        'kancelář',
+        'muž',
+        'povolání',
+        'práce',
+        'úředník'
     ],
     '👩{{skin_tone}}‍💼': [
         'Ženský pracovník',
@@ -1678,7 +4451,18 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Podnikatelská žena',
         'generální ředitel',
-        ':woman:'
+        ':woman:',
+        'architektka',
+        'bílé límečky',
+        'bílý límeček',
+        'byznys',
+        'člověk',
+        'kancelář',
+        'manažerka',
+        'povolání',
+        'práce',
+        'úřednice',
+        'žena'
     ],
     '🧑{{skin_tone}}‍💼': [
         'Osoba pracovnice',
@@ -1686,51 +4470,139 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Podniky',
         'generální ředitel',
-        ':person:'
+        ':person:',
+        'architekt',
+        'architektka',
+        'bílý límeček',
+        'byznys',
+        'kancelář',
+        'manažer',
+        'manažer/manažerka',
+        'manažerka',
+        'úřednice',
+        'úředník'
     ],
     '👨{{skin_tone}}‍🏭': [
-        'Man Factory Worker',
+        'Dělník v továrně',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'dělník',
+        'dílna',
+        'fabrika',
+        'montér',
+        'muž',
+        'povolání',
+        'práce',
+        'průmysl',
+        'svářeč',
+        'továrna',
+        'výroba'
     ],
     '👩{{skin_tone}}‍🏭': [
         'Ženský tovární pracovník',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'dělnice',
+        'dělnice v továrně',
+        'dílna',
+        'fabrika',
+        'montérka',
+        'povolání',
+        'práce',
+        'průmysl',
+        'svářečka',
+        'továrna',
+        'výroba',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🏭': [
         'Osoba Factory Worker',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'dělnice',
+        'dělník',
+        'osoba pracující v továrně',
+        'průmysl',
+        'továrna',
+        'výroba'
     ],
     '👨{{skin_tone}}‍🔧': [
         'Mechanismus Man',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'elektrikář',
+        'elektrotechnik',
+        'instalatér',
+        'mechanik',
+        'montér',
+        'muž',
+        'opravář',
+        'povolání',
+        'práce',
+        'řemeslník',
+        'zámečník',
+        'živnostník'
     ],
     '👩{{skin_tone}}‍🔧': [
         'ženský mechanik',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'elektrikářka',
+        'elektrotechnička',
+        'instalatérka',
+        'mechanička',
+        'montérka',
+        'opravářka',
+        'povolání',
+        'práce',
+        'řemeslnice',
+        'zámečnice',
+        'žena',
+        'živnostnice'
     ],
     '🧑{{skin_tone}}‍🔧': [
         'Osobní mechanismus',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'elektrikář',
+        'elektrikářka',
+        'mechanička',
+        'mechanik',
+        'mechanik/mechanička',
+        'montér',
+        'montérka',
+        'opravář',
+        'opravářka',
+        'řemeslnice',
+        'řemeslník',
+        'živnostnice',
+        'živnostník'
     ],
     '👨{{skin_tone}}‍🍳': [
         'Man kuchař',
         ':man_cook:',
         ':cook:',
         'Mužská šéfka',
-        'Mužská šéfka',
-        ':man:'
+        ':man:',
+        'člověk',
+        'kuchař',
+        'kuchyně',
+        'muž',
+        'povolání',
+        'práce',
+        'restaurace',
+        'šéfkuchař',
+        'vařit'
     ],
     '👩{{skin_tone}}‍🍳': [
         'Ženský kuchař',
@@ -1738,86 +4610,208 @@ emojis_language[lang][3] = {
         ':cook:',
         'Dámský kuchař',
         'Ženská šéfka',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'kuchařka',
+        'kuchyně',
+        'povolání',
+        'práce',
+        'restaurace',
+        'šéfkuchařka',
+        'vařit',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🍳': [
         'Osoba kuchař',
         ':person_cook:',
         ':cook:',
         'Osobní šéfka',
-        ':person:'
+        ':person:',
+        'kuchař',
+        'kuchař/kuchařka',
+        'kuchařka',
+        'šéfkuchař',
+        'šéfkuchařka'
     ],
     '👨{{skin_tone}}‍🌾': [
         'Člověk',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'farmář',
+        'muž',
+        'povolání',
+        'práce',
+        'rančer',
+        'rolník',
+        'sedlák',
+        'záhradkář',
+        'zahradník',
+        'zemědělec'
     ],
     '👩{{skin_tone}}‍🌾': [
         'Ženský farmář',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'farmářka',
+        'povolání',
+        'práce',
+        'rančerka',
+        'rolnice',
+        'selka',
+        'záhradkářka',
+        'zahradnice',
+        'zemědělkyně',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🌾': [
         'Farmář osoby',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'farmář',
+        'farmář/farmářka',
+        'farmářka',
+        'sedlák',
+        'selka',
+        'zahradnice',
+        'zahradník',
+        'zemědělec',
+        'zemědělkyně'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Soudce',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'advokát',
+        'člověk',
+        'muž',
+        'povolání',
+        'práce',
+        'právník',
+        'právo',
+        'spravedlnost',
+        'váhy'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Soudkyně',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'advokátka',
+        'člověk',
+        'povolání',
+        'práce',
+        'právnička',
+        'právo',
+        'spravedlnost',
+        'váhy',
+        'žena'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Soudce/soudkyně',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'právo',
+        'soudce',
+        'soudkyně',
+        'spravedlnost',
+        'váhy'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Učitel',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'cvičitel',
+        'instruktor',
+        'kantor',
+        'lektor',
+        'muž',
+        'pedagog',
+        'povolání',
+        'práce',
+        'přednášející',
+        'přednáška',
+        'profesor',
+        'škola',
+        'školitel',
+        'vyučující',
+        'vzdělání'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Učitelka',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'instruktorka',
+        'kantorka',
+        'lektorka',
+        'pedagožka',
+        'povolání',
+        'práce',
+        'přednášející',
+        'přednáška',
+        'profesorka',
+        'škola',
+        'školitelka',
+        'vyučující',
+        'vzdělání',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Vyučující',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instruktor',
+        'instruktorka',
+        'profesor',
+        'profesorka',
+        'učitel',
+        'učitelka'
     ],
     '👨{{skin_tone}}‍🎓': [
         'Mužský student',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'absolvent',
+        'člověk',
+        'muž',
+        'promoce',
+        'student',
+        'univerzita',
+        'vysoká škola'
     ],
     '👩{{skin_tone}}‍🎓': [
         'Ženský student',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'absolventka',
+        'člověk',
+        'promoce',
+        'studentka',
+        'univerzita',
+        'žena'
     ],
     '🧑{{skin_tone}}‍🎓': [
         'Student osoby',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'absolvent',
+        'absolventka',
+        'student',
+        'studentka',
+        'studující'
     ],
     '👨{{skin_tone}}‍⚕️': [
         'Člověk zdravotník',
@@ -1825,7 +4819,18 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Mužský lékař',
         'Mužský ošetřovatel',
-        ':man:'
+        ':man:',
+        'člověk',
+        'doktor',
+        'lékař',
+        'muž',
+        'nemocnice',
+        'ošetřovatel',
+        'povolání',
+        'práce',
+        'terapeut',
+        'zdravotní péče',
+        'zdravotník'
     ],
     '👩{{skin_tone}}‍⚕️': [
         'Zdravotní pracovnice žen',
@@ -1833,23 +4838,62 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Ženský lékař',
         'Ženský ošetřovatel',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'doktorka',
+        'lékařka',
+        'nemocnice',
+        'ošetřovatelka',
+        'povolání',
+        'práce',
+        'sestra',
+        'sestřička',
+        'terapeutka',
+        'zdravotní péče',
+        'zdravotnice',
+        'žena'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Zdravotník/zdravotnice',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'doktor',
+        'doktorka',
+        'nemocnice',
+        'sestřička',
+        'terapeut',
+        'terapeutka',
+        'zdravotnice',
+        'zdravotník'
     ],
     '🤷{{skin_tone}}‍♂️': [
-        'Man Shrugging',
+        'Muž krčící rameny',
         ':man_shrugging:',
         ':shrugging:',
         'nečinný muž',
         'dunno',
-        ':man:'
+        ':man:',
+        'co já vím',
+        'je mi to jedno',
+        'krčit rameny',
+        'muž',
+        'muž krčí rameny',
+        'nejistota',
+        'nerozhodnost',
+        'netuším',
+        'nevědomost',
+        'nevím',
+        'nezájem',
+        'neznalost',
+        'pochybnost',
+        'pochyby',
+        'pokrčení',
+        'pokrčit',
+        'ramena',
+        'to je fuk'
     ],
     '🤷{{skin_tone}}‍♀️': [
         'Ženská vlnitá',
@@ -1857,7 +4901,26 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'idk žena',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'co já vím',
+        'je mi to jedno',
+        'krčit rameny',
+        'nejistota',
+        'nerozhodnost',
+        'netuším',
+        'nevědomost',
+        'nevím',
+        'nezájem',
+        'neznalost',
+        'pochybnost',
+        'pochyby',
+        'pokrčení',
+        'pokrčit',
+        'ramena',
+        'to je fuk',
+        'žena',
+        'žena krčí rameny',
+        'žena krčící rameny'
     ],
     '🤷{{skin_tone}}': [
         'Člověk vlnitý',
@@ -1865,439 +4928,1234 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'idk osoba',
         'dunno',
-        ':person:'
+        ':person:',
+        'co já vím',
+        'je mi to jedno',
+        'možná',
+        'nejistota',
+        'nerozhodnost',
+        'nevědomost',
+        'nevím',
+        'nezájem',
+        'osoba krčící rameny',
+        'pochybnost',
+        'pochyby',
+        'pokrčení',
+        'pokrčit',
+        'ramena',
+        'to je fuk'
     ],
     '🤦{{skin_tone}}‍♂️': [
-        'Man Facepalming',
+        'Muž chytající se za hlavu',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'čelo',
+        'chycení',
+        'cože',
+        'dlaň',
+        'facepalm',
+        'hlava',
+        'jen to ne',
+        'muž',
+        'nevěřícně kroutit hlavou',
+        'nevěřit',
+        'nevíra',
+        'rozčilení',
+        'rozhořčení',
+        'smajlík',
+        'tvář',
+        'vážně',
+        'výraz',
+        'zoufalství'
     ],
     '🤦{{skin_tone}}‍♀️': [
         'Facepalming žen',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'čelo',
+        'chycení',
+        'chytat se za hlavu',
+        'cože',
+        'dlaň',
+        'facepalm',
+        'hlava',
+        'jen to ne',
+        'nevěřit',
+        'nevíra',
+        'rozčilení',
+        'rozhořčení',
+        'smajlík',
+        'tvář',
+        'vážně',
+        'výraz',
+        'žena',
+        'žena chytající se za hlavu',
+        'žena se chytá za hlavu',
+        'zoufalství'
     ],
     '🤦{{skin_tone}}': [
         'Facepalming osoba',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'čelo',
+        'chycení',
+        'cože',
+        'dlaň',
+        'facepalm',
+        'hlava',
+        'jen to ne',
+        'nevíra',
+        'osoba chytající se za hlavu',
+        'proč já',
+        'rozhořčení',
+        'smajlík',
+        'to snad ne',
+        'tvář',
+        'už zase',
+        'vážně',
+        'výraz',
+        'zoufalství'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Uklánějící se muž',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'gesto',
+        'lítost',
+        'muž',
+        'omluva',
+        'poklona',
+        'prosba',
+        'úcta',
+        'úklona'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Uklánějící se žena',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'gesto',
+        'lítost',
+        'meditace',
+        'meditovat',
+        'omluva',
+        'omluvné gesto',
+        'pardon',
+        'poklona',
+        'promiň',
+        'prosba',
+        'úcta',
+        'úklona',
+        'žena',
+        'žena se klaní'
     ],
     '🙇{{skin_tone}}': [
         'Nanesení osoby',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'gesto',
+        'lítost',
+        'meditovat',
+        'modlitba',
+        'muž se klaní',
+        'omluva',
+        'omluvné gesto',
+        'pardon',
+        'poklona',
+        'promiň',
+        'prosba',
+        'úcta',
+        'uklánějící se osoba',
+        'úklona'
     ],
     '🧏{{skin_tone}}‍♂️': [
         'hluchý muž',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'hluchota',
+        'hluchý',
+        'muž',
+        'nedoslýchavost',
+        'nedoslýchavý'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Hluchá žena',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'hluchá',
+        'hluchota',
+        'nedoslýchavá',
+        'nedoslýchavost',
+        'žena'
     ],
     '🧏{{skin_tone}}': [
         'hluchá osoba',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'handicap',
+        'hendikep',
+        'hluchota',
+        'nedoslýchavost',
+        'neslyšící',
+        'pomůcka',
+        'postižení',
+        'sluch',
+        'slyšet',
+        'ucho',
+        'usnadnění'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Muž se zvednutou rukou',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'člověk zvedá ruku',
+        'gesto',
+        'hlásit se',
+        'já vím',
+        'mávat',
+        'muž',
+        'muž zvedá ruku',
+        'přihlášení',
+        'přihlásit se',
+        'prosím',
+        'ruka',
+        'tady',
+        'zamávat',
+        'zde',
+        'zvednutá ruka',
+        'zvednutí'
     ],
     '🙋{{skin_tone}}‍♀️': [
         'Ženská pěstitelská ruka',
         ':woman_raising_hand:',
         'Šťastná ženská výchova jedné ruky',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'přihlášení',
+        'ruka',
+        'žena',
+        'žena se zvednutou rukou',
+        'zvednutí'
     ],
     '🙋{{skin_tone}}': [
         'Osoba vychovávající ruku',
         ':person_raising_hand:',
         'Šťastná osoba vychovávající jednu ruku',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'ano prosím',
+        'gesto',
+        'haló',
+        'já vím',
+        'mám otázku',
+        'mávat',
+        'osoba se zvednutou rukou',
+        'přihlásit se',
+        'ruka',
+        'šťastný',
+        'zde',
+        'žena se hlásí',
+        'žena zvedá ruku',
+        'zvednutá'
     ],
     '💁{{skin_tone}}‍♂️': [
         'Člověk sáček',
         ':man_tipping_hand:',
         'Informační oddělení Man',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'diva',
+        'dlaň',
+        'drby',
+        'drzost',
+        'drzý',
+        'ironie',
+        'muž',
+        'oprsklý',
+        'pomoc',
+        'přidrzlý',
+        'primadona',
+        'přinést',
+        'ruka',
+        'sarkasmus',
+        'sarkastický',
+        'skrčená',
+        'vážně',
+        'vzhůru',
+        'zapomeň'
     ],
     '💁{{skin_tone}}‍♀️': [
         'Ženská toupová ruka',
         ':woman_tipping_hand:',
         'Informační oddělení Žena',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'concierge',
+        'drzost',
+        'informace',
+        'ironie',
+        'pomoc',
+        'poslíček',
+        'recepce',
+        'recepční',
+        'ruka',
+        'sarkasmus',
+        'žena',
+        'žena s dlaní vzhůru'
     ],
     '💁{{skin_tone}}': [
         'Člověk Tipping ruka',
         ':person_tipping_hand:',
         'Osoba informační služby',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'diva',
+        'dlaň',
+        'drby',
+        'drzost',
+        'drzý',
+        'ironie',
+        'muž',
+        'oprsklý',
+        'pomoc',
+        'přidrzlý',
+        'primadona',
+        'přinést',
+        'ruka',
+        'sarkasmus',
+        'sarkastický',
+        'skrčená',
+        'vážně',
+        'vzhůru',
+        'zapomeň',
+        'žena'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Muž s gestem souhlasu',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'ano',
+        'člověk',
+        'cvičení',
+        'gesto',
+        'gesto souhlasu',
+        'muž',
+        'muž souhlasí',
+        'ok',
+        'omg',
+        'ruka',
+        'souhlas'
     ],
     '🙆{{skin_tone}}‍♀️': [
         'Ženské gesto v pořádku',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'ano',
+        'ok',
+        'souhlas',
+        'žena',
+        'žena s gestem souhlasu'
     ],
     '🙆{{skin_tone}}': [
         'Člověk Gesting OK',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'baletka',
+        'cvičení',
+        'gesto',
+        'gesto souhlasu',
+        'ok',
+        'omg',
+        'pirueta',
+        'protahování',
+        'ruce nad hlavou',
+        'ruka',
+        'souhlas',
+        'strečink',
+        'žena souhlasí'
     ],
     '🙅{{skin_tone}}‍♂️': [
         'Man Gesting č.',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'muž',
+        'muž nesouhlasí',
+        'muž s gestem nesouhlasu',
+        'ne',
+        'nesouhlas',
+        'ruka',
+        'zákaz',
+        'zakázáno',
+        'zkřížené ruce'
     ],
     '🙅{{skin_tone}}‍♀️': [
         'Ženské gestace č.',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'ne',
+        'nesouhlas',
+        'zákaz',
+        'žena',
+        'žena s gestem nesouhlasu'
     ],
     '🙅{{skin_tone}}': [
         'Číslo zbroje osoby',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'a dost',
+        'gesto',
+        'gesto nesouhlasu',
+        'gesto odmítnutí',
+        'ne',
+        'nech toho',
+        'přestaň',
+        'ruka',
+        'stop',
+        'zákaz',
+        'zakázáno',
+        'žena se zkříženýma rukama'
     ],
     '🙎{{skin_tone}}‍♂️': [
         'Mužská drůbež',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'mračit se',
+        'muž',
+        'podráždění',
+        'podrážděný',
+        'výraz',
+        'zamračený'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Podrážděná žena',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'podrážděný',
+        'výraz',
+        'žena'
     ],
     '🙎{{skin_tone}}': [
         'drůbež',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'člověk',
+        'naštvaná',
+        'nespokojená',
+        'nespokojenost',
+        'nespokojený výraz',
+        'podrážděná osoba',
+        'podrážděná žena',
+        'podráždění',
+        'trucovat',
+        'trucující žena',
+        'výraz',
+        'žena'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Zamračený muž',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'mračit se',
+        'muž',
+        'nespokojený',
+        'rozesmutnělý',
+        'rozladěný',
+        'rozrušený',
+        'výraz',
+        'zamračený'
     ],
     '🙍{{skin_tone}}‍♀️': [
         'Ženská vlna',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'výraz',
+        'zamračená žena',
+        'zamračený',
+        'žena'
     ],
     '🙍{{skin_tone}}': [
         'Frowing osoby',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'mračit se',
+        'naštvaný',
+        'nespokojená',
+        'rozčilený',
+        'rozladěná',
+        'rozrušená',
+        'výraz',
+        'zamračená osoba',
+        'zamračená žena',
+        'zamračení',
+        'zamračený',
+        'zklamaná',
+        'znepokojená'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Nemrtvý muž',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'chodící',
+        'ghúl',
+        'mrtvola',
+        'mrtvý',
+        'nemrtvý',
+        'zombie',
+        'zombík'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Nemrtvá žena',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'chodící',
+        'ghúl',
+        'mrtvá',
+        'mrtvola',
+        'nemrtvá',
+        'zombice',
+        'zombie'
     ],
     '🧟': [
         'Zombie osoby',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'apokalypsa',
+        'chodící',
+        'děsivý',
+        'ghúl',
+        'Halloween',
+        'mrtvá',
+        'mrtvola',
+        'mrtvý',
+        'nemrtvá',
+        'nemrtvý',
+        'strašidelný',
+        'zombie',
+        'zombík'
     ],
     '🚶{{skin_tone}}‍♂️': [
         'Chůze mužů',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'chodec',
+        'chůze',
+        'kráčející muž',
+        'muž',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'túra'
     ],
     '🚶{{skin_tone}}‍♀️': [
         'Jízda žen',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'chodec',
+        'chůze',
+        'člověk',
+        'jdoucí žena',
+        'jít',
+        'kráčející žena',
+        'kráčet',
+        'krok',
+        'loudat se',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'šourat se',
+        'toulat se',
+        'túra',
+        'vykračovat si',
+        'výlet',
+        'žena'
     ],
     '🚶{{skin_tone}}': [
         'Chůze osoby',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'chodec',
+        'chodit',
+        'chůze',
+        'jdoucí muž',
+        'kráčející osoba',
+        'kráčet',
+        'krok',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'túra',
+        'vykračovat si'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Kráčející muž: – směr doprava',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        '–',
+        'chodec',
+        'chůze',
+        'doprava',
+        'kráčející muž',
+        'muž',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'směr',
+        'túra'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Kráčející žena: – směr doprava',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        '–',
+        'chodec',
+        'chůze',
+        'člověk',
+        'doprava',
+        'jdoucí žena',
+        'jít',
+        'kráčející žena',
+        'kráčet',
+        'krok',
+        'loudat se',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'směr',
+        'šourat se',
+        'toulat se',
+        'túra',
+        'vykračovat si',
+        'výlet',
+        'žena'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Kráčející osoba: – směr doprava',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        '–',
+        'chodec',
+        'chodit',
+        'chůze',
+        'doprava',
+        'jdoucí muž',
+        'kráčející osoba',
+        'kráčet',
+        'krok',
+        'pěší',
+        'pěšky',
+        'procházka',
+        'směr',
+        'túra',
+        'vykračovat si'
     ],
     '🧍{{skin_tone}}‍♂️': [
         'Člověk',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'muž',
+        'postoj',
+        'stoj',
+        'stojící'
     ],
     '🧍{{skin_tone}}‍♀️': [
         'Žena stála',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'postoj',
+        'stoj',
+        'stojící',
+        'žena'
     ],
     '🧍{{skin_tone}}': [
         'Osoba stála',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'člověk',
+        'postoj',
+        'stát',
+        'stoj',
+        'stojící',
+        'stojící osoba'
     ],
     '🧎{{skin_tone}}‍♂️': [
         'Pán krvácení',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'klečet',
+        'klečící',
+        'klek',
+        'muž',
+        'poklek'
     ],
     '🧎{{skin_tone}}‍♀️': [
         'Ženský krvácení',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'klečet',
+        'klečící',
+        'klek',
+        'poklek',
+        'žena'
     ],
     '🧎{{skin_tone}}': [
         'Osoba Kneelink',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'klečet',
+        'klečící',
+        'klečící člověk',
+        'klečící osoba',
+        'klek',
+        'kolena',
+        'na kolenou',
+        'poklek'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Klečící muž: – směr doprava',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        '–',
+        'doprava',
+        'klečet',
+        'klečící',
+        'klek',
+        'muž',
+        'poklek',
+        'směr'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Klečící žena: – směr doprava',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        '–',
+        'doprava',
+        'klečet',
+        'klečící',
+        'klek',
+        'poklek',
+        'směr',
+        'žena'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Klečící osoba: – směr doprava',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        '–',
+        'doprava',
+        'klečet',
+        'klečící',
+        'klečící člověk',
+        'klečící osoba',
+        'klek',
+        'kolena',
+        'na kolenou',
+        'poklek',
+        'směr'
     ],
     '👨{{skin_tone}}‍🦯': [
         'Člověk s bílou jehněčí',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'handicap',
+        'hendikep',
+        'muž',
+        'muž se slepeckou holí',
+        'nevidomý',
+        'pomůcka',
+        'postižení',
+        'slabozraký',
+        'slepec',
+        'slepecká hůl',
+        'slepota',
+        'slepý',
+        'usnadnění'
     ],
     '👩{{skin_tone}}‍🦯': [
         'Žena s bílou jehněčí',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'bezbariérový přístup',
+        'handicap',
+        'hendikep',
+        'nevidomý',
+        'pomůcka',
+        'postižení',
+        'slabozraký',
+        'slepá',
+        'usnadnění',
+        'žena',
+        'žena se slepeckou holí'
     ],
     '🧑{{skin_tone}}‍🦯': [
         'Osoba s bílou jehněčí',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'člověk se slepeckou holí',
+        'handicap',
+        'hendikep',
+        'pomůcka',
+        'postižení',
+        'slepý',
+        'usnadnění'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Muž se slepeckou holí: – směr doprava',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        '–',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'muž',
+        'muž se slepeckou holí',
+        'nevidomý',
+        'pomůcka',
+        'postižení',
+        'slabozraký',
+        'slepec',
+        'slepecká hůl',
+        'slepota',
+        'slepý',
+        'směr',
+        'usnadnění'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Žena se slepeckou holí: – směr doprava',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        '–',
+        'bezbariérový přístup',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'nevidomý',
+        'pomůcka',
+        'postižení',
+        'slabozraký',
+        'slepá',
+        'směr',
+        'usnadnění',
+        'žena',
+        'žena se slepeckou holí'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Člověk se slepeckou holí: – směr doprava',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        '–',
+        'člověk se slepeckou holí',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'pomůcka',
+        'postižení',
+        'slepý',
+        'směr',
+        'usnadnění'
     ],
     '👨{{skin_tone}}‍🦼': [
         'Man v motocyklickém křesle',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'bezbariérový',
+        'elektrické kolečkové křeslo',
+        'elektrický invalidní vozík',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'mechanický invalidní vozík',
+        'motorizovaný invalidní vozík',
+        'muž',
+        'muž na elektrickém invalidním vozíku',
+        'muž na invalidním vozíku',
+        'pomůcka',
+        'postižení',
+        'snížená mobilita',
+        'usnadnění',
+        'vozík'
     ],
     '👩{{skin_tone}}‍🦼': [
         'Žena v motorovým invalidním křesle',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'bezbariérový přístup',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'kolečkové křeslo',
+        'motorizovaný invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'usnadnění',
+        'vozík',
+        'žena',
+        'žena na elektrickém invalidním vozíku',
+        'žena v motorizovaném invalidním vozíku'
     ],
     '🧑{{skin_tone}}‍🦼': [
         'Osoba v motorovým invalidním vozíku',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'člověk na elektrickém invalidním vozíku',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'usnadnění',
+        'vozík'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Muž na elektrickém invalidním vozíku: – směr doprava',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        '–',
+        'bezbariérový',
+        'doprava',
+        'elektrické kolečkové křeslo',
+        'elektrický invalidní vozík',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'mechanický invalidní vozík',
+        'motorizovaný invalidní vozík',
+        'muž',
+        'muž na elektrickém invalidním vozíku',
+        'muž na invalidním vozíku',
+        'pomůcka',
+        'postižení',
+        'směr',
+        'snížená mobilita',
+        'usnadnění',
+        'vozík'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Žena na elektrickém invalidním vozíku: – směr doprava',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        '–',
+        'bezbariérový přístup',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'kolečkové křeslo',
+        'motorizovaný invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'směr',
+        'usnadnění',
+        'vozík',
+        'žena',
+        'žena na elektrickém invalidním vozíku',
+        'žena v motorizovaném invalidním vozíku'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Člověk na elektrickém invalidním vozíku: – směr doprava',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        '–',
+        'člověk na elektrickém invalidním vozíku',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'směr',
+        'usnadnění',
+        'vozík'
     ],
     '👨{{skin_tone}}‍🦽': [
         'Člověk v manuálním invalidním vozíku',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'bezbariérový přístup',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'kolečkové křeslo',
+        'muž',
+        'muž na mechanickém invalidním vozíku',
+        'muž v invalidním vozíku',
+        'muž v ručním invalidním vozíku',
+        'pomůcka',
+        'postižení',
+        'ručně poháněný invalidní vozík',
+        'usnadnění',
+        'vozík'
     ],
     '👩{{skin_tone}}‍🦽': [
         'Žena v manuálním invalidním křesle',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'bezbariérový',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'mechanický invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'ručně poháněné kolečkové křeslo',
+        'ručně poháněný invalidní vozík',
+        'snížená mobilita',
+        'usnadnění',
+        'vozík',
+        'žena',
+        'žena na mechanickém invalidním vozíku',
+        'žena na vozíku',
+        'žena v kolečkovém křesle'
     ],
     '🧑{{skin_tone}}‍🦽': [
         'Osoba v ručním invalidním vozíku',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'člověk na mechanickém invalidním vozíku',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'usnadnění',
+        'vozík'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Muž na mechanickém invalidním vozíku: – směr doprava',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        '–',
+        'bezbariérový přístup',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'kolečkové křeslo',
+        'muž',
+        'muž na mechanickém invalidním vozíku',
+        'muž v invalidním vozíku',
+        'muž v ručním invalidním vozíku',
+        'pomůcka',
+        'postižení',
+        'ručně poháněný invalidní vozík',
+        'směr',
+        'usnadnění',
+        'vozík'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Žena na mechanickém invalidním vozíku: – směr doprava',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        '–',
+        'bezbariérový',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'mechanický invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'ručně poháněné kolečkové křeslo',
+        'ručně poháněný invalidní vozík',
+        'směr',
+        'snížená mobilita',
+        'usnadnění',
+        'vozík',
+        'žena',
+        'žena na mechanickém invalidním vozíku',
+        'žena na vozíku',
+        'žena v kolečkovém křesle'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Člověk na mechanickém invalidním vozíku: – směr doprava',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        '–',
+        'člověk na mechanickém invalidním vozíku',
+        'doprava',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'směr',
+        'usnadnění',
+        'vozík'
     ],
-    '👯‍♂️': [
+    '👯{{skin_tone}}‍♂️': [
         'Muži s podivnými úry',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'dvojčata',
+        'králíček',
+        'králičí uši',
+        'muž',
+        'muži',
+        'muži na párty',
+        'muži se zaječími oušky',
+        'párty',
+        'playboy',
+        'tanec',
+        'tanečník',
+        'uši',
+        'zajíček'
     ],
-    '👯‍♀️': [
+    '👯{{skin_tone}}‍♀️': [
         'Ženy s podivnými úry',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'párty',
+        'tanec',
+        'tanečnice',
+        'uši',
+        'zajíček',
+        'ženy',
+        'ženy se zaječími oušky'
     ],
-    '👯': [
+    '👯{{skin_tone}}': [
         'Lidé s podivnými úry',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'dvojčata',
+        'holky na párty',
+        'kostým',
+        'králíček',
+        'králičí uši',
+        'osoby se zaječími oušky',
+        'párty',
+        'playboy',
+        'tanec',
+        'tanečnice',
+        'tanečník',
+        'uši',
+        'zajíček'
     ],
-    '🕴️{{skin_tone}}': [
+    '🕴{{skin_tone}}': [
         'Osoba v obleku Levitating',
         ':person_in_suit_levitating:',
         'Člověk',
         'Rudý chlapec',
         'Walt Jabsco',
         'Man v pracovním obleku',
-        ':person:'
+        ':person:',
+        'business',
+        'byznys',
+        'levitující byznysmen',
+        'manažer',
+        'muž',
+        'oblek',
+        'podnikání',
+        'povolání',
+        'práce'
     ],
     '🧖{{skin_tone}}‍♂️': [
         'Člověk v parní místnosti',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Člověk na Sauně',
-        ':man:'
+        ':man:',
+        'lázeň',
+        'lázně',
+        'muž v sauně',
+        'pára',
+        'parní',
+        'sauna'
     ],
     '🧖{{skin_tone}}‍♀️': [
         'Ženy ve Steamy Room',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Žena v Sauně',
-        ':woman:'
+        ':woman:',
+        'lázeň',
+        'lázně',
+        'pára',
+        'parní',
+        'sauna'
     ],
     '🧖{{skin_tone}}': [
         'Osoba v parní místnosti',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Osoba na Sauně',
-        ':person:'
+        ':person:',
+        'člověk v sauně',
+        'lázeň',
+        'lázně',
+        'osoba v sauně',
+        'pára',
+        'parní',
+        'relaxace',
+        'sauna',
+        'spa',
+        'wellness',
+        'žena v sauně'
     ],
     '👫{{skin_tone}}': [
         'Dámské a mužské holdingové spolky',
@@ -2306,7 +6164,21 @@ emojis_language[lang][3] = {
         'Heterosexuální pár',
         'Srovnaný pás',
         'Člověk a ženské holdingové spolky',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'držet',
+        'dvojice',
+        'flirt',
+        'kamarád',
+        'láska',
+        'muž',
+        'muž a žena držící se za ruce',
+        'muž a žena se drží za ruce',
+        'pár',
+        'rande',
+        'ruka',
+        'zamilovaní',
+        'žena'
     ],
     '👬{{skin_tone}}': [
         'Mužské držáky',
@@ -2314,7 +6186,26 @@ emojis_language[lang][3] = {
         ':men_holding_hands:',
         'Gay Couple',
         'Dvě příručky Men Holding',
-        ':man:'
+        ':man:',
+        'blíženci',
+        'člověk',
+        'držet',
+        'dva muži držící se za ruce',
+        'dva muži se drží za ruce',
+        'dvojčata',
+        'dvojice',
+        'gayové',
+        'homosexuál',
+        'kamarádi',
+        'LGBTQIA',
+        'LGTB',
+        'muž',
+        'pár',
+        'queer',
+        'randění',
+        'ruka',
+        'zamilovaní',
+        'zvěrokruh'
     ],
     '👭{{skin_tone}}': [
         'Ženy v podniku',
@@ -2322,9 +6213,29 @@ emojis_language[lang][3] = {
         ':women_holding_hands:',
         'Lesbijský pár',
         'Dvě ženské holdingové ruky',
-        ':woman:'
+        ':woman:',
+        'bestie',
+        'bff',
+        'držící',
+        'dvě',
+        'dvojčata',
+        'dvojice',
+        'holky',
+        'kamarádka',
+        'kamarádky',
+        'kámošky',
+        'lesby',
+        'nejlepší',
+        'pár',
+        'přátelství',
+        'rande',
+        'ruce',
+        'ruka',
+        'sestry',
+        'za',
+        'ženy'
     ],
-    '🧑‍🤝‍🧑': [
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
         'Lidé, kteří drží ruce',
         ':holding_hands:',
         ':people_holding_hands:',
@@ -2332,172 +6243,553 @@ emojis_language[lang][3] = {
         'Render Inclusivní pár',
         'Pohlaví Neutrální kousek',
         'Pohlaví nevyhovující',
-        ':person:'
+        ':person:',
+        'člověk',
+        'držet',
+        'držet se za ruce',
+        'dva lidé držící se za ruce',
+        'dvojice',
+        'lidé',
+        'osoba',
+        'pár',
+        'ruka'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Rodina: dospělý, dospělý, dítě',
         ':family_adult_adult_child:',
-        'Family: Person, Person, Child'
+        'Family: Person, Person, Child',
+        'dítě',
+        'dospělý',
+        'rodina: dospělý'
     ],
     '👨‍👩‍👦': [
         'Rodina s matkou, otcem a synem',
         ':family_with_mother_father_and_son:',
-        'Rodina: muž, ženský chlapec'
+        'Rodina: muž, ženský chlapec',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👩‍👧': [
         'Rodina s matkou, otcem a dcerou',
         ':family_with_mother_father_and_daughter:',
-        'Rodina: muž, žena, dívka'
+        'Rodina: muž, žena, dívka',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👨‍👦': [
         'Rodina se dvěma otci a synem',
         ':family_with_two_fathers_and_son:',
         'Rodina: Man, Man, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👨‍👨‍👧': [
         'Rodina se dvěma otci a dcerou',
         ':family_with_two_fathers_and_daughter:',
         'Rodina: muž, muž, žirl',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👩‍👩‍👦': [
         'Rodina se dvěma matkami a synem',
         ':family_with_two_mothers_and_son:',
         'Rodina: žena, žena, chlapec',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👩‍👧': [
         'Rodina se dvěma matkami a dcerou',
         ':family_with_two_mothers_and_daughter:',
         'Rodina: žena, žena, dívka',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Rodina: dospělý, dospělý, dítě, dítě',
         ':family_adult_adult_child_child:',
-        'Family: Person, Person, Child, Child'
+        'Family: Person, Person, Child, Child',
+        'dítě',
+        'dospělý',
+        'rodina: dospělý'
     ],
     '👨‍👩‍👧‍👦': [
         'Rodina s matkami, otcem, synem a dcerou',
         ':family_with_mother_father_son_and_daughter:',
-        'Rodina: Man, Woman, Girl, Boy'
+        'Rodina: Man, Woman, Girl, Boy',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👩‍👦‍👦': [
         'Rodina s matkou, otcem a dvěma syny',
         ':family_with_mother_father_and_two_sons:',
-        'Rodina: muž, Woman, Boy, Boy'
+        'Rodina: muž, Woman, Boy, Boy',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👩‍👧‍👧': [
         'Rodina s matkou, otcem a dvěma dcerami',
         ':family_with_mother_father_and_two_daughters:',
-        'Rodina: muž, žena, dívka, dívka'
+        'Rodina: muž, žena, dívka, dívka',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👨‍👧‍👦': [
         'Rodina se dvěma otci, synem a dcerou',
         ':family_with_two_fathers_son_and_daughter:',
         'Rodina: Man, Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👨‍👨‍👦‍👦': [
         'Rodina se dvěma otci a dvěma syny',
         ':family_with_two_fathers_and_two_sons:',
         'Rodina: Man, Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👨‍👨‍👧‍👧': [
         'Rodina se dvěma otci a dvěma dcerami',
         ':family_with_two_fathers_and_two_daughters:',
         'Rodina: Man, Man, Girl, Girl',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👩‍👩‍👧‍👦': [
         'Rodina s dvěma matkami, synem a dcerou',
         ':family_with_two_mothers_son_and_daughter:',
         'Rodina: Woman, Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👩‍👦‍👦': [
         'Rodina se dvěma matkami a dvěma syny',
         ':family_with_two_mothers_and_two_sons:',
         'Rodina: Woman, Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👩‍👧‍👧': [
         'Rodina se dvěma matkami a dvěma dcerami',
         ':family_with_two_mothers_and_two_daughters:',
         'Rodina: žena, žena, dívka, dívka',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Rodina: dospělý, dítě',
         ':family_adult_child:',
-        'Family: Person, Child'
+        'Family: Person, Child',
+        'dítě',
+        'rodina: dospělý'
     ],
     '👨‍👦': [
         'Rodina s otcem a synem',
         ':family_with_father_and_son:',
         'Rodina: Man, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👨‍👧': [
         'Rodina otců a dcery',
         ':family_with_father_and_daughter:',
         'Rodina: Člověk, cívka',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👩‍👧': [
         'Rodina s matkou a dcerou',
         ':family_with_mother_and_daughter:',
         'Rodina: Ženy, želva',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👨‍👧‍👧': [
         'Rodina s otcem a dvěma dcerami',
         ':family_with_father_and_two_daughters:',
         'Rodina: Man, drol, děrovník',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Rodina: dospělý, dítě, dítě',
         ':family_adult_child_child:',
-        'Family: Person, Child, Child'
+        'Family: Person, Child, Child',
+        'dítě',
+        'rodina: dospělý'
     ],
     '👨‍👦‍👦': [
         'Rodina s otcem a dvěma syny',
         ':family_with_father_and_two_sons:',
         'Rodina: Man, Boy, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👨‍👧‍👦': [
         'Rodina otce, syn a dcera',
         ':family_with_father_son_and_daughter:',
         'Rodina: Man, Girl, Boy',
-        ':man:'
+        ':man:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'muž',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta'
     ],
     '👩‍👦': [
         'Rodina s matkou a synem',
         ':family_with_mother_and_son:',
         'Rodina: Woman, Boy',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👦‍👦': [
         'Rodina s matkou a dvěma syny',
         ':family_with_mother_and_two_sons:',
         'Rodina: Woman, Boy, Boy',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👧‍👦': [
         'Rodina s matkou, synem a dcerou',
         ':family_with_mother_son_and_daughter:',
         'Rodina: Woman, Girl, Boy',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
     ],
     '👩‍👧‍👧': [
         'Rodina s matkou a dvěma dcerami',
         ':family_with_mother_and_two_daughters:',
         'Rodina: Woman, Girl, Girl',
-        ':woman:'
+        ':woman:',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'dívka',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'rodina',
+        'syn',
+        'táta',
+        'žena'
+    ],
+    '👪': [
+        'Rodina',
+        ':family:',
+        'Families',
+        'child',
+        'chlapec',
+        'chlapeček',
+        'člověk',
+        'dítě',
+        'kluk',
+        'máma',
+        'matka',
+        'otec',
+        'rodiče',
+        'syn',
+        'táta'
     ],
     '💑{{skin_tone}}': [
         'Pár se srdcem',
@@ -2505,92 +6797,299 @@ emojis_language[lang][3] = {
         'Pár v lásce',
         'Oblíbený pár',
         'Pohlaví Neutrální kousek',
-        ':person:'
+        ':person:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'miláček',
+        'pár',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí'
     ],
-    '👩‍❤️‍👨': [
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Člověk a žena se srdcem',
         ':man_and_woman_with_heart:',
         'Pár v lásce',
         'Oblíbený pár',
-        'Pár se srdcem'
+        'Pár se srdcem',
+        'člověk',
+        'dvojice',
+        'láska',
+        'miláček',
+        'muž',
+        'pár',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí',
+        'žena'
     ],
-    '👨‍❤️‍👨': [
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Dva muži s srdcem',
         ':two_men_with_heart:',
         'Pár se sluchem: Man, Man',
-        ':man:'
+        ':man:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'miláček',
+        'muž',
+        'pár',
+        'pár se srdcem',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí'
     ],
-    '👩‍❤️‍👩': [
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
         'Dvě ženy se srdcem',
         ':two_women_with_heart:',
         'Pár se sluchem: Ženy, Ženy',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'miláček',
+        'pár',
+        'pár se srdcem',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí',
+        'žena'
     ],
     '💏{{skin_tone}}': [
         'Šíření párů',
         ':couple_kissing:',
         'Polibek',
         'Pohlaví neutrální štěpení.',
-        ':person:'
+        ':person:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'líbající se pár se srdcem',
+        'líbání',
+        'miláček',
+        'pár',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí'
     ],
-    '👩‍❤️‍💋‍👨': [
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Člověk a ženské líbání',
-        ':man_and_woman_kissing:'
+        ':man_and_woman_kissing:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'líbající se pár se srdcem',
+        'líbání',
+        'miláček',
+        'muž',
+        'pár',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí',
+        'žena'
     ],
-    '👨‍❤️‍💋‍👨': [
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Dva muži Kissing',
         ':two_men_kissing:',
         'Šíření mužů a mužů',
-        ':man:'
+        ':man:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'líbající se pár se srdcem',
+        'líbání',
+        'miláček',
+        'muž',
+        'pár',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí'
     ],
-    '👩‍❤️‍💋‍👩': [
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
         'Dvě ženské líbání',
         ':two_women_kissing:',
         'Ženské a ženské líbání',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'dvojice',
+        'láska',
+        'líbající se pár se srdcem',
+        'líbání',
+        'miláček',
+        'pár',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'romance',
+        'romantika',
+        'srdce',
+        'výročí',
+        'žena'
     ],
     '💆{{skin_tone}}‍♂️': [
         'Man masáž hlavy',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'bolest hlavy',
+        'člověk',
+        'masáž',
+        'masáž hlavy a obličeje',
+        'muž',
+        'muž dostává masáž',
+        'muž na masáži obličeje',
+        'napětí',
+        'obličej',
+        'relaxační',
+        'salon',
+        'salón',
+        'tvář',
+        'uklidňující',
+        'výraz'
     ],
     '💆{{skin_tone}}‍♀️': [
         'Masáž hlavy ženami',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'masáž',
+        'obličej',
+        'tvář',
+        'žena',
+        'žena na masáži obličeje'
     ],
     '💆{{skin_tone}}': [
         'Člověk na masáž hlavy',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'bolest hlavy',
+        'masáž',
+        'masáž hlavy a obličeje',
+        'napětí',
+        'obličej',
+        'osoba na masáži obličeje',
+        'relaxační',
+        'salon',
+        'salón',
+        'spa',
+        'tvář',
+        'ukliňující',
+        'wellness',
+        'žena'
     ],
     '💇{{skin_tone}}‍♂️': [
         'Člověk na vlasy',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'holič',
+        'holička',
+        'holičství',
+        'kadeřnice',
+        'kadeřnictví',
+        'kadeřník',
+        'krása',
+        'muž',
+        'muž u kadeřníka',
+        'salon',
+        'salón',
+        'sestřih',
+        'stříhání',
+        'stříhání vlasů',
+        'účes',
+        'vlasy'
     ],
     '💇{{skin_tone}}‍♀️': [
         'Žena na vlasy',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'holič',
+        'kadeřník',
+        'krása',
+        'salon',
+        'sestřih',
+        'stříhání',
+        'účes',
+        'vlasy',
+        'žena',
+        'žena u kadeřníka'
     ],
     '💇{{skin_tone}}': [
         'Osoba na vlasy',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'holič',
+        'kadeřnictví',
+        'kadeřník',
+        'krása',
+        'nový účes',
+        'nůžky',
+        'osoba u kadeřníka',
+        'ostříhat',
+        'salon',
+        'salón',
+        'sestřih',
+        'stříhání',
+        'stříhání vlasů',
+        'účes',
+        'vlasy',
+        'žena u kadeřnice'
     ],
     '🛌{{skin_tone}}': [
         'Spací okres',
         'unavený',
         ':sleeping_accommodation:',
         'Osoba v posteli',
-        'Spánek osoby'
+        'Spánek osoby',
+        'chrnět',
+        'člověk v posteli',
+        'deka',
+        'dobrou noc',
+        'hotel',
+        'peřina',
+        'pochrupovat',
+        'polštář',
+        'postel',
+        'přikrývka',
+        'šlofík',
+        'spánek',
+        'spát',
+        'spící osoba',
+        'zachumlaný',
+        'zdřímnout si',
+        'zzz'
     ],
     '🛀{{skin_tone}}': [
         'Osoba bere koupelnu',
@@ -2604,19 +7103,52 @@ emojis_language[lang][3] = {
         'Mýdlo',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'člověk ve vaně',
+        'domácnost',
+        'koupat se',
+        'koupel',
+        'osoba ve vaně',
+        'vana'
     ],
     '🧌': [
         'Troll',
-        ':troll:'
+        ':troll:',
+        'fantasy',
+        'monstrum',
+        'nestvůra',
+        'obluda',
+        'obr',
+        'pohádka',
+        'příšera',
+        'trol',
+        'trollovat',
+        'zlobr'
     ],
     '👺': [
-        'Goblin',
+        'Šotek',
         ':goblin:',
         'Dlouhý tvář',
         'Červený maska',
         'Tengu',
-        'japonský goblin'
+        'japonský goblin',
+        'bytost',
+        'fantasy',
+        'japonský',
+        'maska',
+        'obličej',
+        'pohádka',
+        'příšera',
+        'rozzlobený',
+        'skřet',
+        'skřítek',
+        'smajlík',
+        'strašák',
+        'strašidlo',
+        'tvář',
+        'výraz',
+        'zlý',
+        'zuřivý'
     ]
 };
 /*animals*/
@@ -2629,7 +7161,21 @@ emojis_language[lang][4] = {
         'Šťastná kočka',
         'Mletí kočka',
         'Šťastná tvář kočky',
-        'Čelení kočičí tvář s otevřeným myším'
+        'Čelení kočičí tvář s otevřeným myším',
+        'hlasitý smích',
+        'kočičí úsměv s otevřenou pusou',
+        'kočka',
+        'obličej',
+        'otevřený',
+        'pusa',
+        'šklebící se kočičí obličej',
+        'smajlík',
+        'tvář',
+        'úšklebek',
+        'úsměv',
+        'ústa',
+        'výraz',
+        'zvíře'
     ],
     '😸': [
         'Grilovací kočka s oky',
@@ -2637,14 +7183,44 @@ emojis_language[lang][4] = {
         '::D:',
         'Grilovací kočka',
         'Šťastná kočka',
-        'Odrcený kočičí tvář'
+        'Odrcený kočičí tvář',
+        'kočičí široký úsměv s rozzářenýma očima',
+        'kočka',
+        'křenit se',
+        'obličej',
+        'oko',
+        'řehtat se',
+        'šklebící se kočka s usměvavýma očima',
+        'smajlík',
+        'smát se',
+        'tvář',
+        'úšklebek',
+        'úsměv',
+        'výraz',
+        'zvíře'
     ],
     '😹': [
         'Kočka se sluchem radosti',
         ':laughing_cat:',
         '::):',
         'Šťastné trhliny kočka',
-        'Laughing kočka'
+        'Laughing kočka',
+        'brečet smíchy',
+        'hlasitý smích',
+        'kočičí obličej slzící smíchy',
+        'kočka',
+        'kočka se slzami radosti',
+        'lol',
+        'obličej',
+        'radost',
+        'slza',
+        'slzy',
+        'slzy smíchu',
+        'smajlík',
+        'smích',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '😻': [
         'Lití kočky srdcem',
@@ -2652,21 +7228,62 @@ emojis_language[lang][4] = {
         ':*.*:',
         'Srdeční oči',
         'Lákavá kočka',
-        'Mletí kočičí tvar se srdcovkovými oky'
+        'Mletí kočičí tvar se srdcovkovými oky',
+        'kočičí úsměv s očima ve tvaru srdíček',
+        'kočka',
+        'láska',
+        'obličej',
+        'oči',
+        'oko',
+        'smajlík',
+        'srdce',
+        'srdíčka',
+        'tvář',
+        'úsměv',
+        'usmívající se kočka se srdíčky místo očí',
+        'výraz',
+        'zamilovaná kočka',
+        'zamilovaný',
+        'zvíře'
     ],
     '😼': [
         'Kočka s Wry Smile',
         ':cat_with_wry_smile:',
         'Sváření kočka',
         'Smrcující kočičí tvář',
-        'Kočičí tvář s Wry Smile'
+        'Kočičí tvář s Wry Smile',
+        'ironický',
+        'ironie',
+        'jízlivý',
+        'kočičí jízlivý úsměv',
+        'kočičí obličej s jízlivým úsměvem',
+        'kočka',
+        'obličej',
+        'sarkastický',
+        'smajlík',
+        'tvář',
+        'úsměv',
+        'výraz',
+        'zvíře'
     ],
     '😽': [
         'Kočka',
         ':kissing_cat:',
         '::*:',
         'Kissing kočičí tvář',
-        'Kočka s uzavřeným okem'
+        'Kočka s uzavřeným okem',
+        'kočičí polibek se zavřenýma očima',
+        'líbající kočičí obličej',
+        'obličej',
+        'oči',
+        'oko',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🙀': [
         'Těžká kočka',
@@ -2675,38 +7292,126 @@ emojis_language[lang][4] = {
         'Oblíbená kočka',
         'Screaming kočka',
         'Obrazovka kočky v strachu',
-        'Těžká kočička'
+        'Těžká kočička',
+        'jej',
+        'kočičí',
+        'kočka',
+        'obličej',
+        'páni',
+        'překvapení',
+        'smajlík',
+        'tvář',
+        'uf',
+        'únava',
+        'unavená kočka',
+        'vyčerpání',
+        'vyčerpaný',
+        'výraz',
+        'wow',
+        'zívat',
+        'zvíře'
     ],
     '😿': [
         'Sušicí kočka',
         ':crying_cat:',
         '::(:',
         'Špatná kočka',
-        'Sušicí kočka'
+        'kočka',
+        'obličej',
+        'pláč',
+        'plačící kočičí obličej',
+        'plačící kočka',
+        'plakat',
+        'ronit slzy',
+        'slza',
+        'slzička',
+        'smajlík',
+        'smutek',
+        'smutný',
+        'tvář',
+        'uplakaný',
+        'výraz',
+        'zvíře'
     ],
     '😾': [
         'Drůbeží kočka',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Drůbeží kočka'
+        'hněv',
+        'kočičí obličej s podrážděným výrazem',
+        'kočka',
+        'naštvaný',
+        'nazlobený',
+        'obličej',
+        'podrážděná kočka',
+        'podráždění',
+        'podrážděný',
+        'rozzlobený',
+        'smajlík',
+        'trucující',
+        'tvář',
+        'výraz',
+        'vztek',
+        'zloba',
+        'zlost',
+        'zuřivý',
+        'zvíře'
     ],
     '🙈': [
-        'See-No-Evil Monkey',
+        'Opička „nic nevidím“',
         'opice',
         ':see-no-evil_mokey:',
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizarština',
-        'Oka s opicemi'
+        'Oka s opicemi',
+        'dívat',
+        'gesto',
+        'ne',
+        'nemůžu',
+        'nevidět',
+        'nevidím',
+        'nic',
+        'oči',
+        'omg',
+        'ruce',
+        'schovat',
+        'stydět',
+        'tajemství',
+        'vyděšený',
+        'výraz',
+        'zákaz',
+        'zakryté',
+        'zlo',
+        'zvíře'
     ],
     '🙉': [
-        'Hear-No-Evil Monkey',
+        'Opička „nic neslyším“',
         'opice',
         ':hear-no-evil_monkey:',
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Pokrytí opic'
+        'Pokrytí opic',
+        'gesto',
+        'ne',
+        'neposlouchat',
+        'neslyšet',
+        'neslyším',
+        'nic',
+        'obličej',
+        'pšt',
+        'ruce',
+        'ššš',
+        'tvář',
+        'uši',
+        'výraz',
+        'zacpané',
+        'zákaz',
+        'zakázáno',
+        'zakryté',
+        'zlo',
+        'zvíře'
     ],
     '🙊': [
         'Mluv-No-zil Monkey',
@@ -2716,43 +7421,124 @@ emojis_language[lang][4] = {
         ':monkey:',
         'Iwazaru',
         'Myš z Monkeje',
-        'Žádné mluvení'
+        'Žádné mluvení',
+        'gesto',
+        'jejda',
+        'mlčet',
+        'ne',
+        'nemluvím',
+        'nepovím',
+        'nic',
+        'obličej',
+        'psst',
+        'ruce',
+        'tajemství',
+        'ticho',
+        'ups',
+        'ústa',
+        'výraz',
+        'zákaz',
+        'zakrytá',
+        'zlo',
+        'zvíře'
     ],
     '🐵': [
         'Opičí tvář',
         ':monkey_face:',
         'opice',
-        'Opice hlava'
+        'Opice hlava',
+        'banán',
+        'hlava opice',
+        'obličej',
+        'opička',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'ZOO',
+        'zvědavá opice',
+        'zvědavý george',
+        'zvíře'
     ],
     '🐒': [
         'opice',
         ':monkey:',
-        'Cheky Monkey'
+        'Cheky Monkey',
+        'banán',
+        'džungle',
+        'opička',
+        'zvíře'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Gorila',
+        ':gorilla:',
+        'hlava',
+        'opice',
+        'prales',
+        'primát',
+        'příroda',
+        'zvíře'
     ],
     '🐶': [
         'Obličej psa',
         ':dog_face:',
         'Pes',
-        'Pupie'
+        'Pupie',
+        'domácí',
+        'hlava psa',
+        'mazlíček',
+        'obličej',
+        'pejsek',
+        'rozkošný',
+        'roztomilý',
+        'smajlík',
+        'štěňátko',
+        'štěně',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐕': [
         'Pes',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'domácí',
+        'fena',
+        'fenka',
+        'mazlíček',
+        'pejsek',
+        'psík',
+        'zvíře'
     ],
     '🦮': [
         'Vidím očního psa',
         ':seeing_eye_dog:',
-        'Průvodce psy'
+        'Průvodce psy',
+        'asistence',
+        'asistenční pes',
+        'labrador',
+        'nevidomý',
+        'postižení',
+        'průvodce',
+        'slabozraký',
+        'slepecký pes',
+        'vodicí pes',
+        'vůdce',
+        'zvíře'
     ],
     '🐕‍🦺': [
         'Servisní pes',
-        ':service_dog:'
+        ':service_dog:',
+        'asistence',
+        'asistenční pes',
+        'německý ovčák',
+        'pes',
+        'pomoc',
+        'postižení',
+        'služba',
+        'služební pes',
+        'vodicí pes',
+        'zvíře'
     ],
     '🐩': [
         'Kulička',
@@ -2760,288 +7546,705 @@ emojis_language[lang][4] = {
         'Pes',
         'Miniaturní pól',
         'Standardní bazén',
-        'Hračka'
+        'Hračka',
+        'chundelatý',
+        'domácí',
+        'mazlíček',
+        'načechraný',
+        'pudl',
+        'pudlík',
+        'zvíře'
     ],
     '🐺': [
         'Vlk',
         ':wolf:',
         'Vlčí obličej',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hlava vlka',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'vlčí hlava',
+        'vlčice',
+        'výraz',
+        'zvíře'
     ],
     '🦊': [
-        'Fox',
+        'Hlava lišky',
         ':fox:',
         'Červená tvář',
-        ':orange:'
+        ':orange:',
+        'hlava',
+        'liščí',
+        'liška',
+        'obličej',
+        'tvář',
+        'zvíře'
     ],
     '🦝': [
         'Raccún',
-        ':raccoon:'
+        ':raccoon:',
+        'čistotný',
+        'medvídek',
+        'mýval',
+        'zvědavý',
+        'zvíře'
     ],
     '🐱': [
         'Obličej kočky',
         ':cat_face:',
         ':3',
         'Kitten',
-        'Kitty'
+        'Kitty',
+        'domácí',
+        'hladit',
+        'hlava kočky',
+        'kočička',
+        'kočka',
+        'koťátko',
+        'kotě',
+        'mazlíček',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐈': [
         'Kočka',
         ':cat:',
         'Domácí kočka',
-        'Kočka',
-        'Housecat'
+        'Housecat',
+        'domácí',
+        'kočička',
+        'koťátko',
+        'kotě',
+        'mazlíček',
+        'příroda',
+        'zvíře'
     ],
     '🐈‍⬛': [
         'Černá kočka',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'černá',
+        'číča',
+        'halloween',
+        'kočička',
+        'kočka',
+        'kocour',
+        'mňau',
+        'neštěstí',
+        'smůla',
+        'živočich',
+        'zvíře'
     ],
     '🦁': [
         'lev',
         ':lion:',
-        'Lví obličej'
+        'Lví obličej',
+        'hlava lva',
+        'horoskop',
+        'hříva',
+        'král zvířat',
+        'obličej',
+        'Řád Bílého lva',
+        'řád lva',
+        'řev',
+        'řvaní',
+        'safari',
+        'silný',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'znamení Lva',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐯': [
         'Tygří tvář',
         ':tiger_face:',
-        'Tiger roztomilý'
+        'Tiger roztomilý',
+        'hlava tygra',
+        'obličej',
+        'predátor',
+        'šelma',
+        'smajlík',
+        'tvář',
+        'tygr',
+        'tygřík',
+        'velká kočka',
+        'výraz',
+        'zvíře'
     ],
     '🐅': [
         'tygr',
         ':tiger:',
-        'Bengálský tygr'
+        'Bengálský tygr',
+        'predátor',
+        'pruhovaný',
+        'šelma',
+        'velká kočka',
+        'ZOO',
+        'zvíře'
     ],
     '🐆': [
         'Leopard',
         ':leopard:',
         'velevrub',
-        'Jaguar'
+        'Jaguar',
+        'kočkovitá šelma',
+        'levhart',
+        'panter',
+        'pardál',
+        'predátor',
+        'šelma',
+        'velká kočka',
+        'ZOO',
+        'zvíře'
     ],
     '🐴': [
         'Koňská plocha',
         ':horse_face:',
-        'Koňská hlava'
+        'Koňská hlava',
+        'drezura',
+        'drezúra',
+        'farma',
+        'hlava koně',
+        'hříva',
+        'koník',
+        'kůň',
+        'příroda',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐎': [
         'Kozí',
         ':horse:',
         'Galloingový kůň',
-        'Racek'
+        'Racek',
+        'derby',
+        'dostih',
+        'dostihový kůň',
+        'dostihy',
+        'farma',
+        'jezdec',
+        'jezdecký',
+        'jezdectví',
+        'jízda',
+        'koník',
+        'koňské dostihy',
+        'kůň',
+        'Triple Crown',
+        'Velká pardubická',
+        'závod',
+        'zvíře'
     ],
     '🦄': [
-        'Unicorn',
+        'Hlava jednorožce',
         ':unicorn:',
-        'Obličej Unicorn'
+        'Obličej Unicorn',
+        'duhový',
+        'hlava',
+        'jednorožec',
+        'mytologie',
+        'obličej',
+        'roh',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🦓': [
         'Zebra',
         ':zebra:',
         'Zebra tvář',
         ':white:',
-        ':black:'
+        ':black:',
+        'černobílý',
+        'kůň',
+        'pruhovaný',
+        'pruhy',
+        'zvíře'
     ],
     '🦌': [
         'Játra',
         ':deer:',
         'Skok',
-        'Játra',
-        'Stag'
+        'Stag',
+        'jelen',
+        'kolouch',
+        'laň',
+        'vysoká zvěř',
+        'zvíře'
     ],
     '🐮': [
         'Kráva tvář',
         ':cow_face:',
         'Kráva',
-        'Šťastná kráva'
+        'Šťastná kráva',
+        'bůů',
+        'farma',
+        'hlava krávy',
+        'kraví',
+        'mléko',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐂': [
-        'Ox',
+        'Vůl',
         ':ox:',
         'Býk',
         'Bullock',
         'Oxid',
-        'Řidič'
+        'Řidič',
+        'farma',
+        'horoskop',
+        'skot',
+        'znamení Býka',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐃': [
         'Buvolí vody',
         ':water_buffalo:',
         'Bambusové výhonky',
-        'Domácí buvolí vody'
+        'Domácí buvolí vody',
+        'bizon',
+        'buvol',
+        'buvol domácí',
+        'voda',
+        'vodní buvol',
+        'ZOO',
+        'zvíře'
     ],
     '🐄': [
         'Kráva',
         ':cow:',
-        'Mléčná kráva'
+        'Mléčná kráva',
+        'bůů',
+        'farma',
+        'mléko',
+        'příroda',
+        'statek',
+        'zvíře'
     ],
     '🐷': [
         'Prasečí tvář',
         ':pig_fase:',
         'Prasata',
         'Prasečí hlava',
-        ':pink:'
+        ':pink:',
+        'čuně',
+        'čuník',
+        'farma',
+        'hlava prasete',
+        'pašík',
+        'prasátko',
+        'prase',
+        'sádlo',
+        'slanina',
+        'smajlík',
+        'špek',
+        'tvář',
+        'vepřové',
+        'výraz',
+        'zvíře'
     ],
     '🐖': [
         'Prasata',
         ':pig:',
         'kočka',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'čuně',
+        'čuník',
+        'farma',
+        'pašík',
+        'prasátko',
+        'prase',
+        'prasnice',
+        'sádlo',
+        'slanina',
+        'špek',
+        'svině',
+        'vepřové',
+        'zvíře'
     ],
     '🐗': [
         'Kanec',
         ':boar:',
         'Warthog',
         'Divoký kanec',
-        'Divoké prase'
+        'Divoké prase',
+        'divočák',
+        'kňour',
+        'prase',
+        'vepř',
+        'zvíře'
     ],
     '🐽': [
         'Prasečí noha',
-        ':pig_nose:'
+        ':pig_nose:',
+        'čenich',
+        'čenichat',
+        'čich',
+        'čmuchat',
+        'čumák',
+        'farma',
+        'obličej',
+        'prase',
+        'prasečí rypák',
+        'rypáček',
+        'rypák',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐏': [
-        'Ram',
+        'Beran',
         ':ram:',
-        'Ovce'
+        'Ovce',
+        'horoskop',
+        'rohy',
+        'samec',
+        'znamení Berana',
+        'ZOO',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐑': [
-        'Ewe',
+        'Ovce',
         ':ewe:',
         'Lamb',
-        'Ovce'
+        'bahnice',
+        'béé',
+        'chundelatý',
+        'farma',
+        'jehňátko',
+        'jehně',
+        'ovečka',
+        'salaš',
+        'samice',
+        'vlna',
+        'zvíře'
     ],
     '🐐': [
         'Kozí',
-        ':goat:'
+        ':goat:',
+        'farma',
+        'horoskop',
+        'koza',
+        'kozoroh',
+        'mléko',
+        'znamení Kozoroha',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐪': [
         'Ledviny',
         ':camel:',
         'Arabský kamínek',
         'Dromedární kamének',
-        'Jednobřišní kamínek'
+        'Jednobřišní kamínek',
+        'dromedár',
+        'hrb',
+        'jednohrbý velbloud',
+        'poušť',
+        'příroda',
+        'velbloud',
+        'velbloud jednohrbý',
+        'zvíře'
     ],
     '🐫': [
         'Dvoupokřišní Camel',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Vlnovec asijský',
-        'Bactrian Camel'
+        'Bactrian Camel',
+        'drabař',
+        'dromedár',
+        'dvouhrbý velbloud',
+        'hrb',
+        'poušť',
+        'velbloud',
+        'velbloud dvouhrbý',
+        'zvíře'
     ],
     '🦙': [
-        'Llama',
+        'Lama',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'alpaka',
+        'chundelatý',
+        'guanako',
+        'huňatý',
+        'načechraný',
+        'vikuňa',
+        'vlna',
+        'zvíře'
     ],
     '🦒': [
-        'Giraffe',
+        'Žirafa',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'Afrika',
+        'fleky',
+        'rohy',
+        'růžky',
+        'skvrny',
+        'ZOO',
+        'zvíře'
     ],
     '🐘': [
         'slona',
-        ':elephant:'
+        ':elephant:',
+        'příroda',
+        'slon',
+        'slůně',
+        'ZOO',
+        'zvíře'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Nosorožec',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'afrika',
+        'roh',
+        'zoo',
+        'zvíře'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hroch',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'hroší',
+        'hrošík',
+        'tlustokožec',
+        'zvíře'
     ],
     '🐭': [
         'Myší obličej',
         ':mouse_face:',
-        'Myš'
+        'Myš',
+        'hlava myši',
+        'hlodavec',
+        'myšák',
+        'myšička',
+        'myška',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐁': [
         'Myš',
         ':mouse:',
         'Dormouse',
         'Hlodavci',
-        'Myš'
+        'bílá myš',
+        'hlodavec',
+        'laboratorní myš',
+        'myšička',
+        'myška',
+        'zvíře'
     ],
     '🐀': [
         'Kočka',
         ':rat:',
-        'Hlodavci'
+        'Hlodavci',
+        'hlodavec',
+        'kanál',
+        'krysa',
+        'potkan',
+        'zvíře'
     ],
     '🐹': [
         'Květina',
         ':hamster:',
-        'Křečová tvář'
+        'Křečová tvář',
+        'domácí',
+        'hlava křečka',
+        'hlodavec',
+        'křeček',
+        'mazlíček',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐰': [
         'Králičí tvář',
         ':rabbit_face:',
-        'Velikonoční útěk'
+        'Velikonoční útěk',
+        'domácí',
+        'hlava králíka',
+        'králíček',
+        'králík',
+        'mazlíček',
+        'obličej',
+        'příroda',
+        'smajlík',
+        'tvář',
+        'ušák',
+        'výraz',
+        'zajíc',
+        'zajíček',
+        'zvíře'
     ],
     '🐇': [
         'Králíci',
         'Bunny',
         ':rabbit:',
-        'Králičí králík'
+        'Králičí králík',
+        'domácí',
+        'králíček',
+        'králík',
+        'mazlíček',
+        'ušák',
+        'zajíc',
+        'zajíček',
+        'zvíře'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Veverka',
         ':chipmunk:',
-        'Veverka'
+        'burunduk',
+        'čipmank',
+        'les',
+        'příroda',
+        'žalud',
+        'zvíře'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Ježek',
+        ':hedgehog:',
+        'bodliny',
+        'ostny',
+        'pichlavý',
+        'schoulený',
+        'zvíře'
     ],
     '🦇': [
         'Netopýr',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'letoun',
+        'upír',
+        'vampýr',
+        'zvíře'
     ],
     '🐻': [
         'Medvědí',
         ':bear:',
         'Medvědí tvář',
         'Červený medvěd',
-        ':brown:'
+        ':brown:',
+        'bručet',
+        'brum',
+        'grizzly',
+        'hlava medvěda',
+        'med',
+        'medvěd',
+        'medvídě',
+        'medvídek',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐨': [
         'Koalština',
         ':koala:',
-        'Koalová tvář'
+        'Koalová tvář',
+        'Austrálie',
+        'koala',
+        'medvěd',
+        'medvídek',
+        'protinožci',
+        'zvíře'
     ],
     '🐼': [
         'Pandština',
         ':panda:',
-        'Panda tvář'
+        'Panda tvář',
+        'bambus',
+        'hlava pandy',
+        'obličej',
+        'panda',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🦘': [
         'Kangarština',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'Austrálie',
+        'australský',
+        'hopsat',
+        'kapsa',
+        'klokan',
+        'klokánek',
+        'savec',
+        'skákat',
+        'skákavý',
+        'vačnatec',
+        'zvíře'
     ],
     '🦡': [
         'Odstraňovač',
-        ':badger:'
+        ':badger:',
+        'jezevec',
+        'medojed',
+        'nora',
+        'škodná',
+        'zvíře'
     ],
     '🦃': [
         'Kostarika',
         ':turkey:',
         'Děkujeme Turecku',
-        'Volně žijící Turecko'
+        'Volně žijící Turecko',
+        'den díkůvzdání',
+        'Díkůvzdání',
+        'hudrovat',
+        'krocan',
+        'krůta',
+        'pták',
+        'zvíře'
     ],
     '🐔': [
         'Slepičí',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'kuře',
+        'pták',
+        'slepice',
+        'zvíře'
     ],
     '🐓': [
         'Kámen',
         ':cock:',
         'Rooster',
-        'Kokkerel'
+        'Kokkerel',
+        'farma',
+        'kohout',
+        'kokrhat',
+        'pták',
+        'zvíře'
     ],
     '🐣': [
         'Lovné kuře',
@@ -3049,185 +8252,445 @@ emojis_language[lang][4] = {
         'Dětské kuře',
         'Lovení kuřat',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'klubající',
+        'klubání',
+        'kuřátko',
+        'kuře',
+        'líhnoucí se kuře',
+        'líhnutí',
+        'ptáčátko',
+        'pták',
+        'skořápka',
+        'skořepina',
+        'vajíčko',
+        'vejce',
+        'vylíhnout se',
+        'vylíhnuté kuře',
+        'zvíře'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Vejce',
+        ':egg:',
+        'jídlo',
+        'vajíčko'
     ],
     '🐤': [
         'Dětská kuřata',
         ':baby_chick:',
         'Žlutý pták',
-        ':yellow:'
+        ':yellow:',
+        'kuřátko',
+        'kuře',
+        'ptáčátko',
+        'ptáček',
+        'pták',
+        'zvíře'
     ],
     '🐥': [
         'Čelní dětská chatrč',
         ':front_baby_chick:',
         'Dětská kuřata',
         'Stojící kuře',
-        ':yellow:'
+        ':yellow:',
+        'kuřátko',
+        'kuřátko zepředu',
+        'kuře',
+        'ptáčátko',
+        'ptáček',
+        'pták',
+        'Velikonoce',
+        'zvíře'
     ],
     '🐦': [
         'Ptáci',
-        ':bird:'
+        ':bird:',
+        'holub',
+        'ornitologie',
+        'ptáček',
+        'pták',
+        'zvíře'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Tučňák',
+        ':penguin:',
+        'Antarktida',
+        'příroda',
+        'pták',
+        'zvíře'
     ],
     '🕊️': [
         'Láska',
         ':Dove:',
         'Milovník míru',
-        ':white:'
+        ':white:',
+        'bílá holubice',
+        'holubice',
+        'holubice míru',
+        'let',
+        'létat',
+        'letící',
+        'mír',
+        'pták',
+        'zvíře'
     ],
     '🦅': [
         'Žralok',
         ':Eagle:',
-        'Eagle horská'
+        'Eagle horská',
+        'dravec',
+        'dravý',
+        'orel',
+        'pták',
+        'zvíře'
     ],
     '🦆': [
         'Kachny',
-        ':Duck:'
+        ':Duck:',
+        'kačenka',
+        'kačer',
+        'kachna',
+        'kachnička',
+        'pták',
+        'zvíře'
     ],
     '🦢': [
         'Mečoun obecný',
         ':swan:',
-        ':white:'
+        ':white:',
+        'bílý',
+        'labuť',
+        'labutí mládě',
+        'opeřenec',
+        'ošklivé káčátko',
+        'peří',
+        'pírko',
+        'pták',
+        'vznešený',
+        'zvíře'
     ],
     '🦉': [
         'Svůj',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'dravec',
+        'les',
+        'moudrost',
+        'moudrý',
+        'pták',
+        'sova',
+        'sýček',
+        'výr',
+        'zvíře'
     ],
     '🦚': [
         'Krása',
-        ':peacock:'
+        ':peacock:',
+        'barevný',
+        'honosný',
+        'krásný pták',
+        'náfuka',
+        'okázalý',
+        'ostentativní',
+        'páv',
+        'paví pero',
+        'pávice',
+        'peří',
+        'pompézní',
+        'pták',
+        'pyšný',
+        'zvíře'
     ],
     '🦜': [
         'papoušek',
-        ':parrot:'
+        ':parrot:',
+        'ara',
+        'mluvící',
+        'mluvit',
+        'papouškovat',
+        'pirát',
+        'pták',
+        'zvíře'
     ],
     '🐸': [
-        'Frog',
+        'Hlava žáby',
         ':frog:',
         'Nelehne',
         'Obličej',
-        ':green:'
+        ':green:',
+        'princezna',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'žába',
+        'žabák',
+        'žabí princ',
+        'zvíře'
     ],
     '🐊': [
         'krokodýl',
         ':crocodile:',
         'Alligátor',
         'Krok',
-        ':green:'
+        ':green:',
+        'aligátor',
+        'kajman',
+        'příroda',
+        'ZOO',
+        'zvíře'
     ],
     '🐢': [
         'želva',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'obojživelník',
+        'pancíř',
+        'sladkovodní želva',
+        'suchozemská želva',
+        'zvíře'
     ],
     '🦎': [
-        'Lizard',
+        'Ještěrka',
         ':lizard:',
         'gekon',
-        ':green:'
+        ':green:',
+        'čolek',
+        'ještěr',
+        'plaz',
+        'salamandr',
+        'zvíře'
     ],
     '🐍': [
         'hadí',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'had',
+        'hadonoš',
+        'horoskop',
+        'plaz',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐲': [
         'Dračí tvář',
         ':dragon_face:',
-        'Dračí hlava'
+        'Dračí hlava',
+        'drak',
+        'hlava draka',
+        'obličej',
+        'pohádka',
+        'saň',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'zvíře'
     ],
     '🐉': [
         'Dračí',
-        ':dragon:'
+        ':dragon:',
+        'čínský',
+        'drak',
+        'fantasy',
+        'pohádka',
+        'rytíři',
+        'zelený drak',
+        'zvíře'
     ],
     '🦕': [
         'Papoušek',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'dinosaurus',
+        'diplodocus',
+        'sauropod',
+        'vyhynulý',
+        'zvíře'
     ],
     '🦖': [
-        'T-Rex',
+        'Tyranosaurus rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinosaurus',
+        't-rex',
+        'zvíře'
     ],
     '🐳': [
         'Velryba',
         ':spouting_whale:',
-        'Oříznout velrybu'
+        'Oříznout velrybu',
+        'moře',
+        'obličej',
+        'oceán',
+        'odfukující',
+        'pláž',
+        'smajlík',
+        'stříkající',
+        'tvář',
+        'velryba stříkající vodu',
+        'vodotrysk',
+        'výraz',
+        'zvíře'
     ],
     '🐋': [
         'Mlži, srdcovkovití a návky',
-        ':whale:'
+        ':whale:',
+        'kytovec',
+        'moře',
+        'oceán',
+        'pláž',
+        'plejtvák',
+        'příroda',
+        'savec',
+        'velryba',
+        'zvíře'
     ],
     '🐬': [
         'delfíny',
-        ':dolphin:'
+        ':dolphin:',
+        'delfín',
+        'delfínek',
+        'moře',
+        'oceán',
+        'pláž',
+        'ploutev',
+        'skákající',
+        'zvíře'
+    ],
+    '🫍': [
+        'Kosatka',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'mořský',
+        'oceán',
+        'velryba'
     ],
     '🐟': [
         'Ryby',
         ':fish:',
-        'Sladké ryby'
+        'Sladké ryby',
+        'horoskop',
+        'moře',
+        'ryba',
+        'rybaření',
+        'rybařit',
+        'rybička',
+        'rybka',
+        'rybolov',
+        'večeře',
+        'znamení Ryb',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🐠': [
         'Tropická ryba',
         ':tropical_fish:',
         'Ryby',
-        'Žlutá modřina'
+        'Žlutá modřina',
+        'akvarijní',
+        'ryba',
+        'rybička',
+        'rybka',
+        'tropický',
+        'zvíře'
     ],
     '🐡': [
         'Ledařka makrelovitá',
         ':blowfish:',
         'Fugu',
-        'Ledařka makrelovitá'
+        'čtverzubec',
+        'ježík',
+        'příroda',
+        'ryba',
+        'zvíře'
     ],
     '🦈': [
         'Žralok',
         ':shark:',
-        'Žralok velký'
+        'Žralok velký',
+        'ryba',
+        'zvíře'
     ],
     '🐙': [
         'Chobotnice',
-        ':octopus:'
+        ':octopus:',
+        'chapadlo',
+        'chobotnička',
+        'Cthulhu',
+        'hlavonožec',
+        'krakatice',
+        'Kraken',
+        'měkkýš',
+        'moře',
+        'oceán',
+        'stvoření',
+        'zvíře'
     ],
     '🐚': [
         'Spirálová skořápka',
         ':spiral_shell:',
         'Rajčatová helma',
-        'Střelivo'
+        'Střelivo',
+        'lastura',
+        'měkkýš',
+        'moře',
+        'mušle',
+        'mušlička',
+        'pláž',
+        'škeble',
+        'spirála',
+        'ulita',
+        'zvíře'
     ],
     '🐌': [
         'Hřebeny',
         ':snail:',
         'URL adresa',
-        'Zahradní hřebík'
+        'Zahradní hřebík',
+        'hlemýžď',
+        'příroda',
+        'slimák',
+        'šneček',
+        'šnek',
+        'ulita',
+        'zahrada',
+        'zvíře'
     ],
     '🦋': [
         'Klev',
-        ':butterfly:'
+        ':butterfly:',
+        'hmyz',
+        'krásný',
+        'modrásek',
+        'modrý motýl',
+        'motýl',
+        'zvíře'
     ],
     '🐛': [
         'Chyba',
         ':bug:',
         'Katerní pilíř',
-        'Hmyz'
+        'Hmyz',
+        'brouk',
+        'housenka',
+        'příroda',
+        'stonožka',
+        'zahrada',
+        'zvíře'
     ],
     '🐜': [
-        'Ant',
+        'Mravenec',
         ':ant:',
         'Chyba',
-        'Hmyz'
+        'Hmyz',
+        'brouk',
+        'zahrada',
+        'zvíře'
     ],
     '🐝': [
         'Včela medonosná',
@@ -3235,162 +8698,425 @@ emojis_language[lang][4] = {
         'Včelí',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'čmelák',
+        'hmyz',
+        'jaro',
+        'med',
+        'příroda',
+        'včela',
+        'včelička',
+        'včelka',
+        'zvíře'
     ],
     '🐞': [
         'Lady brouk',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Chyba'
+        'Chyba',
+        'beruška',
+        'brouček',
+        'brouk',
+        'hmyz',
+        'příroda',
+        'sedmitečné',
+        'slunéčko',
+        'zahrada',
+        'zvíře'
     ],
     '🦗': [
         'Kriket',
         ':cricket:',
-        'Grasshopper'
+        'Grasshopper',
+        'brouk',
+        'cvrček',
+        'hmyz',
+        'kobylka',
+        'koník',
+        'luční',
+        'Orthoptera',
+        'rovnokřídlí',
+        'saranče',
+        'zvíře'
     ],
     '🕷️': [
         'Pavouk',
-        ':spider:'
+        ':spider:',
+        'hmyz',
+        'zvíře'
     ],
     '🦂': [
-        'Scorpion',
-        ':scorpion:'
+        'Škorpion',
+        ':scorpion:',
+        'horoskop',
+        'štír',
+        'znamení Štíra',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🦟': [
-        'Mosquito',
+        'Komár',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'bodnutí',
+        'dengue',
+        'hmyz',
+        'horečka',
+        'kousnutí',
+        'malárie',
+        'moskyt',
+        'štípanec',
+        'štípnutí',
+        'tropická nemoc',
+        'virus'
     ],
     '🦀': [
         'Krab německý',
         ':crab:',
-        ':red:'
+        ':red:',
+        'horoskop',
+        'krab',
+        'rak',
+        'znamení Raka',
+        'zvěrokruh',
+        'zvíře'
     ],
     '🦞': [
         'Treska pestrá (Theragra chalcogramma)',
-        ':lobster:'
+        ':lobster:',
+        'humr',
+        'humří polévka',
+        'klepeta',
+        'korýš',
+        'langusta',
+        'plody moře',
+        'rak',
+        'zvíře'
     ],
     '🦐': [
         'Kreveta severní',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'garnát',
+        'jídlo',
+        'korýš',
+        'kreveta',
+        'malý',
+        'moře',
+        'mořský',
+        'oceán',
+        'plody moře',
+        'zvíře'
     ],
     '🦑': [
         'Kalmar tryskový',
-        ':squid:'
+        ':squid:',
+        'chobotnice',
+        'hlavonožec',
+        'jídlo',
+        'kalamár',
+        'kalmar',
+        'krakatice',
+        'měkkýš',
+        'mořské plody',
+        'oliheň',
+        'plody moře',
+        'sépie',
+        'zvíře'
     ],
     '🦧': [
         'Orangutan',
-        ':orangutan:'
+        ':orangutan:',
+        'lidoop',
+        'opice',
+        'primát',
+        'zvíře'
     ],
     '🦥': [
         'Sláma',
-        ':sloth:'
+        ':sloth:',
+        'lenivý',
+        'lenochod',
+        'lenošit',
+        'lenost',
+        'líný',
+        'pomalý',
+        'zvíře'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Vydra',
+        ':otter:',
+        'hravé',
+        'hravý',
+        'lovec ryb',
+        'loví ryby',
+        'rybařící',
+        'rybolov',
+        'vodní živočich',
+        'zvíře'
     ],
     '🦨': [
         'Skunk',
-        ':skunk:'
+        ':skunk:',
+        'pach',
+        'páchne',
+        'páchnoucí',
+        'smrad',
+        'smradlavé',
+        'smradlavý',
+        'smrdět',
+        'smrdí',
+        'tchoř',
+        'zvíře'
     ],
     '🦬': [
-        'Bison',
-        ':bison:'
+        'Bizon',
+        ':bison:',
+        'buvol',
+        'býk',
+        'stádo',
+        'živočich',
+        'zubr',
+        'zvíře'
     ],
     '🦣': [
         'Mamuta',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'chlupatý',
+        'huňatý',
+        'kel',
+        'kly',
+        'mamut',
+        'obří',
+        'pravěk',
+        'srstnatý',
+        'velký',
+        'vyhynulý',
+        'zvíře'
     ],
     '🦫': [
         'Káva',
-        ':beaver:'
+        ':beaver:',
+        'bobr',
+        'hlodáky',
+        'hlodavec',
+        'hráz',
+        'Kanada',
+        'živočich',
+        'zuby',
+        'zvíře'
     ],
     '🐻‍❄️': [
         'Polární medvěd',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'arktida',
+        'bílý',
+        'hlava ledního medvěda',
+        'lední',
+        'medvěd'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'blboun',
+        'dronte',
+        'mauricijský',
+        'Mauricius',
+        'nejapný',
+        'pták',
+        'velký',
+        'vyhynulý',
+        'vymřelý',
+        'živočich',
+        'zvíře'
     ],
     '🦭': [
         'Razítko',
-        ':seal:'
+        ':seal:',
+        'lachtan',
+        'lvoun',
+        'moře',
+        'mořský lev',
+        'mrož',
+        'oceán',
+        'tuleň',
+        'živočich',
+        'zvíře'
     ],
     '🪲': [
         'Řepka',
-        ':beetle:'
+        ':beetle:',
+        'brouček',
+        'brouk',
+        'hmyz',
+        'živočich',
+        'zvíře'
     ],
     '🪳': [
         'Kokkroach',
-        ':cockroach:'
+        ':cockroach:',
+        'brouk',
+        'fuj',
+        'havěť',
+        'hmyz',
+        'hnus',
+        'rus',
+        'škůdce',
+        'šváb',
+        'živočich',
+        'zvíře'
     ],
     '🪰': [
         'Létání',
-        ':fly:'
+        ':fly:',
+        'bzučivka rudohlavá',
+        'hmyz',
+        'hnijící',
+        'larva',
+        'masařka',
+        'moucha',
+        'mucha',
+        'muška',
+        'nemoc',
+        'otravný',
+        'živočich',
+        'zvíře'
     ],
     '🪱': [
         'Červ',
-        ':worm:'
+        ':worm:',
+        'dešťovka',
+        'kroužkovec',
+        'parazit',
+        'živočich',
+        'žížala',
+        'zvíře'
     ],
     '🦩': [
-        'flamingo',
-        ':flamingo:'
+        'Plameňák',
+        ':flamingo:',
+        'nápadný',
+        'okázalý',
+        'růžový pták',
+        'tropický',
+        'tropy',
+        'zvíře'
     ],
     '🪹': [
         'Prázdná hnízdo',
         ':empty_nest:',
         'Ptáci',
-        'Domů'
+        'Domů',
+        'hnízdečko',
+        'hnízdění',
+        'hnízdit',
+        'prázdné hnízdo',
+        'ptačí hnízdo',
+        'větvičky'
     ],
     '🪺': [
         'Hrudník s vejci',
         ':nest_with_eggs:',
         'Ptáci',
-        'Domů'
+        'Domů',
+        'hnízdění',
+        'hnízdo s vejci',
+        'ptáček',
+        'ptačí hnízdo',
+        'pták',
+        'snášet vejce',
+        'vajíčka',
+        'vejce',
+        'větvičky'
     ],
     '🫏': [
-        'Donkey',
+        'Osel',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'mezek',
+        'mula',
+        'savec',
+        'tvrdohlavý',
+        'umíněný',
+        'zvíře'
     ],
     '🫎': [
-        'Moose',
+        'Los',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'parohy',
+        'paroží',
+        'savec',
+        'sob',
+        'wapiti',
+        'zvíře'
     ],
     '🪿': [
-        'Goose',
+        'Husa',
         ':goose:',
-        ':white:'
+        ':white:',
+        'drůbež',
+        'hloupá',
+        'kejhání',
+        'potrefená',
+        'pták',
+        'zvíře'
     ],
     '🪼': [
-        'Jellyfish',
+        'Medúza',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'bezobratlí',
+        'chapadla',
+        'moře',
+        'mořská',
+        'popálení',
+        'požahání',
+        'žahavci',
+        'žahnutí',
+        'zvíře'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Černý pták',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'černá',
+        'černý',
+        'havran',
+        'kavka',
+        'kos',
+        'krákání',
+        'krkavec',
+        'pták',
+        'vrána',
+        'zobák',
+        'zvíře'
     ],
     '🐦‍🔥': [
-        'Phoenix',
+        'Fénix',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'fantasy',
+        'legenda',
+        'mýtus',
+        'nesmrtelný',
+        'oheň na střeše',
+        'ohnivý pták',
+        'povstat z popela',
+        'pták ohnivák',
+        'reinkarnace',
+        'znovuzrození'
     ]
 };
 /*symbols*/
@@ -3400,7 +9126,23 @@ emojis_language[lang][5] = {
         ':heart_with_arrow:',
         'Cupid šíp',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'amor',
+        'amorek',
+        'city',
+        'ily',
+        'láska',
+        'miluji tě',
+        'miluju tě',
+        'romance',
+        'romantika',
+        'šíp',
+        'srdce',
+        'srdce prostřelené šípem',
+        'srdce se šípem',
+        'srdíčko',
+        'střela',
+        'Valentýn'
     ],
     '💝': [
         'Srdeční s Ribbonem',
@@ -3408,22 +9150,63 @@ emojis_language[lang][5] = {
         'Čokoládová krabice',
         'Dárková krabice',
         'Dárkové srdce',
-        ':red:'
+        ':red:',
+        'city',
+        'ily',
+        'láska',
+        'mašle',
+        'miluji tě',
+        'miluju tě',
+        'srdce',
+        'srdce s mašlí',
+        'srdíčko',
+        'stuha',
+        'stužka',
+        'valentýn',
+        'výročí'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Jiskřící srdce',
         ':sparkling_heart:',
         'Sparkované srdce',
         'Sparkly srdce',
         'Heart',
-        ':pink:'
+        ':pink:',
+        'city',
+        'dobrou noc',
+        'ily',
+        'jiskra',
+        'láska',
+        'miluji tě',
+        'miluju tě',
+        'polibek',
+        'pusa',
+        'srdce',
+        'srdíčko',
+        'třpytivé srdce',
+        'vzrušení',
+        'zářící srdce'
     ],
     '💗': [
         'Pěstování srdce',
         ':growing_heart:',
         'Vícenásobné srdce',
         'Trojité srdce',
-        ':pink:'
+        ':pink:',
+        'city',
+        'ily',
+        'láska',
+        'miluji tě',
+        'miluju tě',
+        'nervozita',
+        'puls',
+        'rostoucí',
+        'srdce',
+        'srdíčko',
+        'tep',
+        'tlukot srdce',
+        'tlukoucí srdce',
+        'vzrušení'
     ],
     '💓': [
         'Porucha srdce',
@@ -3431,25 +9214,70 @@ emojis_language[lang][5] = {
         'Budík srdce',
         'Heartbeat',
         'Wifi srdce',
-        ':pink:'
+        ':pink:',
+        'bušení',
+        'bušící srdce',
+        'city',
+        'ily',
+        'láska',
+        'miluji tě',
+        'miluju tě',
+        'puls',
+        'srdce',
+        'srdíčko',
+        'tep',
+        'tlukot srdce'
     ],
     '💞': [
         'Revoluční srdce',
         ':revolving_hearts:',
         'Dvě srdce',
-        ':pink:'
+        ':pink:',
+        'city',
+        'ily',
+        'kolo',
+        'láska',
+        'miluju tě',
+        'otáčející se srdce',
+        'otáčení',
+        'rozkošný',
+        'roztomilý',
+        'srdce',
+        'srdce vířící v kole',
+        'srdíčka',
+        'víření',
+        'výročí'
     ],
     '💕': [
         'Dvě srdce',
         ':two_hearts:',
         'Malá srdce',
         'Dvě Růžová srdce',
-        ':pink:'
+        ':pink:',
+        'city',
+        'ily',
+        'láska',
+        'miluji tě',
+        'rande',
+        'růžová',
+        'srdce',
+        'srdíčka',
+        'výročí'
     ],
     '💟': [
         'Dekorace srdce',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'bílé srdce',
+        'city',
+        'fialové srdce',
+        'ily',
+        'láska',
+        'miluji tě',
+        'miluju tě',
+        'srdce',
+        'srdce jako ozdoba',
+        'srdíčko'
     ],
     '❣️': [
         'Vykřičení srdce',
@@ -3457,7 +9285,15 @@ emojis_language[lang][5] = {
         'Srdce nad tečkou',
         'Červené srdce jako vykřičník',
         'Těžký výkřik srdce',
-        ':red:'
+        ':red:',
+        '!',
+        'interpunkce',
+        'interpunkční znaménka',
+        'srdce',
+        'srdce jako vykřičník',
+        'vykřičník',
+        'značka',
+        'znaménko'
     ],
     '💔': [
         'Rozbitá srdce',
@@ -3465,7 +9301,20 @@ emojis_language[lang][5] = {
         'Prolomení srdce',
         'Broksrdce',
         'Porucha srdce',
-        ':red:'
+        ':red:',
+        'city',
+        'emoce',
+        'nešťastný',
+        'osamělý',
+        'sklíčený',
+        'smutný',
+        'srdce',
+        'zarmoucený',
+        'zdrcený',
+        'zlomené srdce',
+        'zlomený',
+        'zlomit',
+        'zničený'
     ],
     '❤️‍🩹': [
         'Lesní srdce',
@@ -3473,12 +9322,27 @@ emojis_language[lang][5] = {
         'Banded Srdce',
         'Léčící srdce',
         'Nezlomené srdce',
-        ':red:'
+        ':red:',
+        'náplast',
+        'uzdravit',
+        'vyléčit',
+        'záplata',
+        'záplatované srdce',
+        'zdraví',
+        'zlepšení',
+        'zotavení'
     ],
     '❤️‍🔥': [
         'Srdce při střelbě',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'hořet',
+        'hořící srdce',
+        'láska',
+        'nejsvětější srdce',
+        'plamen',
+        'srdce',
+        'vášeň'
     ],
     '❤️': [
         'Miluji tě',
@@ -3486,14 +9350,24 @@ emojis_language[lang][5] = {
         'Červené srdce',
         'Srdeční',
         'Láska srdce',
-        'Červené srdce',
-        ':red:'
+        ':red:',
+        'červený',
+        'city',
+        'emoce',
+        'láska',
+        'rudé srdce',
+        'srdce',
+        'zamilovaný'
     ],
     '🧡': [
         'Oranžové srdce',
         ':orange_heart:',
         'Miluji tě',
-        ':orange:'
+        ':orange:',
+        'láska',
+        'oranžová',
+        'srdce',
+        'srdíčko'
     ],
     '💛': [
         'Žluté srdce',
@@ -3501,66 +9375,144 @@ emojis_language[lang][5] = {
         '#1 BF Snapchat',
         'Zlatá srdce',
         'Miluji tě',
-        ':yellow:'
+        ':yellow:',
+        'city',
+        'ily',
+        'láska',
+        'miluju tě',
+        'srdce',
+        'srdeční',
+        'srdíčko',
+        'žlutá'
     ],
     '💚': [
         'Zelené srdce',
         ':green_heart:',
         'Jealózní srdce',
         'Miluji tě',
-        ':green:'
+        ':green:',
+        'city',
+        'ily',
+        'láska',
+        'miluju tě',
+        'romantika',
+        'srdce',
+        'srdíčko',
+        'zelená'
     ],
     '💙': [
         'Modré srdce',
         ':blue_heart:',
         'Miluji tě',
-        ':blue:'
+        ':blue:',
+        'city',
+        'ily',
+        'láska',
+        'miluju tě',
+        'modrá',
+        'romantika',
+        'srdce',
+        'srdíčko'
     ],
     '💜': [
         'Fialové srdce',
         ':purple_heart:',
         'Miluji tě',
-        ':purple:'
+        ':purple:',
+        'city',
+        'fialová',
+        'ily',
+        'láska',
+        'miluju tě',
+        'nejlepší',
+        'srdce',
+        'srdíčko'
     ],
     '🖤': [
         'Černá srdce',
         ':black_heart:',
         'Tmavé srdce',
         'Miluji tě',
-        ':black:'
+        ':black:',
+        'černá',
+        'černé',
+        'smutek',
+        'srdce',
+        'srdíčko',
+        'zkaženost',
+        'zlo',
+        'zlý'
     ],
     '🤍': [
         'Bílé srdce',
         ':white_heart:',
         'Miluji tě',
-        ':white:'
+        ':white:',
+        'bílá',
+        'bílé srdíčko',
+        'láska',
+        'srdce',
+        'srdíčko'
     ],
     '🤎': [
         'Hnědé srdce',
         ':brown_heart:',
         'Miluji tě',
-        ':brown:'
+        ':brown:',
+        'hnědá',
+        'hnědé srdíčko',
+        'láska',
+        'srdce',
+        'srdíčko'
     ],
     '🩷': [
-        'Pink Heart',
+        'Růžové srdce',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'láska',
+        'líbí',
+        'roztomilý',
+        'růžová',
+        'růžové srdíčko',
+        'srdce',
+        'srdíčko'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Světlemodré srdce',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'azurová',
+        'láska',
+        'líbí',
+        'modrozelená',
+        'petrolejová',
+        'šedozelená',
+        'srdce',
+        'srdíčko',
+        'světle modrá',
+        'světlemodrá',
+        'světlemodré srdíčko'
     ],
     '🩶': [
-        'Grey Heart',
+        'Šedé srdce',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'břidlice',
+        'břidlicová',
+        'láska',
+        'líbí',
+        'šedá',
+        'šedé srdíčko',
+        'šedivá',
+        'srdce',
+        'srdíčko',
+        'stříbrná'
     ],
     '💯': [
         'Skryté body',
@@ -3569,21 +9521,61 @@ emojis_language[lang][5] = {
         '%',
         'Zachovat 100',
         'Perfektní skóre',
-        'Symbol za sto bodů'
+        'Symbol za sto bodů',
+        'ano',
+        'na jedničku',
+        'opravdu',
+        'pecka',
+        'plný',
+        'plný počet',
+        'rozhodně',
+        'skóre',
+        'souhlas',
+        'sto',
+        'sto bodů',
+        'stoprocentní',
+        'že váháš'
     ],
     '💬': [
         'Mluvný balon',
         ':speech_balloon:',
         'bubble raider',
         'Mluvný bublina',
-        ':white:'
+        ':white:',
+        'bublina',
+        'bublina řeči',
+        'dialog',
+        'komiks',
+        'komiksová bublina',
+        'obrázek',
+        'odmlka',
+        'píše',
+        'psaní',
+        'řeč',
+        'řečová bublina',
+        'rozhovor',
+        'SMS',
+        'text',
+        'textová bublina',
+        'zpráva'
     ],
     '💭': [
         'Zamýšlený balon',
         ':thought_balloon:',
         'Uvažuji o bublině',
         'Zamýšlený bublina',
-        ':white:'
+        ':white:',
+        'balónek',
+        'bublina',
+        'komiks',
+        'komiksová bublina',
+        'myšlenka',
+        'myšlenková bublina',
+        'nápad',
+        'obrázek',
+        'snění',
+        'sny',
+        'vymyslet'
     ],
     '💤': [
         'Zzz',
@@ -3592,61 +9584,120 @@ emojis_language[lang][5] = {
         'Nakládání',
         'Spánek',
         'Spací cedule',
-        'Symbol spánku'
+        'Symbol spánku',
+        'chrnět',
+        'chrr',
+        'dobrou noc',
+        'komiks',
+        'ospalý',
+        'pochrupovat',
+        'šlofík',
+        'spát',
+        'spinkat',
+        'unavený',
+        'usínat',
+        'utahaný',
+        'zdřímnout si'
     ],
-    '♠': [
+    '♠️': [
         'Plátový oblek',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'barva',
+        'barva karty',
+        'hra',
+        'karta',
+        'piky'
     ],
-    '♥': [
+    '♥️': [
         'Oděvní oblek',
         ':heart_suit:',
         'Karta s srdcem',
         'Srdce',
-        'Černý srdeční oblek'
+        'Černý srdeční oblek',
+        'barva',
+        'barva karty',
+        'červený',
+        'city',
+        'emoce',
+        'hra',
+        'karta',
+        'láska',
+        'srdíčko'
     ],
-    '♦': [
+    '♦️': [
         'Diamantový oblek',
         ':diamond_suit:',
         'Diamanty',
-        'Černý diamantový oblek'
+        'Černý diamantový oblek',
+        'barva',
+        'barva karty',
+        'hra',
+        'kára',
+        'karta',
+        'káry'
     ],
-    '♣': [
+    '♣️': [
         'Klubový oblek',
         ':club_suit:',
         'Kluby',
-        'Oděv do černého klubu'
+        'Oděv do černého klubu',
+        'barva',
+        'barva karty',
+        'hra',
+        'karta',
+        'kříž',
+        'kříže'
     ],
     '🏧': [
         'Značka bankomatu',
         ':atm_sign:',
         'ATM',
         'Automatický telefon',
-        ':blue:'
+        ':blue:',
+        'automat',
+        'banka',
+        'bankomat',
+        'hotovost',
+        'karta',
+        'peníze',
+        'vybrat',
+        'značka ATM'
     ],
     '🎧': [
         'Sluchátka',
         ':headphone:',
-        'Sluchátka',
         'iPod',
-        'Sluchátka'
+        'hudba',
+        'poslouchat',
+        'zvuk'
     ],
     '🎵': [
         'Hudební nota',
         ':musical_note:',
         'Řezání osmé poznámky',
         'Oblečené páry z quaverů',
-        'Hudební poznámka'
+        'Hudební poznámka',
+        'hudba',
+        'nota',
+        'notový zápis',
+        'noty',
+        'osminové noty',
+        'zvuk'
     ],
     '🎶': [
         'Hudební poznámky',
         ':musical_notes:',
         'Hudba',
-        'Hudební poznámky',
         'Zpívání',
-        'Více hudebních poznámek'
+        'Více hudebních poznámek',
+        'nota',
+        'notový zápis',
+        'noty',
+        'osminové noty',
+        'tón',
+        'zvuk'
     ],
     '🔔': [
         'zvonek',
@@ -3654,7 +9705,14 @@ emojis_language[lang][5] = {
         'Volný zvonek',
         'Ringer',
         'klínový zvonek',
-        ':yellow:'
+        ':yellow:',
+        'cinkat',
+        'kostel',
+        'pauza',
+        'přestávka',
+        'zvon',
+        'zvonit',
+        'zvuk'
     ],
     '🔕': [
         'Zvonek se sklopem',
@@ -3663,76 +9721,164 @@ emojis_language[lang][5] = {
         'Vyzvánění zakázáno',
         'Ztlumený zvonek',
         'Zvonek s zrušovacím tahem',
-        ':yellow:'
+        ':yellow:',
+        'ne',
+        'přeškrtnutý zvonek',
+        'tichý',
+        'vypnout zvuk',
+        'zákaz',
+        'zakázáno',
+        'zltumení',
+        'ztlumení',
+        'ztlumit',
+        'zvon',
+        'zvuk'
     ],
     '🔈': [
         'Nízká hlasitost reproduktoru',
         ':speaker_low_volum:',
         'Objem',
-        'Reproduktor'
+        'Reproduktor',
+        'hlasitost',
+        'mírný',
+        'nízká hlasitost',
+        'potichu',
+        'reproduktor s nízkou hlasitostí',
+        'tichý',
+        'tiše hrající reproduktor',
+        'tlumený',
+        'zvuk'
     ],
     '🔉': [
         'Střední hlasitost reproduktoru',
         ':speaker_medium_volume:',
         'Snížit hlasitost',
         'Reproduktor se střední hlasitostí',
-        'Reproduktor s jednou zvukovou vlnou'
+        'Reproduktor s jednou zvukovou vlnou',
+        'hlasitost',
+        'hlasitý',
+        'reproduktor',
+        'středně',
+        'střední',
+        'tlampač',
+        'zvuk'
     ],
     '🔊': [
         'Vysoká hlasitost reproduktoru',
         ':speaker_high_volume:',
         'Zvýšit hlasitost',
-        'Reproduktor s třemi zvukovými vlnami'
+        'Reproduktor s třemi zvukovými vlnami',
+        'hlasitost',
+        'hlasitý',
+        'hudba',
+        'nahlas',
+        'reproduktor',
+        'zvuk'
     ],
     '🔇': [
         'Ztlumený reproduktor',
         ':muted_speaker:',
         'Ztlumit hlasitost',
-        'Reproduktor s zrušovacím tahem'
+        'Reproduktor s zrušovacím tahem',
+        'hlasitost',
+        'potichu',
+        'reproduktor',
+        'tichý',
+        'vypnutý reproduktor',
+        'ztlumený',
+        'zvuk'
     ],
     '📢': [
-        'Loudspeaker',
+        'Tlampač',
         ':loudspeaker:',
         'Oznámení',
         'PA systém',
-        'Veřejná adresa Loudspeaker'
+        'Veřejná adresa Loudspeaker',
+        'amplion',
+        'hlášení',
+        'hlasitý',
+        'komunikace',
+        'reproduktor',
+        'rozhlas',
+        'sdělení',
+        'veřejné',
+        'veřejný',
+        'zvuk'
     ],
     '⛔': [
         'Žádný záznam',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'doprava',
+        'dopravní',
+        'ne',
+        'nevstupovat',
+        'vjezd',
+        'vjezdu',
+        'vozidel',
+        'vstupu',
+        'zákaz',
+        'zákaz vjezdu v jednom směru',
+        'zakázáno',
+        'značka'
     ],
     '🚫': [
         'Zakázáno',
         ':prohibited:',
-        'Zakázáno',
         'Zpětné lomítko kruhu',
         'Ne',
         'Červený kruh překročen',
         'Omezeno',
         'Žádná značka',
-        ':red:'
+        ':red:',
+        'vstup',
+        'zákaz',
+        'zákaz vstupu',
+        'zakázán'
     ],
     '🚳': [
         'Žádná kola',
         ':no_bicycles:',
         'Žádná cedule kol',
         ':red:',
-        ':black:'
+        ':black:',
+        'doprava',
+        'jízdní kolo',
+        'kolo',
+        'ne',
+        'vozidlo',
+        'zákaz',
+        'zákaz jízdních kol',
+        'zákaz kol',
+        'zákaz vjezdu cyklistů',
+        'zakázáno'
     ],
     '🚭': [
         'Bez kouření',
         ':no_smoking:',
         'Žádný symbol kuřáku',
         ':red:',
-        ':black:'
+        ':black:',
+        'kouření',
+        'ne',
+        'nekouřit',
+        'zákaz',
+        'zakázáno'
     ],
     '🚯': [
         'Žádné stelivo',
         ':no_littering:',
         'Symbol bez vrtu',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'neodhazujte odpadky',
+        'odpad',
+        'odpadky',
+        'smetí',
+        'zákaz',
+        'zákaz odhazování odpadků',
+        'zakázáno'
     ],
     '🚱': [
         'Nehořlavá voda',
@@ -3742,7 +9888,17 @@ emojis_language[lang][5] = {
         'Žádná pitná voda',
         'Symbol nekonzumní vody',
         ':red:',
-        ':black:'
+        ':black:',
+        'kohoutek',
+        'nápoj',
+        'nepitná voda',
+        'nevhodná',
+        'pití',
+        'sucho',
+        'voda',
+        'voda není pitná',
+        'zákaz',
+        'zakázáno'
     ],
     '🚷': [
         'Žádné Pedestriany',
@@ -3750,7 +9906,17 @@ emojis_language[lang][5] = {
         'Žádní lidé',
         'Žádná chůze',
         ':red:',
-        ':black:'
+        ':black:',
+        'chodci',
+        'chodec',
+        'ne',
+        'pěší',
+        'průchod',
+        'vstup zakázán',
+        'zákaz',
+        'zákaz vstupu chodců',
+        'zakázán',
+        'zakázáno'
     ],
     '🔞': [
         'Nikdo nemá osmnáct let',
@@ -3759,37 +9925,75 @@ emojis_language[lang][5] = {
         'Žádný pod osmnácti symboly',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'ne',
+        'nedostatečný věk',
+        'nezletilost',
+        'nezletilý',
+        'nezletilým',
+        'omezení',
+        'osmnáct',
+        'věk',
+        'věková hranice',
+        'věkové omezení',
+        'zákaz',
+        'zákaz pro mladší osmnácti let',
+        'zákaz vstupu osobám mladším 18 let',
+        'zakázáno'
     ],
     '📵': [
         'Žádné mobilní telefony',
         ':no_mobile_phones:',
-        'Žádné mobilní telefony',
         'Žádné telefony',
         'Žádné chytré telefony',
         ':red:',
-        ':black:'
+        ':black:',
+        'mobil',
+        'mobilní',
+        'ne',
+        'telefon',
+        'telefonování',
+        'zákaz',
+        'zákaz mobilních telefonů',
+        'zákaz používání mobilních telefonů',
+        'zakázáno'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioaktivita',
         ':radioactive:',
         'Mezinárodní radiační symbol',
         'Jaderné',
         'Radioaktivní cedule',
-        ':orange:'
+        ':orange:',
+        'radioaktivity',
+        'radioaktivní',
+        'značka'
     ],
     '☣️': [
         'Biohazard',
         ':biohazard:',
         'Značka Biohazardu',
-        ':orange:'
+        ':orange:',
+        'biologické',
+        'nebezpečí',
+        'riziko',
+        'značka'
     ],
     '⬆️': [
         'Tlačítko šipky nahoru',
         ':up_arrow_button:',
         'Šipka ukazující nahoru',
         'Horní černý šipka',
-        ':blue:'
+        ':blue:',
+        'hlavní',
+        'klávesa',
+        'nahoru',
+        'sever',
+        'šipka',
+        'směr',
+        'strany',
+        'světové',
+        'ukazatel'
     ],
     '↗️': [
         'Tlačítko šipky vpravo nahoru',
@@ -3797,14 +10001,31 @@ emojis_language[lang][5] = {
         ':up_right_arrow_button:',
         'Diagonální šipka vpravo nahoru',
         'severovýchodní šíp',
-        ':blue:'
+        ':blue:',
+        'severovýchod',
+        'šikmo',
+        'šipka',
+        'šipka doprava nahoru',
+        'šipka vpravo nahoru',
+        'směr',
+        'strany',
+        'světové',
+        'vedlejší'
     ],
     '➡️': [
         'Tlačítko šipky vpravo',
         ':right_arrow_button:',
         'Šipka ukazující vpravo',
         'Černý šipka',
-        ':blue:'
+        ':blue:',
+        'doprava',
+        'hlavní',
+        'šipka',
+        'šipka vpravo',
+        'směr',
+        'strany',
+        'světové',
+        'východ'
     ],
     '↘️': [
         'Tlačítko šipky vpravo dolů',
@@ -3812,14 +10033,32 @@ emojis_language[lang][5] = {
         ':down_right_arrow_button:',
         'Diagonální šipka vpravo',
         'jihovýchodní šíp',
-        ':blue:'
+        ':blue:',
+        'jihovýchod',
+        'šikmo',
+        'šipka',
+        'šipka doprava dolů',
+        'šipka vpravo dolů',
+        'směr',
+        'strany',
+        'světové',
+        'vedlejší'
     ],
     '⬇️': [
         'Tlačítko šipky dolů',
         ':down_arrow_button:',
         'Šipka ukazující dolů',
         'Černý šipka dolů',
-        ':blue:'
+        ':blue:',
+        'dolů',
+        'hlavní',
+        'jih',
+        'klávesa',
+        'šipka',
+        'směr',
+        'strany',
+        'světové',
+        'ukazatel'
     ],
     '↙️': [
         'Tlačítko šipky vlevo',
@@ -3827,14 +10066,33 @@ emojis_language[lang][5] = {
         ':down_left_arrow_button:',
         'Diagonální šipka vlevo',
         'jihozápadní šíp',
-        ':blue:'
+        ':blue:',
+        'jihozápad',
+        'šikmo',
+        'šipka',
+        'šipka doleva dolů',
+        'šipka vlevo dolů',
+        'směr',
+        'strany',
+        'světové',
+        'vedlejší'
     ],
     '⬅️': [
         'Tlačítko šipky vlevo',
         ':left_arrow_button:',
         'Šipka ukazující doleva',
         'Černý šipka vlevo',
-        ':blue:'
+        ':blue:',
+        'doleva',
+        'hlavní',
+        'klávesa',
+        'šipka',
+        'šipka vlevo',
+        'směr',
+        'strany',
+        'světové',
+        'ukazatel',
+        'západ'
     ],
     '↖️': [
         'Tlačítko šipky vlevo nahoru',
@@ -3842,7 +10100,16 @@ emojis_language[lang][5] = {
         ':up_left_arrow_button:',
         'Diagonální šipka vlevo',
         'severozápadní šíp',
-        ':blue:'
+        ':blue:',
+        'severozápad',
+        'šikmo',
+        'šipka',
+        'šipka doleva nahoru',
+        'šipka vlevo nahoru',
+        'směr',
+        'strany',
+        'světové',
+        'vedlejší'
     ],
     '↕️': [
         'Tlačítko šipky nahoru',
@@ -3850,7 +10117,11 @@ emojis_language[lang][5] = {
         ':up_down_arrow_button:',
         'Vertikální šipky',
         'Šipka nahoru',
-        ':blue:'
+        ':blue:',
+        'dolů',
+        'nahoru',
+        'šipka',
+        'šipka nahoru a dolů'
     ],
     '↔️': [
         'Tlačítko šipky vlevo doprava',
@@ -3859,7 +10130,10 @@ emojis_language[lang][5] = {
         'Vodorovné šipky',
         'Boční šipky',
         'Šipka vpravo vlevo',
-        ':blue:'
+        ':blue:',
+        'šipka',
+        'šipka doleva a doprava',
+        'šipka vlevo a vpravo'
     ],
     '↩️': [
         'Levé tlačítko zakřivení šipkou',
@@ -3867,7 +10141,12 @@ emojis_language[lang][5] = {
         'Odpověď na e-mail',
         'Šipka vlevo zakřivená',
         'Vlevo šipka s hákem',
-        ':blue:'
+        ':blue:',
+        'obrat o 180 stupňů',
+        'otočka',
+        'šipka',
+        'šipka doprava stáčející se doleva',
+        'šipka vpravo zatáčející doleva'
     ],
     '↪️': [
         'Tlačítko pravé šipky vlevo',
@@ -3875,26 +10154,55 @@ emojis_language[lang][5] = {
         'Poslat e-mail',
         'Šipka vpravo zakřivená',
         'Zvednout šíp s hákem',
-        ':blue:'
+        ':blue:',
+        'obrat o 180 stupňů',
+        'otočka',
+        'šipka',
+        'šipka doleva stáčející se doprava',
+        'šipka vlevo zatáčející doprava'
     ],
     '⤴️': [
         'Tlačítko zakřivení šipky nahoru',
         ':right_arrow_curving_up_button:',
         'Šipka na šipce Potom zakřivení nahoru',
-        ':blue:'
+        ':blue:',
+        'nahoru',
+        'šipka',
+        'šipka doprava stáčející se nahoru',
+        'šipka vpravo zatáčející nahoru'
     ],
     '⤵️': [
         'Tlačítko zakřivení pravé šipky dolů',
         ':right_arrow_curving_down_button:',
         'Ohraněný šipka dolů',
         'Šipka ukazuje na pravé pravítko Potom zakřivení dolů',
-        ':blue:'
+        ':blue:',
+        'dolů',
+        'šipka',
+        'šipka doprava stáčející se dolů',
+        'šipka vpravo zatáčející dolů'
     ],
     '🔃': [
         'Svislé tlačítko šipek po směru hodinových ručiček',
         ':clockwise_vertical_button:',
         'Po směru hodinových ručiček dolů a nahoru se otevírají šipky s otevřeným kruhem',
-        ':blue:'
+        ':blue:',
+        'aktualizovat',
+        'doprava',
+        'hodin',
+        'načíst',
+        'načtení',
+        'nové',
+        'obnovit',
+        'opětovné',
+        'ručiček',
+        'šipka',
+        'směr',
+        'směru',
+        'svislé šipky ve směru hodinových ručiček',
+        've směru hodinových ručiček',
+        'vertikální šipky ve směru hodinových ručiček',
+        'znovu'
     ],
     '🔄': [
         'Tlačítko šipky proti směru hodinových ručiček',
@@ -3904,53 +10212,106 @@ emojis_language[lang][5] = {
         'Přepínač',
         'Šipky proti směru hodinových ručiček',
         'Proti směru hodinových ručiček dolů a nahoru a otevřené kružné šipky',
-        ':blue:'
+        ':blue:',
+        'deja vu',
+        'dejavu',
+        'doleva',
+        'hodin',
+        'obnovit',
+        'proti',
+        'proti směru hodinových ručiček',
+        'ručiček',
+        'šipka',
+        'směr',
+        'směru',
+        'tlačítko šipek proti směru hodinových ručiček',
+        'znova',
+        'znovu'
     ],
     '🔙': [
         'Šipka zadní strany',
         ':back_arrow:',
         'Zpět',
         'Zpět s levou šipkou nahoře',
-        ':black:'
+        ':black:',
+        'back',
+        'nazpátek',
+        'nazpět',
+        'šipka',
+        'zpátky'
     ],
     '🔚': [
         'Koncová šipka',
         ':end_arrow:',
         'Ukončit',
         'Konec se šipkou vlevo nad',
-        ':black:'
+        ':black:',
+        'end',
+        'konec',
+        'šipka',
+        'šipka s nápisem END'
     ],
     '🔛': [
         'Zapnuto! Šíp',
         ':on_arrow:',
         'Zapnuto',
         'On with Exclamation Mark with Left right Šipka Above',
-        ':black:'
+        ':black:',
+        'kupředu',
+        'šipka',
+        'šipky s nápisem ON!',
+        'vpřed',
+        'značka'
     ],
     '🔜': [
         'Brzy šipka',
         ':soon_arrow:',
         'Brzy',
         'Brzy se šipkou nahoře',
-        ':black:'
+        ':black:',
+        'brb',
+        'hned jsem zpátky',
+        'jsem na cestě',
+        'šipka',
+        'šipka s nápisem SOON',
+        'šipka soon',
+        'už běžím'
     ],
     '🔝': [
         'Horní šipka',
         ':top_arrow:',
         'Nahoře',
         'Nahoru se šipkou nahoru nad',
-        ':black:'
+        ':black:',
+        'nahoru',
+        'nejlepší',
+        'neklopit',
+        'šipka',
+        'šipka s nápisem TOP',
+        'top',
+        'vzhůru',
+        'začátek'
     ],
     '🛐': [
         'Místo uctívání',
         ':place_of_worship:',
         'Náboženská budova',
-        ':purple:'
+        ':purple:',
+        'modlit se',
+        'modlitba',
+        'modlitebna',
+        'náboženství',
+        'svatostánek',
+        'víra'
     ],
     '⚛️': [
         'Symbol Atom',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateismus',
+        'ateista',
+        'atom',
+        'symbol atomu'
     ],
     '🕉️': [
         'Symbol Om',
@@ -3959,46 +10320,96 @@ emojis_language[lang][5] = {
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindu',
+        'hinduismus',
+        'náboženství',
+        'óm',
+        'víra'
     ],
     '✡️': [
         'Hvězdička Davida',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'david',
+        'Davidova hvězda',
+        'hexagram',
+        'hvězda',
+        'judaizmus',
+        'náboženství',
+        'víra',
+        'žid',
+        'židovská hvězda',
+        'židovský'
     ],
     '☸️': [
         'Kolo Dharmy',
         ':wheel_of_dharma:',
         'Helma',
-        ':purple:'
+        ':purple:',
+        'buddhismus',
+        'buddhista',
+        'dharma',
+        'kolo',
+        'kormidlo',
+        'náboženství'
     ],
     '☯️': [
-        'Yin Yang',
+        'Jin a jang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'celek',
+        'jang',
+        'jin',
+        'náboženství',
+        'tao',
+        'taoismus'
     ],
     '✝️': [
         'Latinský kříž',
         ':latin_cross:',
         'Kříž',
-        ':purple:'
+        ':purple:',
+        'katolický kříž',
+        'křesťan',
+        'křesťanský',
+        'křesťanství',
+        'Kristus',
+        'latinský kířž',
+        'náboženství',
+        'římský kříž'
     ],
     '☦️': [
         'Pravoslavný kříž',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'křesťan',
+        'křesťanský',
+        'křesťanství',
+        'kříž',
+        'náboženství'
     ],
     '☪️': [
         'Hvězdička a Crescent',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'hvězda a půlměsíc',
+        'islám',
+        'islámský',
+        'muslim',
+        'muslimský',
+        'náboženství',
+        'ramadán'
     ],
     '☮️': [
         'Symbol míru',
         ':peace:',
         'Značka míru',
-        ':purple:'
+        ':purple:',
+        'hipík',
+        'hippies',
+        'mír'
     ],
     '🕎': [
         'Ahoj',
@@ -4006,121 +10417,241 @@ emojis_language[lang][5] = {
         'Candelabrum',
         'Svíčky',
         'Čanukajština',
-        'Ahoj',
         'Menorah s devíti pobočkami',
-        ':purple:'
+        ':purple:',
+        'chanuka',
+        'judaismus',
+        'menora',
+        'náboženství',
+        'sedmiramenný svícen',
+        'svátek světel',
+        'svícen',
+        'židovský'
     ],
     '🔯': [
         'Tečkovaná šestimístná hvězda',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Šest zvýrazněných hvězd se střední tečkou',
-        ':purple:'
+        ':purple:',
+        'Davidova hvězda',
+        'hexagram',
+        'hvězda',
+        'judaismus',
+        'šesticípá hvězda s bodem uprostřed',
+        'šesticípá hvězda s tečkou uprostřed',
+        'šťastná',
+        'štěstěna',
+        'štěstí',
+        'židovská hvězda',
+        'židovský'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'náboženství',
+        'sikh',
+        'sikhismus'
+    ],
+    '⏸️': [
+        'Tlačítko pozastavení',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'dvojitý',
+        'pauza',
+        'pozastavit',
+        'pruh',
+        'pruhy',
+        'sloupce',
+        'sloupec',
+        'svislé',
+        'svislý',
+        'vertikální'
+    ],
+    '⏺️': [
+        'Tlačítko nahrávání',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'kolečko',
+        'kroužek',
+        'kruh',
+        'nahrát',
+        'nahrávka',
+        'záznam',
+        'zaznamenat'
     ],
     '♈': [
         'Armády',
         ':aries:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'beran',
+        'horoskop',
+        'skopec',
+        'znamení Berana',
+        'zvěrokruh'
     ],
     '♉': [
-        'Taurus',
+        'Býk',
         ':taurus:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'tur',
+        'vůl',
+        'znamení Býka',
+        'zvěrokruh'
     ],
     '♊': [
-        'Gemini',
+        'Blíženci',
         ':gemini:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'blíženec',
+        'dvojčata',
+        'horoskop',
+        'znamení Blíženců',
+        'zvěrokruh'
     ],
     '♋': [
         'Rakovina',
         ':cancer:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'rak',
+        'znamení Raka',
+        'zvěrokruh'
     ],
     '♌': [
-        'Leo',
+        'Lev',
         ':leo:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'znamení Lva',
+        'zvěrokruh'
     ],
     '♍': [
-        'Virgo',
+        'Panna',
         ':virgo:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'znamení Panny',
+        'zvěrokruh'
     ],
     '♎': [
-        'Libra',
+        'Váhy',
         ':libra:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'rovnováha',
+        'spravedlnost',
+        'váha',
+        'znamení Vah',
+        'zvěrokruh'
     ],
     '♏': [
-        'Scorpio',
+        'Štír',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'škorpion',
+        'znamení Štíra',
+        'zvěrokruh'
     ],
     '♐': [
-        'Sagittarius',
+        'Střelec',
         ':sagittarius:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'znamení Střelce',
+        'zvěrokruh'
     ],
     '♑': [
         'komeruňka',
         ':capricorn:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'koza',
+        'kozoroh',
+        'znamení Kozoroha',
+        'zvěrokruh'
     ],
     '♒': [
-        'Aquarius',
+        'Vodnář',
         ':aquarius:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'nosič',
+        'voda',
+        'vodonoš',
+        'znamení Vodnáře',
+        'zvěrokruh'
     ],
     '♓': [
-        'Pisces',
+        'Ryby',
         ':pisces:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'horoskop',
+        'ryba',
+        'znamení Ryb',
+        'zvěrokruh'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Hadonoš',
         ':ophiuchus:',
         ':zodiac:',
         'Zodiaština',
-        ':purple:'
+        ':purple:',
+        'had',
+        'horoskop',
+        'nosič',
+        'plaz',
+        'zvěrokruh'
     ],
     '⏭️': [
         'Přeskočit symbol vpřed',
         'Černý pravoskočící dvojitý trojúhelník se svislou lištou',
         ':skip_forward_button:',
         'Tlačítko Další skladba',
-        ':blue:'
+        ':blue:',
+        'další',
+        'následující',
+        'přeskočit',
+        'scéna',
+        'šipka',
+        'skladba',
+        'stopa',
+        'tlačítko další stopy',
+        'trojúhelník'
     ],
     '⏮️': [
         'Přeskočit symbol zpět',
@@ -4128,7 +10659,17 @@ emojis_language[lang][5] = {
         ':skip_backward_button:',
         'Tlačítko poslední skladby',
         'Předchozí stopa',
-        ':blue:'
+        ':blue:',
+        'poslední',
+        'předcházející',
+        'předchozí',
+        'scéna',
+        'šipka',
+        'skladba',
+        'stopa',
+        'tlačítko předchozí stopy',
+        'trojúhelník',
+        'zpět'
     ],
     '⏯️': [
         'Tlačítko Přehrát nebo pozastavit',
@@ -4138,13 +10679,29 @@ emojis_language[lang][5] = {
         ':play_or_pause_button:',
         'Symbol přehrávání',
         'Pozastavit symbol',
-        ':blue:'
+        ':blue:',
+        'doprava',
+        'pozastavit',
+        'přehrát',
+        'šipka',
+        'tlačítko přehrávání nebo pozastavení',
+        'trojúhelník',
+        'vpravo'
     ],
     '🔀': [
         'Tlačítko Zamíchat skladby',
         ':shuffle_tracks_button:',
         'Šipky se zkosenými zady',
-        ':blue:'
+        ':blue:',
+        'náhodně',
+        'shuffle',
+        'šipka',
+        'šipky',
+        'tlačítko náhodného přehrávání',
+        'tlačítko zamíchání',
+        'zamíchat',
+        'zkřížené',
+        'zkřížení'
     ],
     '🔁': [
         'Tlačítko opakování',
@@ -4152,7 +10709,11 @@ emojis_language[lang][5] = {
         'Znak smyčky',
         'Opakovat',
         'Zvednutí a levé šipky ve směru hodinových ručiček',
-        ':blue:'
+        ':blue:',
+        'dokola',
+        'po směru hodinových ručiček',
+        'šipka',
+        've směru hodinových ručiček'
     ],
     '🔂': [
         'Opakovat jedno tlačítko',
@@ -4161,7 +10722,18 @@ emojis_language[lang][5] = {
         'Opakovat jednou symbol',
         'Opakovat jeden znak trasy',
         'Spodní stěny a levé šipky s kruhovým jedním překryvem',
-        ':blue:'
+        ':blue:',
+        'jedna',
+        'jednou',
+        'šipka',
+        'skladba',
+        'směru hodin',
+        'směru hodinových ručiček',
+        'stopa',
+        'tlačítko jednoho opakování',
+        'tlačítko opakování jedné stopy',
+        've směru hodinových ručiček',
+        'zopakovat jednou'
     ],
     '▶️': [
         'Tlačítko přehrávání',
@@ -4169,7 +10741,11 @@ emojis_language[lang][5] = {
         'Pravý trojúhelník',
         'Pravý-ukazující trojúhelník',
         'Černý pravoúhlý trojúhelník',
-        ':blue:'
+        ':blue:',
+        'přehrát',
+        'šipka',
+        'trojúhelník',
+        'vpravo'
     ],
     '◀️': [
         'Tlačítko zpět',
@@ -4177,7 +10753,17 @@ emojis_language[lang][5] = {
         'Levý trojúhelník',
         'Levé ukazování trojúhelníku',
         'Černý levicový trojúhelník',
-        ':blue:'
+        ':blue:',
+        'doleva',
+        'opačně',
+        'opačného',
+        'pozpátku',
+        'šipka',
+        'tlačítko opačného přehrávání',
+        'tlačítko přehrávání pozpátku',
+        'trojúhelník',
+        'vlevo',
+        'zpět'
     ],
     '🔼': [
         'Tlačítko nahoru',
@@ -4185,7 +10771,11 @@ emojis_language[lang][5] = {
         'Nahoru trojúhelník',
         'Vrcholný trojúhelník',
         'Vrcholný malý červený trojúhelník',
-        ':blue:'
+        ':blue:',
+        'nahoru',
+        'šipka',
+        'tlačítko',
+        'trojúhelník'
     ],
     '🔽': [
         'Tlačítko dolů',
@@ -4193,7 +10783,11 @@ emojis_language[lang][5] = {
         'Trojúhelník dolů',
         'Dolní sklony trojúhelníku',
         'Dolní sklony malého červeného trojúhelníku',
-        ':blue:'
+        ':blue:',
+        'dolů',
+        'šipka',
+        'tlačítko',
+        'trojúhelník'
     ],
     '⏩': [
         'Tlačítko rychle vpřed',
@@ -4202,29 +10796,53 @@ emojis_language[lang][5] = {
         'Rychlé vpřed',
         'Rychlý dopředný symbol',
         'Černý pravoúhlý trojúhelník',
-        ':blue:'
+        ':blue:',
+        'dvojitý',
+        'přetočit',
+        'převinout',
+        'rychle',
+        'rychloposuv',
+        'šipka',
+        'tlačítko převíjení vpřed',
+        'vpřed'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Tlačítko převíjení vzad',
         ':fast_reverse_button:',
         'Rewind',
         'Převrátit symbol',
         'Černý levicový dvojitý trojúhelník',
-        ':blue:'
+        ':blue:',
+        'dvojitý',
+        'přetočit',
+        'převinout',
+        'rychle',
+        'rychloposuv',
+        'šipka',
+        'vzad',
+        'zpět'
     ],
     '⏫': [
         'Tlačítko Rychlé nahoru',
         ':fast_up_button:',
         'Dvojitý trojúhelník sklonu nahoru',
         'Černý vzestupný dvojitý trojúhelník',
-        ':blue:'
+        ':blue:',
+        'dvojitý',
+        'nahoru',
+        'šipka',
+        'tlačítko rychle nahoru'
     ],
     '⏬': [
         'Tlačítko Rychlé dolů',
         ':fast_down_button:',
         'Dvojitý trojúhelník sklonu dolů',
         'Černé sklony dolů - dvojitý trojúhelník',
-        ':blue:'
+        ':blue:',
+        'dolů',
+        'dvojitý',
+        'šipka',
+        'tlačítko rychle dolů'
     ],
     '⏹️': [
         'Tlačítko Zastavit',
@@ -4232,23 +10850,35 @@ emojis_language[lang][5] = {
         'Zastavit',
         'Zastavit symbol',
         'Černý čtverec pro zastavení',
-        ':blue:'
+        ':blue:',
+        'čtverec',
+        'stop',
+        'tlačítko zastavení'
     ],
     '⏏️': [
         'Tlačítko pro vysunutí',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'tlačítko vysunutí',
+        'vysunout'
     ],
     '🎦': [
-        'Cinema',
+        'Kino',
         ':cinema_button:',
         'Obrazovka kinematiky',
         'Filmy',
         'Film',
         'Symbol kina',
         'Nahrávání',
-        ':blue:'
+        ':blue:',
+        'kamera',
+        'kinosál',
+        'natáčení',
+        'opona',
+        'plátno',
+        'promítačka',
+        'tlačítko kamera'
     ],
     '📶': [
         'Antenové pruhy',
@@ -4258,7 +10888,18 @@ emojis_language[lang][5] = {
         'Stairs',
         'Symbol síly signálu',
         'Anténa s pruhy',
-        ':blue:'
+        ':blue:',
+        'anténa',
+        'čárky',
+        'indikátor síly signálu',
+        'komunikace',
+        'mobil',
+        'mobilní',
+        'proužky',
+        'signál',
+        'síla',
+        'telefon',
+        'ukazatel'
     ],
     '✖️': [
         'Násobit',
@@ -4266,81 +10907,177 @@ emojis_language[lang][5] = {
         'Časy',
         'Symbol násobení',
         'Těžké násobení X',
-        ':black:'
+        ':black:',
+        '×',
+        'krát',
+        'křížek',
+        'násobení',
+        'součin',
+        'x',
+        'znak',
+        'zrušení',
+        'zrušit'
     ],
     '➕': [
-        'Plus',
+        'Znak plus',
         ':plus:',
         'Symbol Plus',
         'Těžká plus cedule',
-        ':black:'
+        ':black:',
+        '+',
+        'kladný',
+        'matematika',
+        'plus',
+        'přičíst',
+        'přičítat',
+        'připočítat',
+        'sčítání',
+        'sčítat',
+        'sečíst',
+        'součet',
+        'velké znaménko plus'
     ],
     '➖': [
-        'Minus',
+        'Znak minus',
         ':minus:',
         'Minus Symbol',
         'Těžká minusová cedule',
-        ':black:'
+        ':black:',
+        '-',
+        '−',
+        'matematika',
+        'minus',
+        'mínus',
+        'odčítání',
+        'odečíst',
+        'odečítat',
+        'počítat',
+        'rozdíl',
+        'velké znaménko minus',
+        'záporný'
     ],
     '➗': [
         'Rozdělit',
         ':divide:',
         'Symbol divize',
         'Těžká dělení',
-        ':black:'
+        ':black:',
+        '÷',
+        'dělení',
+        'děleno',
+        'matematika',
+        'podíl',
+        'velké znaménko dělení',
+        'znak dělení'
     ],
     '🟰': [
         'Těžká rovná se znamení',
         ':heavy_equals_sign:',
         'Rovná se',
         'Výsledek',
-        ':black:'
+        ':black:',
+        'dvojná vazba',
+        'matematika',
+        'porovnat',
+        'rovnítko',
+        'rovnost',
+        'tučný znak rovnosti',
+        'znamená'
     ],
     '♾️': [
         'Nekonečno',
         ':infinity:',
-        'Stálá papírová cedule'
+        'Stálá papírová cedule',
+        'bez hranic',
+        'nekonečnost',
+        'neomezenost',
+        'věčnost'
     ],
     '‼️': [
         'Dvojité vykřičení',
         ':double_exclamation_mark:',
         'Červené dvojité vykřičení',
-        ':red:'
+        ':red:',
+        '!',
+        '!!',
+        'důraz',
+        'dvojitý vykřičník',
+        'interpunkční znaménka',
+        'rozkaz',
+        'vykřičník',
+        'značka'
     ],
     '⁉️': [
         'Značka nevyžádané otázky',
         ':exclamation_question_mark:',
         'Červené vykřikování a hodnocení otázek',
-        ':red:'
+        ':red:',
+        '!',
+        '!?',
+        '?',
+        'interpunkční znaménka',
+        'otázka',
+        'otazník',
+        'vykřičník',
+        'vykřičník a otazník',
+        'značka',
+        'zvolání'
     ],
     '❓': [
         'Známka úlohy',
         ':question_mark:',
         'Červená otázka',
         'Ornament označení černé otázky',
-        ':red:'
+        ':red:',
+        '?',
+        'červený otazník',
+        'dotaz',
+        'interpunkční znaménka',
+        'otázka',
+        'otazník',
+        'ptát se',
+        'značka'
     ],
     '❔': [
         'Bílá otázka',
         ':white_question_mark:',
         ':question_mark:',
-        'Bílá otázka',
         'Oslovení bílé otázky',
-        ':white:'
+        ':white:',
+        '?',
+        'bílý otazník',
+        'interpunkční znaménka',
+        'obrys',
+        'otazník',
+        'značka'
     ],
     '❗': [
         'Vykřičník',
         ':exclamation_mark:',
         'Červené vykřičení',
         'Symbol těžkého vykřičníku',
-        ':red:'
+        ':red:',
+        '!',
+        'červený vykřičník',
+        'interpunkční znaménka',
+        'pozor',
+        'rozkaz',
+        'výstraha',
+        'značka'
     ],
     '❕': [
         'Bílé vykřičení',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'Oslovení bílého vykřičníku',
-        ':white:'
+        ':white:',
+        '!',
+        'bílý vykřičník',
+        'interpunkce',
+        'interpunkční znaménka',
+        'obrys',
+        'vykřičník',
+        'značka'
     ],
     '⭕': [
         'Dutý červený kruh',
@@ -4350,7 +11087,12 @@ emojis_language[lang][5] = {
         'Červený kruh',
         'Kruhová značka',
         'Těžký kruh',
-        ':red:'
+        ':red:',
+        'červený kruh bez výplně',
+        'kolečko',
+        'kroužek',
+        'o',
+        'velký'
     ],
     '☑️': [
         'Zaškrtávací políčko s kontrolou',
@@ -4358,7 +11100,17 @@ emojis_language[lang][5] = {
         'V',
         'Zaškrtávací políčko',
         'Zaškrtnout označení v rámečku',
-        'Obalová krabice se šekem'
+        'Obalová krabice se šekem',
+        '✓',
+        'fajfka',
+        'hlasování',
+        'hotovo',
+        'krabice',
+        'okénko',
+        'políčko',
+        'volby',
+        'zaškrtnuté políčko',
+        'zaškrtnutí'
     ],
     '✔️': [
         'Zkontrolovat známku',
@@ -4368,14 +11120,34 @@ emojis_language[lang][5] = {
         'Zaškrtnout',
         'Checkmark',
         'Těžká šeková značka',
-        ':black:'
+        ':black:',
+        '✓',
+        'fajfka',
+        'hotovo',
+        'opraveno',
+        'ověřeno',
+        'správně',
+        'velká značka zaškrtnutí',
+        'zaškrtnutí',
+        'značka'
     ],
     '❌': [
         'Křížová známka',
         ':cross_mark:',
         'Kříž',
         'X',
-        ':red:'
+        ':red:',
+        '×',
+        'červený křížek',
+        'krát',
+        'křížek',
+        'násobení',
+        'násobit',
+        'součin',
+        'zaškrtnutí',
+        'značka',
+        'znak křížek',
+        'zrušení'
     ],
     '✅': [
         'Zkontrolovat tlačítko označení',
@@ -4385,7 +11157,19 @@ emojis_language[lang][5] = {
         'Zelený Tick',
         'Zkontrolovat známku',
         'Bílá zatěžká šeková značka',
-        ':green:'
+        ':green:',
+        '✓',
+        'bílá značka zaškrtnutí',
+        'fajfka',
+        'hotovo',
+        'opraveno',
+        'ověřeno',
+        'správně',
+        'tlačítko',
+        'tlačítko se značkou zaškrtnutí',
+        'zaškrtnutí',
+        'zelené tlačítko',
+        'značka'
     ],
     '❎': [
         'Tlačítko křížové značky',
@@ -4394,7 +11178,20 @@ emojis_language[lang][5] = {
         'X',
         'X Značka',
         'Negativní čtvereční křížová známka',
-        ':green:'
+        ':green:',
+        '×',
+        'čtverec',
+        'čtvereček',
+        'krát',
+        'křížek',
+        'násobení',
+        'násobit',
+        'tlačítko',
+        'tlačítko s křížkem',
+        'zelený čtverec s bílým křížkem',
+        'značka',
+        'značka s bílým křížkem',
+        'znak'
     ],
     '#️⃣': [
         'Značka čísla klávesnice',
@@ -4405,114 +11202,184 @@ emojis_language[lang][5] = {
         'Oktothorpe',
         'Klíč liber',
         'Číselná značka',
-        ':blue:'
+        ':blue:',
+        'klávesa'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Klávesa: *',
         ':asterisk:',
         'Klávesnice hvězdiček',
-        ':blue:'
+        ':blue:',
+        'klávesa'
     ],
     '0️⃣': [
         'Číslo 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'klávesa',
+        'nula'
     ],
     '1️⃣': [
         'Číslo 1',
         ':number_1:',
-        'Číslování klávesnice jedna'
+        'Číslování klávesnice jedna',
+        '1',
+        'jedna',
+        'klávesa'
     ],
     '2️⃣': [
         'Číslo 2',
         ':number_2:',
-        'Číslování klávesnice dva'
+        'Číslování klávesnice dva',
+        '2',
+        'dva',
+        'klávesa'
     ],
     '3️⃣': [
         'Číslo 3',
         ':number_3:',
-        'Digit klávesnice tři'
+        'Digit klávesnice tři',
+        '3',
+        'klávesa',
+        'tři'
     ],
     '4️⃣': [
         'Číslo 4',
         ':number_4:',
-        'Digitální klávesnice'
+        'Digitální klávesnice',
+        '4',
+        'čtyři',
+        'klávesa'
     ],
     '5️⃣': [
         'Číslo 5',
         ':number_5:',
-        'Číslování klávesnice pět'
+        'Číslování klávesnice pět',
+        '5',
+        'klávesa',
+        'pět'
     ],
     '6️⃣': [
         'Číslo 6',
         ':number_6:',
-        'Šest číslic klávesnice'
+        'Šest číslic klávesnice',
+        '6',
+        'klávesa',
+        'šest'
     ],
     '7️⃣': [
         'Číslo 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'klávesa',
+        'sedm'
     ],
     '8️⃣': [
         'Číslo 8',
         ':number_8:',
-        'Digitální klávesnice osm'
+        'Digitální klávesnice osm',
+        '8',
+        'klávesa',
+        'osm'
     ],
     '9️⃣': [
         'Číslo 9',
         ':number_9:',
-        'Devět číslic klávesnice'
+        'Devět číslic klávesnice',
+        '9',
+        'devět',
+        'klávesa'
     ],
     '🔟': [
         'Číslo 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Číslování klávesnice Deset'
+        'Číslování klávesnice Deset',
+        'klávesa'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Zadávání v latince, velká písmena',
         ':input_latin_uppercase:',
         'ABCD',
         'Velká písmena',
         'Vstupní symbol pro velká písmena',
         'Vstupní symbol pro latinská velká písmena',
-        ':blue:'
+        ':blue:',
+        'abeceda',
+        'kapitálky',
+        'klávesnice',
+        'latinka',
+        'písmena',
+        'psaní',
+        'velká tiskací písmena',
+        'vstup',
+        'zadávání',
+        'zadávání v latince'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Zadávání v latince, malá písmena',
         ':input_latin_lowercase:',
         'abcd',
         'Malá písmena',
         'Vstupní symbol pro malá písmena',
         'Vstupní symbol pro latinská malá písmena',
-        ':blue:'
+        ':blue:',
+        'abeceda',
+        'klávesnice',
+        'latinka',
+        'písmena',
+        'psaní',
+        'vstup',
+        'zadávání',
+        'zadávání v latince'
     ],
     '🔢': [
-        'Input Numbers',
+        'Zadávání čísel',
         ':input_numbers:',
         '1234',
         'Čísla',
         'Numeric Input',
         'Vstupní symbol pro čísla',
-        ':blue:'
+        ':blue:',
+        'číslo',
+        'numerická klávesnice',
+        'zadávání'
     ],
     '🔣': [
         'Vstupní symbol pro symboly',
         ':input_symbols:',
         'Symboly',
         'Vstup symbolu',
-        ':blue:'
+        ':blue:',
+        '&',
+        '%',
+        '〒♪&%',
+        'klávesnice',
+        'psaní',
+        'vstup',
+        'zadávání',
+        'zadávání symbolů',
+        'znaky',
+        'zvláštní znaky'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Zadávání písmen v latince',
         ':input_latin_letters:',
         'abc',
         'Abeceda',
         'Písmena',
         'Vstupní symbol pro písmena',
         'Vstupní symbol pro latinská písmena',
-        ':blue:'
+        ':blue:',
+        'abcd',
+        'klávesnice',
+        'latinka',
+        'psaní',
+        'vstup',
+        'zadávání'
     ],
     '🅰️': [
         'Tlačítko (Blood Type)',
@@ -4520,7 +11387,14 @@ emojis_language[lang][5] = {
         'Krevní typ A',
         'Písmeno A',
         'Záporné Squated Latin Capital Letter A',
-        ':red:'
+        ':red:',
+        'a',
+        'červené a',
+        'krev',
+        'krevní skupina',
+        'skupina',
+        'štítek A (krevní skupina)',
+        'značka'
     ],
     '🆎': [
         'Tlačítko AB (Blood Type)',
@@ -4528,7 +11402,13 @@ emojis_language[lang][5] = {
         'Písmena AB',
         'Krevní typ AB',
         'Negativní čtvereční AB',
-        ':red:'
+        ':red:',
+        'ab',
+        'krev',
+        'krevní skupina',
+        'skupina',
+        'štítek AB (krevní skupina)',
+        'značka'
     ],
     '🅱️': [
         'Tlačítko B (typ Blood)',
@@ -4536,7 +11416,14 @@ emojis_language[lang][5] = {
         'Písmeno B',
         'Krevní typ B',
         'Záporné Squated Latin Capital Letter B',
-        ':red:'
+        ':red:',
+        'b',
+        'krev',
+        'krevní skupina',
+        'krevní skupina B',
+        'skupina',
+        'štítek B (krevní skupina)',
+        'značka'
     ],
     '🆑': [
         'CL tlačítko',
@@ -4546,7 +11433,13 @@ emojis_language[lang][5] = {
         'CL cedule',
         'Čtvereční CL',
         'Písmena CL',
-        ':red:'
+        ':red:',
+        'cl',
+        'clear',
+        'štítek CL',
+        'tlačítko CL',
+        'vymazat',
+        'značka'
     ],
     '🆒': [
         'Tlačítko chladné',
@@ -4554,7 +11447,13 @@ emojis_language[lang][5] = {
         'Chladný čtverec',
         'Chladná cedule',
         'Čtverečný chlad',
-        ':blue:'
+        ':blue:',
+        'boží',
+        'cool',
+        'hustý',
+        'štítek COOL',
+        'super',
+        'značka'
     ],
     '🆓': [
         'Tlačítko zdarma',
@@ -4562,16 +11461,23 @@ emojis_language[lang][5] = {
         'Zdarma',
         'Značka zdarma',
         'Čtvereční zdarma',
-        ':blue:'
+        ':blue:',
+        'bezplatný',
+        'free',
+        'štítek FREE',
+        'volný',
+        'zadarmo',
+        'značka'
     ],
     'ℹ️': [
         'Informace',
         ':info_button:',
-        'Informace',
         'Malá písmena I',
         'Informace o cestovním ruchu',
         'Zdroj informací',
-        ':blue:'
+        ':blue:',
+        'i',
+        'značka informace'
     ],
     '🆔': [
         'ID tlačítka',
@@ -4580,7 +11486,11 @@ emojis_language[lang][5] = {
         'Identifikátor',
         'Identifikační značka',
         'Čtvereční ID',
-        ':purple:'
+        ':purple:',
+        'identita',
+        'štítek ID',
+        'totožnost',
+        'značka'
     ],
     '🆕': [
         'Nové tlačítko',
@@ -4588,7 +11498,11 @@ emojis_language[lang][5] = {
         'Nové',
         'Nová cedule',
         'Čtverec nový',
-        ':blue:'
+        ':blue:',
+        'new',
+        'nový',
+        'štítek NEW',
+        'značka'
     ],
     '🅾️': [
         'Tlačítko O (typ Blood)',
@@ -4597,7 +11511,14 @@ emojis_language[lang][5] = {
         '0',
         'Záporný čtvereční dopis s latinským kapitálem',
         'Dopis O',
-        ':red:'
+        ':red:',
+        'krev',
+        'krevní skupina',
+        'krevní skupina 0',
+        'o',
+        'skupina',
+        'štítek 0 (krevní skupina)',
+        'značka'
     ],
     '🆗': [
         'Tlačítko OK',
@@ -4607,7 +11528,10 @@ emojis_language[lang][5] = {
         'Čtverec',
         'OK cedule',
         'Čtvereční OK',
-        ':blue:'
+        ':blue:',
+        'oukej',
+        'štítek OK',
+        'značka'
     ],
     '🅿️': [
         'Tlačítko P',
@@ -4616,7 +11540,15 @@ emojis_language[lang][5] = {
         'Parkovací tabule',
         'Záporný čtvereční dopis s latinským kapitálem',
         'Písmeno P',
-        ':blue:'
+        ':blue:',
+        'p',
+        'parking',
+        'parkování',
+        'parkoviště',
+        'štítek P',
+        'tlačítko',
+        'značka P',
+        'značka parkování'
     ],
     '🆘': [
         'SOS tlačítko',
@@ -4627,7 +11559,13 @@ emojis_language[lang][5] = {
         'SOS značka',
         'Čtvereční SOS',
         'Nápověda',
-        ':red:'
+        ':red:',
+        'Morseova abeceda',
+        'Morseovka',
+        'pomoc',
+        'štítek SOS',
+        'tlačítko SOS',
+        'značka SOS'
     ],
     '🆙': [
         'Tlačítko Up!',
@@ -4636,13 +11574,23 @@ emojis_language[lang][5] = {
         'Nahoru',
         'Registrace nahoru',
         'Čtvereční značka',
-        ':blue:'
+        ':blue:',
+        'štítek UP!',
+        'up',
+        'značka',
+        'značka UP!'
     ],
     '🆚': [
         'Vs tlačítko',
         ':vs_button:',
         'Čtvereční Vs',
-        ':orange:'
+        ':orange:',
+        'proti',
+        'štítek VS',
+        'tlačítko vs',
+        'versus',
+        'vs',
+        'značka versus'
     ],
     '🆖': [
         'Tlačítko NG',
@@ -4652,254 +11600,501 @@ emojis_language[lang][5] = {
         'Bez dobrého',
         ':ng:',
         'Blooper',
-        ':blue:'
+        ':blue:',
+        'ng',
+        'no good',
+        'štítek NG',
+        'značka'
     ],
     '🔴': [
         'Červený kruh',
         ':red_circle:',
         'Velký červený kruh',
-        ':red:'
+        ':red:',
+        'červená',
+        'červený kroužek',
+        'geometrie',
+        'kruh',
+        'tvar'
     ],
     '🟠': [
         'Oranžový kruh',
         ':orange_circle:',
         'Velký oranžový kruh',
-        ':orange:'
+        ':orange:',
+        'kolečko',
+        'kolo',
+        'kroužek',
+        'kruh',
+        'oranžová',
+        'oranžové kolečko',
+        'oranžový kroužek'
     ],
     '🟡': [
         'Žlutý kruh',
         ':yellow_circle:',
         'Velký žlutý kruh',
-        ':yellow:'
+        ':yellow:',
+        'kolečko',
+        'kolo',
+        'kroužek',
+        'kruh',
+        'žlutá',
+        'žluté kolečko',
+        'žlutý kroužek'
     ],
     '🟢': [
         'Zelený kruh',
         ':green_circle:',
         'Velký zelený kruh',
-        ':green:'
+        ':green:',
+        'kolečko',
+        'kolo',
+        'kroužek',
+        'kruh',
+        'zelená',
+        'zelené kolečko',
+        'zelený kroužek'
     ],
     '🔵': [
         'Modrý kruh',
         ':blue_circle:',
         'Velký modrý kruh',
-        ':blue:'
+        ':blue:',
+        'geometrie',
+        'kruh',
+        'modrá',
+        'modrý kroužek',
+        'tvar'
     ],
     '🟣': [
         'Fialový kruh',
         ':purple_circle:',
         'Velký fialový kruh',
-        ':purple:'
+        ':purple:',
+        'fialová',
+        'fialové kolečko',
+        'fialový kroužek',
+        'kolečko',
+        'kolo',
+        'kroužek',
+        'kruh'
     ],
     '🟤': [
         'Hnědý kruh',
         ':brown_circle:',
         'Velký hnědý kruh',
-        ':brown:'
+        ':brown:',
+        'hnědá',
+        'hnědé kolečko',
+        'hnědý kroužek',
+        'kolečko',
+        'kroužek',
+        'kruh'
     ],
     '⚫': [
         'Černý kruh',
         ':black_circle:',
         'Střední černý kruh',
-        ':black:'
+        ':black:',
+        'černá',
+        'černý kroužek',
+        'geometrie',
+        'kruh',
+        'tvar'
     ],
     '⚪': [
         'Bílý kruh',
         ':white_circle:',
         'Středně bílý kruh',
-        ':white:'
+        ':white:',
+        'bílá',
+        'bílý kroužek',
+        'geometrie',
+        'kruh',
+        'tvar'
     ],
     '🟥': [
         'Červený čtverec',
         ':red_square:',
         'Velký červený čtverec',
-        ':red:'
+        ':red:',
+        'červená',
+        'červený čtvereček',
+        'čtverec',
+        'čtvereček',
+        'zaoblený'
     ],
     '🟧': [
         'Oranžový čtverec',
         ':orange_square:',
         'Velký oranžový čtverec',
-        ':orange:'
+        ':orange:',
+        'čtverec',
+        'čtvereček',
+        'oranžová',
+        'oranžový čtvereček',
+        'zaoblený'
     ],
     '🟨': [
         'Žlutý čtverec',
         ':yellow_square:',
         'Velký žlutý čtverec',
-        ':yellow:'
+        ':yellow:',
+        'čtverec',
+        'čtvereček',
+        'zaoblený',
+        'žlutá',
+        'žlutý čtvereček'
     ],
     '🟩': [
         'Zelený čtverec',
         ':green_square:',
         'Velký zelený čtverec',
-        ':green:'
+        ':green:',
+        'čtverec',
+        'čtvereček',
+        'zaoblený',
+        'zelená',
+        'zelený čtvereček'
     ],
     '🟦': [
         'Modrý čtverec',
         ':blue_square:',
         'Velký modrý čtverec',
-        ':blue:'
+        ':blue:',
+        'čtverec',
+        'čtvereček',
+        'modrá',
+        'modrý čtvereček',
+        'zaoblený'
     ],
     '🟪': [
         'Fialový čtverec',
         ':purple_square:',
         'Velký fialový čtverec',
-        ':purple:'
+        ':purple:',
+        'čtverec',
+        'čtvereček',
+        'fialová',
+        'fialový čtvereček',
+        'zaoblený'
     ],
     '🟫': [
         'Hnědý čtverec',
         ':brown_square:',
         'Velký hnědý čtverec',
-        ':brown:'
+        ':brown:',
+        'čtverec',
+        'čtvereček',
+        'hnědá',
+        'hnědý čtvereček',
+        'zaoblený'
     ],
     '⬛': [
         'Černý velký čtverec',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'černá',
+        'čtverec',
+        'geometrie',
+        'tvar',
+        'velký černý čtverec'
     ],
     '⬜': [
         'Bílý velký čtverec',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'bílá',
+        'čtverec',
+        'geometrie',
+        'tvar',
+        'velký bílý čtverec'
     ],
     '◼️': [
         'Černý střední čtverec',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'černá',
+        'čtverec',
+        'geometrie',
+        'střední černý čtverec',
+        'tvar'
     ],
     '◻️': [
         'Bílý středně velký čtverec',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'bílá',
+        'čtverec',
+        'geometrie',
+        'střední bílý čtverec',
+        'tvar'
     ],
     '◾': [
         'Černý středně malý čtverec',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'černá',
+        'čtverec',
+        'geometrie',
+        'střední černý čtverec',
+        'tvar',
+        'větší černý čtvereček'
     ],
     '◽': [
         'Bílé střední malé čtverce',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'bílá',
+        'čtverec',
+        'geometrie',
+        'střední bílý čtverec',
+        'tvar',
+        'větší bílý čtvereček'
     ],
     '▪️': [
         'Černý malý čtverec',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'černá',
+        'černý čtvereček',
+        'čtverec',
+        'geometrie',
+        'malý černý čtverec',
+        'tvar'
     ],
     '▫️': [
         'Malý malý čtverec',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'bílá',
+        'bílý čtvereček',
+        'čtverec',
+        'geometrie',
+        'malý bílý čtverec',
+        'tvar'
     ],
     '💠': [
         'Diamantový tvar s tečkou uvnitř',
         ':diamond_shape_with_dot:',
         'Štětivost',
         'Diamantová květ',
-        'Kavajština'
+        'Kavajština',
+        'geometrie',
+        'kosočtverec',
+        'kosočtverec s tečkou',
+        'obrázek',
+        'tvar',
+        'uvnitř'
     ],
     '🔶': [
         'Velký oranžový diamant',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometrie',
+        'kosočtverec',
+        'oranžová',
+        'tvar',
+        'velký oranžový kosočtverec'
     ],
     '🔷': [
         'Velký modrý diamant',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'geometrie',
+        'kosočtverec',
+        'modrá',
+        'tvar',
+        'velký modrý kosočtverec'
     ],
     '🔸': [
         'Malý oranžový diamant',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'geometrie',
+        'kosočtverec',
+        'malý oranžový kosočtverec',
+        'oranžová',
+        'tvar'
     ],
     '🔹': [
         'Malý modrý diamant',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'geometrie',
+        'kosočtverec',
+        'malý modrý kosočtverec',
+        'modrá',
+        'tvar'
     ],
     '🔺': [
         'Červený trojúhelník vychýlení nahoru',
         ':red_triangle_pointed_up:',
         'Vrcholný červený trojúhelník',
-        ':red:'
+        ':red:',
+        'červená',
+        'červený trojúhelník mířící nahoru',
+        'červený trojúhelník směřující nahoru',
+        'geometrie',
+        'tvar'
     ],
     '🔻': [
         'Červený trojúhelník vychýlení dolů',
         ':red_triangle_pointed_down:',
         'Dolního sklonu červeného trojúhelníku',
-        ':red:'
+        ':red:',
+        'červená',
+        'červený trojúhelník mířící dolů',
+        'červený trojúhelník směřující dolů',
+        'dolů',
+        'geometrie',
+        'tvar'
     ],
     '🔳': [
         'Bílé čtvereční tlačítko',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'bílé čtvercové tlačítko',
+        'čtvercové',
+        'čtverec',
+        'geometrie',
+        'obrys',
+        'tlačítko',
+        'tvar'
     ],
     '🔲': [
         'Černé čtvereční tlačítko',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'černé čtvercové tlačítko',
+        'čtvercové',
+        'čtverec',
+        'geometrie',
+        'obrys',
+        'tlačítko',
+        'tvar'
     ],
     '©️': [
         'Autorská práva',
         ':copyright:',
         ':c:',
-        'Copyright značka'
+        'Copyright značka',
+        'c',
+        'copyright',
+        'značka ochrany autorských práv',
+        'znak ochrany autorského práva'
     ],
     '®️': [
         'Registrováno',
         ':registered:',
         ':r:',
-        'Registrovaná značka'
+        'Registrovaná značka',
+        'ochranná známka',
+        'r',
+        'R v kroužku',
+        'registrovaná ochranná známka',
+        'znak registrované ochranné známky'
     ],
     '™️': [
         'Obchodní značka',
         ':trade_mark:',
         ':tm:',
         'Ochranná známka',
-        'Značka obchodní značky'
+        'Značka obchodní značky',
+        'tm',
+        'trademark',
+        'značka',
+        'značka ochranné známky',
+        'znak ochranné známky'
     ],
     '🛅': [
         'Levé zavazadlo',
         ':left_luggage:',
         'Košík s klíčem',
         'Uzamčený oblek',
-        ':blue:'
+        ':blue:',
+        'kufr',
+        'odložení',
+        'skříňka',
+        'skříňky',
+        'úschova',
+        'úschovna',
+        'úschovna zavazadel',
+        'zámek',
+        'zavazadla',
+        'zavazadlo'
     ],
     '🛄': [
         'Pozemek zavazadel',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'balit',
+        'cesta',
+        'cestování',
+        'kufr',
+        'letadlo',
+        'odbavení',
+        'příjezd',
+        'přílet',
+        'sbaleno',
+        'výdej',
+        'výdej zavazadel',
+        'výlet',
+        'zavazadlo'
     ],
     '🛃': [
         'Celní orgány',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'balení',
+        'celní kontrola',
+        'celnice',
+        'clo',
+        'deklarovat',
+        'kufr',
+        'proclít',
+        'zákon',
+        'zavazadla',
+        'zboží'
     ],
     '🛂': [
         'Číslo pasu',
         ':passport_control:',
         'Ovládání hranic',
-        ':blue:'
+        ':blue:',
+        'kontrola',
+        'pas',
+        'pasová kontrola'
     ],
     '🛜': [
-        'Wireless',
+        'Bezdrátové připojení',
         ':wireless:',
         ':wifi:',
         ':wi_fi:',
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'internet',
+        'počítač',
+        'síť'
     ],
     '🚰': [
         'Symbol pitné vody',
         ':potable_water_symbol:',
         'Třicet',
-        'Třicet',
         'Vodní kohoutek',
-        'Faucet vody'
+        'Faucet vody',
+        'kohoutek',
+        'nápoj',
+        'pití',
+        'pitná',
+        'voda',
+        'vodovod',
+        'značka pitné vody'
     ],
     '🇦': [
         'Písmeno A',
@@ -5061,38 +12256,74 @@ emojis_language[lang][5] = {
         'Milovný dopis',
         ':love_letter:',
         'Obálka srdce',
-        'Láska poznámka'
+        'Láska poznámka',
+        'dopis',
+        'láska',
+        'milostný dopis',
+        'pošta',
+        'romance',
+        'romantika',
+        'srdce',
+        'srdíčko',
+        'Valentýn',
+        'zamilovaný',
+        'zásilka'
     ],
     '🚮': [
         'Vlož stelivo do symbolu místa',
         ':put_litter_in_bing_sign:',
         'Vytápění v kleci',
         'Vlož stelivo do koše',
-        'Osoba s koší'
+        'Osoba s koší',
+        'koš',
+        'odpad',
+        'odpadkový koš',
+        'odpadky',
+        'smetí',
+        'značka odpadkového koše'
     ],
     '♿': [
         'Symbol invalidního vozíku',
         ':wheelchair_symbol:',
-        'Přístupná koupelna'
+        'Přístupná koupelna',
+        'bezbariérový',
+        'hendikep',
+        'invalidní vozík',
+        'invalidy',
+        'kolečkové křeslo',
+        'přístup',
+        'vozík',
+        'zpřístupnění'
     ],
     '🚹': [
         'Symbol Mens',
         ':mens_symbol:',
-        'Symbol Mens',
         'Mužská toaleta',
         'Mužská replika',
         'Mužský WC',
-        ':blue:'
+        ':blue:',
+        'muž',
+        'pánská toaleta',
+        'pánské toalety',
+        'toaleta',
+        'wc',
+        'záchod'
     ],
     '🚺': [
         'Symbol žen',
         ':womens_symbol:',
-        'Symbol žen',
         'Ženská toaleta',
         'Ženská replika',
         'Rodné WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'dámská toaleta',
+        'dámské toalety',
+        'dámy',
+        'toaleta',
+        'wc',
+        'záchod',
+        'žena'
     ],
     '🚻': [
         'Obnovení',
@@ -5100,7 +12331,12 @@ emojis_language[lang][5] = {
         'Koupelna',
         'Toaletová cedule',
         'WC cedule',
-        ':blue:'
+        ':blue:',
+        'toaleta',
+        'toalety',
+        'unisex',
+        'wc',
+        'záchod'
     ],
     '🚼': [
         'Symbol pro kojence',
@@ -5108,86 +12344,192 @@ emojis_language[lang][5] = {
         'Měnící stanici pro dítě',
         'Symbol změny dítěte',
         'Nursery',
-        ':orange:'
+        ':orange:',
+        'dítě',
+        'miminko',
+        'přebalení',
+        'přebalit',
+        'přebalovací',
+        'přebalovací místnost',
+        'přebalovat',
+        'symbol dítěte',
+        'značka dítěte'
     ],
     '🚾': [
         'Uzavření vody',
         ':wc:',
         'WC',
         'WC toaleta',
-        ':blue:'
+        ':blue:',
+        'toaleta',
+        'voda',
+        'záchod'
     ],
     '⚠️': [
         'Výstražná cedule',
         ':warning_sign:',
         'Symbol upozornění',
-        ':yellow:'
+        ':yellow:',
+        '!',
+        'pozor',
+        'upozornění',
+        'varování',
+        'varovný',
+        'výkřičník',
+        'výstraha'
     ],
     '🚸': [
         'Dětské křižovatky',
         ':children_crossing:',
         'Dětský křižovatka',
         'Křížení školy',
-        ':yellow:'
+        ':yellow:',
+        'chodci',
+        'chodec',
+        'děti',
+        'dítě',
+        'doprava',
+        'dopravní',
+        'pěší',
+        'pozor',
+        'pozor, děti',
+        'přechod',
+        'přechod pro děti',
+        'provoz',
+        'značka'
     ],
     '🔅': [
         'Symbol nízkého jasu',
         ':low_brightness_symbol:',
         'Tlačítko Ztmavení',
-        'Snížit jas'
+        'Snížit jas',
+        'jas',
+        'nízký',
+        'slunce',
+        'sluníčko',
+        'tlačítko ztlumení jasu',
+        'tlumený',
+        'ztlumit',
+        'ztmavení',
+        'ztmavit'
     ],
     '🔆': [
         'Symbol vysokého jasu',
         ':high_brightness_symbol:',
         'Zvýšit jas',
-        'Jasné tlačítko'
+        'Jasné tlačítko',
+        'jas',
+        'jasný',
+        'světlo',
+        'tlačítko zvýšení jasu',
+        'zesvětlení',
+        'zesvětlit',
+        'zjasnění',
+        'zjasnit'
     ],
     '📳': [
         'Režim vibrací',
         ':vibration_mode:',
         'Telefon srdce',
         'Tichý režim',
-        ':orange:'
+        ':orange:',
+        'komunikace',
+        'mobil',
+        'mobilní',
+        'režim',
+        'telefon',
+        'vibrace',
+        'vibrační režim',
+        'vibrování'
     ],
     '📴': [
         'Mobilní telefon vypnutý',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'mobil',
+        'mobilní',
+        'telefon',
+        'vypnuto',
+        'vypnutý mobilní telefon'
     ],
     '〰️': [
         'Vlna',
         'Těžká popel',
-        ':wave:'
+        ':wave:',
+        'čára',
+        'dlouhá vlnovka',
+        'interpunkce',
+        'interpunkční',
+        'pomlčka',
+        'vlnitá',
+        'vlnovka',
+        'vlny',
+        'znaménka'
     ],
     '💱': [
         'Výměna měny',
-        ':currency_exchange:'
+        ':currency_exchange:',
+        '$',
+        'banka',
+        'dolar',
+        'jen',
+        'měna',
+        'peníze',
+        'směna',
+        'směna peněz',
+        'směnárna',
+        'výměna',
+        'yen'
     ],
     '💲': [
         'Těžká dolarová cedule',
         ':dollar_symbol:',
         'Dolar',
-        'Dolarová cedule'
+        'Dolarová cedule',
+        'hotovost',
+        'měna',
+        'miliarda',
+        'milion',
+        'peníze',
+        'platit',
+        'velký znak dolaru',
+        'znak dolaru'
     ],
     '♻️': [
         'Univerzální černá recyklace symbolu',
         ':recycling_symbol:',
         'Recyklace symbolu',
         'Logo Recyklace',
-        ':green:'
+        ':green:',
+        'recyklace',
+        'symbol recyklace'
     ],
     '🔱': [
-        'Trident Emblem',
+        'Emblém trojzubce',
         ':trident_emblem:',
         'Kuchyňská forka',
-        'Trident'
+        'Trident',
+        'emblém',
+        'kotva',
+        'loď',
+        'nástroj',
+        'Poseidon',
+        'Poseidón',
+        'trojzubec',
+        'zbraň',
+        'znak trojzubce'
     ],
     '📛': [
         'Odznak jména',
         ':name_badge:',
         'Tofu při střelbě',
         'Název tagu',
-        'Požární štítek'
+        'Požární štítek',
+        'cedulka',
+        'jméno',
+        'jmenovka',
+        'odznáček',
+        'odznak'
     ],
     '🔰': [
         'Japonský symbol pro začátečníky',
@@ -5195,49 +12537,103 @@ emojis_language[lang][5] = {
         'Shoshinsha Mark',
         'Žlutý zelený štít',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'japonský',
+        'japonský symbol pro začátečníka',
+        'krokev',
+        'list',
+        'nástroj',
+        'pomůcka',
+        'začátečník',
+        'zelená',
+        'žlutá'
     ],
     '➰': [
         'Křivá smyčka',
         ':curly_loop:',
         'Smyčka na uklízení',
-        'Smyčka'
+        'Smyčka',
+        'kadeř',
+        'kudrna',
+        'lokna',
+        'spirálka',
+        'zatočený'
     ],
     '➿': [
         'Dvojitá kuriální smyčka',
         ':double_curly_loop:',
         'Dvojitá smyčka',
-        'Hlasová schránka'
+        'Hlasová schránka',
+        'dvojitá',
+        'dvojitý',
+        'kadeř',
+        'kudrlinka',
+        'kudrna',
+        'smyčka',
+        'spirálka'
     ],
     '〽️': [
         'Označit dílem',
         ':part_alternation_mark:',
         'MM',
-        'McDonalds'
+        'McDonalds',
+        'část',
+        'part',
+        'symbol',
+        'začátek',
+        'značka',
+        'značka přechodu mezi částmi skladby',
+        'značka pro začátek zpěvu v karaoke',
+        'znak',
+        'zpěv',
+        'zpěvák'
     ],
     '✳️': [
         'Osm zkažených Asterisk',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        '*',
+        'hvězda',
+        'hvězdička',
+        'osmicípá hvězdička',
+        'zelená'
     ],
     '✴️': [
         'Osm vyskočených černých hvězd',
         ':eight_pointed_star:',
         'Oranžová hvězdička',
         'Osm vyskočených hvězd',
-        ':orange:'
+        ':orange:',
+        '*',
+        'hvězda',
+        'hvězdička',
+        'oranžová',
+        'osmicípá hvězda'
     ],
     '❇️': [
         'Sparket',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'hvězdička',
+        'jiskérka',
+        'jiskra',
+        'jiskřička',
+        'jiskřit',
+        'třpyt'
     ],
     'Ⓜ️': [
         'Okruh M',
         'Dopis oběžníka latinského kapitálu M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'doprava',
+        'kroužek',
+        'kruh',
+        'm',
+        'M v kroužku',
+        'písmeno M v kruhu'
     ],
     '🈁': [
         'Japonská znamení Word Sign zde',
@@ -5245,13 +12641,30 @@ emojis_language[lang][5] = {
         ':japanese_here:',
         'Tady',
         'Místo určení',
-        ':blue:'
+        ':blue:',
+        'japonská značka katakana koko',
+        'japonský',
+        'japonština',
+        'katakana',
+        'štítek s japonským znakem „zde“',
+        'zde'
     ],
     '🈂️': [
         'Japonská signalizační služba nebo servisní poplatek',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'bezplatně',
+        'japonská značka katakana sa',
+        'japonský',
+        'japonština',
+        'katakana',
+        'manipulační poplatek',
+        'poplatek',
+        'poplatek za službu',
+        'služba',
+        'štítek – japonský znak „pozornost podniku“',
+        'zdarma'
     ],
     '🈷️': [
         'Japonský podpis znamená měsíční částku',
@@ -5259,7 +12672,15 @@ emojis_language[lang][5] = {
         ':japanese_monthly_amouny:',
         'Radikální 74',
         '月',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram měsíce',
+        'japonština',
+        'měsíc',
+        'měsíčně',
+        'měsíční',
+        'štítek s japonským znakem „měsíc“'
     ],
     '🈶': [
         'Japonský podpis znamená, že není osvobozen od poplatku',
@@ -5267,7 +12688,16 @@ emojis_language[lang][5] = {
         ':japanese_own:',
         'Vlastní',
         '有',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram existence',
+        'japonština',
+        'majetek',
+        'není zdarma',
+        'poplatek',
+        'štítek s japonským znakem „není zdarma“',
+        'vlastnictví'
     ],
     '🈯': [
         'Japonský podpis znamená rezervován',
@@ -5275,7 +12705,16 @@ emojis_language[lang][5] = {
         ':japanese_reserved:',
         'Bod prstu',
         '指',
-        ':green:'
+        ':green:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram rezervace',
+        'japonština',
+        'obsazeno',
+        'prst',
+        'rezervováno',
+        'směr',
+        'štítek s japonským znakem „rezervováno“'
     ],
     '🉐': [
         'Japonský podpis znamenající dohodu',
@@ -5283,7 +12722,16 @@ emojis_language[lang][5] = {
         ':japanese_acquire:',
         'Získat',
         '得',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japonský',
+        'japonský kruhový ideogram výhodnosti',
+        'japonský kruhový ideogram vyjednávání',
+        'japonština',
+        'koupě',
+        'štítek – japonský znak „výhodná koupě“',
+        'výhodná',
+        'výhodnost'
     ],
     '🈹': [
         'Japonský podpis znamená slevu',
@@ -5291,7 +12739,15 @@ emojis_language[lang][5] = {
         ':japanese_discount:',
         'Výhodný prodej',
         '割',
-        ':red:'
+        ':red:',
+        'akce',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram slev',
+        'japonština',
+        'sleva',
+        'štítek s japonským znakem „sleva“',
+        'výprodej'
     ],
     '🈚': [
         'Japonský podpis význam bez nabití',
@@ -5299,7 +12755,16 @@ emojis_language[lang][5] = {
         ':japanese_lacking:',
         'Nebělení',
         '無',
-        ':orange:'
+        ':orange:',
+        'bezplatně',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram bezplatnosti',
+        'japonština',
+        'negace',
+        'štítek s japonským znakem „zdarma“',
+        'zadarmo',
+        'zdarma'
     ],
     '🈲': [
         'Japonský podpis znamená zakázaný',
@@ -5307,14 +12772,29 @@ emojis_language[lang][5] = {
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram zákazu',
+        'japonština',
+        'štítek s japonským znakem „zákaz“',
+        'zákaz',
+        'zakázáno'
     ],
     '🉑': [
         'Japonský podpis znamená přijatelný',
         'Přijmout obklopený nápad',
         ':japanese_accept:',
         'Přijmout',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japonský',
+        'japonský kruhový ideogram přijetí',
+        'japonština',
+        'přijatelný',
+        'příjem',
+        'přijetí',
+        'štítek s japonským znakem „přijatelné“'
     ],
     '🈸': [
         'Japonská přihláška smysluplná aplikace',
@@ -5324,7 +12804,15 @@ emojis_language[lang][5] = {
         'opice',
         'Žádost',
         '申',
-        ':orange:'
+        ':orange:',
+        'dotazy',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram žádosti',
+        'japonština',
+        'kontakt',
+        'přihláška',
+        'štítek s japonským znakem „žádost”'
     ],
     '🈴': [
         'Japonský podpis průchodný (Grade)',
@@ -5332,7 +12820,17 @@ emojis_language[lang][5] = {
         ':japanese_agreement:',
         'Dohoda',
         '合',
-        ':red:'
+        ':red:',
+        'hodnocení',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram jednoty',
+        'japonština',
+        'prospěl',
+        'štítek s japonským znakem „prospěl“',
+        'vyhověl',
+        'vyhovující',
+        'známka'
     ],
     '🈳': [
         'Japonská známka znamenající vacancy',
@@ -5340,20 +12838,47 @@ emojis_language[lang][5] = {
         ':japanese_available:',
         'Prázdné a dostupné',
         '空',
-        ':blue:'
+        ':blue:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram neobsazenosti',
+        'japonština',
+        'neobsazenost',
+        'neobsazený',
+        'prázdný',
+        'štítek s japonským znakem „volno“',
+        'volno',
+        'volný'
     ],
     '㊗️': [
         'Japonský podpis znamená gratulace',
         'Blahopřejeme obehraný nápad',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'blahopřání',
+        'blahopřejeme',
+        'gratulace',
+        'gratulovat',
+        'ideogram',
+        'japonský',
+        'japonský kruhový ideogram gratulace',
+        'japonština',
+        'štěstí',
+        'štítek s japonským znakem „blahopřání“'
     ],
     '㊙️': [
         'Obkrojené tajemství Myšlenky',
         ':japanese_secret:',
         'Japonský podpis tajný klíč',
         'Tajný klíč',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japonský',
+        'japonský kruhový ideogram tajemství',
+        'japonština',
+        'štítek s japonským znakem „tajné“',
+        'tajemství',
+        'utajení'
     ],
     '🈺': [
         'Japonský podpis znamená Open for Business',
@@ -5361,7 +12886,15 @@ emojis_language[lang][5] = {
         ':japanese_open_for_business:',
         'Práce',
         '営',
-        ':orange:'
+        ':orange:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram otevřenosti',
+        'japonština',
+        'otevřeno',
+        'provozní doba',
+        'štítek s japonským znakem „otevřeno“',
+        'v provozu'
     ],
     '🈵': [
         'Japonská značka Full; bez vacancy',
@@ -5369,17 +12902,43 @@ emojis_language[lang][5] = {
         ':japanese_full:',
         'Plné',
         '満',
-        ':red:'
+        ':red:',
+        'ideogram',
+        'japonský',
+        'japonský čtvercový ideogram obsazenosti',
+        'japonština',
+        'obsazeno',
+        'plno',
+        'plnost',
+        'štítek s japonským znakem „obsazeno“',
+        'žádná volná',
+        'žádné volné'
     ],
     '🔘': [
         'Přepínač',
-        ':radio_button:'
+        ':radio_button:',
+        'geometrický',
+        'geometrie',
+        'knoflík',
+        'kruh',
+        'kulaté',
+        'obrys',
+        'přepínací',
+        'rádio',
+        'tlačítko'
     ],
     '🛑': [
         'Zastavit značku',
         ':stop_sign:',
         'Oktagonální cedule',
-        ':red:'
+        ':red:',
+        'jednosměrka',
+        'osmiúhelník',
+        'stop',
+        'stopka',
+        'zákaz',
+        'zastavit',
+        'značka'
     ],
     '⚕️': [
         'Zdravotní symbol',
@@ -5387,29 +12946,58 @@ emojis_language[lang][5] = {
         'Aesculapius',
         'Asklepios',
         'Asclepius',
-        'Zaměstnanci Aesculapius'
+        'Zaměstnanci Aesculapius',
+        'aesculap',
+        'aesculapova',
+        'aeskulap',
+        'aeskulapova',
+        'Asklépios',
+        'doktor',
+        'eskulap',
+        'eskulapova',
+        'farmacie',
+        'hůl',
+        'lékař',
+        'lékárna',
+        'lékárník',
+        'lékařství',
+        'medicína',
+        'nemocnice',
+        'znak medicíny'
     ],
     '🛗': [
         'Výtah',
         ':elevator:',
         ':lift:',
-        'Zvednout'
+        'Zvednout',
+        'přístup',
+        'stroj',
+        'usnadnění',
+        'vyjet',
+        'zdvihat',
+        'zdviž'
     ],
     '⚧️': [
         'Transgenový symbol',
-        ':transgender_sign:'
+        ':transgender_sign:',
+        'symbol pro transgender osoby',
+        'transgender'
     ],
     '♂️': [
         'Mužská cedule',
         ':male_sign:',
         'Symbol mužů',
-        'Symbol Mars'
+        'Symbol Mars',
+        'muž',
+        'symbol mužského pohlaví'
     ],
     '♀️': [
         'Ženská tabule',
         ':female_sign:',
         'Ženský symbol',
-        'Venus Symbol'
+        'Venus Symbol',
+        'symbol ženského pohlaví',
+        'žena'
     ]
 };
 /*food and drinks*/
@@ -5417,53 +13005,117 @@ emojis_language[lang][6] = {
     '🍇': [
         'Hrozny stolní',
         ':grapes:',
-        'Hrozny stolní',
-        ':purple:'
+        ':purple:',
+        'červené hrozny',
+        'Dionýsos',
+        'hrozen',
+        'hroznové víno',
+        'hrozny',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'víno'
     ],
     '🍈': [
         'Melouny cukrové',
         ':melon:',
         'Cantaloupe',
         'medovice',
-        'Muškátový meloun'
+        'Muškátový meloun',
+        'ananasový meloun',
+        'cukrový meloun',
+        'jídlo',
+        'meloun',
+        'ovoce',
+        'rostlina',
+        'žlutý meloun'
     ],
     '🍉': [
         'Melouny vodní',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'červený',
+        'jídlo',
+        'meloun',
+        'ovoce',
+        'rostlina',
+        'vodní'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandarinka',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'citrus',
+        'jídlo',
+        'oranžová',
+        'ovoce',
+        'pomeranč',
+        'rostlina',
+        'vitamin C',
+        'vitamín C'
     ],
     '🍋': [
         'Citrusové plody',
         ':lemon:',
         'Citrony',
-        ':yellow:'
+        ':yellow:',
+        'citron',
+        'citrón',
+        'citrus',
+        'jídlo',
+        'kyselý',
+        'ovoce',
+        'rostlina',
+        'žlutý citron'
     ],
     '🍌': [
         'Banán',
         ':banana:',
         'Kostřava luční',
-        ':yellow:'
+        ':yellow:',
+        'draslík',
+        'jídlo',
+        'ovoce',
+        'rostlina'
     ],
     '🍍': [
         'Anona ostnitá (guanabana)',
-        ':pineapple:'
+        ':pineapple:',
+        'ananas',
+        'jídlo',
+        'ovoce',
+        'Piña Colada',
+        'rostlina',
+        'tropický'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'jídlo',
+        'mangovník',
+        'mangový',
+        'ovoce',
+        'tropické',
+        'tropický'
     ],
     '🍎': [
         'Červené jablko',
         ':red_apple:',
         ':apple:',
         'Červené Delicious jablko',
-        ':red:'
+        ':red:',
+        'červená',
+        'jablko',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'strava',
+        'zdravá strava',
+        'zdraví',
+        'zdravý',
+        'životospráva',
+        'zralý'
     ],
     '🍏': [
         'Zelené jablko',
@@ -5471,11 +13123,23 @@ emojis_language[lang][6] = {
         ':apple:',
         'Zlaté Delicious Apple',
         'Jablko Granny Smith',
-        ':green:'
+        ':green:',
+        'jablíčko',
+        'jablko',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'zelená'
     ],
     '🍐': [
         'Hrušky',
-        ':pear:'
+        ':pear:',
+        'hruška',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'sad',
+        'zahrada'
     ],
     '🍑': [
         'Okoun',
@@ -5483,42 +13147,82 @@ emojis_language[lang][6] = {
         'Spodní',
         'Koberce',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'broskev',
+        'jídlo',
+        'meruňka',
+        'ovoce',
+        'rostlina'
     ],
     '🍒': [
         'Hrozny stolní',
         ':cherry:',
         'Třešně',
         'Divoký Cherry',
-        ':red:'
+        ':red:',
+        'červená',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'třešeň',
+        'třešinky',
+        'višně'
     ],
     '🍓': [
         'Jahodník',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'jahoda',
+        'jídlo',
+        'ovoce',
+        'rostlina',
+        'zahrada'
     ],
     '🥝': [
         'Kvajávy, manga a mangostany',
         ':kiwi:',
         'Anona ostnitá',
         'Ostružiny ostružiníku ježiníku',
-        'Ostružiny ostružiníku ježiníku',
-        ':green:'
+        ':green:',
+        'jídlo',
+        'kivi',
+        'kiwi',
+        'ovoce'
     ],
     '🍅': [
         'Rajčata',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'červená',
+        'jídlo',
+        'kečup',
+        'ovoce',
+        'rajče',
+        'rajské jablíčko',
+        'rostlina',
+        'zelenina'
     ],
     '🥥': [
         'Kokosové ořechy',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'jídlo',
+        'kokos',
+        'kokosová palma',
+        'kokosový ořech',
+        'ořech',
+        'palma',
+        'piňa colada',
+        'Piña Colada',
+        'piňakoláda'
     ],
     '🥑': [
         'Avokádo',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'guacamole',
+        'jídlo',
+        'ovoce'
     ],
     '🍆': [
         'Vaječný albumin',
@@ -5527,40 +13231,89 @@ emojis_language[lang][6] = {
         'Aubergine',
         'Fallic',
         'Fialová rostlina',
-        ':purple:'
+        ':purple:',
+        'baklažán',
+        'jídlo',
+        'lilek',
+        'rostlina',
+        'záhrada',
+        'zelenina'
     ],
     '🥔': [
         'Brambory',
         ':potato:',
         'Pečené brambory',
-        'Idaho brambor'
+        'Idaho brambor',
+        'brambor',
+        'brambora',
+        'hlad',
+        'jídlo',
+        'lilek brambor',
+        'zahrada',
+        'zelenina'
     ],
     '🥕': [
         'Cukrová třtina',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'jídlo',
+        'karotka',
+        'kořenová zelenina',
+        'mrkev',
+        'mrkvička',
+        'zahrada',
+        'zelenina'
     ],
     '🌽': [
         'Zrna kukuřice',
         ':ear_of_corn:',
         'Kukuřice',
         'Kukuřice na Cob',
-        'Kukuřice',
-        'Zrna kukuřice'
+        'farma',
+        'jídlo',
+        'klas',
+        'kukuřičný klas',
+        'obilí',
+        'plodiny',
+        'rostlina',
+        'sklizeň',
+        'úroda',
+        'zrno'
     ],
     '🌶️': [
         'Horký Pepper',
         ':hot_pepper:',
         'Chile Pepper',
         'Pomocný',
-        ':red:'
+        ':red:',
+        'chilli',
+        'čili',
+        'feferonka',
+        'jídlo',
+        'kořeněný',
+        'koření',
+        'ostrý',
+        'pálivý',
+        'paprička',
+        'paprika',
+        'pikantní',
+        'rostlina'
     ],
     '🥒': [
         'Okurky salátové',
         ':cucumber:',
         'Celer řapíkatý',
         'Sklon',
-        ':green:'
+        ':green:',
+        'jídlo',
+        'kvašáky',
+        'kyselá',
+        'nakládačka',
+        'nakládaná',
+        'nakládané okurky',
+        'okurek',
+        'okurka',
+        'zelenina'
     ],
     '🥬': [
         'Zelená listová',
@@ -5570,85 +13323,222 @@ emojis_language[lang][6] = {
         'Cos Lettuce',
         'Římský salát',
         'Zelí hlávkové',
-        ':green:'
+        ':green:',
+        'bok čoj',
+        'čínské',
+        'jídlo',
+        'kadeřávek',
+        'kapusta',
+        'listová zelenina',
+        'pak čoj',
+        'salát',
+        'salátové listy',
+        'zelenina',
+        'zelený',
+        'zelí'
     ],
     '🥦': [
         'Celer bulvový',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'brokolice',
+        'brukev',
+        'brukev zelná',
+        'jídlo',
+        'kapusta',
+        'rostlina',
+        'zahrada',
+        'zelenina'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Limeta',
         ':lime:',
-        ':green:'
+        ':green:',
+        'citrus',
+        'kyselý',
+        'limetka',
+        'limetková šťáva',
+        'limetkový koláč',
+        'margarita',
+        'mojito',
+        'ovoce',
+        'salsa',
+        'tequila',
+        'tropické'
+    ],
+    '🫜': [
+        'Kořenová zelenina',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'jídlo',
+        'kořen',
+        'ředkvička',
+        'řepa',
+        'salát',
+        'tuřín',
+        'vegetariánské',
+        'zahrada',
+        'zelenina'
     ],
     '🍄': [
         'Houby',
         ':mushroom:',
         'Střih',
-        'Toadstool'
+        'Toadstool',
+        'houba',
+        'hřib',
+        'hříbek',
+        'jedovatá',
+        'jedovatý',
+        'muchomůrka'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Hnědá houba',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'houba',
+        'houbařit',
+        'houbová',
+        'hříbek',
+        'jídlo',
+        'les',
+        'portobello',
+        'příroda',
+        'sbírat houby',
+        'shiitake',
+        'zelenina'
     ],
     '🥜': [
-        'Peanuts',
+        'Arašídy',
         ':peanuts:',
         'Ořechy, podzemnice olejná (arašídy)',
-        ':brown:'
+        ':brown:',
+        'arašíd',
+        'burák',
+        'burský',
+        'burský oříšek',
+        'jídlo',
+        'lusk',
+        'olejná',
+        'ořech',
+        'podzemnice'
     ],
     '🌰': [
         'Mišpule japonská',
         ':chestnut:',
         'Kukuřice',
         'Ořez',
-        ':brown:'
+        ':brown:',
+        'jídlo',
+        'kaštan',
+        'kaštanový',
+        'rostlina'
     ],
     '🍞': [
         'Chléb',
         ':bread:',
         'Lístek z chleba',
-        ':brown:'
+        ':brown:',
+        'bochník',
+        'chleba',
+        'jídlo',
+        'karbohydráty',
+        'moučný',
+        'obilí',
+        'obilniny',
+        'obiloviny',
+        'pecen',
+        'pšenice',
+        'restaurace',
+        'sacharidy',
+        'toast',
+        'toastový chleba'
     ],
     '🥐': [
         'Croissant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'francouzské',
+        'francouzský',
+        'jídlo',
+        'kroasant',
+        'loupáček',
+        'loupák',
+        'pečivo',
+        'rohlík'
     ],
     '🥖': [
         'Baguette chléb',
         ':baguette_bread:',
         'Francouzský chléb',
         'Baguette',
-        ':brown:'
+        ':brown:',
+        'bageta',
+        'francouzské',
+        'jídlo',
+        'pečivo',
+        'veka'
     ],
     '🥨': [
-        'Pretzel',
+        'Preclík',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'jídlo',
+        'kroucené',
+        'pečivo',
+        'zakroucený',
+        'zamotaný'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'bejgl',
+        'chléb',
+        'chleba',
+        'houska',
+        'namazat',
+        'pečivo',
+        'pekárna',
+        'pomazánka',
+        'snídaně'
     ],
     '🥞': [
         'Pancéry',
         ':pancakes:',
         'Kre<unk> pes',
         'Hotcake',
-        ':yellow:'
+        ':yellow:',
+        'javorový sirup',
+        'jídlo',
+        'lívance',
+        'lívanec',
+        'máslo',
+        'palačinky',
+        'sirup',
+        'snídaně'
     ],
     '🧀': [
         'Sýry - klín',
         ':cheese_wedge:',
         'Sýr',
-        ':yellow:'
+        ':yellow:',
+        'ementál',
+        'jídlo',
+        'klínek sýra',
+        'kousek sýra',
+        'sýrový'
     ],
     '🍖': [
         'Maso na kostě',
@@ -5656,33 +13546,79 @@ emojis_language[lang][6] = {
         'BBQ',
         'Barbecue',
         'Maso Mangy',
-        ':red:'
+        ':red:',
+        'hlad',
+        'jídlo',
+        'kost',
+        'kýta',
+        'maso',
+        'maso na kosti'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Kuřecí stehýnko',
         ':poultry_leg:',
         'Buben',
         'Krůtí noha',
-        ':red:'
+        ':red:',
+        'drůbež',
+        'hladový',
+        'husa',
+        'jídlo',
+        'kachna',
+        'kost',
+        'krocan',
+        'kuře',
+        'kýta',
+        'noha',
+        'stehno'
     ],
     '🥩': [
         'Řezy masa',
         ':cut_of_meat:',
         'Maso',
         'Steak',
-        ':red:'
+        ':red:',
+        'červené maso',
+        'flákota',
+        'hovězí',
+        'jehněčí',
+        'jídlo',
+        'kotleta',
+        'krvavý',
+        'kus masa',
+        'plátek masa',
+        'řízek',
+        'vepřová kotleta',
+        'vepřové',
+        'žebírko'
     ],
     '🥓': [
         'Svalovina',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'bůček',
+        'jídlo',
+        'maso',
+        'sádlo',
+        'slanina',
+        'smažený',
+        'tučný'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Cheeburger'
+        'Cheeburger',
+        'burgr',
+        'cheeseburger',
+        'fast food',
+        'fastfood',
+        'hamburgr',
+        'hladový',
+        'jídlo',
+        'jíst',
+        'rychlé občerstvení'
     ],
     '🍟': [
         'Francouzský rám',
@@ -5690,34 +13626,80 @@ emojis_language[lang][6] = {
         'Chipy',
         'Okraje',
         'McDonalds Fries',
-        ':yellow:'
+        ':yellow:',
+        'bramborové',
+        'brambory',
+        'fastfood',
+        'hranolky',
+        'jídlo',
+        'pomfritky',
+        'pomfrity',
+        'rychlé občerstvení'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni',
-        'Pizza',
-        ':red:'
+        ':red:',
+        'díl',
+        'dílek',
+        'hladový',
+        'jídlo',
+        'klínek',
+        'kousek',
+        'salám',
+        'salámová',
+        'sýr',
+        'sýrová'
     ],
     '🌭': [
         'Horký pes',
         ':hot_dog:',
         'Párka',
         'Uzenka',
-        ':red:'
+        ':red:',
+        'hořčice',
+        'hot dog',
+        'hotdog',
+        'jídlo',
+        'kečup',
+        'klobása',
+        'párek',
+        'párek v rohlíku'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Sendvič',
+        ':sandwich:',
+        'chleba',
+        'jídlo',
+        'sandwich',
+        'svačina',
+        'toast',
+        'toust'
     ],
     '🌮': [
         'Tako',
-        ':taco:'
+        ':taco:',
+        'jídlo',
+        'mexická kuchyně',
+        'mexické',
+        'placka',
+        'taco',
+        'tacos'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Zalomit'
+        'Zalomit',
+        'burito',
+        'burritos',
+        'jídlo',
+        'mexická',
+        'mexická kuchyně',
+        'mexické',
+        'rolka',
+        'tortilla',
+        'wrap'
     ],
     '🥙': [
         'Nadívaný chléb',
@@ -5725,226 +13707,587 @@ emojis_language[lang][6] = {
         'Doner Kebab',
         'Gyro',
         'Šavárna',
-        'Pita Sandwich'
+        'Pita Sandwich',
+        'chlebová placka',
+        'falafel',
+        'gyros',
+        'jídlo',
+        'kebab',
+        'plněná pita',
+        'plněný',
+        'sendvič'
     ],
     '🍳': [
         'Vaření',
         ':cooking:',
         'Snídaně',
         'Smažené vejce',
-        'Smaž'
+        'Smaž',
+        'jídlo',
+        'pánev',
+        'restaurace',
+        'smažení',
+        'smažit',
+        'vajíčko',
+        'vejce',
+        'vejce na pánvi',
+        'volské oko'
     ],
     '🥘': [
-        'Shallow Pan of Food',
+        'Mělký rendlík s jídlem',
         ':shallow_pan_of_food:',
         'Paella',
-        'Jídelní miska'
+        'Jídelní miska',
+        'jídlo',
+        'kastrol',
+        'mělká pánev',
+        'mělký',
+        'pánev',
+        'pánev s jídlem',
+        'plody moře',
+        'zapečené jídlo'
     ],
     '🍲': [
         'Nádoba na jídlo',
         ':pot_of_food:',
         'Káva jídla',
         'polévka',
-        'Plemenné'
+        'Plemenné',
+        'dušené jídlo',
+        'guláš',
+        'hrnec',
+        'hrnec jídla',
+        'jídlo',
+        'kouřící',
+        'vývar'
     ],
     '🥣': [
         'Bowl s lžíkem',
         ':bowl_with_spoon:',
-        'Kukuřice'
+        'Kukuřice',
+        'cereálie',
+        'cornflakes',
+        'jídlo',
+        'kaše',
+        'kornflejks',
+        'kornflejky',
+        'krupičná',
+        'kukuřičné',
+        'lupínky',
+        'miska se lžící',
+        'muesli',
+        'musli',
+        'müsli',
+        'ovesná',
+        'polévka',
+        'snídaně'
     ],
     '🥗': [
         'Zelený salát',
         ':green_salad:',
         'Salát',
-        ':green:'
+        ':green:',
+        'jídlo',
+        'listová zelenina',
+        'okurek',
+        'rajče',
+        'zdraví',
+        'zdravý',
+        'zelený'
     ],
     '🍿': [
         'Kukuřice cukrová',
         ':popcorn:',
-        'Plísková kukuřice'
+        'Plísková kukuřice',
+        'fastfood',
+        'film',
+        'jídlo',
+        'kino',
+        'popcorn',
+        'popkorn',
+        'pražená kukuřice',
+        'pukance',
+        'pukánky'
     ],
     '🧂': [
         'Sůl',
         ':salt:',
         'Sůl třepač',
-        ':white:'
+        ':white:',
+        'chuť',
+        'dochucovadlo',
+        'jídlo',
+        'koření',
+        'kořenit',
+        'ochutit',
+        'posolit',
+        'přísada',
+        'slánka',
+        'slaný',
+        'solnička'
     ],
     '🥫': [
         'Jídlo v konzervě',
         ':canned_food:',
         'Jídlo',
         'Měděný plech',
-        'Odtučněné jídlo'
+        'Odtučněné jídlo',
+        'jídlo v plechovce',
+        'konzerva',
+        'konzervované potraviny',
+        'plechovka'
     ],
     '🍱': [
         'Bento krabice',
         ':bento_box:',
-        'Oběd'
+        'Oběd',
+        'bento',
+        'japonský',
+        'jídlo',
+        'krabička',
+        'krabička bentó',
+        'rýže',
+        'sashimi',
+        'sushi'
     ],
     '🍘': [
         'Rýžová prasklina',
         ':rice_cracker:',
-        'Krabice'
+        'Krabice',
+        'japonská směs',
+        'jídlo',
+        'keks',
+        'krekr',
+        'křupka',
+        'mořská řasa',
+        'rýže',
+        'rýžová sušenka',
+        'suchar',
+        'sušenka'
     ],
     '🍙': [
         'Rýžová koule',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'japonská',
+        'japonský',
+        'jídlo',
+        'kulička',
+        'rýže',
+        'rýžová',
+        'trojúhelník'
     ],
     '🍚': [
         'Vařená rýže',
         ':cooked_rice:',
-        'Vařená rýže',
         'Rýže',
         'Řepka z rýže',
-        'Loupaná rýže'
+        'Loupaná rýže',
+        'hlad',
+        'jídlo',
+        'miska ryže',
+        'uvařená',
+        'vařený'
     ],
     '🍛': [
         'Semena řepky olejky',
         ':curry_rice:',
         'Cukrová třtina',
         'Indické jídlo',
-        'Cukrová řepa a rýže'
+        'Cukrová řepa a rýže',
+        'curry',
+        'jídlo',
+        'kari',
+        'karí',
+        'kari s rýží',
+        'rýže'
     ],
     '🍜': [
         'Steamovací luk',
         ':steaming_bowl:',
         'Nudle',
         'Nudle s Chopsticky',
-        'Nádoba'
+        'Nádoba',
+        'jídelní hůlky',
+        'jídlo',
+        'kouřící',
+        'miska',
+        'miska nudlí',
+        'pára',
+        'pho',
+        'polévka',
+        'ramen'
     ],
     '🍝': [
-        'Spaghetti',
+        'Špagety',
         ':spaghetti:',
-        'Těstoviny'
+        'Těstoviny',
+        'boloňské špagety',
+        'italská kuchyně',
+        'italský',
+        'jídlo',
+        'masové kuličky',
+        'rajská omáčka',
+        'restaurace'
     ],
     '🍠': [
         'Pražená sladká brambor',
         ':roasted_sweet_potato:',
         'Sladká brambora',
-        'Yam'
+        'Yam',
+        'batát',
+        'brambora',
+        'jam',
+        'jídlo',
+        'opékaný',
+        'sladký'
     ],
     '🍢': [
         'Odrůda',
         ':oden:',
         'Kebab',
-        'Skewer'
+        'Skewer',
+        'japonský',
+        'jídlo',
+        'mořské plody',
+        'oden',
+        'plody moře',
+        'restaurace',
+        'špejle',
+        'špíz',
+        'tyčka'
     ],
     '🍣': [
-        'Sushi',
+        'Suši',
         ':sushi:',
         'Sashimi',
         'Mořské dřevo',
-        ':pink:'
+        ':pink:',
+        'hlad',
+        'japonský',
+        'jídlo',
+        'losos',
+        'nigiri',
+        'rýže',
+        'sushi',
+        'tuňák'
     ],
     '🍤': [
         'Smažené krevety',
         ':fried_shrimp:',
         'Smažená koruna',
-        'Krevetka severní'
+        'Krevetka severní',
+        'garnát',
+        'jídlo',
+        'kreveta',
+        'smažená kreveta',
+        'smažené',
+        'smažený',
+        'tempura'
     ],
     '🍥': [
         'Rybí koláč s vířkem',
         ':fish_cake_with_swirl:',
         'Rybí koláč',
-        'Pink Swirl'
+        'Pink Swirl',
+        'dort',
+        'jídlo',
+        'koláček',
+        'restaurace',
+        'ryba',
+        'rybí karbanátek',
+        'rybí koláček',
+        'rybí koláček se spirálkou',
+        'rýžový',
+        'spirála',
+        'surimi'
     ],
     '🥮': [
         'Měsíční dort',
         ':moon_cake:',
-        'Měsíc'
+        'Měsíc',
+        'čínský',
+        'měsíční koláč',
+        'pečivo',
+        'podzim',
+        'podzimní slavnosti',
+        'svátek',
+        'yuèbǐng'
     ],
     '🍡': [
         'Dango',
         ':dango:',
         'Pák deessertu',
-        'Růžové bílé zelené koule'
+        'Růžové bílé zelené koule',
+        'dezert',
+        'japonský',
+        'jídlo',
+        'knedlíček',
+        'rýžový knedlík',
+        'sladkost',
+        'sladký',
+        'špejle',
+        'tyčka',
+        'zákusek'
     ],
     '🥟': [
         'Zmrznutí',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'čínský knedlíček',
+        'dim sum',
+        'džiaozi',
+        'gjózu',
+        'gyoza',
+        'jiaozi',
+        'jídlo',
+        'knedlíček',
+        'knedlík',
+        'pelmeň',
+        'pelmeně',
+        'piroh',
+        'pirohy',
+        'pirožky',
+        'plněný knedlík',
+        'taštička',
+        'tortellini',
+        'wonton'
     ],
     '🥠': [
-        'Fortune Cookie',
-        ':fortune_cookie:'
+        'Čínský koláček štěstí',
+        ':fortune_cookie:',
+        'budoucnost',
+        'čínský koláček',
+        'jídlo',
+        'koláček štěstí',
+        'předpověď',
+        'proroctví',
+        'sušenka štěstí',
+        'věštba',
+        'věštění budoucnosti'
     ],
     '🥡': [
         'Snímací krabice',
         ':takeout_box:',
         'Čínská potravinová schránka',
-        'Oyster Pail'
+        'Oyster Pail',
+        'dovážka jídla',
+        'jídelní hůlky',
+        'jídlo',
+        'jídlo do domu',
+        'krabice na jídlo',
+        'krabice s jídlem',
+        'krabička',
+        'krabička na jídlo',
+        'papírová krabička',
+        'rozvoz jídla',
+        'rýže'
     ],
     '🍦': [
         'Měkká ledová smetana',
         ':soft_ice_cream:',
         'Whippy',
-        'Měkký Serve'
+        'Měkký Serve',
+        'cukrovinka',
+        'dezert',
+        'jemný',
+        'jídlo',
+        'kornout',
+        'kornoutek',
+        'krémová zmrzlina',
+        'sladkost',
+        'sladký',
+        'točená zmrzlina',
+        'zákusek',
+        'zmrzlina',
+        'zmrzlina v kornoutku'
     ],
     '🍧': [
         'bubble raider',
         ':shaved_ice:',
-        'Sněhový kámen'
+        'Sněhový kámen',
+        'cukrovinka',
+        'dezert',
+        'dřeň',
+        'jídlo',
+        'led',
+        'ledová tříšť',
+        'osvěžující',
+        'restaurace',
+        'sladkost',
+        'sladký',
+        'tříšť',
+        'zákusek',
+        'zmrzlina',
+        'zmrzlinový pohár'
     ],
     '🍨': [
         'Zmrzlina',
         ':ice_cream:',
         'Bowl ledové smetany',
-        'Dezerty'
+        'Dezerty',
+        'cukrovinka',
+        'dezert',
+        'jídlo',
+        'kopeček zmrzliny',
+        'kopečková zmrzlina',
+        'pohár',
+        'restaurace',
+        'sladkost',
+        'sladký',
+        'zákusek',
+        'zmrzlinový'
     ],
     '🍩': [
         'Koberec',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'americká',
+        'cukrovinka',
+        'dezert',
+        'jídlo',
+        'kobliha',
+        'koblížek',
+        'pečivo',
+        'sladkost',
+        'sladký',
+        'zákusek'
     ],
     '🍪': [
-        'Cookie',
+        'Koláček',
         ':cookie:',
         'Sušenky',
         'Čokoládová Chip cookie',
-        ':brown:'
+        ':brown:',
+        'cookie',
+        'cukrovinka',
+        'dezert',
+        'jídlo',
+        'moučník',
+        'sladkost',
+        'sladký',
+        'sušenka',
+        'sušenka s čokoládou',
+        'zákusek'
     ],
     '🎂': [
         'Narozeninský dort',
         ':birthday_cake:',
         'Narozeniny',
         'Dort',
-        'Koláč s svíčky'
+        'Koláč s svíčky',
+        'cukrovinka',
+        'dezert',
+        'jídlo',
+        'moučník',
+        'narozeninový dort',
+        'oslava',
+        'sladké pečivo',
+        'sladkost',
+        'sladký',
+        'svíčky',
+        'zákusek'
     ],
     '🍰': [
-        'Shortcake',
+        'Dortový řez',
         ':shortcake:',
         'Dort',
         'Kus koláče',
-        'Jahodový Shortcake'
+        'Jahodový Shortcake',
+        'cukrovinka',
+        'dezert',
+        'dílek dortu',
+        'jahodový',
+        'jídlo',
+        'kousek',
+        'kousek dortu',
+        'moučník',
+        'piškot',
+        'sladké pečivo',
+        'sladkost',
+        'sladký',
+        'zákusek'
     ],
     '🧁': [
-        'Cupcake',
+        'Košíček',
         ':cupcake:',
-        'Fairy Cake'
+        'Fairy Cake',
+        'cukr',
+        'cukroví',
+        'cupcake',
+        'dezert',
+        'dobrota',
+        'dortík',
+        'moučník',
+        'muffin',
+        'pečivo',
+        'pekárna',
+        'pochoutka',
+        'poleva',
+        'sladkost',
+        'sladký',
+        'zákusek'
     ],
     '🥧': [
         'Koláč',
-        ':pie:'
+        ':pie:',
+        'dýňový koláč',
+        'jablečný koláč',
+        'jídlo',
+        'kus koláče',
+        'maso',
+        'náplň',
+        'ovoce',
+        'páj',
+        'pečivo',
+        'pie',
+        'plněný koláč'
     ],
     '🍫': [
         'Čokoládová cihla',
         ':chocolate_bar:',
         'Cukrová cihla',
         'Čokoláda',
-        ':brown:'
+        ':brown:',
+        'cukrovinka',
+        'dobrota',
+        'jídlo',
+        'mlsat',
+        'sladkost',
+        'sladký',
+        'tabulka',
+        'tabulka čokolády'
     ],
     '🍬': [
         'Cukr',
         ':candy:',
         'Zcela',
-        'Sladké'
+        'Sladké',
+        'bonbon',
+        'bonbón',
+        'cukrátko',
+        'cukrovinka',
+        'jídlo',
+        'mlsat',
+        'mlsný',
+        'obal',
+        'sladkost',
+        'sladký',
+        'zubní kaz'
     ],
     '🍭': [
-        'Lollipop',
+        'Lízátko',
         ':lollipop:',
-        'Úspěch'
+        'Úspěch',
+        'cukrovinka',
+        'dezert',
+        'dobrota',
+        'jídlo',
+        'mlsat',
+        'sladkost',
+        'sladký',
+        'špejle'
     ],
     '🍮': [
         'Přizpůsobit',
@@ -5952,25 +14295,65 @@ emojis_language[lang][6] = {
         'Creme Caramel',
         'Dezerty',
         'Plavidlo',
-        'Pudding'
+        'Pudding',
+        'dezert',
+        'jídlo',
+        'karamelový pudink',
+        'puding',
+        'pudink',
+        'sladkost',
+        'sladký',
+        'vanilkový pudink',
+        'zákusek'
     ],
     '🍯': [
         'Med stojan',
         ':honey_pot:',
         'Med',
         'Nádoba',
-        ':yellow:'
+        ':yellow:',
+        'džbán',
+        'džbán medu',
+        'jídlo',
+        'medvěd',
+        'medvídek Pú',
+        'mlsný',
+        'sklenice',
+        'sklenice medu',
+        'sladkost',
+        'sladký',
+        'včela'
     ],
     '🍼': [
         'Lahve na malé děti',
         ':baby_bottle:',
-        'Krmení lahví'
+        'Krmení lahví',
+        'dítě',
+        'kojenec',
+        'kojenecká láhev',
+        'lahev',
+        'láhev',
+        'miminko',
+        'mimino',
+        'mléko',
+        'nápoj',
+        'narození',
+        'nemluvně',
+        'novorozeně',
+        'nutrilon',
+        'pití',
+        'porod',
+        'sunar'
     ],
     '🥛': [
         'Skleněné mléko',
         ':glass_of_milk:',
         'Mléko',
-        ':white:'
+        ':white:',
+        'nápoj',
+        'pití',
+        'sklenice',
+        'sklenice mléka'
     ],
     '☕': [
         'Žhavý nápoj',
@@ -5978,7 +14361,21 @@ emojis_language[lang][6] = {
         'Káva',
         'Espresso',
         'Horká čokoláda',
-        'Celer řapíkatý'
+        'Celer řapíkatý',
+        'čaj',
+        'horký',
+        'kafčo',
+        'kafe',
+        'kafíčko',
+        'kavárna',
+        'kofein',
+        'kouřící',
+        'nápoj',
+        'pára',
+        'pití',
+        'ráno',
+        'Starbucks',
+        'teplý nápoj'
     ],
     '🍵': [
         'Teacup bez rukojeti',
@@ -5986,60 +14383,162 @@ emojis_language[lang][6] = {
         'Zelený čaj',
         'Matcha',
         'Matcha zelená čaj',
-        ':green:'
+        ':green:',
+        'čaj',
+        'čajový šálek',
+        'nápoj',
+        'oolong',
+        'pít',
+        'pití',
+        'šálek',
+        'šálek bez ouška'
     ],
     '🍶': [
-        'Sake',
+        'Saké',
         ':sake:',
         'Láhev',
         'Rýžové víno',
-        'Sázková lahve a pohár'
+        'Sázková lahve a pohár',
+        'bar',
+        'džbánek',
+        'japonský',
+        'karafa',
+        'lahev',
+        'nápoj',
+        'pití',
+        'restaurace',
+        'šálek'
     ],
     '🍾': [
         'Lahve s vyskakovacím korkem',
         ':champagne:',
         'Oslavení',
         'Champagne',
-        'Šumivé víno'
+        'Šumivé víno',
+        'alkohol',
+        'bar',
+        'bouchnout šampaňské',
+        'korek',
+        'lahev',
+        'láhev',
+        'láhev sektu',
+        'nápoj',
+        'pití',
+        'přípitek',
+        'šampaňské',
+        'šáňo',
+        'sekt',
+        'špunt',
+        'zátka'
     ],
     '🍷': [
         'Víno',
         ':wine_glass:',
         'Alkohol',
         'Červené víno',
-        'Víno'
+        'bar',
+        'chlast',
+        'klub',
+        'nápoj',
+        'pití',
+        'restaurace',
+        'sklenice',
+        'sklenička vína',
+        'sklípek',
+        'sklo',
+        'vinárna',
+        'vinný sklípek'
     ],
     '🍸': [
         'Koktejlové sklo',
         ':cocktail_glass:',
         'Koktejl',
-        'Martinština'
+        'Martinština',
+        'alkohol',
+        'bar',
+        'drink',
+        'klub',
+        'koktejlová sklenička',
+        'martini',
+        'nápoj',
+        'oliva',
+        'pití',
+        'sklenice',
+        'sklo'
     ],
     '🍹': [
         'Tropický nápoj',
         ':tropical_drink:',
         'Ovocný oběd',
-        'Tiki pití'
+        'Tiki pití',
+        'alkohol',
+        'bar',
+        'drink',
+        'koktejl',
+        'Mai Tai',
+        'nápoj',
+        'opilý',
+        'párty',
+        'pití',
+        'tropický',
+        'večírek'
     ],
     '🍺': [
         'Pivo',
         ':beer_mug:',
-        'Pivo',
-        'Pivo',
-        ':yellow:'
+        ':yellow:',
+        'alkohol',
+        'bar',
+        'krýgl',
+        'nápoj',
+        'Oktoberfest',
+        'pinta',
+        'pití',
+        'pivní půllitr',
+        'půllitr',
+        'půllitr piva',
+        'sklenice',
+        'světlé pivo'
     ],
     '🍻': [
         'Klinická piva',
         ':clinking_beer_mugs:',
         'Pivovary',
-        'Zdraví'
+        'Zdraví',
+        'alkohol',
+        'bar',
+        'chlast',
+        'cinkající půllitry piva',
+        'cinkání',
+        'do dna',
+        'na zdraví',
+        'nápoj',
+        'pití',
+        'pivo',
+        'přípitek',
+        'přiťuknutí',
+        'přiťuknutí pivem',
+        'půllitr',
+        'sklenice'
     ],
     '🥂': [
         'Klinická brýle',
         ':clinking_glasses:',
         'Oslavení',
         'Šampaňské brýle',
-        'Zdraví'
+        'Zdraví',
+        'cinkající sklenice',
+        'cinkání',
+        'nápoj',
+        'oslava',
+        'oslavovat',
+        'pití',
+        'přípitek',
+        'přiťuknutí',
+        'šampáňo',
+        'šampaňské',
+        'sekt',
+        'sklenice'
     ],
     '🥃': [
         'Tumbler sklo',
@@ -6048,7 +14547,16 @@ emojis_language[lang][6] = {
         'Tekuté',
         'Rum',
         'Whisky',
-        'Whisky'
+        'alkohol',
+        'brandy',
+        'koňak',
+        'panák',
+        'sklenice',
+        'sklenice na whisky',
+        'sklenička',
+        'skotská',
+        'tumbler',
+        'whiskey'
     ],
     '🥤': [
         'Cup se sluncem',
@@ -6056,11 +14564,30 @@ emojis_language[lang][6] = {
         'Mléčný shake',
         'Hladký',
         'Soda pop',
-        'Měkké pití'
+        'Měkké pití',
+        'džus',
+        'kelímek s brčkem',
+        'limonáda',
+        'nealko',
+        'nealkoholický nápoj',
+        'pití',
+        'pohárek s brčkem',
+        'sladký',
+        'soda',
+        'sodovka',
+        'voda'
     ],
     '🥢': [
         'S obsahem válců převyšujícím 250 cm3, avšak nepřesahujícím 250 cm3',
-        ':chopsticks:'
+        ':chopsticks:',
+        'čína',
+        'hashi',
+        'haši',
+        'hůlky',
+        'japonsko',
+        'jídelní',
+        'sushi',
+        'tyčinky'
     ],
     '🍽️': [
         'Rozštěpení a nůž s plátem',
@@ -6068,7 +14595,18 @@ emojis_language[lang][6] = {
         'Večeře',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'jíst',
+        'nádobí',
+        'nůž',
+        'oběd',
+        'příbor',
+        'prostřený',
+        'talíř',
+        'talíř a příbor',
+        'talíř s vidličkou a nožem',
+        'vaření',
+        'vidlička'
     ],
     '🍴': [
         'Rozštěpení a nůž',
@@ -6077,99 +14615,274 @@ emojis_language[lang][6] = {
         'Nůž a rozštěpení',
         'Stříbrné výrobky',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hladový',
+        'jídlo',
+        'jíst',
+        'krmit',
+        'mňam',
+        'nádobí',
+        'nůž',
+        'oběd',
+        'pokrm',
+        'příbor',
+        'restaurace',
+        'snídaně',
+        'vaření',
+        'večeře',
+        'vidlička',
+        'vidlička a nůž'
     ],
     '🥄': [
         'Plíč',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'jídlo',
+        'jíst',
+        'lžíce',
+        'lžička',
+        'příbor',
+        'stolování'
     ],
     '🧄': [
         'Celer řapíkatý',
-        ':garlic:'
+        ':garlic:',
+        'aromatický',
+        'česnek',
+        'dochutit',
+        'jídlo',
+        'koření',
+        'ochucování',
+        'příchuť',
+        'zelenina'
     ],
     '🧅': [
         'Cibule',
-        ':onion:'
+        ':onion:',
+        'aromatický',
+        'cibulka',
+        'jídlo',
+        'koření',
+        'ochucování',
+        'příchuť',
+        'zelenina'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Vafle',
+        ':waffle:',
+        'forma',
+        'jídlo',
+        'moučník',
+        'mřížka',
+        'sendvičovač',
+        'snídaně',
+        'vaflovač'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'boby',
+        'cizrna',
+        'cizrnový karbanátek',
+        'jídlo',
+        'karbanátky',
+        'koule',
+        'kuličky',
+        'luštěninová koule'
     ],
     '🧈': [
         'Máslo',
-        ':butter:'
+        ':butter:',
+        'jídlo',
+        'máselnička',
+        'mléčné',
+        'mléčné výrobky',
+        'mlékárenské',
+        'mlékárna',
+        'mlékařské',
+        'mlékařství'
     ],
     '🦪': [
         'Ústřice',
-        ':oyster:'
+        ':oyster:',
+        'jídlo',
+        'perla',
+        'perleť',
+        'potápění'
     ],
     '🧃': [
         'Nápoje',
         ':beverage_box:',
-        'Šťáva z krabice'
+        'Šťáva z krabice',
+        'brčko',
+        'džusík',
+        'fruko',
+        'krabičkové pití',
+        'krabicový džus',
+        'nápoj v krabičce',
+        'nápojová krabice',
+        'pití v krabičce',
+        'pitíčko',
+        'sladký',
+        'slámka'
     ],
     '🧉': [
         'Pitevní nápoj',
         ':mate_drink:',
         'Chimarra<unk> o',
         'Cimarrón',
-        'Jerba Mate'
+        'Jerba Mate',
+        'čaj',
+        'kalabasa',
+        'maté',
+        'nápoj',
+        'pít',
+        'pití'
     ],
     '🫒': [
         'Olivy',
         ':olive:',
-        ':green:'
+        ':green:',
+        'jídlo',
+        'olej',
+        'oliva',
+        'olivový',
+        'ovoce',
+        'plod',
+        'potravina',
+        'snítka',
+        'větvička',
+        'zelený'
     ],
     '🫐': [
         'Tomel viržinský / kaki',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'bobule',
+        'borůvkový',
+        'borůvky',
+        'jídlo',
+        'lesní',
+        'modré',
+        'modrý',
+        'ovoce',
+        'plod',
+        'potravina'
     ],
     '🫑': [
         'Pepř zvonku',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'jídlo',
+        'kapie',
+        'paprika',
+        'potravina',
+        'sladká',
+        'zelená',
+        'zelenina'
     ],
     '🫓': [
         'Bílý chléb',
-        ':flatbread:'
+        ':flatbread:',
+        'arepa',
+        'chlebová placka',
+        'gordita',
+        'jídlo',
+        'lavaš',
+        'naan',
+        'nán',
+        'pita',
+        'potravina',
+        'tortilla',
+        'wrap'
     ],
     '🫔': [
         'Tamálština',
         ':tamale:',
-        'krokodýl'
+        'krokodýl',
+        'jídlo',
+        'mexický',
+        'pamonha',
+        'placka',
+        'potravina',
+        'tamale',
+        'tamales',
+        'wrap'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'čokoládové',
+        'fondy',
+        'jídlo',
+        'lyže',
+        'lyžování',
+        'potravina',
+        'rozteklý',
+        'švýcarské',
+        'švýcarský',
+        'sýr',
+        'sýrové',
+        'tavený'
     ],
     '🧋': [
         'Čaj z bublin',
         ':boba:',
-        'Boba'
+        'Boba',
+        'brčko',
+        'bubble tea',
+        'bublinkový',
+        'čaj',
+        'jídlo',
+        'mléčný',
+        'nápoj',
+        'perličkový',
+        'perličky',
+        'perlivý',
+        'pití',
+        'tapioka'
     ],
     '🧊': [
         'Ledová kostka',
-        ':ice_cube:'
+        ':ice_cube:',
+        'chlad',
+        'kostka ledu',
+        'led',
+        'ledovec',
+        'ledový',
+        'studený',
+        'zmrzlý'
     ],
     '🫘': [
-        'Beans',
+        'Fazole',
         'Flatulence',
         ':beans:',
         'Kávová zrna',
-        'Spill the beans'
+        'Spill the beans',
+        'fazol obecný',
+        'fazolky',
+        'jídlo',
+        'ledviny',
+        'luskoviny',
+        'luštěniny'
     ],
     '🫗': [
         'Léčivé kapaliny',
         ':puring_liquid:',
         'Léčivé nápoje',
-        'Voda'
+        'Voda',
+        'nalévat',
+        'nápoj',
+        'pití',
+        'převržená sklenice',
+        'rozlitý',
+        'sklenice',
+        'vylévání tekutiny',
+        'vylít',
+        'vylití',
+        'vyprázdnění',
+        'vyprázdnit'
     ]
 };
 /*flags*/
@@ -6181,7 +14894,21 @@ emojis_language[lang][7] = {
         'Mřížka',
         'Vlajka',
         ':black:',
-        ':white:'
+        ':white:',
+        'cíl',
+        'finiš',
+        'kostkovaná',
+        'kostkovaný',
+        'NASCAR',
+        'praporek',
+        'šachovnice',
+        'šachovnicová vlajka',
+        'signální',
+        'sport',
+        'vyhrát',
+        'závod',
+        'závodit',
+        'zvítězit'
     ],
     '🚩': [
         'Trojúhelníkový znak',
@@ -6189,24 +14916,53 @@ emojis_language[lang][7] = {
         'Vlajka na pólu',
         'Červená vlajka',
         'Trojúhelníková vlajka na příspěvku',
-        ':red:'
+        ':red:',
+        'golf',
+        'pošta',
+        'praporek',
+        'sloupek',
+        'trojúhelníková vlajka',
+        'tyč',
+        'vlajka'
     ],
     '🎌': [
         'Přeškrtnuté vlajky',
         ':crossed_flags:',
-        'Dvě vlajky'
+        'Dvě vlajky',
+        'japonský',
+        'kříž',
+        'oslava',
+        'zkřížené',
+        'zkřížené vlajky',
+        'zkřížený'
     ],
     '🏴': [
         'Černý znak',
         ':black_flag:',
         'Ukládání černého vlajky',
-        ':black:'
+        ':black:',
+        'černá vlajka',
+        'černý prapor',
+        'prapor',
+        'praporek',
+        'smuteční prapor',
+        'smutek',
+        'vlající',
+        'vlajka'
     ],
     '🏳️': [
         'Bílá vlajka',
         ':white_flag:',
         'Ukládání bílé vlajky',
-        ':white:'
+        ':white:',
+        'bílý prapor',
+        'mír',
+        'prapor',
+        'praporek',
+        'příměří',
+        'vlající',
+        'vlajka',
+        'vzdát se'
     ],
     '🏳️‍🌈': [
         'Příznak duše',
@@ -6218,7 +14974,21 @@ emojis_language[lang][7] = {
         'Transgene',
         'Lesbian',
         'Asexuální',
-        'Queer'
+        'Queer',
+        'barvy',
+        'bisexuální',
+        'duha',
+        'duhová vlajka',
+        'duhový',
+        'gayové',
+        'lesba',
+        'lesby',
+        'LGBTQ',
+        'LGBTQIA',
+        'pride',
+        'trans',
+        'transgender',
+        'vlajka'
     ],
     '🏳️‍⚧️': [
         'Transgenová vlajka',
@@ -6226,7 +14996,13 @@ emojis_language[lang][7] = {
         'Modrá, barva a bílá vlajka',
         'Trans vlajka',
         'Blue',
-        'Pink'
+        'Pink',
+        'bílá',
+        'růžová',
+        'světle modrá',
+        'transgender',
+        'vlajka',
+        'vlajka trans hrdosti'
     ],
     '🏴‍☠️': [
         'Pirátská vlajka',
@@ -6235,421 +15011,505 @@ emojis_language[lang][7] = {
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'hnáty',
+        'lebka',
+        'pirát',
+        'poklad'
     ],
     '🇺🇳': [
         'Příznak Organizace spojených národů',
         ':un:',
-        'Vlajka: Organizace spojených národů'
+        'Vlajka: Organizace spojených národů',
+        'vlajka'
     ],
     '🇪🇺': [
         'Vlajka Evropské unie',
         ':eu:',
         'Vlajka: Evropská unie',
-        'EU Flag'
+        'EU Flag',
+        'vlajka'
     ],
     '🇦🇨': [
         'Vlajka ostrova Ascension',
-        ':ac:'
+        ':ac:',
+        'vlajka'
     ],
     '🇦🇩': [
         'Vlajka Andorry',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'vlajka'
     ],
     '🇦🇪': [
         'Vlajka Spojených arabských emirátů',
         ':ae:',
         'Emirati Flag',
-        'UAE vlajka'
+        'UAE vlajka',
+        'vlajka'
     ],
     '🇦🇫': [
         'Vlajka Afghánistánu',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'vlajka'
     ],
     '🇦🇬': [
         'Vlajka Antiguy a Barbudy',
-        ':ag:'
+        ':ag:',
+        'vlajka'
     ],
     '🇦🇮': [
         'Vlajka Anguilla',
         ':ai:',
-        'Anguilská vlajka'
+        'Anguilská vlajka',
+        'vlajka'
     ],
     '🇦🇱': [
         'Vlajka Albánie',
         ':al:',
-        'Albánská vlajka'
+        'Albánská vlajka',
+        'vlajka'
     ],
     '🇦🇲': [
         'Vlajka Arménie',
         ':am:',
-        'Vlajka Arménie'
+        'vlajka'
     ],
     '🇦🇴': [
         'Vlajka Angoly',
         ':ao:',
-        'Angolská vlajka'
+        'Angolská vlajka',
+        'vlajka'
     ],
     '🇦🇶': [
         'Vlajka Antarktidy',
         ':aq:',
-        'Antarktidová vlajka'
+        'Antarktidová vlajka',
+        'vlajka'
     ],
     '🇦🇷': [
         'Příznak Argentiny',
         ':ar:',
-        'Argentinská vlajka'
+        'Argentinská vlajka',
+        'vlajka'
     ],
     '🇦🇸': [
         'Vlajka americké Samoy',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'vlajka'
     ],
     '🇦🇹': [
         'Příznak Rakouska',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'vlajka'
     ],
     '🇦🇺': [
         'Vlajka Austrálie',
         ':au:',
         'Aussie vlajka',
-        'Australská vlajka'
+        'Australská vlajka',
+        'vlajka'
     ],
     '🇦🇼': [
         'Vlajka Aruby',
         ':aw:',
-        'Arubovská vlajka'
+        'Arubovská vlajka',
+        'vlajka'
     ],
     '🇦🇽': [
         'Vlajka A<unk> landských ostrovů',
         ':ax:',
-        'Příznak krajiny'
+        'Příznak krajiny',
+        'vlajka'
     ],
     '🇦🇿': [
         'Vlajka Ázerbájdžánu',
         ':az:',
-        'Ázerbájdžánská vlajka'
+        'Ázerbájdžánská vlajka',
+        'vlajka'
     ],
     '🇧🇦': [
         'Vlajka Bosny a Hercegoviny',
-        ':ba:'
+        ':ba:',
+        'vlajka'
     ],
     '🇧🇧': [
         'Vlajka Barbadosu',
         ':bb:',
         'Barbadiánská vlajka',
-        'Bajánská vlajka'
+        'Bajánská vlajka',
+        'vlajka'
     ],
     '🇧🇩': [
         'Vlajka Bangladéše',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'vlajka'
     ],
     '🇧🇪': [
         'Vlajka Belgie',
         ':be:',
-        'Belgická vlajka'
+        'Belgická vlajka',
+        'vlajka'
     ],
     '🇧🇫': [
         'Vlajka Burkiny Faso',
         ':bf:',
-        'Vlajka Burkinabe'
+        'Vlajka Burkinabe',
+        'vlajka'
     ],
     '🇧🇬': [
         'Vlajka Bulharska',
         ':bg:',
-        'Bulharská vlajka'
+        'Bulharská vlajka',
+        'vlajka'
     ],
     '🇧🇭': [
         'Vlajka Bahrajnu',
         ':bh:',
         'Bahranská vlajka',
-        'Bahrajnská vlajka'
+        'Bahrajnská vlajka',
+        'vlajka'
     ],
     '🇧🇮': [
         'Vlajka Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'vlajka'
     ],
     '🇧🇯': [
         'Vlajka Beninu',
         ':bj:',
-        'Beninská vlajka'
+        'Beninská vlajka',
+        'vlajka'
     ],
     '🇧🇱': [
         'Vlajka Svatého Bartoloměje',
         ':bl:',
-        'Vlajka: Svatý Bartoloměj'
+        'Vlajka: Svatý Bartoloměj',
+        'vlajka'
     ],
     '🇧🇲': [
         'Vlajka Bermudy',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'vlajka'
     ],
     '🇧🇳': [
         'Vlajka Brunejí',
         ':bn:',
-        'Brunejská vlajka'
+        'Brunejská vlajka',
+        'vlajka'
     ],
     '🇧🇴': [
         'Vlajka Bolívie',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'vlajka'
     ],
     '🇧🇶': [
         'Příznak Karibské Nizozemsko',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'vlajka'
     ],
     '🇧🇷': [
         'Vlajka Brazílie',
         ':br:',
-        'Brazilská vlajka'
+        'Brazilská vlajka',
+        'vlajka'
     ],
     '🇧🇸': [
         'Vlajka Baham',
         ':bs:',
-        'Bahamská vlajka'
+        'Bahamská vlajka',
+        'vlajka'
     ],
     '🇧🇹': [
         'Vlajka Bhútánu',
         ':bt:',
-        'Bhútánská vlajka'
+        'Bhútánská vlajka',
+        'vlajka'
     ],
     '🇧🇻': [
         'Vlajka Bouvet Island',
         ':bv:',
-        'Vlajka: ostrov Bouvet'
+        'Vlajka: ostrov Bouvet',
+        'vlajka'
     ],
     '🇧🇼': [
         'Vlajka Botswany',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'vlajka'
     ],
     '🇧🇾': [
         'Vlajka Běloruska',
         ':by:',
-        'běloruská vlajka'
+        'běloruská vlajka',
+        'vlajka'
     ],
     '🇧🇿': [
         'Vlajka Belize',
         ':bz:',
-        'Belizské vlajky'
+        'Belizské vlajky',
+        'vlajka'
     ],
     '🇨🇦': [
         'Vlna Kanady',
         'Kanadská vlajka',
-        ':ca:'
+        ':ca:',
+        'vlajka'
     ],
     '🇨🇨': [
         'Vlajka Cocos (Keeling) ostrovy',
-        ':cc:'
+        ':cc:',
+        'vlajka'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Vlajka: Kongo – Kinshasa',
+        ':cd:',
+        'vlajka'
     ],
     '🇨🇫': [
         'Příznak Středoafrické republiky',
         ':cf:',
-        'Středoafrická vlajka'
+        'Středoafrická vlajka',
+        'vlajka'
     ],
     '🇨🇬': [
         'Vlajka Kongo - Brazzaville',
-        ':cg:'
+        ':cg:',
+        'vlajka'
     ],
     '🇨🇭': [
         'Vlajka Švýcarska',
         ':ch:',
         'Červený kříž',
-        'Švýcarská vlajka'
+        'Švýcarská vlajka',
+        'vlajka'
     ],
     '🇨🇮': [
         'Vlajka Pobřeží slonoviny',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'vlajka'
     ],
     '🇨🇰': [
         'Vlajka Cookových ostrovů',
         ':ck:',
-        'Vlajka Cookových ostrovů'
+        'vlajka'
     ],
     '🇨🇱': [
         'Vlajka Chile',
         ':cl:',
-        'Chilská vlajka'
+        'Chilská vlajka',
+        'vlajka'
     ],
     '🇨🇲': [
         'Příznak Kamerunu',
         ':cm:',
-        'Kamerunská vlajka'
+        'Kamerunská vlajka',
+        'vlajka'
     ],
     '🇨🇳': [
         'Vlajka Číny',
         ':cn:',
-        'Čínská vlajka'
+        'Čínská vlajka',
+        'vlajka'
     ],
     '🇨🇴': [
         'Vlajka Kolumbie',
         ':co:',
-        'Kolumbijská vlajka'
+        'Kolumbijská vlajka',
+        'vlajka'
     ],
     '🇨🇵': [
         'Vlajka ostrova Clipperton',
         ':cp:',
-        'Vlajka: Clipperton Island'
+        'Vlajka: Clipperton Island',
+        'vlajka'
     ],
     '🇨🇷': [
         'Vlajka Kostariky',
         ':cr:',
-        'Kostarická vlajka'
+        'Kostarická vlajka',
+        'vlajka'
     ],
     '🇨🇺': [
         'Vlajka Kuby',
         ':cu:',
-        'Kubánská vlajka'
+        'Kubánská vlajka',
+        'vlajka'
     ],
     '🇨🇻': [
         'Vlajka Kapverd',
         ':cv:',
-        'Kapverdská vlajka'
+        'Kapverdská vlajka',
+        'vlajka'
     ],
     '🇨🇼': [
         'Vlajka Curac<unk> ao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'vlajka'
     ],
     '🇨🇽': [
         'Vlajka Vánočního ostrova',
         ':cx:',
-        'Vlajka na Vánocích ostrova'
+        'Vlajka na Vánocích ostrova',
+        'vlajka'
     ],
     '🇨🇾': [
         'Vlajka Kypru',
         ':cy:',
-        'Kyperská vlajka'
+        'Kyperská vlajka',
+        'vlajka'
     ],
     '🇨🇿': [
         'Vlajka České republiky',
         ':cz:',
-        'Česká vlajka'
+        'Česká vlajka',
+        'vlajka'
     ],
     '🇩🇪': [
         'Vlajka Německa',
         ':de:',
         'Vlajka Deutsche',
-        'Německá vlajka'
+        'Německá vlajka',
+        'vlajka'
     ],
     '🇩🇬': [
         'Vlajka Diego Garcia',
         ':dg:',
-        'Vlajka: Diego Garcia'
+        'Vlajka: Diego Garcia',
+        'vlajka'
     ],
     '🇩🇯': [
         'Vlajka Džibuti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'vlajka'
     ],
     '🇩🇰': [
         'Vlajka Dánska',
         ':dk:',
-        'Dánská vlajka'
+        'Dánská vlajka',
+        'vlajka'
     ],
     '🇩🇲': [
         'Vlajka Dominiky',
-        ':dm:'
+        ':dm:',
+        'vlajka'
     ],
     '🇩🇴': [
         'Vlajka Dominikánské republiky',
         ':do:',
         'Vlajka Dom Rep',
-        'Dominikánská vlajka'
+        'Dominikánská vlajka',
+        'vlajka'
     ],
     '🇩🇿': [
         'Vlajka Alžírska',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'vlajka'
     ],
     '🇪🇦': [
         'Vlajka Ceuty a Melilly',
         ':ea:',
         'Vlajka Melilly',
         'Vlajka Ceuty',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'vlajka'
     ],
     '🇪🇨': [
         'Vlajka Ekvádoru',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'vlajka'
     ],
     '🇪🇪': [
         'Příznak Estonska',
         ':ee:',
-        'Estonská vlajka'
+        'Estonská vlajka',
+        'vlajka'
     ],
     '🇪🇬': [
         'Vlajka Egypta',
         ':eg:',
-        'Egyptská vlajka'
+        'Egyptská vlajka',
+        'vlajka'
     ],
     '🇪🇭': [
         'Vlajka Západní Sahary',
         ':eh:',
-        'Západní saharská vlajka'
+        'Západní saharská vlajka',
+        'vlajka'
     ],
     '🇪🇷': [
         'Vlajka Eritreje',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'vlajka'
     ],
     '🇪🇹': [
         'Vlajka Etiopie',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'vlajka'
     ],
     '🇪🇸': [
         'Příznak Španělska',
         ':es:',
-        'Španělská vlajka'
+        'Španělská vlajka',
+        'vlajka'
     ],
     '🇫🇮': [
         'Vlajka Finska',
         ':fi:',
-        'Finská vlajka'
+        'Finská vlajka',
+        'vlajka'
     ],
     '🇫🇯': [
         'Vlajka Fidži',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'vlajka'
     ],
     '🇫🇰': [
         'Příznak Falklandských ostrovů',
         ':fk:',
-        'Falklander vlajka'
+        'Falklander vlajka',
+        'vlajka'
     ],
     '🇫🇲': [
         'Vlajka Mikronésie',
         ':fm:',
-        'Mikronéská vlajka'
+        'Mikronéská vlajka',
+        'vlajka'
     ],
     '🇫🇴': [
         'Vlajka Faerských ostrovů',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'vlajka'
     ],
     '🇫🇷': [
         'Vlajka Francie',
         ':fr:',
-        'Francouzská vlajka'
+        'Francouzská vlajka',
+        'vlajka'
     ],
     '🇬🇦': [
         'Vlajka Gabonu',
         ':ga:',
-        'Gabonská vlajka'
+        'Gabonská vlajka',
+        'vlajka'
     ],
     '🇬🇧': [
         'Vlajka Velké Británie',
@@ -6657,900 +15517,1082 @@ emojis_language[lang][7] = {
         'Britská vlajka',
         'Spojené království',
         'Unijní Jack',
-        'Spojené království'
+        'vlajka'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Vlajka: Anglie',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'vlajka'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Vlajka: Wales',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'vlajka'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Vlajka: Skotsko',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'vlajka'
     ],
     '🇬🇩': [
         'Vlajka Grenady',
         ':gd:',
-        'Vlajka grenadiny'
+        'Vlajka grenadiny',
+        'vlajka'
     ],
     '🇬🇪': [
         'Vlajka Gruzie',
         ':ge:',
-        'gruzínská vlajka'
+        'gruzínská vlajka',
+        'vlajka'
     ],
     '🇬🇫': [
         'Vlajka Francouzské Guyany',
         ':gf:',
-        'Francouzská guinejská vlajka'
+        'Francouzská guinejská vlajka',
+        'vlajka'
     ],
     '🇬🇬': [
         'Vlajka Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'vlajka'
     ],
     '🇬🇭': [
         'Vlajka Ghany',
         ':gh:',
-        'Ghanská vlajka'
+        'Ghanská vlajka',
+        'vlajka'
     ],
     '🇬🇮': [
         'Vlajka Gibraltaru',
         ':gi:',
-        'Gibraltarská vlajka'
+        'Gibraltarská vlajka',
+        'vlajka'
     ],
     '🇬🇱': [
         'Vlajka Grónska',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'vlajka'
     ],
     '🇬🇲': [
         'Vlajka Gambie',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'vlajka'
     ],
     '🇬🇳': [
         'Vlajka Guineje',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'vlajka'
     ],
     '🇬🇵': [
         'Vlajka Guadeloupe',
         ':gp:',
-        'Guadeloupejská vlajka'
+        'Guadeloupejská vlajka',
+        'vlajka'
     ],
     '🇬🇶': [
         'Příznak Rovníkové Guiney',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Vlajka koňovitých'
+        'Vlajka koňovitých',
+        'vlajka'
     ],
     '🇬🇷': [
         'Vlajka Řecka',
         ':gr:',
-        'Řecká vlajka'
+        'Řecká vlajka',
+        'vlajka'
     ],
     '🇬🇸': [
         'Vlajka Jižní Georgie a Jižní Sandwichovy ostrovy',
-        ':gs:'
+        ':gs:',
+        'vlajka'
     ],
     '🇬🇹': [
         'Vlajka Guatemaly',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'vlajka'
     ],
     '🇬🇺': [
         'Vlajka Guama',
         ':gu:',
         'guamanská vlajka',
-        'Vlajka Chamorra'
+        'Vlajka Chamorra',
+        'vlajka'
     ],
     '🇬🇼': [
         'Vlajka Guineje-Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'vlajka'
     ],
     '🇬🇾': [
         'Vlajka Guayany',
         ':gy:',
-        'Guyanská vlajka'
+        'Guyanská vlajka',
+        'vlajka'
     ],
     '🇭🇰': [
         'Příznak Hongkongu SAR China',
         ':hk:',
-        'Hongkongská vlajka'
+        'Hongkongská vlajka',
+        'vlajka'
     ],
     '🇭🇲': [
         'Vlajka ostrovů Heard a McDonald',
         ':hm:',
-        'Vlajka: Heard & McDonald ostrovy'
+        'Vlajka: Heard & McDonald ostrovy',
+        'vlajka'
     ],
     '🇭🇳': [
         'Vlajka Hondurasu',
         ':hn:',
-        'Honduraská vlajka'
+        'Honduraská vlajka',
+        'vlajka'
     ],
     '🇭🇷': [
         'Příznak Chorvatska',
         ':hr:',
-        'Chorvatská vlajka'
+        'Chorvatská vlajka',
+        'vlajka'
     ],
     '🇭🇹': [
         'Vlajka Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'vlajka'
     ],
     '🇭🇺': [
         'Vlajka Maďarska',
         ':hu:',
-        'Maďarská vlajka'
+        'Maďarská vlajka',
+        'vlajka'
     ],
     '🇮🇨': [
         'Vlajka Kanárských ostrovů',
-        ':ic:'
+        ':ic:',
+        'vlajka'
     ],
     '🇮🇩': [
         'Vlajka Indonésie',
         ':id:',
-        'Indonéská vlajka'
+        'Indonéská vlajka',
+        'vlajka'
     ],
     '🇮🇪': [
         'Vlajka Irska',
         ':ie:',
-        'Irská vlajka'
+        'Irská vlajka',
+        'vlajka'
     ],
     '🇮🇱': [
         'Příznak Izraele',
         ':il:',
-        'Izraelská vlajka'
+        'Izraelská vlajka',
+        'vlajka'
     ],
     '🇮🇲': [
         'Vlajka ostrova Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'vlajka'
     ],
     '🇮🇳': [
         'Příznak Indie',
         ':in:',
-        'Indická vlajka'
+        'Indická vlajka',
+        'vlajka'
     ],
     '🇮🇴': [
         'Příznak britského území Indického oceánu',
         ':io:',
-        'Vlajka britského Indického oceánu'
+        'Vlajka britského Indického oceánu',
+        'vlajka'
     ],
     '🇮🇶': [
         'Vlajka Iráku',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'vlajka'
     ],
     '🇮🇷': [
         'Vlajka Íránu',
         ':ir:',
-        'Íránská vlajka'
+        'Íránská vlajka',
+        'vlajka'
     ],
     '🇮🇸': [
         'Vlajka Islandu',
         ':is:',
-        'Islandská vlajka'
+        'Islandská vlajka',
+        'vlajka'
     ],
     '🇮🇹': [
         'Vlajka Itálie',
         ':it:',
-        'Italská vlajka'
+        'Italská vlajka',
+        'vlajka'
     ],
     '🇯🇪': [
         'Vlajka Jersey',
         ':je:',
-        'Jersey vlajka'
+        'Jersey vlajka',
+        'vlajka'
     ],
     '🇯🇲': [
         'Vlajka Jamajky',
         ':jm:',
-        'Jamajská vlajka'
+        'Jamajská vlajka',
+        'vlajka'
     ],
     '🇯🇴': [
         'Vlajka Jordánska',
         ':jo:',
-        'Jordánská vlajka'
+        'Jordánská vlajka',
+        'vlajka'
     ],
     '🇯🇵': [
         'Příznak Japonska',
         ':jp:',
-        'Japonská vlajka'
+        'Japonská vlajka',
+        'vlajka'
     ],
     '🇰🇪': [
         'Příznak Keňy',
         ':ke:',
-        'Keňská vlajka'
+        'Keňská vlajka',
+        'vlajka'
     ],
     '🇰🇬': [
         'Vlajka Kyrgyzstánu',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'vlajka'
     ],
     '🇰🇭': [
         'Vlajka Kambodže',
         ':kh:',
-        'Kambodžská vlajka'
+        'Kambodžská vlajka',
+        'vlajka'
     ],
     '🇰🇮': [
         'Vlajka Kiribati',
         ':ki:',
-        'I-Kiribati vlajka'
+        'I-Kiribati vlajka',
+        'vlajka'
     ],
     '🇰🇲': [
         'Vlajka Komor',
         ':km:',
-        'Komorská vlajka'
+        'Komorská vlajka',
+        'vlajka'
     ],
     '🇰🇳': [
         'Vlajka Svatého Kryštof a Nevise',
-        ':kn:'
+        ':kn:',
+        'vlajka'
     ],
     '🇰🇵': [
         'Příznak Severní Koreje',
         ':kp:',
-        'Severokorejská vlajka'
+        'Severokorejská vlajka',
+        'vlajka'
     ],
     '🇰🇷': [
         'Vlajka Jižní Koreje',
         ':kr:',
-        'Jihokorejská vlajka'
+        'Jihokorejská vlajka',
+        'vlajka'
     ],
     '🇰🇼': [
         'Vlajka Kuvajtu',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'vlajka'
     ],
     '🇰🇾': [
         'Vlajka Kajmanských ostrovů',
         ':ky:',
-        'Kajmanská vlajka'
+        'Kajmanská vlajka',
+        'vlajka'
     ],
     '🇰🇿': [
         'Vlajka Kazachstánu',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'vlajka'
     ],
     '🇱🇦': [
         'Vlajka Laosu',
         ':la:',
         'laoská vlajka',
-        'Laoská vlajka'
+        'vlajka'
     ],
     '🇱🇧': [
         'Vlajka Libanonu',
         ':lb:',
-        'Libanonská vlajka'
+        'Libanonská vlajka',
+        'vlajka'
     ],
     '🇱🇨': [
         'Vlajka Svaté Lucie',
-        ':lc:'
+        ':lc:',
+        'vlajka'
     ],
     '🇱🇮': [
         'Vlajka Lichtenštejnska',
         ':lt:',
-        'Lichtenštejnská vlajka'
+        'Lichtenštejnská vlajka',
+        'vlajka'
     ],
     '🇱🇰': [
         'Vlajka Srí Lanky',
         ':lk:',
-        'Srílanská vlajka'
+        'Srílanská vlajka',
+        'vlajka'
     ],
     '🇱🇷': [
         'Vlajka Libérie',
         ':lr:',
-        'Liberijská vlajka'
+        'Liberijská vlajka',
+        'vlajka'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Vlajka: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'vlajka'
     ],
     '🇱🇹': [
         'Příznak Litvy',
         ':lt:',
-        'Litevská vlajka'
+        'Litevská vlajka',
+        'vlajka'
     ],
     '🇱🇺': [
         'Vlajka Lucemburska',
         ':lu:',
-        'lucemburská vlajka'
+        'lucemburská vlajka',
+        'vlajka'
     ],
     '🇱🇻': [
         'Vlajka Lotyšska',
         ':lv:',
-        'Lotyšská vlajka'
+        'Lotyšská vlajka',
+        'vlajka'
     ],
     '🇱🇾': [
         'Vlajka Libye',
         ':ly:',
-        'Libyjská vlajka'
+        'Libyjská vlajka',
+        'vlajka'
     ],
     '🇲🇦': [
         'Vlajka Maroka',
         ':ma:',
-        'Marocká vlajka'
+        'Marocká vlajka',
+        'vlajka'
     ],
     '🇲🇨': [
         'Vlajka Monaka',
         ':mc:',
-        'Vlajka money-plyn'
+        'Vlajka money-plyn',
+        'vlajka'
     ],
     '🇲🇩': [
         'Vlajka Moldavska',
         ':md:',
-        'Moldavská vlajka'
+        'Moldavská vlajka',
+        'vlajka'
     ],
     '🇲🇪': [
         'Vlajka Černé Hory',
         ':me:',
-        'Černohorská vlajka'
+        'Černohorská vlajka',
+        'vlajka'
     ],
     '🇲🇫': [
         'Vlajka Svatého Martina',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'vlajka'
     ],
     '🇲🇬': [
         'Vlajka Madagaskaru',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'vlajka'
     ],
     '🇲🇭': [
         'Vlajka Marshallových ostrovů',
         ':mh:',
-        'Marshallese vlajka'
+        'Marshallese vlajka',
+        'vlajka'
     ],
     '🇲🇰': [
         'Vlajka Makedonie',
         ':mk:',
-        'Makedonská vlajka'
+        'Makedonská vlajka',
+        'vlajka'
     ],
     '🇲🇱': [
         'Vlajka Mali',
         ':ml:',
-        'Malijská vlajka'
+        'Malijská vlajka',
+        'vlajka'
     ],
     '🇲🇲': [
         'Vlajka Myanmaru (Burma)',
         ':mm:',
         'Myanmarese vlajka',
         'Vlajka pro Barma',
-        'Barmská vlajka'
+        'Barmská vlajka',
+        'vlajka'
     ],
     '🇲🇳': [
         'Vlajka Mongolska',
         ':mn:',
-        'Mongolská vlajka'
+        'Mongolská vlajka',
+        'vlajka'
     ],
     '🇲🇴': [
         'Vlajka Macau Sar China',
         ':mo:',
-        'Macanská vlajka'
+        'Macanská vlajka',
+        'vlajka'
     ],
     '🇲🇵': [
         'Vlajka severních Mariany',
         ':mp:',
-        'Mikronéská vlajka'
+        'Mikronéská vlajka',
+        'vlajka'
     ],
     '🇲🇶': [
         'Vlajka Martiniku',
         ':mq:',
         'Příznak nake Martiniku',
-        'Martiniquais vlajka'
+        'Martiniquais vlajka',
+        'vlajka'
     ],
     '🇲🇷': [
         'Vlajka Mauritánie',
         ':mr:',
-        'Mauritánská vlajka'
+        'Mauritánská vlajka',
+        'vlajka'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Vlajka: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'vlajka'
     ],
     '🇲🇹': [
         'Příznak Malty',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'vlajka'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Vlajka: Mauricius',
         ':mu:',
-        'Mauricijská vlajka'
+        'Mauricijská vlajka',
+        'vlajka'
     ],
     '🇲🇻': [
         'Vlajka Malediv',
         ':mv:',
-        'Maledivská vlajka'
+        'Maledivská vlajka',
+        'vlajka'
     ],
     '🇲🇼': [
         'Vlajka Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'vlajka'
     ],
     '🇲🇽': [
         'Vlajka Mexika',
         ':mx:',
-        'Mexická vlajka'
+        'Mexická vlajka',
+        'vlajka'
     ],
     '🇲🇾': [
         'Vlajka Malajsie',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'vlajka'
     ],
     '🇲🇿': [
         'Vlajka Mosambiku',
         ':mz:',
-        'Mozambická vlajka'
+        'Mozambická vlajka',
+        'vlajka'
     ],
     '🇳🇦': [
         'Vlajka Namibie',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'vlajka'
     ],
     '🇳🇨': [
         'Vlajka Nové Kaledonie',
         ':nc:',
-        'Nová Kaledonská vlajka'
+        'Nová Kaledonská vlajka',
+        'vlajka'
     ],
     '🇳🇪': [
         'Vlajka Nigeru',
         ':ne:',
-        'Nigerijská vlajka'
+        'Nigerijská vlajka',
+        'vlajka'
     ],
     '🇳🇫': [
         'Vlajka Norfolk',
         ':nf:',
-        'Vlajka ostrova Norfolk'
+        'Vlajka ostrova Norfolk',
+        'vlajka'
     ],
     '🇳🇬': [
         'Vlajka Nigérie',
         ':ng:',
-        'Nigerijská vlajka'
+        'Nigerijská vlajka',
+        'vlajka'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Vlajka: Nikaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'vlajka'
     ],
     '🇳🇱': [
         'Vlajka Nizozemska',
         ':nl:',
         'Holandská vlajka',
-        'Holandsko'
+        'Holandsko',
+        'vlajka'
     ],
     '🇳🇴': [
         'Vlajka Norska',
         ':no:',
-        'Norská vlajka'
+        'Norská vlajka',
+        'vlajka'
     ],
     '🇳🇵': [
         'Vlajka Nepálu',
         ':np:',
-        'Nepálská vlajka'
+        'Nepálská vlajka',
+        'vlajka'
     ],
     '🇳🇷': [
         'Vlajka Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'vlajka'
     ],
     '🇳🇺': [
         'Vlajka Niue',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'vlajka'
     ],
     '🇳🇿': [
         'Vlajka Nového Zélandu',
         ':nz:',
-        'Kiwi vlajka'
+        'Kiwi vlajka',
+        'vlajka'
     ],
     '🇴🇲': [
         'Vlajka Ománu',
         ':om:',
-        'Omanská vlajka'
+        'Omanská vlajka',
+        'vlajka'
     ],
     '🇵🇦': [
         'Vlajka Panama',
         ':pa:',
-        'Panamská vlajka'
+        'Panamská vlajka',
+        'vlajka'
     ],
     '🇵🇪': [
         'Vlajka Peru',
         ':pe:',
-        'Peruánská vlajka'
+        'Peruánská vlajka',
+        'vlajka'
     ],
     '🇵🇫': [
         'Vlajka Francouzské Polynésie',
         ':pf:',
-        'Francouzská polynéská vlajka'
+        'Francouzská polynéská vlajka',
+        'vlajka'
     ],
     '🇵🇬': [
         'Vlajka Papuy Nové Guiney',
         ':pg:',
         'Vlajka PNG',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'vlajka'
     ],
     '🇵🇭': [
         'Vlajka Filipín',
-        ':ph:'
+        ':ph:',
+        'vlajka'
     ],
     '🇵🇰': [
         'Vlajka Pákistánu',
         ':pk:',
-        'Pákistánská vlajka'
+        'Pákistánská vlajka',
+        'vlajka'
     ],
     '🇵🇱': [
         'Vlajka Polska',
         ':pl:',
-        'Polská vlajka'
+        'Polská vlajka',
+        'vlajka'
     ],
     '🇵🇲': [
         'Vlajka Saint-Pierre a Miquelonu',
-        ':pm:'
+        ':pm:',
+        'vlajka'
     ],
     '🇵🇳': [
         'Vlajka Pitcairna',
-        ':pn:'
+        ':pn:',
+        'vlajka'
     ],
     '🇵🇷': [
         'Vlajka Portorika',
         ':pr:',
-        'Portorická vlajka'
+        'Portorická vlajka',
+        'vlajka'
     ],
     '🇵🇸': [
         'Vlajka palestinských území',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'vlajka'
     ],
     '🇵🇹': [
         'Vlajka Portugalska',
         ':pt:',
-        'Portugalská vlajka'
+        'Portugalská vlajka',
+        'vlajka'
     ],
     '🇵🇼': [
         'Vlajka Palau',
         ':pw:',
-        'Palauská vlajka'
+        'Palauská vlajka',
+        'vlajka'
     ],
     '🇵🇾': [
         'Vlajka Paraguaye',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'vlajka'
     ],
     '🇶🇦': [
         'Vlajka Kataru',
         ':qa:',
-        'Katarská vlajka'
+        'Katarská vlajka',
+        'vlajka'
     ],
     '🇷🇪': [
         'Vlajka Re<unk> unu',
         ':re:',
-        'Vlajka Re<unk> unionnais'
+        'Vlajka Re<unk> unionnais',
+        'vlajka'
     ],
     '🇷🇴': [
         'Vlajka Rumunska',
         ':ro:',
-        'Rumunská vlajka'
+        'Rumunská vlajka',
+        'vlajka'
     ],
     '🇷🇸': [
         'Příznak Srbska',
         ':rs:',
-        'Srbská vlajka'
+        'Srbská vlajka',
+        'vlajka'
     ],
     '🇷🇺': [
         'Vlajka Ruska',
         ':ru:',
-        'Ruská vlajka'
+        'Ruská vlajka',
+        'vlajka'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Vlajka: Rwanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'vlajka'
     ],
     '🇸🇦': [
         'Vlajka Saúdské Arábie',
         ':sa:',
-        'Saúdská arabská vlajka'
+        'Saúdská arabská vlajka',
+        'vlajka'
     ],
     '🇸🇧': [
         'Příznak Šalamounových ostrovů',
         ':sb:',
-        'Vlajka Šalamounova ostrova'
+        'Vlajka Šalamounova ostrova',
+        'vlajka'
     ],
     '🇸🇨': [
         'Vlajka Seychel',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'vlajka'
     ],
     '🇸🇩': [
         'Vlajka Súdánu',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'vlajka'
     ],
     '🇸🇪': [
         'Vlajka Švédska',
         ':se:',
-        'Švédská vlajka'
+        'Švédská vlajka',
+        'vlajka'
     ],
     '🇸🇬': [
         'Příznak Singapuru',
         ':sg:',
-        'Singapurská vlajka'
+        'Singapurská vlajka',
+        'vlajka'
     ],
     '🇸🇭': [
         'Vlajka Svaté Heleny',
-        ':sh:'
+        ':sh:',
+        'vlajka'
     ],
     '🇸🇮': [
         'Příznak Slovinska',
         ':si:',
-        'Slovinská vlajka'
+        'Slovinská vlajka',
+        'vlajka'
     ],
     '🇸🇯': [
         'Vlajka Svalbard & Jan Mayen',
-        ':sj:'
+        ':sj:',
+        'vlajka'
     ],
     '🇸🇰': [
         'Vlajka Slovenska',
         ':sk:',
         'Slovenská vlajka',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'vlajka'
+    ],
+    '🇨🇶': [
+        'Vlajka: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'vlajka'
     ],
     '🇸🇱': [
         'Vlajka Sierry Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'vlajka'
     ],
     '🇸🇲': [
         'Vlajka San Marina',
         ':sm:',
-        'Sammarinská vlajka'
+        'Sammarinská vlajka',
+        'vlajka'
     ],
     '🇸🇳': [
         'Vlajka Senegalu',
         ':sn:',
-        'Vlajka Sengalese'
+        'Vlajka Sengalese',
+        'vlajka'
     ],
     '🇸🇴': [
         'Vlajka Somálska',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'vlajka'
     ],
     '🇸🇷': [
         'Příznak Surinamu',
         ':sr:',
-        'Surinamerová vlajka'
+        'Surinamerová vlajka',
+        'vlajka'
     ],
     '🇸🇸': [
         'Vlajka Jižního Súdánu',
         ':ss:',
-        'Jižní súdánská vlajka'
+        'Jižní súdánská vlajka',
+        'vlajka'
     ],
     '🇸🇹': [
         'Vlajka Svatého Tomáše a Princova ostrova',
-        ':st:'
+        ':st:',
+        'vlajka'
     ],
     '🇸🇻': [
         'Vlajka Salvadoru',
         ':sv:',
-        'Salvadorská vlajka'
+        'Salvadorská vlajka',
+        'vlajka'
     ],
     '🇸🇽': [
         'Vlajka Sint Maartena',
-        ':sx:'
+        ':sx:',
+        'vlajka'
     ],
     '🇸🇾': [
         'Vlajka Sýrie',
         ':sy:',
-        'Syrská vlajka'
+        'Syrská vlajka',
+        'vlajka'
     ],
     '🇸🇿': [
         'Vlajka Svazijska',
         ':sz:',
-        'Vlajka Eswatini'
+        'Vlajka Eswatini',
+        'vlajka'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Vlajka: Tristan da Cunha',
+        ':ta:',
+        'vlajka'
     ],
     '🇹🇨': [
         'Vlajka Turks a Caicos',
-        ':tc:'
+        ':tc:',
+        'vlajka'
     ],
     '🇹🇩': [
         'Vlajka Čadu',
         ':td:',
-        'Čadská vlajka'
+        'Čadská vlajka',
+        'vlajka'
     ],
     '🇹🇫': [
         'Vlajka francouzských jižních území',
         ':tf:',
-        'Francouzská jižní vlajka'
+        'Francouzská jižní vlajka',
+        'vlajka'
     ],
     '🇹🇬': [
         'Vlajka Toga',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'vlajka'
     ],
     '🇹🇭': [
         'Vlajka Thajska',
         ':th:',
-        'Thajská vlajka'
+        'Thajská vlajka',
+        'vlajka'
     ],
     '🇹🇯': [
         'Příznak Tádžikistánu',
         ':tj:',
-        'Tádžická vlajka'
+        'Tádžická vlajka',
+        'vlajka'
     ],
     '🇹🇰': [
         'Vlajka Tokelau',
         ':tk:',
-        'Vlajka Tokelauan'
+        'Vlajka Tokelauan',
+        'vlajka'
     ],
     '🇹🇱': [
         'Vlajka Východního Timoru',
         ':tl:',
         'Vlajka Timoru',
-        'Vlajka Východního Timoru'
+        'vlajka'
     ],
     '🇹🇲': [
         'Vlajka Turkmenistánu',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'vlajka'
     ],
     '🇹🇳': [
         'Vlajka Tuniska',
         ':tn:',
-        'Tuniská vlajka'
+        'Tuniská vlajka',
+        'vlajka'
     ],
     '🇹🇴': [
         'Příznak Tongy',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'vlajka'
     ],
     '🇹🇷': [
         'Vlajka Turecka',
         ':tr:',
-        'Turecká vlajka'
+        'Turecká vlajka',
+        'vlajka'
     ],
     '🇹🇹': [
         'Vlajka Trinidadu a Tobago',
-        ':tt:'
+        ':tt:',
+        'vlajka'
     ],
     '🇹🇻': [
         'Vlajka Tuvalu',
         ':tv:',
-        'Tuvalánská vlajka'
+        'Tuvalánská vlajka',
+        'vlajka'
     ],
     '🇹🇼': [
         'Vlajka Tchaj-wanu',
         ':tw:',
-        'Tchaj-wanská vlajka'
+        'Tchaj-wanská vlajka',
+        'vlajka'
     ],
     '🇹🇿': [
         'Vlajka Tanzanie',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'vlajka'
     ],
     '🇺🇦': [
         'Vlajka Ukrajiny',
         ':ua:',
-        'Ukrajinská vlajka'
+        'Ukrajinská vlajka',
+        'vlajka'
     ],
     '🇺🇬': [
         'Vlajka Ugandy',
         ':ug:',
-        'Ugandská vlajka'
+        'Ugandská vlajka',
+        'vlajka'
     ],
     '🇺🇲': [
         'Vlajka: odlehlé ostrovy USA',
-        ':um:'
+        ':um:',
+        'vlajka'
     ],
     '🇺🇸': [
         'Příznak Spojených států amerických',
         ':us:',
         'Americká vlajka',
-        'Americká vlajka'
+        'vlajka'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Vlajka: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'vlajka'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Vlajka: Uzbekistán',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'vlajka'
     ],
     '🇻🇦': [
         'Vlajka Svatého stolce',
         ':va:',
-        'Vanikánská vlajka'
+        'Vanikánská vlajka',
+        'vlajka'
     ],
     '🇻🇨': [
         'Vlajka Svatého Vincence a Grenadin',
-        ':vc:'
+        ':vc:',
+        'vlajka'
     ],
     '🇻🇪': [
         'Vlajka Venezuely',
         ':ve:',
-        'Venezuelská vlajka'
+        'Venezuelská vlajka',
+        'vlajka'
     ],
     '🇻🇬': [
         'Vlajka britských Panenských ostrovů',
         ':vg:',
-        'Vlajka britského panenského ostrova'
+        'Vlajka britského panenského ostrova',
+        'vlajka'
     ],
     '🇻🇮': [
         'Vlajka amerických Panenských ostrovů',
         ':vi:',
-        'Americká vlajka Panenského ostrova'
+        'Americká vlajka Panenského ostrova',
+        'vlajka'
     ],
     '🇻🇳': [
         'Vlajka Vietnamu',
         ':vn:',
-        'Vietnamská vlajka'
+        'Vietnamská vlajka',
+        'vlajka'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Vlajka: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'vlajka'
     ],
     '🇼🇫': [
         'Vlajka Wallis & Futuna',
-        ':wf:'
+        ':wf:',
+        'vlajka'
     ],
     '🇼🇸': [
         'Příznak Samoy',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'vlajka'
     ],
     '🇽🇰': [
         'Příznak Kosova',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'vlajka'
     ],
     '🇾🇪': [
         'Vlajka Jemenu',
         ':ye:',
-        'Jemenská vlajka'
+        'Jemenská vlajka',
+        'vlajka'
     ],
     '🇾🇹': [
         'Vlajka Mayotte',
         ':yt:',
-        'Mayotte vlajka'
+        'Mayotte vlajka',
+        'vlajka'
     ],
     '🇿🇦': [
         'Vlajka Jihoafrické republiky',
         ':za:',
-        'Jihoafrická vlajka'
+        'Jihoafrická vlajka',
+        'vlajka'
     ],
     '🇿🇲': [
         'Vlajka Zambie',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'vlajka'
     ],
     '🇿🇼': [
         'Vlajka Zimbabwe',
         ':zw:',
         'Zimbabwská vlajka',
-        'Zim vlajka'
+        'Zim vlajka',
+        'vlajka'
     ]
 };
 /*sports*/
@@ -7561,7 +16603,10 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Mužský skalní šploutví',
         'Man Horolezec',
-        ':man:'
+        ':man:',
+        'horolezec',
+        'lezec',
+        'stěna'
     ],
     '🧗{{skin_tone}}‍♀️': [
         'Horolezectví žen',
@@ -7569,7 +16614,10 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Ženský skalní šploutví',
         'Ženský Lékař',
-        ':woman:'
+        ':woman:',
+        'horolezkyně',
+        'lezkyně',
+        'stěna'
     ],
     '🧗{{skin_tone}}': [
         'Létání osoby',
@@ -7577,138 +16625,372 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Člověk Horolezec',
         'Člověk stoupání',
-        ':person:'
+        ':person:',
+        'člověk',
+        'člověk lezoucí po skalní stěně',
+        'hora',
+        'horolezec',
+        'horolezkyně',
+        'lezec',
+        'lezení',
+        'lezkyně',
+        'stěna'
     ],
     '🏇{{skin_tone}}': [
         'Koňské závody',
         ':horse_racing:',
         'Koňský závod',
-        'Jokejka'
+        'Jokejka',
+        'člověk',
+        'dostihový kůň',
+        'dostihový závod',
+        'dostihy',
+        'klasická trojkoruna',
+        'kůň',
+        'sport',
+        'Trojkoruna',
+        'závod',
+        'žokej',
+        'žokej na koni'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Lodní plachty',
-        ':skier:'
+    '⛷️': [
+        'Lyžař',
+        ':skier:',
+        'ski',
+        'snow',
+        'aktivita',
+        'člověk',
+        'lyžařka',
+        'lyže',
+        'lyžovat',
+        'sníh',
+        'sport',
+        'zima',
+        'zimní'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Snowboardista',
+        ':snowboarder:',
+        'člověk',
+        'jízda na snowboardu',
+        'lyže',
+        'prkno',
+        'sníh',
+        'snowboard',
+        'snowboardistka',
+        'sport',
+        'zimní'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Golfista',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'golf',
+        'muž'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
+    '🏌{{skin_tone}}‍♀️': [
         'Ženský Golfer',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'golf',
+        'golfistka',
+        'míček',
+        'odpal',
+        'odpaliště',
+        'sport',
+        'žena',
+        'žena hrající golf'
     ],
-    '🏌️{{skin_tone}}': [
+    '🏌{{skin_tone}}': [
         'Osoba Golfer',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'cvičné odpaliště',
+        'golf',
+        'golfista',
+        'golfové hřiště',
+        'golfový míček',
+        'míček',
+        'muž hrající golf',
+        'odpálit',
+        'osoba hrající golf',
+        'sport'
     ],
     '🏄{{skin_tone}}‍♂️': [
         'Člověk',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'muž',
+        'prkno',
+        'surf',
+        'surfař',
+        'surfing',
+        'surfování'
     ],
     '🏄{{skin_tone}}‍♀️': [
         'Žena Surfer',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'moře',
+        'oceán',
+        'pláž',
+        'prkno',
+        'sport',
+        'surf',
+        'surfařka',
+        'surfing',
+        'surfování',
+        'surfovat',
+        'surfující člověk',
+        'vlny',
+        'žena'
+    ],
+    '🛶': [
+        'Kánoe',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'člun',
+        'doprava',
+        'loď'
+    ],
+    '🛹': [
+        'Skateboard',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'jezdit na skateboardu',
+        'kolečka',
+        'prkno',
+        'skateboarding',
+        'skateboardista',
+        'skejt',
+        'skejťák',
+        'skejtovat'
     ],
     '🏄{{skin_tone}}': [
         'Osoba Surfer',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'člověk',
+        'moře',
+        'oceán',
+        'osoba na surfu',
+        'prkno',
+        'sport',
+        'surf',
+        'surfař',
+        'surfing',
+        'surfovací prkno',
+        'surfování',
+        'surfující člověk',
+        'vlny'
     ],
     '🚣{{skin_tone}}‍♂️': [
         'Člověk vrhne loď',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'člun',
+        'loďka',
+        'muž',
+        'plavidlo',
+        'pramice',
+        'veslař',
+        'veslice',
+        'veslování'
     ],
     '🚣{{skin_tone}}‍♀️': [
         'Ženská loď na vrhání',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'člun',
+        'jezero',
+        'loďka',
+        'plavba',
+        'plavidlo',
+        'pramice',
+        'řeka',
+        'rybařit',
+        'sport',
+        'veslařka',
+        'veslice',
+        'veslování',
+        'výlet lodí',
+        'žena'
     ],
     '🚣{{skin_tone}}': [
         'Člověk vrhne loď',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'člun',
+        'kanoe',
+        'loď',
+        'loďka',
+        'plavidlo',
+        'pramice',
+        'řeka',
+        'rybařit',
+        'veslař',
+        'veslice',
+        'veslování',
+        'veslovat',
+        'veslující osoba'
     ],
     '🏊{{skin_tone}}‍♂️': [
         'Člověk plavání',
         ':man_swimming:',
         ':swimming:',
         'Pán plavec',
-        ':man:'
+        ':man:',
+        'muž',
+        'plavání',
+        'plavec'
     ],
     '🏊{{skin_tone}}‍♀️': [
         'Ženské plavky',
         ':woman_swimming:',
         ':swimming:',
         'Ženský plavce',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'plavání',
+        'plavat',
+        'plavkyně',
+        'sport',
+        'žena'
     ],
     '🏊{{skin_tone}}': [
         'Člověk plavání',
         ':person_swimming:',
         ':swimming:',
         'Osoba plavec',
-        ':person:'
+        ':person:',
+        'bazén',
+        'člověk',
+        'muž',
+        'plavající muž',
+        'plavající osoba',
+        'plavání',
+        'plavat',
+        'plavec',
+        'plavecký závod',
+        'sport'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
+    '⛹{{skin_tone}}‍♂️': [
         'Man Bouncing koule',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Man Basketbalový hráč',
-        ':man:'
+        ':man:',
+        'míč',
+        'muž',
+        'muž driblující s míčem'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
+    '⛹{{skin_tone}}‍♀️': [
         'Bouncing koule žen',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Dámský Basketbalový hráč',
-        ':woman:'
+        ':woman:',
+        'basketbal',
+        'člověk',
+        'driblovat',
+        'driblující člověk',
+        'driblující žena',
+        'hráčka basketbalu',
+        'míč',
+        'sport',
+        'žena',
+        'žena driblující s míčem',
+        'žena s míčem'
     ],
-    '⛹️{{skin_tone}}': [
+    '⛹{{skin_tone}}': [
         'Odbalovací koule osoby',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Osoba hráče Basketbalu',
-        ':person:'
+        ':person:',
+        'basketbal',
+        'člověk',
+        'driblovat',
+        'driblující muž',
+        'hráč basketbalu',
+        'míč',
+        'muž',
+        'muž s míčem',
+        'osoba driblující s míčem',
+        'sport'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
+    '🏋{{skin_tone}}‍♂️': [
         'Váhy otočných manů',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Člověk na váhu',
-        ':man:'
+        ':man:',
+        'činka',
+        'muž',
+        'silák',
+        'tíha',
+        'váha',
+        'vzpěrač',
+        'vzpírání'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
+    '🏋{{skin_tone}}‍♀️': [
         'Závaží pro ženu',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Závaží žen',
-        ':woman:'
+        ':woman:',
+        'činka',
+        'člověk',
+        'člověk zvedající činky',
+        'posilování',
+        'silná',
+        'sport',
+        'tíha',
+        'váha',
+        'vzpěračka',
+        'vzpírání',
+        'vzpírat',
+        'závaží',
+        'žena',
+        'žena zvedající činky'
     ],
-    '🏋️{{skin_tone}}': [
+    '🏋{{skin_tone}}': [
         'Váha výtahu osoby',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Váha osoby',
-        ':person:'
+        ':person:',
+        'činka',
+        'dřep',
+        'kulturista',
+        'muž zvedající činky',
+        'osoba vzpírající činku',
+        'posilování',
+        'posilovna',
+        'powerlifting',
+        'silák',
+        'tíha',
+        'váha',
+        'vzpěrač',
+        'vzpírání',
+        'závaží'
     ],
     '🚴{{skin_tone}}‍♂️': [
         'Cyklistika člověka',
@@ -7716,146 +16998,333 @@ emojis_language[lang][8] = {
         ':biking:',
         'Cyklista člověka',
         'Cyklista mužů',
-        ':man:'
+        ':man:',
+        'cyklista',
+        'cyklistika',
+        'kolo',
+        'muž'
     ],
     '🚴{{skin_tone}}‍♀️': [
         'Dámská cyklistika',
         ':woman_biking:',
         ':biking:',
         'Cyklista žen',
-        'Cyklista žen',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'cyklistika',
+        'cyklistka',
+        'jet na kole',
+        'jízda na kole',
+        'kolo',
+        'sport',
+        'žena'
     ],
     '🚴{{skin_tone}}': [
         'Cyklistika osoby',
         ':person_biking:',
         ':biking:',
         'Osoba na cyklistu',
-        'Osoba na cyklistu',
-        ':person:'
+        ':person:',
+        'člověk',
+        'cyklista',
+        'cyklistika',
+        'horské kolo',
+        'jízda na kole',
+        'kolo',
+        'muž na kole',
+        'osoba na kole',
+        'silniční kolo',
+        'sport'
     ],
     '🚵{{skin_tone}}‍♂️': [
         'Pánská horská kolo',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Man horský Biker',
-        ':man:'
+        ':man:',
+        'cyklistika',
+        'hora',
+        'horský cyklista',
+        'kolo',
+        'muž'
     ],
     '🚵{{skin_tone}}‍♀️': [
         'Dámská horská cyklistika',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Ženská horská biker',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'cyklistika',
+        'cyklistka',
+        'hora',
+        'horská cyklistka',
+        'horské kolo',
+        'jet na kole',
+        'jízda',
+        'jízda na kole',
+        'kolo',
+        'sport',
+        'žena',
+        'žena na horském kole'
     ],
     '🚵{{skin_tone}}': [
         'Osoba na horském kole',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Osoba horského Biker',
-        ':person:'
+        ':person:',
+        'člověk',
+        'cyklista',
+        'cyklistika',
+        'hora',
+        'horská cyklistika',
+        'horské kolo',
+        'jízda',
+        'kolo',
+        'muž na horském kole',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♂️': [
         'Člověk kolečko',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Člověk na kolečko',
-        ':man:'
+        ':man:',
+        'člověk',
+        'gymnasta',
+        'gymnastika',
+        'hvězda',
+        'muž',
+        'muž dělá přemet stranou',
+        'muž dělající přemet stranou',
+        'přemet',
+        'přemet stranou',
+        'radost',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♀️': [
         'Ženské kolečko',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Ženský kolečko',
-        ':woman:'
+        ':woman:',
+        'akrobacie',
+        'člověk',
+        'gymnastika',
+        'gymnastka',
+        'hvězda',
+        'přemet',
+        'přemet stranou',
+        'radost',
+        'sport',
+        'žena',
+        'žena dělá přemet stranou',
+        'žena dělající přemet stranou'
     ],
     '🤸{{skin_tone}}': [
         'Člověk kolečko',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Člověk na kolečko',
-        ':person:'
+        ':person:',
+        'akrobacie',
+        'člověk',
+        'gymnastika',
+        'hvězda',
+        'osoba dělající přemet stranou',
+        'radost',
+        'sport'
     ],
-    '🤼‍♂️': [
+    '🤼{{skin_tone}}‍♂️': [
         'Muži Wrestling',
         ':men_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Válečníky',
-        ':man:'
+        ':man:',
+        'boxerský ring',
+        'člověk',
+        'muž',
+        'muži',
+        'souboj',
+        'sport',
+        'zápas',
+        'zápasící muži',
+        'zápasníci',
+        'zápasník'
     ],
-    '🤼‍♀️': [
+    '🤼{{skin_tone}}‍♀️': [
         'Ženy Wrestling',
         ':women_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Válečníky',
-        ':woman:'
+        ':woman:',
+        'boxerský ring',
+        'člověk',
+        'souboj',
+        'sport',
+        'zápas',
+        'zápasící ženy',
+        'zápasnice',
+        'zápasník',
+        'žena',
+        'ženy'
     ],
-    '🤼': [
+    '🤼{{skin_tone}}': [
         'Lidé zápasí',
         ':people_wrestling:',
         ':wrestling:',
         'Wrestling',
         'Válečníky',
-        ':person:'
+        ':person:',
+        'bojový sport',
+        'boxerský ring',
+        'člověk',
+        'duel',
+        'sport',
+        'zápas',
+        'zápasící dvojice',
+        'zápasník'
     ],
     '🤽{{skin_tone}}‍♂️': [
         'Man Hraní voda Polo',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'atlet',
+        'člověk',
+        'hráč póla',
+        'hráč vodního póla',
+        'muž',
+        'pólo',
+        'sport',
+        'voda',
+        'vodní pólo',
+        'vodní sport'
     ],
     '🤽{{skin_tone}}‍♀️': [
         'Ženská hrající vodu Polo',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'atletka',
+        'člověk',
+        'hráčka póla',
+        'hráčka vodního póla',
+        'pólo',
+        'sport',
+        'voda',
+        'vodní pólo',
+        'vodní sport',
+        'žena'
     ],
     '🤽{{skin_tone}}': [
         'Osoba hraje vodu Polo',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'člověk',
+        'osoba hrající vodní pólo',
+        'plavání',
+        'plavat',
+        'pólo',
+        'sport',
+        'voda',
+        'vodní pólo',
+        'vodní sport'
     ],
     '🤾{{skin_tone}}‍♂️': [
         'Man Hraje rukou',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'házená',
+        'házenkář',
+        'míč',
+        'muž',
+        'sport'
     ],
     '🤾{{skin_tone}}‍♀️': [
         'Dámská hrací koule',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'chytit',
+        'člověk',
+        'házená',
+        'házenkářka',
+        'hodit',
+        'míč',
+        'sport',
+        'vybíjená',
+        'žena',
+        'žena s míčem'
     ],
     '🤾{{skin_tone}}': [
         'Osoba hraje hru',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'chytit',
+        'člověk',
+        'házená',
+        'házenkář',
+        'hodit',
+        'míč',
+        'nadhazovat',
+        'osoba hrající házenou',
+        'sport',
+        'zápas'
     ],
     '🤹{{skin_tone}}‍♂️': [
         'Člověk',
         ':man_juggling:',
         ':juggling:',
         'Mužský Juggler',
-        ':man:'
+        ':man:',
+        'balancovat',
+        'cirkus',
+        'míčky',
+        'multitasking',
+        'muž',
+        'rovnováha',
+        'šikovnost',
+        'žonglér',
+        'žonglování',
+        'žonglovat'
     ],
     '🤹{{skin_tone}}‍♀️': [
         'Ženský džugging',
         ':woman_juggling:',
         ':juggling:',
         'Žena Juggler',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'multitasking',
+        'rovnováha',
+        'šikovnost',
+        'žena',
+        'žonglérka',
+        'žonglování',
+        'žonglovat'
     ],
     '🤹{{skin_tone}}': [
         'Člověk',
         ':person_juggling:',
         ':juggling:',
         'Osoba Juggler',
-        ':person:'
+        ':person:',
+        'balancovat',
+        'cirkus',
+        'multitasking',
+        'rovnováha',
+        'šikovnost',
+        'žonglování',
+        'žonglovat',
+        'žonglující osoba'
     ],
     '🧘{{skin_tone}}‍♂️': [
         'Člověk v Lotus pozici',
@@ -7865,7 +17334,13 @@ emojis_language[lang][8] = {
         'Zen',
         'Kroužková noha',
         'Joga',
-        ':man:'
+        ':man:',
+        'jóga',
+        'lotos',
+        'lotosová',
+        'meditace',
+        'muž v lotosovém sedu',
+        'pozice'
     ],
     '🧘{{skin_tone}}‍♀️': [
         'Žena v Lotus pozici',
@@ -7875,7 +17350,13 @@ emojis_language[lang][8] = {
         'Zen',
         'Kroužková noha',
         'Joga',
-        ':woman:'
+        ':woman:',
+        'jóga',
+        'lotos',
+        'lotosová',
+        'meditace',
+        'pozice',
+        'žena v lotosovém sedu'
     ],
     '🧘{{skin_tone}}': [
         'Osoba na Lotus pozici',
@@ -7885,61 +17366,191 @@ emojis_language[lang][8] = {
         'Zen',
         'Kroužková noha',
         'Joga',
-        ':person:'
+        ':person:',
+        'člověk',
+        'člověk v pozici lotosového květu',
+        'jóga',
+        'jogínka',
+        'klid',
+        'lotos',
+        'lotosová',
+        'lotosový květ',
+        'meditace',
+        'osoba v lotosovém sedu',
+        'pozice',
+        'relaxace',
+        'turecký sed'
     ],
     '🏃{{skin_tone}}‍♂️': [
         'Muž běží',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'běh',
+        'běžící muž',
+        'maraton',
+        'muž',
+        'závod'
     ],
     '🏃{{skin_tone}}‍♀️': [
         'Ženský běh',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'běh',
+        'běžící žena',
+        'běžkyně',
+        'chvátat',
+        'člověk',
+        'honem',
+        'kvapit',
+        'maraton',
+        'pádit',
+        'rychle',
+        'rychlost',
+        'spěchat',
+        'už jdu',
+        'závod',
+        'žena'
     ],
     '🏃{{skin_tone}}': [
         'Člověk běží',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'běh',
+        'běžec',
+        'běžící člověk',
+        'běžící osoba',
+        'chvátat',
+        'honem',
+        'maraton',
+        'rychlost',
+        'spěchat',
+        'tempo',
+        'závod'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Běžící muž: – směr doprava',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        '–',
+        'běh',
+        'běžící muž',
+        'doprava',
+        'maraton',
+        'muž',
+        'směr',
+        'závod'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Baletní tanečník',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'balet',
+        'baletka',
+        'tanečník'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Běžící žena: – směr doprava',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        '–',
+        'běh',
+        'běžící žena',
+        'běžkyně',
+        'chvátat',
+        'člověk',
+        'doprava',
+        'honem',
+        'kvapit',
+        'maraton',
+        'pádit',
+        'rychle',
+        'rychlost',
+        'směr',
+        'spěchat',
+        'už jdu',
+        'závod',
+        'žena'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Běžící osoba: – směr doprava',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        '–',
+        'běh',
+        'běžec',
+        'běžící člověk',
+        'běžící osoba',
+        'chvátat',
+        'doprava',
+        'honem',
+        'maraton',
+        'rychlost',
+        'směr',
+        'spěchat',
+        'tempo',
+        'závod'
     ],
     '🕺{{skin_tone}}': [
         'Man tanec',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'člověk',
+        'elegantní',
+        'flamenco',
+        'muž',
+        'salsa',
+        'slavnostní',
+        'smím prosit',
+        'talent',
+        'tančící muž',
+        'tancovat',
+        'tanec',
+        'tanečnice',
+        'tanečník',
+        'tango',
+        'žena'
     ],
     '💃{{skin_tone}}': [
         'Tanec žen',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'člověk',
+        'elegantní',
+        'flamenco',
+        'ples',
+        'salsa',
+        'slavnostní',
+        'smím prosit',
+        'tančící žena',
+        'tancovat',
+        'tanec',
+        'tanečnice',
+        'tango',
+        'žena'
     ],
     '🤺': [
         'Oplocení osoby',
         ':person_fencing:',
         'Člověk',
-        ':fencing:'
+        ':fencing:',
+        'kord',
+        'meč',
+        'rapír',
+        'šerm',
+        'šermíř',
+        'šermířka',
+        'šermovat',
+        'sport',
+        'sportovní'
     ],
     '🏆': [
         'Trofej',
@@ -7947,14 +17558,35 @@ emojis_language[lang][8] = {
         'Mistrovství',
         'Vítěz',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'cena',
+        'odměna',
+        'pohár',
+        'šampion',
+        'sport',
+        'titul',
+        'trofejní pohár',
+        'vítězství',
+        'výhra',
+        'vyhrát'
     ],
     '🏅': [
         'Sportovní medaile',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'cena',
+        'hvězda',
+        'medaile',
+        'nejlepší',
+        'ocenění',
+        'sport',
+        'vítěz',
+        'výhra',
+        'výhra v soutěži',
+        'zlatá medaile',
+        'zlato'
     ],
     '🥇': [
         '1. místo medaile',
@@ -7963,7 +17595,15 @@ emojis_language[lang][8] = {
         'Medaile prvního místa',
         'Zlatá medaile',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'medaile',
+        'medaile za 1. místo',
+        'místo',
+        'první',
+        'trikolóra',
+        'vítězství',
+        'vyhrát',
+        'zlato'
     ],
     '🥈': [
         '2. místo medaile',
@@ -7973,7 +17613,13 @@ emojis_language[lang][8] = {
         'Stříbrná medaile',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'druhé',
+        'medaile',
+        'medaile za 2. místo',
+        'místo',
+        'stříbro',
+        'trikolóra'
     ],
     '🥉': [
         'Medaile 3. místa',
@@ -7982,36 +17628,73 @@ emojis_language[lang][8] = {
         'Medaile třetího místa',
         'Bronzová medaile',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'bronz',
+        'medaile',
+        'medaile za 3. místo',
+        'místo',
+        'třetí',
+        'trikolóra'
     ],
     '⚽': [
         'Fotbal',
         ':football:',
-        'Fotbal',
         ':white:',
-        ':black:'
+        ':black:',
+        'balón',
+        'fotbalový míč',
+        'kopaná',
+        'Messi',
+        'míč',
+        'Ronaldo',
+        'sport'
     ],
     '⚾': [
-        'Baseball',
+        'Baseballový míček',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'baseball',
+        'míč',
+        'sport'
     ],
     '🥎': [
-        'Softball',
+        'Softballový míček',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'míč',
+        'míček',
+        'nadhoz',
+        'rukavice',
+        'softball',
+        'sport'
     ],
     '🏀': [
         'Basketbalový',
         ':basketball:',
         ':orange:',
-        'Basketbal a Hoop'
+        'Basketbal a Hoop',
+        'basketbal',
+        'basketbalový míč',
+        'koš',
+        'košíková',
+        'košíkovou',
+        'míč',
+        'obruč',
+        'sport'
     ],
     '🏐': [
-        'Volleyball',
+        'Volejbalový míč',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'balón',
+        'hra',
+        'míč',
+        'míč na volejbal',
+        'odbíjená',
+        'sport',
+        'volejbal',
+        'volejbalový'
     ],
     '🏈': [
         'Americký fotbal',
@@ -8019,15 +17702,31 @@ emojis_language[lang][8] = {
         'Fotbal',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'americký',
+        'fotbalová',
+        'fotbalový',
+        'míč',
+        'míč na americký fotbal',
+        'šiška',
+        'sport',
+        'Super Bowl'
     ],
     '🏉': [
-        'Rugby Football',
+        'Míč na rugby',
         ':rugby:',
         'Fotbal',
         'Liga',
         'Rugby',
-        'Mníkovec bělolemý'
+        'Mníkovec bělolemý',
+        'americký fotbal',
+        'míč',
+        'míč na ragby',
+        'ragby',
+        'rugbyová',
+        'rugbyový',
+        'šiška',
+        'sport'
     ],
     '🎾': [
         'Tenis',
@@ -8036,63 +17735,136 @@ emojis_language[lang][8] = {
         'Kulička',
         'Nekombinovaná',
         'Racquet',
-        ':yellow:'
+        ':yellow:',
+        'míček',
+        'raketa',
+        'sport',
+        'tenisák',
+        'tenisový'
     ],
     '🥏': [
         'Letecký disk',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'chytat',
+        'disk',
+        'frisbíčko',
+        'házecí disk',
+        'házecí talíř',
+        'házet',
+        'létající talíř',
+        'sport',
+        'ultimate'
     ],
     '🎳': [
         'Bowling',
         ':bowling:',
         'Piny',
         'Skitty',
-        'Deset Pin Bowling'
+        'Deset Pin Bowling',
+        'bowlingová',
+        'hra',
+        'koule',
+        'koule na bowling',
+        'kuželka',
+        'kuželky',
+        'sport',
+        'strike'
     ],
     '🏏': [
         'Kriket',
         ':cricket:',
         'Netopýr',
-        'Kulička'
+        'Kulička',
+        'hra',
+        'kriketová pálka',
+        'míč',
+        'míček',
+        'pálka',
+        'sport'
     ],
     '🏑': [
         'Hokejka pole',
         ':field_hockey:',
         'Kulička',
-        'Připnout'
+        'Připnout',
+        'florbal',
+        'hokej',
+        'hokejka',
+        'hra',
+        'míč',
+        'míček',
+        'pozemní hokej',
+        'sport'
     ],
     '🏒': [
         'Ledová hokej',
         ':ice_hockey:',
         'Kulička',
-        'Připnout'
+        'Připnout',
+        'hokej',
+        'hokejka',
+        'hokejka a puk',
+        'hra',
+        'led',
+        'lední hokej',
+        'puk',
+        'sport'
     ],
     '🥍': [
         'Akróza',
         ':lacrosse:',
         'Kulička',
         'Připnout',
-        ':red:'
+        ':red:',
+        'branka',
+        'gól',
+        'lakros',
+        'lakroska',
+        'lakrosová hůl',
+        'míč',
+        'sport'
     ],
     '🏓': [
-        'Ping Pong',
+        'Stolní tenis',
         ':ping_pong:',
         ':table_tennis:',
-        'Stolní tenis',
         'Kulička',
-        'Paddle'
+        'Paddle',
+        'hra',
+        'míč',
+        'míček',
+        'pálka',
+        'ping pong',
+        'ping-pong',
+        'pingpong',
+        'sport'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Štětina',
-        'Racquet'
+        'Racquet',
+        'badmintonový míček',
+        'hra',
+        'košíček',
+        'košík',
+        'míček',
+        'opeřený míček',
+        'péřový míček',
+        'raketa',
+        'sport'
     ],
     '🥊': [
         'Boxerská rukavice',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'box',
+        'boxérská rukavice',
+        'boxerský',
+        'červená',
+        'rukavice',
+        'sport'
     ],
     '🥋': [
         'Unikátní umělecky',
@@ -8102,52 +17874,133 @@ emojis_language[lang][8] = {
         ':kung_fu:',
         'Judo',
         'Karát',
-        'Kung fu'
+        'Kung fu',
+        'bojové umění',
+        'černý pás',
+        'džudo',
+        'karate',
+        'kimono',
+        'kimono na bojové umění',
+        'pásek',
+        'sport',
+        'sportovní kimono',
+        'taekwon-do',
+        'taekwondo'
     ],
     '⛳': [
         'Vlajka v díle',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Golfová vlajka'
+        'Golfová vlajka',
+        'červená vlajka',
+        'golf',
+        'golfová',
+        'golfové hřiště',
+        'jamka',
+        'jamka s vlajkou',
+        'sport'
     ],
     '⛸️': [
         'Ledová brusle',
         ':ice_skate:',
-        'Lyžování'
+        'Lyžování',
+        'brusle',
+        'bruslení',
+        'bruslit',
+        'krasobruslení',
+        'led',
+        'sport',
+        'zimní'
     ],
     '🎣': [
         'Rybolov',
         ':fishing:',
         'Pól',
         'Ryby',
-        'Rybářský prut'
+        'Rybářský prut',
+        'chytat ryby',
+        'prut',
+        'ryba',
+        'rybář',
+        'rybařit',
+        'sport',
+        'udice',
+        'úlovek',
+        'zábava'
     ],
     '🎽': [
         'Běží triko',
         ':running_shirt:',
         'Nezadaný',
-        'Svára'
+        'Svára',
+        'atletika',
+        'běh',
+        'běžecké tričko',
+        'běžecký úbor',
+        'šerpa',
+        'sport',
+        'tričko',
+        'tričko na běh',
+        'triko',
+        'trikot'
     ],
     '🎿': [
         'Lyžařské potřeby',
         ':skis:',
         'Lyžování',
-        'Boot'
+        'Boot',
+        'lyžáky',
+        'lyže',
+        'lyžovat',
+        'skialp',
+        'sníh',
+        'sport',
+        'zimní'
     ],
     '🛷': [
-        'Sled',
-        ':sled:'
+        'Sáňky',
+        ':sled:',
+        'saně',
+        'sáně',
+        'sáňkovat',
+        'sníh',
+        'sport',
+        'zima',
+        'zimní'
     ],
     '🥌': [
         'Kámen na uzdravení',
-        ':curling_stone:'
+        ':curling_stone:',
+        'curling',
+        'curlingový kámen',
+        'hra',
+        'kámen',
+        'kanadský',
+        'led',
+        'sport',
+        'zimní'
     ],
     '🎯': [
         'Přímý zásah',
         ':direct_hit:',
         'Lukostřelec',
         'Bullseye',
-        'Tmavě'
+        'Tmavě',
+        'cíl',
+        'hra',
+        'přesný zásah do terče',
+        'přímo do černého',
+        'přímý zásah do terče',
+        'šipka',
+        'sport',
+        'střed',
+        'střed terče',
+        'středu',
+        'terč',
+        'trefa',
+        'úspěch',
+        'zábava',
+        'zásah'
     ],
     '🎱': [
         'Pool 8 koule',
@@ -8155,7 +18008,21 @@ emojis_language[lang][8] = {
         'bubble raider',
         'Snooker',
         'Kulečníky',
-        ':black:'
+        ':black:',
+        '8',
+        'biliár',
+        'billiard',
+        'černá',
+        'černý',
+        'číslo',
+        'hra',
+        'koule',
+        'koule na kulečník',
+        'kulečník',
+        'kulečníková koule 8',
+        'osm',
+        'pool',
+        'sport'
     ],
     '🎮': [
         'Ovladač video hry',
@@ -8165,21 +18032,55 @@ emojis_language[lang][8] = {
         'PlayStation',
         'Xbox',
         'Gamepad',
-        'Wii U'
+        'Wii U',
+        'hra',
+        'hrát',
+        'konzole',
+        'ovladač',
+        'pařit',
+        'počítač',
+        'videohra',
+        'zábava'
     ],
     '♟️': [
         'Černý šachový pěšec',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'figurka',
+        'pěšák',
+        'pěšec',
+        'pión',
+        'šachy'
     ],
     '🏹': [
         'Luk a šíp',
         ':arch:',
-        'Arch'
+        'Arch',
+        'horoskop',
+        'lučištník',
+        'luk',
+        'lukostřelba',
+        'lukostřelec',
+        'nástroj',
+        'šíp',
+        'sport',
+        'střelec',
+        'výzbroj',
+        'zbraň',
+        'znamení Střelce',
+        'zvěrokruh'
     ],
     '🥅': [
         'Cílová síť',
-        ':goal_net:'
+        ':goal_net:',
+        'brána',
+        'branka',
+        'fotbal',
+        'gól',
+        'hokej',
+        'síť',
+        'sport',
+        'sportovní branka'
     ],
     '🀄': [
         'Mahjong červený drak',
@@ -8187,7 +18088,13 @@ emojis_language[lang][8] = {
         'Mahdžán',
         'Mahjong Tile',
         '中',
-        'Mahjong Tile Red Dragon'
+        'Mahjong Tile Red Dragon',
+        'červená',
+        'červený drak v mahjongu',
+        'hra',
+        'madžong',
+        'mah-jong',
+        'mahjong'
     ],
     '🎴': [
         'Květinové karty',
@@ -8195,7 +18102,14 @@ emojis_language[lang][8] = {
         'Kopie karet',
         'Hanafuda',
         'Hwatu',
-        'Přehrávání karet'
+        'Přehrávání karet',
+        'herní karty s květinami',
+        'hra',
+        'hrací karty s květinami',
+        'hraní',
+        'japonský',
+        'karta',
+        'květina'
     ]
 };
 /*travel and places*/
@@ -8204,7 +18118,14 @@ emojis_language[lang][9] = {
         'Parní lokomotiva',
         ':steam_train:',
         'Parní vlak',
-        'Železniční lokomotiva'
+        'Železniční lokomotiva',
+        'cestování',
+        'doprava',
+        'lokomotiva',
+        'pára',
+        'vlak',
+        'vozidlo',
+        'železnice'
     ],
     '🚃': [
         'Železniční vozidlo',
@@ -8212,371 +18133,1046 @@ emojis_language[lang][9] = {
         'Železniční',
         'Železniční auto',
         'Železniční přeprava',
-        'Železniční vozy'
+        'Železniční vozy',
+        'cestování',
+        'doprava',
+        'električka',
+        'elektrický',
+        'šalina',
+        'tramvaj',
+        'trolejbus',
+        'vagon',
+        'vagón',
+        'vlak',
+        'vozidlo',
+        'železnice'
     ],
     '🚄': [
         'Vysokorychlostní vlak',
-        ':high_speed_train:'
+        ':high_speed_train:',
+        'cestování',
+        'doprava',
+        'dopravní prostředek',
+        'pendolino',
+        'rychlost',
+        'rychlovlak',
+        'rychlý',
+        'šinkansen',
+        'TGV',
+        'vlak',
+        'vozidlo',
+        'železnice'
     ],
     '🚅': [
         'Vlak nábojnice',
         ':bullet_train:',
         'Shinkansen',
-        'Vysokorychlostní vlak s nábojem'
+        'Vysokorychlostní vlak s nábojem',
+        'cestování',
+        'doprava',
+        'japonský rychlovlak',
+        'pendolino',
+        'rychlost',
+        'rychlovlak',
+        'šinkansen',
+        'špička',
+        'TGV',
+        'vlak',
+        'vozidlo',
+        'železnice'
     ],
     '🚆': [
         'Vlak',
-        ':train:'
+        ':train:',
+        'doprava',
+        'húú',
+        'lokomotiva',
+        'mašinka',
+        'příjezd',
+        'vláček',
+        'vozidlo',
+        'železnice'
     ],
     '🚇': [
         'Podzemní',
         ':underground:',
         'Trubka',
         'Metro',
-        'Dálnice'
+        'Dálnice',
+        'cestování',
+        'doprava',
+        'dráha',
+        'tunel',
+        'vozidlo'
     ],
     '🚈': [
         'Světlá kolejnice',
         ':light_rail:',
-        'Vlak'
+        'Vlak',
+        'doprava',
+        'jednokolejka',
+        'příjezd',
+        'příměstský vlak',
+        'rychlodrážní tramvaj',
+        'tramvaj',
+        'vozidlo',
+        'železnice'
     ],
     '🚊': [
-        'Tram',
-        ':tram:'
+        'Tramvaj',
+        ':tram:',
+        'doprava',
+        'příměstský vlak',
+        'vozidlo'
     ],
     '🚝': [
-        'Monorail',
+        'Jednokolejka',
         ':monorail:',
-        'Vlak'
+        'Vlak',
+        'doprava',
+        'jednokolejná',
+        'visutá dráha',
+        'vozidlo'
     ],
     '🚞': [
         'Horská železnice',
         ':mountain_railway:',
         'Funicular',
-        'Vlak a hora'
+        'Vlak a hora',
+        'doprava',
+        'hora',
+        'horský vlak',
+        'hory',
+        'ozubnicová dráha',
+        'vagon',
+        'vagón',
+        'vozidlo',
+        'výlet',
+        'železnice'
     ],
     '🚋': [
         'Tram auto',
-        ':tram_car:'
+        ':tram_car:',
+        'doprava',
+        'električka',
+        'šalina',
+        'tramvaj',
+        'trolej',
+        'trolejbus',
+        'vagon',
+        'vagón',
+        'vagon tramvaje',
+        'vagón tramvaje',
+        'vozidlo'
     ],
     '🚌': [
         'Autobus',
         ':bus:',
-        'trenér'
+        'trenér',
+        'doprava',
+        'školní autobus',
+        'vozidlo',
+        'žlutý'
     ],
     '🚍': [
         'Nadcházející autobusová doprava',
         ':front_of_bus:',
-        'Přední strana autobusu'
+        'Přední strana autobusu',
+        'autobus',
+        'doprava',
+        'příjezd',
+        'přijíždějící',
+        'vozidlo'
     ],
     '🚎': [
         'Trolejbus',
         ':trolleybus:',
-        'Elektroautobusová autobusová doprava'
+        'Elektroautobusová autobusová doprava',
+        'doprava',
+        'trolej',
+        'vozidlo'
     ],
     '🚐': [
         'Minibus',
         ':minibus:',
         'Miniván',
-        'Mover mezi lidmi'
+        'Mover mezi lidmi',
+        'autobus',
+        'bus',
+        'cestování',
+        'dodávka',
+        'doprava',
+        'dopravní prostředek',
+        'jet',
+        'jízda',
+        'mikrobus',
+        'vozidlo'
     ],
     '🚑': [
-        'Ambulance',
-        ':ambulance:'
+        'Sanitka',
+        ':ambulance:',
+        'ambulance',
+        'doprava',
+        'pohotovost',
+        'první pomoc',
+        'rychlá záchranná služba',
+        'vozidlo',
+        'záchranka'
     ],
     '🚒': [
         'Požární motor',
         ':fire_engine:',
         'Požární oddělení',
-        'Požární kamion'
+        'Požární kamion',
+        'doprava',
+        'hasiči',
+        'hasičské auto',
+        'hoří',
+        'oheň',
+        'požár',
+        'požárníci',
+        'truck',
+        'vozidlo'
     ],
     '🚓': [
         'Policejní auto',
         ':police_car:',
         'Auto Cop',
-        'Strana policejního auta'
+        'Strana policejního auta',
+        'auto',
+        'doprava',
+        'hlídka',
+        'policie',
+        'vozidlo'
     ],
     '🚔': [
         'Nadcházející policejní auto',
         ':front_of_police_car:',
         'Přední část policejního automobilu',
-        'Auto Cop'
+        'Auto Cop',
+        'auto',
+        'doprava',
+        'policie',
+        'příjezd',
+        'přijíždějící',
+        'přijíždějící policejní auto',
+        'vozidlo',
+        'vůz'
     ],
     '🚕': [
-        'Taxi',
+        'Taxík',
         ':taxi:',
         'Taxi v New Yorku',
-        'Strana taxi'
+        'Strana taxi',
+        'cestování',
+        'doprava',
+        'jet',
+        'jízda',
+        'řidič',
+        'řídit taxík',
+        'taxi',
+        'taxikář',
+        'Uber',
+        'vozidlo',
+        'žlutý taxík'
     ],
     '🚖': [
-        'Taxi',
+        'Přijíždějící taxík',
         ':front_of_taxi:',
         'Nadcházející Taxi',
-        'Přední strana taxi'
+        'Přední strana taxi',
+        'cestování',
+        'doprava',
+        'jet',
+        'jízda',
+        'lyft',
+        'příjezd',
+        'přijíždějící',
+        'taxi',
+        'taxikář',
+        'Uber',
+        'vozidlo',
+        'zastavit taxík',
+        'žlutý taxík'
     ],
     '🚗': [
         'Automobil',
         ':car:',
         'Červené auto',
         'Strana auta',
-        'Automobil'
+        'autíčko',
+        'auto',
+        'červené',
+        'doprava',
+        'jet',
+        'jízda',
+        'osobní',
+        'vozidlo',
+        'vůz'
     ],
     '🚘': [
         'Nadcházející automobil',
         ':front_of_car:',
         'Červené auto',
-        'Přední strana auta'
+        'Přední strana auta',
+        'auto',
+        'automobil',
+        'červená',
+        'doprava',
+        'jet',
+        'jízda',
+        'osobní',
+        'příjezd',
+        'přijíždějící',
+        'vozidlo',
+        'vůz'
     ],
     '🚚': [
         'Doručovací nákladní vůz',
         ':lorry:',
-        'Lorry'
+        'Lorry',
+        'auto',
+        'dodávka',
+        'doprava',
+        'dovoz',
+        'jet',
+        'jízda',
+        'kamion',
+        'náklaďák',
+        'nákladní auto',
+        'rozvážka',
+        'rozvoz',
+        'truck',
+        'vozidlo',
+        'zásobování'
     ],
     '🚛': [
         'Kloubová rytina',
         ':articulated_lorry:',
-        'Zelený nákladní vůz'
+        'Zelený nákladní vůz',
+        'auto',
+        'autodoprava',
+        'doprava',
+        'jet',
+        'jízda',
+        'kamion',
+        'kamión',
+        'náklaďák',
+        'nákladní',
+        'řídit',
+        'stěhování',
+        'tahač s návěsem',
+        'tir',
+        'tirák',
+        'truck',
+        'vozidlo'
     ],
     '🚜': [
         'Traktor',
         ':tractor:',
-        'Hospodářství'
+        'Hospodářství',
+        'doprava',
+        'farma',
+        'vesnice',
+        'vozidlo'
     ],
     '🛻': [
         'Nákladní auto',
-        ':pickup_truck:'
+        ':pickup_truck:',
+        'autíčko',
+        'auto s korbou',
+        'automobil',
+        'doprava',
+        'dopravní prostředek',
+        'kamion',
+        'malá dodávka',
+        'náklaďák',
+        'nákladní',
+        'pick-up',
+        'pickup',
+        'polododávka',
+        'přeprava',
+        'valník',
+        'vůz'
     ],
     '🏎️': [
         'Závodní auto',
         ':racing_car:',
         'F1',
         'Vzorec č. 1',
-        'Závodní auto'
+        'auto',
+        'červená',
+        'doprava',
+        'formule',
+        'svištět',
+        'závod',
+        'závodit',
+        'závodnička'
     ],
     '🏍️': [
         'Motorické kolo',
         ':motorbike:',
-        'Motocykl'
+        'Motocykl',
+        'cestování',
+        'doprava',
+        'dopravní prostředek',
+        'motorka',
+        'vozidlo',
+        'závod'
     ],
     '🛵': [
         'Motorová koloběžka',
         ':motor_scooter:',
         'Vespa',
         'Motorový kolečko',
-        'Motorový kolečko'
+        'doprava',
+        'moped',
+        'scooter',
+        'skútr',
+        'vozidlo'
     ],
     '🛺': [
         'Automatický Rickshaw',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'autorikša',
+        'doprava',
+        'dopravní prostředek',
+        'provoz',
+        'rikša',
+        'tuk-tuk',
+        'vozidlo'
     ],
     '🚲': [
         'Cyklus',
         ':bike:',
-        'Kolo'
+        'Kolo',
+        'bicykl',
+        'cyklista',
+        'cyklistika',
+        'doprava',
+        'dopravní prostředek',
+        'jet na kole',
+        'jízda na kole',
+        'jízdní kolo',
+        'spinning',
+        'vozidlo'
     ],
     '🛴': [
         'Vyhodit koloběžku',
-        ':kick_scooter:'
+        ':kick_scooter:',
+        'doprava',
+        'koloběžka',
+        'sport'
     ],
     '⛵': [
         'Plavidla lovící pomocí vlečných sítí',
         ':sailboat:',
         'Tlumení',
-        'Jachta'
+        'Jachta',
+        'doprava',
+        'dovolená',
+        'jachting',
+        'loď',
+        'moře',
+        'oceán',
+        'plachetnice',
+        'plachtění',
+        'plavba',
+        'plavidlo'
     ],
     '🚤': [
         'Rychlost člunu',
         ':speedboat:',
         'Motorový člun',
-        'Síťový člun'
+        'Síťový člun',
+        'cestování',
+        'člun',
+        'doprava',
+        'jezero',
+        'léto',
+        'loď',
+        'luxus',
+        'miliardář',
+        'milionář',
+        'plavidlo',
+        'rychlý motorový člun',
+        'závodní člun'
     ],
     '🛳️': [
         'Loď s cestujícími',
-        ':passenger_ship:'
+        ':passenger_ship:',
+        'cestování',
+        'doprava',
+        'dovolená',
+        'loď',
+        'osobní',
+        'parník',
+        'pasažér',
+        'plavidlo',
+        'trajekt',
+        'výletní loď',
+        'zaoceánská loď'
     ],
     '⛴️': [
         'Trajekt',
-        ':ferry:'
+        ':ferry:',
+        'člun',
+        'doprava',
+        'loď',
+        'moře',
+        'oceán',
+        'osobní',
+        'pasažér',
+        'plavidlo',
+        'plavit',
+        'přívoz',
+        'řeka'
     ],
     '🛥️': [
         'Motorová loď',
-        ':motor_boat:'
+        ':motor_boat:',
+        'člun',
+        'doprava',
+        'loď',
+        'moře',
+        'motorová jachta',
+        'motorový člun',
+        'oceán',
+        'plavidlo'
     ],
     '🚢': [
         'Rekreační loď',
-        ':cruise_ship:'
+        ':cruise_ship:',
+        'cestování',
+        'doprava',
+        'loď',
+        'osobní',
+        'pasažér',
+        'plavidlo',
+        'Titanic',
+        'výletní loď'
     ],
     '✈️': [
         'Letadlo',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'cestování',
+        'doprava',
+        'let',
+        'létat',
+        'letiště',
+        'letoun',
+        'tryskáč',
+        'tryskové letadlo'
+    ],
+    '🌁': [
+        'Mlha',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'mlhavo',
+        'most',
+        'počasí'
+    ],
+    '🌉': [
+        'Most v noci',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'cestování',
+        'most',
+        'noc',
+        'obrázek',
+        'počasí'
+    ],
+    '🚙': [
+        'SUV',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'auto',
+        'automobil',
+        'cestování',
+        'doprava',
+        'džíp',
+        'jeep',
+        'jet',
+        'jízda',
+        'rekreace',
+        'rekreační',
+        'řídit',
+        'sportovní užitkové vozidlo',
+        'vozidlo',
+        'vůz'
     ],
     '🛩️': [
         'Malé letadlo',
         ':small_airplane:',
-        'Malý letoun:'
+        'Malý letoun:',
+        'cestování',
+        'doprava',
+        'dopravní prostředek',
+        'let',
+        'letadlo',
+        'létat',
+        'letoun'
     ],
     '🚁': [
         'Vrtulníky',
-        ':helicopter:'
+        ':helicopter:',
+        'cestování',
+        'doprava',
+        'dopravní prostředek',
+        'helikoptéra',
+        'letoun',
+        'vrtulník'
     ],
     '🚟': [
         'Pozastavení železnice',
-        ':suspension_railway:'
+        ':suspension_railway:',
+        'cestování',
+        'doprava',
+        'lanovka',
+        'tramvaj',
+        'visutá lanová dráha',
+        'visutý',
+        'vozidlo',
+        'závěsná',
+        'železnice',
+        'železniční'
     ],
     '🚠': [
         'Horská lanová dráha',
-        ':mountain_cableway:'
+        ':mountain_cableway:',
+        'cestování',
+        'doprava',
+        'gondola',
+        'hora',
+        'horská lanovka',
+        'hory',
+        'kabel',
+        'kabina',
+        'lanová dráha',
+        'lyžařský vlek',
+        'vozidlo'
     ],
     '🚡': [
         'Letecký tramvaj',
         ':aerial_tramway:',
         'Kabelové auto',
         'Gondola',
-        'Vrátit'
+        'Vrátit',
+        'doprava',
+        'kabina',
+        'kabinka',
+        'kabinková',
+        'kabinová lanovka',
+        'lano',
+        'lanová dráha',
+        'lanovka',
+        'vozidlo'
     ],
     '🛰️': [
         'Satelit',
-        ':satellite:'
+        ':satellite:',
+        'družice',
+        'komunikace',
+        'kosmos',
+        'věda',
+        'vesmír',
+        'výzkum'
     ],
     '🚀': [
         'Raketa',
         ':rocket:',
-        'Vesmírná izolace'
+        'Vesmírná izolace',
+        'astronautika',
+        'cestování',
+        'doprava',
+        'kosmonautika',
+        'kosmos',
+        'vesmír',
+        'vypustit'
     ],
     '🛸': [
         'Létající saucer',
         ':flying_saucer:',
-        'JAPON'
+        'JAPON',
+        'doprava',
+        'létající talíř',
+        'mimozemský',
+        'mimozemšťani',
+        'neidentifikovatelný létající předmět',
+        'UFO',
+        'ufon'
     ],
     '🚉': [
         'Vlaková stanice',
         ':train_station:',
-        'Vlaková nástupiště'
+        'Vlaková nástupiště',
+        'doprava',
+        'elektrický',
+        'lokomotiva',
+        'mašinka',
+        'nástupiště',
+        'peron',
+        'příměstský vlak',
+        'stanice',
+        'vláček',
+        'vlak',
+        'vozidlo',
+        'zastávka',
+        'železnice'
     ],
     '🚏': [
         'Zastavit autobusy',
-        ':bus_stop:'
+        ':bus_stop:',
+        'autobus',
+        'autobusová zastávka',
+        'doprava',
+        'zastávka',
+        'zastávka autobusu'
     ],
     '🛣️': [
         'Dálnice',
         ':motorway:',
         'Silniční',
-        'Dálnice',
-        'Mezistupně'
+        'Mezistupně',
+        'cesta',
+        'motorová',
+        'silnice',
+        'vozovka'
     ],
     '🛤️': [
         'Železniční kolej',
-        ':railway_track:'
+        ':railway_track:',
+        'doprava',
+        'koleje',
+        'pražce',
+        'vlak',
+        'železnice',
+        'železniční trať'
     ],
     '🛫': [
         'Odlet letadla',
         ':airplane_departure:',
-        'Vzlétnutí'
+        'Vzlétnutí',
+        'aeroplán',
+        'check-in',
+        'doprava',
+        'letadlo',
+        'letoun',
+        'odbavení',
+        'odlet',
+        'odlety',
+        'vzlet',
+        'vzlétající letadlo'
     ],
     '🛬': [
         'Příjezd do letadla',
         ':airplane_arrival:',
         'Letadlo přiletí',
-        'Vykládka'
+        'Vykládka',
+        'cestování',
+        'doprava',
+        'letadlo',
+        'létat',
+        'letoun',
+        'přílet',
+        'přilétá',
+        'přílety',
+        'přistání',
+        'přistání letadla',
+        'přistávající letadlo'
     ],
     '🗾': [
         'Mapa Japonska',
-        ':map_of_japan:'
+        ':map_of_japan:',
+        'japonsko',
+        'mapa'
     ],
     '⛰️': [
         'Hory',
-        ':mountain:'
+        ':mountain:',
+        'hora',
+        'horský',
+        'kopec',
+        'pohoří',
+        'příroda',
+        'štít',
+        'vrch'
+    ],
+    '🛘': [
+        'Sesuv půdy',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'hora',
+        'kamení',
+        'katastrofa',
+        'lavina',
+        'nebezpečí',
+        'padající kamení',
+        'pohroma',
+        'zemětřesení'
     ],
     '🏔️': [
         'Sněhová hora',
-        ':snow_capped_mountain:'
+        ':snow_capped_mountain:',
+        'chladno',
+        'hora',
+        'sníh',
+        'studený',
+        'zasněžená hora',
+        'zima'
     ],
     '🌋': [
         'Vulkano',
-        ':volcano:'
+        ':volcano:',
+        'erupce',
+        'hora',
+        'láva',
+        'příroda',
+        'sopka',
+        'vulkán',
+        'výbuch'
     ],
     '🗻': [
         'Připojit Fuji',
         ':mount_fuji:',
-        'Fudži-san'
+        'Fudži-san',
+        'fudži',
+        'fuji',
+        'hora',
+        'Japonsko',
+        'příroda',
+        'sopka'
     ],
     '🏕️': [
         'Kemp',
         ':camping:',
-        'Kemp'
+        'cestování',
+        'dovolená',
+        'kempování',
+        'prázdniny',
+        'příroda',
+        'stan',
+        'stanování',
+        'tábor',
+        'táboření',
+        'tábořiště'
     ],
     '🏖️': [
         'bubble raider',
-        ':beach_with_umbrella:'
+        ':beach_with_umbrella:',
+        'cestování',
+        'deštník',
+        'dovolená',
+        'léto',
+        'moře',
+        'písek',
+        'pláž',
+        'pláž se slunečníkem',
+        'prázdniny',
+        'slunečník',
+        'teplo'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Poušť',
+        ':desert:',
+        'cestování',
+        'horko',
+        'hory',
+        'kaktus',
+        'písek',
+        'pustina',
+        'sucho'
     ],
     '🏝️': [
         'Pouštní ostrov',
-        ':desert_island:'
+        ':desert_island:',
+        'cestování',
+        'dovolená',
+        'moře',
+        'oceán',
+        'opuštěný',
+        'ostrov',
+        'palma',
+        'písek',
+        'pláž',
+        'poušť',
+        'pustý ostrov',
+        'tropický',
+        'tropy',
+        'trosečník',
+        'ztroskotat'
     ],
     '🏞️': [
         'Národní park',
-        ':national_park:'
+        ':national_park:',
+        'cestování',
+        'hory',
+        'park',
+        'příroda',
+        'rezervace'
     ],
     '🏟️': [
-        'Stadium',
+        'Stadion',
         ':stadium:',
         'Přízrak',
-        'Sportovní stadium'
+        'Sportovní stadium',
+        'aréna',
+        'budova',
+        'hřište',
+        'sport',
+        'stadión'
     ],
     '🏛️': [
         'Klasická budova',
         ':classical_building:',
         'Řečtina',
-        'Řím'
+        'Řím',
+        'antická budova',
+        'antický',
+        'antika',
+        'budova',
+        'klasicismus',
+        'klasicistický',
+        'klasicistní',
+        'klasická',
+        'panteon',
+        'řecko',
+        'sloupoví'
     ],
     '🏗️': [
         'Stavba budov',
         ':building_construction:',
-        'jeřáb'
+        'jeřáb',
+        'budova',
+        'stavba',
+        'stavba budovy',
+        'staveniště'
+    ],
+    '🧱': [
+        'Cihly',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'cihla',
+        'cihlová zeď',
+        'cihlový',
+        'hlína',
+        'malta',
+        'zděný',
+        'zdít',
+        'zeď'
     ],
     '🏘️': [
         'Budovy domů',
         ':houses_building:',
-        'Skupina domů'
+        'Skupina domů',
+        'budova',
+        'bydlet',
+        'domeček',
+        'domky',
+        'domy',
+        'dům',
+        'rodinné domky',
+        'ulice',
+        'vesnice'
     ],
     '🏚️': [
         'Budova Derelict House',
         ':old_house:',
         'Opuštěný dům',
         'Starý dům',
-        'Hnědý dům'
+        'Hnědý dům',
+        'budova',
+        'dům',
+        'opuštěná budova',
+        'opuštěný',
+        'polorozpadlý',
+        'zchátralý',
+        'zpustlý'
     ],
     '🏠': [
         'Domů',
         ':home:',
-        'Budova domu'
+        'Budova domu',
+        'budova',
+        'chata',
+        'domeček',
+        'domek',
+        'domov',
+        'dům',
+        'předměstí',
+        'ranč',
+        'rodinný dům',
+        'usadit se'
     ],
     '🏡': [
         'Dům s zahradou',
         ':house_with_garden:',
-        'Dům a strom'
+        'Dům a strom',
+        'budova',
+        'chata',
+        'domeček',
+        'domek se zahradou',
+        'domov',
+        'dům',
+        'předměstí',
+        'ranč',
+        'usadit se',
+        'venkov',
+        'zahrada'
     ],
     '🏢': [
         'Kancelářská budova',
         ':office_building:',
         'Městská budova',
-        'Vysoce vzedlá budova'
+        'Vysoce vzedlá budova',
+        'budova',
+        'dům',
+        'kancelář',
+        'kanceláře',
+        'město',
+        'práce',
+        'věžák',
+        'zaměstnání'
     ],
     '🏣': [
         'Japonská pošta',
         ':japanese_post_office:',
-        'Japonská poštovní známka'
+        'Japonská poštovní známka',
+        'budova',
+        'japonský',
+        'pošta'
     ],
     '🏤': [
         'Poštovní úřad',
         ':european_post_office:',
-        'Evropský úřad pro cenné papíry'
+        'Evropský úřad pro cenné papíry',
+        'budova',
+        'evropský',
+        'město',
+        'pošta'
     ],
     '🏥': [
         'Nemocnice',
@@ -8586,7 +19182,15 @@ emojis_language[lang][9] = {
         'Nouzová místnost',
         'Úraz a nouzová situace',
         'Červený kříž',
-        'Lékařství'
+        'Lékařství',
+        'budova',
+        'doktor',
+        'léčení',
+        'lék',
+        'lékař',
+        'ošetřovna',
+        'pohotovost',
+        'špitál'
     ],
     '🏦': [
         'Bankovní',
@@ -8594,18 +19198,28 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Pobočka banky',
-        'Bakkureru'
+        'banka',
+        'budova',
+        'spořitelna'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Ubytování',
-        'H Budova'
+        'H Budova',
+        'budova',
+        'cestování'
     ],
     '🏩': [
         'Láska Hotel',
         ':love_hotel:',
-        'Love Heart Hotel'
+        'Love Heart Hotel',
+        'budova',
+        'hodinový hotel',
+        'hotel',
+        'Japonsko',
+        'láska',
+        'love hotel'
     ],
     '🏪': [
         'Obchod s pohodlím',
@@ -8613,19 +19227,44 @@ emojis_language[lang][9] = {
         '24-hodinová služba',
         '7-jedenáct',
         'Obchod s rohy',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        'budova',
+        'maloobchod',
+        'non-stop',
+        'nonstop',
+        'obchod',
+        'potraviny',
+        'prodej',
+        'prodejna',
+        'samoobsluha',
+        'smíšené',
+        'večerka',
+        'zboží'
     ],
     '🏫': [
         'Ústav',
         ':school:',
         'Věž hodin',
-        'Základní vysoký střed'
+        'Základní vysoký střed',
+        'budova',
+        'edukace',
+        'škola',
+        'studovat',
+        'učit se',
+        'výuka',
+        'vzdělání'
     ],
     '🏬': [
         'Oddělení obchodu',
         ':department_store:',
         'Nákupní centrum',
-        'Obchod'
+        'Obchod',
+        'budova',
+        'centrum',
+        'nákupní',
+        'nákupy',
+        'obchodní dům',
+        'prodej'
     ],
     '🏭': [
         'Továrna',
@@ -8633,117 +19272,276 @@ emojis_language[lang][9] = {
         'Průmyslové',
         'Průmysl',
         'Znečištění',
-        'Kouření'
+        'Kouření',
+        'budova',
+        'fabrika'
     ],
     '🏯': [
         'Japonský hrad',
         ':japanese_castle:',
-        'Pevnost'
+        'Pevnost',
+        'budova',
+        'hrad',
+        'japonský'
     ],
     '🏰': [
         'Evropský hrad',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'budova',
+        'evropský',
+        'historie',
+        'hrad',
+        'hradby',
+        'palác',
+        'pohádka',
+        'tvrz',
+        'věž',
+        'zámek'
     ],
     '💒': [
         'Církev srdce',
         ':church_heart:',
         'Církev svatba',
-        'Manželství'
+        'Manželství',
+        'kaple',
+        'kostel',
+        'láska',
+        'obřad',
+        'romance',
+        'romantika',
+        'sezdaní',
+        'svatba',
+        'svatební'
     ],
     '🗼': [
         'Tokijská věž',
         ':tokyo_tower:',
         'Eiffel věž',
-        'Červená věž'
+        'Červená věž',
+        'Japonsko',
+        'tokio',
+        'tokyo tower',
+        'věž'
     ],
     '🗽': [
         'Socha svobody',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'amerika',
+        'cestování',
+        'město',
+        'NYC',
+        'socha',
+        'svoboda',
+        'usa',
+        'velkoměsto'
     ],
     '⛪': [
         'Stavba kostela',
         ':church_building:',
-        'Kříž'
+        'Kříž',
+        'budova',
+        'kaple',
+        'kostel',
+        'křesťanství',
+        'modlitebna',
+        'náboženství',
+        'požehnat'
     ],
     '🕌': [
         'Mešita',
         ':mosque:',
         'Domácí střecha',
-        'Minaret'
+        'Minaret',
+        'islám',
+        'muslim',
+        'náboženství',
+        'víra',
+        'vyznání'
     ],
     '🛕': [
         'Hinduistický chrám',
-        ':hindu_temple:'
+        ':hindu_temple:',
+        'budova',
+        'chrám',
+        'hinduismus',
+        'posvátné místo',
+        'svatyně'
     ],
     '🕍': [
         'Synagoga',
         ':synagogue:',
         'Židovské',
         'Synagog',
-        'Chrám'
+        'Chrám',
+        'budova',
+        'judaismus',
+        'náboženství',
+        'víra',
+        'žid',
+        'židovský',
+        'židovství'
     ],
     '⛩️': [
-        'Shinto Shrine',
+        'Šintoistická svatyně',
         ':shinto_shrine:',
-        'Kami-no-michi'
+        'Kami-no-michi',
+        'brána',
+        'japonský',
+        'náboženství',
+        'posvátný',
+        'šintoismus',
+        'svatyně',
+        'torii'
     ],
     '🕋': [
-        'Kaaba',
+        'Kába',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'hadždž',
+        'islám',
+        'Ka’ba',
+        'kaaba',
+        'muslim',
+        'náboženství',
+        'umra'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Městská zástavba',
+        ':cityscape:',
+        'budova',
+        'krajina',
+        'město',
+        'městská',
+        'mrakodrapy',
+        'panoráma města',
+        'silueta',
+        'velkoměsto',
+        'vyhlídka',
+        'výšková budova'
     ],
     '⛱️': [
         'Deštovat na zemi',
         ':beach_umbrella:',
-        'Zástěrka'
+        'Zástěrka',
+        'déšť',
+        'deštník',
+        'deštník na zemi',
+        'léto',
+        'pláž',
+        'počasí',
+        'slunce',
+        'slunečník',
+        'slunečník na zemi'
     ],
     '🌄': [
         'Nástup slunce nad horami',
         ':sunrise_over_mountains:',
         'Ráno',
-        'Vzestup slunce'
+        'Vzestup slunce',
+        'hora',
+        'počasí',
+        'rozbřesk',
+        'slunce',
+        'svítání',
+        'svítání nad horami',
+        'východ slunce'
     ],
     '🌅': [
         'Vzestup slunce',
         ':sunrise:',
         ':sunset:',
-        'Západ slunce'
+        'Západ slunce',
+        'počasí',
+        'příroda',
+        'ráno',
+        'rozbřesk',
+        'slunce',
+        'svítání',
+        'úsvit',
+        'východ slunce'
     ],
     '🌆': [
         'Cityscape v Dusku',
         ':cityscape_at_dusk:',
         'Oranžová nebe',
-        'Dusk Město'
+        'Dusk Město',
+        'budova',
+        'krajina',
+        'město',
+        'město za soumraku',
+        'městská',
+        'mrakodrap',
+        'panelák',
+        'počasí',
+        'silueta',
+        'slunce',
+        'soumrak',
+        'večer',
+        'vyhlídka',
+        'západ'
     ],
     '🌇': [
         'Schodem nad budovami',
         ':sunset_over_buildings:',
-        'Sluneční souboj měst'
+        'Sluneční souboj měst',
+        'budova',
+        'město',
+        'mrakodrapy',
+        'obrázek',
+        'počasí',
+        'slunce',
+        'soumrak',
+        'stmívání',
+        'večer',
+        'velkoměsto',
+        'západ'
     ],
     '🌃': [
         'Noc se hvězdami',
         ':night_with_stars:',
         'Město v noci',
-        'Hvězdná noc'
+        'Hvězdná noc',
+        'hvězda',
+        'měsíc',
+        'mrakodrap',
+        'noc',
+        'noční panorama',
+        'obrázek',
+        'počasí',
+        'velkoměsto'
     ],
     '🗿': [
-        'Moai',
+        'Socha moai',
         ':moai:',
         'Socha Velikonoostrova',
         'Kámen, řezání',
-        'Moyai socha'
+        'Moyai socha',
+        'cestování',
+        'kámen',
+        'kamenná tvář',
+        'kamenný výraz',
+        'moai',
+        'moyai',
+        'obličej',
+        'smajlík',
+        'socha',
+        'tvář',
+        'velikonoční ostrovy',
+        'výraz'
     ],
     '🌠': [
         'Střílení hvězda',
         ':shooting_star:',
         'Když si přejete po hvězdě',
-        'Meteoroid'
+        'Meteoroid',
+        'hvězda',
+        'kometa',
+        'kosmos',
+        'noc',
+        'padající',
+        'vesmír'
     ],
     '🌌': [
         'Mléčný způsob',
@@ -8752,7 +19550,11 @@ emojis_language[lang][9] = {
         'Noční nebe',
         'Prostor',
         'Hvězdy',
-        'Vesmírný'
+        'Vesmírný',
+        'mléčná dráha',
+        'noc',
+        'obloha',
+        'vesmír'
     ],
     '🎑': [
         'Ceremony pro prohlížení měsíce',
@@ -8760,23 +19562,53 @@ emojis_language[lang][9] = {
         'tráva, výčnělky a měsíc',
         'Sklízet měsíc',
         'Středně podzimní festival',
-        'Tsukimi'
+        'Tsukimi',
+        'cukimi',
+        'japonský',
+        'měsíc',
+        'obřad',
+        'oslava',
+        'slavnosti měsíce',
+        'svátek'
     ],
     '🛖': [
         'Chatrč',
-        ':hut:'
+        ':hut:',
+        'chajda',
+        'chaloupka',
+        'chatka',
+        'chýše',
+        'domeček',
+        'dům',
+        'jurta',
+        'obydlí',
+        'přístřešek',
+        'stavení'
     ],
     '🎢': [
         'Kolečkové pobřeží',
         ':roller_coaster:',
         'Rádiová volací značka',
-        'Téma park'
+        'Téma park',
+        'dráha',
+        'horská dráha',
+        'housenková dráha',
+        'kolotoče',
+        'lunapark',
+        'pouť',
+        'zábavní park'
     ],
     '🛝': [
         'Snímky hřiště',
         ':playground_slide:',
         'Děti',
-        'Děti'
+        'dětská skluzavka',
+        'hra',
+        'hřiště',
+        'klouzačka',
+        'klouzat se',
+        'sklouznout',
+        'zábavní park'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
@@ -8785,69 +19617,168 @@ emojis_language[lang][10] = {
         'Sledujte',
         ':watch:',
         'Timepiece',
-        'Jablko hodinek'
+        'Jablko hodinek',
+        'čas',
+        'hodinky',
+        'hodiny',
+        'náramkové'
     ],
     '⏰': [
         'Budík',
-        ':alarm_clock:'
+        ':alarm_clock:',
+        'budíček',
+        'buzení',
+        'čas',
+        'čekání',
+        'hodiny',
+        'pozdě',
+        'vstávání',
+        'zaspat',
+        'zpoždění'
     ],
     '⏱️': [
         'Stopky',
-        ':stopwatch:'
+        ':stopwatch:',
+        'čas',
+        'časomíra',
+        'časovač',
+        'hodiny',
+        'sport'
     ],
     '⏲️': [
         'Hodiny časovače',
-        ':timer_clock:'
+        ':timer_clock:',
+        'budík',
+        'čas',
+        'časomíra',
+        'časovač',
+        'hodiny',
+        'kuchyňské',
+        'kuchyňský budík',
+        'měření času',
+        'minutka',
+        'stopky'
     ],
     '🕰️': [
         'Mantelpiece hodiny',
-        ':mantelpiece_clock:'
+        ':mantelpiece_clock:',
+        'čas',
+        'hodiny',
+        'krbové hodiny',
+        'starožitné hodiny',
+        'stolní hodiny'
     ],
     '🧭': [
         'Kompas',
-        ':compass:'
+        ':compass:',
+        'buzola',
+        'jih',
+        'magnetický',
+        'navigace',
+        'orientace',
+        'orientační běh',
+        'sever',
+        'směr',
+        'východ',
+        'západ'
     ],
     '🕹️': [
         'Joystick',
-        ':joystick:'
+        ':joystick:',
+        'hra',
+        'ovladač',
+        'pákový ovladač',
+        'počítač',
+        'videohra',
+        'zábava'
     ],
     '🎙️': [
         'Mikrofon Studia',
-        ':studio_microphone:'
+        ':studio_microphone:',
+        'hudba',
+        'mikrofon',
+        'podcast',
+        'studio',
+        'studiový mikrofon',
+        'zvuk'
     ],
     '🎚️': [
         'Úroveň posuvníku',
-        ':level_slider:'
+        ':level_slider:',
+        'fader',
+        'hlasitost',
+        'hudba',
+        'intenzita',
+        'jezdec',
+        'posuvník',
+        'posuvný ovladač hlasitosti',
+        'potenciometr',
+        'úroveň'
     ],
     '🎛️': [
         'Ovládání Knobů',
-        ':control_knobs:'
+        ':control_knobs:',
+        'hudba',
+        'knoflíky',
+        'otočný',
+        'ovládací knoflíky',
+        'ovládání',
+        'potenciometr',
+        'zvuk'
     ],
     '📻': [
         'Rádio',
         ':radio:',
         'Digitální rádio',
-        'Bezdrátové'
+        'Bezdrátové',
+        'hudba',
+        'muzika',
+        'radiopřijímač',
+        'retro',
+        'rozhlas',
+        'tranzistor',
+        'tranzistorové',
+        'zábava',
+        'zvuk'
     ],
     '📱': [
         'Mobilní telefon',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
-        'Mobilní telefon',
-        'Device'
+        'Device',
+        'komunikace',
+        'mobil',
+        'mobilní',
+        'telefon'
     ],
     '📲': [
         'Mobilní telefon s šipkou vpravo',
         ':phone_call:',
         'Telefonní volání',
-        'Upozornění na telefon'
+        'Upozornění na telefon',
+        'hovor',
+        'komunikace',
+        'mobil',
+        'mobil se šipkou',
+        'mobilní',
+        'příjem',
+        'přijmout',
+        'šipka',
+        'telefon',
+        'volání'
     ],
     '☎️': [
         'Černý telefon',
         ':rotary_phone:',
         'Rotární telefon',
-        ':red:'
+        ':red:',
+        'červená',
+        'číselník',
+        'sluchátko',
+        'telefon',
+        'telefonovat',
+        'volat'
     ],
     '📞': [
         'Telefonní přijímač',
@@ -8855,32 +19786,55 @@ emojis_language[lang][10] = {
         'Handset',
         'Telefon',
         ':black:',
-        'Device'
+        'Device',
+        'komunikace',
+        'mikrotelefon',
+        'sluchátko',
+        'sluchátko telefonu',
+        'telefonát',
+        'telefonní sluchátko'
     ],
     '📟': [
         'Stránka',
         ':pager:',
         'Plovoucí',
-        'Bleeper'
+        'Bleeper',
+        'komunikace',
+        'pager',
+        'pejdžr'
     ],
     '📠': [
         'Fax: stroj',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'faxovat',
+        'komunikace',
+        'telefax'
     ],
     '🔋': [
         'Baterie',
         ':battery:',
         'AA baterie',
-        'Baterie telefonu'
+        'Baterie telefonu',
+        'akumulátor',
+        'baterka',
+        'nabíjet',
+        'zelená'
     ],
     '🔌': [
         'Elektrický kloub',
         ':power_cable:',
         'AC Adaptor',
         'Napájecí kabel',
-        'Napájení Plug'
+        'Napájení Plug',
+        'elektrická zástrčka',
+        'elektrický',
+        'elektřina',
+        'přípojka',
+        'síťová',
+        'vidlice',
+        'zástrčka'
     ],
     '💻': [
         'Laper',
@@ -8891,7 +19845,11 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'kancelář',
+        'laptop',
+        'osobní',
+        'počítač'
     ],
     '🖥️': [
         'Stolní počítač',
@@ -8899,26 +19857,41 @@ emojis_language[lang][10] = {
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'desktop',
+        'monitor',
+        'osobní',
+        'počítač',
+        'stolní'
     ],
     '🖨️': [
         'Tiskárna',
         ':printer:',
-        'Device'
+        'Device',
+        'počítač',
+        'tisknout',
+        'vytisknout'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Klávesnice',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'počítač'
     ],
     '🖱️': [
         'Počítačové myši',
         ':computer_mouse:',
-        'Tři tlačítka myši'
+        'Tři tlačítka myši',
+        'myš',
+        'počítač',
+        'počítačová myš'
     ],
     '🖲️': [
         'Trackball',
-        ':trackball:'
+        ':trackball:',
+        'kulový ovladač',
+        'počítač',
+        'trekbol'
     ],
     '💽': [
         'Počítačový disk',
@@ -8927,59 +19900,151 @@ emojis_language[lang][10] = {
         'CD',
         'DVD',
         'Rejnok vlnitý',
-        'BD'
+        'BD',
+        'cédéčko',
+        'disk',
+        'hudba',
+        'minidisk',
+        'optické',
+        'optický',
+        'počítač'
     ],
     '💾': [
         'Disk diskety',
         ':floppy_disk:',
         '3,5′′ Disk',
-        'Disk'
+        'Disk',
+        'disketa',
+        'počítač',
+        'pružný disk',
+        'retro'
     ],
     '💿': [
         'Optický disk',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Kompaktní disk'
+        'Kompaktní disk',
+        'bd',
+        'blu-ray',
+        'blue-ray',
+        'cédéčko',
+        'disk',
+        'dvd',
+        'holo',
+        'holografický',
+        'optické',
+        'optický',
+        'počítač'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD video'
+        'DVD video',
+        'bd',
+        'blu-ray',
+        'blue-ray',
+        'cd',
+        'cédéčko',
+        'disk',
+        'holo',
+        'holografický',
+        'optické',
+        'optický',
+        'počítač'
     ],
     '🎥': [
         'Fotoaparát filmu',
         ':movie_camera:',
         'Filmová kamera',
         'Hollywood',
-        'Film'
+        'Film',
+        'Bollywood',
+        'filmová',
+        'kamera',
+        'kino',
+        'natáčení',
+        'natočit',
+        'záznam'
     ],
     '🎞️': [
         'Filmové snímky',
-        ':film_frames:'
+        ':film_frames:',
+        'biograf',
+        'film',
+        'filmová okénka',
+        'filmová páska',
+        'filmový pás',
+        'kinematografie',
+        'kino',
+        'okénka',
+        'okénka filmu',
+        'políčka',
+        'surovina'
     ],
     '📽️': [
         'Filmový projektor',
-        ':film_projector:'
+        ':film_projector:',
+        'film',
+        'filmová promítačka',
+        'kino',
+        'kinoprojektor',
+        'projektor',
+        'promítací stroj',
+        'promítačka',
+        'video'
     ],
     '📺': [
         'Televizní přijímač',
         ':tv:',
-        'Telefon'
+        'Telefon',
+        'obrazovka',
+        'přijímač',
+        'retro',
+        'televize',
+        'televizní',
+        'televizor',
+        'telka',
+        'tv',
+        'video'
     ],
     '📷': [
         'Digitální kamera',
-        ':digital_camera:'
+        ':digital_camera:',
+        'aparát',
+        'foťák',
+        'fotit',
+        'fotka',
+        'fotoaparát',
+        'fotografický',
+        'Instagram',
+        'kamera',
+        'momentka',
+        'retro',
+        'selfíčko',
+        'selfie',
+        'snímek',
+        'video',
+        'výlet'
     ],
     '📸': [
         'Fotoaparát s blikáním',
-        ':camera_flash:'
+        ':camera_flash:',
+        'aparát',
+        'blesk',
+        'foťák',
+        'fotoaparát s bleskem',
+        'fotografický',
+        'video'
     ],
     '📹': [
         'Video kamera',
         ':video_camera:',
-        'Kamera'
+        'Kamera',
+        'retro',
+        'video',
+        'videokamera'
     ],
     '📼': [
         'Videokamera',
@@ -8987,7 +20052,12 @@ emojis_language[lang][10] = {
         'VHS',
         'VCR',
         'Video páska',
-        'Videokamera'
+        'kazeta',
+        'pásek',
+        'páska',
+        'retro',
+        'video',
+        'videokazeta'
     ],
     '💳': [
         'Platební karta',
@@ -8997,97 +20067,249 @@ emojis_language[lang][10] = {
         'Diners Club',
         'American Express',
         'Mistr',
-        'VISA karta'
+        'VISA karta',
+        'banka',
+        'hotovost',
+        'karta',
+        'kredit',
+        'kreditka',
+        'kreditní',
+        'peníze',
+        'platit',
+        'účet',
+        'uhradit',
+        'úvěrová karta',
+        'zaplatit'
     ],
     '📧': [
-        'E-Mail',
+        'E-mail',
         ':email:',
-        'E-mailová adresa'
+        'E-mailová adresa',
+        'dopis',
+        'elektronická pošta',
+        'email',
+        'odeslat',
+        'poslat',
+        'pošta',
+        'zásilka',
+        'zpráva'
     ],
     '📨': [
         'Příchozí obal',
         ':incoming_envelope:',
         'Obal s řádky',
-        'Rychlé obálky'
+        'Rychlé obálky',
+        'dopis',
+        'doručená',
+        'doručený',
+        'dostat',
+        'e-mail',
+        'elektronická pošta',
+        'email',
+        'obálka',
+        'odeslaný',
+        'pošta',
+        'příchozí',
+        'přijmout',
+        'psaní',
+        'schránka',
+        'zpráva'
     ],
     '📩': [
         'Obal se šipkou dolů nad',
         ':insert_in_envelope:',
         'Obálka šipky dolů',
-        'Vložit obálku'
+        'Vložit obálku',
+        'dolů',
+        'dopis',
+        'e-mail',
+        'email',
+        'k odeslání',
+        'komunikace',
+        'obálka',
+        'obálka s šipkou',
+        'obálka se šipkou',
+        'odchozí',
+        'odeslaná',
+        'odesláno',
+        'pošta',
+        'šipka',
+        'zpráva'
     ],
     '📤': [
         'Doručená lišta',
-        ':outbox_tray:'
+        ':outbox_tray:',
+        'dopis',
+        'e-mail',
+        'email',
+        'krabice',
+        'odchozí',
+        'odeslaná pošta',
+        'pošta',
+        'poštovní',
+        'přihrádka',
+        'přihrádka na odchozí poštu',
+        'přihrádka s odchozí poštou',
+        'schránka'
     ],
     '📥': [
         'Doručená lišta',
-        ':inbox_tray:'
+        ':inbox_tray:',
+        'dopis',
+        'doručená',
+        'dostat',
+        'e-mail',
+        'email',
+        'inbox',
+        'krabice',
+        'obálka',
+        'obdržet',
+        'pošta',
+        'poštu',
+        'prázdný',
+        'příchozí',
+        'přihrádka',
+        'přijmout',
+        'schránka',
+        'zero',
+        'zpráva'
     ],
     '📮': [
         'Poštovné',
-        ':postbox:'
+        ':postbox:',
+        'pošta',
+        'poštovní schránka',
+        'schránka'
     ],
     '📁': [
         'Složka souborů',
         ':file_folder:',
         'Složka',
         'Adresář',
-        'Uzavřená složka souborů'
+        'Uzavřená složka souborů',
+        'dokumenty'
     ],
     '📂': [
         'Otevřít složku souboru',
         ':open_file_folder:',
-        'Adresář'
+        'Adresář',
+        'desky',
+        'dokumenty',
+        'otevřená složka',
+        'otevřený',
+        'složka',
+        'založit'
     ],
     '🗂️': [
         'Děliče indexu karet',
-        ':card_index_dividers:'
+        ':card_index_dividers:',
+        'index',
+        'jmenovka',
+        'karta',
+        'kartotéka',
+        'katalog',
+        'oddělovač',
+        'oddělovače',
+        'oddíl',
+        'rejstřík',
+        'složka'
     ],
     '📅': [
         'Kalendář',
         ':calendar:',
         '17. července',
-        'Světový den emoji'
+        'Světový den emoji',
+        '17',
+        'čas',
+        'červenec',
+        'datum'
     ],
     '🗓️': [
         'Spirální kalendář',
-        ':spiral_calendar_pad:'
+        ':spiral_calendar_pad:',
+        'blok',
+        'čas',
+        'datum',
+        'kalendář',
+        'kroužkový kalendář',
+        'kroužky',
+        'spirálový'
     ],
     '📆': [
         'Kalendář Tear-ff',
         ':day_calendar:',
         'Kalendář dne',
-        'Kalendář Desk'
+        'Kalendář Desk',
+        '17',
+        'červenec',
+        'datum',
+        'kalendář',
+        'trhací kalendář'
     ],
     '📈': [
         'Rostoucí graf',
         ':increasing_chart:',
         'Pozitivní graf',
         'Graf ukazování nahoru',
-        'Graf s vzestupným trendem'
+        'Graf s vzestupným trendem',
+        'data',
+        'graf',
+        'nahoru',
+        'růst',
+        'trend',
+        'vývoj',
+        'vzestupný'
     ],
     '📉': [
         'Snížit graf',
         ':decreasing_chart:',
         'Negativní graf',
         'Graf ukazování dolů',
-        'Graf s klesajícím trendem'
+        'Graf s klesajícím trendem',
+        'data',
+        'dolů',
+        'graf',
+        'klesající',
+        'negativní',
+        'pokles',
+        'sestupný',
+        'trend',
+        'vývoj'
     ],
     '📊': [
         'Lišový graf',
         ':bar_chart:',
-        'Barevný graf'
+        'Barevný graf',
+        'data',
+        'diagram',
+        'graf',
+        'sloupcový graf',
+        'sloupec',
+        'údaje'
     ],
     '📌': [
-        'Pushpin',
+        'Připínáček',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'koláž',
+        'napínáček',
+        'pin',
+        'připíchnout',
+        'připnout',
+        'přišpendlit',
+        'špendlík'
     ],
     '📋': [
         'Schránka',
-        ':clipboard:'
+        ':clipboard:',
+        'deska',
+        'dokumenty',
+        'klip',
+        'podložka',
+        'poznámky',
+        'psací podložka',
+        'seznam úkolů'
     ],
     '📍': [
         'Zaokrouhlit Pushpin',
@@ -9096,198 +20318,492 @@ emojis_language[lang][10] = {
         'Připnutí mapy',
         'Připnout',
         'Červený PIN',
-        ':red:'
+        ':red:',
+        'kulatý připínáček',
+        'lokace',
+        'mapa',
+        'místo',
+        'napínáček',
+        'pin',
+        'poloha',
+        'připínáček',
+        'špendlík'
     ],
     '📎': [
         'Paperný rp',
         ':paperclip:',
-        'Clippy'
+        'Clippy',
+        'kancelářská sponka',
+        'papír',
+        'sponka',
+        'sponka na papír',
+        'svorka'
     ],
     '📏': [
         'Srovnávací ovladač',
-        ':straight_ruler:'
+        ':straight_ruler:',
+        'délka',
+        'dlouhé',
+        'geometrie',
+        'matematika',
+        'měřit',
+        'pravítko',
+        'rovné pravítko',
+        'úhel'
     ],
     '📐': [
         'Trojúhelníkový vládce',
         ':triangular_ruler:',
-        'Trojúhelník pravítka'
+        'Trojúhelník pravítka',
+        'logaritmické pravítko',
+        'matematika',
+        'pravítko',
+        'pravouhlý',
+        'pravý',
+        'sada',
+        'trojúhelník',
+        'trojúhelníkové pravítko',
+        'úhel'
     ],
     '✂️': [
         'Nůžky',
         ':scissors:',
-        'Řezání'
+        'Řezání',
+        'nástroj',
+        'papír',
+        'šmik',
+        'střih',
+        'stříhání',
+        'stříhat'
     ],
     '✏️': [
         'Tužka',
         ':pencil:',
-        'Tužka Leadu'
+        'Tužka Leadu',
+        'kreslit',
+        'obyčejná tužka',
+        'psát',
+        'skica'
     ],
     '✒️': [
         'Černý nib',
         ':black_nib:',
         'Pen Nib',
-        'Fountain Pen'
+        'Fountain Pen',
+        'atrament',
+        'černé pero',
+        'hrot',
+        'hrot černého pera',
+        'inkoust',
+        'inkoustové pero',
+        'pero',
+        'plnicí pero',
+        'tuš'
     ],
     '🖋️': [
-        'Fountain Pen',
+        'Plnicí pero',
         ':fountain_pen:',
-        'Dolní levý fontán Pen'
+        'Dolní levý fontán Pen',
+        'atrament',
+        'hrot',
+        'inkoust',
+        'pero',
+        'plnicí'
     ],
     '🖊️': [
         'Pec',
         ':pen:',
         'Dolní levý kuličkový Pen',
-        'Kuličková pera'
+        'Kuličková pera',
+        'kuličkové',
+        'pero',
+        'propiska',
+        'psaní',
+        'psát'
     ],
     '🖌️': [
         'Barevné štětce',
         ':paintbrush:',
         'Štětit',
-        'Dolní levý barevný kartáč'
+        'Dolní levý barevný kartáč',
+        'malba',
+        'malířství',
+        'malování',
+        'štětec',
+        'umění'
     ],
     '🖍️': [
-        'Crayon',
+        'Pastelka',
         ':crayon:',
-        'Dolní levý kraj'
+        'Dolní levý kraj',
+        'barevná tužka',
+        'červená barva',
+        'fix',
+        'fixa',
+        'kreslit',
+        'křída',
+        'omalovánky',
+        'voskovka',
+        'vybarvovat'
     ],
     '📝': [
         'Poznámky',
         ':memo:',
         'Memorandum',
         'Poznámka',
-        'Tužka a papír'
+        'Tužka a papír',
+        'komunikace',
+        'lístek se vzkazem',
+        'média',
+        'tužka',
+        'vzkaz',
+        'zápis'
     ],
     '🗑️': [
         'Košík Wastepaper',
         ':wastepaper_basket:',
         'Oděvy',
         'Rubbish Bin',
-        'Může koš'
+        'Může koš',
+        'koš',
+        'koš na papír',
+        'odpad',
+        'odpadkový koš',
+        'odpadky',
+        'smetí'
     ],
     '📡': [
         'Satelitní anténa',
-        ':satellite_antenna:'
+        ':satellite_antenna:',
+        'anténa',
+        'družice',
+        'kontakt',
+        'parabolická anténa',
+        'satelit',
+        'talíř',
+        'věda'
     ],
     '🔭': [
         'Teleskop',
         ':telescope:',
-        'Stargazování'
+        'Stargazování',
+        'astronomie',
+        'dalekohled',
+        'E. T.',
+        'hvězdářský',
+        'kontakt',
+        'nástroj',
+        'refraktor',
+        'věda',
+        'vědecký'
     ],
     '🔬': [
         'Mikroskop',
         ':microscope:',
         'Magnify',
-        'Věda'
+        'Věda',
+        'experiment',
+        'laboratoř',
+        'nástroj',
+        'pokus',
+        'vědecký',
+        'výzkum',
+        'zvětšení'
     ],
     '📭': [
         'Otevřít poštovní schránku s nižší značkou',
-        ':open_mailbox_lowered:'
+        ':open_mailbox_lowered:',
+        'otevřená schránka s praporkem dole',
+        'otevřená schránka se svěšenou vlajkou',
+        'otevřený',
+        'pošta',
+        'poštovní schránka',
+        'prázdný',
+        'schránka',
+        'sklopený',
+        'spuštěný',
+        'svěšený'
     ],
     '📬': [
         'Otevřít poštovní schránku s povolenou značkou',
         ':open_mailbox_raised:',
-        'Otevřít poštovní schránku'
+        'Otevřít poštovní schránku',
+        'doručená pošta',
+        'otevřená schránka s praporkem nahoře',
+        'otevřená schránka se vztyčenou vlajkou',
+        'otevřený',
+        'pošta',
+        'poštovní schránka',
+        'schránka'
     ],
     '📪': [
         'Uzavřená poštovní schránka s nižší vlajkou',
-        ':closed_mailbox_lowered:'
+        ':closed_mailbox_lowered:',
+        'pošta',
+        'poštovní schránka',
+        'schránka',
+        'sklopený',
+        'spuštěný',
+        'svěšený',
+        'zavřená schránka s praporkem dole',
+        'zavřená stránka se svěšenou vlajkou',
+        'zavřený'
     ],
     '📫': [
         'Uzavřená poštovní schránka s Raised Flag',
-        ':closed_mailbox_raised:'
+        ':closed_mailbox_raised:',
+        'doručená pošta',
+        'komunikace',
+        'pošta',
+        'poštovní schránka',
+        'schránka',
+        'zavřená schránka s praporkem nahoře',
+        'zavřená schránka se vztyčenou vlajkou',
+        'zavřený'
     ],
     '📰': [
         'Noviny',
-        ':newspaper:'
+        ':newspaper:',
+        'číst',
+        'deník',
+        'informace',
+        'komunikace',
+        'novinky',
+        'papír',
+        'tisk',
+        'zpravodajství',
+        'zprávy'
     ],
     '🗞️': [
         'Rekuperované noviny',
         ':rolled_up_newspaper:',
-        'Dodání novin'
+        'Dodání novin',
+        'čtení',
+        'noviny',
+        'papír',
+        'srolované',
+        'stočené',
+        'tisk',
+        'zprávy'
     ],
     '📄': [
         'Tváří v tvář stránce',
         ':printed_page:',
-        'Tištěná stránka'
+        'Tištěná stránka',
+        'dokument',
+        'list',
+        'papír',
+        'strana',
+        'stránka',
+        'stránka lícem nahoru'
     ],
     '📜': [
         'Posunout',
         ':scroll:',
         'Stupeň',
-        'Parchment'
+        'Parchment',
+        'listina',
+        'papír',
+        'papyrus',
+        'pergamen',
+        'svitek'
     ],
     '📃': [
         'Stránka s Curl',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'číst',
+        'dokument',
+        'dopis',
+        'list papíru',
+        'ohnutá',
+        'srolovaný',
+        'srolovaný papír',
+        'stočená',
+        'stránka',
+        'svinutá',
+        'svitek',
+        'zkroucená stránka'
     ],
     '📓': [
         'Sešit',
         ':notebook:',
-        'Černá a bílá kniha'
+        'Černá a bílá kniha',
+        'deníček',
+        'deník',
+        'diář',
+        'notes',
+        'poznámkový blok',
+        'psát',
+        'zápisník'
     ],
     '📔': [
         'Sešit s dekorativním obal',
-        ':notebook_decorative_cover:'
+        ':notebook_decorative_cover:',
+        'blok',
+        'desky',
+        'kniha',
+        'notes',
+        'notýsek',
+        'obal',
+        'obálka',
+        'ozdobné',
+        'ozdobný zápisník',
+        'poznámkový',
+        'přebal',
+        'psát',
+        'sešit',
+        'škola',
+        'učení',
+        'výuka',
+        'vzdělání',
+        'zápisník',
+        'zdobené'
     ],
     '📕': [
         'Uzavřená kniha',
         ':closed_book:',
         'Červená kniha',
         'Červený textbook',
-        ':red:'
+        ':red:',
+        'kniha',
+        'škola',
+        'učebnice',
+        'učení',
+        'výuka',
+        'vzdělání',
+        'zavřená kniha',
+        'zavřený'
     ],
     '📖': [
         'Otevřít knihu',
         ':open_book:',
         'Kniha',
-        'Novinky'
+        'Novinky',
+        'číst',
+        'čtení',
+        'fantasy',
+        'knížka',
+        'otevřená kniha',
+        'otevřený',
+        'učení',
+        'vědomosti',
+        'vzdělání'
     ],
     '📗': [
         'Zelená kniha',
         ':green_book:',
-        'Zelená kniha',
-        ':green:'
+        ':green:',
+        'číst',
+        'čtení',
+        'fantasy',
+        'kniha',
+        'knihovna',
+        'knížka',
+        'učení',
+        'vzdělání',
+        'zelená'
     ],
     '📘': [
         'Modrá kniha',
         ':blue_book:',
         'Modrý textbook',
-        ':blue:'
+        ':blue:',
+        'čtení',
+        'fantasy',
+        'kniha',
+        'knihovna',
+        'modrá',
+        'učení',
+        'vzdělání'
     ],
     '📙': [
         'Oranžová kniha',
         ':orange_book:',
         'Oranžový Textbook',
-        ':orange:'
+        ':orange:',
+        'číst',
+        'čtení',
+        'fantasy',
+        'kniha',
+        'knihovna',
+        'knížka',
+        'oranžová',
+        'učení',
+        'vzdělání'
     ],
     '📚': [
         'Knihy',
         ':books:',
         'Hloubka knih',
-        'Zásobník knih'
+        'Zásobník knih',
+        'beletrie',
+        'čtení',
+        'fantasy',
+        'kniha',
+        'knihovna',
+        'pohádka',
+        'romány',
+        'škola',
+        'učení',
+        'vědomosti',
+        'vzdělání'
     ],
     '🗳️': [
         'Balkán s hlasováním',
         ':ballot_box:',
         'Hlasovací pole',
-        'Hlasování'
+        'Hlasování',
+        'krabice',
+        'lístek',
+        'schránka',
+        'urna',
+        'urna s volebním lístkem',
+        'volby',
+        'volební',
+        'volební urna s volebním lístkem',
+        'volit'
     ],
     '🗄️': [
         'Kabinet souboru',
         ':file_cabinet:',
-        'Krytý kabinet'
+        'Krytý kabinet',
+        'archiv',
+        'archivace',
+        'kartotéka',
+        'pořadač',
+        'šanon',
+        'skříň',
+        'skříň na spisy',
+        'spis',
+        'šuplík'
     ],
     '🗃️': [
         'Karta se souborem',
-        ':card_file_box:'
+        ':card_file_box:',
+        'karta',
+        'krabice',
+        'krabice s kartotékou',
+        'složka',
+        'spis'
     ],
     '🖇️': [
         'Propojené papírové rlipy',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'článek',
+        'kancelářská svorka',
+        'kancelářské sponky',
+        'papír',
+        'propojené sponky',
+        'řetěz',
+        'spojené kancelářské sponky',
+        'spojení',
+        'sponky',
+        'sponky na papír',
+        'svorka'
     ]
 };
 /*clothes and accessories*/
@@ -9296,107 +20812,265 @@ emojis_language[lang][11] = {
         'Stopy',
         ':footprints:',
         'Nohy',
-        'Kroky ke stopám'
+        'Kroky ke stopám',
+        'bosky',
+        'bosý',
+        'chodidlo',
+        'chůze',
+        'jít',
+        'naboso',
+        'neobutý',
+        'oblečení',
+        'otisk',
+        'procházka',
+        'šlápota',
+        'šlépěj',
+        'stopa',
+        'tělo'
     ],
     '👓': [
         'Brýle',
         ':glasses:',
-        'Oveyskla'
+        'Oveyskla',
+        'dioptrie',
+        'oblečení',
+        'obroučky',
+        'oči',
+        'oko',
+        'skla'
     ],
     '🕶️': [
         'Sluneční brýle',
-        ':sunglasses:'
+        ':sunglasses:',
+        'brýle',
+        'obroučky',
+        'oči',
+        'oko',
+        'skla',
+        'tma',
+        'tmavé'
     ],
     '🥽': [
         'Goggle',
-        ':goggles:'
+        ':goggles:',
+        'akvalung',
+        'ochrana očí',
+        'ochranné brýle',
+        'plavání',
+        'plavecké',
+        'plavecké brýle',
+        'potápěč',
+        'potápěčské brýle',
+        'potápění',
+        'svářečské',
+        'svářečské brýle',
+        'svařování',
+        'svařovat'
     ],
     '🥼': [
         'Lab kabát',
-        ':lab_coat:'
+        ':lab_coat:',
+        'bílý plášť',
+        'doktor',
+        'doktorka',
+        'experiment',
+        'laboratorní plášť',
+        'lékař',
+        'lékařka',
+        'oblečení',
+        'oděv',
+        'plášť',
+        'pokus',
+        'vědec',
+        'vědkyně'
     ],
     '👔': [
-        'Necktie',
+        'Kravata',
         ':necktie:',
         'Triko pro podnikání',
-        'Triko a kruh'
+        'Triko a kruh',
+        'košile',
+        'oblečení',
+        'oděv',
+        'seriózní',
+        'zaměstnaný'
     ],
     '👕': [
         'Tričko',
         ':t_shirt:',
         ':t-shirt:',
         'Řetězové triko',
-        'Polo tričko'
+        'Polo tričko',
+        'košile',
+        'ležérní',
+        'límeček',
+        'modrá',
+        'nákupy',
+        'oblečení',
+        'oblečený',
+        'triko',
+        'víkend',
+        'volný čas'
     ],
     '👖': [
         'Jeany',
         ':jeans:',
         'Dámské nebo dívčí halenky, košile a košilové halenky',
         'Kalhoty',
-        'Kalhoty'
+        'džíny',
+        'gatě',
+        'modrá',
+        'nákupy',
+        'oblečení',
+        'oděv',
+        'rifle',
+        'víkend',
+        'volný čas'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Šála',
+        ':scarf:',
+        'chladno',
+        'krk',
+        'šátek',
+        'teplé oblečení',
+        'zachumlat se',
+        'zelený',
+        'zima'
     ],
     '🧤': [
         'Rukavice',
-        ':gloves:'
+        ':gloves:',
+        'modrá rukavice',
+        'ruka'
     ],
     '🧥': [
         'Lékořice',
-        ':coat:'
+        ':coat:',
+        'brr',
+        'bunda',
+        'chladno',
+        'kabát',
+        'péřovka',
+        'teplé oblečení',
+        'zima',
+        'zimní bunda'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Ponožky',
+        ':socks:',
+        'oblečení',
+        'pár ponožek',
+        'punčochy'
     ],
     '👗': [
         'Oděvy a oděvní doplňky, pletené nebo háčkované',
         ':dress:',
         'Koberce',
-        'Gown'
+        'Gown',
+        'nákupy',
+        'oblečení',
+        'oděv',
+        'plesové',
+        'šaty',
+        'slavnostní',
+        'společenské šaty',
+        'taneční',
+        'večerní'
     ],
     '👘': [
         'Kimono',
         ':kimono:',
         'Řetězová mřížka',
-        'Japonské oblečení'
+        'Japonské oblečení',
+        'Japonsko',
+        'oblečení',
+        'pohodlný',
+        'yukata'
     ],
     '👙': [
-        'Bikini',
+        'Bikiny',
         ':bikini:',
         'Koupací vany',
-        'Lyžařský oblek'
+        'Lyžařský oblek',
+        'bazén',
+        'koupání',
+        'moře',
+        'oblečení',
+        'oceán',
+        'oděv',
+        'plavání',
+        'plavat',
+        'plavky',
+        'pláž'
     ],
     '🩱': [
         'Plavecké obleky s jedním dílem',
         'one_piece_plavek',
-        'jeden kuželový oblek'
+        'jeden kuželový oblek',
+        'dámské plavky',
+        'jednodílné plavky',
+        'oblečení',
+        'oděv',
+        'růžové plavky',
+        'vínově červená'
     ],
     '👚': [
         'Ženské šaty',
         ':womans_clothes:',
-        'Ženské šaty',
         'Blouse',
         'Růžové triko',
-        'Blouse'
+        'blůza',
+        'dámská blůza',
+        'dámské oblečení',
+        'halenka',
+        'límeček',
+        'nákupy',
+        'oblečení',
+        'růžová',
+        'tričko',
+        'triko',
+        'žena'
     ],
     '👛': [
         'Košelkové nevody',
         ':purse:',
-        'Peněženka'
+        'Peněženka',
+        'kabelka',
+        'mince',
+        'móda',
+        'nákupy',
+        'oblečení',
+        'peněženka na drobné',
+        'peníze'
     ],
     '👜': [
         'Příručka',
-        ':handbag:'
+        ':handbag:',
+        'doplňky',
+        'kabelka',
+        'nakupovat',
+        'nákupy',
+        'oblečení',
+        'oděv',
+        'outfit',
+        'taška',
+        'zavazadlo'
     ],
     '👝': [
         'Spojovací taška',
         ':clutch_bag:',
         'Spojka',
         'Malý košík',
-        'Pouch'
+        'Pouch',
+        'doplněk',
+        'kabelka',
+        'kosmetická taška',
+        'oblečení',
+        'oděv',
+        'taška',
+        'vak',
+        'zavazadlo'
     ],
     '🎒': [
         'Balíček baterek',
@@ -9404,15 +21078,36 @@ emojis_language[lang][11] = {
         'sáček',
         'Školní košík',
         'Školní spatchel',
-        'Rucksack'
+        'Rucksack',
+        'aktovka',
+        'batoh',
+        'batůžek',
+        'ruksak',
+        'škola',
+        'školní batoh',
+        'taška',
+        'učebnice',
+        'učení',
+        'vzdělání',
+        'zavazadlo'
     ],
     '👞': [
-        'Mans Shoe',
+        'Pánská bota',
         ':mans_shoe:',
         'Mans Shoe',
         'Bota',
         'Hnědý seriál',
-        'Oblečení'
+        'Oblečení',
+        'hnědá',
+        'kopat',
+        'muž',
+        'mužský',
+        'nákupy',
+        'noha',
+        'nohy',
+        'obuv',
+        'oděv',
+        'polobotka'
     ],
     '👟': [
         'Athletická bota',
@@ -9421,38 +21116,108 @@ emojis_language[lang][11] = {
         'Sneaker',
         'Běžec',
         'Školitel',
-        'Tenisová bota'
+        'Tenisová bota',
+        'atletika',
+        'běžecká bota',
+        'bota',
+        'botaska',
+        'kopat',
+        'nákupy',
+        'oblečení',
+        'obuv',
+        'rychle',
+        'sport',
+        'teniska',
+        'tretra'
     ],
     '🥾': [
         'Spuštění turistiky',
-        ':hiking_boot:'
+        ':hiking_boot:',
+        'bota',
+        'hnědá bota',
+        'kanada',
+        'kempování',
+        'obuv',
+        'pěší túra',
+        'pohorka',
+        'příroda',
+        'stanování',
+        'táboření',
+        'trampovat',
+        'túra',
+        'turistika',
+        'výlet',
+        'výšlap'
     ],
     '🥿': [
         'Plochá bota',
-        ':flat_shoe:'
+        ':flat_shoe:',
+        'balerinka',
+        'balerínky',
+        'baleríny',
+        'baletní bota',
+        'bez podpatků',
+        'bota na balet',
+        'bota s rovnou podrážkou',
+        'nazouvací',
+        'nízká bota',
+        'piškotka',
+        'plochá obuv',
+        'pohodlí',
+        'pohodlné',
+        'střevíc',
+        'střevíček',
+        'střevíček bez podpatku'
     ],
     '👠': [
         'Vysoce zacelená bota',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'Vysoké paty'
+        'Vysoké paty',
+        'bota',
+        'bota na podpatku',
+        'dámský',
+        'jehlový podpatek',
+        'lodička',
+        'móda',
+        'nákupy',
+        'oblečení',
+        'obuv',
+        'oděv',
+        'podpatek',
+        'vysoké podpatky',
+        'žena'
     ],
     '👡': [
         'Ženy Sandal',
         ':womans_sandal:',
-        'Ženy Sandal',
         'Usměrněný pískovec',
         'Sandály',
-        'Sandal'
+        'Sandal',
+        'bota',
+        'dámský sandál',
+        'oblečení',
+        'podpatky',
+        'sandál',
+        'střevíc',
+        'střevíček',
+        'žena'
     ],
     '👢': [
         'Ženské boty',
         ':ženy_boots_',
-        'Ženské boty',
         'Cowgirl boty',
         'Kolenní vysoké boty',
-        'Ochucené boty'
+        'Ochucené boty',
+        'bota',
+        'dámská kozačka',
+        'kozačka',
+        'nákupy',
+        'oblečení',
+        'obuv',
+        'oděv',
+        'žena'
     ],
     '👑': [
         'Koruna',
@@ -9463,21 +21228,52 @@ emojis_language[lang][11] = {
         'Královské',
         'Princezna',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'korunka',
+        'královský',
+        'oblečení',
+        'oděv',
+        'panovnice',
+        'panovník',
+        'šlechta',
+        'středověk',
+        'vyhrát',
+        'zvítězit'
     ],
     '👒': [
         'Klobouk',
         ':hat:',
         'Ženský klobouk',
         'Čepice s lukem',
-        'Dámy klobouk'
+        'Dámy klobouk',
+        'dámský klobouk',
+        'derby',
+        'doplněk',
+        'dostihy',
+        'léto',
+        'móda',
+        'oblečení',
+        'slamák',
+        'zahradní párty',
+        'žena'
     ],
     '🎩': [
         'Horní klobouk',
         ':top_hat:',
         'Formální opotřebení',
         'Groom',
-        ':black:'
+        ':black:',
+        'Abraham Lincoln',
+        'buřinka',
+        'cylindr',
+        'formální',
+        'klobouk',
+        'kouzelnický klobouk',
+        'kouzelník',
+        'oblečení',
+        'oděv',
+        'Pan Tau',
+        'pokrývka hlavy'
     ],
     '🎓': [
         'Dělicí čepice',
@@ -9485,14 +21281,35 @@ emojis_language[lang][11] = {
         'Univerzita',
         'Stupeň',
         'Dělo',
-        'Univerzita',
         'Čtvereční akademická čepice',
-        ':black:'
+        ':black:',
+        'absolvent',
+        'akademik',
+        'čapka',
+        'čapka se střapcem',
+        'klobouk',
+        'oblečení',
+        'oslava',
+        'pokrývka hlavy',
+        'promoce',
+        'promoční čepice',
+        'promoční čepička',
+        'student',
+        'studium',
+        'univerzitní čapka',
+        'vědec',
+        'vzdělání'
     ],
     '🧢': [
         'Vyúčtovaná čepice',
         ':billed_cap:',
-        'Baseballová čepice'
+        'Baseballová čepice',
+        'baseball',
+        'čepice',
+        'čepice s kšiltem',
+        'flexa',
+        'kšiltovka',
+        'oblečení'
     ],
     '⛑️': [
         'Helma s bílým křížením',
@@ -9502,12 +21319,30 @@ emojis_language[lang][11] = {
         ':rescue_workers_helmet:',
         'Helma záchranných pracovníků',
         ':red:',
-        ':white:'
+        ':white:',
+        'čepice',
+        'helma',
+        'helma s křížem',
+        'helma záchranáře',
+        'kříž',
+        'pomoc',
+        'přilba',
+        'smajlík',
+        'tvář',
+        'výraz',
+        'záchrana',
+        'záchranář',
+        'záchranářská helma',
+        'záchranná služba'
     ],
     '💼': [
         'Stručný text',
         ':briefcase:',
-        'Sušina'
+        'Sušina',
+        'aktovka',
+        'kancelář',
+        'kufřík',
+        'práce'
     ],
     '🎖️': [
         'Vojenská medaile',
@@ -9515,31 +21350,80 @@ emojis_language[lang][11] = {
         ':medal:',
         'Medaile',
         'Medallion',
-        'Vojenská dekorace'
+        'Vojenská dekorace',
+        'armáda',
+        'ocenění',
+        'odznak',
+        'oslava',
+        'řád',
+        'vyznamenání'
     ],
     '📿': [
         'Modlité kuličky',
         ':prayer_beads:',
         'Dhikr patky',
-        'Rozmarýn'
+        'Rozmarýn',
+        'doplněk',
+        'korálky',
+        'modlitba',
+        'modlitební',
+        'náboženství',
+        'náhrdelník',
+        'oblečení',
+        'oděv',
+        'růženec'
     ],
     '🎗️': [
         'Připomenutí Ribbo',
-        ':reminder_ribbo:'
+        ':reminder_ribbo:',
+        'angažovanost',
+        'kauza',
+        'mašle',
+        'oslava',
+        'památka',
+        'pamětní stuha',
+        'pentle',
+        'podpora',
+        'připomínka',
+        'stuha',
+        'stužka',
+        'symbol',
+        'symbolická stužka'
     ],
     '🤿': [
         'Potápěčská maska',
-        ':diving_mask:'
+        ':diving_mask:',
+        'brýle',
+        'potápěčská výbava',
+        'potápěčské brýle',
+        'potápění',
+        'šnorchl',
+        'šnorchlování',
+        'sport'
     ],
     '🦺': [
         'Bezpečnost Vest',
-        ':safety_vest:'
+        ':safety_vest:',
+        'bezpečí',
+        'bezpečnost',
+        'bezpečnostní vesta',
+        'nouze',
+        'nouzová situace',
+        'reflexní',
+        'vesta',
+        'viditelný',
+        'výstražná'
     ],
     '🥻': [
         'sarština',
         ':sari:',
         'Péče',
-        'Šrí'
+        'Šrí',
+        'dlouhé šaty',
+        'oblečení',
+        'oděv',
+        'sárí',
+        'šaty'
     ],
     '🩲': [
         'Zákazníci',
@@ -9548,35 +21432,100 @@ emojis_language[lang][11] = {
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'jednodílné',
+        'kalhotky',
+        'oblečení',
+        'oděv',
+        'pánské plavky',
+        'plavky',
+        'slipy',
+        'spodky',
+        'spodní prádlo'
     ],
     '🩳': [
         'Krátké',
-        ':shorts:'
+        ':shorts:',
+        'jednodílné',
+        'kraťasy',
+        'krátké kalhoty',
+        'oblečení',
+        'oděv',
+        'plavky',
+        'šortky',
+        'spodky',
+        'trenýrky',
+        'zelený'
     ],
     '🛼': [
         'Válečná brusle',
         ':roller_skate:',
         'Rejnokovití',
-        'Roller Derby'
+        'Roller Derby',
+        'bruslení',
+        'bruslit',
+        'inlajny',
+        'inline',
+        'jízda na bruslích',
+        'kolečková brusle',
+        'kolečkové',
+        'quad',
+        'sport',
+        'trekové brusle'
     ],
     '🩴': [
         'Překlopit podlahu',
         ':flip_flop:',
-        'Sandal Thong'
+        'Sandal Thong',
+        'bota',
+        'flipflop',
+        'letní',
+        'obuv',
+        'pláž',
+        'sandál',
+        'sandále',
+        'sandály',
+        'vietnamky',
+        'žabka',
+        'žabky'
     ],
     '🪖': [
         'Vojenská helma',
-        ':military_helmet:'
+        ':military_helmet:',
+        'armáda',
+        'bojovník',
+        'helma',
+        'přilba',
+        'válka',
+        'voják',
+        'vojenská'
     ],
     '🩰': [
         'Balletové boty',
         ':ballet_shoes:',
-        'Špinavá bota'
+        'Špinavá bota',
+        'balerína',
+        'balet',
+        'baletka',
+        'baletní piškoty',
+        'baletní špičky',
+        'baletní střevíce',
+        'tančit',
+        'tanec',
+        'taneční střevíce'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Berle',
+        ':crutch:',
+        'berla',
+        'berlička',
+        'hůl',
+        'invalidní',
+        'opora',
+        'podpora mobility',
+        'postižení',
+        'zdravotní pomůcka',
+        'zranění'
     ]
 };
 /*hands and parts of body*/
@@ -9588,63 +21537,156 @@ emojis_language[lang][12] = {
         'Sbohem',
         'Ruční vlna',
         'Ahoj',
-        'Hi'
+        'Hi',
+        'čau',
+        'gesto',
+        'haló',
+        'jsi tam',
+        'letím',
+        'mávající ruka',
+        'mávání',
+        'mávat',
+        'musím běžet',
+        'nashledanou',
+        'nazdárek',
+        'pa',
+        'pá pá',
+        'ruka',
+        'tělo',
+        'zatím'
     ],
-    '🖐️{{skin_tone}}': [
+    '🖐{{skin_tone}}': [
         'Ruka s přehranými prsty',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Pět ruky',
         'Přehrát ruku',
-        'Aktivovaná ruka s přehrávanými prsty'
+        'Aktivovaná ruka s přehrávanými prsty',
+        'nech toho',
+        'přestaň',
+        'prst',
+        'roztažené',
+        'roztažené prsty',
+        'ruka',
+        'ruka s roztaženými prsty',
+        'stop',
+        'tělo',
+        'zvednutá ruka s roztaženými prsty'
     ],
     '🤚{{skin_tone}}': [
         'Zvednutá zadní strana ruky',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Zadní'
+        'Zadní',
+        'dlaň',
+        'hřbet',
+        'hřbet zvednuté ruky',
+        'ruka',
+        'stop',
+        'zastavit',
+        'zdvižená',
+        'zvednutá',
+        'zvednutá ruka v gestu stop'
     ],
     '✋{{skin_tone}}': [
         'Zvednutá ruka',
         ':raised_hand:',
         ':hand:',
         'Vysoké pět',
-        'Zastavit'
+        'Zastavit',
+        '5',
+        'high five',
+        'pět',
+        'plácneme si',
+        'plácnutí',
+        'pozdrav',
+        'ruka',
+        'stop',
+        'tělo'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Vulkánský pozdrav',
         ':vulcan_salute:',
         'Spock',
         'Hvězdný Trek',
-        'Vyvolaná ruka s částí mezi středními a kruhovými prsteny'
+        'Vyvolaná ruka s částí mezi středními a kruhovými prsteny',
+        'prst',
+        'ruce',
+        'ruka',
+        'Star Trek',
+        'tělo',
+        'vulkán',
+        'Vulkánec'
     ],
     '👌{{skin_tone}}': [
         'OK ruční značka',
         ':ok_hand:',
         'Okay',
         'Perfektní',
-        'Ano'
+        'Ano',
+        'chápu',
+        'dokonalý',
+        'gesto OK',
+        'jasně',
+        'ok',
+        'paráda',
+        'peckovní',
+        'prvotřídní',
+        'rozumím',
+        'ruka',
+        'špetka',
+        'super',
+        'tělo',
+        'top'
     ],
-    '✌️{{skin_tone}}': [
+    '✌{{skin_tone}}': [
         'Vítězství',
         ':victory_hand:',
         'Vzduchové nabídky',
         'Značka míru',
-        'V cedule'
+        'V cedule',
+        'gesto vítězství',
+        'mír',
+        'prsty',
+        'ruka',
+        'tělo',
+        'v',
+        'znamení míru',
+        'znamení vítězství'
     ],
     '🤞{{skin_tone}}': [
         'Křížové prsty',
         ':crossed_fingers:',
         'Průřezové prsty',
         'Dobré štěstí',
-        'Ruka s indexem a středními prsty překročeny'
+        'Ruka s indexem a středními prsty překročeny',
+        'držím palce',
+        'prsty',
+        'ruka',
+        'štěstí',
+        'zkřížené prsty',
+        'zkřížené prsty pro štěstí',
+        'zkřížit'
     ],
     '🤟{{skin_tone}}': [
         'Gesto miluješ',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'Miluji tě a podepisuji'
+        'Miluji tě a podepisuji',
+        'gesto',
+        'gesto „miluji tě“',
+        'gesto miluji tě',
+        'ily',
+        'láska',
+        'miluji tě',
+        'miluju',
+        'miluju tě',
+        'rock',
+        'rocker',
+        'rockerské gesto',
+        'ruka',
+        'tři prsty'
     ],
     '🤘{{skin_tone}}': [
         'Značka rohů',
@@ -9653,76 +21695,194 @@ emojis_language[lang][12] = {
         ':metal:',
         'Devilové prsty',
         'Těžký kov',
-        'Rock zapnuto'
+        'Rock zapnuto',
+        'gesto',
+        'gesto parohů',
+        'gesto rohů',
+        'hudba',
+        'metal',
+        'paroháč',
+        'parohy',
+        'prst',
+        'rock',
+        'rohy',
+        'ruka',
+        'tělo'
     ],
     '🤙{{skin_tone}}': [
         'Zavolejte mi ruku',
         ':call_me_hand:',
         ':call_me:',
         'Telefonní ruka',
-        'Shaka Shaka'
+        'Shaka Shaka',
+        'gesto „zavolej mi“',
+        'ruka',
+        'ruka s gestem zavolej mi',
+        'zatelefonovat',
+        'zavolat',
+        'zavolej'
     ],
     '🤏{{skin_tone}}': [
         'Šíření ruky',
-        ':pinching_hand:'
+        ':pinching_hand:',
+        'gesto',
+        'gesto „málo“',
+        'jenom trochu',
+        'krapet',
+        'malé množství',
+        'maličko',
+        'málo',
+        'prsty',
+        'ruka',
+        'špetka',
+        'tak trochu',
+        'troška'
     ],
     '👈{{skin_tone}}': [
         'Ukazatel indexu na pozadí vlevo',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'Index odkazování bílé levice'
+        'Index odkazování bílé levice',
+        'hřbet ruky',
+        'hřbet ruky ukazující vlevo',
+        'prst',
+        'ruka',
+        'ruka s prstem ukazujícím vlevo',
+        'tělo',
+        'ukazováček',
+        'ukazovat'
     ],
     '👉{{skin_tone}}': [
         'Ukazatel indexu na zadní straně vpravo',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'Index ukazující bílé pravé pozadí'
+        'Index ukazující bílé pravé pozadí',
+        'hřbet ruky',
+        'hřbet ruky ukazující vpravo',
+        'prst',
+        'ruka',
+        'ruka s prstem ukazujícím vpravo',
+        'tělo',
+        'ukazováček',
+        'ukazovat'
     ],
     '👆{{skin_tone}}': [
         'Zpětný index ukazující nahoru',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'Index ukazování bílého nahoru',
-        'Střední prst'
+        'Střední prst',
+        'hřbet ruky',
+        'hřbet ruky ukazující nahoru',
+        'nahoře',
+        'nahoru',
+        'prst',
+        'ruka',
+        'ruka s prstem ukazujícím nahoru',
+        'tělo',
+        'ukazováček',
+        'ukazovat'
     ],
     '👇{{skin_tone}}': [
         'Zpětný index ukazující dolů',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'Index ukazování bílého dolu',
-        'Citovat dolů'
+        'Citovat dolů',
+        'dole',
+        'dolů',
+        'hřbet ruky',
+        'hřbet ruky ukazující dolů',
+        'prst',
+        'ruka',
+        'ruka s prstem ukazujícím dolů',
+        'tělo',
+        'ukazováček',
+        'ukazovat'
     ],
     '☝{{skin_tone}}': [
         'Index ukazování prstu nahoru',
         ':point_up:',
         ':index_pointing_up:',
         'Index ukazování bílého nahoru',
-        'Tajný klíč'
+        'Tajný klíč',
+        'nahoru',
+        'prst',
+        'ruka',
+        'ruka ukazující nahoru',
+        'tělo',
+        'ukazováček',
+        'ukazovat'
     ],
     '🖕{{skin_tone}}': [
         'Střední prst',
         ':middle_finger:',
         'Otočení ptáka',
         'Rudý prstník',
-        'Obrácená ruka se středním prstem rozšířeným'
+        'Obrácená ruka se středním prstem rozšířeným',
+        'fakáč',
+        'prostředníček',
+        'prostředník',
+        'prst',
+        'ruka',
+        'tělo',
+        'urážka',
+        'urážlivé gesto',
+        'vulgární'
     ],
     '👍{{skin_tone}}': [
         'Podpis náhledů nahoru',
         ':thumbs_up_sign:',
         'Líbí se mi',
-        'Ano'
+        'Ano',
+        '+1',
+        'chápu',
+        'dobře',
+        'jasně',
+        'jo',
+        'lajk',
+        'lajkovat',
+        'like',
+        'nádhera',
+        'nahoru',
+        'ok',
+        'palec',
+        'paráda',
+        'rozumím',
+        'ruka',
+        'skvělý',
+        'souhlas',
+        'super',
+        'tělo'
     ],
     '👎{{skin_tone}}': [
         'Náhledy dolů',
         ':thumbs_down_sign:',
         'Špatné',
         'Dislike',
-        'Ne'
+        'Ne',
+        '-1',
+        'dolů',
+        'nelíbí se mi',
+        'palec',
+        'ruka',
+        'špatný',
+        'tělo'
     ],
     '✊{{skin_tone}}': [
         'Zvýšená pětice',
         ':raised_fist:',
-        'Pumpa'
+        'Pumpa',
+        'držet palce',
+        'držím pěsti',
+        'pěst',
+        'ruka',
+        'síla',
+        'solidarita',
+        'tělo',
+        'úder',
+        'zaťatá',
+        'zvednutá pěst'
     ],
     '👊{{skin_tone}}': [
         'Nadcházející listina',
@@ -9732,21 +21892,68 @@ emojis_language[lang][12] = {
         'bubble raider',
         'Punč',
         'Uzavřená listina',
-        'Vylepšená ruční cedule'
+        'Vylepšená ruční cedule',
+        'dohoda',
+        'kámo',
+        'klouby prstů',
+        'namířená pěst',
+        'pěst',
+        'rána pěstí',
+        'rozhodně',
+        'ruka',
+        'souhlas',
+        'tělo',
+        'ťuknout pěstí',
+        'úder',
+        'určitě',
+        'zaťatá',
+        'zatnutá'
     ],
     '🤛{{skin_tone}}': [
         'Pumpa vlevo',
-        ':left_fist_bump:'
+        ':left_fist_bump:',
+        'doleva',
+        'pěst',
+        'pěst mířící doleva',
+        'zaťatá pěst',
+        'zaťatá pěst směřující doleva'
     ],
     '🤜{{skin_tone}}': [
         'Pravá pěst',
-        ':right_fist:bump:'
+        ':right_fist:bump:',
+        'doprava',
+        'pěst',
+        'pěst mířící doprava',
+        'pozdrav',
+        'ruka',
+        'tělo',
+        'ťuknout pěstí',
+        'zaťatá pěst',
+        'zaťatá pěst směřující doprava'
     ],
     '🤌{{skin_tone}}': [
         'Připnuté prsty',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Purse prstu'
+        'Purse prstu',
+        'dobrota',
+        'fakt dobrý',
+        'gesto rukou',
+        'ironie',
+        'italské gesto',
+        'italské sarkastické gesto',
+        'já ti to říkal',
+        'otázka',
+        'prsty',
+        'rozčilení',
+        'ruka',
+        'sarkasmus',
+        'sevřené',
+        'špetka z pěti prstů',
+        'to je jasný',
+        'top',
+        'vysvětlovat',
+        'zdůraznění'
     ],
     '👏{{skin_tone}}': [
         'Kloupající se ruce',
@@ -9756,7 +21963,21 @@ emojis_language[lang][12] = {
         'Clap',
         'Stříhání',
         'Golfový plátek',
-        'Kolo potlesku'
+        'Kolo potlesku',
+        'aplaus',
+        'dobrá práce',
+        'gratulace',
+        'ovace',
+        'paráda',
+        'ruka',
+        'skvělý',
+        'souhlas',
+        'super',
+        'tělo',
+        'tleskající ruce',
+        'tleskám',
+        'tleskat',
+        'uznání'
     ],
     '🙌{{skin_tone}}': [
         'Osoba vychovávající obě pruhy v útesu',
@@ -9768,23 +21989,67 @@ emojis_language[lang][12] = {
         'Festivus zázrak',
         'Hallelujah',
         'Chválit ruce',
-        'Dvě ruce'
+        'Dvě ruce',
+        'dlaně',
+        'gesto',
+        'hurá',
+        'oslava',
+        'oslavovat',
+        'ruka',
+        'sláva',
+        'tělo',
+        'velebit',
+        'zdvižená',
+        'zvednutá',
+        'zvednuté ruce'
     ],
     '👐{{skin_tone}}': [
         'Otevírací znak',
         ':open_hands_sign:',
         'Tlumení',
-        'Jazzové ruce'
+        'Jazzové ruce',
+        'dlaně',
+        'obejmout',
+        'objetí',
+        'otevřený',
+        'rozevřené dlaně',
+        'ruka',
+        'tělo',
+        'třepotat rukama'
     ],
     '🤲{{skin_tone}}': [
         'Palms nahoru společně',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'modlit se',
+        'modlitba',
+        'přání',
+        'prosba',
+        'rozevřené dlaně',
+        'ruce dlaněmi vzhůru',
+        'zdvižené dlaně vedle sebe'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Stisk rukou',
         ':handshake:',
-        'Zatřesení ruky'
+        'Zatřesení ruky',
+        'dohoda',
+        'dohodnuto',
+        'domluva',
+        'domluveno',
+        'podání',
+        'potřást',
+        'potřást si rukama',
+        'potřesení',
+        'potřesení rukama',
+        'ruka',
+        'rukou',
+        'ruku na to',
+        'ruky',
+        'schůzka',
+        'seznámení',
+        'souhlas',
+        'stisk'
     ],
     '🙏{{skin_tone}}': [
         'Skládané ruce',
@@ -9793,157 +22058,484 @@ emojis_language[lang][12] = {
         'Prosím',
         'Modlitba',
         'Děkujeme',
-        'Osoba se složenými rukami'
+        'Osoba se složenými rukami',
+        'děkuji',
+        'díky',
+        'five',
+        'gesto',
+        'high',
+        'modlit',
+        'plácnout',
+        'plácnutí',
+        'poklona',
+        'požehnaný',
+        'prosit',
+        'ruce',
+        'se',
+        'sepjaté',
+        'složené',
+        'úpěnlivě',
+        'žádat'
     ],
     '✍{{skin_tone}}': [
         'Psaní ruky',
-        ':writing_hand:'
+        ':writing_hand:',
+        'píšící ruka',
+        'písmo',
+        'psací',
+        'psaní',
+        'psát',
+        'ruka',
+        'tělo'
     ],
     '🫱{{skin_tone}}': [
         'Horní ruka',
-        ':rightwards_hand:'
+        ':rightwards_hand:',
+        'doprava',
+        'napřáhnout',
+        'podaná ruka',
+        'podat ruku',
+        'potřást rukou',
+        'pravá',
+        'ruka',
+        'ruka otočená doprava',
+        'stisk',
+        'vpravo'
     ],
     '🫲{{skin_tone}}': [
         'Levá ruka',
-        ':leftwards_hand:'
+        ':leftwards_hand:',
+        'doleva',
+        'levá',
+        'napřáhnout',
+        'podaná ruka',
+        'podat ruku',
+        'potřást rukou',
+        'ruka',
+        'ruka otočená doleva',
+        'stisk',
+        'vlevo'
     ],
     '🫳{{skin_tone}}': [
         'Palmová ruka',
-        ':palm_down_hand:'
+        ':palm_down_hand:',
+        'huš',
+        'kšá',
+        'odehnání',
+        'odhánět',
+        'puštění',
+        'ruka otočená dlaní dolů',
+        'upuštění',
+        'upustit',
+        'zamítnutí',
+        'zvednout',
+        'zvednutí'
     ],
     '🫴{{skin_tone}}': [
         'Palm nahoru ruka',
-        ':palm_up_hand:'
+        ':palm_up_hand:',
+        'blíž',
+        'chycení',
+        'dej mi ruku',
+        'dlaň vzhůru',
+        'nabídka',
+        'podat ruku',
+        'pojď',
+        'pokynutí',
+        'ruka otočená dlaní vzhůru',
+        'zdvihnout'
     ],
     '🫰{{skin_tone}}': [
         'Ruka s indexem prstu a Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'drahé',
+        'drahota',
+        'drahý',
+        'gesto lásky',
+        'K-pop',
+        'láska',
+        'lusknutí',
+        'nákladný',
+        'peníze',
+        'ruka se zkříženým palcem a ukazováčkem',
+        'srdce',
+        'srdíčko'
     ],
     '🫵{{skin_tone}}': [
         'Ukazatel ukazování v prohlížeči',
-        ':index_pointing_at_the_viewer:'
+        ':index_pointing_at_the_viewer:',
+        'dloubnout',
+        'hele',
+        'jen ty',
+        'obviňovat',
+        'píchnout',
+        'ruka',
+        'šťouchnout',
+        'ty',
+        'ty tam',
+        'ukázat prstem',
+        'ukazováček',
+        'ukazováček namířený na diváka',
+        'ukazovat',
+        'ukazovat prstem',
+        'vy',
+        'vy tam'
     ],
     '🫶{{skin_tone}}': [
         'Srdeční ruce',
         ':heart_hands:',
-        'Láska'
+        'Láska',
+        'gesto lásky',
+        'milovat',
+        'miluji tě',
+        'ruce spojené do tvaru srdce',
+        'ruka',
+        'srdce',
+        'srdíčko'
     ],
     '💪{{skin_tone}}': [
         'Ohebné křeče',
         ':flexed_biceps:',
         'Ohnivzdorné svaly',
         'Musle',
-        'Silný'
+        'Silný',
+        'bicák',
+        'biceps',
+        'činky',
+        'kulturista',
+        'kulturistika',
+        'nabouchaný biceps',
+        'nabušený',
+        'obrázek',
+        'paže',
+        'posilovat',
+        'posilovna',
+        'síla',
+        'sval',
+        'svalovec',
+        'svaly',
+        'tělo',
+        'zatnutý biceps'
     ],
     '🦵{{skin_tone}}': [
         'Klíč',
-        ':leg:'
+        ':leg:',
+        'chodidlo',
+        'koleno',
+        'končetina',
+        'kopanec',
+        'kopat',
+        'kopnout',
+        'kopnutí',
+        'lidské tělo',
+        'nakopnout',
+        'noha',
+        'noha ohnutá v koleni'
     ],
     '🦶{{skin_tone}}': [
         'Noha',
-        ':foot:'
+        ':foot:',
+        'chodidla',
+        'chodidlo',
+        'dupat',
+        'kopanec',
+        'kopat',
+        'kopnout',
+        'kopnutí',
+        'kotník',
+        'nakopnout',
+        'nohy',
+        'pata',
+        'šlapka',
+        'šlápnutí'
     ],
     '👂{{skin_tone}}': [
         'Er',
         ':ear:',
         'Ústřice',
         'Slyšení',
-        'Poslouchám'
+        'Poslouchám',
+        'naslouchat',
+        'poslouchat',
+        'slyšet',
+        'tělo',
+        'ucho',
+        'uši',
+        'zvuk'
     ],
     '👃{{skin_tone}}': [
         'Nosnice',
         ':nose:',
         'Vytápění',
         'Snifování',
-        'Stinky'
+        'Stinky',
+        'aroma',
+        'čenichat',
+        'čich',
+        'čichat',
+        'cítit',
+        'čmuchat',
+        'nos',
+        'nozdry',
+        'odér',
+        'pach',
+        'strkat nos',
+        'tělo',
+        'vlezlý',
+        'vonět',
+        'vůně',
+        'zápach'
     ],
     '🦻{{skin_tone}}': [
         'Neustále k sluchové pomoci',
-        ':ear_with_hearing_aid:'
+        ':ear_with_hearing_aid:',
+        'handicap',
+        'hendikep',
+        'naslouchadlo',
+        'naslouchátko',
+        'nedoslýchavost',
+        'neslyšící',
+        'pomůcka',
+        'postižení',
+        'ucho s naslouchátkem',
+        'usnadnění'
     ],
     '🧠': [
         'mozek',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'chytrý',
+        'inteligence',
+        'inteligentní',
+        'IQ',
+        'mícha',
+        'mozeček',
+        'šedá kůra mozková'
     ],
     '🦷': [
         'Zub',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'běloskvoucí',
+        'dentista',
+        'perlička',
+        'stomatolog',
+        'zubař',
+        'zubařka',
+        'zubní',
+        'zuby'
     ],
     '👀': [
         'Oči',
         ':eyes:',
         'Eyeballs',
         'Shifty Oči',
-        'Moudré oči'
+        'Moudré oči',
+        'bulvy',
+        'koukat',
+        'nakouknout',
+        'obličej',
+        'oko',
+        'omg',
+        'pokukovat',
+        'tělo',
+        'tvář',
+        'vidět',
+        'vykulený',
+        'výraz',
+        'vytřeštěné oči',
+        'vyvalený'
     ],
     '👁️': [
         'Oko',
         ':eye:',
-        'Jednotlivé oči'
+        'Jednotlivé oči',
+        '1 oko',
+        'hnědé',
+        'jedno oko',
+        'tělo'
     ],
     '👅': [
         'Vyjmout Tongue',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'jazyk',
+        'lízat',
+        'olíznout',
+        'srkat',
+        'tělo',
+        'vypláznout',
+        'vypláznutý'
     ],
     '👄': [
         'Úmysl',
         ':mouth:',
         'Lipce',
         'Lišky',
-        ':red:'
+        ':red:',
+        'krása',
+        'polibek',
+        'pusa',
+        'rtěnka',
+        'rty',
+        'tělo',
+        'ústa',
+        'zuby'
     ],
     '🫦': [
         'Lipka blesa',
         ':biting_lip:',
         'Lišky',
-        ':red:'
+        ':red:',
+        'flirtování',
+        'nejistota',
+        'nervozita',
+        'obava',
+        'okusovat',
+        'polibek',
+        'rtěnka',
+        'rty',
+        'sexy',
+        'skousnutý ret',
+        'starost',
+        'strach',
+        'svádění'
     ],
     '🫀': [
         'Anatomické srdce',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomie',
+        'aorta',
+        'kardiologie',
+        'krev',
+        'puls',
+        'pulz',
+        'srdce',
+        'srdeční orgán',
+        'tep',
+        'tlukot'
     ],
     '🫁': [
         'Plíce',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'anatomie',
+        'dech',
+        'dýchací',
+        'dýchání',
+        'hrudník',
+        'nádech',
+        'orgán',
+        'průdušky',
+        'průdušnice',
+        'respirace',
+        'výdech'
     ],
     '🦾': [
         'Mechanická paže',
         ':mechanical_arm:',
         'Silný',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'prostetická paže',
+        'protetická paže',
+        'protetika',
+        'protéza',
+        'usnadnění'
     ],
     '🦿': [
         'Mechanická noha',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'handicap',
+        'hendikep',
+        'invalidní',
+        'pomůcka',
+        'postižení',
+        'prostetická noha',
+        'protetická noha',
+        'protetika',
+        'protéza',
+        'usnadnění'
     ],
     '💅{{skin_tone}}': [
         'Polština',
         ':nail_polish:',
         'Opěrky',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'kosmetika',
+        'lak',
+        'lak na nehty',
+        'lakovat',
+        'leštit',
+        'manikúra',
+        'nalakované nehty',
+        'nalakovat nehty',
+        'nehet',
+        'péče',
+        'tělo'
     ],
     '🤳{{skin_tone}}': [
         'Selfie',
         ':selfie:',
         'Telefonní kamera',
-        'Ruka Selfie'
+        'Ruka Selfie',
+        'foťák',
+        'fotoaparát',
+        'selfíčko',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Ruka tlačící vpravo',
+        ':rightwards_pushing_hand:',
+        'high five',
+        'odmítnutí',
+        'plácnutí',
+        'počkej',
+        'stop',
+        'tlak',
+        'vpravo'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Ruka tlačící vlevo',
+        ':leftwards_pushing_hand:',
+        'high five',
+        'odmítnutí',
+        'plácnutí',
+        'počkej',
+        'stop',
+        'tlak',
+        'vpravo'
+    ],
+    '🫆': [
+        'Otisk prstu',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'bezpečnost',
+        'detektiv',
+        'identita',
+        'kriminalistika',
+        'otisk',
+        'otisky prstů',
+        'stopa',
+        'záhada',
+        'zločin'
     ]
 };
 /*other*/
@@ -9953,22 +22545,71 @@ emojis_language[lang][13] = {
         ':pile_of_poo:',
         'Psací hlína',
         'Šmavící šupina',
-        ':brown:'
+        ':brown:',
+        'ble',
+        'exkrement',
+        'fekálie',
+        'fuj',
+        'hnůj',
+        'hovínko',
+        'hovňousek',
+        'hromádka',
+        'lejno',
+        'obličej',
+        'příšera',
+        'smajlík',
+        'smradlavý',
+        'smrdí',
+        'trus',
+        'tvář',
+        'výkal',
+        'výraz',
+        'zápach'
     ],
     '💋': [
         'Polilejská značka',
         ':kiss_mark:',
         'Lipce',
-        ':red:'
+        ':red:',
+        'city',
+        'láska',
+        'otisk rtů',
+        'polibek',
+        'pusa',
+        'pusinka',
+        'rande',
+        'romance',
+        'romantika',
+        'rty',
+        'sexy',
+        'srdce'
     ],
     '🦴': [
         'Kost',
-        ':bone:'
+        ':bone:',
+        'kosti',
+        'kostička',
+        'kostlivec',
+        'kostra',
+        'kůstka',
+        'pes',
+        'skelet'
     ],
     '🧳': [
         'zavazadla',
         ':luggage:',
-        'Sušina'
+        'Sušina',
+        'balení',
+        'balit se',
+        'cestování',
+        'cestovat',
+        'cestovatel',
+        'cestovní kufr',
+        'cestovní zavazadlo',
+        'kufr',
+        'kufr na kolečkách',
+        'zahraničí',
+        'zavazadlo'
     ],
     '🌂': [
         'Uzavřená sbírka',
@@ -9976,40 +22617,107 @@ emojis_language[lang][13] = {
         'Sbalené sbírky',
         'Růžová mbrella',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'déšť',
+        'deštník',
+        'fialový',
+        'oblečení',
+        'paraple',
+        'počasí',
+        'zavřený deštník'
     ],
     '☂️': [
         'Deštník',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'déšť',
+        'fialová',
+        'oblečení',
+        'otevřený deštník',
+        'paraple',
+        'počasí',
+        'pršet',
+        'prší'
     ],
     '☔': [
         'Deštník s úbytky deště',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Zachovávání',
-        'Rainy'
+        'Rainy',
+        'déšť',
+        'deštník',
+        'deštník s kapkami deště',
+        'dešťové kapky',
+        'kapka',
+        'oblečení',
+        'paraple',
+        'počasí',
+        'pršet',
+        'prší'
     ],
     '🧵': [
         'Vlna vlákna',
-        ':spool_of_thread:'
+        ':spool_of_thread:',
+        'bavlnka',
+        'cívka',
+        'cívka nití',
+        'jehla',
+        'motouz',
+        'nit',
+        'příze',
+        'provázek',
+        'šít',
+        'šití',
+        'šitíčko',
+        'šňůrka',
+        'špulka',
+        'vlákno'
     ],
     '🧶': [
         'Kulička Yarna',
-        ':ball_of_yarn:'
+        ':ball_of_yarn:',
+        'háčkování',
+        'háčkovat',
+        'klubíčko',
+        'klubko',
+        'plést',
+        'pletení',
+        'příze',
+        'vlna'
     ],
     '💄': [
-        'Lipstick',
+        'Rtěnka',
         ':lipstick:',
         'Lipská glossa',
         'Makeup',
-        ':red:'
+        ':red:',
+        'kosmetika',
+        'líčení',
+        'make-up',
+        'mejkap',
+        'rande',
+        'růž',
+        'šminky'
     ],
     '💍': [
         'Vyzvánění',
         ':ring:',
         'Diamantový kruh',
-        'Zapojení kruhu'
+        'Zapojení kruhu',
+        'briliant',
+        'diamant',
+        'požádat o ruku',
+        'prsten',
+        'prstýnek',
+        'romantika',
+        'svatba',
+        'třpytivý',
+        'vdavky',
+        'zářivý',
+        'zasnoubit se',
+        'zásnubní prsten',
+        'zásnuby'
     ],
     '💎': [
         'Kámen z drahokamů',
@@ -10018,7 +22726,18 @@ emojis_language[lang][13] = {
         'Gem',
         'Gemstone',
         'Židel',
-        ':blue:'
+        ':blue:',
+        'briliant',
+        'diamant',
+        'drahokam',
+        'drahý kámen',
+        'klenot',
+        'peníze',
+        'romantika',
+        'šperk',
+        'svatba',
+        'zasnoubení',
+        'zásnuby'
     ],
     '💥': [
         'Symbol kolize',
@@ -10027,13 +22746,31 @@ emojis_language[lang][13] = {
         'Rozbít',
         'Dopad',
         'Červený park',
-        'Výbuch'
+        'Výbuch',
+        'bomba',
+        'bum',
+        'exploze',
+        'komiks',
+        'náraz',
+        'obrázek',
+        'rána',
+        'srážka',
+        'třesk',
+        'vybouchnout'
     ],
     '💫': [
         'Zmrzelý symbol',
         ':dizzy_symbol:',
         'Kruh a hvězda',
-        ':yellow:'
+        ':yellow:',
+        'hvězda',
+        'hvězdička',
+        'hvězdičky',
+        'kometa',
+        'komiks',
+        'padající hvězda',
+        'zářivý',
+        'závrať'
     ],
     '💦': [
         'Rozostření symbolu Sweat',
@@ -10042,7 +22779,22 @@ emojis_language[lang][13] = {
         'Klouby',
         'Stříhání vody',
         'Odpady vody',
-        ':blue:'
+        ':blue:',
+        'cákání',
+        'cákat',
+        'cvičení',
+        'kapat',
+        'kapičky',
+        'kapky',
+        'kapky potu',
+        'komiks',
+        'obrázek',
+        'odkapávat',
+        'pot',
+        'šplouchat',
+        'stříkající',
+        'trénink',
+        'voda'
     ],
     '💨': [
         'Dashing Mimo',
@@ -10052,15 +22804,45 @@ emojis_language[lang][13] = {
         'Vaping',
         'Větrný',
         'Dash symbol',
-        'Prach větru'
+        'Prach větru',
+        'běh',
+        'komiks',
+        'kouř',
+        'letím',
+        'musím běžet',
+        'nadýmání',
+        'oblak kouře',
+        'obrázek',
+        'prdět',
+        'pšouknout',
+        'spěch',
+        'větry'
     ],
     '🌬️': [
         'Větrná tvář',
         ':wind_face:',
         'Větrný vítr',
         'Matka příroda',
-        'Větrná tvář',
-        ':white:'
+        ':white:',
+        'fouká',
+        'foukající',
+        'foukat',
+        'mrak',
+        'oblak',
+        'obličej',
+        'smajlík',
+        'tvář',
+        'vane',
+        'vánek',
+        'vanoucí',
+        'vát',
+        'větřík',
+        'větrný',
+        'vichr',
+        'vichřice',
+        'vítr',
+        'výraz',
+        'zima'
     ],
     '🐾': [
         'Tisk pěn',
@@ -10068,14 +22850,25 @@ emojis_language[lang][13] = {
         'Tisk pěny koček',
         'Tiskopisy psů',
         'Tiskopisy krychle',
-        'Puppy tisky'
+        'Puppy tisky',
+        'nohy',
+        'otisk',
+        'otisky tlap',
+        'stopa',
+        'stopy',
+        'ťapky',
+        'tlapa',
+        'tlapky'
     ],
     '🕸️': [
-        'Spider Web',
+        'Pavučina',
         ':spider_web:',
         'Cobweb',
         'Webová',
-        'Spiderweb'
+        'Spiderweb',
+        'pavoučí',
+        'pavouk',
+        'síť'
     ],
     '🦠': [
         'Mikrobet',
@@ -10086,11 +22879,33 @@ emojis_language[lang][13] = {
         'Klíč',
         'Mikroorganismus',
         'Virus',
-        ':green:'
+        ':green:',
+        'améba',
+        'bacil',
+        'bakterie',
+        'biologie',
+        'měňavka',
+        'mikrob',
+        'mikrobiologie',
+        'mikroby',
+        'věda'
     ],
     '💐': [
         'Bouket z květin',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'květina',
+        'kytice',
+        'kytička',
+        'kytka',
+        'láska',
+        'narozeniny',
+        'pugét',
+        'rande',
+        'romance',
+        'romantika',
+        'rostlina',
+        'růže',
+        'výročí'
     ],
     '🌍': [
         'Globální ukázka Evropa-Afrika',
@@ -10101,7 +22916,12 @@ emojis_language[lang][13] = {
         'Planeta',
         'Svět',
         'Globální ukázka Evropy a Afriky',
-        ':blue:'
+        ':blue:',
+        'afrika',
+        'evropa',
+        'glóbus',
+        'glóbus s Evropou a Afrikou',
+        'zeměkoule'
     ],
     '🌎': [
         'Globe prezentující Ameriku',
@@ -10111,7 +22931,10 @@ emojis_language[lang][13] = {
         'Kokosové ořechy',
         'Planeta',
         'Svět',
-        ':blue:'
+        ':blue:',
+        'amerika',
+        'glóbus se Severní a Jižní Amerikou',
+        'zeměkoule'
     ],
     '🌏': [
         'Globe prezentující Asii a Austrálii',
@@ -10122,14 +22945,28 @@ emojis_language[lang][13] = {
         'Planeta',
         'Svět',
         'Globe zobrazující Asii a Austrálii',
-        ':blue:'
+        ':blue:',
+        'asie',
+        'austrálie',
+        'glóbus s Asií a Austrálií',
+        'zeměkoule'
     ],
     '🌐': [
         'Světle s Meridany',
         ':globe_with_meridians:',
         'Internet,',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'glóbus s poledníky',
+        'glóbus s poledníky a rovnoběžkami',
+        'internet',
+        'poledníky',
+        'rovnoběžky',
+        'svět',
+        'web',
+        'země',
+        'zeměkoule',
+        'zeměpisná síť'
     ],
     '🌑': [
         'Nový měsíční symbol',
@@ -10137,54 +22974,151 @@ emojis_language[lang][13] = {
         'Tmavý měsíc',
         'Stínový měsíc',
         'Solar Eclipse',
-        ':black:'
+        ':black:',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v novu',
+        'noc',
+        'nov',
+        'novoluní',
+        'nový',
+        'počasí',
+        'tma',
+        'vesmír'
     ],
     '🌒': [
         'Převzetí kosovského měsíčního symbolu',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'dorůstá',
+        'dorůstající',
+        'dorůstající měsíc po novoluní',
+        'dorůstající srpek měsíce',
+        'fáze měsíce',
+        'měsíc',
+        'noc',
+        'počasí',
+        'půlměsíc',
+        'sny',
+        'srpek',
+        'vesmír'
     ],
     '🌓': [
         'Symbol prvního čtvrtletí měsíce',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'čtvrť',
+        'dorůstá',
+        'dorůstající',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v první čtvrti',
+        'noc',
+        'počasí',
+        'první čtvrť',
+        'půlměsíc',
+        'vesmír'
     ],
     '🌔': [
         'Zkosení Gibbous Moon Symbol',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'dorůstá',
+        'dorůstající',
+        'dorůstající měsíc před úplňkem',
+        'fáze měsíce',
+        'měsíc',
+        'noc',
+        'počasí',
+        'vesmír'
     ],
     '🌕': [
         'Celý měsíční symbol',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'fáze měsíce',
+        'jasný',
+        'měsíc',
+        'měsíc v úplňku',
+        'noc',
+        'počasí',
+        'úplněk',
+        'vesmír'
     ],
     '🌖': [
         'Chceš-li Gibbous Moon Symbol',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'couvá',
+        'couvající',
+        'fáze měsíce',
+        'měsíc',
+        'noc',
+        'počasí',
+        'ubývá',
+        'ubývající',
+        'ubývající měsíc po úplňku',
+        'vesmír',
+        'vypouklý'
     ],
     '🌗': [
         'Symbol posledního čtvrtletního měsíce',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'couvá',
+        'couvající',
+        'čtvrť',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v poslední čtvrti',
+        'počasí',
+        'půlměsíc',
+        'ubývá',
+        'ubývající',
+        'vesmír'
     ],
     '🌘': [
         'Symbol půlměsíce s touhou',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'couvá',
+        'couvající',
+        'couvající srpek měsíce',
+        'fáze měsíce',
+        'měsíc',
+        'noc',
+        'počasí',
+        'půlměsíc',
+        'srpek',
+        'srpek měsíce',
+        'ubývá',
+        'ubývající',
+        'ubývající měsíc před novoluním',
+        'vesmír'
     ],
     '🌙': [
         'Krescentní měsíc',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'couvá',
+        'dorůstá',
+        'měsíc',
+        'noc',
+        'počasí',
+        'přibývá',
+        'půlměsíc',
+        'Ramadán',
+        'srpek',
+        'srpek měsíce',
+        'ubývá',
+        'vesmír'
     ],
     '🌚': [
         'Nový měsíc s obličejem',
@@ -10194,7 +23128,21 @@ emojis_language[lang][13] = {
         'Měsíc Molesteru',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v novu s obličejem',
+        'noc',
+        'nov',
+        'novoluní',
+        'nový',
+        'obličej',
+        'počasí',
+        'smajlík',
+        'tma',
+        'tvář',
+        'vesmír',
+        'výraz'
     ],
     '🌝': [
         'Celý měsíc s tváří',
@@ -10202,19 +23150,64 @@ emojis_language[lang][13] = {
         'Moonface',
         'Smajlík Měsíc',
         'Milující měsíc',
-        ':yellow:'
+        ':yellow:',
+        'fáze měsíce',
+        'jasný',
+        'měsíc',
+        'měsíc v úplňku s obličejem',
+        'noc',
+        'obličej',
+        'počasí',
+        'smajlík',
+        'tvář',
+        'úplněk',
+        'úplněk s obličejem',
+        'vesmír',
+        'výraz'
     ],
     '🌛': [
         'První čtvrtletí měsíc s tváří',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'čtvrť',
+        'dorůstá',
+        'dorůstající',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v první čtvrti s obličejem',
+        'obličej',
+        'počasí',
+        'půlměsíc',
+        'smajlík',
+        'tvář',
+        'vesmír',
+        'výraz'
     ],
     '🌜': [
         'Minulé čtvrtletí Měsíc s tváří',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'couvá',
+        'couvající',
+        'čtvrť',
+        'fáze měsíce',
+        'měsíc',
+        'měsíc v poslední čtvrti s obličejem',
+        'měsíček',
+        'noc',
+        'obličej',
+        'počasí',
+        'půlměsíc',
+        'smajlík',
+        'snít',
+        'sny',
+        'tvář',
+        'ubývá',
+        'ubývající',
+        'vesmír',
+        'výraz'
     ],
     '🌞': [
         'Slunce s obličejem',
@@ -10222,39 +23215,95 @@ emojis_language[lang][13] = {
         'Smajlík slunce',
         'Sunface',
         'Smíšené slunce',
-        ':yellow:'
+        ':yellow:',
+        'den',
+        'horko',
+        'jasno',
+        'jasný',
+        'pláž',
+        'počasí',
+        'slunce',
+        'slunečný',
+        'sluníčko',
+        'slunný',
+        'smajlík',
+        'světlo',
+        'svítit',
+        'teplo',
+        'tvář',
+        'vedro',
+        'vesmír',
+        'výraz'
     ],
     '☀️': [
         'Slunce',
         ':sun:',
         'Sluneční',
-        ':yellow:'
+        ':yellow:',
+        'hvězda',
+        'jasno',
+        'jasný',
+        'paprsky',
+        'počasí',
+        'slunečno',
+        'sluníčko',
+        'slunný',
+        'vesmír'
     ],
     '⭐': [
         'Hvězda',
         ':star:',
         'Bílá středně velká hvězdička',
-        ':yellow:'
+        ':yellow:',
+        'astronomie',
+        'bílá hvězda střední velikosti',
+        'bílá střední hvězda',
+        'hvězdička',
+        'hvězdy',
+        'střední hvězda'
     ],
     '🌟': [
         'Přehrávám hvězdičku',
         ':glowing_star:',
         'Světlá hvězda',
-        ':yellow:'
+        ':yellow:',
+        'hvězda',
+        'hvězdička',
+        'jas',
+        'jiskra',
+        'noc',
+        'třpytit se',
+        'třpytivý',
+        'vyhrát',
+        'záře',
+        'zářící'
     ],
     '☁️': [
-        'Cloud',
+        'Mrak',
         ':cloud:',
         'Zataženo',
         'Překonáno',
-        ':white:'
+        ':white:',
+        'mráček',
+        'mračna',
+        'oblak',
+        'počasí',
+        'zamračeno'
     ],
     '⛅': [
         'Cloud za sluncem',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'mrak',
+        'oblačno',
+        'oblak',
+        'počasí',
+        'polooblačno',
+        'slunce',
+        'slunce za mrakem',
+        'zamračeno'
     ],
     '⛈️': [
         'Cloud s Lightning a déšť',
@@ -10262,7 +23311,17 @@ emojis_language[lang][13] = {
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Točivý Cloud a déšť',
-        ':white:'
+        ':white:',
+        'blesk',
+        'bouřka',
+        'déšť',
+        'hrom',
+        'mrak',
+        'mrak s bleskem a deštěm',
+        'oblak',
+        'počasí',
+        'prší',
+        'průtrž mračen'
     ],
     '🌤️': [
         'Bílá slunce s malým Cloudem',
@@ -10271,13 +23330,30 @@ emojis_language[lang][13] = {
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'mráček',
+        'mrak',
+        'obláček',
+        'oblačno',
+        'oblak',
+        'počasí',
+        'polojasno',
+        'slunce',
+        'slunce za malým mrakem',
+        'slunečno'
     ],
     '🌥️': [
         'Sun za velkým Cloudem',
         ':sun_behind_large_cloud:',
         'Cloud bílého slunce za zády',
-        ':white:'
+        ':white:',
+        'mrak',
+        'oblačno',
+        'oblak',
+        'počasí',
+        'pod mrakem',
+        'slunce',
+        'slunce za velkým mrakem'
     ],
     '🌦️': [
         'Cloud bílého slunce za deštěm',
@@ -10285,34 +23361,90 @@ emojis_language[lang][13] = {
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'déšť',
+        'mrak',
+        'oblačno s dešťovými přeháňkami',
+        'oblak',
+        'počasí',
+        'přeháňky',
+        'prší',
+        'slunce',
+        'slunce za dešťovým mrakem'
     ],
     '🌧️': [
         'Cloud s deštěm',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'déšť',
+        'mrak',
+        'mrak s deštěm',
+        'oblačno',
+        'oblak',
+        'počasí',
+        'pršet',
+        'prší',
+        'zataženo'
     ],
     '🌨️': [
         'Cloud se sněhem',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'chladno',
+        'mračna',
+        'mrak',
+        'mrak se sněhem',
+        'mráz',
+        'mrznout',
+        'oblak',
+        'počasí',
+        'sněžit',
+        'sněžný',
+        'sníh',
+        'studený',
+        'zima'
     ],
     '🌩️': [
         'Cloud s Lightning',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'blesk',
+        'bouře',
+        'bouřka',
+        'hromy a blesky',
+        'mračna',
+        'mrak',
+        'mrak s bleskem',
+        'oblak',
+        'počasí'
     ],
     '🌪️': [
         'Tornádo',
         ':tornado:',
-        'Cloud s Tornánem'
+        'Cloud s Tornánem',
+        'cyklon',
+        'mrak',
+        'oblak',
+        'orkán',
+        'počasí',
+        'pohroma',
+        'smršť',
+        'vichřice',
+        'vír',
+        'vzdušný vír'
     ],
     '🌫️': [
-        'Fog',
+        'Mlhavé počasí',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mlha',
+        'mrak',
+        'oblak',
+        'počasí',
+        'pošmourno',
+        'zataženo'
     ],
     '🌈': [
         'dub',
@@ -10320,14 +23452,37 @@ emojis_language[lang][13] = {
         'Gay Prix',
         'Primární ducha',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'asexuál',
+        'barevná duha',
+        'barevný',
+        'bisexuálové',
+        'déšť',
+        'duha',
+        'duhový',
+        'gayové',
+        'genderqueer',
+        'intersexuál',
+        'lesby',
+        'LGBT',
+        'počasí',
+        'pride',
+        'příroda',
+        'queer',
+        'transgender',
+        'transsexuálové'
     ],
     '❄️': [
         'Sněhové vločky',
         ':snowflake:',
         'Sníh',
-        'Sníh',
-        ':white:'
+        ':white:',
+        'chladno',
+        'počasí',
+        'sněhová vločka',
+        'sněžit',
+        'vločka',
+        'zima'
     ],
     '🌀': [
         'Cyklon',
@@ -10335,20 +23490,46 @@ emojis_language[lang][13] = {
         'Hurikan',
         'Spirálová',
         'Vířivka',
-        'Tornádo'
+        'Tornádo',
+        'cyklón',
+        'cyklóna',
+        'hurikán',
+        'počasí',
+        'spirála',
+        'tajfun',
+        'twister',
+        'závrať'
     ],
     '⚡': [
         'Značka vysokého napětí',
         ':high_voltage_sign:',
         'Blesk',
         'Thunderbolt',
-        'Vysoké napětí'
+        'Vysoké napětí',
+        'bouře',
+        'bzz',
+        'elektrický',
+        'elektřina',
+        'hrom',
+        'jiskra',
+        'Messenger',
+        'napětí',
+        'nebezpečí',
+        'příroda',
+        'výboj',
+        'záblesk'
     ],
     '☃️': [
         'Sněhový muž',
         ':snowman:',
         'Sněhový muž se sněhovými vločkami',
-        ':white:'
+        ':white:',
+        'chladno',
+        'mrznout',
+        'počasí',
+        'sněhulák',
+        'sníh',
+        'zima'
     ],
     '⛄': [
         'Sněhký člověk bez sněhu',
@@ -10357,11 +23538,23 @@ emojis_language[lang][13] = {
         'Sněhman rozrostlý',
         'Olaf',
         'Sněhový muž',
-        ':white:'
+        ':white:',
+        'chladno',
+        'počasí',
+        'sněhulák',
+        'sněhulák bez sněhu',
+        'sníh',
+        'studený',
+        'zima'
     ],
     '☄️': [
         'Komet',
-        ':comet:'
+        ':comet:',
+        'kometa',
+        'kosmické těleso',
+        'kosmos',
+        'vesmír',
+        'vlasatice'
     ],
     '🔥': [
         'Požár',
@@ -10370,21 +23563,74 @@ emojis_language[lang][13] = {
         'Žhavý',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'hořet',
+        'horký',
+        'hranice',
+        'nástroj',
+        'oheň',
+        'ohniště',
+        'pálit',
+        'plameny',
+        'plamínek',
+        'vzplanout',
+        'zapálit'
     ],
     '💧': [
-        'Droplet',
+        'Kapka',
         ':droplet:',
         'Voda',
         'Uvolnění vody',
-        ':blue:'
+        ':blue:',
+        'chladno',
+        'kapička',
+        'komiks',
+        'obrázek',
+        'počasí',
+        'pot',
+        'příroda',
+        'slza',
+        'slzička',
+        'smutný',
+        'studený',
+        'zima'
     ],
     '✨': [
         'Sparkety',
         ':sparkles:',
         'Slizy',
         'Shiny',
-        'Nové'
+        'Nové',
+        '*',
+        'čarovat',
+        'hvězda',
+        'hvězdičky',
+        'jiskra',
+        'jiskřit',
+        'jiskry',
+        'kouzlo',
+        'magie',
+        'noc',
+        'třpytit se',
+        'zářit'
+    ],
+    '🫟': [
+        'Skvrna',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'barva',
+        'inkoust',
+        'kapka',
+        'nepořádek',
+        'rozlití',
+        'tekutina'
     ],
     '🌊': [
         'Vodní vlna',
@@ -10392,53 +23638,118 @@ emojis_language[lang][13] = {
         'Pláž',
         'Oceánská vlna',
         'Mník mořský',
-        ':blue:'
+        ':blue:',
+        'Kanagawa',
+        'moře',
+        'oceán',
+        'počasí',
+        'příroda',
+        'surfař',
+        'surfařka',
+        'surfing',
+        'surfovat',
+        'tsunami',
+        'vlna',
+        'vlnobití',
+        'voda'
     ],
     '🎄': [
         'Vánoční strom',
         'Christmas_strom',
         'Vánoční',
-        'Vánoční strom',
-        ':green:'
+        ':green:',
+        'dárky',
+        'oslava',
+        'ozdoby',
+        'strom',
+        'svátek',
+        'svátky',
+        'vánoce',
+        'vánoční stromeček'
     ],
     '🎃': [
         'Jack-O-Lutern',
         'jack_lucerna',
         'Halloween',
         'Dýně',
-        ':orange:'
+        ':orange:',
+        'dýňová lucerna',
+        'halloweenská dýně',
+        'lucerna',
+        'oslava',
+        'svátek',
+        'vydlabaná dýně',
+        'vyřezávaná dýně'
     ],
     '🌻': [
         'Slunečnice',
         ':sunflower:',
         'Žlutá květ',
-        ':yellow:'
+        ':yellow:',
+        'květ',
+        'květina',
+        'příroda',
+        'rostlina',
+        'slunce',
+        'zasadit'
     ],
     '🌼': [
-        'Blossom',
+        'Květ',
         ':blossom:',
         'Vyhlazování květiny',
         'Daisy',
         'Žlutá květ',
-        ':yellow:'
+        ':yellow:',
+        'květina',
+        'kytka',
+        'louka',
+        'pampeliška',
+        'podběl',
+        'pryskyřičník',
+        'pryskyřník',
+        'rostlina',
+        'žlutá květina'
     ],
     '🌷': [
-        'Tulip',
+        'Tulipán',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'kvést',
+        'květ',
+        'květina',
+        'kytička',
+        'kytka',
+        'rostlina',
+        'růst'
     ],
     '🌹': [
         'Rýže',
         ':rose_flower:',
         'Červená růže',
-        ':red:'
+        ':red:',
+        'červená',
+        'elegantní',
+        'krása',
+        'květ',
+        'květina',
+        'rostlina',
+        'rudý',
+        'růže',
+        'růže z lásky',
+        'Valentýn'
     ],
     '☘️': [
         'Šamrock',
         ':shamrock:',
         'jetel',
         'Kostřava',
-        ':green:'
+        ':green:',
+        'Irsko',
+        'irský',
+        'rostlina',
+        'štěstí',
+        'trojlístek',
+        'zelený'
     ],
     '🍀': [
         'Čtyři lístky',
@@ -10447,14 +23758,29 @@ emojis_language[lang][13] = {
         'Spojené království',
         'Šťastné',
         'Pevnost',
-        ':green:'
+        ':green:',
+        '4',
+        'čtyři',
+        'čtyřlístek',
+        'Irsko',
+        'irský',
+        'list',
+        'rostlina',
+        'štěstí'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Třešňový květ',
         ':cherry_blossom:',
         'Růžová květina',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'jaro',
+        'květ',
+        'květ třešně',
+        'květina',
+        'rostlina',
+        'rozkvetlá třešeň',
+        'třešeň'
     ],
     '💮': [
         'Bílá květ',
@@ -10462,18 +23788,56 @@ emojis_language[lang][13] = {
         'Cherry Blossom',
         'Papír Doil',
         'Dobře dokončená razítka',
-        ':white:'
+        ':white:',
+        'bílá květina',
+        'bílý',
+        'květ',
+        'květina'
     ],
     '🌺': [
-        'Hibiscus',
+        'Ibišek',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'ibiškový květ',
+        'květ',
+        'květina',
+        'kytička',
+        'kytka',
+        'rostlina',
+        'rozkvetlá'
     ],
     '🏵️': [
         'Košťálová zelenina vytvářející hlávky',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'květ',
+        'květina',
+        'rostlina',
+        'rozeta',
+        'růžice'
+    ],
+    '🥀': [
+        'Zvadlá květina',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'hynoucí',
+        'květ',
+        'květina',
+        'růže',
+        'uvadlá',
+        'uvadlý',
+        'uvadnutá',
+        'vadnoucí',
+        'zvadnutá'
     ],
     '🌱': [
         'Seedování',
@@ -10481,45 +23845,131 @@ emojis_language[lang][13] = {
         'Jaro',
         'Sprout',
         'klíčení',
-        ':green:'
+        ':green:',
+        'klíček',
+        'klíčící',
+        'klíčit',
+        'mladý',
+        'pučet',
+        'rašit',
+        'ratolest',
+        'rostlina',
+        'sazenice',
+        'semenáček',
+        'výhonek'
     ],
     '🌲': [
         'Everzelený strom',
         ':evergreen_tree:',
         'Pirý strom',
         'Borový strom',
-        ':green:'
+        ':green:',
+        'borovice',
+        'jedle',
+        'jedlička',
+        'jehličnan',
+        'jehličnatý strom',
+        'les',
+        'neopadavý',
+        'příroda',
+        'rostlina',
+        'smrček',
+        'smrk',
+        'stálezelený',
+        'strom',
+        'vánoční stromeček'
     ],
     '🌳': [
         'Dekasovaný strom',
         ':deciduous_tree:',
         'Zaoblený strom',
-        ':green:'
+        ':green:',
+        'les',
+        'listnatý strom',
+        'opadavý',
+        'příroda',
+        'rostlina',
+        'strom',
+        'zelený'
+    ],
+    '🪾': [
+        'Strom bez listí',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'bez listí',
+        'dřevo',
+        'holé',
+        'kmen',
+        'mrtvé',
+        'neplodný',
+        'strom',
+        'sucho',
+        'větve',
+        'zima'
     ],
     '🌴': [
         'palmový strom',
         ':palm_tree:',
         'Kokosový strom',
-        ':green:'
+        ':green:',
+        'moře',
+        'palma',
+        'palmový',
+        'pláž',
+        'rostlina',
+        'strom',
+        'tropický'
     ],
     '🎋': [
         'Strom Tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Strom oblíbených'
+        'Strom oblíbených',
+        'festival Tanabata',
+        'Japonsko',
+        'japonský',
+        'lístek',
+        'oslava',
+        'strom',
+        'strom přání',
+        'zástava'
     ],
     '🎍': [
         'Dekorace borovice',
         ':pine_decoration:',
         'Bambusové výhonky',
         'Kadomatsu',
-        'Nová dekorace'
+        'Nová dekorace',
+        'bambus',
+        'bambusové dekorace',
+        'borovice',
+        'dekorace z borovice a bambusu',
+        'japonský',
+        'kadomacu',
+        'oslava',
+        'ozdoba',
+        'pinie',
+        'rostlina',
+        'výzdoba'
     ],
     '🌵': [
-        'Cactus',
+        'Kaktus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'poušť',
+        'příroda',
+        'rostlina',
+        'sucho'
     ],
     '🌾': [
         'Rýžové listy',
@@ -10527,22 +23977,48 @@ emojis_language[lang][13] = {
         'Plodiny',
         'Zemědělství',
         'Pšenice',
-        'Rýže'
+        'Rýže',
+        'klas',
+        'klásek',
+        'obilí',
+        'obilniny',
+        'otep',
+        'rostlina',
+        'rýžové klasy',
+        'rýžový klas',
+        'snop',
+        'snopek',
+        'zrní',
+        'zrno'
     ],
     '🌿': [
         'Bylina',
         ':herb:',
         'Plodiny',
         'Rostlina',
-        ':green:'
+        ':green:',
+        'bylinka',
+        'list',
+        'lísteček',
+        'lístek',
+        'listí',
+        'listoví',
+        'příroda',
+        'snítka'
     ],
     '🍁': [
         'javorová lista',
         ':maple_leaf:',
         'Kanada',
-        'Kanada',
         'javor',
-        ':brown:'
+        ':brown:',
+        'javorový list',
+        'list',
+        'opadané listí',
+        'padající',
+        'podzim',
+        'podzimní',
+        'rostlina'
     ],
     '🍂': [
         'Uhynulý list',
@@ -10550,9 +24026,14 @@ emojis_language[lang][13] = {
         'Podzimní lístek',
         'Podzim listí',
         'Hnědé listy',
-        'Podzim listí',
         'Špalda listí',
-        ':brown:'
+        ':brown:',
+        'list',
+        'opadavý',
+        'padající',
+        'podzim',
+        'rostlina',
+        'spadlý list'
     ],
     '🍃': [
         'Lepení listů ve větru',
@@ -10560,17 +24041,52 @@ emojis_language[lang][13] = {
         ':leaves:',
         'Zelené listy',
         'Jaro',
-        ':green:'
+        ':green:',
+        'foukat',
+        'list',
+        'lístek',
+        'listí',
+        'padající list ve větru',
+        'padající třepotající se list',
+        'příroda',
+        'rostlina',
+        'třepetající',
+        'třepetat',
+        'třepotající',
+        'třepotat',
+        'vánek',
+        'větřík',
+        'vítr'
     ],
     '🪴': [
         'Brambora',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'dekorace',
+        'domácí',
+        'dům',
+        'květina',
+        'květina v květináči',
+        'květináč',
+        'kytka',
+        'nuda',
+        'nudný',
+        'péče',
+        'pokojová',
+        'rostlina',
+        'růst',
+        'zasadit'
     ],
     '🪸': [
         'Korál',
         ':coral:',
-        'Změna klimatu'
+        'Změna klimatu',
+        'klimatické změny',
+        'korálový útes',
+        'moře',
+        'oceán',
+        'ohrožený druh',
+        'útes'
     ],
     '🪷': [
         'Lota',
@@ -10578,74 +24094,182 @@ emojis_language[lang][13] = {
         'Čistota',
         'Krása',
         'Chváněnost',
-        'Serenita'
+        'Serenita',
+        'buddhismus',
+        'hinduismus',
+        'Indie',
+        'klid',
+        'květ',
+        'květina',
+        'lotos',
+        'lotosový květ',
+        'relax',
+        'rozkvetlý',
+        'Vietnam',
+        'vyrovnanost'
     ],
     '🪻': [
-        'Hyacinth',
+        'Hyacint',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'fialová',
+        'hledík',
+        'květ',
+        'květina',
+        'levandule',
+        'lupina',
+        'rostlina',
+        'vlčí bob'
     ],
     '🫛': [
-        'Pea Pod',
+        'Hrachový lusk',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'edamame',
+        'hrách',
+        'hrášek',
+        'kulička',
+        'lusk',
+        'luštěniny',
+        'sója',
+        'zelenina'
     ],
     '🫚': [
-        'Ginger root',
+        'Zázvor',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'čaj',
+        'kořen',
+        'koření',
+        'pivo'
     ],
     '🔑': [
         'Klíč',
         ':key:',
         'Zlatý klíč',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'heslo',
+        'odemknout',
+        'zámek',
+        'zamknout'
     ],
     '🗝️': [
         'Starý klíč',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'dózický',
+        'indicie',
+        'klíč',
+        'nápověda',
+        'starodávný klíč',
+        'starý',
+        'stopa',
+        'vodítko',
+        'zámek'
     ],
     '🔨': [
         'Kladivo',
         ':hammer:',
         'Dráhací kladivo',
         'Handyman',
-        'Nástroj'
+        'Nástroj',
+        'domácí kutil',
+        'kladívko',
+        'kutil',
+        'kutit',
+        'nářadí',
+        'opravit'
     ],
     '⛏️': [
         'Vybrat',
         ':pick:',
-        'Krumpáč'
+        'Krumpáč',
+        'bušit',
+        'dolování',
+        'důl',
+        'hornictví',
+        'horník',
+        'nářadí',
+        'nástroj',
+        'práce',
+        'těžba'
     ],
     '🪓': [
         'Sekera',
         ':axe:',
-        'hasič'
+        'hasič',
+        'dřevo',
+        'dříví',
+        'polena',
+        'sekání',
+        'sekat',
+        'sekerka',
+        'sekyra',
+        'sekyrka',
+        'štípání',
+        'štípat',
+        'tít'
     ],
     '🪚': [
         'Příze z karpólu',
-        ':carpentry_saw:'
+        ':carpentry_saw:',
+        'dřevo',
+        'nářadí',
+        'nástroj',
+        'ocaska',
+        'pila',
+        'pilka',
+        'řezat',
+        'ruční',
+        'truhlář',
+        'uříznout'
     ],
     '🪛': [
         'Šrouby',
-        ':screwdriver:'
+        ':screwdriver:',
+        'náčiní',
+        'nářadí',
+        'nástroj',
+        'šroub',
+        'šroubovák',
+        'šroubovat'
     ],
     '🪝': [
         'Háček',
-        ':hook:'
+        ':hook:',
+        'chytit',
+        'hák',
+        'lovit',
+        'nářadí',
+        'polapit',
+        'zahnutý'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Zvon na WC',
+        ':plunger:',
+        'instalatér',
+        'nářadí',
+        'odpad',
+        'podtlak',
+        'toaleta',
+        'ucpaný',
+        'záchod',
+        'zvon'
     ],
     '🪣': [
         'Kbelík',
-        ':bucket:'
+        ':bucket:',
+        'domácí potřeby',
+        'džber',
+        'kýbl',
+        'kyblík',
+        'náčiní',
+        'úklidové potřeby',
+        'vědro'
     ],
     '🔩': [
         'Nut a šipka',
@@ -10653,7 +24277,15 @@ emojis_language[lang][13] = {
         'Šipka',
         'Štětovnice',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'domácí kutil',
+        'kutil',
+        'kutit',
+        'matice',
+        'nářadí',
+        'nástroj',
+        'šroub',
+        'šroub a matice'
     ],
     '🗜️': [
         'Klíč',
@@ -10662,66 +24294,158 @@ emojis_language[lang][13] = {
         'WinZip',
         'Komprese',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'nářadí',
+        'nástroj',
+        'sevřít',
+        'slisovat',
+        'svěrák',
+        'svěrka',
+        'svorka',
+        'tlak'
     ],
     '🔒': [
         'Uzamčeno',
         ':locked:',
         'Uzavřený zámek',
-        'Padlock'
+        'Padlock',
+        'soukromý',
+        'visací',
+        'zamčeno',
+        'zamčený',
+        'zámek',
+        'zamknuto',
+        'zamknutý zámek',
+        'zavřeno',
+        'zavřený'
     ],
     '🔓': [
         'Odemknuto',
         ':unlocked:',
         'Otevřít Padlock',
-        'Otevřít zámek'
+        'Otevřít zámek',
+        'odemčeno',
+        'odemčený',
+        'odemknout',
+        'odemknutý zámek',
+        'otevřeno',
+        'otevřený',
+        'otevřít',
+        'visací',
+        'zámek'
     ],
     '🔏': [
         'Uzamčeno pomocí Pena',
         ':locked_with_pen:',
         'Zamknout a Pen',
         'Zamknout s fontánskými Peny',
-        'Zamknout pomocí inkoustu'
+        'Zamknout pomocí inkoustu',
+        'hrot',
+        'inkoust',
+        'listové tajemství',
+        'pero',
+        'soukromí',
+        'soukromý',
+        'tajné',
+        'utajení',
+        'zámek',
+        'zámek a pero',
+        'zamknutý zámek s plnicím perem'
     ],
     '🔐': [
         'Uzamčeno klíčem',
         ':locked_with_key:',
-        'Uzavřený zámek pomocí klíče'
+        'Uzavřený zámek pomocí klíče',
+        'bezpečný',
+        'klíč',
+        'visací zámek',
+        'zabezpečení',
+        'zamčený',
+        'zámeček',
+        'zámek',
+        'zámek na kolo',
+        'zamknutý zámek s klíčem',
+        'zavřený'
     ],
     '🗡️': [
-        'Dagger',
+        'Dýka',
         ':dagger:',
         'Zbraň Noží',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'meč',
+        'nůž',
+        'rytíř',
+        'zbraň'
     ],
     '⚔️': [
         'Přesunuté meče',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'boj',
+        'kordy',
+        'legenda',
+        'meče',
+        'pohádka',
+        'rytíř',
+        'šavle',
+        'zbraň',
+        'zkřížené'
     ],
     '🔫': [
-        'Pistol',
+        'Vodní pistole',
         ':pistol:',
         'Dělo',
         'Revolver',
         'Veverní dělo',
         'Vodní dělo',
-        'Vodní pistole'
+        'hračka',
+        'nářadí',
+        'nástroj',
+        'pistole',
+        'ruční zbraň',
+        'voda',
+        'vodní',
+        'vodní pistolka',
+        'zbraň'
     ],
     '🧰': [
         'Panel nástrojů',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'bedna',
+        'bedna na nářadí',
+        'bedýnka',
+        'box na nářadí',
+        'francouzský klíč',
+        'hasák',
+        'kleště',
+        'krabice',
+        'mechanik',
+        'nářadí',
+        'nástroje',
+        'opravář',
+        'opravit',
+        'souprava nářadí',
+        'štípačky'
     ],
     '🧲': [
         'Magnet',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'kladný',
+        'magnetické pole',
+        'magnetický',
+        'odpuzovat',
+        'podkova',
+        'přitahovat',
+        'přitažlivost',
+        've tvaru písmene U',
+        'záporný'
     ],
     '💉': [
-        'Syringe',
+        'Injekční stříkačka',
         ':syringe:',
         'Darování krve',
         'Test krve',
@@ -10729,51 +24453,139 @@ emojis_language[lang][13] = {
         'Očkování',
         'krev',
         'nemocný',
-        'ill'
+        'ill',
+        'dávka',
+        'doktor',
+        'injekce',
+        'jehla',
+        'lék',
+        'lékař',
+        'nástroj',
+        'nemoc',
+        'očkování proti chřipce',
+        'očkovat',
+        'prevence',
+        'stříkačka',
+        'vakcína'
     ],
     '🧬': [
         'DNA',
         ':dna:',
-        'Dvojitá Helix DNA'
+        'Dvojitá Helix DNA',
+        'biolog',
+        'biologie',
+        'biologie člověka',
+        'bioložka',
+        'deoxyribonukleová kyselina',
+        'evoluce',
+        'gen',
+        'genetická informace',
+        'genetika',
+        'šroubovice',
+        'život'
     ],
     '🧪': [
         'Testovací trubka',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'chemička',
+        'chemie',
+        'chemik',
+        'experiment',
+        'kapalina',
+        'kyselina',
+        'laboratoř',
+        'pokus',
+        'věda',
+        'žíravina',
+        'zkumavka'
     ],
     '🛏️': [
         'Postel',
         ':bed:',
-        'Lůžková místnost'
+        'Lůžková místnost',
+        'doma',
+        'hotel',
+        'peřina',
+        'polštář',
+        'spánek'
     ],
     '🛋️': [
         'Spáč a lampa',
         ':couch_and_lamp:',
         'Lounge',
         'Nastavení',
-        'Sépie'
+        'Sépie',
+        'divan',
+        'domov',
+        'gauč',
+        'gauč a lampa',
+        'hotel',
+        'lampa',
+        'pohodlí',
+        'pohovka'
     ],
     '🪑': [
         'Předsednictví',
-        ':chair:'
+        ':chair:',
+        'dřevěný',
+        'posadit se',
+        'posezení',
+        'sedačka',
+        'sedadlo',
+        'sedátko',
+        'sedět',
+        'sednout',
+        'sezení',
+        'stolička',
+        'židle'
     ],
     '🚪': [
         'Dveře',
         ':door:',
-        'Dveře',
-        'Přední dveře'
+        'Přední dveře',
+        'dvířka',
+        'skříň',
+        'vchodové dveře',
+        'zadní dveře',
+        'zadní vrátka'
     ],
     '🪟': [
         'Okno',
-        ':window:'
+        ':window:',
+        'čerstvý vzduch',
+        'nábytek',
+        'otvor',
+        'průhled',
+        'průhledný',
+        'rám',
+        'sklo',
+        'výhled'
     ],
     '🪜': [
         'Žebřík',
-        ':ladder:'
+        ':ladder:',
+        'lezení',
+        'nářadí',
+        'příčka',
+        'schod',
+        'schůdky',
+        'šplhat',
+        'šprušel'
     ],
     '🪞': [
         'Zrcadlení',
-        ':mirror:'
+        ':mirror:',
+        'kosmetické',
+        'líčení',
+        'makeup',
+        'malovat se',
+        'nábytek',
+        'obraz',
+        'odlesk',
+        'odraz',
+        'zrcadlo',
+        'zrcátko'
     ],
     '🚽': [
         'Toaletní potřeby',
@@ -10782,78 +24594,192 @@ emojis_language[lang][13] = {
         'Loo',
         'Obnovení',
         'WC',
-        ':white:'
+        ':white:',
+        'klozet',
+        'mísa',
+        'toaleta',
+        'toaletní mísa',
+        'záchod',
+        'záchodové prkénko'
     ],
     '🚿': [
         'sprcha',
         ':shower:',
         'Sprchová hlava',
-        ':shower:'
+        'čistota',
+        'čistý',
+        'koupelna',
+        'sprchovat se',
+        'umýt se',
+        'voda'
     ],
     '🛁': [
         'Koupací vana',
         ':bathtub:',
         'Bubble vana',
-        ':shower:'
+        ':shower:',
+        'bublinky',
+        'koupel',
+        'koupelna',
+        'lázeň',
+        'sprcha',
+        'vana',
+        'voda'
     ],
     '🧴': [
         'Lotion láhev',
-        ':location_bottle:'
+        ':location_bottle:',
+        'gel',
+        'hydratační krém',
+        'kondicionér',
+        'krém',
+        'láhev na kosmetiku',
+        'lahvička',
+        'opalovací',
+        'pleťová voda',
+        'pleťový',
+        'šampon',
+        'sprchový gel'
     ],
     '🧷': [
         'Bezpečnostní PIN',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'pankáč',
+        'plenky',
+        'pleny',
+        'připnout',
+        'přišpendlit',
+        'punk',
+        'sichrhajcka',
+        'šitíčko',
+        'spínací špendlík',
+        'zavírací špendlík'
     ],
     '🧺': [
         'Košík',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'koš',
+        'koš na prádlo',
+        'nůše',
+        'piknik',
+        'prádlo',
+        'proutěný',
+        'proutí'
     ],
     '🧻': [
         'Válcování papíru',
         ':roll_of_paper:',
         'Toaletní papír',
-        ':white:'
+        ':white:',
+        'papírové ručníky',
+        'papírové utěrky',
+        'role',
+        'role papíru',
+        'rolička',
+        'toaleťák'
     ],
     '🧼': [
         'Deska mýdla',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'čistit',
+        'čistý',
+        'kostka',
+        'koupat se',
+        'koupel',
+        'miska na mýdlo',
+        'mydlení',
+        'mydliny',
+        'mydlit',
+        'mýdlo',
+        'mýt se',
+        'mytí',
+        'namydlit',
+        'pěnit',
+        'sprchovat se',
+        'umývat se'
     ],
     '🧽': [
-        'Sponge',
+        'Mycí houba',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'čistit',
+        'houba',
+        'houbička',
+        'koupelová',
+        'mýt',
+        'mytí',
+        'namočit',
+        'nasáknout',
+        'porézní',
+        'savá',
+        'savý',
+        'umývat'
     ],
     '🧯': [
         'Hasicí přístroj',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'hašení',
+        'hasit',
+        'oheň',
+        'požár',
+        'uhasit'
     ],
     '🚬': [
         'Cigareta',
         ':cigarette:',
-        'Symbol kouře'
+        'Symbol kouře',
+        'cigáro',
+        'dým',
+        'kouř',
+        'kouření',
+        'kouřit',
+        'tabák',
+        'zapálit si'
     ],
     '⚰️': [
         'Káva',
         ':coffin:',
         'Casket',
         'Pohřební',
-        ':brown:'
+        ':brown:',
+        'mrtvý',
+        'pohřeb',
+        'rakev',
+        'smrt',
+        'truhla',
+        'upír',
+        'vampýr',
+        'zesnulý'
     ],
     '⚱️': [
         'Poherní Urn',
         ':funeral_urn:',
-        'Váza'
+        'Váza',
+        'ostatky',
+        'pohřeb',
+        'pohřební urna',
+        'popel',
+        'smrt',
+        'smuteční obřad',
+        'urna',
+        'zesnulý',
+        'zpopelnit'
     ],
     '🛡️': [
         'Štít',
-        ':shield:'
+        ':shield:',
+        'brnění',
+        'erb',
+        'rytíř',
+        'zbraň',
+        'zbroj'
     ],
     '⚙️': [
         'Vybavení',
@@ -10861,16 +24787,172 @@ emojis_language[lang][13] = {
         'Nastavení',
         'Možnosti',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'mechanika',
+        'nářadí',
+        'nástroj',
+        'ozubené kolo',
+        'převod',
+        'přístroj'
+    ],
+    '⚒️': [
+        'Kladivo a špičák',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'hornictví',
+        'horník',
+        'kladivo',
+        'mlátek a želízko',
+        'nářadí',
+        'nástroj',
+        'práce',
+        'špičák',
+        'težba',
+        'zaměstnání'
+    ],
+    '🛠️': [
+        'Kladivo a maticový klíč',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'francouzský klíč',
+        'hasák',
+        'kladivo',
+        'kladivo a hasák',
+        'klíč',
+        'montážní',
+        'nářadí',
+        'nástroj',
+        'opravář',
+        'povolání',
+        'práce',
+        'řemeslo'
+    ],
+    '🔧': [
+        'Maticový klíč',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'DIY',
+        'francouzský klíč',
+        'hasák',
+        'klíč',
+        'kutil',
+        'kutit',
+        'montážní',
+        'nářadí',
+        'nástroj',
+        'udělej si sám'
+    ],
+    '📒': [
+        'Účetní kniha',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'blok',
+        'poznámky',
+        'psát',
+        'sešit',
+        'skicák',
+        'zápisník',
+        'zapsat'
+    ],
+    '💹': [
+        'Rostoucí graf se znakem jenu',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'banka',
+        'graf',
+        'japonský jen',
+        'jen',
+        'měna',
+        'nahoru',
+        'peníze',
+        'rostoucí trend',
+        'růst',
+        'trh',
+        'vzestup',
+        'vzestupný',
+        'vzestupný graf se znakem jenu'
+    ],
+    '✉️': [
+        'Obálka',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'dopis',
+        'list',
+        'pošta',
+        'psaní',
+        'psaníčko',
+        'zásilka'
+    ],
+    '🗒️': [
+        'Kroužkový zápisník',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'blok',
+        'kroužková vazba',
+        'kroužky',
+        'poznámka',
+        'poznámkový blok',
+        'poznámky',
+        'psaní',
+        'spirálový',
+        'zápisky'
     ],
     '⚖️': [
         'Měřítko zůstatku',
         ':balance_scale:',
-        'Stupnice spravedlnosti'
+        'Stupnice spravedlnosti',
+        'hmotnost',
+        'miskové váhy',
+        'nářadí',
+        'nástroj',
+        'rovnováha',
+        'spravedlnost',
+        'váha',
+        'Váhy',
+        'vyvažovací váhy',
+        'znamení zvěrokruhu',
+        'zvěrokruh'
     ],
     '⛓️': [
         'Řetězce',
-        ':chains:'
+        ':chains:',
+        'řetěz',
+        'řetězec',
+        'řetězy',
+        'řetízek',
+        'spojit',
+        'železný'
     ],
     '🔗': [
         'Odkaz',
@@ -10879,17 +24961,30 @@ emojis_language[lang][13] = {
         'Hyperlink',
         'Propojený řetězec',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'článek',
+        'článek řetězu',
+        'články řetězu',
+        'propojit',
+        'spojení',
+        'spojený',
+        'spojovat'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Přetržený řetěz',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'pouta',
+        'přerušit',
+        'přetrhnout',
+        'řetěz',
+        'rozbít',
+        'svoboda'
     ],
     '💀': [
         'Lebka',
@@ -10897,19 +24992,48 @@ emojis_language[lang][13] = {
         'Úmrtí',
         'Šedá Lebka',
         'Kostra',
-        ':white:'
+        ':white:',
+        'kostlivec',
+        'mrtvý',
+        'obličej',
+        'pohádka',
+        'příšera',
+        'smajlík',
+        'smrt',
+        'tělo',
+        'tvář',
+        'výraz'
     ],
     '☠️': [
         'Lebka a křídy',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'kosti',
+        'kostra',
+        'lebka',
+        'lebka a zkřížené hnáty',
+        'lebka se zkříženými hnáty',
+        'mrtvý',
+        'obličej',
+        'příšera',
+        'smajlík',
+        'smrt',
+        'tělo',
+        'tvář',
+        'výraz',
+        'zkřížené hnáty'
     ],
     '🎡': [
         'Ferris kolo',
         ':ferris_wheel:',
         'Velký kolo',
         'Fairgroundl',
-        'Kolečko pozorování'
+        'Kolečko pozorování',
+        'kolotoč',
+        'lunapark',
+        'pouť',
+        'ruské kolo',
+        'zábavní park'
     ],
     '⛽': [
         'Palivové čerpadlo',
@@ -10917,7 +25041,17 @@ emojis_language[lang][13] = {
         'Ropa',
         'Benzin',
         'Plyn',
-        ':red:'
+        ':red:',
+        'benzín',
+        'benzínka',
+        'benzínová pumpa',
+        'čerpací',
+        'diesel',
+        'nafta',
+        'palivo',
+        'pohonné hmoty',
+        'pumpa',
+        'stanice'
     ],
     '🚨': [
         'Policejní automobily Revolving Light',
@@ -10926,7 +25060,19 @@ emojis_language[lang][13] = {
         'Nouzové světlo',
         'Blikající světlo',
         'Siren',
-        ':red:'
+        ':red:',
+        'auto',
+        'majáček',
+        'maják',
+        'otáčecí',
+        'otáčení',
+        'otočný',
+        'policejní maják',
+        'policie',
+        'poplach',
+        'siréna',
+        'světlo',
+        'vozidlo'
     ],
     '🚥': [
         'Vodorovné světlo provozu',
@@ -10934,7 +25080,17 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'doprava',
+        'jízda',
+        'křižovatka',
+        'provoz',
+        'semafor',
+        'signál',
+        'signalizace',
+        'světelná',
+        'světlo',
+        'vodorovný semafor'
     ],
     '🚦': [
         'Svislé světlo provozu',
@@ -10942,42 +25098,104 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'doprava',
+        'jet',
+        'jízda',
+        'křižovatka',
+        'provoz',
+        'semafor',
+        'signál',
+        'signalizace',
+        'světelná',
+        'světlo',
+        'svislý semafor'
     ],
     '⚓': [
         'Kotva Admiralty Gtern',
         ':anchor:',
-        'Rybář'
+        'Rybář',
+        'cestování',
+        'kotva',
+        'loď',
+        'moře',
+        'nástroj',
+        'oceán',
+        'plavba',
+        'přístav',
+        'zakotvit',
+        'zařízení'
     ],
     '🚧': [
         'Stavební značka',
         ':construction_sign:',
         'Černá a žlutá proužková cedule',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'bariéra',
+        'blokovat',
+        'cedule',
+        'práce na silnici',
+        'překážka',
+        'stavba',
+        'stavební zábrana',
+        'staveniště',
+        'uzávěra',
+        'zábrana',
+        'zátaras',
+        'značka'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Padák',
+        ':parachute:',
+        'paragliding',
+        'parašutismus',
+        'plachtění',
+        'rogalo',
+        'seskok s padákem',
+        'sport',
+        'závěsné létání'
     ],
     '💺': [
         'Sedadlo',
         ':seat:',
-        'Letecký vlak autobusové dopravy'
+        'Letecký vlak autobusové dopravy',
+        'cestování',
+        'křeslo',
+        'místo',
+        'sedět',
+        'sezení'
     ],
     '🪐': [
         'Sétos',
-        ':saturn:'
+        ':saturn:',
+        'planeta',
+        'planeta s prstencem',
+        'prstenec',
+        'saturn',
+        'vesmír'
     ],
     '🎆': [
         'Ohňostroje',
         ':fireworks:',
-        'Výbuch'
+        'Výbuch',
+        'bum',
+        'ohňostroj',
+        'oslava',
+        'zábava'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Prskavka',
         ':senko_hanabi:',
-        'Ohňostrojový parkler'
+        'Ohňostrojový parkler',
+        'bum',
+        'jiskra',
+        'jiskřit',
+        'ohňostroj',
+        'oslava',
+        'práskat',
+        'silvestr',
+        'třpytit se'
     ],
     '💷': [
         'Vykazované bankovky',
@@ -10987,16 +25205,34 @@ emojis_language[lang][13] = {
         'Dvacet Quid Note',
         'Bankovky s liberijskou značkou',
         ':purple:',
-        'Money'
+        'Money',
+        'banka',
+        'bankovka',
+        'hotovost',
+        'libra',
+        'librová bankovka',
+        'měna',
+        'peníze'
     ],
     '💶': [
-        'Euro Banknote',
+        'Eurobankovka',
         ':euro:',
         ':euro_banknote:',
         '€100 Poznámka',
         'Bankovky s eurobankovkou',
         ':blue:',
-        'Money'
+        'Money',
+        '100',
+        'banka',
+        'bankovka',
+        'bohatý',
+        'EU',
+        'euro',
+        'eurová',
+        'Evropa',
+        'hotovost',
+        'měna',
+        'peníze'
     ],
     '💵': [
         'Bankovky s dolarem',
@@ -11007,7 +25243,13 @@ emojis_language[lang][13] = {
         'Dolarový účet',
         'Americký dolar',
         ':green:',
-        'Money'
+        'Money',
+        'banka',
+        'bankovka',
+        'dolar',
+        'dolarová bankovka',
+        'měna',
+        'peníze'
     ],
     '💴': [
         'Yen Bankovka',
@@ -11017,119 +25259,309 @@ emojis_language[lang][13] = {
         'Ano poznámka',
         'Bankovka s Yen Sign',
         ':yellow:',
-        'Money'
+        'Money',
+        'banka',
+        'bankovka',
+        'čína',
+        'hotovost',
+        'jen',
+        'jenová bankovka',
+        'měna',
+        'peníze',
+        'yen'
     ],
     '⛺': [
         'Stan táboření',
-        ':camping_tent:'
+        ':camping_tent:',
+        'cestování',
+        'dovolená',
+        'kemp',
+        'kempink',
+        'kempování',
+        'léto',
+        'příroda',
+        'stan',
+        'stanování',
+        'stanovat',
+        'tábor',
+        'táboření'
     ],
     '⛲': [
-        'Fountain',
+        'Fontána',
         ':fountain:',
         'Vlastnost vody',
         'Vodní hora',
-        'Parkoviště'
+        'Parkoviště',
+        'kašna',
+        'lázně',
+        'pramen',
+        'voda',
+        'vodotrysk'
     ],
     '💰': [
         'Peněžní košík',
         ':money_bag:',
         'Moneybagy',
         'Bohatý',
-        '$'
+        '$',
+        'banka',
+        'boháč',
+        'cash',
+        'cena',
+        'dolary',
+        'hotovost',
+        'měšec',
+        'milion',
+        'peněz',
+        'peníze',
+        'platit',
+        'poklad',
+        'pytel',
+        'sázka',
+        'skrblík',
+        'váček',
+        'vak',
+        'vyhrát',
+        'zlato'
+    ],
+    '🪎': [
+        'Truhla s pokladem',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'bohatství',
+        'cena',
+        'cennosti',
+        'drahokam',
+        'klenoty',
+        'lup',
+        'odměna',
+        'peníze',
+        'šperky',
+        'stříbro',
+        'zlato'
     ],
     '💸': [
         'Peníze s křídly',
         ':money_with_wings:',
         'Létající peníze',
-        ' Ztráta peněz'
+        ' Ztráta peněz',
+        'banka',
+        'bankovka',
+        'cash',
+        'dolar',
+        'hotovost',
+        'keš',
+        'křídla',
+        'létající',
+        'letět',
+        'milion',
+        'milión',
+        'okřídlené peníze',
+        'peníze',
+        'platit'
     ],
     '🏷️': [
         'Štítek',
-        ':label_tag:'
+        ':label_tag:',
+        'cedulka',
+        'cenovka',
+        'jmenovka',
+        'visačka'
     ],
     '🔖': [
         'Záložka',
         ':bookmark:',
         'Označení ceny',
-        'Značka'
+        'Značka',
+        'karta',
+        'označení',
+        'poznačit'
     ],
     '📑': [
         'Záložky',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'ouška',
+        'ouško',
+        'papíry',
+        'papíry s poznámkami',
+        'poznámky',
+        'stránky se záložkami',
+        'záložka',
+        'značka'
     ],
     '📯': [
         'Poštovní roh',
         ':postal_horn:',
         'Bugle',
-        'Francouzský roh'
+        'Francouzský roh',
+        'hudba',
+        'polnice',
+        'pošta',
+        'postiliónský',
+        'poštovní',
+        'roh',
+        'trubka'
     ],
     '🪁': [
         'Kámen',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'let',
+        'létání',
+        'papírový drak',
+        'plachtit',
+        'podzim',
+        'pouštění',
+        'pouštět draka',
+        'stoupání',
+        'vzlétnutí'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Jojo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'cívka',
+        'hračka',
+        'jo jo',
+        'jo-jo',
+        'kolísání'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Konfetová koule',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'balónek s konfetami',
+        'jupí',
+        'konfety',
+        'míč',
+        'oslava',
+        'párty',
+        'slavit'
     ],
     '🎉': [
-        'Party Popper',
+        'Vystřelovací konfety',
         ':party_popper:',
         'Oslavení',
-        'Párty klobouk'
+        'Párty klobouk',
+        'hurá',
+        'jupí',
+        'konfetovač',
+        'narozeniny',
+        'oslava',
+        'paráda',
+        'párty',
+        'radost',
+        'slavit',
+        'super',
+        'tadá',
+        'trubka'
     ],
     '🎈': [
         'Balon',
         ':balloon:',
         'Párty',
         'Červený balon',
-        ':red:'
+        ':red:',
+        'balónek',
+        'červený',
+        'nafukovací',
+        'narozeniny',
+        'oslava',
+        'slavit'
     ],
     '🌡️': [
         'Teploměr',
         ':thermometer:',
         'Horké počasí',
         'Teplota',
-        ':red:'
+        ':red:',
+        'horečka',
+        'počasí',
+        'teplé',
+        'teplo'
     ],
     '🛢️': [
         'Olejový buben',
-        ':oil_drum:'
+        ':oil_drum:',
+        'barel',
+        'barel ropy',
+        'nafta',
+        'ropa',
+        'sud'
     ],
     '💣': [
         'Bomba',
         ':bomb:',
-        'boom'
+        'boom',
+        'bum',
+        'exploze',
+        'komiks',
+        'komiksový',
+        'nebezpečný',
+        'obrázek',
+        'výbuch',
+        'výbušný'
     ],
     '🔪': [
         'Kuchyňský nůž',
         ':kitchen_knife:',
         'Nůž',
         'Nůž řezníků',
-        'Hocho'
+        'Hocho',
+        'krájet',
+        'kuchař',
+        'nádobí',
+        'nástroj',
+        'řezat',
+        'šéfkuchař',
+        'sekat',
+        'vaření',
+        'zbraň'
     ],
     '🏺': [
-        'Amphora',
+        'Amfora',
         ':amphora:',
         'Jar',
-        'Váza'
+        'Váza',
+        'džbán',
+        'horoskop',
+        'nádoba',
+        'nádobí',
+        'nápoj',
+        'nástroj',
+        'vaření',
+        'vodnář',
+        'znamení Vodnáře',
+        'zvěrokruh'
     ],
     '🗺️': [
         'Mapa světa',
-        ':world_map:'
+        ':world_map:',
+        'cestování',
+        'mapa',
+        'svět'
     ],
     '🎼': [
         'Hudební skóre',
         ':musical_score:',
         'Desková hudba',
-        'Treble Clef'
+        'Treble Clef',
+        'houslový klíč',
+        'hudba',
+        'notová osnova',
+        'notový',
+        'noty',
+        'partitura',
+        'zápis'
     ],
     '🎬': [
         'Tabule clapper',
@@ -11137,84 +25569,255 @@ emojis_language[lang][13] = {
         'Vyjmout',
         'Akce',
         'Ředitel',
-        'Filmový břidlice'
+        'Filmový břidlice',
+        'film',
+        'filmová klapka',
+        'klapka',
+        'natáčení'
     ],
     '🎻': [
         'Mající skutečný objemový obsah alkoholu nepřesahující 15 % obj.',
         ':violin:',
         'Řetězec',
-        'Světy nejmenšího fiolinu'
+        'Světy nejmenšího fiolinu',
+        'housle',
+        'hudba',
+        'hudební nástroj',
+        'nástroj',
+        'skřipky',
+        'smyčec',
+        'stradivárky'
     ],
     '🎺': [
-        'Trumpet',
+        'Trubka',
         ':trumpet:',
         'Houkačka',
-        'Jazz'
+        'Jazz',
+        'dechový',
+        'hudba',
+        'hudební nástroj',
+        'nástroj',
+        'trumpeta',
+        'žestě',
+        'žesťový'
+    ],
+    '🪊': [
+        'Pozoun',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'hudba',
+        'nástroj',
+        'posouvání',
+        'smutná',
+        'žesťové',
+        'žesťový'
     ],
     '🎸': [
         'Kytár',
         ':guitar:',
         'Akustický kytar',
         'Basový kytar',
-        'Elektrický kytar'
+        'Elektrický kytar',
+        'elektrická kytara',
+        'Fender',
+        'hudba',
+        'hudební nástroj',
+        'kytara',
+        'nástroj',
+        'Stratocaster'
     ],
     '🎷': [
         'Saxofon',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'dechový',
+        'hudba',
+        'hudební nástroj',
+        'nástroj',
+        'tón',
+        'žestě',
+        'žesťový'
     ],
     '🥁': [
         'Buben',
         ':drum:',
-        'Buben s paličkami'
+        'Buben s paličkami',
+        'bubenické',
+        'bubnovat',
+        'hudba',
+        'hudební nástroj',
+        'paličky'
     ],
     '🎹': [
-        'Piano',
+        'Klávesy',
         ':piano:',
         'Hudební klávesnice',
         ':white:',
-        ':black:'
+        ':black:',
+        'hrát',
+        'hudba',
+        'hudební nástroj',
+        'klaviatura',
+        'klavír',
+        'nástroj',
+        'piano',
+        'zvuk'
     ],
     '🪕': [
         'Banjština',
-        ':banjo:'
+        ':banjo:',
+        'banjo',
+        'bendžo',
+        'brnkat',
+        'hudba',
+        'hudební',
+        'nástroj',
+        'strunný'
     ],
     '🪗': [
         'Akordeita',
-        ':accordion:'
+        ':accordion:',
+        'akordeon',
+        'dršťky',
+        'harmonika',
+        'hudba',
+        'hudební',
+        'klávesy',
+        'koncertina',
+        'muzika',
+        'nástroj',
+        'tahací',
+        'zednické piano'
     ],
     '🪘': [
         'Dlouhý buben',
-        ':long_drum:'
+        ':long_drum:',
+        'buben',
+        'bubínek',
+        'bubnování',
+        'conga',
+        'congo',
+        'hudba',
+        'hudební',
+        'konga',
+        'kongo',
+        'nástroj',
+        'perkuse',
+        'protáhlý buben',
+        'rytmus'
+    ],
+    '🪉': [
+        'Harfa',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'amor',
+        'hudba',
+        'láska',
+        'nástroj',
+        'orchestr'
+    ],
+    '🫈': [
+        'Chlupatý tvor',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'chlupatý',
+        'divý člověk',
+        'kryptid',
+        'les',
+        'obr',
+        'seskveč',
+        'tajemný tvor',
+        'yetti'
     ],
     '🎨': [
         'Paleta interpreta',
         ':artist_palette:',
         'Umění',
-        'Obrazovka'
+        'Obrazovka',
+        'barevný',
+        'barvy',
+        'kreativní',
+        'malíř',
+        'malířka',
+        'malířská paleta',
+        'malířství',
+        'malování',
+        'muzeum',
+        'paleta',
+        'pestrý',
+        'tvořivý',
+        'umělecký',
+        'zábava'
     ],
     '🧩': [
         'Puzzle dílo',
         ':puzzle_piece:',
         'Hádanka džigpily',
-        ':green:'
+        ':green:',
+        'díl',
+        'dílek',
+        'dílky',
+        'kousek',
+        'patřit k sobě',
+        'puzzle',
+        'skládačka',
+        'zapadat'
     ],
     '🎲': [
         'Herní kolo',
         ':game_die:',
         'Košík',
-        ':white:'
+        ':white:',
+        'deskové hry',
+        'hra',
+        'hrací kostka',
+        'kostka',
+        'kostky',
+        'zábava'
     ],
     '🎭': [
         'Provádím umění',
         'provádění_umění',
         'Divadlo',
-        'Divadlo',
         'Drama masky',
         'Řecká divadelní maska',
         'Tragédie a komední masky',
-        'Benátky'
+        'Benátky',
+        'divadelní',
+        'herec',
+        'herečka',
+        'herectví',
+        'hra',
+        'komedie',
+        'maska',
+        'múzická umění',
+        'povolání',
+        'práce',
+        'představení',
+        'scénická umění',
+        'Shakespeare',
+        'tragédie',
+        'umění',
+        'zábava'
     ],
     '🔍': [
         'Vylepšení skla, sklopeno vlevo',
@@ -11224,7 +25827,18 @@ emojis_language[lang][13] = {
         'Ikona hledání',
         'Levé ukazující zesilovací sklo',
         'Najít',
-        ':transparent:'
+        ':transparent:',
+        'hledání',
+        'laboratoř',
+        'lupa nakloněná doleva',
+        'lupa směřující vlevo',
+        'nářadí',
+        'nástroj',
+        'sklo',
+        'věda',
+        'zvětšení',
+        'zvětšovací',
+        'zvětšování'
     ],
     '🔎': [
         'Zvětšování skla, ztmavené vpravo',
@@ -11234,7 +25848,20 @@ emojis_language[lang][13] = {
         'Ikona hledání',
         'Zvětšovací sklo s pravým sklem',
         'Najít',
-        ':transparent:'
+        ':transparent:',
+        'čočka',
+        'hledání',
+        'laboratoř',
+        'lupa nakloněná doprava',
+        'lupa směřující vpravo',
+        'nářadí',
+        'nástroj',
+        'sklo',
+        'věda',
+        'zkoumat',
+        'zvětšení',
+        'zvětšovací',
+        'zvětšování'
     ],
     '⌛': [
         'Hodina hotova',
@@ -11246,7 +25873,14 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'čas',
+        'časomíra',
+        'časovač',
+        'minutka',
+        'písek',
+        'počítadlo',
+        'přesýpací hodiny'
     ],
     '⏳': [
         'Hodina není hotova',
@@ -11257,7 +25891,17 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'běžící přesýpací hodiny',
+        'čas',
+        'časomíra',
+        'časovač',
+        'čekat',
+        'hodiny',
+        'minutka',
+        'písek',
+        'přesýpací hodiny',
+        'přesýpací hodiny s pískem'
     ],
     '🕐': [
         'Jeden OClock',
@@ -11266,7 +25910,16 @@ emojis_language[lang][13] = {
         'Hodiny s jedním OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '1',
+        '1:00',
+        '13',
+        '13:00',
+        'čas',
+        'hodiny',
+        'jedna',
+        'jedna hodina'
     ],
     '🕜': [
         'Čtyřicet hodin',
@@ -11274,7 +25927,17 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        '13',
+        '13:30',
+        '30',
+        'čas',
+        'hodiny',
+        'jedna',
+        'půl druhé',
+        'třicet'
     ],
     '🕑': [
         'Dva OClock',
@@ -11283,7 +25946,16 @@ emojis_language[lang][13] = {
         'Obličej dvě hodiny',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '14',
+        '14:00',
+        '2',
+        '2:00',
+        'čas',
+        'dva',
+        'dvě',
+        'hodiny'
     ],
     '🕝': [
         'Dvoutřetina hodin',
@@ -11291,7 +25963,16 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14:30',
+        '2',
+        '2:30',
+        '30',
+        'čas',
+        'dva',
+        'hodiny',
+        'půl třetí',
+        'třicet'
     ],
     '🕒': [
         'Tři OClock',
@@ -11300,7 +25981,15 @@ emojis_language[lang][13] = {
         'Tři hodiny v OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '15',
+        '15:00',
+        '3',
+        '3:00',
+        'čas',
+        'hodiny',
+        'tři'
     ],
     '🕞': [
         'Třicet hodin',
@@ -11308,16 +25997,32 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15:30',
+        '3',
+        '3:30',
+        '30',
+        'čas',
+        'hodiny',
+        'půl čtvrté',
+        'tři',
+        'třicet'
     ],
     '🕓': [
         'Čtyři hodiny',
         ':clock4:',
         ':four_oclock:',
-        'Čtyři hodiny',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '16',
+        '16:00',
+        '4',
+        '4:00',
+        'čas',
+        'čtyři',
+        'hodiny'
     ],
     '🕟': [
         'Čtyřicet hodin',
@@ -11325,7 +26030,16 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16:30',
+        '30',
+        '4',
+        '4:30',
+        'čas',
+        'čtyři',
+        'hodiny',
+        'půl páté',
+        'třicet'
     ],
     '🕔': [
         'Pět hodin',
@@ -11334,7 +26048,15 @@ emojis_language[lang][13] = {
         'Obličej se pěti OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '17',
+        '17:00',
+        '5',
+        '5:00',
+        'čas',
+        'hodiny',
+        'pět'
     ],
     '🕠': [
         'Třicet hodin',
@@ -11342,7 +26064,17 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17',
+        '17:30',
+        '30',
+        '5',
+        '5:30',
+        'čas',
+        'hodiny',
+        'pět',
+        'půl šesté',
+        'třicet'
     ],
     '🕕': [
         'Šest OClock',
@@ -11351,7 +26083,15 @@ emojis_language[lang][13] = {
         'Šest hodin',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '18',
+        '18:00',
+        '6',
+        '6:00',
+        'čas',
+        'hodiny',
+        'šest'
     ],
     '🕡': [
         'Čtyřicet třicet hodin',
@@ -11359,7 +26099,17 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18',
+        '18:30',
+        '30',
+        '6',
+        '6:30',
+        'čas',
+        'hodiny',
+        'půl sedmé',
+        'šest',
+        'třicet'
     ],
     '🕖': [
         'Sedm OClock',
@@ -11368,7 +26118,16 @@ emojis_language[lang][13] = {
         'Hodinová obličej sedm OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '19',
+        '19:00',
+        '7',
+        '7:00',
+        'čas',
+        'hodiny',
+        'sedm',
+        'sedm hodin'
     ],
     '🕢': [
         'Třicet hodin',
@@ -11376,7 +26135,16 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19:30',
+        '30',
+        '7',
+        '7:30',
+        'čas',
+        'hodiny',
+        'půl osmé',
+        'sedm',
+        'třicet'
     ],
     '🕗': [
         'Osm hodin',
@@ -11385,7 +26153,15 @@ emojis_language[lang][13] = {
         'Hodiny s osmi hodinami',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '20',
+        '20:00',
+        '8',
+        '8:00',
+        'čas',
+        'hodiny',
+        'osm'
     ],
     '🕣': [
         'Osm třicet hodin',
@@ -11393,16 +26169,32 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20:30',
+        '30',
+        '8',
+        '8:30',
+        'čas',
+        'hodiny',
+        'osm',
+        'půl deváté',
+        'třicet'
     ],
     '🕘': [
         'Devět hodin',
         ':clock9:',
         ':nine_clock:',
-        'Devět hodin',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '21',
+        '21:00',
+        '9',
+        '9:00',
+        'čas',
+        'devět',
+        'hodiny'
     ],
     '🕤': [
         'Třicet hodin',
@@ -11410,7 +26202,16 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21:30',
+        '30',
+        '9',
+        '9:30',
+        'čas',
+        'devět',
+        'hodiny',
+        'půl desáté',
+        'třicet'
     ],
     '🕙': [
         'Deset OClock',
@@ -11419,24 +26220,50 @@ emojis_language[lang][13] = {
         'Časy Deset OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10',
+        '10:00',
+        '22',
+        '22:00',
+        'čas',
+        'deset',
+        'deset hodin',
+        'hodiny'
     ],
     '🕥': [
-        'Clock Face Ten-Thirty',
+        'Půl jedenácté',
         ':clock1030:',
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        '22',
+        '22:30',
+        '30',
+        'čas',
+        'deset',
+        'hodiny',
+        'třicet'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Jedenáct hodin',
         ':click11:',
         ':eleven_oclock:',
         'Hodiny s jedenácti OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '11',
+        '11:00',
+        '23',
+        '23:00',
+        'čas',
+        'hodiny',
+        'jedenáct'
     ],
     '🕦': [
         'Třicet hodin',
@@ -11444,7 +26271,16 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        '23:30',
+        '30',
+        'čas',
+        'hodiny',
+        'jedenáct',
+        'půl dvanácté',
+        'třicet'
     ],
     '🕛': [
         'Dvanáct hodin',
@@ -11453,7 +26289,18 @@ emojis_language[lang][13] = {
         'Dvanáct hodin obličeje',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '0',
+        '0:00',
+        '00',
+        '12',
+        '12:00',
+        'čas',
+        'dvanáct',
+        'hodiny',
+        'nula',
+        'poledne',
+        'půlnoc'
     ],
     '🕧': [
         'Třicet hodin',
@@ -11461,14 +26308,33 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '0',
+        '0:30',
+        '00:30',
+        '12',
+        '12:30',
+        '30',
+        'čas',
+        'dvanáct',
+        'hodiny',
+        'nula',
+        'půl jedné',
+        'třicet'
     ],
     '♨️': [
         'Horké pružiny',
         ':hot_springs:',
         'Onsen',
         'Pára',
-        ':red:'
+        ':red:',
+        'horké prameny',
+        'horko',
+        'horký pramen',
+        'lázeň',
+        'pramen',
+        'termální prameny',
+        'vřídlo'
     ],
     '💈': [
         'Barberský prut',
@@ -11477,20 +26343,64 @@ emojis_language[lang][13] = {
         'Pásky do kůry',
         'Kadeřník',
         ':blue:',
-        ':red:'
+        ':red:',
+        'holič',
+        'holička',
+        'holičský sloupek s pruhy',
+        'lazebník',
+        'sestřih',
+        'střih',
+        'stříhání',
+        'tyč',
+        'účes',
+        'značka holičství',
+        'znak holičství'
     ],
     '🎪': [
         'Stan oběžníku',
         ':circus_tent:',
         'Velký vrchol',
-        'Cirkus'
+        'Cirkus',
+        'cirkusový stan',
+        'manéž',
+        'šapitó',
+        'stan'
     ],
     '💢': [
-        'Anger Symbol',
+        'Japonský symbol hněvu',
         ':anger_symbol:',
         'Vzteklá cedule',
         'Vein Pop',
-        ':red:'
+        ':red:',
+        'hněv',
+        'komiks',
+        'komiksový',
+        'manga',
+        'naštvaný',
+        'rozzlobený',
+        'úder',
+        'vztek',
+        'žíly',
+        'zloba',
+        'zlost'
+    ],
+    '🫯': [
+        'Oblak sršící hádkou',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'debata',
+        'hádka',
+        'nesouhlas',
+        'povyk',
+        'roztržka',
+        'spor',
+        'zápas'
     ],
     '🗯️': [
         'Pravý Anger bublina',
@@ -11498,15 +26408,32 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Rozzlobený řeč bublina',
-        ':white:'
+        ':white:',
+        'balónek',
+        'bublina',
+        'bublina naštvané řeči vpravo',
+        'hněv',
+        'naštvaný',
+        'pravá rozzlobená bublina',
+        'rozzlobený',
+        'textová bublina',
+        'vztek',
+        'zloba',
+        'zlost'
     ],
     '🗨️': [
         'Levý řeč bublina',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'bublina řeči vlevo',
+        'dialog',
+        'levá řečová bublina',
+        'mluvit',
+        'řeč',
+        'textová bublina'
     ],
     '💊': [
-        'Pill',
+        'Pilulka',
         ':pill:',
         'Kapsle',
         'Tablet',
@@ -11514,35 +26441,83 @@ emojis_language[lang][13] = {
         'Nemocný',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'antibiotikum',
+        'doktor',
+        'léčivo',
+        'lék',
+        'lékař',
+        'medicína',
+        'nemoc',
+        'prášek',
+        'tableta',
+        'tabletka',
+        'vitamin',
+        'vitamín'
     ],
     '🎎': [
         'Panenky a loutky',
         ':dolls:',
         'Hinamatsuri',
         'Imperiální dolary',
-        'Japonské dolary'
+        'Japonské dolary',
+        'festival',
+        'japonské panenky',
+        'japonský',
+        'oslava',
+        'panenka',
+        'svátek'
     ],
     '🎏': [
         'bubble raider',
         ':carp_streamer:',
         'Vlajka ryb',
         'Koinobori',
-        'Větrné kameny'
+        'Větrné kameny',
+        'den dětí',
+        'Japonsko',
+        'japonský',
+        'kapr',
+        'kapří',
+        'oslava',
+        'praporek',
+        'ryba',
+        'rybí',
+        'větrný rukáv',
+        'vlajka'
     ],
     '🎐': [
         'Větrný chaim',
         ':wind_chime:',
         'Furin',
         'Slizy a zahušťovadla získané z rostlin, též upravené',
-        'Větrný zvonek'
+        'Větrný zvonek',
+        'cinkat',
+        'foukat',
+        'japonský',
+        'oslava',
+        'vánek',
+        'větrná zvonkohra',
+        'vítr',
+        'zvon',
+        'zvoneček',
+        'zvonek',
+        'zvonit',
+        'zvonkohra'
     ],
     '🎀': [
         'Láva',
         ':ribbon_bow:',
         'Růžový luk',
         'Luk',
-        ':pink:'
+        ':pink:',
+        'mašle',
+        'mašlička',
+        'oslava',
+        'pentle',
+        'růžová',
+        'slavnost',
+        'stužka'
     ],
     '🎁': [
         'Balený dárek',
@@ -11552,31 +26527,66 @@ emojis_language[lang][13] = {
         'Dárek',
         'Dárková krabice',
         'Současný',
-        'Balený dárek'
+        'balíček',
+        'dar',
+        'krabice',
+        'mašle',
+        'oslava',
+        'překvapení',
+        'překvápko',
+        'stuha',
+        'Vánoce',
+        'zabalený'
     ],
     '🎫': [
         'Tiket',
         ':ticket:',
         'Stub tiketu',
-        'Světová prohlídka'
+        'Světová prohlídka',
+        'lístek',
+        'stvrzenka',
+        'ústřižek',
+        'útržek',
+        'vstup',
+        'vstupenka',
+        'vstupné'
     ],
     '🃏': [
         'Vždyť',
         ':joker:',
         'Joker karta',
-        'Hraje si karty černá vtipka'
+        'Hraje si karty černá vtipka',
+        'divoká',
+        'hra',
+        'hraní',
+        'joker',
+        'karta',
+        'karty',
+        'žolík'
     ],
     '💡': [
         'Světelná žárovka',
         ':light_bulb:',
         'Nápad',
-        'Elektrická žárovka'
+        'Elektrická žárovka',
+        'baňka',
+        'elektrická',
+        'elektrický',
+        'elektřina',
+        'komiks',
+        'rozsvítit',
+        'světlo',
+        'žárovka'
     ],
     '🔦': [
         'Baterka',
         ':flashlight:',
         'Svítilna',
-        'Elektrická svítilna'
+        'Elektrická svítilna',
+        'elektrický',
+        'nářadí',
+        'nástroj',
+        'světlo'
     ],
     '🏮': [
         'Červený papírový Lucerna',
@@ -11587,59 +26597,138 @@ emojis_language[lang][13] = {
         'Japonská Lucerna',
         'Červená Lucerna',
         'Lucerna Izakaya',
-        ':red:'
+        ':red:',
+        'červená',
+        'červená papírová lucerna',
+        'červený lampion',
+        'japonská',
+        'japonský',
+        'lampion',
+        'lucerna',
+        'restaurace',
+        'světlo',
+        'svítilna',
+        'svítit'
     ],
     '📦': [
         'Balík',
         ':package:',
         'Krabice',
         'Parcel',
-        ':brown:'
+        ':brown:',
+        'balíček',
+        'balné',
+        'doručení',
+        'komunikace',
+        'poštovné',
+        'zásilka'
     ],
     '📇': [
         'Karta indexu',
         ':card_index:',
         'Rudy kovů, strusky a popely',
         'Systémová karta',
-        'Index karet'
+        'Index karet',
+        'index',
+        'karta',
+        'kartotéka',
+        'osobní karta',
+        'otočný',
+        'registr',
+        'rejstřík',
+        'retro',
+        'vizitka',
+        'vizitkovník'
     ],
     '🕳️': [
         'Otvor',
         ':hole:',
-        ':black:'
+        ':black:',
+        'díra',
+        'jáma',
+        'jamka',
+        'kanál'
     ],
     '👁️‍🗨️': [
         'I Svědčí',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Oči v řečovém bublině'
+        'Oči v řečovém bublině',
+        'bublina řeči',
+        'oko',
+        'oko v bublině řeči',
+        'oko v řečové bublině',
+        'řečová bublina',
+        'svědectví',
+        'svědek',
+        'textová bublina'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Heraldická lilie',
         ':fleur_de_lis:',
         'Hledači',
-        'New Orleans Saints'
+        'New Orleans Saints',
+        'erb',
+        'fleur de lis',
+        'junák',
+        'lilie',
+        'rytíř',
+        'skaut',
+        'symbol',
+        'znak'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Křivule',
+        ':alembic:',
+        'alembik',
+        'chemie',
+        'destilace',
+        'destilační',
+        'destilační přístroj',
+        'laboratoř',
+        'náčiní',
+        'nádobí',
+        'nástroj'
     ],
     '🕯️': [
         'Svíčka',
         ':candle:',
-        ':white:'
+        ':white:',
+        'oheň',
+        'plamen',
+        'plamínek',
+        'romantika',
+        'světlo',
+        'svícen'
     ],
     '🖼️': [
         'Rámeček obrázku',
         ':framed_picture:',
         'Obrazovka',
-        'Rámeček obrázku',
-        'Rámeček s obrázkem'
+        'Rámeček s obrázkem',
+        'malba',
+        'malířství',
+        'malování',
+        'muzeum',
+        'obraz',
+        'obraz s rámem',
+        'obraz v rámu',
+        'rám',
+        'umění',
+        'zarámovaný obraz'
     ],
     '🛍️': [
         'Nákupní pytle',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'dárková taška',
+        'hotel',
+        'nákupní tašky',
+        'nakupování',
+        'nakupovat',
+        'nákupy',
+        'taška',
+        'zavazadlo'
     ],
     '🛒': [
         'Nákupní košík',
@@ -11648,36 +26737,85 @@ emojis_language[lang][13] = {
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'košík',
+        'nákupní',
+        'nakupování',
+        'nakupovat',
+        'nákupy',
+        'vozík'
     ],
     '🎟️': [
         'Vstupenky',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'jízdenka',
+        'lístek',
+        'vstup',
+        'vstupenka'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Portýrský zvonek',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'portýr',
+        'poslíček',
+        'recepce',
+        'zvon',
+        'zvonek',
+        'zvonek na recepci',
+        'zvonek v hotelu'
     ],
     '🧾': [
         'Přijetí',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'doklad',
+        'důkaz',
+        'faktura',
+        'potvrzení',
+        'stvrzenka',
+        'účet',
+        'účetní',
+        'účetnictví',
+        'účtenka',
+        'účty'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Počitadlo',
+        ':abacus:',
+        'abakus',
+        'barevný',
+        'kalkulačka',
+        'korálky',
+        'počítadlo',
+        'počítání',
+        'počítat',
+        'počty',
+        'prvňák',
+        'první třída'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Petriho miska',
+        ':petri_dish:',
+        'bakterie',
+        'biolog',
+        'biologie',
+        'bioložka',
+        'buněčná kultura',
+        'chemie',
+        'experiment',
+        'kapátko',
+        'kultivovat',
+        'laboratoř',
+        'pokusy',
+        'věda'
     ],
     '🧹': [
         'Koš',
@@ -11686,7 +26824,20 @@ emojis_language[lang][13] = {
         'Sweep',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'čarodějka',
+        'čarodějnice',
+        'ježibaba',
+        'koště',
+        'kouzelnice',
+        'pometlo',
+        'smeták',
+        'smýčit',
+        'úklid',
+        'uklízení',
+        'uklízet',
+        'zametání',
+        'zametat'
     ],
     '🎰': [
         'Vyhazovací stroj',
@@ -11694,7 +26845,13 @@ emojis_language[lang][13] = {
         'Kasino',
         'Ovocný stroj',
         'Hráč',
-        'Poker stroj'
+        'Poker stroj',
+        'automat',
+        'gambling',
+        'hazardní hra',
+        'hra',
+        'hrací automat',
+        'výherní automat'
     ],
     '🦽': [
         'Ruční invalidní vozík',
@@ -11703,7 +26860,21 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'bezbariérový',
+        'handicap',
+        'hendikep',
+        'invalidita',
+        'invalidní',
+        'invalidní vozík',
+        'manuální invalidní vozík',
+        'mechanický invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'ručně poháněné kolečkové křeslo',
+        'snížená mobilita',
+        'usnadnění',
+        'zpřístupnění'
     ],
     '🦼': [
         'Motorový invalidní křeslo',
@@ -11712,56 +26883,173 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'bezbariérový',
+        'elektrický invalidní vozík',
+        'handicap',
+        'hendikep',
+        'invalidita',
+        'invalidní',
+        'invalidní vozík',
+        'kolečkové křeslo',
+        'motorizovaný invalidní vozík',
+        'pomůcka',
+        'postižení',
+        'snížená mobilita',
+        'usnadnění',
+        'zpřístupnění'
     ],
     '🪔': [
         'Diya lampa',
-        ':diya_lamp:'
+        ':diya_lamp:',
+        'diya',
+        'indická olejová lampa',
+        'Indie',
+        'lampa',
+        'olej',
+        'olejová lampa',
+        'orientální lampa'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Slepecká hůl',
+        ':whie_cane:',
+        'handicap',
+        'hendikep',
+        'nevidomý',
+        'pomůcka',
+        'postižení',
+        'slabozraký',
+        'slepec',
+        'slepota',
+        'slepý',
+        'usnadnění',
+        'zpřístupnění'
     ],
     '🩸': [
         'Odstranění krve',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'dárcovství',
+        'dárcovství krve',
+        'darování',
+        'darování krve',
+        'darovat krev',
+        'kapka krve',
+        'krev',
+        'krvácet',
+        'lékařství',
+        'medicína',
+        'menstruace',
+        'teče krev',
+        'zranění'
     ],
     '🩹': [
         'Adhezívní obvazy',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'bandáž',
+        'leukoplast',
+        'náplast',
+        'obvaz',
+        'ošetření',
+        'poranění',
+        'ranka',
+        'zranění'
     ],
     '🩺': [
-        'Stethoscope',
-        ':stethoscope:'
+        'Stetoskop',
+        ':stethoscope:',
+        'doktor',
+        'fonendoskop',
+        'lékař',
+        'lékařství',
+        'medicína',
+        'srdce',
+        'tlukot srdce',
+        'vyšetření'
     ],
     '🪶': [
         'Peří',
         ':feather:',
-        'Animal'
+        'Animal',
+        'brko',
+        'lehké',
+        'lehký',
+        'let',
+        'opeření',
+        'peříčko',
+        'péro',
+        'pírko',
+        'ptačí',
+        'pták'
     ],
     '🪤': [
         'Past myši',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'chytit',
+        'nástraha',
+        'návnada',
+        'past',
+        'pastička',
+        'pastička na myši',
+        'sýr'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Čajová konvice',
+        ':teapot:',
+        'čaj',
+        'čajník',
+        'horký',
+        'jídlo',
+        'konvice',
+        'konvička',
+        'louhovat',
+        'nápoj',
+        'pití',
+        'potravina',
+        'teplý'
     ],
     '🪨': [
         'Kámen',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'balvan',
+        'drsný',
+        'neoblomný',
+        'pevný',
+        'skála',
+        'šutr',
+        'těžký',
+        'tvrdý',
+        'útes'
     ],
     '🪵': [
         'Dřevo',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'dříví',
+        'kláda',
+        'kmen',
+        'pařez',
+        'pařízek',
+        'poleno',
+        'řezivo',
+        'špalek'
     ],
     '🪄': [
         'Kouzelná hůlka',
-        ':magin_wand:'
+        ':magin_wand:',
+        'čaroděj',
+        'čarodějka',
+        'čarodějnice',
+        'čarovat',
+        'iluzionista',
+        'kouzelnice',
+        'kouzelník',
+        'kouzlení',
+        'kouzlit',
+        'kouzlo',
+        'magie'
     ],
     '🔮': [
         'Krystal koule',
@@ -11770,66 +27058,204 @@ emojis_language[lang][13] = {
         'Fortune Teller',
         'Psychický',
         'Fialový krystal',
-        ':purple:'
+        ':purple:',
+        'budoucnost',
+        'fantasy',
+        'koule',
+        'kouzlo',
+        'křišťál',
+        'křišťálová koule',
+        'magie',
+        'nástroj',
+        'osud',
+        'pohádka',
+        'předpověď',
+        'předpovídání budoucnosti',
+        'skleněný',
+        'sklo',
+        'věštec',
+        'věštění',
+        'věštkyně'
     ],
     '🪅': [
         'Pin<unk> ata',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'bonbony',
+        'cinco de mayo',
+        'cukrovinka',
+        'fiesta',
+        'mexická',
+        'oslava',
+        'party',
+        'párty',
+        'pátého května',
+        'piňata',
+        'piñata',
+        'sladkosti',
+        'slavit',
+        'svátek'
     ],
     '🪆': [
         'Hnací panely',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'bábulka',
+        'babuška',
+        'bábuška',
+        'hračka',
+        'matrjoška',
+        'panenka',
+        'ruská',
+        'rusko',
+        'skládací'
     ],
     '🪡': [
         'Šicí jehly',
-        ':swing_needle:'
+        ':swing_needle:',
+        'jehla',
+        'krejčí',
+        'krejčovina',
+        'šicí jehla',
+        'šít',
+        'šití',
+        'stehy',
+        'švadlena',
+        'švy',
+        'vyšívání',
+        'výšivka',
+        'zašívat'
     ],
     '🪢': [
         'Ne',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'lano',
+        'provaz',
+        'smyčka',
+        'šňůra',
+        'suk',
+        'úvaz',
+        'uvázat',
+        'uzel',
+        'zamotaný',
+        'zapletený',
+        'zauzlovat',
+        'zavázat'
     ],
     '🪙': [
         'Mince',
-        ':coin:'
+        ':coin:',
+        'bohatý',
+        'dolar',
+        'euro',
+        'kov',
+        'peníze',
+        'poklad',
+        'prachy',
+        'stříbro',
+        'zlato'
     ],
     '🪃': [
-        'Boomerang',
+        'Bumerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'austrálie',
+        'domorodec',
+        'lov',
+        'náčiní',
+        'návrat',
+        'odraz',
+        'zbraň'
     ],
     '🪥': [
         'Zubní kartáč',
-        ':toothbrush:'
+        ':toothbrush:',
+        'čistit',
+        'dentální',
+        'hygiena',
+        'hygienická potřeba',
+        'kartáček',
+        'kosmetická',
+        'koupelna',
+        'zubní',
+        'zuby'
     ],
     '🪦': [
         'Nákladní kámen',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'hřbitov',
+        'hrob',
+        'kámen',
+        'náhrobek',
+        'náhrobní',
+        'odpočívej v pokoji',
+        'památka',
+        'pomník',
+        'věčná'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Cedule',
+        ':placard:',
+        'demonstrace',
+        'oznámení',
+        'poutač',
+        'protest',
+        'transparent',
+        'vyhláška',
+        'značka'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Břitva',
+        ':razor:',
+        'depilace',
+        'holení',
+        'holicí',
+        'holicí strojek',
+        'holit',
+        'oholit',
+        'ostrý',
+        'žiletka'
     ],
     '🫙': [
-        'Jar',
+        'Dóza',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'jídlo',
+        'konzervovat',
+        'koření',
+        'kořenka',
+        'nádoba',
+        'omáčka',
+        'prázdná',
+        'prázdný',
+        'skladování',
+        'skladovat',
+        'sklenička',
+        'zavařenina',
+        'zavařovací sklenice',
+        'zavařovačka'
     ],
     '🛞': [
         'Kolečko',
         ':wheel:',
         'Vozidla',
         'Auta',
-        ':black:'
+        ':black:',
+        'auto',
+        'koleso',
+        'kolo',
+        'kruh',
+        'kulatý',
+        'otáčení',
+        'pneumatika',
+        'rezerva',
+        'točit',
+        'volant',
+        'vozidlo'
     ],
     '🛟': [
         'Vyzvánění',
@@ -11841,7 +27267,14 @@ emojis_language[lang][13] = {
         'Voda',
         'Záchrana života',
         ':red:',
-        ':white:'
+        ':white:',
+        'bezpečí',
+        'plavací',
+        'plavání',
+        'plavčík',
+        'plovák',
+        'záchrana',
+        'záchranný kruh'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,12 +27289,32 @@ emojis_language[lang][13] = {
         'Návod',
         'Ženská síla',
         'Víra',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'Fátima',
+        'Fátimina',
+        'Fátimy',
+        'gesto ochrany',
+        'Marie',
+        'ochrana před zlým pohledem',
+        'ruka',
+        'uhranutí'
     ],
     '🪩': [
         'Zrcadlová koule',
         ':mirror_ball:',
-        'Disco koule'
+        'Disco koule',
+        'disco',
+        'disko',
+        'diskokoule',
+        'diskotéka',
+        'mirrorball',
+        'odraz',
+        'party',
+        'párty',
+        'tanec',
+        'třpytky',
+        'zrcadlit'
     ],
     '🪫': [
         'Nízká baterie',
@@ -11872,13 +27325,34 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'baterka',
+        'elektrická',
+        'elektřina',
+        'elektronika',
+        'málo energie',
+        'slabá baterie',
+        'vybitá',
+        'vybitý',
+        'vyčerpaný'
     ],
     '🩻': [
-        'X-Ray',
+        'Rentgen',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'doktor',
+        'hrudní koš',
+        'kosti',
+        'kostlivec',
+        'kostra',
+        'lékař',
+        'medicína',
+        'skelet',
+        'sternum',
+        'vyšetření',
+        'zdravotnictví',
+        'žebra'
     ],
     '🫧': [
         'Bubliny',
@@ -11886,7 +27360,19 @@ emojis_language[lang][13] = {
         'Súdán',
         'Uhličitan',
         'Účelová osobnost',
-        ':transparent:'
+        ':transparent:',
+        'čisté',
+        'čistota',
+        'krknutí',
+        'mydliny',
+        'mýdlo',
+        'mýt',
+        'mytí',
+        'perleťový',
+        'perly',
+        'pod vodou',
+        'říhnutí',
+        'umývání'
     ],
     '🪪': [
         'Identifikační karta',
@@ -11896,13 +27382,40 @@ emojis_language[lang][13] = {
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'doklad totožnosti',
+        'identifikace',
+        'kartička',
+        'legitimace',
+        'licence',
+        'občanka',
+        'občanský průkaz',
+        'osobní doklad',
+        'osobní údaje',
+        'průkaz',
+        'průkazka',
+        'řidičák',
+        'řidičský průkaz',
+        'totožnost',
+        'zabezpečení'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Amulet nazar',
         ':nazar_amulet:',
         'Zlo Oko',
-        ':blue:'
+        ':blue:',
+        'amulet',
+        'boncuk',
+        'korálek',
+        'modré oko',
+        'modrobílé oko',
+        'modrý',
+        'nazar',
+        'ozdoba',
+        'přívěsek',
+        'talisman',
+        'uhranutí',
+        'zlý pohled'
     ],
     '🧸': [
         'Červený medvěd',
@@ -11911,40 +27424,192 @@ emojis_language[lang][13] = {
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'hrát si',
+        'medvěd',
+        'medvídek',
+        'plyš',
+        'plyšák',
+        'plyšový'
     ],
     '🪽': [
-        'Wing',
+        'Křídlo',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'anděl',
+        'andělský',
+        'létání',
+        'letectví',
+        'mytologie',
+        'nebeský',
+        'pták'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Vějíř',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'dusno',
+        'horko',
+        'ochladit',
+        'ochlazení',
+        'ovívat',
+        'stydlivý',
+        'tanec'
     ],
     '🪮': [
-        'Hair Pick',
+        'Hřeben na kudrnaté vlasy',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'česat',
+        'hřeben',
+        'kudrlinky',
+        'kudrny',
+        'vlasy'
     ],
     '🪈': [
-        'Flute',
+        'Flétna',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'dechový nástroj',
+        'hudba',
+        'pikola',
+        'píšťala',
+        'zobcová flétna'
     ],
     '🪇': [
-        'Maracas',
-        ':maracas:'
+        'Rumbakoule',
+        ':maracas:',
+        'chrastítko',
+        'hudba',
+        'maracas',
+        'nástroj',
+        'perkuse'
+    ],
+    '🪏': [
+        'Lopata',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'jáma',
+        'kopat',
+        'rostlina',
+        'rýč',
+        'sníh',
+        'zahrabat',
+        'zahrada'
+    ],
+    '🧨': [
+        'Petarda',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'bomba',
+        'bouchnout',
+        'dynamit',
+        'jiskra',
+        'oheň',
+        'ohňostroj',
+        'prásknout',
+        'rachejtle',
+        'rozbuška',
+        'světlo',
+        'světýlko',
+        'vybuchnout',
+        'výbušnina'
+    ],
+    '🧧': [
+        'Červená obálka',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'čínský nový rok',
+        'dar',
+        'dárek',
+        'hongbao',
+        'lai see',
+        'obálka s penězi',
+        'peníze',
+        'pro štěstí',
+        'štěstí'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'fandění',
+        'fandit',
+        'povzbuzování',
+        'povzbuzovat',
+        'proslov',
+        'řečnění',
+        'řečník',
+        'tlampač',
+        'volání',
+        'zvuk'
+    ],
+    '🎤': [
+        'Mikrofon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'hudba',
+        'zpěvačka',
+        'zpěvák',
+        'zpívat',
+        'zvuk'
+    ],
+    '🎠': [
+        'Kolotočový kůň',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'kolotoč',
+        'kůň',
+        'kůň na kolotoči',
+        'pouť',
+        'zábava'
     ]
 };

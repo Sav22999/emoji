@@ -28,7 +28,22 @@ emojis_language[lang][2] = {
         ':grinning_face:',
         '::):',
         'Față fericită',
-        'Față emoticon'
+        'Față emoticon',
+        'bucurie',
+        'bucuros',
+        'dinți',
+        'drăguț',
+        'față',
+        'față încântată',
+        'față zâmbitoare',
+        'fericire',
+        'fericit',
+        'încântare',
+        'râs',
+        'râset',
+        'vesel',
+        'veselie',
+        'zâmbet larg'
     ],
     '😃': [
         'Față de clasare cu ochii mari',
@@ -37,7 +52,18 @@ emojis_language[lang][2] = {
         '::D:',
         'Față fericită',
         'Față emoticon',
-        'Față zâmbitoare cu gură deschisă'
+        'Față zâmbitoare cu gură deschisă',
+        'deschisă',
+        'dinți',
+        'față',
+        'față încântată cu ochii mari',
+        'față zâmbitoare cu gura deschisă',
+        'fericire',
+        'fericit',
+        'gură',
+        'super',
+        'zâmbet',
+        'zâmbitor'
     ],
     '😄': [
         'Clasificare față cu ochi zâmbitori',
@@ -46,13 +72,39 @@ emojis_language[lang][2] = {
         'Față fericită',
         'Față emoticon',
         'Clasificare față cu ochi chibriți',
-        'Față zâmbitoare cu ochi de gură și zâmbet deschise'
+        'Față zâmbitoare cu ochi de gură și zâmbet deschise',
+        'deschisă',
+        'dinți',
+        'față',
+        'față încântată cu ochi zâmbitori',
+        'față zâmbitoare cu gura deschisă și ochi zâmbitori',
+        'fericire',
+        'fericit',
+        'gură',
+        'lol',
+        'ochi',
+        'râde',
+        'râs',
+        'râset',
+        'zâmbet',
+        'zâmbitor'
     ],
     '😁': [
         'Față îngustă cu ochi zâmbitori',
         ':grin:',
         ':beaming_face_with_smiling_eyes:',
-        'Clasificare față cu ochi zâmbitori'
+        'Clasificare față cu ochi zâmbitori',
+        'dinți',
+        'drăguț',
+        'față',
+        'față încântată cu ochi zâmbitori',
+        'față radioasă cu ochi zâmbitori',
+        'fericire',
+        'fericit',
+        'încântare',
+        'ochi',
+        'zâmbet',
+        'zâmbitor'
     ],
     '😆': [
         'Față de Clasificare',
@@ -63,7 +115,22 @@ emojis_language[lang][2] = {
         'Zâmbet închis',
         'Râs',
         'Clasificare față cu ochi închiși în strâmtorat',
-        'Față zâmbitoare cu gură deschisă și ochi închiși'
+        'Față zâmbitoare cu gură deschisă și ochi închiși',
+        'deschisă',
+        'față',
+        'față încântată cu ochii întredeschiși',
+        'față zâmbitoare cu gura deschisă și ochi strâns închiși',
+        'fericit',
+        'gură',
+        'haha',
+        'hahaha',
+        'lol',
+        'râde',
+        'râset',
+        'rofl',
+        'satisfacție',
+        'zâmbet',
+        'zâmbitor'
     ],
     '😅': [
         'Față de Clasificare cu Sweat',
@@ -71,12 +138,45 @@ emojis_language[lang][2] = {
         'Exerciţiu',
         'Transpirație fericită',
         'Clasificare facială cu ochi pătraţi şi picături suedeze.',
-        'Faţă zâmbitoare cu gură deschisă şi sudoat rece'
+        'Faţă zâmbitoare cu gură deschisă şi sudoat rece',
+        'dezamăgire',
+        'dezamăgit',
+        'emoționant',
+        'entuziasmat',
+        'față',
+        'față încântată cu sudoare rece',
+        'față zâmbitoare cu gura deschisă și sudoare rece',
+        'gură deschisă',
+        'rece',
+        'stres',
+        'stresat',
+        'sudoare',
+        'transpirație',
+        'zâmbet'
     ],
     '🤣': [
-        'ROFL',
+        'Tăvălindu-se pe jos de râs',
         ':rofl:',
-        'Râzând pe podea'
+        'Râzând pe podea',
+        'amuzant',
+        'față',
+        'haha',
+        'hehe',
+        'jos',
+        'lacrimi',
+        'leșin',
+        'lmao',
+        'lmfao',
+        'lol',
+        'lololol',
+        'mă tăvălesc',
+        'mor de râs',
+        'mortal',
+        'pe jos de râs',
+        'râde',
+        'râs',
+        'râset',
+        'roflmao'
     ],
     '😂': [
         'Față cu fratele de Joy',
@@ -84,14 +184,40 @@ emojis_language[lang][2] = {
         'Râs',
         'Plâns de râs',
         'Fragmente de râs',
-        'JURNAL'
+        'JURNAL',
+        'amuzant',
+        'bucurie',
+        'față',
+        'fericire',
+        'haha',
+        'hazliu',
+        'hehe',
+        'hilar',
+        'lacrimi',
+        'leșin',
+        'lmao',
+        'lmfao',
+        'lololol',
+        'mortal',
+        'plâns',
+        'râde',
+        'râs cu lacrimi',
+        'râset',
+        'roflmao',
+        'veselie'
     ],
     '🙂': [
         'Față ușor zâmbitoare',
         ':smile:',
         '::):',
         'Puţin fericită',
-        'Acesta este Fine'
+        'Acesta este Fine',
+        'față',
+        'fericire',
+        'fericit',
+        'zâmbet',
+        'zâmbet discret',
+        'zâmbitor'
     ],
     '🙃': [
         'Față ascendentă',
@@ -99,7 +225,13 @@ emojis_language[lang][2] = {
         ':upside_down_face:',
         'Sarcasm',
         'Silly',
-        'Față în jos'
+        'Față în jos',
+        'față',
+        'față cu susul în jos',
+        'haha',
+        'întors',
+        'răsturnat',
+        'zâmbet'
     ],
     '😉': [
         'Față de locare',
@@ -107,7 +239,18 @@ emojis_language[lang][2] = {
         ':;):',
         'Roz',
         'Față roz',
-        'Față Winky'
+        'Față Winky',
+        'față',
+        'față care face cu ochiul',
+        'flirt',
+        'glumeț',
+        'mișto',
+        'miștocar',
+        'player',
+        'semn cu ochiul',
+        'sexy',
+        'șmecher',
+        'tachinare'
     ],
     '😊': [
         'Față zâmbitoare cu ochi zâmbitori',
@@ -115,19 +258,61 @@ emojis_language[lang][2] = {
         ':^^:',
         'Față fericită',
         'Zâmbet',
-        'Față emoticon'
+        'Față emoticon',
+        'bucuros',
+        'îmbujorare',
+        'îmbujorat',
+        'mulțumit',
+        'ochi',
+        'staisfacție'
     ],
     '😇': [
         'Față zâmbitoare cu halo',
         ':smiling_angel:',
         'Înger',
-        'Halo'
+        'Halo',
+        'angelic',
+        'aură',
+        'aureolă',
+        'basm',
+        'binecuvântat',
+        'fantezie',
+        'față',
+        'față zâmbitoare cu aură',
+        'fericire',
+        'fericit',
+        'halou',
+        'îngeraș',
+        'inocent',
+        'inocență',
+        'pașnic',
+        'poveste',
+        'zâmbet',
+        'zâmbitor'
     ],
     '🥰': [
         'Față zâmbitoare cu inimi',
         ':smiling_hearts:',
         'În față dragoste',
-        'Față zâmbitoare cu ochi zâmbitori și trei inimi'
+        'Față zâmbitoare cu ochi zâmbitori și trei inimi',
+        'adorație',
+        'dragoste',
+        'față',
+        'față zâmbitoare cu 3 inimi',
+        'față zâmbitoare cu inimioare',
+        'îndrăgostire',
+        'îndrăgostit',
+        'îndrăgostită',
+        'inimă',
+        'inimi zâmbitoare',
+        'inimioare',
+        'iubire',
+        'pasiune',
+        'poveste de dragoste',
+        'romantic',
+        'te iubesc',
+        'tronc',
+        'zâmbet'
     ],
     '😍': [
         'Față zâmbitoare cu ochi de inimă',
@@ -137,7 +322,22 @@ emojis_language[lang][2] = {
         ':*.*:',
         'Ochi de inimă',
         'Faţă cardiacă',
-        'Față zâmbitoare cu ochi modelați de inimă'
+        'Față zâmbitoare cu ochi modelați de inimă',
+        'drăgăstos',
+        'dragoste',
+        'față',
+        'față zâmbitoare cu inimioare la ochi',
+        'îndrăgostit',
+        'inimă',
+        'inimioare',
+        'iubi',
+        'ochi',
+        'pupici',
+        'romantic',
+        'sărut',
+        'sentiment',
+        'xoxo',
+        'zâmbet'
     ],
     '🤩': [
         'Structura stelară',
@@ -147,7 +347,21 @@ emojis_language[lang][2] = {
         'Fierărie întunecată',
         'Față Wow',
         'Faţă cu ochi Starry',
-        'Față de altoire cu Star Eyes'
+        'Față de altoire cu Star Eyes',
+        'față',
+        'față cu steluțe la ochi',
+        'încântare',
+        'încântată',
+        'ochi',
+        'ochi steluță',
+        'stea',
+        'stele',
+        'steluțe',
+        'super',
+        'uau',
+        'wow',
+        'zâmbește',
+        'zâmbet'
     ],
     '😘': [
         'Față strălucind un sărut',
@@ -158,7 +372,23 @@ emojis_language[lang][2] = {
         'Luminos A Kiss',
         'Sărut strălucitor',
         'Sărut',
-        'Throwing a Sărut pentru față'
+        'Throwing a Sărut pentru față',
+        'adorabil',
+        'dor',
+        'dor de tine',
+        'dragoste',
+        'față',
+        'față care trimite un pupic',
+        'față pupăcioasă',
+        'flirt',
+        'inimă',
+        'inimioară',
+        'iubi',
+        'pupic',
+        'pupici',
+        'romantic',
+        'te iubesc',
+        'te pup'
     ],
     '😗': [
         'Față sărutată',
@@ -168,7 +398,17 @@ emojis_language[lang][2] = {
         '::-*:',
         'Față rac',
         'Kissy Face',
-        'fluierat'
+        'fluierat',
+        'dragoste',
+        'față',
+        'față pupăcioasă',
+        'flirt',
+        'întâlnire',
+        'iubire',
+        'pupic',
+        'pupici',
+        'te iubesc',
+        'xoxo'
     ],
     '☺️': [
         'Față zâmbitoare',
@@ -176,13 +416,32 @@ emojis_language[lang][2] = {
         'Față fericită',
         'Față emoticon',
         'Zâmbet',
-        'Față zâmbitoare albă'
+        'Față zâmbitoare albă',
+        'contur',
+        'față',
+        'fericire',
+        'fericit',
+        'îmbujorare',
+        'relaxare',
+        'relaxat',
+        'zâmbitor'
     ],
     '😚': [
         'Față sărutată cu ochi închiși',
         ':kissing_face:',
         'Față sărută',
-        'Kissy Face'
+        'Kissy Face',
+        'față',
+        'față pupăcioasă cu ochi închiși',
+        'flirt',
+        'îmbujorat',
+        'întâlnire',
+        'iubi',
+        'ochi închiși',
+        'pupic',
+        'pupici',
+        'te iubesc',
+        'xoxo'
     ],
     '😙': [
         'Față sărutată cu ochi zâmbitori',
@@ -190,7 +449,19 @@ emojis_language[lang][2] = {
         'Față sărută',
         'Kissy',
         'fluierat',
-        'fluierat'
+        'dragoste',
+        'față',
+        'față pupăcioasă cu ochi zâmbitori',
+        'flirt',
+        'întâlnire',
+        'iubire',
+        'noapte',
+        'ochi',
+        'ochi închiși',
+        'pupic',
+        'pupici',
+        'sărut',
+        'zâmbet'
     ],
     '😋': [
         'Mâncare economisire facială',
@@ -199,7 +470,22 @@ emojis_language[lang][2] = {
         'Foamete',
         'Lipirea facială zâmbitoare',
         'Mâncare delicioasă față',
-        'Yum'
+        'Yum',
+        'apetit',
+        'delicios',
+        'față',
+        'față savurând mâncare delicioasă',
+        'foame',
+        'gustos',
+        'înfometat',
+        'mânca',
+        'mâncare',
+        'plăcere',
+        'savura',
+        'savurând',
+        'savuros',
+        'se linge pe buze',
+        'zâmbet'
     ],
     '😛': [
         'Față cu Tongue',
@@ -208,7 +494,16 @@ emojis_language[lang][2] = {
         'Bijuterie',
         'Față tonă',
         'Tongue-out',
-        'Față cu tonă blocată'
+        'Față cu tonă blocată',
+        'drăguț',
+        'față',
+        'față cu limba scoasă',
+        'limbă',
+        'limbă scoasă',
+        'mișto',
+        'petrecere',
+        'super',
+        'tare'
     ],
     '😜': [
         'Winking Face cu Tongue',
@@ -217,16 +512,43 @@ emojis_language[lang][2] = {
         'Nebun',
         'Față nebună',
         'Închirierea feței cu tonul blocat',
-        'Faţă cu tonaj blocat şi ochi Winking'
+        'Faţă cu tonaj blocat şi ochi Winking',
+        'aiurea',
+        'aiurit',
+        'amuzant',
+        'banc',
+        'ciudat',
+        'distracție',
+        'făcând cu ochiul',
+        'face cu ochiul',
+        'față',
+        'glumă',
+        'limbă',
+        'limbă scoasă',
+        'mișto',
+        'nebunatic',
+        'ochi',
+        'petrecere',
+        'semn cu ochiul'
     ],
     '🤪': [
-        'Zany Face',
+        'Față nebună',
         ':crazy_face:',
         'Ochi nebuni',
         'Excitată',
         'Sălbatic',
         'Goofy Face',
-        'Clasificare față mare și un ochi mic'
+        'Clasificare față mare și un ochi mic',
+        'ciudat',
+        'dubios',
+        'dus',
+        'față de nebun',
+        'mare',
+        'mic',
+        'nebun',
+        'ochi',
+        'trăsnit',
+        'zurliu'
     ],
     '😝': [
         'Față pătrată cu tonă',
@@ -234,7 +556,23 @@ emojis_language[lang][2] = {
         ':xP:',
         'Limba afisata',
         'Faţă cu tonă blocată şi ochi închişi',
-        'Faţă cu tonă blocată şi ochi închişi'
+        'dezgustător',
+        'față',
+        'față cu limba scoasă și ochi închiși strâns',
+        'față cu limba scoasă și ochii întredeschiși',
+        'gust',
+        'gusta',
+        'limbă',
+        'mă rog',
+        'mda',
+        'nasol',
+        'nașpa',
+        'neplăcere',
+        'ochi',
+        'omg',
+        'oribil',
+        'să zicem',
+        'scârbos'
     ],
     '🤑': [
         'Faţă bucală',
@@ -243,7 +581,13 @@ emojis_language[lang][2] = {
         '::$:',
         'Dolar Semn Eyes',
         'Față de bani',
-        'Bogat'
+        'Bogat',
+        'bani',
+        'dolar',
+        'față',
+        'față încântată de bani',
+        'gură',
+        'plătit'
     ],
     '🤗': [
         'Față de captare',
@@ -251,13 +595,32 @@ emojis_language[lang][2] = {
         'Hug',
         'Umflare',
         'Îmbrăcăminte',
-        'Față fericită cu Mâinile de Călătorit'
+        'Față fericită cu Mâinile de Călătorit',
+        'brațe',
+        'față',
+        'față cu gest de îmbrățișare',
+        'față cu îmbrățișare',
+        'îmbrățișare',
+        'mâini',
+        'strânge în brațe'
     ],
     '🤭': [
         'Up-uri',
         ':oops:',
         'Faţă cu gură',
-        'Față zâmbitoare cu ochi zâmbitori și gură de păr'
+        'Față zâmbitoare cu ochi zâmbitori și gură de păr',
+        'chicoteală',
+        'chicoti',
+        'față',
+        'față cu mâna pe gură',
+        'față cu mâna peste gură',
+        'oops',
+        'râs',
+        'secret',
+        'șoc',
+        'surprindere',
+        'surprins',
+        'ups'
     ],
     '🤫': [
         'Da',
@@ -267,8 +630,12 @@ emojis_language[lang][2] = {
         'Împingere',
         'Liniște',
         'Silențios',
-        'Silențios',
-        'Față cu buzele închise care acoperă degetul'
+        'Față cu buzele închise care acoperă degetul',
+        'față',
+        'față care șâșâie',
+        'șșșt',
+        'șșt',
+        'taci din gură'
     ],
     '🤔': [
         'Ce',
@@ -278,18 +645,33 @@ emojis_language[lang][2] = {
         'Față gânditoare',
         'Pictograma Chin',
         'Gândire',
-        'Aruncare Shade'
+        'Aruncare Shade',
+        'cugetare',
+        'față',
+        'gând',
+        'gânduri',
+        'mirare',
+        'mirat',
+        'reflecție'
     ],
     '🤐': [
-        'Zip',
+        'Față cu fermoar la buze',
         'silenţios',
         'tăcere',
         ':zip_face:',
         'Faţă posterioară',
         'Buze sigilate',
-        'Buze sigilate',
         'Zip pe',
-        'Faţă cu o gură de Zipper'
+        'Faţă cu o gură de Zipper',
+        'buze',
+        'față',
+        'fermoar',
+        'gură',
+        'gura mică',
+        'îmi țin gura',
+        'nu zic nimic',
+        'secret',
+        'ține gura'
     ],
     '🤨': [
         'Față cu sprânceană Raed',
@@ -297,21 +679,67 @@ emojis_language[lang][2] = {
         'Colbert',
         'Piatra',
         'Față cu sprânceană crudă',
-        'Față cu un singur bromură de ochi ridicată'
+        'Față cu un singur bromură de ochi ridicată',
+        'bănuială',
+        'dezaprobare',
+        'față cu sprânceana ridicată',
+        'față cu sprânceană ridicată',
+        'greu de crezut',
+        'neîncredere',
+        'sceptic',
+        'surprins'
     ],
     '😐': [
         'Față neutră',
         ':neutral_face:',
         ':|',
         'Faţă cu gură dreaptă',
-        'Înfruntare dreaptă'
+        'Înfruntare dreaptă',
+        'aiurea',
+        'direct',
+        'expresie goală',
+        'fără expresie',
+        'față',
+        'gelos',
+        'invidie',
+        'invidios',
+        'mă rog',
+        'mască',
+        'mda',
+        'nasol',
+        'neimpresionat',
+        'neplăcut',
+        'neutru',
+        'rău',
+        'să zicem',
+        'serios',
+        'stânjenitor'
     ],
     '😑': [
         'Față fără expresie',
         ':expressionless_face:',
         '-_-',
         'Faţă cu gură dreaptă',
-        'Față dreaptă'
+        'Față dreaptă',
+        'aiurea',
+        'doamne ferește',
+        'expresie goală',
+        'fără expresie',
+        'față',
+        'gelos',
+        'gelozie',
+        'indiferență',
+        'inexpresiv',
+        'invidie',
+        'invidios',
+        'mă rog',
+        'mda',
+        'mort',
+        'nasol',
+        'nefericit',
+        'neplăcut',
+        'să zicem',
+        'stânjenitor'
     ],
     '😶': [
         'Faţă fără gură',
@@ -319,7 +747,22 @@ emojis_language[lang][2] = {
         'Față goală',
         'Fără suflet',
         'Silențios',
-        'Silențios'
+        'aiurea',
+        'fără cuvinte',
+        'fără expresie',
+        'fără gură',
+        'față',
+        'față fără gură',
+        'gură',
+        'incomod',
+        'inexpresiv',
+        'liniște',
+        'mască',
+        'mut',
+        'neplăcut',
+        'secret',
+        'stânjenitor',
+        'tăcut'
     ],
     '😏': [
         'Față de oglindă',
@@ -327,7 +770,27 @@ emojis_language[lang][2] = {
         'Flirturi',
         'Față sexuală',
         'Față mizerie',
-        'Zâmbet sugestiv'
+        'Zâmbet sugestiv',
+        'afectare',
+        'amic',
+        'arogant',
+        'boss',
+        'față',
+        'fin',
+        'flirt',
+        'glumă',
+        'încrezut',
+        'mișto',
+        'miștocar',
+        'rânjet',
+        'șic',
+        'șmecher',
+        'subtil',
+        'superioritate',
+        'suspicios',
+        'tovarăș',
+        'tupeu',
+        'zâmbet'
     ],
     '😒': [
         'Față uzată',
@@ -335,13 +798,47 @@ emojis_language[lang][2] = {
         'Nemulţumit',
         'Meh',
         'Side-Ochi',
-        'Neimpresionat'
+        'Neimpresionat',
+        'aiurea',
+        'ce naiba',
+        'dubios',
+        'enervat',
+        'față',
+        'gelos',
+        'gelozie',
+        'invidie',
+        'invidios',
+        'mă rog',
+        'mda',
+        'morocănoasă',
+        'nefericire',
+        'nefericit',
+        'nemulțumire',
+        'neplăcere',
+        'nervi',
+        'nervos',
+        'plictiseală',
+        'plictisit'
     ],
     '🙄': [
         'Față cu ochi Rolling',
         ':face_with_rolling_eye:',
         ':eye_roll:',
-        'Ochi roli'
+        'Ochi roli',
+        'dă ochii peste cap',
+        'față',
+        'față care dă ochii peste cap',
+        'față cu ochii peste cap',
+        'mă rog',
+        'mda',
+        'ochi',
+        'ochi peste cap',
+        'ochii peste cap',
+        'peste cap',
+        'plictiseală',
+        'să zicem',
+        'tăcere',
+        'ugh'
     ],
     '😬': [
         'Față ademenitoare',
@@ -350,20 +847,46 @@ emojis_language[lang][2] = {
         'Eek',
         'Picior pe munte',
         'Nervos',
-        'Snapchat Mutual #1 Cel mai bun prieten'
+        'Snapchat Mutual #1 Cel mai bun prieten',
+        'aiurea',
+        'dentist',
+        'față',
+        'față cu grimasă',
+        'grimasă',
+        'incomod',
+        'nasol',
+        'nașpa',
+        'neplăcut',
+        'nimic',
+        'stânjenitor',
+        'stres',
+        'zâmbet'
     ],
     '🤥': [
         'Față latură',
         ':lying_face:',
         'Litir',
         'Nose lung',
-        'Pinocchio'
+        'Pinocchio',
+        'față',
+        'fața mincinoasă',
+        'mincinos',
+        'minciună'
     ],
     '😌': [
         'Față refăcută',
         ':relieved_face:',
         'Conținut',
-        'Vă rugăm'
+        'Vă rugăm',
+        'calm',
+        'față',
+        'față ușurată',
+        'pace',
+        'pașnic',
+        'relaxare',
+        'relaxat',
+        'ușurare',
+        'zen'
     ],
     '😔': [
         'Scuze',
@@ -373,19 +896,47 @@ emojis_language[lang][2] = {
         'Trist',
         'Sadface',
         'Scuzat',
-        'Față Pensivă tristă'
+        'Față Pensivă tristă',
+        'demoralizat',
+        'deprimat',
+        'dezamăgit',
+        'față',
+        'față gânditoare',
+        'față îngândurată',
+        'gânditor',
+        'îngândurat',
+        'îngrozitor',
+        'melancolic',
+        'nasol',
+        'pe gânduri',
+        'pierdut',
+        'plictisit'
     ],
     '😪': [
         'Față somnoroasă',
         ':sleepy_face:',
         'Side-Rupat',
-        'Căsuță de nori'
+        'Căsuță de nori',
+        'adormit',
+        'doarme',
+        'față',
+        'obosit',
+        'plânge',
+        'plâns',
+        'plânset',
+        'somn',
+        'somnoros',
+        'trist'
     ],
     '🤤': [
-        'Saliva',
+        'Față care salivează',
         ':saliva_face:',
         'Drooling Face',
-        'Drool'
+        'Drool',
+        'față',
+        'salivă',
+        'salivare',
+        'salivează'
     ],
     '😴': [
         'Față de dormit',
@@ -394,12 +945,48 @@ emojis_language[lang][2] = {
         'Zi',
         'Față de somn',
         'Sforăit',
-        'Zona fata'
+        'Zona fata',
+        'căscat',
+        'culcare',
+        'față',
+        'față adormită',
+        'mă rog',
+        'mda',
+        'noapte bună',
+        'oboseală',
+        'obosit',
+        'ora de culcare',
+        'pat',
+        'plictiseală',
+        'să zicem',
+        'somn',
+        'somn ușor',
+        'somnic',
+        'somnoros',
+        'zzzz'
     ],
     '🥱': [
         'Față căscat',
         'obosit',
-        ':yawning_face:'
+        ':yawning_face:',
+        'căscat',
+        'culcare',
+        'dormit',
+        'față care cască',
+        'mă rog',
+        'mda',
+        'noapte bună',
+        'oboseală',
+        'ora de culcare',
+        'plictis',
+        'plictiseală',
+        'pui de somn',
+        'să zicem',
+        'smiley',
+        'somn ușor',
+        'somnic',
+        'somnoros',
+        'zzzz'
     ],
     '😷': [
         'Faţă cu masca medicală',
@@ -410,7 +997,20 @@ emojis_language[lang][2] = {
         'COVID-19',
         'Față Mască',
         'Mască chirurgicală',
-        'ill'
+        'ill',
+        'dentist',
+        'dermatolog',
+        'doctor',
+        'dr',
+        'față',
+        'față cu mască medicală',
+        'mască',
+        'medic',
+        'medicină',
+        'microbi',
+        'răceală',
+        'răcit',
+        'viruși'
     ],
     '🤒': [
         'Faţă cu Termometer',
@@ -418,7 +1018,14 @@ emojis_language[lang][2] = {
         ':sick:',
         ':ill:',
         'Ill',
-        'Bicat'
+        'Bicat',
+        'boală',
+        'bolnav',
+        'față',
+        'față cu termometru',
+        'gură',
+        'răcit',
+        'termometru'
     ],
     '🤕': [
         'Față cu Head-Bandage',
@@ -429,7 +1036,18 @@ emojis_language[lang][2] = {
         'Capul bărbierat',
         'Umflare',
         'Injusit',
-        'ill'
+        'ill',
+        'au',
+        'bandaj',
+        'cap',
+        'cap bandajat',
+        'durere',
+        'față',
+        'față bandajată la cap',
+        'față cu capul bandajat',
+        'față înfășurată',
+        'rană',
+        'tifon'
     ],
     '🤢': [
         'Faţă greţată',
@@ -439,7 +1057,17 @@ emojis_language[lang][2] = {
         'Față verde',
         'Vomit',
         ':green:',
-        'ill'
+        'ill',
+        'dezgustător',
+        'față',
+        'față îngrețoșată',
+        'greață',
+        'îmi vine rău',
+        'lehamite',
+        'mi-e greață',
+        'mi-e rău',
+        'scârbos',
+        'vomă'
     ],
     '🤮': [
         'Vărsături faciale',
@@ -451,24 +1079,50 @@ emojis_language[lang][2] = {
         'Yuk',
         'Iubă',
         'Eu',
-        'Varc',
         'Aruncare în sus',
         'Vomit',
         'Faţă cu deschidere la nivelul gurii',
-        'ill'
+        'ill',
+        'față',
+        'față care vomită',
+        'față vomitând',
+        'greață',
+        'scârbos',
+        'vomă'
     ],
     '🤧': [
         'Față strănut',
         'bolnav',
         ':sneezing_face:',
         'Gesundheit',
-        'ill'
+        'ill',
+        'boală',
+        'față',
+        'față care strănută',
+        'febră',
+        'gripă',
+        'noroc',
+        'răceală',
+        'sănătate',
+        'strănut'
     ],
     '🥵': [
         'Față caldă',
         ':hot_face:',
         'Față supraîncălzită',
-        ':red:'
+        ':red:',
+        'căldură',
+        'cu limba scoasă',
+        'față',
+        'față înfierbântată',
+        'față roșie',
+        'febră',
+        'febril',
+        'fierbinte',
+        'gâfâit',
+        'insolație',
+        'transpirat',
+        'transpirație'
     ],
     '🥶': [
         'Față rece',
@@ -476,55 +1130,167 @@ emojis_language[lang][2] = {
         'Grozav',
         'Frig',
         'Înghețare față',
-        ':blue:'
+        ':blue:',
+        'albăstriu',
+        'albastru',
+        'degerat',
+        'degerătură',
+        'degerături',
+        'față',
+        'față albastră',
+        'față înghețată',
+        'ger',
+        'îngheț',
+        'înghețat',
+        'răceală',
+        'rece',
+        'sub zero grade',
+        'tremurat',
+        'țurțuri'
     ],
     '🥴': [
         'Față de lemn',
         ':woozy_face:',
         'Față beată',
-        'Faţă cu ochi inegali şi gură murită'
+        'Faţă cu ochi inegali şi gură murită',
+        'afumat',
+        'amețit',
+        'beat',
+        'bețiv',
+        'buimac',
+        'cherchelit',
+        'dus',
+        'ebrietate',
+        'față cherchelită',
+        'gură strâmbă',
+        'luat',
+        'mahmur',
+        'ochi tulburi'
     ],
     '😵': [
-        'Dizzy Face',
+        'Față amețită',
         ':dizzy_face:',
         'Fața ochilor încrucișați',
-        'Feţe ale ochilor pirali'
+        'Feţe ale ochilor pirali',
+        'amețeală',
+        'amețit',
+        'bolnav',
+        'față',
+        'moarte',
+        'mort',
+        'obosit',
+        'ochi în formă de x',
+        'rău',
+        'rupt',
+        'sentiment'
     ],
     '🤯': [
         'Captură de explozie',
         'explozie',
         ':exploding_head:',
         'Asociază explozia',
-        'Față împușcată cu cap de explozie'
+        'Față împușcată cu cap de explozie',
+        'bubuie mintea',
+        'bum',
+        'cap care explodează',
+        'exploda',
+        'mirare',
+        'mirat',
+        'nu se poate',
+        'șoc',
+        'șocat'
     ],
     '🤠': [
         'Pălărie de cowboy',
         ':cowboy_hat_face:',
         'Cowboy',
         'Față de Cowboy',
-        'Față cu pălărie de Cowboy'
+        'Față cu pălărie de Cowboy',
+        'cowgirl',
+        'față',
+        'pălărie',
+        'văcar',
+        'văcăriță'
     ],
     '🥳': [
         'Partajare față',
         ':partying_face:',
         'Față petrecere',
-        'Față cu Corn de petrecere și pălărie de petrecere'
+        'Față cu Corn de petrecere și pălărie de petrecere',
+        'aniversare',
+        'celebrare',
+        'coif',
+        'distracție',
+        'entuziasmat',
+        'față de petrecere',
+        'față petrecăreață',
+        'festiv',
+        'la mulți ani',
+        'lma',
+        'party',
+        'petrecere',
+        'sărbătoare',
+        'sărbătorire',
+        'serba',
+        'serbare',
+        'trompetă',
+        'ura',
+        'vuvuzelă',
+        'zi de naștere'
     ],
     '😎': [
         'Față zâmbitoare cu ochelari de soare',
         ':smiling_face_with_sunglasses:',
         'Grozav',
         'Cei mai buni prieteni reciproci (Snapchat)',
-        'Pahare de soare'
+        'Pahare de soare',
+        'boss',
+        'bro',
+        'chill',
+        'cool',
+        'față',
+        'însorit',
+        'mișto',
+        'mortal',
+        'ochelari',
+        'ochelari de soare',
+        'relaxare',
+        'relaxat',
+        'senin',
+        'soare',
+        'stil',
+        'stilat',
+        'strălucitor',
+        'super',
+        'tare',
+        'zâmbet'
     ],
     '🤓': [
         'Față Nerd',
         ':nerd_face:',
-        'Nerdy'
+        'Nerdy',
+        'deștept',
+        'expert',
+        'față',
+        'față de tocilar',
+        'inteligent',
+        'ochelari',
+        'superdotat',
+        'tocilar'
     ],
     '🧐': [
         'Față cu Monocle',
-        ':face_with_monocle:'
+        ':face_with_monocle:',
+        'aere',
+        'bani',
+        'bogat',
+        'cu clasă',
+        'elegant',
+        'față cu monoclu',
+        'fițe',
+        'fițos',
+        'înțepat',
+        'monoclu'
     ],
     '😕': [
         'Față uzată',
@@ -532,43 +1298,125 @@ emojis_language[lang][2] = {
         '::/:',
         '::S:',
         'Neplutit',
-        'Puzzat'
+        'Puzzat',
+        'confuz',
+        'confuzie',
+        'derută',
+        'derutat',
+        'față',
+        'față confuză',
+        'habar n-am',
+        'hm',
+        'neînțelegere',
+        'nu știu',
+        'nush',
+        'trist',
+        'tristețe'
     ],
     '😟': [
         'Față îngrijorată',
         ':worried_face:',
         '::(:',
         'Trist',
-        'Sadface'
+        'Sadface',
+        'emoții',
+        'emoționat',
+        'față',
+        'grijă',
+        'îngrijorare',
+        'îngrijorat',
+        'mirat',
+        'neliniște',
+        'neliniștit',
+        'stres',
+        'stresat',
+        'supărare',
+        'supărat',
+        'surprins',
+        'tristețe'
     ],
     '🙁': [
         'Față cu înotătoare ușoară',
         ':slightly_frowning_face:',
         '::(:',
-        'Puţin trist'
+        'Puţin trist',
+        'față',
+        'față ușor încruntată',
+        'față ușor tristă',
+        'încruntare',
+        'încruntat',
+        'nehotărâre',
+        'supărare',
+        'supărat',
+        'trist',
+        'tristețe'
     ],
     '☹️': [
         'Față înotătoare',
         ':frowning_face:',
         '::(:',
         'Megafron',
-        'Față de flăcări albă'
+        'Față de flăcări albă',
+        'dezamăgire',
+        'dezamăgit',
+        'față',
+        'față încruntată',
+        'față tristă',
+        'încruntare',
+        'încruntat',
+        'supărare',
+        'supărat',
+        'trist',
+        'tristețe'
     ],
     '😮': [
-        'Wow',
+        'Față cu gura deschisă',
         ':wow:',
         '::O:',
         'O, eu!',
         'Față cu gură deschisă',
         'Deschide gura',
-        'Față surprinsă cu gură deschisă'
+        'Față surprinsă cu gură deschisă',
+        'am uitat',
+        'ce',
+        'doamne ferește',
+        'față',
+        'gură deschisă',
+        'imposibil',
+        'nu cred',
+        'nu pot să cred',
+        'nu se poate',
+        'omg',
+        'poftim',
+        'șocat',
+        'surprins',
+        'surpriză',
+        'uau',
+        'uimire',
+        'uitat',
+        'wow'
     ],
     '😯': [
         'Față drăguță',
         ':husked_face:',
         '::O:',
         'Surpriză',
-        'Față surprinsă'
+        'Față surprinsă',
+        'amuțit',
+        'epic',
+        'față',
+        'față amuțită',
+        'gură deschisă',
+        'împietrit',
+        'încremenit',
+        'înmărmurit',
+        'omg',
+        'șocat',
+        'surprins',
+        'tăcere',
+        'uau',
+        'uimit',
+        'wow'
     ],
     '😲': [
         'Față șocată',
@@ -577,7 +1425,21 @@ emojis_language[lang][2] = {
         'Wow',
         'Față uimită',
         'Față beată',
-        'Față de aspirare'
+        'Față de aspirare',
+        'față',
+        'fugi de aici',
+        'mirare',
+        'mirat',
+        'nu se poate',
+        'omfg',
+        'omg',
+        'șoc',
+        'șocat',
+        'surprins',
+        'uimire',
+        'uimit',
+        'uluire',
+        'wtf'
     ],
     '😳': [
         'Față înroșită',
@@ -586,7 +1448,45 @@ emojis_language[lang][2] = {
         'Față Blushing',
         'Embarrassed',
         'Ruşinaţi',
-        'Față cu ochi Wide Open Eyes'
+        'Față cu ochi Wide Open Eyes',
+        'buimac',
+        'cald',
+        'căldură',
+        'caniculă',
+        'ce',
+        'doamne ferește',
+        'față',
+        'îmbujorat',
+        'îmbujorată',
+        'impresionat',
+        'jenat',
+        'nu-mi vine să cred',
+        'rușinat',
+        'rușine',
+        'stânjenit',
+        'stânjenitor',
+        'uau',
+        'wow'
+    ],
+    '🫪': [
+        'Față distorsionată',
+        ':distorted_face:',
+        'anxiety',
+        'bloated',
+        'panic',
+        'shocked',
+        'surprised',
+        'vulnerable',
+        'anxietate',
+        'balonat',
+        'balonată',
+        'panică',
+        'șocat',
+        'șocată',
+        'suprins',
+        'suprinsă',
+        'vulnerabil',
+        'vulnerabilă'
     ],
     '🥺': [
         'Față plăcută',
@@ -595,27 +1495,90 @@ emojis_language[lang][2] = {
         'Creștere',
         'Ochi lossy',
         'Simp',
-        'Față cu ochi care te rog'
+        'Față cu ochi care te rog',
+        'de ce nu',
+        'față',
+        'față miloagă',
+        'față rugătoare',
+        'implor',
+        'implora',
+        'implorare',
+        'milă',
+        'ochi de cățel',
+        'ochi de cățeluș',
+        'ochi mari',
+        'ruga',
+        'rugă',
+        'te rog',
+        'te rog din suflet',
+        'te rog frumos',
+        'trist',
+        'tristețe'
     ],
     '😦': [
         'Față încruntată cu gură deschisă',
         ':frowning_face_with_open_mouth:',
         ':D::',
-        'Căscat'
+        'Căscat',
+        'ce',
+        'față',
+        'față încruntată cu gura deschisă',
+        'față tristă cu gura deschisă',
+        'gură deschisă',
+        'încruntare',
+        'încruntat',
+        'întristare',
+        'panică',
+        'panicat',
+        'poftim',
+        'spaimă',
+        'speriat',
+        'surprins',
+        'surpriză',
+        'uau',
+        'wow'
     ],
     '😧': [
-        'Anguished Face',
+        'Față angoasată',
         ':anguished_face:',
         ':anguished:',
         ':D::',
-        'Pained Face'
+        'Pained Face',
+        'am uitat',
+        'angoasă',
+        'ce',
+        'față',
+        'înspăimântat',
+        'nefericit',
+        'poftim',
+        'spaimă',
+        'speriat',
+        'stres',
+        'stresat',
+        'suferință',
+        'surprins',
+        'surpriză',
+        'uau',
+        'wow'
     ],
     '😨': [
         'Senzat',
         ':scared:',
         ':D::',
         'Față înfricoșătoare',
-        'Surprins'
+        'Surprins',
+        'față',
+        'față înfricoșată',
+        'frică',
+        'îngrijorare',
+        'îngrijorat',
+        'înspăimântat',
+        'spaimă',
+        'speriat',
+        'sperios',
+        'teamă',
+        'vină',
+        'vinovăție'
     ],
     '😰': [
         'Faţă anxioasă cu transpiraţie',
@@ -623,21 +1586,63 @@ emojis_language[lang][2] = {
         'Față albastră',
         'Față îngrijorată',
         'Față Nervoasă',
-        'Faţă cu gură deschisă şi sudoraţie rece'
+        'Faţă cu gură deschisă şi sudoraţie rece',
+        'albastru',
+        'aoleo',
+        'doamne',
+        'față',
+        'față cu gura deschisă și sudoare rece',
+        'față neliniștită cu sudoare rece',
+        'grăbit',
+        'gură deschisă',
+        'panicat',
+        'rece',
+        'speriat',
+        'stres',
+        'sudoare rece',
+        'transpirație',
+        'trist',
+        'vai'
     ],
     '😥': [
         'Față tristă dar elievizată',
         ':sad_but_relieved_face:',
         '::(:',
         'Dulce sprânceană',
-        'Dezaprobat, dar Relieved Face'
+        'Dezaprobat, dar Relieved Face',
+        'complicat',
+        'dar ușurată',
+        'dezamăgire',
+        'dezamăgit',
+        'față',
+        'față dezamăgită',
+        'față dezamăgită, dar ușurată',
+        'îngrijorare',
+        'îngrijorat',
+        'relaxare',
+        'transpirație',
+        'trist',
+        'ușurare',
+        'ușurat'
     ],
     '😢': [
         'Față plutitoare',
         ':crying_face:',
         '::(:',
         'Plâns',
-        'Rupeţi'
+        'Rupeţi',
+        'dor',
+        'față',
+        'față care plânge',
+        'față cu lacrimi',
+        'față plângând',
+        'groaznic',
+        'lacrimă',
+        'lacrimi',
+        'nefericit',
+        'plânge',
+        'plânset',
+        'tristețe'
     ],
     '😭': [
         'Față plimbătoare',
@@ -645,53 +1650,166 @@ emojis_language[lang][2] = {
         'Bawling',
         'Plâns',
         'Fragmente triste',
-        'Sobbing'
+        'Sobbing',
+        'față',
+        'față care plânge în hohote',
+        'față cu șuvoi de lacrimi',
+        'față plângând zgomotos',
+        'hohote',
+        'lacrimă',
+        'lacrimi',
+        'nefericire',
+        'nefericit',
+        'plâns în hohote',
+        'supărare',
+        'supărat',
+        'suspin',
+        'trist',
+        'tristețe'
     ],
     '😱': [
         'Screeningul feței în frică',
         ':face_screaming_in_fear:',
         'Singura acasă',
         'Ecran',
-        'Față ecran'
+        'Față ecran',
+        'disperare',
+        'epic',
+        'față',
+        'față țipând de frică',
+        'frică',
+        'fricos',
+        'horror',
+        'munch',
+        'șoc',
+        'surprins',
+        'surpriză',
+        'teamă',
+        'teroare',
+        'țipăt',
+        'wow'
     ],
     '😖': [
         'Față confundată',
         ':confounded_face:',
         'Gură colorată',
-        'Față zdrobită'
+        'Față zdrobită',
+        'confuz',
+        'derută',
+        'derutat',
+        'enervare',
+        'enervat',
+        'față',
+        'față derutată',
+        'frustrat',
+        'nervi',
+        'nervos',
+        'sentiment',
+        'supărat',
+        'trist',
+        'zăpăceală'
     ],
     '😣': [
         'Față permeabilă',
         ':persevering_face:',
         'Față fără ieșire',
-        'Ochi crocanti'
+        'Ochi crocanti',
+        'concentrare',
+        'concentrat',
+        'durere de cap',
+        'față',
+        'față de strădanie',
+        'față neajutorată',
+        'față perseverentă',
+        'neajutorare',
+        'neputință',
+        'perseverență',
+        'strădanie'
     ],
     '😞': [
         'Față dezamăgită',
         ':disappointed_face:',
         '::(:',
         'Trist',
-        'Sadface'
+        'Sadface',
+        'deprimare',
+        'deprimat',
+        'dezamăgire',
+        'dezamăgit',
+        'eșec',
+        'față',
+        'față tristețe',
+        'groaznic',
+        'nasol',
+        'nefericit',
+        'rateu',
+        'vină',
+        'vinovăție'
     ],
     '😓': [
         'Retrimite fațeta cu Sweat',
         ':downcast_face_with_sweat:',
         'Muncă grea',
         'Transpiraţie tristă',
-        'Faţă cu sudoraţie rece,'
+        'Faţă cu sudoraţie rece,',
+        'atât mi-a fost',
+        'doamne',
+        'durere de cap',
+        'emoții',
+        'față',
+        'față abătută cu sudoare rece',
+        'față cu sudoare rece',
+        'nu mai aveam mult',
+        'panicat',
+        'rece',
+        'sentiment',
+        'speriat',
+        'sudoare rece',
+        'supărat',
+        'transpirație',
+        'trist'
     ],
     '😩': [
         'Față Weary',
         ':weary_face:',
         'Față Distracție',
-        'Corespondență'
+        'Corespondență',
+        'epuizată',
+        'eșec',
+        'față',
+        'față extenuată',
+        'față obosită',
+        'foame',
+        'înfometat',
+        'nefericit',
+        'nuuu',
+        'oboseală',
+        'obosit',
+        'plâns',
+        'plânset',
+        'rateu',
+        'sentiment',
+        'somnoros',
+        'supărare',
+        'supărat',
+        'trist',
+        'tristețe'
     ],
     '😫': [
         'Față obosită',
         ':tired_face:',
         'Epuizat',
         'Fed Up',
-        'Față Distracție'
+        'Față Distracție',
+        'extenuare',
+        'față',
+        'oboseală',
+        'obosit',
+        'sentiment',
+        'somn',
+        'strănut',
+        'trist',
+        'tristețe'
     ],
     '😤': [
         'Față cu Steam de la Nose',
@@ -700,7 +1818,23 @@ emojis_language[lang][2] = {
         'Frustrat',
         'Față proastă',
         'Steamuri',
-        'Îmbrățișare cu o față furie'
+        'Îmbrățișare cu o față furie',
+        'aburi',
+        'enervare',
+        'față',
+        'față care scoate fum pe nări',
+        'fum',
+        'furie',
+        'furios',
+        'nări',
+        'nefericit',
+        'nervi',
+        'nervos',
+        'sentiment',
+        'supărare',
+        'supărat',
+        'triumf',
+        'victorie'
     ],
     '😡': [
         'Față de ieșire',
@@ -710,13 +1844,44 @@ emojis_language[lang][2] = {
         'Față impară',
         'Față proastă',
         'Față roșie',
-        ':red:'
+        ':red:',
+        'bosumflare',
+        'enervare',
+        'față',
+        'față bosumflată',
+        'față îmbufnată',
+        'față supărată',
+        'furie',
+        'furios',
+        'nefericire',
+        'nefericit',
+        'roșu',
+        'sentiment',
+        'supărare',
+        'supărat'
     ],
     '😠': [
         'Față furioasă',
         ':angry_face:',
         'Furioasă',
-        'Față impară'
+        'Față impară',
+        'enervare',
+        'față',
+        'față nervoasă',
+        'față supărată',
+        'frustrare',
+        'frustrat',
+        'furie',
+        'înfuriat',
+        'nefericire',
+        'nefericit',
+        'nervi',
+        'nervos',
+        'sentiment',
+        'supărare',
+        'supărat',
+        'vină',
+        'vinovăție'
     ],
     '🤬': [
         'Umflare',
@@ -729,21 +1894,68 @@ emojis_language[lang][2] = {
         'Grawlix',
         'Faţă cu simboluri în gură',
         'Faţă gravă cu gura simbolurilor',
-        ':red:'
+        ':red:',
+        'cenzurat',
+        'enervat',
+        'față cenzurată',
+        'față cu simboluri la gură',
+        'înjurătură',
+        'înjurături',
+        'nervos',
+        'supărat',
+        'vorbit urât'
     ],
     '🥲': [
         'Față zâmbitoare cu ureche',
-        ':smiling_face_with_tear:'
+        ':smiling_face_with_tear:',
+        'atins',
+        'bucurie',
+        'durere',
+        'emoție',
+        'față zâmbind cu lacrimă',
+        'fericire',
+        'lacrimă',
+        'mândrie',
+        'mândru',
+        'recunoscător',
+        'recunoștință',
+        'sentiment',
+        'smiley',
+        'ușurat',
+        'zâmbet',
+        'zâmbind ușor'
     ],
     '😮‍💨': [
         'Exhalarea feței',
         ':face_exhaling:',
-        'Ridicat'
+        'Ridicat',
+        'emoție',
+        'epuizat',
+        'expirare',
+        'față care expiră',
+        'fluierat',
+        'oftat',
+        'răsuflare',
+        'respirație',
+        'smiley',
+        'șoptit',
+        'suflu',
+        'ușurare'
     ],
     '😵‍💫': [
         'Faţă cu ochi Spirali',
         ':face_with_spiral_eyes:',
-        'Dizzy Face'
+        'Dizzy Face',
+        'amețeală',
+        'amețit',
+        'emoție',
+        'față cu ochi în spirală',
+        'hipnotizat',
+        'omg',
+        'problemă',
+        'smiley',
+        'spirală',
+        'uau'
     ],
     '😶‍🌫️': [
         'Față în nori',
@@ -751,23 +1963,62 @@ emojis_language[lang][2] = {
         ':face_in_clouds:',
         'Brain Fog',
         'Uitator',
-        'Labirint'
+        'Labirint',
+        'absent',
+        'capul în nori',
+        'față în ceață'
     ],
     '🥸': [
         'Față deghizată',
-        ':disguised_face:'
+        ':disguised_face:',
+        'deghizare',
+        'față',
+        'incognito',
+        'mustață',
+        'nas',
+        'ochelari',
+        'persoană',
+        'smiley',
+        'spion',
+        'sprâncene'
     ],
     '🫠': [
         'Topirea feței',
-        ':melting_face:'
+        ':melting_face:',
+        'căldură',
+        'caniculă',
+        'dispariție',
+        'dizolvare',
+        'față care se topește',
+        'fierbinte',
+        'lichid',
+        'topire'
     ],
     '🫢': [
         'Faţă cu Open Eyes şi Mână pe gură',
-        ':face_with_open_eyes_and_hand_over_mouth:'
+        ':face_with_open_eyes_and_hand_over_mouth:',
+        'față cu ochii deschiși și palma la gură',
+        'față șocată',
+        'sperietură',
+        'stânjeneală',
+        'stupefacție',
+        'surpriză',
+        'uimire',
+        'uluire'
     ],
     '🫣': [
         'Faţă cu ochi de Peeking',
-        ':face_with_peeking_eye:'
+        ':face_with_peeking_eye:',
+        'captivat',
+        'cu coada ochiului',
+        'față care trage cu ochiul',
+        'față stânjenită',
+        'fermecat',
+        'jena',
+        'pe furiș',
+        'stânjeni',
+        'trage cu ochiul',
+        'zgâi'
     ],
     '🫡': [
         'Față de salt',
@@ -775,32 +2026,106 @@ emojis_language[lang][2] = {
         'Militar',
         'Armata',
         'RAF',
-        'Marină'
+        'Marină',
+        'da',
+        'doamnă',
+        'domnule',
+        'față care salută',
+        'noroc',
+        'OK',
+        'respect',
+        'să trăiți',
+        'salut'
     ],
     '🫥': [
         'Față linie punctată',
         ':dotted_line_face:',
-        ':transparent:'
+        ':transparent:',
+        'ascuns',
+        'depresie',
+        'dispariție',
+        'față cu contur punctat',
+        'față introvertită',
+        'introvert',
+        'invizibil'
     ],
     '🫤': [
         'Faţă cu gură diagonală',
-        ':face_with_diagonal_mouth:'
+        ':face_with_diagonal_mouth:',
+        'confuz',
+        'confuzie',
+        'dezamăgire',
+        'dezamăgit',
+        'dubii',
+        'față cu gura pe diagonală',
+        'frustrare',
+        'meh',
+        'nesigur',
+        'nesiguranță',
+        'sceptic'
     ],
     '🥹': [
         'Faţă ţinându-se de spate rupte',
-        ':face_holding_back_tears:'
+        ':face_holding_back_tears:',
+        'față cu lacrimi în ochi',
+        'lacrimi în ochi',
+        'mândrie',
+        'plâns',
+        'recunoștință',
+        'rezistență',
+        'sentimente',
+        'supărare',
+        'tristețe'
     ],
     '🫨': [
-        'Shaking Face',
-        ':shaking_face:'
+        'Față zgâlțâită',
+        ':shaking_face:',
+        'cutremur',
+        'față',
+        'șoc',
+        'surpriză',
+        'vibrație',
+        'zgâlțâit'
     ],
     '🙂‍↔️': [
-        'Head Shaking Horizontally',
-        ':head_shaking_horizontally:'
+        'Cap care se clatină pe orizontală',
+        ':head_shaking_horizontally:',
+        'cap clătinându-se orizontal',
+        'clătinat din cap',
+        'dând din cap a negație',
+        'negativ',
+        'nu'
     ],
     '🙂‍↕️': [
-        'Head Shaking Vertically',
-        ':head_shaking_vertically:'
+        'Cap care se clatină pe verticală',
+        ':head_shaking_vertically:',
+        'afirmativ',
+        'cap clătinându-se vertical',
+        'clătinat din cap',
+        'da',
+        'dând din cap afirmativ'
+    ],
+    '🫩': [
+        'Față cu cearcăne',
+        ':face_with_bags_under_eyes:',
+        'bags',
+        'bored',
+        'exhausted',
+        'eyes',
+        'face',
+        'fatigued',
+        'late',
+        'sleepy',
+        'tired',
+        'weary',
+        'adormit',
+        'epuizare',
+        'epuizat',
+        'extenuare',
+        'extenuat',
+        'față cu pungi sub ochi',
+        'oboseală',
+        'obosit'
     ],
     '😈': [
         'Față zâmbitoare cu cornuri',
@@ -810,7 +2135,18 @@ emojis_language[lang][2] = {
         'Diavol fericit',
         'Diavol Violet',
         'Diavol Roșu',
-        ':purple:'
+        ':purple:',
+        'basm',
+        'coarne',
+        'diabolic',
+        'fantezie',
+        'față',
+        'față care zâmbește cu coarne',
+        'față zâmbitoare cu coarne',
+        'față zâmbitoare încornorată',
+        'încornorat',
+        'răutăcios',
+        'zâmbet'
     ],
     '👿': [
         'Față furioasă cu cornuri',
@@ -821,44 +2157,124 @@ emojis_language[lang][2] = {
         'Goblin violet',
         'Diavol trist',
         'Imp',
-        ':purple:'
+        ':purple:',
+        'basm',
+        'coarne',
+        'demon',
+        'drac',
+        'drăcușor',
+        'fantastic',
+        'fantezie',
+        'față',
+        'față mânioasă încornorată',
+        'față supărată cu coarne',
+        'răutăcios'
     ],
     '🤡': [
         'Față clovn',
         ':clown_face:',
         'Cuptor Creepy',
         'Mormântul malefic',
-        'Clen înfricoșător'
+        'Clen înfricoșător',
+        'arlechin',
+        'claun',
+        'clovn',
+        'față',
+        'față de clovn'
     ],
     '👽': [
         'Extraterestru',
         ':alien:',
-        'ET'
+        'ET',
+        'basm',
+        'cap',
+        'creatură',
+        'fantezie',
+        'farfurie zburătoare',
+        'față',
+        'marțian',
+        'monstru',
+        'ozn',
+        'poveste',
+        'skrillex',
+        'spațiu'
     ],
     '👾': [
         'Monstru Străin',
         ':alien_monster:',
         'Invadatorul de Spațiu',
-        'Monstru joc video'
+        'Monstru joc video',
+        '8 bit',
+        'basm',
+        'creatură',
+        'extraterestru',
+        'fantezie',
+        'față',
+        'gamer',
+        'invadator spațial',
+        'joc',
+        'jocuri',
+        'monstru',
+        'ozn',
+        'pixelat',
+        'poveste',
+        'space invader',
+        'spațiu'
     ],
     '🤖': [
         'Robot',
         ':robot:',
-        'Față Robot'
+        'Față Robot',
+        'cap',
+        'cap de robot',
+        'față',
+        'față de robot',
+        'monstru'
     ],
     '👹': [
-        'Ogre',
+        'Căpcăun',
         ':ogre:',
         'Față Mască',
         'Oni',
         'Monstru Roșu',
         'Ogri japonezi',
-        ':red:'
+        ':red:',
+        'basm',
+        'creatură',
+        'demon',
+        'diavol',
+        'drac',
+        'fantezie',
+        'față',
+        'înfricoșător',
+        'înspăimântător',
+        'japonez',
+        'mască',
+        'monstru',
+        'noh',
+        'poveste',
+        'teatru'
     ],
     '👻': [
         'Fantomă',
         ':ghost:',
-        'Halloween'
+        'Halloween',
+        'bântui',
+        'basm',
+        'bau',
+        'creatură',
+        'entuziasm',
+        'entuziast',
+        'fantezie',
+        'față',
+        'fericire',
+        'fericit',
+        'glumeț',
+        'înspăimântător',
+        'monstru',
+        'poveste',
+        'spaimă',
+        'stafie'
     ],
     '🗣️': [
         'Șef de vorbire',
@@ -867,7 +2283,15 @@ emojis_language[lang][2] = {
         'Lovitură',
         'Tragere',
         'Cap în Silhouette',
-        ':blue:'
+        ':blue:',
+        'cap',
+        'față',
+        'profil',
+        'siluetă',
+        'vorbește',
+        'vorbi',
+        'vorbire',
+        'vorbitor'
     ],
     '👤': [
         'Gust în Silhouette',
@@ -876,12 +2300,25 @@ emojis_language[lang][2] = {
         'Silhouette',
         'Utilizator',
         'Siluetă de Persoană',
-        ':blue:'
+        ':blue:',
+        'bust',
+        'mister',
+        'misterios',
+        'siluetă'
     ],
     '🫂': [
         'Oameni care se cufundă',
         ':people_hugging:',
-        ':blue:'
+        ':blue:',
+        'adio',
+        'îmbrățișare',
+        'iubire',
+        'la revedere',
+        'mulțumesc',
+        'persoană',
+        'persoane îmbrățișate',
+        'prietenie',
+        'salut'
     ],
     '👥': [
         'Gusturi în Silhouette',
@@ -890,7 +2327,14 @@ emojis_language[lang][2] = {
         'Silhouettes',
         'Utilizatori',
         'Siluete a două persoane',
-        ':blue:'
+        ':blue:',
+        'amici',
+        'bust',
+        'oameni',
+        'prieten',
+        'siluetă',
+        'siluete busturi',
+        'toată lumea'
     ]
 };
 /*people*/
@@ -898,33 +2342,82 @@ emojis_language[lang][3] = {
     '👶{{skin_tone}}': [
         'Copil',
         ':baby:',
-        'Copil',
-        'Copii'
+        'Copii',
+        'bebe',
+        'bebeluș',
+        'bebeluși',
+        'copilaș',
+        'însărcinată',
+        'mic',
+        'nou-născut',
+        'prunc',
+        'sugar',
+        'tânăr'
     ],
     '🧒{{skin_tone}}': [
         'Copil',
         ':child:',
-        'Copil neutru din sex'
+        'Copil neutru din sex',
+        'neutru',
+        'tânăr'
     ],
     '👧{{skin_tone}}': [
         'Fata',
         ':girl:',
-        ':woman:'
+        ':woman:',
+        'breton',
+        'codițe',
+        'copil',
+        'fată',
+        'Fecioară',
+        'fetișcană',
+        'fiică',
+        'persoană',
+        'puștoaică',
+        'tânără',
+        'tinerețe',
+        'zodiac'
+    ],
+    '👦{{skin_tone}}': [
+        'Băiat',
+        ':boy:',
+        ':man:',
+        'bright-eyed',
+        'child',
+        'grandson',
+        'kid',
+        'son',
+        'young',
+        'younger',
+        'băiețandru',
+        'copil',
+        'flăcăiandru',
+        'mic',
+        'persoană',
+        'puștan',
+        'puști',
+        'tânăr'
     ],
     '🧑{{skin_tone}}': [
         'Persoană',
         ':person:',
         'Adulţi neutri din sex',
         'Adulţi',
-        ':person:'
+        'adult',
+        'neutru'
     ],
     '🧔{{skin_tone}}': [
-        'Person: Beard',
+        'Bărbat cu barbă',
         ':person_beard:',
         'Beard',
         'Bearded Person',
-        'Bearded Person',
-        ':person:'
+        ':person:',
+        'barbă',
+        'bărbat',
+        'bărbos',
+        'păros',
+        'persoană',
+        'persoană cu barbă'
     ],
     '🧑{{skin_tone}}‍🦰': [
         'Persoană: Păr Roșu',
@@ -932,38 +2425,65 @@ emojis_language[lang][3] = {
         'Persoană ginger',
         'Roșu persoană',
         'Persoană cu Păr Roșu',
-        ':person:'
+        ':person:',
+        'adult',
+        'neutru',
+        'păr roșcat',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🦱': [
         'Persoană: Păr Curly',
         ':person_curly_hair:',
         'Persoană cu Păr Cursiv',
-        ':person:'
+        ':person:',
+        'adult',
+        'neutru',
+        'păr creț',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🦳': [
         'Persoană: Păr alb',
         ':person_white_hair:',
         'Persoană cu păr gri',
-        ':person:'
+        ':person:',
+        'adult',
+        'neutru',
+        'păr alb',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🦲': [
         'Persoană: Bald',
         ':person_bald:',
         'Persoană fără păr',
-        ':person:'
+        ':person:',
+        'adult',
+        'chelie',
+        'neutru',
+        'persoană'
     ],
     '👱{{skin_tone}}': [
         'Persoană: Păr de fierar',
         ':person_blond_hair:',
         'Persoană cu Păr Blonde',
-        ':person:'
+        ':person:',
+        'blond',
+        'față',
+        'om',
+        'păr',
+        'persoană',
+        'persoană blondă',
+        'persoană cu păr blond'
     ],
     '👨{{skin_tone}}': [
         'Om',
         ':man:',
         'Bărbat',
         'Om de mana',
-        ':man:'
+        'adult',
+        'amic',
+        'băiat',
+        'bro',
+        'prieten'
     ],
     '🧔{{skin_tone}}‍♂️': [
         'Bărbat: Urș',
@@ -971,7 +2491,10 @@ emojis_language[lang][3] = {
         'Urș',
         'Bearded Man',
         'Persoană lezată',
-        ':man:'
+        ':man:',
+        'barbă',
+        'bărbat',
+        'bărbat: barbă'
     ],
     '👨{{skin_tone}}‍🦰': [
         'Bărbat: Păr roșu',
@@ -979,46 +2502,86 @@ emojis_language[lang][3] = {
         'Om de ginger',
         'Man Redhead',
         'Om cu Păr Roșu',
-        ':man:'
+        ':man:',
+        'adult',
+        'amic',
+        'băiat',
+        'bărbat',
+        'bro',
+        'păr roșcat',
+        'prieten'
     ],
     '👨{{skin_tone}}‍🦱': [
         'Bărbat: Păr Curly',
         ':man_curly_hair:',
         'Om cu Păr Cursiv',
-        ':man:'
+        ':man:',
+        'adult',
+        'amic',
+        'băiat',
+        'bărbat',
+        'bro',
+        'păr creț',
+        'prieten'
     ],
     '👨{{skin_tone}}‍🦳': [
         'Bărbat: Păr alb',
         ':man_white_hair:',
         'Om cu păr gri',
-        ':man:'
+        ':man:',
+        'adult',
+        'amic',
+        'băiat',
+        'bărbat',
+        'bro',
+        'păr alb',
+        'prieten'
     ],
     '👨{{skin_tone}}‍🦲': [
         'Bărbat: Bald',
         ':man_bald:',
         'Om fără păr',
-        ':man:'
+        ':man:',
+        'adult',
+        'amic',
+        'băiat',
+        'bărbat',
+        'bro',
+        'chelie',
+        'prieten'
     ],
     '👱{{skin_tone}}‍♂️': [
         'Bărbat: Păr de fierbinte',
         ':man_blond_hair:',
         'Om cu Păr Blonde',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat cu păr blond',
+        'blond',
+        'păr'
     ],
     '👩{{skin_tone}}': [
         'Femeie',
         ':woman:',
-        'Femeie',
         'Doamna',
         'Femeie galbenă',
-        ':woman:'
+        'adultă',
+        'blondă',
+        'blondină',
+        'coafură',
+        'doamnă',
+        'tunosare',
+        'tunsoare'
     ],
     '🧔{{skin_tone}}‍♀️': [
         'Femeia: Urs',
         ':woman_beard:',
         'Urș',
         'Femeie Bearded',
-        ':woman:'
+        ':woman:',
+        'barbă',
+        'femeie',
+        'femeie: barbă'
     ],
     '👩{{skin_tone}}‍🦰': [
         'Femeia: Păr Roșu',
@@ -1026,31 +2589,71 @@ emojis_language[lang][3] = {
         'Femeie Ginger',
         'Woman Redhead',
         'Femeie cu Păr Roșu',
-        ':woman:'
+        ':woman:',
+        'adultă',
+        'blondă',
+        'blondină',
+        'coafură',
+        'doamnă',
+        'femeie',
+        'păr roșcat',
+        'tunosare',
+        'tunsoare'
     ],
     '👩{{skin_tone}}‍🦱': [
         'Femeia: Păr cursiv',
         ':woman_curly_hair:',
         'Femeie cu Păr Cursiv',
-        ':woman:'
+        ':woman:',
+        'adultă',
+        'blondă',
+        'blondină',
+        'coafură',
+        'doamnă',
+        'femeie',
+        'păr creț',
+        'tunosare',
+        'tunsoare'
     ],
     '👩{{skin_tone}}‍🦳': [
         'Femeia: Păr alb',
         ':woman_white_hair:',
         'Femeie cu păr gri',
-        ':woman:'
+        ':woman:',
+        'adultă',
+        'blondă',
+        'blondină',
+        'coafură',
+        'doamnă',
+        'femeie',
+        'păr alb',
+        'tunosare',
+        'tunsoare'
     ],
     '👩{{skin_tone}}‍🦲': [
         'Femeia: Bald',
         ':woman_bald:',
         'Femeie fără păr',
-        ':woman:'
+        ':woman:',
+        'adultă',
+        'blondă',
+        'blondină',
+        'chelie',
+        'coafură',
+        'doamnă',
+        'femeie',
+        'tunosare',
+        'tunsoare'
     ],
     '👱{{skin_tone}}‍♀️': [
         'Femeia: Păr de fierbinte',
         ':woman_blond_hair:',
         'Femeie cu Păr Blonde',
-        ':woman:'
+        ':woman:',
+        'blondă',
+        'femeie',
+        'femeie cu păr blond',
+        'păr'
     ],
     '👴{{skin_tone}}': [
         'Om mai mare',
@@ -1059,7 +2662,16 @@ emojis_language[lang][3] = {
         'Persoane vârstnice',
         'Grandpa',
         'Om Vechi',
-        ':man:'
+        ':man:',
+        'adult',
+        'bărbat',
+        'bătrân',
+        'bunic',
+        'chel',
+        'chelie',
+        'în vârstă',
+        'inteligență',
+        'pensionar'
     ],
     '👵{{skin_tone}}': [
         'Femeie în vârstă',
@@ -1070,47 +2682,98 @@ emojis_language[lang][3] = {
         'Nan',
         'Doamna veche',
         'Femeie Veche',
-        ':woman:'
+        ':woman:',
+        'adultă',
+        'bătrână',
+        'blond',
+        'blondină',
+        'bunică',
+        'bunicuță',
+        'coc',
+        'doamnă',
+        'femeie',
+        'inteligență',
+        'pensionară'
     ],
     '🧓{{skin_tone}}': [
         'Persoana în vârstă',
         ':older_person:',
         ':older:',
         'Sexul neutru pentru adulţi vârstnici',
-        ':person:'
+        ':person:',
+        'adult',
+        'bătrân',
+        'în vârstă',
+        'neutru',
+        'pensionar',
+        'persoană în vârstă',
+        'vârstnic'
     ],
     '👼{{skin_tone}}': [
-        'Baby Angel',
+        'Bebeluș îngeraș',
         ':baby_angel:',
         'Înger',
         'Cherub',
         'Cupid',
-        'Putto'
+        'Putto',
+        'aripi',
+        'aură',
+        'aureolă',
+        'basm',
+        'bebeluș',
+        'biserică',
+        'copil',
+        'fantezie',
+        'față',
+        'îngeraș',
+        'poveste'
     ],
     '🎅{{skin_tone}}': [
-        'Santa Claus',
+        'Moș Crăciun',
         ':santa_claus:',
         'Saint Nicholas',
         'Sinterklaas',
         'Father Christmas',
-        ':man:'
+        ':man:',
+        'basm',
+        'crăciun',
+        'moș',
+        'moș gerilă',
+        'moșul',
+        'poveste',
+        'sărbătoare'
     ],
     '🤶{{skin_tone}}': [
-        'Mrs Claus',
+        'Doamna Crăciun',
         ':mrs_claus:',
         'Mother Christmas',
-        ':woman:'
+        ':woman:',
+        'Crăciun',
+        'crăciuniță',
+        'doamna',
+        'mamă',
+        'sărbătoare'
     ],
     '🧑{{skin_tone}}‍🎄': [
-        'Mx Claus',
+        'Crăciun',
         ':mx_clause:',
         'Craciun persoana',
-        ':person:'
+        ':person:',
+        'căciulă',
+        'Crăciuniță',
+        'iarnă',
+        'Moș Crăciun',
+        'poveste',
+        'sărbătoare'
     ],
     '🤴{{skin_tone}}': [
         'Prințul',
         ':price:',
-        ':man:'
+        ':man:',
+        'principe',
+        'prinț',
+        'regal',
+        'rege'
     ],
     '👸{{skin_tone}}': [
         'Prințesa',
@@ -1118,12 +2781,24 @@ emojis_language[lang][3] = {
         'Fata Blonde',
         'Fata cu Coroana',
         'Fata cu Tiara',
-        ':woman:'
+        ':woman:',
+        'basm',
+        'coroană',
+        'fantezie',
+        'fată',
+        'poveste',
+        'prințesă',
+        'regină'
     ],
     '🫅{{skin_tone}}': [
         'Persoană cu Coroană',
         ':person_with_crown:',
-        ':person:'
+        ':person:',
+        'monarh',
+        'monarhie',
+        'nobil',
+        'regal',
+        'regalitate'
     ],
     '👳{{skin_tone}}‍♂️': [
         'Om cu turban',
@@ -1133,7 +2808,9 @@ emojis_language[lang][3] = {
         'Musulman',
         'Sikh',
         'Turban',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat cu turban'
     ],
     '👳{{skin_tone}}‍♀️': [
         'Turban de îmbrăcăminte Woman',
@@ -1143,7 +2820,9 @@ emojis_language[lang][3] = {
         'Musulman',
         'Sikh',
         'Turban',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie cu turban'
     ],
     '👳{{skin_tone}}': [
         'Persoana care poartă turban',
@@ -1153,7 +2832,9 @@ emojis_language[lang][3] = {
         'Musulman',
         'Sikh',
         'Turban',
-        ':person:'
+        ':person:',
+        'persoană',
+        'persoană cu turban'
     ],
     '👲{{skin_tone}}': [
         'Persoană cu Skullcap',
@@ -1161,32 +2842,55 @@ emojis_language[lang][3] = {
         'Om asiatic',
         'Om cu Cap Chinez',
         'Om cu Gua Pi Mao',
-        ':person:'
+        ':person:',
+        'bărbat',
+        'bărbat cu bonetă chinezească',
+        'bărbat cu căciulă chinezească',
+        'bărbat cu pălărie chinezească',
+        'bonetă',
+        'căciulă',
+        'china',
+        'gua pi mao',
+        'pălărie'
     ],
     '🧕{{skin_tone}}': [
         'Femeie cu vălul',
         ':woman_with_headscarf:',
         'Hijab',
         'Persoană cu văl',
-        ':woman:'
+        ':woman:',
+        'bandană',
+        'batic',
+        'broboadă',
+        'femeie cu batic',
+        'femeie cu capul acoperit de o eșarfă',
+        'femeie cu năframă',
+        'năframă',
+        'tichel'
     ],
     '🤵{{skin_tone}}‍♀️': [
-        'Man în Tuxedo',
-        ':man_in_tuxedo:',
-        ':tuxedo:',
-        'Groom',
-        'Om în Suit',
-        'Nuntă',
-        ':man:'
-    ],
-    '🤵{{skin_tone}}‍♂️': [
         'Femeie în Tuxedo',
         ':woman_in_tuxedo:',
         ':tuxedo:',
         'Groom',
         'Femeie în Costuri',
         'Nuntă',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie în smoching',
+        'smoching'
+    ],
+    '🤵{{skin_tone}}‍♂️': [
+        'Man în Tuxedo',
+        ':man_in_tuxedo:',
+        ':tuxedo:',
+        'Groom',
+        'Om în Suit',
+        'Nuntă',
+        ':man:',
+        'bărbat',
+        'bărbat în smoching',
+        'smoching'
     ],
     '🤵{{skin_tone}}': [
         'Persoana din Tuxedo',
@@ -1195,7 +2899,19 @@ emojis_language[lang][3] = {
         'Groom',
         'Persoană în Suit',
         'Nuntă',
-        ':person:'
+        ':person:',
+        'bărbat',
+        'bărbat în frac',
+        'bărbat la costum',
+        'costum',
+        'frac',
+        'ginere',
+        'mire',
+        'patru ace',
+        'persoană',
+        'persoană în smoching',
+        'smoching',
+        'smoking'
     ],
     '👰{{skin_tone}}‍♂️': [
         'Man cu Veil',
@@ -1204,7 +2920,10 @@ emojis_language[lang][3] = {
         'Nuntă',
         'Bridegroom',
         'Căsătorie',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat cu voal',
+        'voal'
     ],
     '👰{{skin_tone}}‍♀️': [
         'Femeie cu Veil',
@@ -1214,7 +2933,10 @@ emojis_language[lang][3] = {
         'Mireasa',
         'Mireasa cu Veil',
         'Căsătorie',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie cu voal',
+        'voal'
     ],
     '👰{{skin_tone}}': [
         'Persoana cu Veil',
@@ -1222,36 +2944,91 @@ emojis_language[lang][3] = {
         ':veil:',
         'Nuntă',
         'Căsătorie',
-        ':person:'
+        ':person:',
+        'femeie',
+        'mireasă',
+        'mireasă cu voal',
+        'persoană',
+        'persoană cu voal',
+        'voal'
     ],
     '👨{{skin_tone}}‍🍼': [
         'Baby Hrănire Om',
         ':man_feeding_baby:',
         ':feeding_baby:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat hrănind un bebeluș',
+        'bebeluș',
+        'biberon',
+        'bonă',
+        'hrănire',
+        'îngrijire',
+        'iubire',
+        'nou‑născut',
+        'persoană',
+        'tată'
     ],
     '👩{{skin_tone}}‍🍼': [
         'Copil de hrănire Femeie',
         ':woman_feeding_baby:',
         ':feeding_baby:',
-        ':woman:'
+        ':woman:',
+        'alăptare',
+        'bebeluș',
+        'biberon',
+        'bonă',
+        'femeie',
+        'femeie hrănind un bebeluș',
+        'hrănire',
+        'îngrijire',
+        'iubire',
+        'mamă',
+        'nou‑născut',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🍼': [
         'Copii care hrănesc persoana',
         ':person_feeding_baby:',
         ':feeding_baby:',
-        ':person:'
+        ':person:',
+        'alăptare',
+        'bărbat',
+        'bebeluș',
+        'biberon',
+        'bonă',
+        'femeie',
+        'hrănire',
+        'îngrijire',
+        'mama',
+        'nou‑născut',
+        'persoană',
+        'persoană hrănind un bebeluș',
+        'tata'
     ],
-    '🥷': [
+    '🥷{{skin_tone}}': [
         'Ninja',
-        ':ninja:'
+        ':ninja:',
+        'asasin',
+        'ascuns',
+        'invizibil',
+        'luptător',
+        'persoană',
+        'războinic',
+        'secret'
     ],
     '🫃{{skin_tone}}': [
         'Om însărcinat/ă',
         ':pregnant_man:',
         ':pregnant:',
         'Sarcina',
-        ':man:'
+        ':man:',
+        'balonat',
+        'bărbat însărcinat',
+        'burtă',
+        'gravid',
+        'însărcinat',
+        'umflat'
     ],
     '🤰{{skin_tone}}': [
         'Femeia însărcinată',
@@ -1259,56 +3036,116 @@ emojis_language[lang][3] = {
         ':pregnant:',
         'Sarcina',
         'Doamna însărcinată',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'gravidă',
+        'însărcinată',
+        'persoană'
     ],
     '🫄{{skin_tone}}': [
         'Persoana însărcinată',
         ':pregnant_person:',
         ':pregnant:',
         'Sarcina',
-        ':person:'
+        ':person:',
+        'balonat',
+        'balonată',
+        'burtă',
+        'gravidă',
+        'însărcinat',
+        'persoană însărcinată',
+        'umflat',
+        'umflată'
     ],
     '🤱{{skin_tone}}': [
-        'Breast-Feeding',
+        'Alăptare la sân',
         ':breast-feeding:',
         ':breast_feeding:',
-        'Breastfeeding'
+        'Breastfeeding',
+        'alăptare',
+        'bebeluș',
+        'copil',
+        'mamă',
+        'piept',
+        'sân'
     ],
     '🦸{{skin_tone}}‍♂️': [
         'Superero Om',
         ':man_superhero:',
         ':superhero:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bun',
+        'erou',
+        'supererou bărbat',
+        'superputere'
     ],
     '🦸{{skin_tone}}‍♀️': [
         'Superero Woman',
         ':woman_superhero:',
         ':superhero:',
-        ':woman:'
+        ':woman:',
+        'bună',
+        'eroină',
+        'erou',
+        'femeie',
+        'supererou femeie',
+        'superputere'
     ],
     '🦸{{skin_tone}}': [
         'Persoană Superhero',
         ':person_superhero:',
         ':superhero:',
-        ':person:'
+        ':person:',
+        'bine',
+        'bun',
+        'eroină',
+        'erou',
+        'supereroină',
+        'supererou',
+        'superputere',
+        'superputeri'
     ],
     '🦹{{skin_tone}}‍♂️': [
         'Om Supervillain',
         ':man_supervillain:',
         ':supervillain:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'criminal',
+        'malefic',
+        'super-ticălos bărbat',
+        'superputere',
+        'ticălos'
     ],
     '🦹{{skin_tone}}‍♀️': [
         'Supervillain Woman',
         ':woman_supervillain:',
         ':supervillain:',
-        ':woman:'
+        ':woman:',
+        'criminală',
+        'femeie',
+        'malefică',
+        'super-ticălos femeie',
+        'superputere',
+        'ticăloasă'
     ],
     '🦹{{skin_tone}}': [
         'Persoana Supervillain',
         ':person_supervillain:',
         ':supervillain:',
-        ':person:'
+        ':person:',
+        'criminal',
+        'forțele răului',
+        'infractor',
+        'malefic',
+        'personaj negativ',
+        'rău',
+        'super-putere',
+        'super-puteri',
+        'super-ticălos',
+        'superputere',
+        'ticălos'
     ],
     '🧙{{skin_tone}}‍♂️': [
         'Masă de bărbat',
@@ -1316,7 +3153,10 @@ emojis_language[lang][3] = {
         ':mage:',
         'Sorcerer',
         'Vrăjitor',
-        ':man:'
+        ':man:',
+        'bărbat mag',
+        'magician',
+        'vraci'
     ],
     '🧙{{skin_tone}}‍♀️': [
         'Masă Femeie',
@@ -1324,59 +3164,91 @@ emojis_language[lang][3] = {
         ':mage:',
         'Vrăjitor',
         'Scuze',
-        'Vrăjitor',
-        ':woman:'
+        ':woman:',
+        'femeie mag',
+        'magiciană',
+        'vrăjitoare'
     ],
     '🧙{{skin_tone}}': [
         'Masă Persoană',
         ':person_mage:',
         ':mage:',
         'Vrăjitor',
-        ':mage:',
-        ':person:'
+        ':person:',
+        'mag',
+        'magician',
+        'vraci'
     ],
     '🧚{{skin_tone}}‍♂️': [
         'Lapte de Mană',
         ':man_fairy:',
         ':fairy:',
-        ':man:'
+        ':man:',
+        'bărbat zână',
+        'Oberon',
+        'Puck'
     ],
     '🧚{{skin_tone}}‍♀️': [
         'Pastă de Femei',
         ':woman_fairy:',
         ':fairy:',
-        ':woman:'
+        ':woman:',
+        'femeie zână',
+        'Titania'
     ],
     '🧚{{skin_tone}}': [
         'Persoana din lapte',
         ':person_fairy:',
         ':fairy:',
-        ':person:'
+        ':person:',
+        'aripi',
+        'basm',
+        'fantezie',
+        'mit',
+        'Oberon',
+        'poveste',
+        'Puck',
+        'Titania',
+        'zână'
     ],
     '🧛{{skin_tone}}‍♂️': [
         'Vampir om',
         ':man_vampire:',
         ':vampire:',
         'Draculă',
-        ':man:'
+        ':man:',
+        'bărbat vampir',
+        'Dracula',
+        'strigoi'
     ],
     '🧛{{skin_tone}}‍♀️': [
         'Vampir Woman',
         ':woman_vampire:',
         ':vampire:',
-        ':woman:'
+        ':woman:',
+        'femeie vampir',
+        'strigoaie'
     ],
     '🧛{{skin_tone}}': [
         'Persoana Vampir',
         ':person_vampire:',
         ':vampire:',
-        ':person:'
+        ':person:',
+        'colți',
+        'costum',
+        'Dracula',
+        'halloween',
+        'sânge',
+        'strigoi',
+        'supranatural',
+        'vampir'
     ],
     '🧜{{skin_tone}}‍♂️': [
-        'Merman',
+        'Bărbat sirenă',
         ':merman:',
         'Merboy',
-        ':man:'
+        ':man:',
+        'Triton'
     ],
     '🧜{{skin_tone}}‍♀️': [
         'Sirenă',
@@ -1385,47 +3257,69 @@ emojis_language[lang][3] = {
         ':woman:'
     ],
     '🧜{{skin_tone}}': [
-        'Merperson',
+        'Persoană sirenă',
         ':merperson:',
-        ':person:'
+        ':person:',
+        'basm',
+        'coadă',
+        'creatură marină',
+        'folclor',
+        'poveste',
+        'sirenă',
+        'sirene',
+        'sub apă'
     ],
     '🧝{{skin_tone}}‍♂️': [
         'Elf de om',
         ':man_elf:',
         ':elf:',
-        ':man:'
+        ':man:',
+        'bărbat elf',
+        'magie'
     ],
     '🧝{{skin_tone}}‍♀️': [
         'Elf Femeie',
         ':woman_elf:',
         ':elf:',
-        ':woman:'
+        ':woman:',
+        'elfă',
+        'femeie elf',
+        'magie'
     ],
     '🧝{{skin_tone}}': [
         'Elf Persoană',
         ':person_elf:',
         ':elf:',
-        ':person:'
+        ':person:',
+        'elf',
+        'legolas',
+        'magic',
+        'magie',
+        'spiriduș'
     ],
     '🧞‍♂️': [
-        'Man Genie',
+        'Bărbat duh',
         ':man_genie:',
         ':genie:',
-        ':man:'
+        ':man:',
+        'djinn'
     ],
     '🧞‍♀️': [
-        'Woman Genie',
+        'Femeie duh',
         ':woman_genie:',
         ':genie:',
-        ':woman:'
+        ':woman:',
+        'djinn'
     ],
     '🧞': [
         'Genie Persoană',
         ':person_genie:',
         ':genie:',
-        ':person:'
+        ':person:',
+        'djinn',
+        'duh'
     ],
-    '🕵️{{skin_tone}}‍♂️': [
+    '🕵{{skin_tone}}‍♂️': [
         'Detectivul omului',
         ':man_detective:',
         ':detective:',
@@ -1436,9 +3330,13 @@ emojis_language[lang][3] = {
         'Sleuth sau spionaj',
         '007',
         'Inspector',
-        ':man:'
+        ':man:',
+        'agent secret',
+        'bărbat',
+        'detectiv',
+        'spion'
     ],
-    '🕵️{{skin_tone}}‍♀️': [
+    '🕵{{skin_tone}}‍♀️': [
         'Detectivul Femeiei',
         ':woman_detective:',
         ':detective:',
@@ -1449,7 +3347,13 @@ emojis_language[lang][3] = {
         'Sleuth sau spionaj',
         '007',
         'Inspector',
-        ':woman:'
+        ':woman:',
+        'agentă secretă',
+        'detectiv',
+        'detectivă',
+        'femeie',
+        'spioană',
+        'spion'
     ],
     '🕵{{skin_tone}}': [
         'Detectivul Persoanei',
@@ -1462,7 +3366,14 @@ emojis_language[lang][3] = {
         'Sleuth sau spionaj',
         '007',
         'Inspector',
-        ':person:'
+        ':person:',
+        'agent secret',
+        'bărbat',
+        'detectiv',
+        'investigație',
+        'lupă',
+        'pălărie',
+        'spion'
     ],
     '💂{{skin_tone}}‍♂️': [
         'Bărbat: Gardian',
@@ -1470,7 +3381,12 @@ emojis_language[lang][3] = {
         ':guard:',
         'Gardian Britanic',
         'Paza piciorului',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'gardă',
+        'gardian',
+        'pază',
+        'protecție'
     ],
     '💂{{skin_tone}}‍♀️': [
         'Femeia: Gardian',
@@ -1478,7 +3394,17 @@ emojis_language[lang][3] = {
         ':guard:',
         'Gardian Britanic',
         'Paza piciorului',
-        ':woman:'
+        ':woman:',
+        'beefeater',
+        'femeie',
+        'gardă',
+        'garda reginei',
+        'gardian',
+        'londra',
+        'palatul buckingham',
+        'pază',
+        'paznic',
+        'protecție'
     ],
     '💂{{skin_tone}}': [
         'Persoană: Paznic',
@@ -1486,7 +3412,18 @@ emojis_language[lang][3] = {
         ':guard:',
         'Gardian Britanic',
         'Paza piciorului',
-        ':person:'
+        ':person:',
+        'căciulă',
+        'gardă',
+        'gardă regală',
+        'gardian',
+        'londra',
+        'om',
+        'palatul buckingham',
+        'pază',
+        'paznic',
+        'protecție',
+        'soldat'
     ],
     '👮{{skin_tone}}‍♂️': [
         'Ofițer de poliție',
@@ -1495,7 +3432,11 @@ emojis_language[lang][3] = {
         'Cop',
         'Poliția',
         'Polieman',
-        ':man:'
+        ':man:',
+        'ofițer',
+        'poliție',
+        'polițist',
+        'polițist bărbat'
     ],
     '👮{{skin_tone}}‍♀️': [
         'Ofițer de poliție femei',
@@ -1504,7 +3445,16 @@ emojis_language[lang][3] = {
         'Cop',
         'Poliția',
         'Poliţistă',
-        ':woman:'
+        ':woman:',
+        'arest',
+        'citație',
+        'femeie polițist',
+        'lege',
+        'ofițer',
+        'poliție',
+        'polițistă',
+        'polițistă sub acoperire',
+        'tras pe dreapta'
     ],
     '👮{{skin_tone}}': [
         'Ofițer de poliție',
@@ -1512,62 +3462,125 @@ emojis_language[lang][3] = {
         ':police_officer:',
         'Cop',
         'Poliția',
-        ':person:'
+        ':person:',
+        'citație',
+        'justiție',
+        'ofițer',
+        'persoană',
+        'poliție',
+        'polițist',
+        'polițist sau polițistă',
+        'polițist sub acoperire',
+        'polițistă',
+        'tras pe dreapta'
     ],
     '👨{{skin_tone}}‍🚒': [
         'Jefuitor de pompieri',
         ':man_firefighter:',
         ':firefighter:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'mașină de pompieri',
+        'pompier'
     ],
     '👩{{skin_tone}}‍🚒': [
         'Pompier Woman',
         ':woman_firefighter:',
         ':firefighter:',
-        ':woman:'
+        ':woman:',
+        'camion',
+        'femeie',
+        'mașină de pompieri',
+        'persoană',
+        'pompier'
     ],
     '🧑{{skin_tone}}‍🚒': [
         'Pompier de persoane',
         ':person_firefighter:',
         ':firefighter:',
-        ':person:'
+        ':person:',
+        'mașină de pompieri',
+        'pompier'
     ],
     '👨{{skin_tone}}‍✈️': [
         'Pilot Man',
         ':man_pilot:',
         ':pilot:',
-        ':man:'
+        ':man:',
+        'avion',
+        'bărbat',
+        'pilot'
     ],
     '👩{{skin_tone}}‍✈️': [
         'Pilot Woman',
         ':woman_pilot:',
         ':pilot:',
-        ':woman:'
+        ':woman:',
+        'avion',
+        'femeie',
+        'pilot'
     ],
     '🧑{{skin_tone}}‍✈️': [
         'Pilot Persoană',
         ':person_pilot:',
         ':pilot:',
-        ':person:'
+        ':person:',
+        'avion',
+        'pilot'
     ],
     '👨{{skin_tone}}‍💻': [
         'Man Tehnologist',
         ':man_technologist:',
         ':technologist:',
-        'Man Tehnologist',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'calculator',
+        'coder',
+        'computer',
+        'dezvoltator',
+        'informatician',
+        'inventator',
+        'ITst',
+        'programator',
+        'software',
+        'specialist IT'
     ],
     '👩{{skin_tone}}‍💻': [
         'Tehnologie Woman',
         ':woman_technologist:',
         ':technologist:',
-        ':woman:'
+        ':woman:',
+        'calculator',
+        'coder',
+        'coderiță',
+        'computer',
+        'dezvoltatoare',
+        'dezvoltator',
+        'femeie programator',
+        'informaticiană',
+        'ITstă',
+        'programatoare',
+        'programator',
+        'software',
+        'specialistă IT'
     ],
     '🧑{{skin_tone}}‍💻': [
         'Tehnologie Persoană',
         ':person_technologist:',
         ':technologist:',
-        ':person:'
+        ':person:',
+        'dezvoltator',
+        'inventatoare',
+        'inventator',
+        'programatoare',
+        'programator',
+        'software',
+        'specialist IT',
+        'specialist sau specialistă IT',
+        'specialistă IT',
+        'tehnic',
+        'tehnolog',
+        'tehnologă'
     ],
     '👨{{skin_tone}}‍🎤': [
         'Cântăreață de om',
@@ -1575,94 +3588,192 @@ emojis_language[lang][3] = {
         ':singer:',
         'Bowie',
         'Aladdin Sane',
-        ':man:'
+        ':man:',
+        'actor',
+        'bărbat',
+        'cântăreț',
+        'comediant',
+        'divertisment',
+        'rock',
+        'star',
+        'vedetă'
     ],
     '👩{{skin_tone}}‍🎤': [
         'Cântăreață de Femei',
         ':woman_singer:',
         ':singer:',
-        ':woman:'
+        ':woman:',
+        'actriță',
+        'cântăreață',
+        'comediantă',
+        'divertisment',
+        'femeie',
+        'rock',
+        'star',
+        'vedetă'
     ],
     '🧑{{skin_tone}}‍🎤': [
         'Cântăreață persoană',
         ':person_singer:',
         ':singer:',
-        ':person:'
+        ':person:',
+        'actor',
+        'actriță',
+        'cântăreață',
+        'cântăreț',
+        'cântăreț sau cântăreață',
+        'comediant',
+        'comediantă',
+        'rock',
+        'solist',
+        'solistă',
+        'vedetă'
     ],
     '👨{{skin_tone}}‍🎨': [
         'Artist Om',
         ':man_artist:',
         ':artist:',
-        ':man:'
+        ':man:',
+        'artist',
+        'bărbat',
+        'paletă',
+        'pictor'
     ],
     '👩{{skin_tone}}‍🎨': [
         'Artist Femeie',
         ':woman_artist:',
         ':artist:',
-        ':woman:'
+        ':woman:',
+        'artistă',
+        'femeie',
+        'paletă',
+        'pictoriță'
     ],
     '🧑{{skin_tone}}‍🎨': [
         'Artist Persoană',
         ':person_artist:',
         ':artist:',
-        ':person:'
+        ':person:',
+        'artist',
+        'artist sau artistă',
+        'artistă',
+        'paletă'
     ],
     '👷{{skin_tone}}‍♂️': [
         'Om Constructor',
         ':man_contruction_worker:',
         ':contruction_worker:',
-        ':man:'
+        ':man:',
+        'construcții',
+        'muncitor',
+        'muncitor în construcții'
     ],
     '👷{{skin_tone}}‍♀️': [
         'Lucrător de construcții femei',
         ':woman_contruction_worker:',
         ':contruction_worker:',
-        ':woman:'
+        ':woman:',
+        'cască',
+        'construcții',
+        'femeie constructor',
+        'muncitoare',
+        'muncitoare în construcții',
+        'muncitor',
+        'șantier'
     ],
     '👷{{skin_tone}}': [
         'Lucrător din construcții',
         ':person_contruction_worker:',
         ':contruction_worker:',
-        ':person:'
+        ':person:',
+        'cască',
+        'cască de protecție',
+        'construcții',
+        'constructor',
+        'muncă',
+        'muncitor',
+        'persoană',
+        'reparații',
+        'șantier'
     ],
     '👨{{skin_tone}}‍🚀': [
-        'Man Astronaut',
+        'Astronaut',
         ':man_astronaut:',
         ':astronaut:',
         'Om Cosmonaut',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'cosmonaut',
+        'rachetă',
+        'spațiu'
     ],
     '👩{{skin_tone}}‍🚀': [
         'Astronaut Woman',
         ':woman_astronaut:',
         ':astronaut:',
         'Woman Cosmonaut',
-        ':woman:'
+        ':woman:',
+        'astronaut',
+        'astronaută',
+        'cosmonaut',
+        'cosmonaută',
+        'femeie astronaut',
+        'rachetă',
+        'spațiu'
     ],
     '🧑{{skin_tone}}‍🚀': [
         'Persoana Astronaut',
         ':person_astronaut:',
         ':astronaut:',
         'Persoana Cosmonaut',
-        ':person:'
+        ':person:',
+        'astronaut',
+        'astronaut sau astronaută',
+        'astronaută',
+        'rachetă'
     ],
     '👨{{skin_tone}}‍🔬': [
-        'Man Scientist',
+        'Om de știință bărbat',
         ':man_scientist:',
         ':scientist:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'biolog',
+        'chimist',
+        'fizician',
+        'inginer',
+        'matematician',
+        'om de știință'
     ],
     '👩{{skin_tone}}‍🔬': [
-        'Woman Scientist',
+        'Om de știință femeie',
         ':woman_scientist:',
         ':scientist:',
-        ':woman:'
+        ':woman:',
+        'bioloagă',
+        'biolog',
+        'biologă',
+        'chimist',
+        'chimistă',
+        'femeie',
+        'femeie om de știință',
+        'fizician',
+        'fiziciană',
+        'inginer',
+        'matematician',
+        'matematiciană',
+        'om de știință',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🔬': [
         'om de știință',
         ':person_scientist:',
         ':scientist:',
-        ':person:'
+        ':person:',
+        'biolog',
+        'chimist',
+        'fizician',
+        'inginer'
     ],
     '👨{{skin_tone}}‍💼': [
         'Muncitor din Om',
@@ -1670,7 +3781,17 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'CEO',
         'Oameni de afaceri',
-        ':man:'
+        ':man:',
+        'administrație',
+        'afacere',
+        'arhitect',
+        'bărbat',
+        'birou',
+        'business',
+        'costum',
+        'funcționar',
+        'manager',
+        'om de afaceri'
     ],
     '👩{{skin_tone}}‍💼': [
         'Lucrător de la sediul mamei',
@@ -1678,7 +3799,17 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Femeie de afaceri',
         'CEO',
-        ':woman:'
+        ':woman:',
+        'administrație',
+        'afacere',
+        'arhitect',
+        'arhitectă',
+        'birou',
+        'business',
+        'femeie',
+        'funcționară',
+        'manager',
+        'manageriță'
     ],
     '🧑{{skin_tone}}‍💼': [
         'Persoana care lucrează',
@@ -1686,43 +3817,89 @@ emojis_language[lang][3] = {
         ':office_worker:',
         'Afaceri',
         'CEO',
-        ':person:'
+        ':person:',
+        'arhitect',
+        'director',
+        'funcționar',
+        'funcționar sau funcționară',
+        'funcționară',
+        'guler alb',
+        'manager'
     ],
     '👨{{skin_tone}}‍🏭': [
         'Man-Factory Worker',
         ':man_factory_worker:',
         ':factory_worker:',
-        ':man:'
+        ':man:',
+        'asamblare',
+        'bărbat',
+        'fabrică',
+        'industrial',
+        'muncitor',
+        'muncitor în fabrică',
+        'uzină'
     ],
     '👩{{skin_tone}}‍🏭': [
         'Lucrător Femeie',
         ':woman_factory_worker:',
         ':factory_worker:',
-        ':woman:'
+        ':woman:',
+        'asamblare',
+        'fabrică',
+        'femeie',
+        'industrial',
+        'muncitoare',
+        'muncitoare în fabrică',
+        'uzină'
     ],
     '🧑{{skin_tone}}‍🏭': [
         'Persoană care lucrează în fabrică',
         ':person_factory_worker:',
         ':factory_worker:',
-        ':person:'
+        ':person:',
+        'colectiv',
+        'fabrică',
+        'industrial',
+        'muncitoare',
+        'muncitor',
+        'muncitor sau muncitoare în fabrică'
     ],
     '👨{{skin_tone}}‍🔧': [
         'Mecanic de om',
         ':man_mechanic:',
         ':mechanic:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'electrician',
+        'instalator',
+        'mecanic',
+        'meșter'
     ],
     '👩{{skin_tone}}‍🔧': [
         'Mecanic Femei',
         ':woman_mechanic:',
         ':mechanic:',
-        ':woman:'
+        ':woman:',
+        'electrician',
+        'electriciană',
+        'femeie',
+        'instalatoare',
+        'instalator',
+        'mecanic',
+        'mecanică',
+        'meșter',
+        'meșteră',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🔧': [
         'Mecanic persoană',
         ':person_mechanic:',
         ':mechanic:',
-        ':person:'
+        ':person:',
+        'electrician',
+        'instalator',
+        'mecanic',
+        'meseriaș'
     ],
     '👨{{skin_tone}}‍🍳': [
         'Om bucătar',
@@ -1730,7 +3907,10 @@ emojis_language[lang][3] = {
         ':cook:',
         'Bărbat',
         'Bărbat Bărbat',
-        ':man:'
+        ':man:',
+        'bucătar',
+        'bucătărie',
+        'chef'
     ],
     '👩{{skin_tone}}‍🍳': [
         'Bucătar Woman',
@@ -1738,86 +3918,152 @@ emojis_language[lang][3] = {
         ':cook:',
         'Chef de Femei',
         'Chef Femeie',
-        ':woman:'
+        ':woman:',
+        'bucătăreasă',
+        'bucătărie',
+        'chef',
+        'femeie'
     ],
     '🧑{{skin_tone}}‍🍳': [
         'Bucătar Persoană',
         ':person_cook:',
         ':cook:',
-        'Bucătar persoană',
-        ':person:'
+        ':person:',
+        'bucătar',
+        'bucătar sau bucătăreasă',
+        'bucătăreasă',
+        'chef'
     ],
     '👨{{skin_tone}}‍🌾': [
         'Fermier Man',
         ':man_farmer:',
         ':farmer:',
-        ':man:'
+        ':man:',
+        'agricultor',
+        'bărbat',
+        'fermier',
+        'grădinar',
+        'țăran'
     ],
     '👩{{skin_tone}}‍🌾': [
         'Fermier Femeie',
         ':woman_farmer:',
         ':farmer:',
-        ':woman:'
+        ':woman:',
+        'agricultoare',
+        'agricultor',
+        'femeie',
+        'fermier',
+        'fermieră',
+        'grădinar',
+        'țărancă'
     ],
     '🧑{{skin_tone}}‍🌾': [
         'Fermier Persoană',
         ':person_farmer:',
         ':farmer:',
-        ':person:'
+        ':person:',
+        'crescător de vite',
+        'fermier',
+        'fermier sau fermieră',
+        'fermieră',
+        'grădinar'
     ],
     '👨{{skin_tone}}‍⚖️': [
-        'Man Judge',
+        'Judecător',
         ':man_judge:',
         ':judge:',
-        ':man:'
+        ':man:',
+        'balanță',
+        'bărbat',
+        'justiție'
     ],
-    '👩‍{{skin_tone}}⚖️': [
-        'Woman Judge',
+    '👩{{skin_tone}}‍⚖️': [
+        'Judecătoare',
         ':woman_judge:',
         ':judge:',
-        ':woman:'
+        ':woman:',
+        'balanță',
+        'femeie',
+        'justiție'
     ],
     '🧑{{skin_tone}}‍⚖️': [
-        'Person Judge',
+        'Judecător sau judecătoare',
         ':person_judge:',
         ':judge:',
-        ':person:'
+        ':person:',
+        'balanță',
+        'judecătoare',
+        'judecător'
     ],
     '👨{{skin_tone}}‍🏫': [
-        'Man Teacher',
+        'Profesor',
         ':man_teacher:',
         ':teacher:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'educator',
+        'instructor',
+        'învățător',
+        'meditator'
     ],
     '👩{{skin_tone}}‍🏫': [
-        'Woman Teacher',
+        'Profesoară',
         ':woman_teacher:',
         ':teacher:',
-        ':woman:'
+        ':woman:',
+        'educatoare',
+        'educator',
+        'femeie',
+        'instructoare',
+        'instructor',
+        'învățătoare',
+        'învățător',
+        'meditatoare',
+        'meditator',
+        'profă',
+        'profesor'
     ],
     '🧑{{skin_tone}}‍🏫': [
-        'Person Teacher',
+        'Profesor sau profesoară',
         ':person_teacher:',
         ':teacher:',
-        ':person:'
+        ':person:',
+        'instructor',
+        'învățător',
+        'profesoară',
+        'profesor'
     ],
     '👨{{skin_tone}}‍🎓': [
         'Student Man',
         ':man_student:',
         ':student:',
-        ':man:'
+        ':man:',
+        'absolvent',
+        'absolvire',
+        'bărbat',
+        'student'
     ],
     '👩{{skin_tone}}‍🎓': [
         'Student Femeie',
         ':woman_student:',
         ':student:',
-        ':woman:'
+        ':woman:',
+        'absolventă',
+        'absolvire',
+        'femeie',
+        'studentă'
     ],
     '🧑{{skin_tone}}‍🎓': [
         'Student persoană',
         ':person_student:',
         ':student:',
-        ':person:'
+        ':person:',
+        'absolvent',
+        'absolventă',
+        'student',
+        'student sau studentă',
+        'studentă'
     ],
     '👨{{skin_tone}}‍⚕️': [
         'Om Health Worker',
@@ -1825,7 +4071,16 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Doctor masculin',
         'Aurse masculine',
-        ':man:'
+        ':man:',
+        'asistent',
+        'bărbat',
+        'doctor',
+        'infirmier',
+        'lucrător în domeniul sănătății',
+        'medical',
+        'sănătate',
+        'servicii medicale',
+        'terapeut'
     ],
     '👩{{skin_tone}}‍⚕️': [
         'Lucrător de Sănătate Femei',
@@ -1833,15 +4088,31 @@ emojis_language[lang][3] = {
         ':health_worker:',
         'Doctor feminin',
         'Aurs feminin',
-        ':woman:'
+        ':woman:',
+        'asistentă',
+        'doctor',
+        'doctoriță',
+        'femeie',
+        'infirmieră',
+        'lucrătoare în domeniul sănătății',
+        'medic',
+        'medical',
+        'servicii medicale',
+        'soră medicală',
+        'terapeută'
     ],
     '🧑{{skin_tone}}‍⚕️': [
-        'Person Health Worker',
+        'Persoană lucrătoare în domeniul sănătății',
         ':person_health_worker:',
         ':health_worker:',
         'Person Doctor',
         'Person Nurse',
-        ':person:'
+        ':person:',
+        'asistentă',
+        'doctor',
+        'medic',
+        'soră medicală',
+        'terapeut'
     ],
     '🤷{{skin_tone}}‍♂️': [
         'Omul de bălegar',
@@ -1849,7 +4120,19 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'Om rumegător',
         'dunno',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care ridică din umeri',
+        'idk',
+        'ignoranță',
+        'indiferență',
+        'îndoială',
+        'nu știu',
+        'nush',
+        'persoană',
+        'poate',
+        'ridicare din umeri',
+        'umeri'
     ],
     '🤷{{skin_tone}}‍♀️': [
         'Cârlige de Femei',
@@ -1857,7 +4140,18 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'femeie de dink',
         'dunno',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care ridică din umeri',
+        'femeie ridică din umeri',
+        'idk',
+        'ignoranță',
+        'indiferență',
+        'îndoială',
+        'nu știu',
+        'nush',
+        'poate',
+        'ridicare din umeri'
     ],
     '🤷{{skin_tone}}': [
         'Persoană strălucitoare',
@@ -1865,439 +4159,975 @@ emojis_language[lang][3] = {
         ':shrugging:',
         'persoană dentistă',
         'dunno',
-        ':person:'
+        ':person:',
+        'idk',
+        'ignoranță',
+        'indiferență',
+        'îndoială',
+        'nu știu',
+        'persoană',
+        'persoană care ridică din umeri',
+        'poate',
+        'ridicare din umeri'
     ],
     '🤦{{skin_tone}}‍♂️': [
         'Facepalming al omului',
         ':man_facepalming:',
         ':facepalming:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care își acoperă fața cu o palmă',
+        'dă din cap',
+        'exasperare',
+        'incredibil',
+        'nu din nou',
+        'nu se poate',
+        'omg',
+        'palmă peste față',
+        'persoană'
     ],
     '🤦{{skin_tone}}‍♀️': [
         'Factor Woman',
         ':woman_facepalming:',
         ':facepalming:',
-        ':woman:'
+        ':woman:',
+        'dă din cap',
+        'exasperare',
+        'femeie',
+        'femeie care își acoperă fața cu o palmă',
+        'incredibil',
+        'nu din nou',
+        'nu se poate',
+        'omg',
+        'palmă peste față',
+        'persoană'
     ],
     '🤦{{skin_tone}}': [
         'Facepalming persoană',
         ':person_facepalming:',
         ':facepalming:',
-        ':person:'
+        ':person:',
+        'dă din cap',
+        'exasperare',
+        'față',
+        'incredibil',
+        'nu din nou',
+        'omg',
+        'palmă',
+        'palmă peste față',
+        'persoană',
+        'persoană care își acoperă fața cu o palmă'
     ],
     '🙇{{skin_tone}}‍♂️': [
-        'Man Bowing',
+        'Bărbat care se înclină',
         ':man_bowing:',
         ':bowing:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'favoare',
+        'gest',
+        'iertare',
+        'înclinare',
+        'scuză'
     ],
     '🙇{{skin_tone}}‍♀️': [
-        'Woman Bowing',
+        'Femeie care se înclină',
         ':woman_bowing:',
         ':bowing:',
-        ':woman:'
+        ':woman:',
+        'aplecat',
+        'favoare',
+        'femeie',
+        'gest',
+        'iertare',
+        'înclinare',
+        'meditație',
+        'plecăciune',
+        'respect',
+        'scuză',
+        'scuze'
     ],
     '🙇{{skin_tone}}': [
         'Calificare persoană',
         ':person_bowing:',
         ':bowing:',
-        ':person:'
+        ':person:',
+        'aplecat',
+        'gest',
+        'iertare',
+        'înclinare',
+        'persoană care se înclină',
+        'regret',
+        'respect',
+        'scuză',
+        'scuze'
     ],
     '🧏{{skin_tone}}‍♂️': [
         'Man de mare',
         ':deaf_man:',
         ':deaf:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'surd'
     ],
     '🧏{{skin_tone}}‍♀️': [
-        'Deaf Woman',
+        'Femeie surdă',
         ':deaf_woman:',
         ':deaf:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'surdă'
     ],
     '🧏{{skin_tone}}': [
         'Persoană de mare',
         ':deaf_person:',
         ':deaf:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'auz',
+        'persoană surdă',
+        'surditate',
+        'surzenie',
+        'ureche'
     ],
     '🙋{{skin_tone}}‍♂️': [
-        'Man Raising Hand',
+        'Bărbat care ridică mâna',
         ':man_raising_hand:',
         'Happy Man Raising One Hand',
         ':raising_hand:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat cu mâna sus',
+        'eu',
+        'gest',
+        'întrebare',
+        'mâini',
+        'mână ridicată',
+        'pe mine',
+        'persoană cu mâna sus',
+        'ridicat',
+        'știu',
+        'sus'
     ],
     '🙋{{skin_tone}}‍♀️': [
         'Mână de Ridicare Femeie',
         ':woman_raising_hand:',
         'Femeie fericită Ridică o mână',
         ':raising_hand:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care ridică mâna',
+        'gest',
+        'mână ridicată'
     ],
     '🙋{{skin_tone}}': [
         'Mână de Călătorie Persoană',
         ':person_raising_hand:',
         'Persoană fericită care hrăneşte o mână',
         ':raising_hand:',
-        ':person:'
+        ':person:',
+        'eu',
+        'femeie cu mâna sus',
+        'gest',
+        'întrebare',
+        'mâini',
+        'mână',
+        'pe mine',
+        'persoană care ridică mâna',
+        'persoană cu mâna sus',
+        'ridicat',
+        'știu',
+        'sunt aici',
+        'sus',
+        'veselie'
     ],
     '💁{{skin_tone}}‍♂️': [
         'Mână de Sfânt',
         ':man_tipping_hand:',
         'Centru de informare',
         ':tipping_hand:',
-        ':man:'
+        ':man:',
+        'ajutor',
+        'asistență',
+        'bacșiș',
+        'bărbat',
+        'bărbat care explică',
+        'bârfă',
+        'divă',
+        'exuberant',
+        'informații'
     ],
     '💁{{skin_tone}}‍♀️': [
         'Mână de Sfânt Femeie',
         ':woman_tipping_hand:',
         'Birou de informare',
         ':tipping_hand:',
-        ':woman:'
+        ':woman:',
+        'asistență',
+        'femeie',
+        'femeie care explică',
+        'informații'
     ],
     '💁{{skin_tone}}': [
         'Mână de tastatură persoană',
         ':person_tipping_hand:',
         'Persoană de informații',
         ':tipping_hand:',
-        ':person:'
+        ':person:',
+        'ajutor',
+        'asistență',
+        'bacșiș',
+        'bârfă',
+        'divă',
+        'informații',
+        'persoană',
+        'persoană care explică',
+        'persoană care înclină mâna',
+        'persoană de la informații',
+        'sarcastică'
     ],
     '🙆{{skin_tone}}‍♂️': [
-        'Man Gesturing OK',
+        'Bărbat făcând un gest de OK',
         ':man_gesturing_ok:',
         ':gesturing_ok:',
-        ':man:'
+        ':man:',
+        'doamne ferește',
+        'gest',
+        'mâini',
+        'ok',
+        'omg',
+        'sport'
     ],
     '🙆{{skin_tone}}‍♀️': [
         'Gestul Femeiei OK',
         ':woman_gesturing_ok:',
         ':gesturing_ok:',
-        ':woman:'
+        ':woman:',
+        'femeie făcând un gest de OK',
+        'gest',
+        'mâini',
+        'ok'
     ],
     '🙆{{skin_tone}}': [
         'Gestiunea persoanei OK',
         ':person_gesturing_ok:',
         ':gesturing_ok:',
-        ':person:'
+        ':person:',
+        'acord',
+        'femeie',
+        'gest',
+        'mâini',
+        'mână',
+        'ok',
+        'omg',
+        'persoană',
+        'persoană făcând un gest de OK',
+        'sport'
     ],
     '🙅{{skin_tone}}‍♂️': [
         'Nr. Gesturing Om',
         ':man_gesturing_no:',
         ':gesturing_no:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat făcând un gest de negație',
+        'gest',
+        'interzis',
+        'mâini',
+        'nepermis',
+        'nu'
     ],
     '🙅{{skin_tone}}‍♀️': [
         'Nr. Gesturing Femeie',
         ':woman_gesturing_no:',
         ':gesturing_no:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie făcând un gest de negație',
+        'gest',
+        'interzis',
+        'mâini',
+        'nu'
     ],
     '🙅{{skin_tone}}': [
         'Nr. gesturi persoană',
         ':person_gesturing_no:',
         ':gesturing_no:',
-        ':person:'
+        ':person:',
+        'femeie care arată nu',
+        'gest',
+        'gestul nu',
+        'în niciun caz',
+        'interzis',
+        'mâini',
+        'mână',
+        'nu',
+        'persoană care arată nu',
+        'persoană făcând un gest de negație'
     ],
     '🙎{{skin_tone}}‍♂️': [
-        'Man Pouting',
+        'Bărbat bosumflat',
         ':man_pouting:',
         ':pouting:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bosumflare',
+        'expresie facială',
+        'gest',
+        'îmbufnare'
     ],
     '🙎{{skin_tone}}‍♀️': [
-        'Woman Pouting',
+        'Femeie bosumflată',
         ':woman_pouting:',
         ':pouting:',
-        ':woman:'
+        ':woman:',
+        'bosumflare',
+        'femeie',
+        'gest',
+        'îmbufnare'
     ],
     '🙎{{skin_tone}}': [
         'Pouting persoană',
         ':person_pouting:',
         ':pouting:',
-        ':person:'
+        ':person:',
+        'bosumflare',
+        'dezamăgire',
+        'expresie',
+        'expresie facială',
+        'femeie bosumflată',
+        'îmbufnare',
+        'încruntare',
+        'persoană',
+        'persoană bosumflată',
+        'supărare'
     ],
     '🙍{{skin_tone}}‍♂️': [
-        'Man Frowning',
+        'Bărbat întristat',
         ':man_frowining:',
         ':frowining:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'expresie facială',
+        'gest',
+        'încruntare',
+        'încruntat',
+        'întristare',
+        'supărare',
+        'supărat',
+        'trist'
     ],
     '🙍{{skin_tone}}‍♀️': [
         'Întâlnire Woman',
         ':woman_frowining:',
         ':frowining:',
-        ':woman:'
+        ':woman:',
+        'femeie întristată',
+        'gest',
+        'întristare',
+        'supărare'
     ],
     '🙍{{skin_tone}}': [
         'Tăierea Persoanei',
         ':person_frowining:',
         ':frowining:',
-        ':person:'
+        ':person:',
+        'deranjată',
+        'dezamăgită',
+        'enervată',
+        'expresie facială',
+        'frustrată',
+        'gest',
+        'încruntare',
+        'încruntată',
+        'întristare',
+        'iritată',
+        'nemulțumită',
+        'persoană încruntată',
+        'persoană întristată',
+        'supărare',
+        'supărată'
     ],
     '🧟‍♂️': [
-        'Man Zombie',
+        'Bărbat zombi',
         ':man_zombie:',
         ':zombie:',
-        ':man:'
+        ':man:',
+        'morți vii',
+        'strigoi'
     ],
     '🧟‍♀️': [
-        'Woman Zombie',
+        'Femeie zombi',
         ':woman_zombie:',
         ':zombie:',
-        ':woman:'
+        ':woman:',
+        'morți vii',
+        'strigoi'
     ],
     '🧟': [
         'Zombie persoană',
         ':person_zombie:',
         ':zombie:',
-        ':person:'
+        ':person:',
+        'morți vii',
+        'strigoi',
+        'zombi'
     ],
     '🚶{{skin_tone}}‍♂️': [
         'Mersul omului',
         ':man_walking:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care merge',
+        'mers',
+        'plimbare'
     ],
     '🚶{{skin_tone}}‍♀️': [
         'Plimbare Woman',
         ':woman_walking:',
         ':walking:',
-        ':woman:'
+        ':woman:',
+        'agale',
+        'deplasare',
+        'drumeție',
+        'femeie',
+        'femeie care merge',
+        'la pas',
+        'mers',
+        'om care merge',
+        'pas',
+        'pe jos',
+        'persoană care merge',
+        'pieton',
+        'plimbare'
     ],
     '🚶{{skin_tone}}': [
         'Plimbare persoana',
         ':person_walking:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'agale',
+        'bărbat care merge',
+        'deplasare',
+        'drumeție',
+        'la pas',
+        'merge',
+        'mers',
+        'pe jos',
+        'persoană',
+        'persoană care merge',
+        'pieton',
+        'plimbare',
+        'ritm'
     ],
     '🚶{{skin_tone}}‍♂️‍➡️': [
-        'Man Walking Facing Right',
+        'Bărbat care merge: orientate spre dreapta',
         ':man_walking_facing_right:',
         ':walking:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care merge',
+        'dreapta',
+        'mers',
+        'orientate',
+        'plimbare',
+        'spre'
     ],
     '🚶{{skin_tone}}‍♀️‍➡️': [
-        'Woman Walking Facing Right',
+        'Femeie care merge: orientate spre dreapta',
         ':woman_walking_facing_right:',
         ':walking:',
-        ':woman'
+        ':woman',
+        'agale',
+        'deplasare',
+        'dreapta',
+        'drumeție',
+        'femeie',
+        'femeie care merge',
+        'la pas',
+        'mers',
+        'om care merge',
+        'orientate',
+        'pas',
+        'pe jos',
+        'persoană care merge',
+        'pieton',
+        'plimbare',
+        'spre'
     ],
     '🚶{{skin_tone}}‍➡️': [
-        'Person Walking Facing Right',
+        'Persoană care merge: orientate spre dreapta',
         ':person_walking_facing_right:',
         ':walking:',
-        ':person:'
+        ':person:',
+        'agale',
+        'bărbat care merge',
+        'deplasare',
+        'dreapta',
+        'drumeție',
+        'la pas',
+        'merge',
+        'mers',
+        'orientate',
+        'pe jos',
+        'persoană',
+        'persoană care merge',
+        'pieton',
+        'plimbare',
+        'ritm',
+        'spre'
     ],
     '🧍{{skin_tone}}‍♂️': [
         'Stare de Om',
         ':man_standing:',
         ':standing:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat în picioare',
+        'în picioare',
+        'ridicat'
     ],
     '🧍{{skin_tone}}‍♀️': [
         'Stare Femei',
         ':woman_standing:',
         ':standing:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie în picioare',
+        'în picioare',
+        'ridicată'
     ],
     '🧍{{skin_tone}}': [
         'Persoană în stare',
         ':person_standing:',
         ':standing:',
-        ':person:'
+        ':person:',
+        'a sta drept',
+        'a sta în picioare',
+        'drepți',
+        'în picioare',
+        'persoană în picioare',
+        'ridicat'
     ],
     '🧎{{skin_tone}}‍♂️': [
         'Om îngenunchiat',
         ':man_kneeling:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat în genunchi',
+        'în genunchi',
+        'îngenuncheat',
+        'îngenunchind'
     ],
     '🧎{{skin_tone}}‍♀️': [
         'Cuiburi de Femei',
         ':woman_kneeling:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie în genunchi',
+        'în genunchi',
+        'îngenuncheată',
+        'îngenunchind'
     ],
     '🧎{{skin_tone}}': [
         'Persoana Kneelink',
         ':person_kneeling:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'a îngenunchea',
+        'genunchi',
+        'în genunchi',
+        'îngenunchere',
+        'persoană în genunchi'
     ],
     '🧎{{skin_tone}}‍♂️‍➡️': [
-        'Man Kneeling Facing Right',
+        'Bărbat în genunchi: orientate spre dreapta',
         ':man_kneeling_facing_right:',
         ':kneeling:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat în genunchi',
+        'dreapta',
+        'în genunchi',
+        'îngenuncheat',
+        'îngenunchind',
+        'orientate',
+        'spre'
     ],
     '🧎{{skin_tone}}‍♀️‍➡️': [
-        'Woman Kneeling Facing Right',
+        'Femeie în genunchi: orientate spre dreapta',
         ':woman_kneeling_facing_right:',
         ':kneeling:',
-        ':woman:'
+        ':woman:',
+        'dreapta',
+        'femeie',
+        'femeie în genunchi',
+        'în genunchi',
+        'îngenuncheată',
+        'îngenunchind',
+        'orientate',
+        'spre'
     ],
     '🧎{{skin_tone}}‍➡️': [
-        'Person Kneeling Facing Right',
+        'Persoană în genunchi: orientate spre dreapta',
         ':person_kneeling_facing_right:',
         ':kneeling:',
-        ':person:'
+        ':person:',
+        'a îngenunchea',
+        'dreapta',
+        'genunchi',
+        'în genunchi',
+        'îngenunchere',
+        'orientate',
+        'persoană în genunchi',
+        'spre'
     ],
     '👨{{skin_tone}}‍🦯': [
         'Bărbat cu Cane Albă',
         ':man_with_white_cane:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat cu baston pentru nevăzători',
+        'bărbat cu baston pentru orbi',
+        'nevăzător',
+        'orb',
+        'persoană'
     ],
     '👩{{skin_tone}}‍🦯': [
         'Femeie cu Cane Albă',
         ':woman_with_white_cane:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'femeie',
+        'femeie cu baston pentru nevăzători',
+        'femeie cu baston pentru orbi',
+        'nevăzătoare',
+        'oarbă',
+        'persoană'
     ],
     '🧑{{skin_tone}}‍🦯': [
         'Persoană cu Can Alb',
         ':person_with_white_cane:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'nevăzător',
+        'orb',
+        'persoană cu baston pentru nevăzători'
     ],
     '👨{{skin_tone}}‍🦯‍➡️': [
-        'Man with White Cane Facing Right',
+        'Bărbat cu baston pentru nevăzători: orientate spre dreapta',
         ':man_with_white_cane_facing_right:',
         ':white_cane:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat cu baston pentru nevăzători',
+        'bărbat cu baston pentru orbi',
+        'dreapta',
+        'nevăzător',
+        'orb',
+        'orientate',
+        'persoană',
+        'spre'
     ],
     '👩{{skin_tone}}‍🦯‍➡️': [
-        'Woman with White Cane Facing Right',
+        'Femeie cu baston pentru nevăzători: orientate spre dreapta',
         ':woman_with_white_cane_facing_right:',
         ':white_cane:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'dreapta',
+        'femeie',
+        'femeie cu baston pentru nevăzători',
+        'femeie cu baston pentru orbi',
+        'nevăzătoare',
+        'oarbă',
+        'orientate',
+        'persoană',
+        'spre'
     ],
     '🧑{{skin_tone}}‍🦯‍➡️': [
-        'Person with White Cane Facing Right',
+        'Persoană cu baston pentru nevăzători: orientate spre dreapta',
         ':person_with_white_cane_facing_right:',
         ':white_cane:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'dreapta',
+        'nevăzător',
+        'orb',
+        'orientate',
+        'persoană cu baston pentru nevăzători',
+        'spre'
     ],
     '👨{{skin_tone}}‍🦼': [
         'Om în scaun cu roată motorizat',
         ':man_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat în scaun cu rotile electric',
+        'bărbat în scaun cu rotile motorizat',
+        'bărbat în scaun rulant electric',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant'
     ],
     '👩{{skin_tone}}‍🦼': [
         'Femeia în scaunul cu rotile motorizat',
         ':woman_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'femeie',
+        'femeie în scaun cu rotile electric',
+        'femeie în scaun cu rotile motorizat',
+        'femeie în scaun rulant electric',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant'
     ],
     '🧑{{skin_tone}}‍🦼': [
         'Persoana în scaunul rulant motorizat',
         ':person_in_motorized_wheelchair:',
         ':motorized_wheelchair:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'persoană în scaun cu rotile motorizat',
+        'scaun cu rotile'
     ],
     '👨{{skin_tone}}‍🦼‍➡️': [
-        'Man in Motorized Wheelchair Facing Right',
+        'Bărbat în scaun cu rotile motorizat: orientate spre dreapta',
         ':man_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat în scaun cu rotile electric',
+        'bărbat în scaun cu rotile motorizat',
+        'bărbat în scaun rulant electric',
+        'dreapta',
+        'orientate',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant',
+        'spre'
     ],
     '👩{{skin_tone}}‍🦼‍➡️': [
-        'Woman in Motorized Wheelchair Facing Right',
+        'Femeie în scaun cu rotile motorizat: orientate spre dreapta',
         ':woman_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'dreapta',
+        'femeie',
+        'femeie în scaun cu rotile electric',
+        'femeie în scaun cu rotile motorizat',
+        'femeie în scaun rulant electric',
+        'orientate',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant',
+        'spre'
     ],
     '🧑{{skin_tone}}‍🦼‍➡️': [
-        'Person in Motorized Wheelchair Facing Right',
+        'Persoană în scaun cu rotile motorizat: orientate spre dreapta',
         ':person_in_motorized_wheelchair_facing_right:',
         ':motorized_wheel:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'dreapta',
+        'orientate',
+        'persoană în scaun cu rotile motorizat',
+        'scaun cu rotile',
+        'spre'
     ],
     '👨{{skin_tone}}‍🦽': [
         'Om în scaunul rulant manual',
         ':man_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat în scaun cu rotile manual',
+        'bărbat în scaun rulant manual',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant'
     ],
     '👩{{skin_tone}}‍🦽': [
         'Femeie în scaunul rulant manual',
         ':woman_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'femeie',
+        'femeie în scaun cu rotile manual',
+        'femeie în scaun rulant manual',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant'
     ],
     '🧑{{skin_tone}}‍🦽': [
         'Persoană în scaunul rulant manual',
         ':person_manual_wheelchair:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'persoană în scaun cu rotile manual',
+        'scaun cu rotile'
     ],
     '👨{{skin_tone}}‍🦽‍➡️': [
-        'Man in Manual Wheelchair Facing Right',
+        'Bărbat în scaun cu rotile manual: orientate spre dreapta',
         ':man_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':man:'
+        ':man:',
+        'accesibilitate',
+        'bărbat',
+        'bărbat în scaun cu rotile manual',
+        'bărbat în scaun rulant manual',
+        'dreapta',
+        'orientate',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant',
+        'spre'
     ],
     '👩{{skin_tone}}‍🦽‍➡️': [
-        'Woman in Manual Wheelchair Facing Right',
+        'Femeie în scaun cu rotile manual: orientate spre dreapta',
         ':woman_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':woman:'
+        ':woman:',
+        'accesibilitate',
+        'dreapta',
+        'femeie',
+        'femeie în scaun cu rotile manual',
+        'femeie în scaun rulant manual',
+        'orientate',
+        'persoană',
+        'scaun cu rotile',
+        'scaun rulant',
+        'spre'
     ],
     '🧑{{skin_tone}}‍🦽‍➡️': [
-        'Person in Manual Wheelchair Facing Right',
+        'Persoană în scaun cu rotile manual: orientate spre dreapta',
         ':person_manual_wheelchair_facing_right:',
         ':manual_wheelchair:',
-        ':person:'
+        ':person:',
+        'accesibilitate',
+        'dreapta',
+        'orientate',
+        'persoană în scaun cu rotile manual',
+        'scaun cu rotile',
+        'spre'
     ],
-    '👯‍♂️': [
+    '👯{{skin_tone}}‍♂️': [
         'Bărbați cu urechi iepurii',
         ':men_with_bunny_hears:',
         ':bunny_ears:',
-        ':man:'
+        ':man:',
+        'bărbați',
+        'bărbați care poartă urechi de iepuraș',
+        'costum',
+        'dans',
+        'dansator',
+        'dansatori',
+        'distracție',
+        'gemeni',
+        'identici',
+        'iepuraș',
+        'la fel',
+        'petrecere',
+        'urechi de iepuraș'
     ],
-    '👯‍♀️': [
+    '👯{{skin_tone}}‍♀️': [
         'Femei cu urechi Bunny',
         ':women_with_bunny_hears:',
         ':bunny_ears:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'distracție',
+        'femei',
+        'femei care poartă urechi de iepuraș',
+        'petrecere',
+        'urechi de iepuraș'
     ],
-    '👯': [
+    '👯{{skin_tone}}': [
         'Persoane cu urechi iepurii',
         ':people_with_bunny_hears:',
         ':bunny_ears:',
-        ':person:'
+        ':person:',
+        'bff',
+        'dans',
+        'dansatoare',
+        'distracție',
+        'fete petrecărețe',
+        'gemene',
+        'identice',
+        'la fel',
+        'pereche',
+        'persoane care poartă urechi de iepuraș',
+        'petrecere',
+        'suflete pereche',
+        'urechi de iepuraș'
     ],
-    '🕴️{{skin_tone}}': [
+    '🕴{{skin_tone}}': [
         'Persoană în Leviting Suit',
         ':person_in_suit_levitating:',
         'Omul de plutire',
         'Băiat rudimentar',
         'Walt Jabsco',
         'Om în Business Suit Leviting',
-        ':person:'
+        ':person:',
+        'afaceri',
+        'costum',
+        'om de afaceri',
+        'persoană',
+        'persoană în costum, care levitează',
+        'persoană în costum, care plutește',
+        'persoană la costum',
+        'persoană la costum, levitând'
     ],
     '🧖{{skin_tone}}‍♂️': [
         'Om în Steamy Room',
         ':man_in_steamy_room:',
         ':steamy_room:',
         'Man în Sauna',
-        ':man:'
+        ':man:',
+        'baie de aburi',
+        'bărbat în saună',
+        'saună'
     ],
     '🧖{{skin_tone}}‍♀️': [
         'Femeie în Steamy Room',
         ':woman_in_steamy_room:',
         ':steamy_room:',
         'Femeie în Sauna',
-        ':woman:'
+        ':woman:',
+        'baie de aburi',
+        'femeie în saună',
+        'saună'
     ],
     '🧖{{skin_tone}}': [
         'Persoana din camera Steamy',
         ':person_in_steamy_room:',
         ':steamy_room:',
         'Persoană în Sauna',
-        ':person:'
+        ':person:',
+        'baie de aburi',
+        'baie turcească',
+        'hamam',
+        'persoană în saună',
+        'persoană la saună',
+        'relaxare',
+        'saună'
     ],
     '👫{{skin_tone}}': [
         'Femei şi Man Holding Hands',
@@ -2306,7 +5136,21 @@ emojis_language[lang][3] = {
         'Cuplu heterosexual',
         'Cuplu Dreapta',
         'Mâini de Bărbat și de Femei',
-        ':woman:'
+        ':woman:',
+        'amici',
+        'bărbat',
+        'bărbat și femeie ținându-se de mână',
+        'cuplu',
+        'femeie',
+        'flirt',
+        'îndrăgostiți',
+        'iubi',
+        'iubire',
+        'iubiți',
+        'mână',
+        'prieteni',
+        'ținându-se de mână',
+        'ține'
     ],
     '👬{{skin_tone}}': [
         'Mânuşi de Bărbaţi',
@@ -2314,7 +5158,26 @@ emojis_language[lang][3] = {
         ':men_holding_hands:',
         'Cuplu de Gay',
         'Două Men Holding Hands',
-        ':man:'
+        ':man:',
+        'afecțiune',
+        'amici',
+        'băieți',
+        'bărbați',
+        'bff',
+        'cei mai buni prieteni',
+        'cuplu',
+        'flirt',
+        'frate',
+        'frați',
+        'frățior',
+        'gemeni',
+        'iubi',
+        'legătură',
+        'mână',
+        'prieteni',
+        'prietenie',
+        'relație',
+        'ținându-se de mână'
     ],
     '👭{{skin_tone}}': [
         'Femei care deţin Mâinile',
@@ -2322,9 +5185,28 @@ emojis_language[lang][3] = {
         ':women_holding_hands:',
         'Cuplu Lesbian',
         'Două femei care deţin Mâinile',
-        ':woman:'
+        ':woman:',
+        'afecțiune',
+        'amice',
+        'bff',
+        'cele mai bune prietene',
+        'cuplu',
+        'femei',
+        'fete',
+        'flirt',
+        'gemene',
+        'iubi',
+        'legătură',
+        'mână',
+        'prietene',
+        'prietenie',
+        'relație',
+        'soră',
+        'surioară',
+        'surori',
+        'ținându-se de mână'
     ],
-    '🧑‍🤝‍🧑': [
+    '🧑{{skin_tone}}‍🤝‍🧑{{skin_tone}}': [
         'Oameni care deţin feluri',
         ':holding_hands:',
         ':people_holding_hands:',
@@ -2332,105 +5214,182 @@ emojis_language[lang][3] = {
         'Cuplu de gen inclusiv',
         'Cuplu neutru de gen',
         'Plăci neconforme cu sexul',
-        ':person:'
+        ':person:',
+        'a se ține de mână',
+        'cuplu',
+        'mână',
+        'persoană',
+        'persoane care se țin de mână',
+        'persoane ținându-se de mână',
+        'ținându-se de mână',
+        'ține',
+        'ținut de mână'
     ],
     '🧑‍🧑‍🧒': [
-        'Family: Adult, Adult, Child',
+        'Familie: adult, adult, copil',
         ':family_adult_adult_child:',
         'Family: Person, Person, Child'
     ],
     '👨‍👩‍👦': [
         'Familia cu Mamă, Tată şi fiu',
         ':family_with_mother_father_and_son:',
-        'Familie: Man, Femeie, Băiat'
+        'Familie: Man, Femeie, Băiat',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👨‍👩‍👧': [
         'Familia cu mama, tata si fiica',
         ':family_with_mother_father_and_daughter:',
-        'Familie: Man, Femei, Fată'
+        'Familie: Man, Femei, Fată',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👨‍👨‍👦': [
         'Familia cu doi taţi şi băiat',
         ':family_with_two_fathers_and_son:',
         'Familie: Man, Mamă, Băiat',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie'
     ],
     '👨‍👨‍👧': [
         'Familie cu doi taţi şi fiica',
         ':family_with_two_fathers_and_daughter:',
         'Familie: Man, Man, Fata',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '👩‍👩‍👦': [
         'Familia cu două mame şi luni',
         ':family_with_two_mothers_and_son:',
         'Familie: Femei, Femei, Băiat,',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👩‍👩‍👧': [
         'Familie cu două mame şi fiice',
         ':family_with_two_mothers_and_daughter:',
         'Familie: Femei, Femei, Fata',
-        ':woman:'
+        ':woman:',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '🧑‍🧑‍🧒‍🧒': [
-        'Family: Adult, Adult, Child, Child',
+        'Familie: adult, adult, copil, copil',
         ':family_adult_adult_child_child:',
         'Family: Person, Person, Child, Child'
     ],
     '👨‍👩‍👧‍👦': [
         'Familia cu mama, Tatăl, fiul și fiica',
         ':family_with_mother_father_son_and_daughter:',
-        'Familie: Man, Femei, Fetă, Băiat'
+        'Familie: Man, Femei, Fetă, Băiat',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👨‍👩‍👦‍👦': [
         'Familia cu mama, tata si doi fii',
         ':family_with_mother_father_and_two_sons:',
-        'Familie: Man, Femeie, Băiat, Băiat'
+        'Familie: Man, Femeie, Băiat, Băiat',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👨‍👩‍👧‍👧': [
         'Familia cu mama, tata si doua fiice',
         ':family_with_mother_father_and_two_daughters:',
-        'Familie: Man, Femei, Fetă, Fată'
+        'Familie: Man, Femei, Fetă, Fată',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👨‍👨‍👧‍👦': [
         'Familie cu doi tați, fiul și fiica',
         ':family_with_two_fathers_son_and_daughter:',
         'Familie: Man, Man, Fată, Băiat',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '👨‍👨‍👦‍👦': [
         'Familia cu doi taţi şi doi fii',
         ':family_with_two_fathers_and_two_sons:',
         'Familie: Man, Băiat, Băiat',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie'
     ],
     '👨‍👨‍👧‍👧': [
         'Familie cu doi taţi şi două fiice',
         ':family_with_two_fathers_and_two_daughters:',
         'Familie: Omul, Omul, Fata, Fata',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '👩‍👩‍👧‍👦': [
         'Familia cu doua mame, fiul si fiica',
         ':family_with_two_mothers_son_and_daughter:',
         'Familie: Femei, Femei, Fetă, Băiat',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👩‍👩‍👦‍👦': [
         'Familia cu doua mame si doi fii',
         ':family_with_two_mothers_and_two_sons:',
         'Familie: Femei, Femei, Bărbat, Băiat',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👩‍👩‍👧‍👧': [
         'Familie cu două mame şi două fiice',
         ':family_with_two_mothers_and_two_daughters:',
         'Familie: Femei, Femei, Fetă, Fată',
-        ':woman:'
+        ':woman:',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '🧑‍🧒': [
-        'Family: Adult, Child',
+        'Familie: adult, copil',
         ':family_adult_child:',
         'Family: Person, Child'
     ],
@@ -2438,28 +5397,44 @@ emojis_language[lang][3] = {
         'Familia cu părinte și fiu',
         ':family_with_father_and_son:',
         'Familie: Man, Băiat',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie'
     ],
     '👨‍👧': [
         'Familie cu părinte și fiică',
         ':family_with_father_and_daughter:',
         'Familie: Man, Fata',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '👩‍👧': [
         'Familie cu Mama şi Fiica',
         ':family_with_mother_and_daughter:',
         'Familie: Femei, Fata',
-        ':woman:'
+        ':woman:',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👨‍👧‍👧': [
         'Familie cu părinte şi două fiice',
         ':family_with_father_and_two_daughters:',
         'Familie: Omul, Fata, Fata',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '🧑‍🧒‍🧒': [
-        'Family: Adult, Child, Child',
+        'Familie: adult, copil, copil',
         ':family_adult_child_child:',
         'Family: Person, Child, Child'
     ],
@@ -2467,37 +5442,70 @@ emojis_language[lang][3] = {
         'Familia cu părinte şi doi fii',
         ':family_with_father_and_two_sons:',
         'Familie: Man, Băiat, Băiat',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie'
     ],
     '👨‍👧‍👦': [
         'Familie cu Tatăl, Fiul și fiica',
         ':family_with_father_son_and_daughter:',
         'Familie: Omul, Feta, Băiatul',
-        ':man:'
+        ':man:',
+        'băiat',
+        'bărbat',
+        'copil',
+        'familie',
+        'fată'
     ],
     '👩‍👦': [
         'Familia cu Mama si Son',
         ':family_with_mother_and_son:',
         'Familie: Femeie, Băiat',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👩‍👦‍👦': [
         'Familia cu Mama şi Doi Soni',
         ':family_with_mother_and_two_sons:',
         'Familie: Femei, Băiat, Băiat',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'femeie'
     ],
     '👩‍👧‍👦': [
         'Familia cu mama, Son şi fiica',
         ':family_with_mother_son_and_daughter:',
         'Familie: Femei, Fetă, Băiat',
-        ':woman:'
+        ':woman:',
+        'băiat',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
     ],
     '👩‍👧‍👧': [
         'Familie cu Mama şi două fiice',
         ':family_with_mother_and_two_daughters:',
         'Familie: Femei, fată, fată',
-        ':woman:'
+        ':woman:',
+        'copil',
+        'familie',
+        'fată',
+        'femeie'
+    ],
+    '👪': [
+        'Familie',
+        ':family:',
+        'Families',
+        'child',
+        'copil'
     ],
     '💑{{skin_tone}}': [
         'Cuplu cu inimă',
@@ -2505,92 +5513,244 @@ emojis_language[lang][3] = {
         'Couple in dragoste',
         'Cuplul Iubitor',
         'Cuplu neutru de gen',
-        ':person:'
+        ':person:',
+        'aniversare',
+        'cuplu',
+        'doi',
+        'dragoste',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
-    '👩‍❤️‍👨': [
+    '👩{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Bărbaţi şi femei cu inimă',
         ':man_and_woman_with_heart:',
         'Couple in dragoste',
         'Cuplul Iubitor',
-        'Cuplu cu inimă'
+        'Cuplu cu inimă',
+        'aniversare',
+        'bărbat',
+        'cuplu',
+        'doi',
+        'dragoste',
+        'femeie',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
-    '👨‍❤️‍👨': [
+    '👨{{skin_tone}}‍❤️‍👨{{skin_tone}}': [
         'Doi bărbaţi cu inimă',
         ':two_men_with_heart:',
         'Cupă cu inimă: Oan, Om',
-        ':man:'
+        ':man:',
+        'aniversare',
+        'bărbat',
+        'cuplu',
+        'cuplu cu inimă',
+        'doi',
+        'dragoste',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
-    '👩‍❤️‍👩': [
+    '👩{{skin_tone}}‍❤️‍👩{{skin_tone}}': [
         'Două femei cu inimă',
         ':two_women_with_heart:',
         'Cuplu cu inimă: Femei, Femeie',
-        ':woman:'
+        ':woman:',
+        'aniversare',
+        'cuplu',
+        'cuplu cu inimă',
+        'doi',
+        'dragoste',
+        'femeie',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
     '💏{{skin_tone}}': [
         'Sărut facut',
         ':couple_kissing:',
         'Sărut',
         'Sexul Neutral Ucigaș',
-        ':person:'
+        ':person:',
+        'aniversare',
+        'cuplu',
+        'dragoste',
+        'inimă',
+        'întâlnire',
+        'iubire',
+        'pupic',
+        'romantic'
     ],
-    '👩‍❤️‍💋‍👨': [
+    '👩{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Man și Sărut Femeie',
-        ':man_and_woman_kissing:'
+        ':man_and_woman_kissing:',
+        'aniversare',
+        'bărbat',
+        'cuplu',
+        'dragoste',
+        'femeie',
+        'inimă',
+        'întâlnire',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
-    '👨‍❤️‍💋‍👨': [
+    '👨{{skin_tone}}‍❤️‍💋‍👨{{skin_tone}}': [
         'Doi Bărbaţi Bărbaţi',
         ':two_men_kissing:',
         'Om și Man Kissing',
-        ':man:'
+        ':man:',
+        'aniversare',
+        'bărbat',
+        'cuplu',
+        'dragoste',
+        'inimă',
+        'întâlnire',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
-    '👩‍❤️‍💋‍👩': [
+    '👩{{skin_tone}}‍❤️‍💋‍👩{{skin_tone}}': [
         'Două femei sărutate',
         ':two_women_kissing:',
         'Femei și Sărut Femeie',
-        ':woman:'
+        ':woman:',
+        'aniversare',
+        'cuplu',
+        'dragoste',
+        'femeie',
+        'inimă',
+        'întâlnire',
+        'iubire',
+        'pupic',
+        'romantic',
+        'sărut'
     ],
     '💆{{skin_tone}}‍♂️': [
         'Masaj pentru Masajul Masajului Bărbat',
         ':man_getting_head_massage:',
         ':getting_head_massage:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care primește un masaj facial',
+        'bărbat primește masaj facial',
+        'durere de cap',
+        'față',
+        'masaj facial',
+        'relaxant',
+        'relaxare',
+        'salon',
+        'tensiune'
     ],
     '💆{{skin_tone}}‍♀️': [
         'Masajul Căutării Femeiei',
         ':woman_getting_head_massage:',
         ':getting_head_massage:',
-        ':woman:'
+        ':woman:',
+        'față',
+        'femeie',
+        'femeie care primește un masaj facial',
+        'masaj facial'
     ],
     '💆{{skin_tone}}': [
         'Masajul Persoanei Primește',
         ':person_getting_head_massage:',
         ':getting_head_massage:',
-        ':person:'
+        ':person:',
+        'durere de cap',
+        'față',
+        'masaj',
+        'masaj facial',
+        'persoană care primește un masaj',
+        'persoană care primește un masaj facial',
+        'relaxare',
+        'salon',
+        'spa',
+        'tensiune',
+        'terapie',
+        'tratament'
     ],
     '💇{{skin_tone}}‍♂️': [
         'Bărbat Haircut',
         ':man_getting_haircut:',
         ':getting_haircut:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care se tunde',
+        'bărbier',
+        'coafor',
+        'frizerie',
+        'frumusețe',
+        'păr',
+        'tunsoare'
     ],
     '💇{{skin_tone}}‍♀️': [
         'Haircut Femeie',
         ':woman_getting_haircut:',
         ':getting_haircut:',
-        ':woman:'
+        ':woman:',
+        'coafor',
+        'femeie',
+        'femeie care se tunde',
+        'tunsoare'
     ],
     '💇{{skin_tone}}': [
         'Persoana care obține păduchii',
         ':person_getting_haircut:',
         ':getting_haircut:',
-        ':person:'
+        ':person:',
+        'coafat',
+        'coafor',
+        'femeie care se tunde',
+        'foarfecă',
+        'frizerie',
+        'frumusețe',
+        'păr',
+        'persoană care se tunde',
+        'salon',
+        'stil',
+        'tuns',
+        'tunsoare'
     ],
     '🛌{{skin_tone}}': [
         'Cazare dormit',
         'obosit',
         ':sleeping_accommodation:',
         'Persoana în pat',
-        'Dorință persoană'
+        'Dorință persoană',
+        'a dormi',
+        'adormit',
+        'doarme',
+        'dormit',
+        'hotel',
+        'nani',
+        'noapte bună',
+        'oboseală',
+        'om',
+        'ora de culcare',
+        'pat',
+        'persoană în pat',
+        'pui de somn',
+        'somn',
+        'somn ușor',
+        'somnic',
+        'zzzz'
     ],
     '🛀{{skin_tone}}': [
         'Persoana care depune jurământul',
@@ -2604,19 +5764,41 @@ emojis_language[lang][3] = {
         'Săpun',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'baie',
+        'cadă',
+        'om',
+        'persoană care face baie'
     ],
     '🧌': [
-        'Troll',
-        ':troll:'
+        'Trol',
+        ':troll:',
+        'basm',
+        'fantezie',
+        'monstru',
+        'poveste'
     ],
     '👺': [
-        'Goblin',
+        'Spiriduș',
         ':goblin:',
         'Față Nose lungă',
         'Mască roșie',
         'Tengu',
-        'Goblin japonez'
+        'Goblin japonez',
+        'basm',
+        'creatură',
+        'fantezie',
+        'față',
+        'japonez',
+        'magie',
+        'mască',
+        'monstru',
+        'noh',
+        'omuleț',
+        'poveste',
+        'rău',
+        'supărat',
+        'teatru'
     ]
 };
 /*animals*/
@@ -2629,7 +5811,16 @@ emojis_language[lang][4] = {
         'Pisică fericită',
         'Pisică zâmbitoare',
         'Față fericită de pisică',
-        'Zâmbește fața pisicii cu gură deschisă'
+        'Zâmbește fața pisicii cu gură deschisă',
+        'animal',
+        'deschis',
+        'deschisă',
+        'față',
+        'gură',
+        'pisică',
+        'pisică încântată',
+        'pisică zâmbind cu gura deschisă',
+        'zâmbet'
     ],
     '😸': [
         'Clasificare pisică cu ochi zâmbitori',
@@ -2637,14 +5828,35 @@ emojis_language[lang][4] = {
         '::D:',
         'Pisica de câştig',
         'Pisică fericită',
-        'Câștigarea feței pisicii'
+        'Câștigarea feței pisicii',
+        'animal',
+        'față',
+        'încântare',
+        'ochi',
+        'ochi închiși',
+        'pisică',
+        'pisică încântată cu ochi zâmbitori',
+        'pisică rânjind cu ochi zâmbitori',
+        'rânjet',
+        'zâmbet'
     ],
     '😹': [
         'Pisică cu fraze de Joy',
         ':laughing_cat:',
         '::):',
         'Pisica cu lacrimi fericite',
-        'Pisica de râs'
+        'Pisica de râs',
+        'animal',
+        'bucurie',
+        'față',
+        'fericire',
+        'lacrimi',
+        'lol',
+        'pisică',
+        'pisică cu lacrimi de bucurie',
+        'râde',
+        'râs',
+        'râset'
     ],
     '😻': [
         'Pisică zâmbită cu ochi de inimă',
@@ -2652,21 +5864,49 @@ emojis_language[lang][4] = {
         ':*.*:',
         'Pisica ochilor inimii',
         'Pisică de iubit',
-        'Pisică zâmbită cu ochi modelați pentru inimă'
+        'Pisică zâmbită cu ochi modelați pentru inimă',
+        'animal',
+        'dragoste',
+        'față',
+        'inimă',
+        'inimioare',
+        'iubire',
+        'ochi',
+        'pisică',
+        'pisică zâmbind cu ochii inimioare',
+        'pisică zâmbitoare cu inimioare la ochi',
+        'zâmbet'
     ],
     '😼': [
         'Pisică cu zâmbet Wry',
         ':cat_with_wry_smile:',
         'Pisică cu migdală',
         'Față de mestecat',
-        'Pisică cu zâmbet grătar'
+        'Pisică cu zâmbet grătar',
+        'animal',
+        'față',
+        'ironic',
+        'ironie',
+        'pisică',
+        'pisică cu zâmbet ironic',
+        'șiretenie',
+        'zâmbet'
     ],
     '😽': [
         'Pisică sărutată',
         ':kissing_cat:',
         '::*:',
         'Față sărută pisică',
-        'Pisica sărutată cu ochi închiși'
+        'Pisica sărutată cu ochi închiși',
+        'animal',
+        'față',
+        'ochi',
+        'pisică',
+        'pisică pupăcioasă',
+        'pisică pupând cu ochii închiși',
+        'pupic',
+        'pupici',
+        'sărut'
     ],
     '🙀': [
         'Pisică Weary',
@@ -2675,20 +5915,58 @@ emojis_language[lang][4] = {
         'Pisică speriată',
         'Pisică de ecran',
         'Screeningul feței pisicilor în frică',
-        'Față Pisică Weary'
+        'Față Pisică Weary',
+        'animal',
+        'doamne',
+        'față',
+        'față de pisică obosită',
+        'oboseală',
+        'oh',
+        'pisică',
+        'pisică surprinsă',
+        'șoc',
+        'șocat',
+        'sperietură',
+        'surprins',
+        'surpriză',
+        'uimire',
+        'wow'
     ],
     '😿': [
         'Pisică de Plâns',
         ':crying_cat:',
         '::(:',
         'Pisică tristă',
-        'Față plutitoare'
+        'Față plutitoare',
+        'animal',
+        'față',
+        'față de pisică plângând',
+        'lacrimă',
+        'pisică',
+        'pisică plângând',
+        'plânge',
+        'plâns',
+        'plânset',
+        'trist',
+        'tristețe'
     ],
     '😾': [
         'Pisica Pouting',
         ':pouting_cat:',
         'Grumpy Cat',
-        'Față Pisică'
+        'Față Pisică',
+        'animal',
+        'bosumflare',
+        'bosumflat',
+        'enervare',
+        'enervat',
+        'față',
+        'față de pisică bosumflată',
+        'îmbufnare',
+        'pisică',
+        'pisică îmbufnată',
+        'supărare',
+        'supărat'
     ],
     '🙈': [
         'Maimuță văduvă',
@@ -2697,7 +5975,24 @@ emojis_language[lang][4] = {
         ':see_no_evil_mokey:',
         ':monkey:',
         'Mizar',
-        'Ochi acoperiți de maimuțe'
+        'Ochi acoperiți de maimuțe',
+        'am uitat',
+        'ascuns',
+        'doamne',
+        'față',
+        'gest',
+        'interzis',
+        'jenat',
+        'nepermis',
+        'nu pot să mă uit',
+        'nu văd nimic rău',
+        'observa',
+        'ochi acoperiți',
+        'omg',
+        'rău',
+        'sacru',
+        'secret',
+        'supraveghea'
     ],
     '🙉': [
         'Maimuță ear-fără rău',
@@ -2706,7 +6001,24 @@ emojis_language[lang][4] = {
         ':hear_no_evil_monkey:',
         ':monkey:',
         'Kikazaru',
-        'Urechi acoperitori de maimuțe'
+        'Urechi acoperitori de maimuțe',
+        'animal',
+        'asculta',
+        'auz',
+        'față',
+        'gest',
+        'interzis',
+        'nepermis',
+        'nu',
+        'nu aud nimic rău',
+        'nu vreau să aud',
+        'nu vreau să știu',
+        'ochi acoperiți',
+        'rău',
+        'secret',
+        'șșșt',
+        'urechi',
+        'urechi acoperite'
     ],
     '🙊': [
         'Maimuță nicovală',
@@ -2716,332 +6028,671 @@ emojis_language[lang][4] = {
         ':monkey:',
         'Iwazar',
         'Gură pentru acoperirea maimuțelor',
-        'Fără vorbire'
+        'Fără vorbire',
+        'animal',
+        'față',
+        'gest',
+        'gură',
+        'gură acoperită',
+        'interzis',
+        'liniște',
+        'nepermis',
+        'nu',
+        'nu spun nimic',
+        'nu spun nimic rău',
+        'nu zic nimic',
+        'oops',
+        'rău',
+        'secret',
+        'tăcea',
+        'ups',
+        'vorbire',
+        'vorbit'
     ],
     '🐵': [
         'Față maimuță',
         ':monkey_face:',
         'Maimuță',
-        'Capul Maimuței'
+        'Capul Maimuței',
+        'animal',
+        'banană',
+        'cap de maimuță',
+        'față',
+        'față de maimuță'
     ],
     '🐒': [
         'Maimuță',
         ':monkey:',
-        'Maimuță Cheeky'
+        'Maimuță Cheeky',
+        'animal',
+        'banană'
     ],
     '🦍': [
-        'Gorilla',
-        ':gorilla:'
+        'Gorilă',
+        ':gorilla:',
+        'animal',
+        'animal sălbatic'
     ],
     '🐶': [
         'Faţă de câine',
         ':dog_face:',
         'Câine',
-        'Cupple'
+        'Cupple',
+        'adorabil',
+        'animal',
+        'animal de companie',
+        'cățel',
+        'cățeluș',
+        'companie',
+        'cuțu',
+        'domestic',
+        'față',
+        'față de câine',
+        'pui',
+        'pui de cățel'
     ],
     '🐕': [
         'Câine',
         ':dog:',
         'Doggo',
-        'Akita Inu'
+        'Akita Inu',
+        'animal de companie',
+        'animal domestic',
+        'animale',
+        'câini'
     ],
     '🦮': [
         'Vedere câine Ochi',
         ':seeing_eye_dog:',
-        'Câine Ghidat'
+        'Câine Ghidat',
+        'accesibilitate',
+        'animal',
+        'câine ghid',
+        'câine însoțitor',
+        'ghid',
+        'nevăzător',
+        'orb'
     ],
     '🐕‍🦺': [
         'Câini de serviciu',
-        ':service_dog:'
+        ':service_dog:',
+        'accesibilitate',
+        'animal',
+        'asistență',
+        'câine',
+        'câine de asistență',
+        'servicii',
+        'utilitar'
     ],
     '🐩': [
-        'Poodle',
+        'Pudel',
         ':poodle:',
         'Câine',
         'Poodle de miniatură',
         'Poodle standard',
-        'Poodle de jucării'
+        'Poodle de jucării',
+        'animal',
+        'caniș',
+        'pufos',
+        'rasă'
     ],
     '🐺': [
         'Lup',
         ':wolf:',
         'Față lup',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'animal',
+        'față',
+        'sălbatic'
     ],
     '🦊': [
         'Vulpe',
         ':fox:',
         'Față vulcanică',
-        ':orange:'
+        ':orange:',
+        'animal',
+        'față',
+        'față de vulpe'
     ],
     '🦝': [
-        'Raccoon',
-        ':raccoon:'
+        'Raton',
+        ':raccoon:',
+        'animal',
+        'curios',
+        'șiret',
+        'șmecher',
+        'ursuleț spălător',
+        'viclean'
     ],
     '🐱': [
         'Pisică fațetă',
         ':cat_face:',
         ':3',
         'Pisici',
-        'Pitt'
+        'Pitt',
+        'animal',
+        'animal de companie',
+        'cap',
+        'cap de pisică',
+        'companie',
+        'domestic',
+        'față',
+        'față de pisică',
+        'pisică',
+        'pisicuță',
+        'pisoi'
     ],
     '🐈': [
         'Pisică',
         ':cat:',
         'Pisică locală',
         'Moment',
-        'Houseat'
+        'Houseat',
+        'animal de companie',
+        'animal domestic',
+        'animale',
+        'pisici',
+        'pisicuță',
+        'pisoi'
     ],
     '🐈‍⬛': [
         'Pisica Neagră',
         ':black_cat:',
-        ':black:'
+        ':black:',
+        'animal',
+        'felină',
+        'ghinion',
+        'mâță',
+        'miau',
+        'miorlăit',
+        'motan',
+        'neagră',
+        'negru',
+        'pisică'
     ],
     '🦁': [
         'Leu',
         ':lion:',
-        'Față leu'
+        'Față leu',
+        'animal',
+        'cap de leu',
+        'coamă',
+        'față',
+        'față de leu',
+        'horoscop',
+        'puternic',
+        'răget',
+        'rege',
+        'sălbatic',
+        'zodiac',
+        'zodie'
     ],
     '🐯': [
         'Față tigru',
         ':tiger_face:',
-        'Tigru drăguț'
+        'Tigru drăguț',
+        'animal',
+        'animal de pradă',
+        'cap de tigru',
+        'față',
+        'față de tigru',
+        'felină',
+        'tigru'
     ],
     '🐅': [
         'Tigru',
         ':tiger:',
-        'Tigru Bengal'
+        'Tigru Bengal',
+        'animal',
+        'animal de pradă',
+        'animale',
+        'felină',
+        'grădină zoologică',
+        'sălbatic',
+        'zoo'
     ],
     '🐆': [
         'Leopard',
         ':leopard:',
         'Leopard african',
-        'Jaguar'
+        'Jaguar',
+        'animal',
+        'animal de pradă',
+        'animale',
+        'felină',
+        'grădină zoologică',
+        'sălbatic',
+        'zoo'
     ],
     '🐴': [
         'Față de cal',
         ':horse_face:',
-        'Capac de cal'
+        'Capac de cal',
+        'animal',
+        'cal',
+        'căluț',
+        'cap',
+        'domestic',
+        'echitație',
+        'față',
+        'fermă',
+        'mânz'
     ],
     '🐎': [
         'Cai',
         ':horse:',
         'Cai de alunecare',
-        'Cursa'
+        'Cursa',
+        'animal',
+        'animal domestic',
+        'armăsar',
+        'cal',
+        'cal de curse',
+        'curse',
+        'echitație',
+        'ecvestru',
+        'fermă',
+        'întrecere'
     ],
     '🦄': [
         'Unicorn',
         ':unicorn:',
-        'Față unicorn'
+        'Față unicorn',
+        'animal',
+        'cap de unicorn',
+        'fantastic',
+        'fantezie',
+        'față',
+        'față de inorog',
+        'față de unicorn',
+        'inorog',
+        'licornă'
     ],
     '🦓': [
-        'Zebra',
+        'Zebră',
         ':zebra:',
         'Față zebră',
         ':white:',
-        ':black:'
+        ':black:',
+        'animal sălbatic',
+        'dungi',
+        'zebra'
     ],
     '🦌': [
         'Căprioară',
         ':deer:',
         'Buck',
         'Rener',
-        'Stag'
+        'Stag',
+        'animal',
+        'animal sălbatic',
+        'cerb'
     ],
     '🐮': [
         'Față de vacă',
         ':cow_face:',
         'Vacă',
-        'Vacă fericită'
+        'Vacă fericită',
+        'animal domestic',
+        'cap de vacă',
+        'față',
+        'fermă',
+        'lapte',
+        'mu'
     ],
     '🐂': [
-        'Ox',
+        'Bou',
         ':ox:',
         'Tal',
         'Buletin',
         'Oxen',
-        'Steer'
+        'Steer',
+        'animal domestic',
+        'animale',
+        'horoscop',
+        'taur',
+        'zodiac',
+        'zodie'
     ],
     '🐃': [
         'Bivol de apă',
         ':water_buffalo:',
         'Bivol',
-        'Buffalo de apă menajeră'
+        'Buffalo de apă menajeră',
+        'animal domestic',
+        'animale',
+        'apă',
+        'bizon',
+        'grădina zoologică',
+        'zoo'
     ],
     '🐄': [
         'Vacă',
         ':cow:',
-        'Vacă de lapte'
+        'Vacă de lapte',
+        'animal domestic',
+        'animale',
+        'fermă',
+        'lapte',
+        'mu'
     ],
     '🐷': [
         'Față porc',
         ':pig_fase:',
         'Porc',
         'Capac de porc',
-        ':pink:'
+        ':pink:',
+        'animal',
+        'animal domestic',
+        'cap de porc',
+        'față',
+        'fermă',
+        'purceluș',
+        'slănină',
+        'șuncă'
     ],
     '🐖': [
         'Porc',
         ':pig:',
         'Jurnal',
         'Sow',
-        ':pink:'
+        ':pink:',
+        'animal domestic',
+        'animale',
+        'fermă',
+        'purcel',
+        'scroafă',
+        'slănină'
     ],
     '🐗': [
         'Ambarcator',
         ':boar:',
         'Warthog',
         'Băcaș sălbatic',
-        'Porc sălbatic'
+        'Porc sălbatic',
+        'animal',
+        'animal sălbatic',
+        'mistreț',
+        'porc',
+        'vier'
     ],
     '🐽': [
         'Nuci de porc',
-        ':pig_nose:'
+        ':pig_nose:',
+        'animal',
+        'față',
+        'fermă',
+        'nas',
+        'porc',
+        'rât'
     ],
     '🐏': [
-        'Ram',
+        'Berbec',
         ':ram:',
-        'Ovine'
+        'Ovine',
+        'animal',
+        'animal domestic',
+        'animale',
+        'coarne',
+        'horoscop',
+        'oaie',
+        'zodiac',
+        'zoo'
     ],
     '🐑': [
-        'Ewe',
+        'Oaie',
         ':ewe:',
         'Lamb',
-        'Ovine'
+        'Ovine',
+        'animal',
+        'animal domestic',
+        'berbec',
+        'fermă',
+        'lână',
+        'miel',
+        'mioară',
+        'pufos'
     ],
     '🐐': [
         'Capră',
-        ':goat:'
+        ':goat:',
+        'animal',
+        'animal domestic',
+        'animale',
+        'capricorn',
+        'fermă',
+        'lapte',
+        'țap',
+        'zodiac'
     ],
     '🐪': [
         'Cămilă',
         ':camel:',
         'Cămilă arabă',
         'Cămilă Dromedaliară',
-        'Tabără cu pompă unică'
+        'Tabără cu pompă unică',
+        'animal',
+        'cocoașă',
+        'deșert',
+        'dromader'
     ],
     '🐫': [
         'Camp doi-Hump',
         ':two-hump_camel:',
         ':two_hump_camel:',
         'Cămilă asiatică',
-        'Cămilă Bactriană'
+        'Cămilă Bactriană',
+        'animal',
+        'cămilă',
+        'cocoașă',
+        'cocoașe',
+        'deșert'
     ],
     '🦙': [
-        'Llama',
+        'Lamă',
         ':llama:',
-        'Alpaca'
+        'Alpaca',
+        'animal',
+        'blană',
+        'guanaco',
+        'lama',
+        'lână',
+        'vicuna'
     ],
     '🦒': [
-        'Giraffe',
+        'Girafă',
         ':giraffe:',
-        'Giraffe Face'
+        'Giraffe Face',
+        'pete'
     ],
     '🐘': [
         'Elefant',
-        ':elephant:'
+        ':elephant:',
+        'animal sălbatic',
+        'junglă',
+        'savană'
     ],
     '🦏': [
-        'Rhinoceros',
+        'Rinocer',
         ':rhinoceros:',
-        'Rhino'
+        'Rhino',
+        'animal',
+        'animal sălbatic'
     ],
     '🦛': [
-        'Hippopotamus',
+        'Hipopotam',
         ':hippopotamus:',
-        'Hippo'
+        'Hippo',
+        'animal',
+        'hipo'
     ],
     '🐭': [
         'Fața mouse-ului',
         ':mouse_face:',
-        'Șoricel'
+        'Șoricel',
+        'animal',
+        'cap de șoarece',
+        'față',
+        'față de șoarece',
+        'șoarece'
     ],
     '🐁': [
         'Șoricel',
         ':mouse:',
         'Dormson',
         'Roz',
-        'Șoareci'
+        'Șoareci',
+        'animal',
+        'animale',
+        'rozător',
+        'șoarece'
     ],
     '🐀': [
         'Șobolan',
         ':rat:',
-        'Roz'
+        'Roz',
+        'animal',
+        'rozător'
     ],
     '🐹': [
         'Hamster',
         ':hamster:',
-        'Față de Hamster'
+        'Față de Hamster',
+        'animal',
+        'animal de companie',
+        'cap de hamster',
+        'față'
     ],
     '🐰': [
         'Față iepure',
         ':rabbit_face:',
-        'Iepuraşul de Paşte'
+        'Iepuraşul de Paşte',
+        'animal',
+        'animal de companie',
+        'cap de iepure',
+        'față',
+        'față de iepure',
+        'iepuraș',
+        'iepure'
     ],
     '🐇': [
         'Iepure',
         'Bunny',
         ':rabbit:',
-        'Iepure de iepure'
+        'Iepure de iepure',
+        'animal',
+        'animal de companie',
+        'iepuraș',
+        'rozător'
     ],
     '🐿️': [
-        'Chipmunk',
+        'Veveriță',
         ':chipmunk:',
-        'Veveriță'
+        'animal',
+        'rozător'
     ],
     '🦔': [
-        'Hedgehog',
-        ':hedgehog:'
+        'Arici',
+        ':hedgehog:',
+        'ace',
+        'țepi',
+        'țepos'
     ],
     '🦇': [
         'Liliac',
         ':bat:',
         'Batman',
-        ':black:'
+        ':black:',
+        'animal',
+        'vampir'
     ],
     '🐻': [
         'Urs',
         ':bear:',
         'Față de urs',
         'Urs Teddy',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'cap de urs',
+        'față',
+        'grizzly',
+        'miere',
+        'ursuleț'
     ],
     '🐨': [
         'Koala',
         ':koala:',
-        'Față Koala'
+        'Față Koala',
+        'animal',
+        'australia',
+        'marsupial',
+        'urs',
+        'ursuleț'
     ],
     '🐼': [
         'Panda',
         ':panda:',
-        'Față Panda'
+        'Față Panda',
+        'animal',
+        'bambus',
+        'cap de panda',
+        'față',
+        'față de panda',
+        'urs'
     ],
     '🦘': [
         'Cangur',
         ':kangaroo:',
-        'Roo'
+        'Roo',
+        'animal',
+        'australia',
+        'marsupial',
+        'salt',
+        'săritură',
+        'țopăit'
     ],
     '🦡': [
         'Insignă',
-        ':badger:'
+        ':badger:',
+        'animal',
+        'bursuc',
+        'pacoste',
+        'viezure',
+        'viezure melivor'
     ],
     '🦃': [
         'Turcia',
         ':turkey:',
         'Recunoştinţă Turciei',
-        'Sălbatic Turcia'
+        'Sălbatic Turcia',
+        'curcan',
+        'pasăre',
+        'ziua recunoștinței'
     ],
     '🐔': [
         'Pui',
         ':chicken:',
-        'Hen'
+        'Hen',
+        'animal',
+        'cloșcă',
+        'găină',
+        'galinacee',
+        'ornitologie',
+        'pasăre'
     ],
     '🐓': [
         'Cioc',
         ':cock:',
         'Rooster',
-        'Cacerel'
+        'Cacerel',
+        'animal',
+        'animale',
+        'cocoș',
+        'galinacee',
+        'masculin',
+        'ornitologie',
+        'pasăre'
     ],
     '🐣': [
         'Pui de pălărie',
@@ -3049,185 +6700,376 @@ emojis_language[lang][4] = {
         'Pui de pui',
         'Pălărie de pui',
         'Egg',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'eclozare',
+        'ou',
+        'pasăre',
+        'pui',
+        'pui în găoace',
+        'puișor'
     ],
     '🥚': [
-        'Egg',
-        ':egg:'
+        'Ou',
+        ':egg:',
+        'mâncare',
+        'mic-dejun'
     ],
     '🐤': [
         'Pui de bebeluș',
         ':baby_chick:',
         'Pasărea galbenă',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'galinacee',
+        'ornitologie',
+        'pasăre',
+        'pui',
+        'pui de găină',
+        'puișor'
     ],
     '🐥': [
         'Pui fata fata fata',
         ':front_baby_chick:',
         'Pui de bebeluș',
         'Pui în picioare',
-        ':yellow:'
+        ':yellow:',
+        'animal',
+        'nou-născut',
+        'pasăre',
+        'pui',
+        'pui de găină din față',
+        'puișor'
     ],
     '🐦': [
         'Pasăre',
-        ':bird:'
+        ':bird:',
+        'animal',
+        'ornitologie'
     ],
     '🐧': [
-        'Penguin',
-        ':penguin:'
+        'Pinguin',
+        ':penguin:',
+        'animal',
+        'antartica',
+        'frig',
+        'gheață',
+        'ornitologie',
+        'pasăre'
     ],
     '🕊️': [
         'Dovadchar@@0',
         ':Dove:',
         'Dovada păcii',
-        ':white:'
+        ':white:',
+        'pace',
+        'pasăre',
+        'porumbel',
+        'porumbiță',
+        'zbor'
     ],
     '🦅': [
         'Vântână',
         ':Eagle:',
-        'Umplutură Balans'
+        'Umplutură Balans',
+        'acvilă',
+        'animal',
+        'ornitologie',
+        'pasăre',
+        'șoim',
+        'vultur'
     ],
     '🦆': [
         'Rață',
-        ':Duck:'
+        ':Duck:',
+        'animal',
+        'ornitologie',
+        'pasăre'
     ],
     '🦢': [
         'Lebădă',
         ':swan:',
-        ':white:'
+        ':white:',
+        'animal',
+        'grație',
+        'ornitologie',
+        'pasăre',
+        'rățușca cea urâtă'
     ],
     '🦉': [
         'Bufniță',
         ':owl:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'de noapte',
+        'înțelepciune',
+        'înțelept',
+        'ornitologie',
+        'pasăre'
     ],
     '🦚': [
         'Pașote',
-        ':peacock:'
+        ':peacock:',
+        'animal',
+        'colorat',
+        'fiță',
+        'fițe',
+        'mândră',
+        'mândrie',
+        'mândru',
+        'orgoliu',
+        'ornitologie',
+        'ostentație',
+        'ostentativ',
+        'paradă',
+        'pasăre',
+        'pasăre frumoasă',
+        'păun'
     ],
     '🦜': [
         'Papagal',
-        ':parrot:'
+        ':parrot:',
+        'animal',
+        'imitație',
+        'ornitologie',
+        'papagal mare',
+        'pasăre',
+        'pirat',
+        'vorbit',
+        'vorbitor'
     ],
     '🐸': [
         'Brăjitor',
         ':frog:',
         'Toad',
         'Față de rog',
-        ':green:'
+        ':green:',
+        'animal',
+        'batracian',
+        'broască',
+        'broscoi'
     ],
     '🐊': [
         'Crocodil',
         ':crocodile:',
         'Aligator',
         'Croc',
-        ':green:'
+        ':green:',
+        'animal',
+        'animale',
+        'grădina zoologică',
+        'reptilă',
+        'zoo'
     ],
     '🐢': [
         'Țestoasă',
         ':turtle:',
         'Tortoise',
-        ':green:'
+        ':green:',
+        'animal',
+        'broască',
+        'carapace'
     ],
     '🦎': [
         'Șopârlă',
         ':lizard:',
         'Gecko',
-        ':green:'
+        ':green:',
+        'animal',
+        'reptilă',
+        'târâtoare'
     ],
     '🐍': [
         'Șarpe',
         ':snake:',
-        'Serpent'
+        'Serpent',
+        'animal',
+        'ofiucus',
+        'reptilă',
+        'târâtoare',
+        'zodiac'
     ],
     '🐲': [
         'Fața Dragonului',
         ':dragon_face:',
-        'Capul Dragonului'
+        'Capul Dragonului',
+        'animal',
+        'balaur',
+        'basm',
+        'cap',
+        'cap de dragon',
+        'dragon',
+        'fantastic',
+        'față',
+        'față de dragon',
+        'poveste'
     ],
     '🐉': [
         'Dragon',
-        ':dragon:'
+        ':dragon:',
+        'animal',
+        'balaur',
+        'basm',
+        'cavaler',
+        'cavaleri',
+        'poveste'
     ],
     '🦕': [
         'Sauropod',
         ':sauropod:',
         'Brachiosaurus',
         'Brontosaurus',
-        'Dinosaur'
+        'Dinosaur',
+        'brahiozaur',
+        'brontozaur',
+        'dinozaur',
+        'diplodoc',
+        'diplodocus'
     ],
     '🦖': [
         'T-Rex',
         ':t-rex:',
         ':t_rex:',
-        'Tyrannosaurus Rex'
+        'Tyrannosaurus Rex',
+        'dinozaur',
+        't rex',
+        'tiranozaur Rex'
     ],
     '🐳': [
         'Scurtarea balenelor',
         ':spouting_whale:',
-        'Balenă drăguță'
+        'Balenă drăguță',
+        'animal',
+        'apă',
+        'balenă',
+        'balenă împroșcând apă',
+        'jet',
+        'ocean',
+        'plajă'
     ],
     '🐋': [
         'Balenă',
-        ':whale:'
+        ':whale:',
+        'acvatic',
+        'animal',
+        'mamifer',
+        'ocean',
+        'plajă',
+        'uriaș'
     ],
     '🐬': [
         'Delfină',
-        ':dolphin:'
+        ':dolphin:',
+        'animal',
+        'delfin',
+        'mamifer acvatic',
+        'ocean'
+    ],
+    '🫍': [
+        'Orca',
+        ':orca:',
+        'marine',
+        'ocean',
+        'whale',
+        'balenă',
+        'marin'
     ],
     '🐟': [
         'Pești',
         ':fish:',
-        'Pește de apă dulce'
+        'Pește de apă dulce',
+        'animal',
+        'cină',
+        'horoscop',
+        'pescuit',
+        'pește',
+        'zodiac',
+        'zodie'
     ],
     '🐠': [
         'Pești tropicali',
         ':tropical_fish:',
         'Pești',
-        'Peşte galben-albastru'
+        'Peşte galben-albastru',
+        'animal',
+        'exotic',
+        'pește',
+        'tropical'
     ],
     '🐡': [
         'Specii de flori',
         ':blowfish:',
         'Fugu',
-        'Pufferfish'
+        'Pufferfish',
+        'animal',
+        'pește',
+        'pește balon',
+        'pește țepos',
+        'țepi'
     ],
     '🦈': [
         'Rechin',
         ':shark:',
-        'Marele rechin alb'
+        'Marele rechin alb',
+        'animal',
+        'pește'
     ],
     '🐙': [
         'Caracatiţă',
-        ':octopus:'
+        ':octopus:',
+        'animal',
+        'caracatiță',
+        'ocean',
+        'tentacule'
     ],
     '🐚': [
         'Proiectil Spiral',
         ':spiral_shell:',
         'Proiectil de mare',
-        'Proiectile'
+        'Proiectile',
+        'animal',
+        'cochilie',
+        'cochilie spiralată',
+        'plajă',
+        'scoică',
+        'spirală'
     ],
     '🐌': [
         'Cuib',
         ':snail:',
         'Slug',
-        'Grădină de grădină'
+        'Grădină de grădină',
+        'animal',
+        'cochilie',
+        'codobelc',
+        'escargot',
+        'grădină',
+        'melc',
+        'natură'
     ],
     '🦋': [
         'Fluture',
-        ':butterfly:'
+        ':butterfly:',
+        'fluturaș',
+        'frumos',
+        'insectă'
     ],
     '🐛': [
-        'Bug',
+        'Gândac',
         ':bug:',
         'Caterpilon',
-        'Insectă'
+        'Insectă',
+        'animal',
+        'grădină'
     ],
     '🐜': [
-        'Ant',
+        'Furnică',
         ':ant:',
         'Bug',
-        'Insectă'
+        'Insectă',
+        'animal',
+        'colonie',
+        'grădină'
     ],
     '🐝': [
         'Miere',
@@ -3235,162 +7077,332 @@ emojis_language[lang][4] = {
         'Albină',
         'Bumblebee',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'animal',
+        'aripi',
+        'bondar',
+        'insectă',
+        'natură',
+        'polen',
+        'primăvară'
     ],
     '🐞': [
         'Gândac de ladă',
         ':lady_beetle:',
         'Ladybird',
         'Ladybug',
-        'Bug'
+        'Bug',
+        'animal',
+        'buburuză',
+        'buline',
+        'cărăbuș',
+        'gărgăriță',
+        'grădină',
+        'insectă',
+        'natură'
     ],
     '🦗': [
         'Crichet',
         ':cricket:',
-        'Cumpărător'
+        'Cumpărător',
+        'greier',
+        'greiere',
+        'insectă',
+        'lăcustă'
     ],
     '🕷️': [
         'Păianjen',
-        ':spider:'
+        ':spider:',
+        'arahnidă',
+        'insectă',
+        'pânză'
     ],
     '🦂': [
         'Scorpion',
-        ':scorpion:'
+        ':scorpion:',
+        'horoscop',
+        'insectă',
+        'venin',
+        'zodiac',
+        'zodie'
     ],
     '🦟': [
         'Ţânţar',
         ':mosquito:',
-        ':black:'
+        ':black:',
+        'boală',
+        'ciupitură',
+        'febră',
+        'insectă',
+        'înțepătură',
+        'malarie',
+        'pișcătură',
+        'țânțar',
+        'virus'
     ],
     '🦀': [
         'Capb',
         ':crab:',
-        ':red:'
+        ':red:',
+        'crab',
+        'horoscop',
+        'rac',
+        'zodiac',
+        'zodie'
     ],
     '🦞': [
-        'Lobster',
-        ':lobster:'
+        'Homar',
+        ':lobster:',
+        'animal',
+        'bisque',
+        'clești',
+        'fructe de mare',
+        'homar european',
+        'homar roșu',
+        'supă cremă de crustacee'
     ],
     '🦐': [
         'Crevete',
         ':shrimp:',
-        'Prawn'
+        'Prawn',
+        'fructe de mare',
+        'mâncare',
+        'mic'
     ],
     '🦑': [
         'Calmar',
-        ':squid:'
+        ':squid:',
+        'animal',
+        'calamar',
+        'mâncare',
+        'moluscă'
     ],
     '🦧': [
-        'Orangutan',
-        ':orangutan:'
+        'Urangutan',
+        ':orangutan:',
+        'animal',
+        'maimuță',
+        'primat',
+        'primate'
     ],
     '🦥': [
         'Înclinare',
-        ':sloth:'
+        ':sloth:',
+        'animal',
+        'leneș',
+        'lent',
+        'puturos',
+        'trândav'
     ],
     '🦦': [
-        'Otter',
-        ':otter:'
+        'Vidră',
+        ':otter:',
+        'alunecos',
+        'animal',
+        'jucăuș',
+        'pescuit'
     ],
     '🦨': [
-        'Skunk',
-        ':skunk:'
+        'Sconcs',
+        ':skunk:',
+        'împuțit',
+        'miros urât',
+        'mirositor',
+        'puți',
+        'urât mirositor'
     ],
     '🦬': [
         'Bizon',
-        ':bison:'
+        ':bison:',
+        'animal',
+        'bour',
+        'bufal',
+        'cireadă',
+        'zimbru'
     ],
     '🦣': [
         'Mamut',
         ':mammoth:',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'colți',
+        'dispariție',
+        'extincție',
+        'fildeș',
+        'lânos',
+        'mare'
     ],
     '🦫': [
         'Sărbător',
-        ':beaver:'
+        ':beaver:',
+        'animal',
+        'baraj',
+        'castor',
+        'dinți',
+        'ronțăit'
     ],
     '🐻‍❄️': [
         'Urs Polar',
         ':polar_bear:',
-        ':white:'
+        ':white:',
+        'alb',
+        'arctic',
+        'urs'
     ],
     '🦤': [
         'Dodo',
-        ':dodo:'
+        ':dodo:',
+        'animal',
+        'dispariție',
+        'extincție',
+        'mare',
+        'Mauritius',
+        'ornitologie',
+        'pasăre'
     ],
     '🦭': [
         'Sigiliu',
-        ':seal:'
+        ':seal:',
+        'animal',
+        'focă',
+        'leu de mare',
+        'ocean'
     ],
     '🪲': [
         'Gândac',
-        ':beetle:'
+        ':beetle:',
+        'animal',
+        'cărăbuș',
+        'insectă'
     ],
     '🪳': [
         'Cache-ul',
-        ':cockroach:'
+        ':cockroach:',
+        'animal',
+        'cărăbuș',
+        'gândac de bucătărie',
+        'insectă',
+        'parazit'
     ],
     '🪰': [
         'Zboară',
-        ':fly:'
+        ':fly:',
+        'animal',
+        'boală',
+        'dăunător',
+        'descompunere',
+        'insectă',
+        'muscă',
+        'putrezire'
     ],
     '🪱': [
         'Cald',
-        ':worm:'
+        ':worm:',
+        'anelid',
+        'animal',
+        'parazit',
+        'râmă',
+        'vierme'
     ],
     '🦩': [
         'Flamingo',
-        ':flamingo:'
+        ':flamingo:',
+        'colorat',
+        'flamboaiant',
+        'ornitologie',
+        'pasăre',
+        'roz',
+        'tropical',
+        'viu colorat'
     ],
     '🪹': [
         'Cuib gol',
         ':empty_nest:',
         'Păsări',
-        'Acasă'
+        'Acasă',
+        'cuibărire'
     ],
     '🪺': [
         'Cuib cu ouă',
         ':nest_with_eggs:',
         'Păsări',
-        'Acasă'
+        'Acasă',
+        'cuib',
+        'cuibăreală',
+        'cuibărit'
     ],
     '🫏': [
-        'Donkey',
+        'Măgar',
         ':donkey:',
         ':grey:',
-        ':gray:'
+        ':gray:',
+        'animal',
+        'asin',
+        'catâr',
+        'încăpățânat',
+        'mamifer'
     ],
     '🫎': [
-        'Moose',
+        'Elan',
         ':moose:',
         'Moose Face',
-        ':brown:'
+        ':brown:',
+        'animal',
+        'cerb',
+        'cornut',
+        'mamifer'
     ],
     '🪿': [
-        'Goose',
+        'Gâscă',
         ':goose:',
-        ':white:'
+        ':white:',
+        'gâgâit',
+        'gânsac',
+        'gâsculiță',
+        'pasăre',
+        'prostuț'
     ],
     '🪼': [
-        'Jellyfish',
+        'Meduză',
         ':jellyfish:',
-        ':blue:'
+        ':blue:',
+        'au',
+        'gelatină',
+        'înțepătură',
+        'marină',
+        'nevertebrată',
+        'urzicătură'
     ],
     '🐦‍⬛': [
-        'Black bird',
+        'Pasăre neagră',
         ':black_bird:',
         ':raven:',
         'Raven',
         'Crow',
         'Rook',
-        ':black:'
+        ':black:',
+        'cioară',
+        'corb',
+        'mierlă',
+        'neagră',
+        'pasăre'
     ],
     '🐦‍🔥': [
         'Phoenix',
         'Fire',
         'Reborn',
         ':phoenix:',
-        ':red:'
+        ':red:',
+        'ascensiune',
+        'fantezie',
+        'glorie',
+        'nemurire',
+        'pasăre de foc',
+        'regenerare',
+        'reîncarnare',
+        'reinventare',
+        'renaștere',
+        'transformare'
     ]
 };
 /*symbols*/
@@ -3400,7 +7412,15 @@ emojis_language[lang][5] = {
         ':heart_with_arrow:',
         'Săgeată cupid',
         'Lovestruck',
-        ':pink:'
+        ':pink:',
+        'cupidon',
+        'dragoste',
+        'inimă',
+        'inimă săgetată',
+        'întâlnire',
+        'iubire',
+        'săgeată',
+        'suferință'
     ],
     '💝': [
         'Inimă cu panglică',
@@ -3408,22 +7428,51 @@ emojis_language[lang][5] = {
         'Cutia de Ciocolată',
         'Cutie cadou',
         'Cadou Inimă',
-        ':red:'
+        ':red:',
+        'aniversare',
+        'cadou',
+        'dragoste',
+        'îndrăgostit',
+        'inimă',
+        'inimă cu fundiță',
+        'iubire',
+        'panglică'
     ],
     '💖': [
-        'Sparkling Heart',
+        'Inimă strălucitoare',
         ':sparkling_heart:',
         'Inimă Sparkle',
         'Inimă superficială',
         'Stele Inimă',
-        ':pink:'
+        ':pink:',
+        'dimineață',
+        'dragoste',
+        'entuziasm',
+        'fericire',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'noapte bună',
+        'pupici',
+        'sărut',
+        'sentiment',
+        'strălucire',
+        'xoxo'
     ],
     '💗': [
         'Creştere a inimii',
         ':growing_heart:',
         'Inimă multiplă',
         'Inimă triplă',
-        ':pink:'
+        ':pink:',
+        'dragoste',
+        'emoție',
+        'entuziasm',
+        'inimă',
+        'inimă care crește',
+        'iubire',
+        'neliniște',
+        'sărut'
     ],
     '💓': [
         'Inimă de bătăi',
@@ -3431,25 +7480,69 @@ emojis_language[lang][5] = {
         'Alarmă pentru inimă',
         'Heartbeat',
         'Inimă Wifi',
-        ':pink:'
+        ':pink:',
+        'bătaie',
+        'cardio',
+        'dragoste',
+        'emoție',
+        'inimă',
+        'inimă bătând',
+        'inimă care bate',
+        'inimă palpitând',
+        'iubire',
+        'palpitații',
+        'puls',
+        'sentiment',
+        'sport',
+        'te iubesc',
+        'viață'
     ],
     '💞': [
         'Inimi Revolving',
         ':revolving_hearts:',
         'Două inimi',
-        ':pink:'
+        ':pink:',
+        'cerc',
+        'dragoste',
+        'emoție',
+        'inimă',
+        'inimi învârtindu-se în cerc',
+        'învârtire',
+        'iubire'
     ],
     '💕': [
         'Două inimi',
         ':two_hearts:',
         'Inimi mici',
         'Două inimi roz',
-        ':pink:'
+        ':pink:',
+        'afecțiune',
+        'amor',
+        'aniversare',
+        'cuplu',
+        'două inimioare',
+        'dragoste',
+        'inimă',
+        'inimi',
+        'inimioare',
+        'întâlnire',
+        'iubire',
+        'pupici',
+        'romantic',
+        'sentiment',
+        'te iubesc',
+        'xoxo'
     ],
     '💟': [
         'Decoraţie a inimii',
         ':heart_decoration:',
-        ':purple:'
+        ':purple:',
+        'decor',
+        'decorațiune inimă',
+        'dragoste',
+        'inimă',
+        'inimă albă',
+        'iubire'
     ],
     '❣️': [
         'Exclamaţie de inimă',
@@ -3457,7 +7550,14 @@ emojis_language[lang][5] = {
         'Peste punctul de inimă',
         'Inimă Roșie ca semn de Exclamație',
         'Exclamaţie grea de inimă Mark Ornament',
-        ':red:'
+        ':red:',
+        'dragoste',
+        'inimă',
+        'iubire',
+        'punctuație',
+        'roșu',
+        'semnul exclamării',
+        'semnul exclamării cu inimioară'
     ],
     '💔': [
         'Inimă ruptă',
@@ -3465,7 +7565,21 @@ emojis_language[lang][5] = {
         'Spargerea inimii',
         'Dificultate',
         'Inimă distrusă',
-        ':red:'
+        ':red:',
+        'distrus',
+        'durere',
+        'fărâmată',
+        'frânt',
+        'inimă',
+        'inimă frântă',
+        'inimă rănită',
+        'inimă zdrobită',
+        'sentiment',
+        'singur',
+        'singurătate',
+        'trist',
+        'tristețe',
+        'zdrobit'
     ],
     '❤️‍🩹': [
         'Inimă Mendentă',
@@ -3473,12 +7587,25 @@ emojis_language[lang][5] = {
         'Inimă Alarsă',
         'Inimă de vindecare',
         'Inimă neîntreruptă',
-        ':red:'
+        ':red:',
+        'ameliorare',
+        'bine',
+        'inimă în convalescență',
+        'însănătoșire',
+        'mai sănătos',
+        'recuperare'
     ],
     '❤️‍🔥': [
         'Inimă pe Foc',
         ':heart_on_fire:',
-        ':red:'
+        ':red:',
+        'arde',
+        'dorință',
+        'inimă',
+        'inimă în flăcări',
+        'inimă sacră',
+        'iubire',
+        'pasiune'
     ],
     '❤️': [
         'Te iubesc',
@@ -3486,14 +7613,21 @@ emojis_language[lang][5] = {
         'Inimă Roşie',
         'Inimă',
         'Inimă de dragoste',
-        'Inimă Roşie',
-        ':red:'
+        ':red:',
+        'dragoste',
+        'inimă roșie',
+        'iubire',
+        'roșu'
     ],
     '🧡': [
         'Inimă portocalie',
         ':orange_heart:',
         'Te iubesc',
-        ':orange:'
+        ':orange:',
+        'dragoste',
+        'inimă',
+        'iubire',
+        'portocaliu'
     ],
     '💛': [
         'Inimă galbenă',
@@ -3501,66 +7635,115 @@ emojis_language[lang][5] = {
         '#1 BF Snapchat',
         'Inimă de Aur',
         'Te iubesc',
-        ':yellow:'
+        ':yellow:',
+        'dragoste',
+        'emoție',
+        'galben',
+        'inimă',
+        'iubire'
     ],
     '💚': [
         'Inimă verde',
         ':green_heart:',
         'Inimă Jealous',
         'Te iubesc',
-        ':green:'
+        ':green:',
+        'dragoste',
+        'inimă',
+        'iubire',
+        'verde'
     ],
     '💙': [
         'Inimă albastră',
         ':blue_heart:',
         'Te iubesc',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'dragoste',
+        'emoție',
+        'inimă',
+        'iubire',
+        'romantic',
+        'sentiment'
     ],
     '💜': [
         'Inimă violet',
         ':purple_heart:',
         'Te iubesc',
-        ':purple:'
+        ':purple:',
+        'dragoste',
+        'inimă',
+        'iubire',
+        'mov',
+        'violet'
     ],
     '🖤': [
         'Inimă Neagră',
         ':black_heart:',
         'Inimă întunecată',
         'Te iubesc',
-        ':black:'
+        ':black:',
+        'diabolic',
+        'inimă',
+        'malefic',
+        'negru',
+        'rău'
     ],
     '🤍': [
         'Inimă Albă',
         ':white_heart:',
         'Te iubesc',
-        ':white:'
+        ':white:',
+        'alb',
+        'albă',
+        'inimă',
+        'inimioară'
     ],
     '🤎': [
         'Inimă maro',
         ':brown_heart:',
         'Te iubesc',
-        ':brown:'
+        ':brown:',
+        'inimă',
+        'inimioară',
+        'maro'
     ],
     '🩷': [
-        'Pink Heart',
+        'Inimă roz',
         ':pink_heart:',
         'I Love You',
-        ':pink:'
+        ':pink:',
+        'adorabil',
+        'dragoste',
+        'drăguț',
+        'inimă',
+        'iubi',
+        'plăcea',
+        'roz'
     ],
     '🩵': [
-        'Light Blue Heart',
+        'Inimă albastru-deschis',
         ':lightblue_heart:',
         'I Love You',
-        ':blue:'
+        ':blue:',
+        'albastru-deschis',
+        'albastru-verzui',
+        'bleu',
+        'cyan',
+        'inimă'
     ],
     '🩶': [
-        'Grey Heart',
+        'Inimă gri',
         'Gray Heart',
         ':grey_heart:',
         ':gray_heart:',
         'I Love You',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'argintiu',
+        'cenușiu',
+        'gri',
+        'inimă'
     ],
     '💯': [
         'Puncte',
@@ -3569,21 +7752,62 @@ emojis_language[lang][5] = {
         '%',
         'Păstraţi-l 100',
         'Scor Perfect',
-        'Simbolul Punctelor'
+        'Simbolul Punctelor',
+        'adevărat',
+        'clar',
+        'complet',
+        'corect',
+        'de acord',
+        'exact',
+        'maxim',
+        'notă',
+        'notă maximă',
+        'o sută de puncte',
+        'scor',
+        'soto',
+        'suntă-n sută',
+        'sută la sută'
     ],
     '💬': [
         'Balon de vorbire',
         ':speech_balloon:',
         'Căsuță de chat',
         'Căsuță de vorbire',
-        ':white:'
+        ':white:',
+        'balon',
+        'balon de dialog',
+        'bandă desenată',
+        'comic',
+        'desen',
+        'dialog',
+        'discuție',
+        'mesaj',
+        'scriere',
+        'sms',
+        'text',
+        'vorbire'
     ],
     '💭': [
         'Balon de Gândire',
         ':thought_balloon:',
         'Căsuță de gândire',
-        'Căsuță de gândire',
-        ':white:'
+        ':white:',
+        'balon',
+        'balon de gânduri',
+        'bandă desenată',
+        'decizii',
+        'gând',
+        'gândire',
+        'gânduri',
+        'idee',
+        'idei',
+        'inventa',
+        'invenție',
+        'nor',
+        'reverie',
+        'vis',
+        'visare',
+        'visuri'
     ],
     '💤': [
         'Zi',
@@ -3592,69 +7816,134 @@ emojis_language[lang][5] = {
         'Îmblânzire',
         'Somn',
         'Semn de dormit',
-        'Simbol de somn'
+        'Simbol de somn',
+        'adormit',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desen',
+        'desene',
+        'doarme',
+        'dormit',
+        'noapte bună',
+        'oboseală',
+        'obosit',
+        'sfoorrrrr',
+        'sfor',
+        'sforăit',
+        'somn ușor',
+        'somnic',
+        'somnoros',
+        'zzzz'
     ],
-    '♠': [
+    '♠️': [
         'Costume de pânză',
         ':spade_suit:',
         'Spades',
-        'Black Spade Suit'
+        'Black Spade Suit',
+        'cărți',
+        'inimă',
+        'inimă neagră',
+        'inimă neagră la cărți',
+        'joc',
+        'negru',
+        'pică'
     ],
-    '♥': [
+    '♥️': [
         'Costuri de inimă',
         ':heart_suit:',
         'Card cu inimă',
         'Inimi',
-        'Costum de inimă Neagră'
+        'Costum de inimă Neagră',
+        'cărți',
+        'cupă',
+        'dragoste',
+        'inimă',
+        'inimă roșie',
+        'inimă roșie la cărți',
+        'iubire',
+        'joc',
+        'roșu'
     ],
-    '♦': [
+    '♦️': [
         'Costum de diamant',
         ':diamond_suit:',
         'Diamante',
-        'Costum de diamant negru'
+        'Costum de diamant negru',
+        'caro',
+        'carou',
+        'cărți',
+        'joc',
+        'romb',
+        'romb la cărți'
     ],
-    '♣': [
+    '♣️': [
         'Costume de club',
         ':club_suit:',
         'Cluburi',
-        'Costum de Club Negru'
+        'Costum de Club Negru',
+        'cărți',
+        'joc',
+        'treflă',
+        'treflă la cărți'
     ],
     '🏧': [
         'Semn ATM',
         ':atm_sign:',
         'ATM',
         'Mașina Automată a Telleer',
-        ':blue:'
+        ':blue:',
+        'automat',
+        'automat bancar',
+        'bancă',
+        'bancomat',
+        'bani',
+        'cash',
+        'indicator ATM',
+        'simbol pentru bancomat'
     ],
     '🎧': [
         'Căști',
         ':headphone:',
         'Cască',
         'iPod',
-        'Căști'
+        'cască audio',
+        'cască extraauriculară',
+        'cască intraauriculară',
+        'sunet'
     ],
     '🎵': [
         'Notă Muzică',
         ':musical_note:',
         'Pereche îngemănată din Note optime',
         'Pereche îngemănată din Quavers',
-        'Notă Muzică'
+        'muzică',
+        'notă',
+        'notă muzicală',
+        'sunet'
     ],
     '🎶': [
         'Note muzicale',
         ':musical_notes:',
         'Muzică',
-        'Note muzicale',
         'Cântă',
-        'Note muzicale multiple'
+        'Note muzicale multiple',
+        'notă',
+        'note',
+        'sunet'
     ],
     '🔔': [
-        'Bell',
+        'Clopoțel',
         ':bell:',
         'Bell Libertatea',
         'Ringer',
         'Nuntă Bell',
-        ':yellow:'
+        ':yellow:',
+        'biserică',
+        'clopot',
+        'pauză',
+        'sonerie',
+        'sunet'
     ],
     '🔕': [
         'Bell cu slash',
@@ -3663,76 +7952,152 @@ emojis_language[lang][5] = {
         'Sonerie dezactivată',
         'Bolt Bell',
         'Sigla cu anulare',
-        ':yellow:'
+        ':yellow:',
+        'clopot',
+        'clopot tăiat',
+        'clopoțel',
+        'clopoțel tăiat',
+        'dezactivat',
+        'interzis',
+        'liniște',
+        'mut',
+        'mute',
+        'nu',
+        'oprit',
+        'silențios',
+        'sonerie',
+        'sunet'
     ],
     '🔈': [
         'Volum mic pentru difuzor',
         ':speaker_low_volum:',
         'Volum',
-        'Difuzor'
+        'Difuzor',
+        'boxă',
+        'dat încet',
+        'sunet',
+        'sunet slab',
+        'volum mic',
+        'volum scăzut al difuzorului'
     ],
     '🔉': [
         'Volum mediu difuzor',
         ':speaker_medium_volume:',
         'Reduce volumul',
         'Difuzor cu volum mediu',
-        'Difuzor cu un singur sunet Wave'
+        'Difuzor cu un singur sunet Wave',
+        'difuzor activat',
+        'difuzor pornit',
+        'sunet',
+        'sunet mediu',
+        'volum mediu',
+        'volum mediu al difuzorului'
     ],
     '🔊': [
         'Volum ridicat pentru difuzor',
         ':speaker_high_volume:',
         'Crește volumul',
-        'Vorbitor cu trei valuri de sunet'
+        'Vorbitor cu trei valuri de sunet',
+        'dat tare',
+        'difuzor',
+        'difuzor cu sunet puternic',
+        'gălăgie',
+        'muzică',
+        'sunet',
+        'sunet puternic',
+        'volum mare',
+        'volum ridicat'
     ],
     '🔇': [
         'Amuțit difuzorul',
         ':muted_speaker:',
         'Volum mut',
-        'Difuzor cu anulare'
+        'Difuzor cu anulare',
+        'difuzor',
+        'difuzor dezactivat',
+        'difuzor fără sunet',
+        'fără sunet',
+        'liniște',
+        'mut',
+        'oprit',
+        'silențios',
+        'sonor tăiat'
     ],
     '📢': [
-        'Loudspeaker',
+        'Portavoce',
         ':loudspeaker:',
         'Anunţ',
         'Sistem PA',
-        'Adresă publică Loudspeaker'
+        'Adresă publică Loudspeaker',
+        'comunicare',
+        'difuzare',
+        'difuzor',
+        'mesaj public',
+        'sunet'
     ],
     '⛔': [
         'Nici o intrare',
         ':no_entry:',
-        ':red:'
+        ':red:',
+        'acces',
+        'interdicție',
+        'interzis',
+        'nu',
+        'nu treceți',
+        'pe aici nu se trece',
+        'trafic'
     ],
     '🚫': [
         'Interzis',
         ':prohibited:',
-        'Interzis',
         'Cerc backslash',
         'Nr',
         'Cerc roșu traversat',
         'Restricționat',
         'Fără semn de intrare',
-        ':red:'
+        ':red:',
+        'fum',
+        'interdicție',
+        'intrare',
+        'nu'
     ],
     '🚳': [
         'Fără biciclete',
         ':no_bicycles:',
         'Niciun semn de bicicletă',
         ':red:',
-        ':black:'
+        ':black:',
+        'bicicletă',
+        'biclă',
+        'interdicție',
+        'interzis',
+        'interzis accesul cu bicicleta',
+        'nu'
     ],
     '🚭': [
         'Fără fumat',
         ':no_smoking:',
         'Fără simbol de fumat',
         ':red:',
-        ':black:'
+        ':black:',
+        'fumat',
+        'fumatul interzis',
+        'interdicție',
+        'interzis fumatul',
+        'nu',
+        'nu se fumează'
     ],
     '🚯': [
         'Fără litterizare',
         ':no_littering:',
         'Nu utilizaţi simbol Litter',
         ':red:',
-        ':black:'
+        ':black:',
+        'gunoi',
+        'interdicție',
+        'interzis',
+        'nu',
+        'nu aruncați gunoi pe jos'
     ],
     '🚱': [
         'Apa nepotabilă',
@@ -3742,7 +8107,12 @@ emojis_language[lang][5] = {
         'Fără apă potabilă',
         'Simbol de apă nepotabil',
         ':red:',
-        ':black:'
+        ':black:',
+        'apă',
+        'interdicție',
+        'interzis',
+        'nepotabilă',
+        'uscat'
     ],
     '🚷': [
         'Niciun pieton',
@@ -3750,7 +8120,13 @@ emojis_language[lang][5] = {
         'Nicio persoană',
         'Fără mers',
         ':red:',
-        ':black:'
+        ':black:',
+        'interdicție',
+        'interzis',
+        'interzis accesul pietonilor',
+        'interzis pietonilor',
+        'nu',
+        'pietoni'
     ],
     '🔞': [
         'Fără unul sub optsprezece',
@@ -3759,37 +8135,68 @@ emojis_language[lang][5] = {
         'Niciun simbol sub optsprezece',
         '18',
         ':red:',
-        ':black:'
+        ':black:',
+        'interdicție',
+        'interzis',
+        'interzis minorilor',
+        'interzis sub 18 ani',
+        'minor',
+        'minori',
+        'nu',
+        'restricție vârstă'
     ],
     '📵': [
         'Niciun telefon mobil',
         ':no_mobile_phones:',
-        'Niciun telefon mobil',
         'Niciun telefon',
         'Niciun Smartphone',
         ':red:',
-        ':black:'
+        ':black:',
+        'celular',
+        'fără telefoane',
+        'interdicție',
+        'interzis',
+        'mobil',
+        'nu',
+        'telefoanele mobile sunt interzise',
+        'telefon'
     ],
     '☢️': [
-        'Radioactive',
+        'Radioactiv',
         ':radioactive:',
         'Simbol internațional de radiații',
         'Nucleară',
         'Semn radioactiv',
-        ':orange:'
+        ':orange:',
+        'pericol',
+        'radiații',
+        'radioactivitate',
+        'simbol'
     ],
     '☣️': [
         'Risc biologic',
         ':biohazard:',
         'Semn cu pericol biologic',
-        ':orange:'
+        ':orange:',
+        'biologic',
+        'pericol',
+        'risc',
+        'simbol'
     ],
     '⬆️': [
         'Butonul Săgeată sus',
         ':up_arrow_button:',
         'Înclinare săgeată sus',
         'Săgeată neagră în sus',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcție',
+        'indicator',
+        'nord',
+        'săgeată',
+        'săgeată în sus',
+        'săgeată orientată în sus',
+        'sus'
     ],
     '↗️': [
         'Buton sus - Dreapta',
@@ -3797,14 +8204,30 @@ emojis_language[lang][5] = {
         ':up_right_arrow_button:',
         'Săgeată diagonală sus-dreapta',
         'Săgeată de nord-est',
-        ':blue:'
+        ':blue:',
+        'direcție',
+        'dreapta',
+        'indicator',
+        'intercardinal',
+        'nord-est',
+        'săgeată',
+        'săgeată orientată în dreapta-sus',
+        'sus'
     ],
     '➡️': [
         'Buton săgeată dreapta',
         ':right_arrow_button:',
         'Punctaj săgeată la dreapta',
         'Săgeată Dreapta Neagră',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcție',
+        'dreapta',
+        'est',
+        'indicator',
+        'punct cardinal',
+        'săgeată',
+        'săgeată orientată în dreapta'
     ],
     '↘️': [
         'Buton săgeată jos dreapta',
@@ -3812,14 +8235,30 @@ emojis_language[lang][5] = {
         ':down_right_arrow_button:',
         'Săgeată diagonală descendentă',
         'Săgeată sud-estică',
-        ':blue:'
+        ':blue:',
+        'direcție',
+        'dreapta',
+        'indicator',
+        'intercardinal',
+        'jos',
+        'săgeată',
+        'săgeată orientată în dreapta-jos',
+        'sud-est'
     ],
     '⬇️': [
         'Buton săgeată jos',
         ':down_arrow_button:',
         'Punct săgeată Jos',
         'Săgeată neagră în jos',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcție',
+        'indicator',
+        'jos',
+        'săgeată',
+        'săgeată în jos',
+        'săgeată orientată în jos',
+        'sud'
     ],
     '↙️': [
         'Buton săgeată jos stânga',
@@ -3827,14 +8266,29 @@ emojis_language[lang][5] = {
         ':down_left_arrow_button:',
         'Săgeată diagonală-Stânga',
         'Săgeată de Sud-Vest',
-        ':blue:'
+        ':blue:',
+        'direcție',
+        'indicator',
+        'intercardinal',
+        'jos',
+        'săgeată',
+        'săgeată orientată în stânga jos',
+        'stânga',
+        'sud-vest'
     ],
     '⬅️': [
         'Buton săgeată stânga',
         ':left_arrow_button:',
         'Punct săgeată la stânga',
         'Săgeată Neagră la stânga',
-        ':blue:'
+        ':blue:',
+        'cardinal',
+        'direcție',
+        'indicator',
+        'săgeată',
+        'săgeată orientată în stânga',
+        'stânga',
+        'vest'
     ],
     '↖️': [
         'Buton sus-stânga săgeată',
@@ -3842,7 +8296,15 @@ emojis_language[lang][5] = {
         ':up_left_arrow_button:',
         'Săgeată diagonală sus-stânga',
         'Săgeată de nord-vest',
-        ':blue:'
+        ':blue:',
+        'direcție',
+        'indicator',
+        'intercardinal',
+        'nord-vest',
+        'săgeată',
+        'săgeată orientată în stânga-sus',
+        'stânga',
+        'sus'
     ],
     '↕️': [
         'Butonul Săgeată Up-Jos',
@@ -3850,7 +8312,11 @@ emojis_language[lang][5] = {
         ':up_down_arrow_button:',
         'Săgeți verticale',
         'Săgeată în jos',
-        ':blue:'
+        ':blue:',
+        'indicator',
+        'săgeată',
+        'săgeată sus-jos',
+        'sus'
     ],
     '↔️': [
         'Buton săgeată stânga-dreapta',
@@ -3859,7 +8325,11 @@ emojis_language[lang][5] = {
         'Săgeți orizontale',
         'Săgeți Sideways',
         'Săgeată dreapta la stânga',
-        ':blue:'
+        ':blue:',
+        'indicator',
+        'săgeată',
+        'săgeată dreapta-stânga',
+        'săgeată stânga-dreapta'
     ],
     '↩️': [
         'Buton Curbare Săgeată Dreapta Stânga',
@@ -3867,7 +8337,13 @@ emojis_language[lang][5] = {
         'Răspuns prin e-mail',
         'Săgeată curbată la stânga',
         'Săgeată stânga cu Cârlig',
-        ':blue:'
+        ':blue:',
+        'curbă',
+        'indicator',
+        'săgeată',
+        'săgeată dreapta curbată spre stânga',
+        'săgeată întoarcere spre stânga',
+        'stânga'
     ],
     '↪️': [
         'Buton Curbare Dreapta Săgeată Stânga',
@@ -3875,26 +8351,51 @@ emojis_language[lang][5] = {
         'Redirecționare e-mail',
         'Săgeată curbată dreapta',
         'Săgeată dreapta cu Cârlig',
-        ':blue:'
+        ':blue:',
+        'curbă',
+        'dreapta',
+        'indicator',
+        'săgeată',
+        'săgeată întoarcere spre dreapta',
+        'săgeată stânga curbată spre dreapta'
     ],
     '⤴️': [
         'Butonul Curbare Săgeată dreapta sus',
         ':right_arrow_curving_up_button:',
         'Săgeată punctire Dreaptă apoi curbă în sus',
-        ':blue:'
+        ':blue:',
+        'curbă',
+        'indicator',
+        'săgeată',
+        'săgeată dreapta curbată în sus',
+        'săgeată îndreptată în sus',
+        'sus'
     ],
     '⤵️': [
         'Buton Curbare Săgeată dreapta',
         ':right_arrow_curving_down_button:',
         'Săgeată curbată în jos',
         'Săgeată punctire Dreaptă apoi curbând în jos',
-        ':blue:'
+        ':blue:',
+        'curbă',
+        'indicator',
+        'jos',
+        'săgeată',
+        'săgeată dreapta curbată în jos',
+        'săgeată întoarcere în jos'
     ],
     '🔃': [
         'Buton Săgeți Verticale',
         ':clockwise_vertical_button:',
         'Ceaswise Downwards și Upwards Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'refresh',
+        'reîncărcare',
+        'săgeți',
+        'săgeți verticale în sens orar',
+        'săgeți verticale orientate în sensul acelor de ceasornic',
+        'sensul acelor de ceasornic',
+        'sincronizare'
     ],
     '🔄': [
         'Buton Săgeți în sens antiorar',
@@ -3904,53 +8405,103 @@ emojis_language[lang][5] = {
         'Comutare',
         'Săgeți în sens orar',
         'Anticorpic în jos şi în sus Open Circle Arrows',
-        ':blue:'
+        ':blue:',
+        'antiorar',
+        'buton cu săgeți în sens antiorar',
+        'buton cu săgeți în sens invers acelor de ceasornic',
+        'dejavu',
+        'din nou',
+        'iar',
+        'încă o dată',
+        'invers',
+        'invers acelor de ceasornic',
+        'repeta',
+        'săgeată',
+        'sens',
+        'sens invers acelor de ceasornic'
     ],
     '🔙': [
         'Săgeată înapoi',
         ':back_arrow:',
         'Înapoi',
         'Înapoi cu săgeată stânga deasupra',
-        ':black:'
+        ':black:',
+        'back',
+        'indicator',
+        'săgeată',
+        'săgeată cu textul BACK'
     ],
     '🔚': [
         'Termină săgeata',
         ':end_arrow:',
         'Sfârșit',
         'Termină cu săgeată stânga deasupra',
-        ':black:'
+        ':black:',
+        'end',
+        'final',
+        'indicator',
+        'săgeată',
+        'săgeată cu textul END'
     ],
     '🔛': [
         'Pornit! Săgeată',
         ':on_arrow:',
         'Activat',
         'Pe lângă semnul exclamării cu Săgeata Dreapta Stânga deasupra',
-        ':black:'
+        ':black:',
+        'îndemn',
+        'indicator',
+        'marcaj',
+        'ON!',
+        'săgeată',
+        'săgeată cu textul ON!',
+        'săgeată să pornim'
     ],
     '🔜': [
         'Săgeată în curând',
         ':soon_arrow:',
         'Curând',
         'Curând cu săgeata Dreaptă deasupra',
-        ':black:'
+        ':black:',
+        'brb',
+        'indicator',
+        'pe drum',
+        'săgeată',
+        'săgeată cu textul SOON',
+        'sunt pe drum'
     ],
     '🔝': [
         'Săgeată de sus',
         ':top_arrow:',
         'Sus',
         'Top cu săgeată deasupra',
-        ':black:'
+        ':black:',
+        'săgeată',
+        'săgeată cu textul TOP',
+        'săgeată în sus',
+        'vârf'
     ],
     '🛐': [
         'Locul lucrării',
         ':place_of_worship:',
         'Clădire religioasă',
-        ':purple:'
+        ':purple:',
+        'altar',
+        'cult',
+        'lăcaș',
+        'lăcaș de cult',
+        'loc de rugăciune',
+        'religie',
+        'rugăciune'
     ],
     '⚛️': [
         'Simbol Atom',
         ':atom_symbol:',
-        ':purple:'
+        ':purple:',
+        'ateu',
+        'atom',
+        'simbol de atom',
+        'simbol pentru atom'
     ],
     '🕉️': [
         'Simbol Om',
@@ -3959,46 +8510,97 @@ emojis_language[lang][5] = {
         'Aumkara',
         'Omkara',
         'Pranava',
-        ':purple:'
+        ':purple:',
+        'hindusă',
+        'religie',
+        'simbol hindus om'
     ],
     '✡️': [
         'Steaua lui David',
         ':star_of_david:',
         'Magen David',
-        ':purple:'
+        ':purple:',
+        'david',
+        'evreu',
+        'iudaism',
+        'religie',
+        'stea'
     ],
     '☸️': [
         'Roată de Dharma',
         ':wheel_of_dharma:',
         'Coif',
-        ':purple:'
+        ':purple:',
+        'budism',
+        'budist',
+        'dharma',
+        'religie',
+        'roată',
+        'roata dharma',
+        'roata dharmei'
     ],
     '☯️': [
-        'Yin Yang',
+        'Yin yang',
         ':yin_yang:',
-        ':purple:'
+        ':purple:',
+        'dificil',
+        'religie',
+        'tao',
+        'taoism',
+        'total',
+        'vieți',
+        'yang',
+        'yin',
+        'yin și yang',
+        'ying'
     ],
     '✝️': [
         'Crucea Latină',
         ':latin_cross:',
         'Crucea Creștină',
-        ':purple:'
+        ':purple:',
+        'creștin',
+        'creștinism',
+        'cristos',
+        'cruce',
+        'cruce latină',
+        'hristos',
+        'religie'
     ],
     '☦️': [
         'Crucea ortodoxă',
         ':orthodox_cross:',
-        ':purple:'
+        ':purple:',
+        'creștin',
+        'creștinism',
+        'cruce',
+        'cruce ortodoxă',
+        'ortodoxie',
+        'religie'
     ],
     '☪️': [
         'Stea și Semilună',
         ':star_and_crescent:',
-        ':purple:'
+        ':purple:',
+        'islam',
+        'islamism',
+        'musulman',
+        'musulmană',
+        'ramadan',
+        'religie',
+        'semilună',
+        'stea'
     ],
     '☮️': [
         'Simbol de pace',
         ':peace:',
         'Semn de pace',
-        ':purple:'
+        ':purple:',
+        'pace',
+        'pașnic',
+        'semnul păcii',
+        'simbol',
+        'vindecare'
     ],
     '🕎': [
         'Meniu',
@@ -4006,121 +8608,230 @@ emojis_language[lang][5] = {
         'Candelabrum',
         'Lumânări',
         'Chanukia',
-        'Meniu',
         'Menora cu nouă ramuri',
-        ':purple:'
+        ':purple:',
+        'brațe',
+        'Hanuca',
+        'iudaism',
+        'lumânare',
+        'menorah',
+        'nouă',
+        'religie',
+        'sfeșnic'
     ],
     '🔯': [
         'Steaua punctată cu şase puncte',
         ':dotted_six-pointed_star:',
         ':dotted_six_pointed_star:',
         'Sase Puncte Steaua cu Punct Mijlociu',
-        ':purple:'
+        ':purple:',
+        'evreu',
+        'iudaism',
+        'noroc',
+        'stea',
+        'stea cu șase colțuri și punct în centru'
     ],
     '🪯': [
         'Khanda',
         ':khanda:',
         'Sikhism',
-        ':purple:'
+        ':purple:',
+        'religie',
+        'sikh'
+    ],
+    '⏸️': [
+        'Buton de suspendare',
+        ':pause_button:',
+        'Pause',
+        'bar',
+        'button',
+        'double',
+        'vertical',
+        'bare',
+        'buton de întrerupere',
+        'buton de pauză',
+        'două',
+        'întrerupere',
+        'pauză'
+    ],
+    '⏺️': [
+        'Buton de înregistrare',
+        ':record_button:',
+        'Record',
+        'button',
+        'circle',
+        'buton',
+        'cerc',
+        'înregistrare'
     ],
     '♈': [
         'Râuri',
         ':aries:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'berbec',
+        'horoscop',
+        'zodia berbec',
+        'zodiac',
+        'zodie'
     ],
     '♉': [
-        'Taurus',
+        'Zodia Taur',
         ':taurus:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'taur',
+        'zodiac',
+        'zodie'
     ],
     '♊': [
-        'Gemini',
+        'Zodia Gemeni',
         ':gemini:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'gemeni',
+        'horoscop',
+        'zodiac',
+        'zodie'
     ],
     '♋': [
-        'Cancer',
+        'Zodia Rac',
         ':cancer:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'rac',
+        'zodiac',
+        'zodie'
     ],
     '♌': [
-        'Leo',
+        'Zodia Leu',
         ':leo:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'leu',
+        'zodiac',
+        'zodie'
     ],
     '♍': [
         'Fecioară',
         ':virgo:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'zodia fecioară',
+        'zodiac',
+        'zodie'
     ],
     '♎': [
         'Biblioteca',
         ':libra:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'balanță',
+        'horoscop',
+        'justiție',
+        'taler',
+        'zodia balanță',
+        'zodiac',
+        'zodie'
     ],
     '♏': [
-        'Scorpio',
+        'Zodia Scorpion',
         ':scorpio:',
         ':zodiac:',
         'Scorpius',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'scorpion',
+        'zodiac',
+        'zodie'
     ],
     '♐': [
-        'Sagittarius',
+        'Zodia Săgetător',
         ':sagittarius:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'arcaș',
+        'horoscop',
+        'săgetător',
+        'zodiac',
+        'zodie'
     ],
     '♑': [
-        'Capricorn',
+        'Zodia Capricorn',
         ':capricorn:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'capră',
+        'capricorn',
+        'horoscop',
+        'zodiac',
+        'zodie'
     ],
     '♒': [
         'Acvariu',
         ':aquarius:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'apă',
+        'horoscop',
+        'vărsător',
+        'zodia vărsător',
+        'zodiac',
+        'zodie'
     ],
     '♓': [
-        'Pisces',
+        'Zodia Pești',
         ':pisces:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'horoscop',
+        'pești',
+        'zodiac',
+        'zodie'
     ],
     '⛎': [
-        'Ophiuchus',
+        'Zodia Ofiucus',
         ':ophiuchus:',
         ':zodiac:',
         'Zona',
-        ':purple:'
+        ':purple:',
+        'ofiucus',
+        'șarpe',
+        'zodia ophicus',
+        'zodiac',
+        'zodie'
     ],
     '⏭️': [
         'Omite simbolul înainte',
         'Triunghi dublu în dreapta negru, cu bară verticală',
         ':skip_forward_button:',
         'Următorul buton piesă',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'buton melodia următoare',
+        'buton pentru melodia următoare',
+        'înainte',
+        'melodia următoare',
+        'săgeată',
+        'scena următoare',
+        'triunghi',
+        'următorul'
     ],
     '⏮️': [
         'Sari peste simbolul înapoi',
@@ -4128,7 +8839,16 @@ emojis_language[lang][5] = {
         ':skip_backward_button:',
         'Ultimul buton de urmărire',
         'Pistă anterioară',
-        ':blue:'
+        ':blue:',
+        'buton pentru melodia anterioară',
+        'cântecul anterior',
+        'derulare',
+        'înapoi',
+        'melodia anterioară',
+        'săgeată',
+        'scena anterioară',
+        'triunghi',
+        'ultima'
     ],
     '⏯️': [
         'Butonul de redare sau pauză',
@@ -4138,13 +8858,26 @@ emojis_language[lang][5] = {
         ':play_or_pause_button:',
         'Simbol de joc',
         'Simbol pauză',
-        ':blue:'
+        ':blue:',
+        'bare',
+        'buton de redare sau suspendare',
+        'buton play sau pauză',
+        'buton redare sau întrerupere',
+        'dreapta',
+        'pauză',
+        'play',
+        'săgeată',
+        'triunghi'
     ],
     '🔀': [
         'Amestecare buton șenile',
         ':shuffle_tracks_button:',
         'Săgeți răsucite de dreapta',
-        ':blue:'
+        ':blue:',
+        'amestecare',
+        'buton de redare aleatorie',
+        'încrucișare',
+        'săgeți'
     ],
     '🔁': [
         'Butonul Repetă',
@@ -4152,7 +8885,14 @@ emojis_language[lang][5] = {
         'Simbol buclă',
         'Retweet',
         'Săgeți dreapta ceasornic și stânga Deschideți săgețile cercului',
-        ':blue:'
+        ':blue:',
+        'buton de repetare',
+        'buton repetare',
+        'pe repeat',
+        'repetare',
+        'săgeți',
+        'sens orar',
+        'sensul acelor de ceasornic'
     ],
     '🔂': [
         'Butonul Repetă Singur',
@@ -4161,7 +8901,15 @@ emojis_language[lang][5] = {
         'Simbol buclă o dată',
         'Simbol pentru o piesă repetă',
         'Săgețile dreapta ceasornic și stânga Săgeți Circle Deschise cu Circled One Overlay',
-        ':blue:'
+        ':blue:',
+        'buton de repetare unică',
+        'buton repetare unică',
+        'o dată',
+        'pe repeat',
+        'repetare',
+        'sens orar',
+        'sensul acelor de ceasornic',
+        'unic'
     ],
     '▶️': [
         'Butonul de redare',
@@ -4169,7 +8917,13 @@ emojis_language[lang][5] = {
         'Triunghi dreapta',
         'Triunghiularul-dreapta',
         'Triunghi întunecat în dreapta',
-        ':blue:'
+        ':blue:',
+        'buton de redare',
+        'buton play',
+        'dreapta',
+        'redare',
+        'săgeată',
+        'triunghi'
     ],
     '◀️': [
         'Butonul Inversare',
@@ -4177,7 +8931,16 @@ emojis_language[lang][5] = {
         'Triunghi stânga',
         'Triunghi punct-stânga',
         'Triunghi întunecat în stânga',
-        ':blue:'
+        ':blue:',
+        'buton de inversare',
+        'buton înapoi',
+        'buton inversare',
+        'derulare',
+        'înapoi',
+        'inversare',
+        'săgeată',
+        'stânga',
+        'triunghi'
     ],
     '🔼': [
         'Buton sus',
@@ -4185,7 +8948,12 @@ emojis_language[lang][5] = {
         'Sus triunghi',
         'Up-Pointing Triangle',
         'Amplasament mic triunghi roșu',
-        ':blue:'
+        ':blue:',
+        'buton mai sus',
+        'buton pentru sus',
+        'săgeată',
+        'sus',
+        'triunghi'
     ],
     '🔽': [
         'Buton jos',
@@ -4193,7 +8961,12 @@ emojis_language[lang][5] = {
         'Triunghi Jos',
         'Triunghi în Jos',
         'Jos triunghi roşu mic',
-        ':blue:'
+        ':blue:',
+        'buton mai jos',
+        'buton pentru jos',
+        'jos',
+        'săgeată',
+        'triunghi'
     ],
     '⏩': [
         'Butonul Înaintare Rapidă',
@@ -4202,29 +8975,55 @@ emojis_language[lang][5] = {
         'Înaintare rapidă',
         'Simbol înainte rapid',
         'Triunghi dublu cu puncte de dreapta negre',
-        ':blue:'
+        ':blue:',
+        'buton de derulare rapidă înainte',
+        'buton repede înainte',
+        'dublu',
+        'înainte',
+        'repede înainte',
+        'săgeată',
+        'triunghi'
     ],
     '⏪': [
-        'Fast Reverse Button',
+        'Buton de derulare rapidă înapoi',
         ':fast_reverse_button:',
         'Rewind',
         'Simbol de derulare',
         'Triunghi Dublu Punct Negru de Stânga',
-        ':blue:'
+        ':blue:',
+        'derulare înapoi',
+        'dublu',
+        'înapoi',
+        'săgeată',
+        'triunghi'
     ],
     '⏫': [
         'Butonul Rapid Sus',
         ':fast_up_button:',
         'Triunghi dublu în sus',
         'Triunghi dublu cu punct superior negru',
-        ':blue:'
+        ':blue:',
+        'buton pentru repede sus',
+        'buton repede mai sus',
+        'dublu',
+        'repede',
+        'săgeată',
+        'sus',
+        'triunghi'
     ],
     '⏬': [
         'Buton Rapid',
         ':fast_down_button:',
         'Triunghi dublu în jos',
         'Triunghi Dublu Punct Negru',
-        ':blue:'
+        ':blue:',
+        'buton pentru repede jos',
+        'buton repede mai jos',
+        'dublu',
+        'jos',
+        'repede',
+        'săgeată',
+        'triunghi'
     ],
     '⏹️': [
         'Butonul Oprire',
@@ -4232,13 +9031,20 @@ emojis_language[lang][5] = {
         'Oprește',
         'Oprește simbolul',
         'Pătrat negru pentru oprire',
-        ':blue:'
+        ':blue:',
+        'buton de oprire',
+        'buton oprire',
+        'pătrat',
+        'stop'
     ],
     '⏏️': [
         'Butonul de scoatere',
         ':eject_button:',
         'Eject Symbol',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'buton de ejectare',
+        'ejectare'
     ],
     '🎦': [
         'Cinematograful',
@@ -4248,7 +9054,13 @@ emojis_language[lang][5] = {
         'Film',
         'Simbol Cinema',
         'Înregistrare',
-        ':blue:'
+        ':blue:',
+        'cameră',
+        'cameră video',
+        'cinema',
+        'cinematograf',
+        'filmare',
+        'peliculă'
     ],
     '📶': [
         'Bare antenă',
@@ -4258,7 +9070,18 @@ emojis_language[lang][5] = {
         'Stairs',
         'Simbol putere semnal',
         'Antenă cu bare',
-        ':blue:'
+        ':blue:',
+        'antenă',
+        'bară',
+        'bare',
+        'bare de rețea',
+        'bare de semnal',
+        'celular',
+        'comunicare',
+        'mobil',
+        'rețea',
+        'semnal',
+        'telefon'
     ],
     '✖️': [
         'Multiplică',
@@ -4266,81 +9089,157 @@ emojis_language[lang][5] = {
         'Timp',
         'Simbol Multiplicare',
         'Multiplicare grea X',
-        ':black:'
+        ':black:',
+        'anulare',
+        'înmulți',
+        'înmulțire',
+        'semn',
+        'semnul înmulțirii îngroșat',
+        'x'
     ],
     '➕': [
         'Plus',
         ':plus:',
         'Simbol Plus',
         'Semn greu Plus',
-        ':black:'
+        ':black:',
+        '+',
+        'adunare',
+        'matematică',
+        'semn'
     ],
     '➖': [
         'Minus',
         ':minus:',
         'Minus Symbol',
         'Semn inus greu',
-        ':black:'
+        ':black:',
+        '-',
+        '–',
+        'liniuță',
+        'mate',
+        'matematică',
+        'scădere',
+        'semn minus',
+        'semn minus îngroșat'
     ],
     '➗': [
         'Împărțirea',
         ':divide:',
         'Simbol de diviziune',
         'Semn de diviziune greu',
-        ':black:'
+        ':black:',
+        '÷',
+        'împărțire',
+        'matematică',
+        'semn',
+        'semnul împărțirii îngroșat'
     ],
     '🟰': [
         'Semnul Egalității Grei',
         ':heavy_equals_sign:',
         'Egal',
         'Rezultat',
-        ':black:'
+        ':black:',
+        'egalitate',
+        'matematică',
+        'semn gros de egal'
     ],
     '♾️': [
         'Infinitate',
         ':infinity:',
-        'Semn de hârtie permanentă'
+        'Semn de hârtie permanentă',
+        'etern',
+        'infinit',
+        'nelimitat',
+        'universal'
     ],
     '‼️': [
         'Semn de Exclamație Dublă',
         ':double_exclamation_mark:',
         'Semn de Exclamație Roșie',
-        ':red:'
+        ':red:',
+        '!',
+        'dublă exclamare',
+        'dublu',
+        'exclamare',
+        'exclamație',
+        'punctuație',
+        'semn',
+        'semn dublu de exclamare'
     ],
     '⁉️': [
         'Semn de Întrebare Exclamată',
         ':exclamation_question_mark:',
         'Semn de Exclamație Roșie și Semn de Întrebări',
-        ':red:'
+        ':red:',
+        '!',
+        '!?',
+        '?',
+        'exclamare',
+        'exclamare și întrebare',
+        'exclamație',
+        'întrebare',
+        'punctuație',
+        'semn de exclamare și întrebare',
+        'semn de punctuație',
+        'semnul exclamării',
+        'semnul întrebării'
     ],
     '❓': [
         'Marcare intrebare',
         ':question_mark:',
         'Semn de întrebare roșie',
         'Ornament de Marcare Întrebare Neagră',
-        ':red:'
+        ':red:',
+        '?',
+        'întrebare',
+        'punctuație',
+        'semn',
+        'semnul întrebării',
+        'semnul întrebării roșu'
     ],
     '❔': [
         'Semn de întrebare albă',
         ':white_question_mark:',
         ':question_mark:',
-        'Semn de întrebare albă',
         'Ornament de Intrebare Alba',
-        ':white:'
+        ':white:',
+        '?',
+        'alb',
+        'contur',
+        'întrebare',
+        'punctuație',
+        'semn',
+        'semnul întrebării alb'
     ],
     '❗': [
         'Semn de Exclamație',
         ':exclamation_mark:',
         'Semn de Exclamație Roșie',
         'Simbol de exclamare grea Mark',
-        ':red:'
+        ':red:',
+        '!',
+        'exclamare',
+        'exclamație',
+        'mirare',
+        'punctuație',
+        'semn',
+        'semnul exclamării'
     ],
     '❕': [
         'Semn de Exclamație Albă',
         ':white_exclamation_mark:',
         ':exclamation_mark:',
         'Ornament de Exclamație Albă',
-        ':white:'
+        ':white:',
+        'alb',
+        'contur',
+        'exclamare',
+        'exclamație',
+        'punctuație',
+        'semn',
+        'semnul exclamării alb'
     ],
     '⭕': [
         'Cerc roşu gol',
@@ -4350,7 +9249,12 @@ emojis_language[lang][5] = {
         'Cerc roșu',
         'Marcare cerc',
         'Cerc mare greu',
-        ':red:'
+        ':red:',
+        'cerc mare îngroșat',
+        'cerc roșu gol',
+        'mare',
+        'o',
+        'roșu'
     ],
     '☑️': [
         'Bifează căsuța cu Verificare',
@@ -4358,7 +9262,15 @@ emojis_language[lang][5] = {
         'V',
         'Casuta',
         'Bifează în caseta de marcare',
-        'Ballot casetă cu verificare'
+        'Ballot casetă cu verificare',
+        'bifa',
+        'bifă',
+        'bifat',
+        'casetă',
+        'casetă de votare bifată',
+        'căsuță',
+        'gata',
+        'vot'
     ],
     '✔️': [
         'Bifează Marca',
@@ -4368,14 +9280,27 @@ emojis_language[lang][5] = {
         'Bijuterie',
         'Checkmark',
         'Marcare de verificare grea',
-        ':black:'
+        ':black:',
+        'bifa',
+        'bifă',
+        'bifă îngroșată',
+        'bifat',
+        'gata',
+        'semn de bifare',
+        'terminat'
     ],
     '❌': [
         'Marcare transversală',
         ':cross_mark:',
         'Crucea',
         'l',
-        ':red:'
+        ':red:',
+        '×',
+        'anulare',
+        'închidere',
+        'înmulțire',
+        'semnul x',
+        'x'
     ],
     '✅': [
         'Bifați butonul Mark',
@@ -4385,7 +9310,18 @@ emojis_language[lang][5] = {
         'Bijuterie verde',
         'Bifează Marca',
         'Semn de verificare alb greu',
-        ':green:'
+        ':green:',
+        '✓',
+        'bifă',
+        'bifare',
+        'bifat',
+        'buton',
+        'buton de bifă',
+        'completat',
+        'finalizat',
+        'gata',
+        'semn de bifare',
+        'terminat'
     ],
     '❎': [
         'Butonul de marcaj transversal',
@@ -4394,7 +9330,13 @@ emojis_language[lang][5] = {
         'l',
         'X Marcare',
         'Marcare cruce negativă',
-        ':green:'
+        ':green:',
+        '×',
+        'buton',
+        'înmulțire',
+        'pătrat',
+        'semnul înmulțirii',
+        'x'
     ],
     '#️⃣': [
         'Semn cu tastatura',
@@ -4405,114 +9347,174 @@ emojis_language[lang][5] = {
         'Caracatiță',
         'Liră cheie',
         'Semn de număr',
-        ':blue:'
+        ':blue:',
+        'tastă'
     ],
     '*️⃣': [
-        'Keycap Asterisk',
+        'Tastă: *',
         ':asterisk:',
         'Capac cheie stea',
-        ':blue:'
+        ':blue:',
+        'tastă'
     ],
     '0️⃣': [
         'Numărul 0',
         ':number_0:',
-        'Keycap Digit Zero'
+        'Keycap Digit Zero',
+        '0',
+        'tastă',
+        'zero'
     ],
     '1️⃣': [
         'Numărul 1',
         ':number_1:',
-        'Cheie Digit Unu'
+        'Cheie Digit Unu',
+        '1',
+        'tastă',
+        'unu'
     ],
     '2️⃣': [
         'Numărul 2',
         ':number_2:',
-        'Capac cheie - Cifra 2'
+        'Capac cheie - Cifra 2',
+        '2',
+        'doi',
+        'tastă'
     ],
     '3️⃣': [
         'Numărul 3',
         ':number_3:',
-        'Capac cheie - trei'
+        'Capac cheie - trei',
+        '3',
+        'tastă',
+        'trei'
     ],
     '4️⃣': [
         'Numărul 4',
         ':number_4:',
-        'Capac cheie - Patru'
+        'Capac cheie - Patru',
+        '4',
+        'patru',
+        'tastă'
     ],
     '5️⃣': [
         'Numărul 5',
         ':number_5:',
-        'Cifră cheie 5'
+        'Cifră cheie 5',
+        '5',
+        'cinci',
+        'tastă'
     ],
     '6️⃣': [
         'Numărul 6',
         ':number_6:',
-        'Șase cifre capsă cheie'
+        'Șase cifre capsă cheie',
+        '6',
+        'șase',
+        'tastă'
     ],
     '7️⃣': [
         'Numărul 7',
         ':number_7:',
-        'Keycap Digit Seven'
+        'Keycap Digit Seven',
+        '7',
+        'șapte',
+        'tastă'
     ],
     '8️⃣': [
         'Numărul 8',
         ':number_8:',
-        'Cheie Cifră cu opt cifre'
+        'Cheie Cifră cu opt cifre',
+        '8',
+        'opt',
+        'tastă'
     ],
     '9️⃣': [
         'Numărul 9',
         ':number_9:',
-        'Cifră cheie nouă'
+        'Cifră cheie nouă',
+        '9',
+        'nouă',
+        'tastă'
     ],
     '🔟': [
         'Numărul 10',
         ':number_10:',
         'Keycap: 10',
         '10',
-        'Capac cheie - Zen'
+        'Capac cheie - Zen',
+        'tastă'
     ],
     '🔠': [
-        'Input Latin Uppercase',
+        'Introducere majuscule latine',
         ':input_latin_uppercase:',
         'ABCD',
         'Uppercase',
         'Simbol de intrare pentru literele mari',
         'Simbol de intrare pentru literele de capital latin',
-        ':blue:'
+        ':blue:',
+        'caracter',
+        'introducere',
+        'latin',
+        'latine',
+        'litere',
+        'litere mari',
+        'majuscule'
     ],
     '🔡': [
-        'Input Latin Lowercase',
+        'Introducere minuscule latine',
         ':input_latin_lowercase:',
         'abcd',
         'Mici',
         'Simbol de intrare pentru litere mici',
         'Simbol de intrare pentru litere latine mici',
-        ':blue:'
+        ':blue:',
+        'caracter',
+        'introducere',
+        'introducere caracter latin mic',
+        'latin',
+        'latină',
+        'latine',
+        'litere',
+        'litere mici',
+        'minuscule',
+        'text'
     ],
     '🔢': [
-        'Input Numbers',
+        'Introducere numere',
         ':input_numbers:',
         '1234',
         'Numere',
         'Numeric Input',
         'Simbol de intrare pentru numere',
-        ':blue:'
+        ':blue:',
+        '123',
+        'cifre',
+        'introducere'
     ],
     '🔣': [
         'Simbol de intrare pentru simboluri',
         ':input_symbols:',
         'Simboluri',
         'Intrare simbol',
-        ':blue:'
+        ':blue:',
+        '〒♪&%',
+        'introducere'
     ],
     '🔤': [
-        'Input Latin Letters',
+        'Introducere litere latine',
         ':input_latin_letters:',
         'abc',
         'Alfabet',
         'Litere',
         'Simbol de intrare pentru litere',
         'Simbol de intrare pentru litere latine',
-        ':blue:'
+        ':blue:',
+        'introducere',
+        'latin',
+        'latină',
+        'latine',
+        'text'
     ],
     '🅰️': [
         'Un buton (Tip de sânge)',
@@ -4520,7 +9522,13 @@ emojis_language[lang][5] = {
         'Sângele tip A',
         'Litera A',
         'Litera A de capital latin negativ',
-        ':red:'
+        ':red:',
+        'a',
+        'buton',
+        'buton A (grupă sanguină)',
+        'grupă de sânge',
+        'grupă sanguină',
+        'grupă sangvină'
     ],
     '🆎': [
         'Buton AB (Tip de cuvânt)',
@@ -4528,7 +9536,13 @@ emojis_language[lang][5] = {
         'Litere AB',
         'Sângele tip AB',
         'AB pătrat negativ',
-        ':red:'
+        ':red:',
+        'ab',
+        'buton',
+        'buton AB (grupă sanguină)',
+        'grupă de sânge',
+        'grupă sanguină',
+        'grupă sangvină'
     ],
     '🅱️': [
         'Buton B (Tip de sânge)',
@@ -4536,7 +9550,13 @@ emojis_language[lang][5] = {
         'Scrisoarea B',
         'Tip B de sânge',
         'Litera B de capital latin negativ',
-        ':red:'
+        ':red:',
+        'b',
+        'buton',
+        'buton B (grupă sanguină)',
+        'grupă sanguină',
+        'grupa sangvină',
+        'grupă sangvină'
     ],
     '🆑': [
         'Buton CL',
@@ -4546,7 +9566,9 @@ emojis_language[lang][5] = {
         'Semn CL',
         'CL păşit',
         'Litere CL',
-        ':red:'
+        ':red:',
+        'buton',
+        'cl'
     ],
     '🆒': [
         'Buton Rece',
@@ -4554,7 +9576,12 @@ emojis_language[lang][5] = {
         'Patrat Grozav',
         'Semn interesant',
         'Cool pătrat',
-        ':blue:'
+        ':blue:',
+        'buton cool',
+        'buton cu textul COOL',
+        'cool',
+        'ok',
+        'tare'
     ],
     '🆓': [
         'Buton Gratuit',
@@ -4562,7 +9589,12 @@ emojis_language[lang][5] = {
         'Gratuit',
         'Semn gratuit',
         'Gratuit Gratuit',
-        ':blue:'
+        ':blue:',
+        'buton cu textul FREE',
+        'buton FREE',
+        'free',
+        'gratis',
+        'liber'
     ],
     'ℹ️': [
         'Informare',
@@ -4571,7 +9603,11 @@ emojis_language[lang][5] = {
         'Mici I',
         'Informaţii turistice',
         'Sursa Informației',
-        ':blue:'
+        ':blue:',
+        'i',
+        'informații',
+        'punct de informații',
+        'sursă de informații'
     ],
     '🆔': [
         'Buton ID',
@@ -4580,7 +9616,9 @@ emojis_language[lang][5] = {
         'Identificare',
         'Semnul de identificare',
         'ID pătrat.',
-        ':purple:'
+        ':purple:',
+        'buton',
+        'identitate'
     ],
     '🆕': [
         'Buton nou',
@@ -4588,7 +9626,9 @@ emojis_language[lang][5] = {
         'Nou',
         'Semn Nou',
         'Nou pătrat',
-        ':blue:'
+        ':blue:',
+        'buton cu textul NEW',
+        'buton NEW'
     ],
     '🅾️': [
         'Buton O (Tip de cuvânt)',
@@ -4597,7 +9637,12 @@ emojis_language[lang][5] = {
         '0',
         'Litera latină negativă de capital',
         'Scrisoarea O',
-        ':red:'
+        ':red:',
+        'buton',
+        'buton 0 (grupă sanguină)',
+        'grupă sanguină',
+        'grupă sangvină',
+        'o'
     ],
     '🆗': [
         'Butonul OK',
@@ -4607,7 +9652,8 @@ emojis_language[lang][5] = {
         'Patrat',
         'Semnare OK',
         'Păstrat OK',
-        ':blue:'
+        ':blue:',
+        'buton cu textul OK'
     ],
     '🅿️': [
         'Butonul P',
@@ -4616,7 +9662,10 @@ emojis_language[lang][5] = {
         'Semn de parcare',
         'Litera latină negativă de capital',
         'Scrisoarea P',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'P',
+        'parcare'
     ],
     '🆘': [
         'Buton SOS',
@@ -4627,7 +9676,9 @@ emojis_language[lang][5] = {
         'Semn SOS',
         'SOS pătrat',
         'Ajutor',
-        ':red:'
+        ':red:',
+        'buton S.O.S.',
+        'S.O.S.'
     ],
     '🆙': [
         'Up! Buton',
@@ -4636,13 +9687,23 @@ emojis_language[lang][5] = {
         'Sus',
         'Înregistrează-te sus',
         'Squared Up cu Exclamation Mark',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'buton cu textul UP!',
+        'buton UP!',
+        'exclamare'
     ],
     '🆚': [
         'Butonul V',
         ':vs_button:',
         'Vs pătrate',
-        ':orange:'
+        ':orange:',
+        'buton cu textul VS',
+        'buton VS',
+        'contra',
+        'împotriva',
+        'versus',
+        'vs.'
     ],
     '🆖': [
         'Buton NG',
@@ -4652,236 +9713,446 @@ emojis_language[lang][5] = {
         'Nici un Bun',
         ':ng:',
         'Boloper',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'ng'
     ],
     '🔴': [
         'Cerc roșu',
         ':red_circle:',
         'Cerc roşu mare',
-        ':red:'
+        ':red:',
+        'bulină roșie',
+        'cerc',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'roșu'
     ],
     '🟠': [
         'Cerc portocaliu',
         ':orange_circle:',
         'Cerc portocaliu mare',
-        ':orange:'
+        ':orange:',
+        'bulină',
+        'bulină portocalie',
+        'cerc',
+        'portocaliu'
     ],
     '🟡': [
         'Cerc galben',
         ':yellow_circle:',
         'Cerc mare galben',
-        ':yellow:'
+        ':yellow:',
+        'bulină',
+        'bulină galbenă',
+        'cerc',
+        'galben'
     ],
     '🟢': [
         'Cerc verde',
         ':green_circle:',
         'Cerc verde mare',
-        ':green:'
+        ':green:',
+        'bulină',
+        'cerc',
+        'verde'
     ],
     '🔵': [
         'Cerc albastru',
         ':blue_circle:',
         'Cerc albastru mare',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'bulină albastră',
+        'cerc',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric'
     ],
     '🟣': [
         'Cerc Violet',
         ':purple_circle:',
         'Cerc mare violet',
-        ':purple:'
+        ':purple:',
+        'bulină',
+        'cerc',
+        'mov',
+        'violet'
     ],
     '🟤': [
         'Cerc maro',
         ':brown_circle:',
         'Cerc maro mare',
-        ':brown:'
+        ':brown:',
+        'bulină',
+        'cerc',
+        'maro'
     ],
     '⚫': [
         'Cerc negru',
         ':black_circle:',
         'Cerc mediu negru',
-        ':black:'
+        ':black:',
+        'bulină neagră',
+        'cerc',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'negru'
     ],
     '⚪': [
         'Cerc alb',
         ':white_circle:',
         'Cerc mediu alb',
-        ':white:'
+        ':white:',
+        'alb',
+        'bulină albă',
+        'cerc',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric'
     ],
     '🟥': [
         'Pătrat roșu',
         ':red_square:',
         'Pătrat roșu mare',
-        ':red:'
+        ':red:',
+        'pătrat',
+        'roșu'
     ],
     '🟧': [
         'Pătrat portocaliu',
         ':orange_square:',
         'Pătrat Portocaliu Mare',
-        ':orange:'
+        ':orange:',
+        'pătrat',
+        'portocaliu'
     ],
     '🟨': [
         'Patrat galben',
         ':yellow_square:',
         'Patrat Galben mare',
-        ':yellow:'
+        ':yellow:',
+        'galben',
+        'pătrat'
     ],
     '🟩': [
         'Patrat Verde',
         ':green_square:',
         'Pătrat verde mare',
-        ':green:'
+        ':green:',
+        'pătrat',
+        'verde'
     ],
     '🟦': [
         'Pătrat albastru',
         ':blue_square:',
         'Pătrat albastru mare',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'bleu',
+        'pătrat'
     ],
     '🟪': [
         'Pătrat Violet',
         ':purple_square:',
         'Pătrat Violet Mare',
-        ':purple:'
+        ':purple:',
+        'mov',
+        'pătrat',
+        'violet'
     ],
     '🟫': [
         'Pătrat maro',
         ':brown_square:',
         'Pătrat maro mare',
-        ':brown:'
+        ':brown:',
+        'maro',
+        'pătrat'
     ],
     '⬛': [
         'Pătrat Mare Neagră',
         ':black_large_square:',
-        ':black:'
+        ':black:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'negru',
+        'pătrat',
+        'pătrat negru mare'
     ],
     '⬜': [
         'Pătrat Mare Alb',
         ':white_large_square:',
-        ':white:'
+        ':white:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat alb mare'
     ],
     '◼️': [
         'Pătrat mediu negru',
         ':black_medium_square:',
-        ':black:'
+        ':black:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'geometrie',
+        'pătrat',
+        'pătrat negru mediu'
     ],
     '◻️': [
         'Pătrat mediu alb',
         ':white_medium_square:',
-        ':white:'
+        ':white:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat alb mediu'
     ],
     '◾': [
         'Pătrat mic mediu negru',
         ':black_medium_small_square:',
-        ':black:'
+        ':black:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat negru mediu spre mic'
     ],
     '◽': [
         'Pătrat mic mediu alb',
         ':white_medium_small_square:',
-        ':white:'
+        ':white:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat alb mediu spre mic'
     ],
     '▪️': [
         'Pătrat mic',
         ':black_small_square:',
-        ':black:'
+        ':black:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat negru mic'
     ],
     '▫️': [
         'Pătrat Mic Alb',
         ':white_small_square:',
-        ':white:'
+        ':white:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat',
+        'pătrat alb mic'
     ],
     '💠': [
         'Formă de diamant cu un punct în interior',
         ':diamond_shape_with_dot:',
         'Vărsăturie',
         'Floare Diamant',
-        'Povestiri'
+        'Povestiri',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desene',
+        'diamant',
+        'figură geometrică',
+        'geometric',
+        'interior',
+        'punct',
+        'romb',
+        'romb cu punct în centru'
     ],
     '🔶': [
         'Diamant Portocaliu Mare',
         ':large_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'diamant',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'portocaliu',
+        'romb',
+        'romb portocaliu mare'
     ],
     '🔷': [
         'Diamant albastru mare',
         ':large_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'diamant',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'romb',
+        'romb albastru mare'
     ],
     '🔸': [
         'Diamant Portocaliu mic',
         ':small_orange_diamond:',
-        ':orange:'
+        ':orange:',
+        'diamant',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'portocaliu',
+        'romb',
+        'romb portocaliu mic'
     ],
     '🔹': [
         'Diamant albastru mic',
         ':small_blue_diamond:',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'diamant',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'romb',
+        'romb albastru mic'
     ],
     '🔺': [
         'Triunghi Roșu îndreptat în sus',
         ':red_triangle_pointed_up:',
         'Triunghi Roșu în Superior',
-        ':red:'
+        ':red:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'roșu',
+        'sus',
+        'triunghi',
+        'triunghi roșu cu vârful în sus',
+        'vârf'
     ],
     '🔻': [
         'Triunghi Roșu Punctat Jos',
         ':red_triangle_pointed_down:',
         'Triunghi Roșu în Jos',
-        ':red:'
+        ':red:',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'jos',
+        'roșu',
+        'triunghi',
+        'triunghi roșu cu vârful în jos',
+        'vârf'
     ],
     '🔳': [
         'Buton Pătrat Alb',
         ':white_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'cadru',
+        'contur',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat'
     ],
     '🔲': [
         'Buton pătrat Negru',
         ':black_square_button:',
         ':white:',
-        ':black:'
+        ':black:',
+        'cadru',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'pătrat'
     ],
     '©️': [
         'Drepturi de autor',
         ':copyright:',
         ':c:',
-        'Semn drepturi de autor'
+        'Semn drepturi de autor',
+        'c',
+        'copyright',
+        'drept de autor'
     ],
     '®️': [
         'Înregistrat',
         ':registered:',
         ':r:',
-        'Semn înregistrat'
+        'Semn înregistrat',
+        'marcă înregistrată',
+        'oficial',
+        'r'
     ],
     '™️': [
         'Marca comercială',
         ':trade_mark:',
         ':tm:',
         'Marca',
-        'Semn de comerț'
+        'Semn de comerț',
+        'comercială',
+        'marcă',
+        'marcă înregistrată',
+        'tm',
+        'trademark'
     ],
     '🛅': [
         'Lovitură stânga',
         ':left_luggage:',
         'Coș cu cheie',
         'Suitcase blocat',
-        ':blue:'
+        ':blue:',
+        'bagaje',
+        'depozitare bagaje',
+        'dulap',
+        'păstrare bagaje',
+        'stocare bagaje',
+        'valiză',
+        'valize'
     ],
     '🛄': [
         'Cerere de bagaje',
         ':baggage_claim:',
-        ':blue:'
+        ':blue:',
+        'ajuns',
+        'aterizat',
+        'avion',
+        'bagaje',
+        'călătorie',
+        'checkin',
+        'gata',
+        'împachetat',
+        'recuperare',
+        'vacanță',
+        'valiză',
+        'valize',
+        'voiaj'
     ],
     '🛃': [
         'Vamă',
         ':customs:',
-        ':blue:'
+        ':blue:',
+        'bagaj',
+        'graniță',
+        'împachetare',
+        'împachetat',
+        'pachet',
+        'punct vamal'
     ],
     '🛂': [
         'Controlul pașaportului',
         ':passport_control:',
         'Controlul la frontiere',
-        ':blue:'
+        ':blue:',
+        'control',
+        'control pașapoarte',
+        'graniță',
+        'pașaport',
+        'verificare pașapoarte'
     ],
     '🛜': [
         'Wireless',
@@ -4891,15 +10162,30 @@ emojis_language[lang][5] = {
         'Wifi',
         'wi-fi',
         'wireless connection',
-        ':blue:'
+        ':blue:',
+        'bandă largă',
+        'computer',
+        'conectivitate',
+        'fără fir',
+        'internet',
+        'punct de acces',
+        'rețea',
+        'router',
+        'smartphone',
+        'wlan'
     ],
     '🚰': [
         'Simbol de apă potabil',
         ':potable_water_symbol:',
         'Sete',
-        'Sete',
         'Atingeți apa',
-        'Faucet de apă'
+        'Faucet de apă',
+        'apă',
+        'băut',
+        'bea',
+        'hidratare',
+        'potabil',
+        'potabilă'
     ],
     '🇦': [
         'Litera A',
@@ -5061,38 +10347,69 @@ emojis_language[lang][5] = {
         'Scrisoare de dragoste',
         ':love_letter:',
         'Plicul Inimii',
-        'Notă Dragoste'
+        'Notă Dragoste',
+        'dragoste',
+        'inimă',
+        'inimioară',
+        'iubire',
+        'plic',
+        'romantic',
+        'scrisoare'
     ],
     '🚮': [
         'Pune Litter în locul său Symbol',
         ':put_litter_in_bing_sign:',
         'Litter în panoul de gunoi',
         'Pune litrul în gunoi',
-        'Persoană cu gunoi'
+        'Persoană cu gunoi',
+        'coș de gunoi',
+        'deșeuri',
+        'folosiți coșul de gunoi',
+        'gunoi',
+        'semn gunoi',
+        'simbol pentru folosirea coșului de gunoi',
+        'simbol pentru folosiți coșul de gunoi'
     ],
     '♿': [
         'Simbol scaun rulant',
         ':wheelchair_symbol:',
-        'Baie accesibilă'
+        'Baie accesibilă',
+        'acces',
+        'accesibil',
+        'accesibilitate',
+        'handicap',
+        'roți',
+        'scaun cu rotile',
+        'simbol pentru cărucior cu rotile',
+        'simbol pentru scaun cu rotile',
+        'simbol scaun cu rotile'
     ],
     '🚹': [
         'Simbol Stiluri',
         ':mens_symbol:',
-        'Simbol Stiluri',
         'Toaletă multiplă',
         'Restaurare Masculin',
         'WC masculin',
-        ':blue:'
+        ':blue:',
+        'baie',
+        'bărbați',
+        'closet',
+        'toaletă',
+        'wc'
     ],
     '🚺': [
         'Simbol femei',
         ':womens_symbol:',
-        'Simbol femei',
         'Toaletă pentru femei',
         'Restaurare Feminin',
         'Familia WC',
         ':purple:',
-        ':pink:'
+        ':pink:',
+        'baie',
+        'closet',
+        'femei',
+        'toaletă',
+        'wc'
     ],
     '🚻': [
         'Restaurare',
@@ -5100,7 +10417,12 @@ emojis_language[lang][5] = {
         'Semn de baie',
         'Semn de toaletă',
         'Semn WC',
-        ':blue:'
+        ':blue:',
+        'baie',
+        'closet',
+        'toaletă',
+        'toaletă mixtă',
+        'wc'
     ],
     '🚼': [
         'Simbol Beaby',
@@ -5108,86 +10430,161 @@ emojis_language[lang][5] = {
         'Staţia de schimbare a bebeluşului',
         'Simbolul de schimbare a bebeluşului',
         'Nebunie',
-        ':orange:'
+        ':orange:',
+        'bebeluș',
+        'loc pentru schimbatul bebelușilor',
+        'scutece',
+        'simbol bebeluș'
     ],
     '🚾': [
         'Closet pentru apă',
         ':wc:',
         'WC',
         'Toaletă WC',
-        ':blue:'
+        ':blue:',
+        'baie',
+        'bărbați',
+        'closet',
+        'toaletă'
     ],
     '⚠️': [
         'Semn de avertizare',
         ':warning_sign:',
         'Simbol de alertă',
-        ':yellow:'
+        ':yellow:',
+        'atenție',
+        'avertisment',
+        'avertizare'
     ],
     '🚸': [
         'Trecerea copiilor',
         ':children_crossing:',
         'Traversarea copiilor',
         'Trecerea scolilor',
-        ':yellow:'
+        ':yellow:',
+        'copii',
+        'copii traversează',
+        'pietonal',
+        'pietoni',
+        'trafic',
+        'traversa',
+        'traversare',
+        'trecere'
     ],
     '🔅': [
         'Simbol luminozitate scăzută',
         ':low_brightness_symbol:',
         'Buton întunecat',
-        'Scade luminozitatea'
+        'Scade luminozitatea',
+        'buton de scădere a luminozității',
+        'diminuare lumină',
+        'întunecare',
+        'luminozitate',
+        'reducere',
+        'scădere'
     ],
     '🔆': [
         'Simbol luminozitate ridicată',
         ':high_brightness_symbol:',
         'Mărește luminozitatea',
-        'Buton luminos'
+        'Buton luminos',
+        'buton de creștere a luminozității',
+        'buton de luminozitate',
+        'buton luminozitate',
+        'creștere',
+        'lumină',
+        'luminos',
+        'luminozitate'
     ],
     '📳': [
         'Mod Vibrare',
         ':vibration_mode:',
         'Telefon cardiac',
         'Mod Silențios',
-        ':orange:'
+        ':orange:',
+        'celular',
+        'mobil',
+        'modul vibrare',
+        'telefon',
+        'vibrare',
+        'vibrație'
     ],
     '📴': [
         'Telefon mobil oprit',
         ':mobile_phone_off:',
-        ':orange:'
+        ':orange:',
+        'celular',
+        'dezactivare',
+        'închidere telefoane mobile',
+        'închis',
+        'mobil',
+        'oprit',
+        'telefon'
     ],
     '〰️': [
         'Val',
         'Dash Wavy',
-        ':wave:'
+        ':wave:',
+        'în valuri',
+        'liniuță',
+        'liniuță ondulată',
+        'ondulat',
+        'vălurit'
     ],
     '💱': [
         'Schimb valutar',
-        ':currency_exchange:'
+        ':currency_exchange:',
+        'bancă',
+        'bani',
+        'schimb',
+        'valută'
     ],
     '💲': [
         'Semn pentru dolar greu',
         ':dollar_symbol:',
         'Dolar',
-        'Semn Dolar'
+        'Semn Dolar',
+        'bani',
+        'cash',
+        'miliard',
+        'milion',
+        'numerar',
+        'plată',
+        'semnul dolar îngroșat',
+        'valută'
     ],
     '♻️': [
         'Simbol de Reciclare Universală Negru',
         ':recycling_symbol:',
         'Simbol de reciclare',
         'Logo de reciclare',
-        ':green:'
+        ':green:',
+        'reciclare',
+        'simbol reciclare',
+        'simbolul pentru reciclare'
     ],
     '🔱': [
         'Emblema Trident',
         ':trident_emblem:',
         'Furcă',
-        'Trident'
+        'Trident',
+        'ancoră',
+        'corabie',
+        'emblemă trident',
+        'instrument',
+        'maritim',
+        'poseidon'
     ],
     '📛': [
         'Nume ecuson',
         ':name_badge:',
         'Tofu pe foc',
         'Nume Etichetă',
-        'Etichetă de incendiu'
+        'Etichetă de incendiu',
+        'ecuson',
+        'ecuson cu nume',
+        'legitimație',
+        'nume'
     ],
     '🔰': [
         'Simbol japonez pentru Beginner',
@@ -5195,49 +10592,82 @@ emojis_language[lang][5] = {
         'Semn de shinsha',
         'Scut verde galben',
         ':green:',
-        ':yellow:'
+        ':yellow:',
+        'chevron',
+        'frunză',
+        'începător',
+        'începător în japonia',
+        'japonez',
+        'japonia',
+        'simbol începător japoneză',
+        'simbol japonez pentru începător'
     ],
     '➰': [
         'Buclă curbă',
         ':curly_loop:',
         'Buclă de curgere',
-        'Buclă'
+        'Buclă',
+        'buclă ondulată',
+        'cârlionț',
+        'onduleu'
     ],
     '➿': [
         'Buclă curbată dublă',
         ':double_curly_loop:',
         'Buclă dublă de curgere',
-        'Mesagerie vocală'
+        'Mesagerie vocală',
+        'buclă',
+        'buclă dublă',
+        'buclă ondulată dublă',
+        'dublu',
+        'onduleu'
     ],
     '〽️': [
         'Marcare Alternativă Part',
         ':part_alternation_mark:',
         'M',
-        'McDonalds'
+        'McDonalds',
+        'alternare cântăreț',
+        'cântăreț',
+        'marcaj',
+        'schimbare',
+        'semn'
     ],
     '✳️': [
         'Opt ciupit Asterisk',
         ':eight_spoked_asterisk:',
-        ':green:'
+        ':green:',
+        'asterisc',
+        'asterisc cu opt colțuri'
     ],
     '✴️': [
         'Steaua Neagră cu opt puncte',
         ':eight_pointed_star:',
         'Steaua portocalie',
         'Opt puncte stea',
-        ':orange:'
+        ':orange:',
+        'stea',
+        'stea albă cu opt colțuri',
+        'stea cu opt colțuri'
     ],
     '❇️': [
-        'Sparkle',
+        'Strălucire',
         ':sparkle:',
-        ':green:'
+        ':green:',
+        '*',
+        'lumină',
+        'sclipire'
     ],
     'Ⓜ️': [
         'Cerc M',
         'Scrisoare cercată pentru capitala latină M',
         ':circled_m:',
         'Metro',
-        ':blue:'
+        ':blue:',
+        'cerc',
+        'litera m într-un cerc',
+        'm',
+        'm în cerc'
     ],
     '🈁': [
         'Cuvântul japonez Semn înseamnă aici',
@@ -5245,13 +10675,22 @@ emojis_language[lang][5] = {
         ':japanese_here:',
         'Aici',
         'Destinație',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'japoneză',
+        'katakana'
     ],
     '🈂️': [
         'Serviciul japonez pentru Semn Meaning sau tariful serviciului',
         'Squared Katakana Sa',
         ':japanese_service:',
-        ':blue:'
+        ':blue:',
+        'buton',
+        'japoneză',
+        'katakana',
+        'serviciu',
+        'tarif',
+        'taxă'
     ],
     '🈷️': [
         'Semn japonez înseamnă suma lunară',
@@ -5259,7 +10698,13 @@ emojis_language[lang][5] = {
         ':japanese_monthly_amouny:',
         'Radicala 74',
         '月',
-        ':orange:'
+        ':orange:',
+        'buton',
+        'ideogramă',
+        'japoneză',
+        'lunar',
+        'valoare',
+        'valoare lunară'
     ],
     '🈶': [
         'Semn japonez înseamnă că nu este gratuit',
@@ -5267,7 +10712,14 @@ emojis_language[lang][5] = {
         ':japanese_own:',
         'Propriu',
         '有',
-        ':orange:'
+        ':orange:',
+        'buton',
+        'contra cost',
+        'ideogramă',
+        'japoneză',
+        'nu gratis',
+        'tarif',
+        'taxă'
     ],
     '🈯': [
         'Semn japonez Semnificativ Rezervat',
@@ -5275,7 +10727,11 @@ emojis_language[lang][5] = {
         ':japanese_reserved:',
         'Punct de amprentă',
         '指',
-        ':green:'
+        ':green:',
+        'buton',
+        'ideogramă',
+        'japoneză',
+        'rezervat'
     ],
     '🉐': [
         'Semn japonez Înțelegere Bargain',
@@ -5283,7 +10739,13 @@ emojis_language[lang][5] = {
         ':japanese_acquire:',
         'Dobândire',
         '得',
-        ':red:'
+        ':red:',
+        '„ocazie”',
+        'afacere',
+        'buton cu semnificația „ocazie” în japoneză',
+        'chilipir',
+        'ideogramă',
+        'japoneză'
     ],
     '🈹': [
         'Semn japonez Discount',
@@ -5291,7 +10753,12 @@ emojis_language[lang][5] = {
         ':japanese_discount:',
         'Reducere Bargain',
         '割',
-        ':red:'
+        ':red:',
+        'buton',
+        'ideogramă',
+        'ieftinire',
+        'japoneză',
+        'reducere'
     ],
     '🈚': [
         'Semnul japonez înseamnă fără taxă',
@@ -5299,7 +10766,14 @@ emojis_language[lang][5] = {
         ':japanese_lacking:',
         'Lacăt',
         '無',
-        ':orange:'
+        ':orange:',
+        'buton',
+        'gratis',
+        'gratuit',
+        'ideogramă',
+        'japoneză',
+        'tarif',
+        'taxă'
     ],
     '🈲': [
         'Semn japonez Semn Interzis',
@@ -5307,14 +10781,22 @@ emojis_language[lang][5] = {
         ':japanese_prohibited:',
         'Forbid',
         '禁',
-        ':red:'
+        ':red:',
+        '„interzis”',
+        'buton cu semnificația „interzis” în japoneză',
+        'ideogramă',
+        'japoneză'
     ],
     '🉑': [
         'Semn japonez înseamnă acceptabil',
         'Accept de ideografie cerc',
         ':japanese_accept:',
         'Acceptă',
-        ':orange:'
+        ':orange:',
+        'acceptabil',
+        'buton',
+        'ideogramă',
+        'japoneză'
     ],
     '🈸': [
         'Aplicație Semn Japoneză',
@@ -5324,7 +10806,11 @@ emojis_language[lang][5] = {
         'Maimuță',
         'Solicitare',
         '申',
-        ':orange:'
+        ':orange:',
+        'aplicare',
+        'buton',
+        'ideogramă',
+        'japoneză'
     ],
     '🈴': [
         'Semn japonez înseamnă trecerea (grilă)',
@@ -5332,7 +10818,11 @@ emojis_language[lang][5] = {
         ':japanese_agreement:',
         'Acord',
         '合',
-        ':red:'
+        ':red:',
+        '„notă de trecere”',
+        'buton cu semnificația „notă de trecere” în japoneză',
+        'ideogramă',
+        'japoneză'
     ],
     '🈳': [
         'Semn japonez înseamnă vacanță',
@@ -5340,20 +10830,32 @@ emojis_language[lang][5] = {
         ':japanese_available:',
         'gol și disponibil',
         '空',
-        ':blue:'
+        ':blue:',
+        '„locuri libere”',
+        'buton cu semnificația „locuri libere” în japoneză',
+        'disponibil',
+        'ideogramă',
+        'japoneză'
     ],
     '㊗️': [
         'Semn japonez Felicitări',
         'Felicitări pentru ideografia cercată',
         ':japanese_congratulations:',
-        ':red:'
+        ':red:',
+        'buton',
+        'felicitări',
+        'ideogramă',
+        'japoneză'
     ],
     '㊙️': [
         'Secret ideografic cerc',
         ':japanese_secret:',
         'Semn japonez Semilun Secret',
         'Secret',
-        ':red:'
+        ':red:',
+        'buton',
+        'ideogramă',
+        'japoneză'
     ],
     '🈺': [
         'Semn japonez înseamnă deschis pentru afaceri',
@@ -5361,7 +10863,13 @@ emojis_language[lang][5] = {
         ':japanese_open_for_business:',
         'Muncă',
         '営',
-        ':orange:'
+        ':orange:',
+        'afaceri',
+        'business',
+        'buton',
+        'deschis',
+        'ideogramă',
+        'japoneză'
     ],
     '🈵': [
         'Semn japonez înseamnă Full; Fără vacanță',
@@ -5369,17 +10877,33 @@ emojis_language[lang][5] = {
         ':japanese_full:',
         'Complet',
         '満',
-        ':red:'
+        ':red:',
+        '„fără locuri libere”',
+        'buton cu semnificația „fără locuri libere” în japoneză',
+        'ideogramă',
+        'japoneză'
     ],
     '🔘': [
         'Buton radio',
-        ':radio_button:'
+        ':radio_button:',
+        'buton',
+        'figură geometrică',
+        'formă geometrică',
+        'geometric',
+        'radio',
+        'rotund'
     ],
     '🛑': [
         'Oprește Semnul',
         ':stop_sign:',
         'Semn octogonal',
-        ':red:'
+        ':red:',
+        'indicator',
+        'octogon',
+        'oprire',
+        'semn',
+        'semnul stop',
+        'stop'
     ],
     '⚕️': [
         'Simbol medical',
@@ -5387,29 +10911,45 @@ emojis_language[lang][5] = {
         'Asemănător',
         'Asklepios',
         'Zona Asclepius',
-        'Personalul lui Aesculapius'
+        'Personalul lui Aesculapius',
+        'Asclepios',
+        'Esculap',
+        'medicamente',
+        'medicină',
+        'personal'
     ],
     '🛗': [
         'Ascensiune',
         ':elevator:',
         ':lift:',
-        'Ridicare'
+        'Ridicare',
+        'accesibilitate',
+        'ascensor',
+        'elevator',
+        'lift'
     ],
     '⚧️': [
         'Simbol transgen',
-        ':transgender_sign:'
+        ':transgender_sign:',
+        'simbol transgender',
+        'transgender'
     ],
     '♂️': [
         'Semn masculin',
         ':male_sign:',
         'Simbol de om',
-        'Simbol Mars'
+        'Simbol Mars',
+        'bărbat',
+        'masculin'
     ],
     '♀️': [
         'Semn Femeie',
         ':female_sign:',
         'Simbol Femei',
-        'Venus Symbol'
+        'Venus Symbol',
+        'femeie',
+        'feminin',
+        'semn feminin'
     ]
 };
 /*food and drinks*/
@@ -5417,53 +10957,97 @@ emojis_language[lang][6] = {
     '🍇': [
         'Struguri',
         ':grapes:',
-        'Struguri',
-        ':purple:'
+        ':purple:',
+        'boabe',
+        'dionis',
+        'fruct',
+        'fructe',
+        'vin',
+        'viță de vie'
     ],
     '🍈': [
         'Pepene',
         ':melon:',
         'Cantaloupe',
         'Miere',
-        'Pepene'
+        'cantalup',
+        'fruct',
+        'fructe',
+        'galben'
     ],
     '🍉': [
         'Pepene',
         ':watermelon:',
-        ':red:'
+        ':red:',
+        'fruct',
+        'fructe',
+        'pepene roșu',
+        'pepene verde'
     ],
     '🍊': [
-        'Tangerine',
+        'Mandarină',
         ':tangerine:',
         'Mandarin',
-        ':orange:'
+        ':orange:',
+        'citrice',
+        'fruct',
+        'fructe',
+        'portocală',
+        'vitamina c'
     ],
     '🍋': [
-        'Lemon',
+        'Lămâie',
         ':lemon:',
         'Lemonadă',
-        ':yellow:'
+        ':yellow:',
+        'amar',
+        'citrice',
+        'fruct',
+        'fructe'
     ],
     '🍌': [
         'Banană',
         ':banana:',
         'Planificare',
-        ':yellow:'
+        ':yellow:',
+        'exotic',
+        'fruct',
+        'fructe',
+        'mâncare',
+        'potasiu'
     ],
     '🍍': [
         'Ananas',
-        ':pineapple:'
+        ':pineapple:',
+        'colada',
+        'exotic',
+        'fruct',
+        'fructe',
+        'pina',
+        'tropical'
     ],
     '🥭': [
         'Mango',
-        ':mango:'
+        ':mango:',
+        'fruct',
+        'fructe',
+        'mâncare',
+        'tropical'
     ],
     '🍎': [
         'Măr roșu',
         ':red_apple:',
         ':apple:',
         'Măr Delicios Roșu',
-        ':red:'
+        ':red:',
+        'copt',
+        'dietă',
+        'fruct',
+        'fructe',
+        'măr',
+        'roșu',
+        'sănătate',
+        'sănătos'
     ],
     '🍏': [
         'Măr verde',
@@ -5471,11 +11055,18 @@ emojis_language[lang][6] = {
         ':apple:',
         'Măr Golden Delicios',
         'Apple Smith Granny',
-        ':green:'
+        ':green:',
+        'fruct',
+        'fructe',
+        'măr',
+        'verde'
     ],
     '🍐': [
         'Păr',
-        ':pear:'
+        ':pear:',
+        'fruct',
+        'fructe',
+        'pară'
     ],
     '🍑': [
         'Prinde',
@@ -5483,19 +11074,31 @@ emojis_language[lang][6] = {
         'Jos',
         'Buton',
         ':orange:',
-        ':pink:'
+        ':pink:',
+        'fruct',
+        'fructe',
+        'piersică'
     ],
     '🍒': [
         'Cireșe',
         ':cherry:',
-        'Cireșe',
         'Cireșe Sălbatică',
-        ':red:'
+        ':red:',
+        'cireașă',
+        'fruct',
+        'fructe',
+        'lux',
+        'roșu',
+        'scump'
     ],
     '🍓': [
         'Căpșuni',
         ':strawberry:',
-        ':red:'
+        ':red:',
+        'bacă',
+        'căpșună',
+        'fruct',
+        'fructe'
     ],
     '🥝': [
         'Fructe Kiwi',
@@ -5503,22 +11106,38 @@ emojis_language[lang][6] = {
         'Gooseberry Chinezesc',
         'Ciob',
         'Kiwifruit',
-        ':green:'
+        ':green:',
+        'fruct',
+        'fructe',
+        'kiwi',
+        'mâncare'
     ],
     '🍅': [
         'Tomată',
         ':tomato:',
-        ':red:'
+        ':red:',
+        'fruct',
+        'fructe',
+        'legumă',
+        'mâncare',
+        'roșie'
     ],
     '🥥': [
         'Cocos',
         ':coconut:',
-        'Cocoanut'
+        'Cocoanut',
+        'cocotier',
+        'nucă de cocos',
+        'palmier',
+        'piña colada'
     ],
     '🥑': [
         'Avocado',
         ':avocado:',
-        ':green:'
+        ':green:',
+        'fruct',
+        'fructe',
+        'mâncare'
     ],
     '🍆': [
         'Ouă',
@@ -5527,40 +11146,62 @@ emojis_language[lang][6] = {
         'Aubergine',
         'Phalilică',
         'Legume violet',
-        ':purple:'
+        ':purple:',
+        'legumă',
+        'vânătă'
     ],
     '🥔': [
         'Cartofi',
         ':potato:',
         'Cartofi copți',
-        'Cartofi Idaho'
+        'Cartofi Idaho',
+        'cartof',
+        'legumă',
+        'legume',
+        'mâncare'
     ],
     '🥕': [
         'Morcov',
         ':carrot:',
-        ':orange:'
+        ':orange:',
+        'legumă',
+        'legume',
+        'mâncare'
     ],
     '🌽': [
         'Uz de porumb',
         ':ear_of_corn:',
         'Porumb',
         'Porumb pe Cob',
-        'Porumb',
-        'Uz de porumb'
+        'cereală',
+        'cereale',
+        'fermă',
+        'recoltă',
+        'știulete',
+        'știulete de porumb'
     ],
     '🌶️': [
         'Pepper cald',
         ':hot_pepper:',
         'Pepper Chili',
         'Minicat',
-        ':red:'
+        ':red:',
+        'ardei',
+        'iute',
+        'legumă',
+        'mâncare',
+        'picant'
     ],
     '🥒': [
         'Castravete',
         ':cucumber:',
         'Gherkin',
         'Selectare',
-        ':green:'
+        ':green:',
+        'legume',
+        'mâncare',
+        'murătură',
+        'murături'
     ],
     '🥬': [
         'Leasing Verde',
@@ -5570,85 +11211,189 @@ emojis_language[lang][6] = {
         'Cos Lettuce',
         'Salată romană',
         'Lasă verzii',
-        ':green:'
+        ':green:',
+        'bok choi',
+        'burger',
+        'frunze de salată',
+        'kale',
+        'lăptucă',
+        'mâncare',
+        'salată',
+        'salată verde',
+        'varză',
+        'varză furajeră',
+        'verdețuri'
     ],
     '🥦': [
         'Broccoli',
         ':broccoli:',
-        ':green:'
+        ':green:',
+        'brocoli',
+        'conopidă'
     ],
     '🍋‍🟩': [
-        'Lime',
+        'Limetă',
         ':lime:',
-        ':green:'
+        ':green:',
+        'acru',
+        'astringent',
+        'citrice',
+        'cocktail',
+        'fruct',
+        'lămâie verde',
+        'margarita',
+        'mojito',
+        'salsa',
+        'tequila',
+        'tropical',
+        'verde'
+    ],
+    '🫜': [
+        'Legumă rădăcinoasă',
+        ':root_vegetable:',
+        'beet',
+        'food',
+        'garden',
+        'radish',
+        'root',
+        'salad',
+        'turnip',
+        'vegetable',
+        'vegetarian',
+        'gădină',
+        'legumă',
+        'nap',
+        'păstârnac',
+        'rădăcină',
+        'sfeclă',
+        'țelină'
     ],
     '🍄': [
         'Ciupercă',
         ':mushroom:',
         'Sălbatic',
-        'Toadstool'
+        'Toadstool',
+        'ciupercă otrăvitoare',
+        'fungi',
+        'plantă'
     ],
     '🍄‍🟫': [
-        'Brown Mushroom',
+        'Ciupercă maro',
         ':brown_mushroom:',
         'Mushroom',
         'Shroom',
         'Toadstool',
-        ':brown:'
+        ':brown:',
+        'aliment',
+        'ciupercă',
+        'fungi',
+        'legumă',
+        'natură',
+        'portobello',
+        'shiitake',
+        'topping pentru pizza',
+        'trufe'
     ],
     '🥜': [
-        'Peanuts',
+        'Arahide',
         ':peanuts:',
         'Nuci',
-        ':brown:'
+        ':brown:',
+        'alune',
+        'legumă',
+        'legume',
+        'mâncare'
     ],
     '🌰': [
-        'Chestnut',
+        'Castană',
         ':chestnut:',
         'Acorn',
         'Nut',
-        ':brown:'
+        ':brown:',
+        'alună de pământ',
+        'migdală',
+        'migdale',
+        'plantă'
     ],
     '🍞': [
         'Pâine',
         ':bread:',
         'Loaf de pâine',
-        ':brown:'
+        ':brown:',
+        'aliment',
+        'carbohidrați',
+        'făină',
+        'franzelă',
+        'glucide',
+        'mâncare',
+        'restaurant',
+        'toast'
     ],
     '🥐': [
-        'Croissant',
+        'Croasant',
         ':croissant:',
-        ':brown:'
+        ':brown:',
+        'corn',
+        'cornuleț',
+        'croissant',
+        'franțuzesc',
+        'mâncare',
+        'pâine'
     ],
     '🥖': [
         'Pâine Baguette',
         ':baguette_bread:',
         'Pâine Franceză',
         'Baguetă',
-        ':brown:'
+        ':brown:',
+        'baghetă',
+        'baghetă de pâine',
+        'franțuzească',
+        'franzelă',
+        'mâncare',
+        'pâine'
     ],
     '🥨': [
-        'Pretzel',
+        'Covrig',
         ':pretzel:',
-        ':brown:'
+        ':brown:',
+        'covrigei',
+        'covrigel',
+        'covrigi',
+        'împletit'
     ],
     '🥯': [
         'Bagel',
         ':bagel:',
-        ':brown:'
+        ':brown:',
+        'brutărie',
+        'covrig',
+        'covrig cu brânză topită',
+        'covrig moale',
+        'mâncare',
+        'mic dejun',
+        'pâine',
+        'patiserie'
     ],
     '🥞': [
         'Ciuperci',
         ':pancakes:',
         'Creeator',
         'Torturi',
-        ':yellow:'
+        ':yellow:',
+        'clătită',
+        'clătite',
+        'crepe',
+        'mâncare'
     ],
     '🧀': [
         'Perete de Brânză',
         ':cheese_wedge:',
         'Brânză',
-        ':yellow:'
+        ':yellow:',
+        'bucată de brânză',
+        'cașcaval',
+        'mâncare'
     ],
     '🍖': [
         'Carne pe Oase',
@@ -5656,33 +11401,61 @@ emojis_language[lang][6] = {
         'BBQ',
         'Grătar',
         'Carne de Manga',
-        ':red:'
+        ':red:',
+        'carne',
+        'os',
+        'os cu carne'
     ],
     '🍗': [
-        'Poultry Leg',
+        'Pulpă de pasăre',
         ':poultry_leg:',
         'Buton',
         'Picior turc',
-        ':red:'
+        ':red:',
+        'aliment',
+        'ciocănel',
+        'copan de pui',
+        'copănele',
+        'curcan',
+        'foame',
+        'os',
+        'pasăre',
+        'pui',
+        'pulpă',
+        'pulpă de pui'
     ],
     '🥩': [
         'Tăierea cărnii',
         ':cut_of_meat:',
         'Carne',
         'Friptură',
-        ':red:'
+        ':red:',
+        'antricot',
+        'bucată de carne',
+        'carne roșie',
+        'cotlet',
+        'halcă de carne'
     ],
     '🥓': [
         'Bacon',
         ':bacon:',
         'Rashers',
-        ':red:'
+        ':red:',
+        'carne',
+        'costiță',
+        'mâncare',
+        'mic-dejun',
+        'șuncă'
     ],
     '🍔': [
         'Hamburger',
         ':hamburger:',
         'Burger',
-        'Brânzetor'
+        'Brânzetor',
+        'carne',
+        'fast food',
+        'foame',
+        'mâncare'
     ],
     '🍟': [
         'Vineri Francezi',
@@ -5690,34 +11463,62 @@ emojis_language[lang][6] = {
         'Chipuri',
         'Vinuri',
         'Camere McDonalds',
-        ':yellow:'
+        ':yellow:',
+        'cartofi',
+        'cartofi prăjiți',
+        'fast food',
+        'french fries',
+        'mâncare'
     ],
     '🍕': [
         'Pizza',
         ':pizza:',
         'Pepperoni Pizza',
         'Secţiune din Pizza',
-        ':red:'
+        ':red:',
+        'brânză',
+        'fast food',
+        'felie',
+        'foame',
+        'mâncare',
+        'pepperoni'
     ],
     '🌭': [
         'Câine fierbinte',
         ':hot_dog:',
         'Hotdog',
         'Cârnați',
-        ':red:'
+        ':red:',
+        'cârnat',
+        'fast food',
+        'hot dog',
+        'muștar'
     ],
     '🥪': [
-        'Sandwich',
-        ':sandwich:'
+        'Sandvici',
+        ':sandwich:',
+        'fast food',
+        'pâine',
+        'sandviș'
     ],
     '🌮': [
         'Taco',
-        ':taco:'
+        ':taco:',
+        'fast food',
+        'lipie',
+        'mâncare',
+        'mexican'
     ],
     '🌯': [
         'Burrito',
         ':burrito:',
-        'Încadrare'
+        'Încadrare',
+        'lipie',
+        'mâncare',
+        'mexican',
+        'ruladă',
+        'sandvici rulat',
+        'sandviș rulat'
     ],
     '🥙': [
         'Pâine umplută',
@@ -5725,71 +11526,138 @@ emojis_language[lang][6] = {
         'Doner Kebab',
         'Gyro',
         'Shawarma',
-        'dl Pita Sandwich'
+        'dl Pita Sandwich',
+        'falafel',
+        'giros',
+        'kebab',
+        'lipie',
+        'lipie umplută',
+        'lipii umplute',
+        'mâncare',
+        'șaorma'
     ],
     '🍳': [
         'Gatire',
         ':cooking:',
         'Mic',
         'Ou prăjit',
-        'Pan de prăjire'
+        'Pan de prăjire',
+        'gătit',
+        'mic dejun',
+        'ouă',
+        'ouă ochiuri',
+        'prăjit',
+        'restaurant',
+        'tigaie'
     ],
     '🥘': [
         'Pan lent de mâncare',
         ':shallow_pan_of_food:',
         'Paella',
-        'Pan de Mâncare'
+        'Pan de Mâncare',
+        'cratiță',
+        'cratiță cu mâncare',
+        'mâncare',
+        'oală cu mâncare',
+        'tigaie',
+        'tigaie cu mâncare'
     ],
     '🍲': [
         'Sala Mâncărurilor',
         ':pot_of_food:',
         'Bol de Mâncare',
         'Supă',
-        'Tocăniță'
+        'Tocăniță',
+        'bol',
+        'castron',
+        'ciorbă',
+        'mâncare',
+        'oală',
+        'oală cu mâncare',
+        'tocană'
     ],
     '🥣': [
         'Bowl cu Spoon',
         ':bowl_with_spoon:',
-        'Bol de cereale'
+        'Bol de cereale',
+        'bol',
+        'castron cu lingură',
+        'cereale',
+        'mic dejun',
+        'terci'
     ],
     '🥗': [
         'Salata verde',
         ':green_salad:',
         'Salată',
-        ':green:'
+        ':green:',
+        'legume',
+        'mâncare',
+        'verde'
     ],
     '🍿': [
         'Porumb',
         ':popcorn:',
-        'Porumb pop-up'
+        'Porumb pop-up',
+        'cinematograf',
+        'film',
+        'floricele',
+        'floricele de porumb',
+        'pop-corn',
+        'popcorn'
     ],
     '🧂': [
         'Sare',
         ':salt:',
         'Agent sărat',
-        ':white:'
+        ':white:',
+        'condiment',
+        'gust',
+        'mâncare',
+        'sărat',
+        'savoare',
+        'solniță'
     ],
     '🥫': [
         'Mâncare Caned',
         ':canned_food:',
         'Conservă de Mâncare',
         'Conservă de nucă',
-        'Mâncare conservată'
+        'Mâncare conservată',
+        'conservă',
+        'mâncare la conservă'
     ],
     '🍱': [
-        'Bento Box',
+        'Mâncare japoneză la pachet',
         ':bento_box:',
-        'Cutie prânz'
+        'Cutie prânz',
+        'bento',
+        'japonia',
+        'mâncare',
+        'pachet'
     ],
     '🍘': [
         'Prăjitor de oțel',
         ':rice_cracker:',
-        'Prăjitor'
+        'Prăjitor',
+        'biscuit',
+        'biscuit de orez',
+        'mâncare',
+        'orez'
     ],
     '🍙': [
         'Minge de orez',
         ':rice_ball:',
-        'Onigiri'
+        'Onigiri',
+        'chifteluțe',
+        'chifteluțe de orez',
+        'gălușcă de orez',
+        'găluște de orez',
+        'japonez',
+        'japonia',
+        'mâncare',
+        'orez',
+        'perișoare'
     ],
     '🍚': [
         'Orez Gătit',
@@ -5797,154 +11665,308 @@ emojis_language[lang][6] = {
         'Orezul fiert',
         'Orez',
         'Bol de orez',
-        'Orezul stabil'
+        'Orezul stabil',
+        'mâncare',
+        'preparare'
     ],
     '🍛': [
         'Orez de curry',
         ':curry_rice:',
         'Curry',
         'Mâncare indiană',
-        'Curry and Rice'
+        'Curry and Rice',
+        'condiment',
+        'mâncare',
+        'orez',
+        'orez cu curry'
     ],
     '🍜': [
         'Bol de suflare',
         ':steaming_bowl:',
         'Nucleu',
         'Nuclee cu Chopstickks',
-        'Ramen'
+        'Ramen',
+        'bețișoare',
+        'bol',
+        'castron',
+        'castron aburind',
+        'fierbinte',
+        'mâncare',
+        'pho',
+        'supă',
+        'tăiței'
     ],
     '🍝': [
-        'Spaghetti',
+        'Spaghete',
         ':spaghetti:',
-        'Paste'
+        'Paste',
+        'chiftele',
+        'italia',
+        'mâncare',
+        'mâncare italienească',
+        'restaurant'
     ],
     '🍠': [
         'Cartofi dulce prăjit',
         ':roasted_sweet_potato:',
         'Cartofi dulci',
-        'Yam'
+        'Yam',
+        'cartof',
+        'copt',
+        'dulce',
+        'mâncare'
     ],
     '🍢': [
         'Oprită',
         ':oden:',
         'Kebab',
-        'Vânător'
+        'Vânător',
+        'băț',
+        'frigărui',
+        'frigăruie',
+        'frigăruie japoneză',
+        'fructe de mare',
+        'mâncare',
+        'oden',
+        'restaurant'
     ],
     '🍣': [
         'Sushi',
         ':sushi:',
         'Sashimi',
         'Pești',
-        ':pink:'
+        ':pink:',
+        'mâncare'
     ],
     '🍤': [
         'Crevete prăjite',
         ':fried_shrimp:',
         'Prăjitură prăjită',
-        'Crevete Tempura'
+        'Crevete Tempura',
+        'crevete',
+        'prăjire',
+        'prăjit',
+        'tempura'
     ],
     '🍥': [
         'Tort de peşte cu Swirl',
         ':fish_cake_with_swirl:',
         'Tortul pescăresc',
-        'Pink Swirl'
+        'Pink Swirl',
+        'desert',
+        'mâncare',
+        'paste',
+        'pateu',
+        'patiserie',
+        'pește',
+        'restaurant',
+        'ruladă',
+        'ruladă japoneză cu pește'
     ],
     '🥮': [
         'Tort Lună',
         ':moon_cake:',
-        'Tortul lunii'
+        'Tortul lunii',
+        'festival',
+        'mâncare',
+        'mooncake',
+        'prăjitură chinezească',
+        'prăjitură cu dovleac',
+        'prăjitura lunii',
+        'toamnă'
     ],
     '🍡': [
-        'Dango',
+        'Găluște japoneze pe băț',
         ':dango:',
         'Stick de Deșert',
-        'Zguri verzi albe roz'
+        'Zguri verzi albe roz',
+        'băț',
+        'desert',
+        'dulce',
+        'dulciuri',
+        'frigărui',
+        'frigăruie',
+        'gălușcă japoneză dango',
+        'japonia'
     ],
     '🥟': [
         'Gălușcă',
         ':dumpling:',
         'Empanada',
-        'Pierogi'
+        'Pierogi',
+        'găluște chinezești',
+        'gyōza',
+        'jiaozi',
+        'potsticker',
+        'umplutură'
     ],
     '🥠': [
         'Cookie Fortăreață',
-        ':fortune_cookie:'
+        ':fortune_cookie:',
+        'prăjitură cu răvaș',
+        'prăjiturele cu răvaș',
+        'profeție',
+        'viitor'
     ],
     '🥡': [
         'Cutie de Takeout',
         ':takeout_box:',
         'Cutia Chineză de Alimente',
-        'Oyster Pail'
+        'Oyster Pail',
+        'bețișoare',
+        'livrare',
+        'mâncare chinezească',
+        'mâncare chinezească la pachet',
+        'mâncare la pachet',
+        'mâncare livrată la domiciliu'
     ],
     '🍦': [
         'Cremă moale de gheață',
         ':soft_ice_cream:',
         'dl Whippy',
-        'Servere Moale'
+        'Servere Moale',
+        'cornet',
+        'desert',
+        'dulce',
+        'înghețată',
+        'înghețată cremă',
+        'mâncare',
+        'restaurant'
     ],
     '🍧': [
         'Gheață rătăcită',
         ':shaved_ice:',
-        'Cone de zăpadă'
+        'Cone de zăpadă',
+        'desert',
+        'desert din fulgi de gheață',
+        'dulce',
+        'gheață',
+        'înghețată',
+        'restaurant'
     ],
     '🍨': [
         'Cremă de gheață',
         ':ice_cream:',
         'Bol de cremă de gheață',
-        'Deșert'
+        'Deșert',
+        'cremă',
+        'desert',
+        'dulce',
+        'înghețată',
+        'mâncare',
+        'restaurant'
     ],
     '🍩': [
         'Gogoașă',
         ':doughnut:',
-        'Donut'
+        'Donut',
+        'desert',
+        'dulce',
+        'glazură',
+        'gogoașă americană',
+        'mâncare'
     ],
     '🍪': [
-        'Cookie',
+        'Fursec',
         ':cookie:',
         'Biscuit',
         'Cookie ciocolată',
-        ':brown:'
+        ':brown:',
+        'bucăți de ciocolată',
+        'chocolate chip',
+        'cookie',
+        'desert',
+        'dulce'
     ],
     '🎂': [
         'Tort aniversar',
         ':birthday_cake:',
         'Data nasterii',
         'Tort',
-        'Tort cu lumânări'
+        'Tort cu lumânări',
+        'aluat',
+        'aniversare',
+        'cofetărie',
+        'desert',
+        'dulce',
+        'la mulți ani',
+        'lma',
+        'petrecere',
+        'sărbătoare',
+        'zi de naștere'
     ],
     '🍰': [
         'Tort scurt',
         ':shortcake:',
         'Tort',
         'Piesă de Tort',
-        'Tort cu căpșuni'
+        'Tort cu căpșuni',
+        'aluat',
+        'desert',
+        'dulce',
+        'felie',
+        'patiserie',
+        'prăjitură',
+        'tartă'
     ],
     '🧁': [
         'Tort de Cupă',
         ':cupcake:',
-        'Tort de lapte'
+        'Tort de lapte',
+        'brioșă',
+        'bunătate',
+        'cofetărie',
+        'cupcake',
+        'desert',
+        'dulce',
+        'mâncare',
+        'patiserie',
+        'prăjitură',
+        'zahăr'
     ],
     '🥧': [
         'Plăcinte',
-        ':pie:'
+        ':pie:',
+        'aluat',
+        'fruct',
+        'fructe',
+        'patiserie',
+        'plăcintă',
+        'plăcintă de dovleac',
+        'plăcintă de mere',
+        'umplutură'
     ],
     '🍫': [
         'Bară de ciocolată',
         ':chocolate_bar:',
         'Bară de bomboane',
         'Ciocolată',
-        ':brown:'
+        ':brown:',
+        'baton',
+        'baton de ciocolată',
+        'desert',
+        'dulce'
     ],
     '🍬': [
         'Bomboane',
         ':candy:',
         'Lolly',
-        'Dulce'
+        'Dulce',
+        'bomboană',
+        'carii',
+        'desert',
+        'halloween'
     ],
     '🍭': [
-        'Lollipop',
+        'Acadea',
         ':lollipop:',
-        'Atacant'
+        'Atacant',
+        'băț',
+        'bomboană',
+        'bomboană pe băț',
+        'desert',
+        'dulce',
+        'mâncare'
     ],
     '🍮': [
         'Client',
@@ -5952,25 +11974,47 @@ emojis_language[lang][6] = {
         'Creme Caramel',
         'Deșert',
         'Flan',
-        'Budinca'
+        'Budinca',
+        'budincă',
+        'desert',
+        'dulce',
+        'șarlotă'
     ],
     '🍯': [
         'Oală de Miere',
         ':honey_pot:',
         'Miere',
         'Vas',
-        ':yellow:'
+        ':yellow:',
+        'borcan',
+        'borcan cu miere',
+        'borcan de miere',
+        'dulce',
+        'mâncare',
+        'miere de albine',
+        'urs'
     ],
     '🍼': [
         'Flacon pentru bebeluşi',
         ':baby_bottle:',
-        'Inserare flacon'
+        'Inserare flacon',
+        'băutură',
+        'bebe',
+        'bebeluș',
+        'biberon',
+        'lapte',
+        'nou-născut',
+        'sticlă',
+        'suzetă'
     ],
     '🥛': [
         'Sticlă de lapte',
         ':glass_of_milk:',
         'Lapte',
-        ':white:'
+        ':white:',
+        'băutură',
+        'pahar',
+        'pahar cu lapte'
     ],
     '☕': [
         'Băutură fierbinte',
@@ -5978,7 +12022,15 @@ emojis_language[lang][6] = {
         'Cafea',
         'Espresso',
         'Ciocolată fierbinte',
-        'Ceață'
+        'Ceață',
+        'băutură',
+        'cafenea',
+        'ceai',
+        'ceai cald',
+        'ceașcă',
+        'cofeină',
+        'dimineață',
+        'fierbinte'
     ],
     '🍵': [
         'Teacup fără Manipulare',
@@ -5986,60 +12038,138 @@ emojis_language[lang][6] = {
         'Ceață verde',
         'Matcha',
         'Ceai Verde după Matcha',
-        ':green:'
+        ':green:',
+        'băutură',
+        'cană',
+        'ceai',
+        'ceașcă',
+        'ceașcă fără mâner',
+        'oolong'
     ],
     '🍶': [
         'Sake',
         ':sake:',
         'Flacon',
         'Vin de oțel',
-        'Taie sticla şi cupa'
+        'Taie sticla şi cupa',
+        'alcool',
+        'bar',
+        'băutură',
+        'cană',
+        'ceașcă',
+        'restaurant',
+        'sticlă'
     ],
     '🍾': [
         'Flacon cu plut lipit',
         ':champagne:',
         'Sărbătorire',
         'Champagne',
-        'Vin spumant'
+        'Vin spumant',
+        'bar',
+        'băutură',
+        'dop',
+        'șampanie',
+        'sărbătoare',
+        'sticlă',
+        'sticlă căreia îi sare dopul'
     ],
     '🍷': [
         'Sticlă de vin',
         ':wine_glass:',
         'Alcool',
         'Vin roşu',
-        'Vin'
+        'Vin',
+        'bar',
+        'băut',
+        'băutură',
+        'club',
+        'pahar',
+        'pahar de vin',
+        'restaurant'
     ],
     '🍸': [
         'Sticlă de cocktail',
         ':cocktail_glass:',
         'Cocktail',
-        'Martini'
+        'Martini',
+        'alcool',
+        'bar',
+        'băutură',
+        'băuturi',
+        'club',
+        'mad men',
+        'pahar',
+        'pahar de cocktail'
     ],
     '🍹': [
         'Bautura tropicala',
         ':tropical_drink:',
         'Prânz de fructe',
-        'Tiki Bautura'
+        'Tiki Bautura',
+        'alcool',
+        'bar',
+        'băut',
+        'băutură',
+        'băutură tropicală',
+        'băuturi',
+        'beat',
+        'club',
+        'cocktail',
+        'exotic',
+        'mai tai',
+        'petrecere',
+        'tropical'
     ],
     '🍺': [
         'Maimuță de bere',
         ':beer_mug:',
         'Bere',
         'Stein de bere',
-        ':yellow:'
+        ':yellow:',
+        'alcool',
+        'bar',
+        'băutură',
+        'german',
+        'germania',
+        'halbă',
+        'halbă de bere',
+        'octoberfest',
+        'oktoberfest',
+        'stein'
     ],
     '🍻': [
         'Capcane de Bere Clinking',
         ':clinking_beer_mugs:',
         'Bere',
-        'Noroci'
+        'Noroci',
+        'alcool',
+        'bar',
+        'băut',
+        'băutură',
+        'băuturi',
+        'ciocnit',
+        'ciocnit halbe de bere',
+        'halbă',
+        'halbe',
+        'halbe de bere ciocnite',
+        'noroc',
+        'până la fund'
     ],
     '🥂': [
         'Ochelari pentru clinking',
         ':clinking_glasses:',
         'Sărbătorire',
         'Mănuşi de Champagne',
-        'Noroci'
+        'Noroci',
+        'băutură',
+        'ciocnit',
+        'ciocnit de pahare',
+        'noroc',
+        'pahar',
+        'pahare ciocnite',
+        'sărbătoare',
+        'sărbătorit'
     ],
     '🥃': [
         'Sticlă de umblă',
@@ -6048,7 +12178,14 @@ emojis_language[lang][6] = {
         'Lichior',
         'Rum',
         'Whiskey',
-        'Whisky'
+        'Whisky',
+        'pahar',
+        'pahar de whiskey',
+        'pahar de whisky',
+        'scotch',
+        'shot',
+        'spirtoase',
+        'tărie'
     ],
     '🥤': [
         'Cupă cu traul',
@@ -6056,11 +12193,25 @@ emojis_language[lang][6] = {
         'Laptec',
         'Smoothie',
         'Pop Soda',
-        'Bea moale'
+        'Bea moale',
+        'apă',
+        'băutură răcoritoare',
+        'fresh',
+        'pahar cu pai',
+        'sifon',
+        'suc'
     ],
     '🥢': [
         'Bichete',
-        ':chopsticks:'
+        ':chopsticks:',
+        'bețe pentru sushi',
+        'bețigașe',
+        'bețișoare',
+        'bețișoare de mâncat',
+        'bețișoare japoneze',
+        'hashi',
+        'jeotgarak',
+        'kuaizi'
     ],
     '🍽️': [
         'Furcă și cuțit cu plăci',
@@ -6068,7 +12219,15 @@ emojis_language[lang][6] = {
         'Cină',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cuțit',
+        'farfurie',
+        'furculiță',
+        'furculiță și cuțit cu farfurie',
+        'gătit',
+        'mâncare',
+        'mâncat',
+        'tacâmuri'
     ],
     '🍴': [
         'Furcă și cuțit',
@@ -6077,99 +12236,201 @@ emojis_language[lang][6] = {
         'Cuţit şi furculiţă',
         'Silverware',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cină',
+        'cuțit',
+        'foame',
+        'furculiță',
+        'furculiță și cuțit',
+        'gătit',
+        'gustare',
+        'hrană',
+        'mâncare',
+        'masă',
+        'mi-e foame',
+        'mic dejun',
+        'pap',
+        'restaurant',
+        'tacâmuri'
     ],
     '🥄': [
         'Pumon',
         ':spoon:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'lingură',
+        'mâncare',
+        'tacâmuri'
     ],
     '🧄': [
         'Usturoi',
-        ':garlic:'
+        ':garlic:',
+        'aromă',
+        'cățel de usturoi',
+        'condiment',
+        'mâncare'
     ],
     '🧅': [
         'Ceapă',
-        ':onion:'
+        ':onion:',
+        'aromă',
+        'condiment',
+        'mâncare'
     ],
     '🧇': [
-        'Waffle',
-        ':waffle:'
+        'Gofră',
+        ':waffle:',
+        'fier de călcat',
+        'mâncare',
+        'mic dejun',
+        'nehotărât',
+        'vafă',
+        'waffle'
     ],
     '🧆': [
         'Falafel',
-        ':falafel:'
+        ':falafel:',
+        'chifteluță',
+        'mâncare',
+        'năut'
     ],
     '🧈': [
         'Unt',
-        ':butter:'
+        ':butter:',
+        'lactate',
+        'mâncare'
     ],
     '🦪': [
-        'Oyster',
-        ':oyster:'
+        'Stridie',
+        ':oyster:',
+        'mâncare',
+        'perlă',
+        'scoică',
+        'scufundare'
     ],
     '🧃': [
         'Cutie cu Băuturi',
         ':beverage_box:',
-        'Cutie cu suc'
+        'Cutie cu suc',
+        'băutură la cutie',
+        'cutie de băutură',
+        'cutie de suc',
+        'dulce',
+        'pai',
+        'suc',
+        'suc la cutie'
     ],
     '🧉': [
         'Bautura mătușă',
         ':mate_drink:',
         'Chimarraw',
         'Cimarrón',
-        'Mat Yerba'
+        'Mat Yerba',
+        'băutură',
+        'mate',
+        'yerba mate'
     ],
     '🫒': [
         'Oliv',
         ':olive:',
-        ':green:'
+        ':green:',
+        'mâncare',
+        'măslină'
     ],
     '🫐': [
         'Afine',
         ':blueberries:',
-        ':blue:'
+        ':blue:',
+        'afină',
+        'albastru',
+        'fructe',
+        'fructe de pădure',
+        'mâncare'
     ],
     '🫑': [
         'Pepper Bell',
         ':bell_pepper:',
-        ':green:'
+        ':green:',
+        'ardei',
+        'ardei capia',
+        'ardei gras',
+        'ardei iute',
+        'gogoșar',
+        'legumă',
+        'mâncare'
     ],
     '🫓': [
         'Pâine',
-        ':flatbread:'
+        ':flatbread:',
+        'lipie',
+        'mâncare',
+        'pită'
     ],
     '🫔': [
         'Tamal',
         ':tamale:',
-        'Tamal'
+        'colțunaș',
+        'mâncare',
+        'mâncare mexicană',
+        'pamonha',
+        'tamale'
     ],
     '🫕': [
         'Fondue',
-        ':fondue:'
+        ':fondue:',
+        'brânză',
+        'ciocolată',
+        'Elveția',
+        'mâncare',
+        'mâncare elvețiană',
+        'ski',
+        'topită',
+        'vas de gătit'
     ],
     '🧋': [
         'ceai cu balon',
         ':boba:',
-        'Boba'
+        'Boba',
+        'băutură',
+        'ceai',
+        'ceai cu perle',
+        'lapte',
+        'mâncare',
+        'perle',
+        'taiwan',
+        'tapioca'
     ],
     '🧊': [
         'Cub de gheață',
-        ':ice_cube:'
+        ':ice_cube:',
+        'aisberg',
+        'băutură',
+        'gheață',
+        'înghețat',
+        'rece',
+        'sloi de gheață'
     ],
     '🫘': [
-        'Beans',
+        'Fasole',
         'Flatulence',
         ':beans:',
         'Fasole de cafea',
-        'Spill the beans'
+        'Spill the beans',
+        'fasole boabe',
+        'fasole roșie',
+        'legumă',
+        'mâncare'
     ],
     '🫗': [
         'Lichid de curgere',
         ':puring_liquid:',
         'Băutură de pământ',
-        'Apă'
+        'Apă',
+        'băutură',
+        'gol',
+        'lichid turnat',
+        'pahar',
+        'vărsa'
     ]
 };
 /*flags*/
@@ -6181,7 +12442,16 @@ emojis_language[lang][7] = {
         'Fata în grilă',
         'Drapelul curselor',
         ':black:',
-        ':white:'
+        ':white:',
+        'câștigător',
+        'cursă',
+        'curse',
+        'final',
+        'finish',
+        'pătrățele',
+        'steag',
+        'steag cu pătrățele',
+        'steag în carouri'
     ],
     '🚩': [
         'Steagul triunghiular',
@@ -6189,24 +12459,43 @@ emojis_language[lang][7] = {
         'Steag la stâlp',
         'Steagul Roșu',
         'Steagul triunghiular la Post',
-        ':red:'
+        ':red:',
+        'fanion',
+        'golf',
+        'steag',
+        'steag triunghiular',
+        'steguleț',
+        'triunghi'
     ],
     '🎌': [
         'Steaguri încrucişate',
         ':crossed_flags:',
-        'Două steaguri'
+        'Două steaguri',
+        'încrucișare',
+        'încrucișat',
+        'japonez',
+        'japonia',
+        'sărbătorire',
+        'steag',
+        'steaguri încrucișate'
     ],
     '🏴': [
         'Steagul Negru',
         ':black_flag:',
         'Flag Negru',
-        ':black:'
+        ':black:',
+        'fluturând',
+        'steag'
     ],
     '🏳️': [
         'Steagul alb',
         ':white_flag:',
         'Livrarea Steagului Alb',
-        ':white:'
+        ':white:',
+        'alb',
+        'fluturând',
+        'pace',
+        'steag'
     ],
     '🏳️‍🌈': [
         'Steagul curcubeului',
@@ -6218,7 +12507,15 @@ emojis_language[lang][7] = {
         'Transgen',
         'Lesbian',
         'Asexual',
-        'Queer'
+        'Queer',
+        'bisexual',
+        'curcubeu',
+        'homosexual',
+        'lesbiană',
+        'lgbtq',
+        'mândrie',
+        'pride',
+        'transsexual'
     ],
     '🏳️‍⚧️': [
         'Marcajul transgen',
@@ -6226,7 +12523,12 @@ emojis_language[lang][7] = {
         'Albastru, cerneală și steag alb',
         'Steagul Trans',
         'Blue',
-        'Pink'
+        'Pink',
+        'alb',
+        'albastru deschis',
+        'roz',
+        'steag',
+        'transgender'
     ],
     '🏴‍☠️': [
         'Steagul Pirat',
@@ -6235,421 +12537,507 @@ emojis_language[lang][7] = {
         ':black:',
         'Corsair',
         'Privateer',
-        'Buccaneer'
+        'Buccaneer',
+        'comoară',
+        'pirați',
+        'pradă',
+        'steag cu cap de mort',
+        'steagul piraților'
     ],
     '🇺🇳': [
         'Marcajul Organizației Națiunilor Unite',
         ':un:',
-        'Flag: Națiunile Unite'
+        'Flag: Națiunile Unite',
+        'steag'
     ],
     '🇪🇺': [
         'Marcajul Uniunii Europene',
         ':eu:',
         'Flag: Uniunea Europeană',
-        'EU Flag'
+        'EU Flag',
+        'steag'
     ],
     '🇦🇨': [
         'Steagul Insulei Ascension',
-        ':ac:'
+        ':ac:',
+        'steag'
     ],
     '🇦🇩': [
         'Marcajul Andorrei',
         ':ad:',
-        'Andorran Flag'
+        'Andorran Flag',
+        'steag'
     ],
     '🇦🇪': [
         'Steagul Emiratelor Arabe Unite',
         ':ae:',
         'Emirati Flag',
-        'Flag UAE'
+        'Flag UAE',
+        'steag'
     ],
     '🇦🇫': [
         'Steagul Afganistanului',
         ':af:',
-        'Afghan Flag'
+        'Afghan Flag',
+        'steag'
     ],
     '🇦🇬': [
         'Marcajul lui Antigua & Barbuda',
-        ':ag:'
+        ':ag:',
+        'steag'
     ],
     '🇦🇮': [
         'Drapelul Anguilla',
         ':ai:',
-        'Steagul Anguillan'
+        'Steagul Anguillan',
+        'steag'
     ],
     '🇦🇱': [
         'Steagul Albaniei',
         ':al:',
-        'Steagul albanez'
+        'Steagul albanez',
+        'steag'
     ],
     '🇦🇲': [
         'Marcajul Armeniei',
         ':am:',
-        'Armeana drapelul'
+        'Armeana drapelul',
+        'steag'
     ],
     '🇦🇴': [
         'Marcajul Angolei',
         ':ao:',
-        'Steagul angolan'
+        'Steagul angolan',
+        'steag'
     ],
     '🇦🇶': [
         'Steagul Antarcticii',
         ':aq:',
-        'Steagul antarctic'
+        'Steagul antarctic',
+        'steag'
     ],
     '🇦🇷': [
         'Marcajul Argentinei',
         ':ar:',
-        'Flag argentinian'
+        'Flag argentinian',
+        'steag'
     ],
     '🇦🇸': [
         'Steagul Samoei Americane',
         ':as:',
-        'American Samoan Flag'
+        'American Samoan Flag',
+        'steag'
     ],
     '🇦🇹': [
         'Marcajul Austriei',
         ':at:',
-        'Austrian Flag'
+        'Austrian Flag',
+        'steag'
     ],
     '🇦🇺': [
         'Marcajul Australiei',
         ':au:',
         'Aussie Flag',
-        'Flag australian'
+        'Flag australian',
+        'steag'
     ],
     '🇦🇼': [
         'Marcajul Aruba',
         ':aw:',
-        'Steagul Arubanez'
+        'Steagul Arubanez',
+        'steag'
     ],
     '🇦🇽': [
         'Steagul Insulelor A<unk> land',
         ':ax:',
-        'Tampon de steguleț'
+        'Tampon de steguleț',
+        'steag'
     ],
     '🇦🇿': [
         'Steagul Azerbaidjanului',
         ':az:',
-        'Flag azer'
+        'Flag azer',
+        'steag'
     ],
     '🇧🇦': [
         'Pavilionul Bosniei și Herțegovinei',
-        ':ba:'
+        ':ba:',
+        'steag'
     ],
     '🇧🇧': [
         'Marcajul Barbados',
         ':bb:',
         'Marcajul Barbadian',
-        'Steagul Bajan'
+        'Steagul Bajan',
+        'steag'
     ],
     '🇧🇩': [
         'Marcajul din Bangladesh',
         ':bd:',
-        'Bangladeshi Flag'
+        'Bangladeshi Flag',
+        'steag'
     ],
     '🇧🇪': [
         'Marcajul Belgiei',
         ':be:',
-        'Steagul belgian'
+        'Steagul belgian',
+        'steag'
     ],
     '🇧🇫': [
         'Steagul Burkinei Faso',
         ':bf:',
-        'Flag Burkinabe'
+        'Flag Burkinabe',
+        'steag'
     ],
     '🇧🇬': [
         'Marcajul Bulgariei',
         ':bg:',
-        'Marcajul bulgar'
+        'Marcajul bulgar',
+        'steag'
     ],
     '🇧🇭': [
         'Marcajul Bahrain',
         ':bh:',
         'Flag Bahrani',
-        'Drapelul Bahrainian'
+        'Drapelul Bahrainian',
+        'steag'
     ],
     '🇧🇮': [
         'Marcajul Burundi',
         ':bi:',
-        'Burundian Flag'
+        'Burundian Flag',
+        'steag'
     ],
     '🇧🇯': [
         'Marcajul Beninului',
         ':bj:',
-        'Steagul Beninez'
+        'Steagul Beninez',
+        'steag'
     ],
     '🇧🇱': [
         'Drapelul Sfântului Bartheτ lemy',
         ':bl:',
-        'Steag: Sfânta Barbat'
+        'Steag: Sfânta Barbat',
+        'steag'
     ],
     '🇧🇲': [
         'Marcajul Bermudei',
         ':bm:',
-        'Bermudan Flag'
+        'Bermudan Flag',
+        'steag'
     ],
     '🇧🇳': [
         'Marcajul Brunei',
         ':bn:',
-        'Steagul Bruneian'
+        'Steagul Bruneian',
+        'steag'
     ],
     '🇧🇴': [
         'Marcajul Bolivia',
         ':bo:',
-        'Bolivian Flag'
+        'Bolivian Flag',
+        'steag'
     ],
     '🇧🇶': [
         'Steagul Caraibilor Olanda',
         ':bq:',
-        'Bonaire'
+        'Bonaire',
+        'steag'
     ],
     '🇧🇷': [
         'Marcajul Braziliei',
         ':br:',
-        'Flag brazilian'
+        'Flag brazilian',
+        'steag'
     ],
     '🇧🇸': [
         'Marcajul Bahamas',
         ':bs:',
-        'Flag Bahamian'
+        'Flag Bahamian',
+        'steag'
     ],
     '🇧🇹': [
         'Marcajul Bhutan',
         ':bt:',
-        'Flag Bhutanez'
+        'Flag Bhutanez',
+        'steag'
     ],
     '🇧🇻': [
         'Marcajul Insulei Bouvet',
         ':bv:',
-        'Steag: Insula Bouvet'
+        'Steag: Insula Bouvet',
+        'steag'
     ],
     '🇧🇼': [
         'Steagul Botswan-ului',
         ':bw:',
-        'Batswana Flag'
+        'Batswana Flag',
+        'steag'
     ],
     '🇧🇾': [
         'Marcajul Belarusului',
         ':by:',
-        'Drapelul belarus'
+        'Drapelul belarus',
+        'steag'
     ],
     '🇧🇿': [
         'Steagul Belize',
         ':bz:',
-        'Steagul Belizean'
+        'Steagul Belizean',
+        'steag'
     ],
     '🇨🇦': [
         'Marcajul Canadei',
         'Steagul canadian',
-        ':ca:'
+        ':ca:',
+        'steag'
     ],
     '🇨🇨': [
         'Steagul Insulelor Cocos (Keeling)',
-        ':cc:'
+        ':cc:',
+        'steag'
     ],
     '🇨🇩': [
-        'Flag of Congo - Kinshasa',
-        ':cd:'
+        'Steag: Congo - Kinshasa',
+        ':cd:',
+        'steag'
     ],
     '🇨🇫': [
         'Steagul Republicii Centrafricane',
         ':cf:',
-        'Drapelul central african'
+        'Drapelul central african',
+        'steag'
     ],
     '🇨🇬': [
         'Steagul Congo - Brazzaville',
-        ':cg:'
+        ':cg:',
+        'steag'
     ],
     '🇨🇭': [
         'Marcajul Elveției',
         ':ch:',
         'Crucea Roșie',
-        'Flag elvețian'
+        'Flag elvețian',
+        'steag'
     ],
     '🇨🇮': [
         'Drapelul Coastei de Fildeș',
         ':ci:',
-        'Flag: Côte d’Ivoire'
+        'Flag: Côte d’Ivoire',
+        'steag'
     ],
     '🇨🇰': [
         'Steagul Insulelor Cook',
         ':ck:',
-        'Steagul Cook Islander'
+        'Steagul Cook Islander',
+        'steag'
     ],
     '🇨🇱': [
         'Marcajul Chile',
         ':cl:',
-        'Steagul chilian'
+        'Steagul chilian',
+        'steag'
     ],
     '🇨🇲': [
         'Marcajul Camerunului',
         ':cm:',
-        'Steagul cameroonian'
+        'Steagul cameroonian',
+        'steag'
     ],
     '🇨🇳': [
         'Marcajul Chinei',
         ':cn:',
-        'Steagul Chinez'
+        'Steagul Chinez',
+        'steag'
     ],
     '🇨🇴': [
         'Marcajul din Columbia',
         ':co:',
-        'Drapelul columbian'
+        'Drapelul columbian',
+        'steag'
     ],
     '🇨🇵': [
         'Marcajul Insulei Clipperton',
         ':cp:',
-        'Steag: Insula Clipperton'
+        'Steag: Insula Clipperton',
+        'steag'
     ],
     '🇨🇷': [
         'Pavilionul Costa Rica',
         ':cr:',
-        'Steagul costarican'
+        'Steagul costarican',
+        'steag'
     ],
     '🇨🇺': [
         'Marcajul Cubei',
         ':cu:',
-        'Steagul cubanez'
+        'Steagul cubanez',
+        'steag'
     ],
     '🇨🇻': [
         'Steagul Capului Verde',
         ':cv:',
-        'Steagul Capului Verdian'
+        'Steagul Capului Verdian',
+        'steag'
     ],
     '🇨🇼': [
         'Steagul Curaçao',
         ':cw:',
-        'Curaçaoan Flag'
+        'Curaçaoan Flag',
+        'steag'
     ],
     '🇨🇽': [
         'Steagul Insulei de Crăciun',
         ':cx:',
-        'Drapelul Insulei de Crăciun'
+        'Drapelul Insulei de Crăciun',
+        'steag'
     ],
     '🇨🇾': [
         'Marcajul Ciprului',
         ':cy:',
-        'Marcajul cipriot'
+        'Marcajul cipriot',
+        'steag'
     ],
     '🇨🇿': [
         'Marcajul Cehiei',
         ':cz:',
-        'Drapelul ceh'
+        'Drapelul ceh',
+        'steag'
     ],
     '🇩🇪': [
         'Steagul Germaniei',
         ':de:',
         'Deutsch Flag',
-        'Steagul german'
+        'Steagul german',
+        'steag'
     ],
     '🇩🇬': [
         'Steagul lui Diego Garcia',
         ':dg:',
-        'Steag: Diego Garcia'
+        'Steag: Diego Garcia',
+        'steag'
     ],
     '🇩🇯': [
         'Steagul Djibouti',
         ':dj:',
         'Djibouti Flag',
-        'Djiboutian Flag'
+        'Djiboutian Flag',
+        'steag'
     ],
     '🇩🇰': [
         'Marcajul Danemarcei',
         ':dk:',
-        'Drapelul danez'
+        'Drapelul danez',
+        'steag'
     ],
     '🇩🇲': [
         'Marcajul Dominica',
-        ':dm:'
+        ':dm:',
+        'steag'
     ],
     '🇩🇴': [
         'Marcajul Republicii Dominicane',
         ':do:',
         'Dom Rep Flag',
-        'Steagul Dominican'
+        'Steagul Dominican',
+        'steag'
     ],
     '🇩🇿': [
         'Marcajul Algeriei',
         ':dz:',
-        'Algerian Flag'
+        'Algerian Flag',
+        'steag'
     ],
     '🇪🇦': [
         'Steagul Ceuta & Melilla',
         ':ea:',
         'Marcajul Melilla',
         'Marcajul Ceuta',
-        'Flag: Ceuta & Melilla'
+        'Flag: Ceuta & Melilla',
+        'steag'
     ],
     '🇪🇨': [
         'Marcajul Ecuador',
         ':ec:',
-        'Ecuadorian Flag'
+        'Ecuadorian Flag',
+        'steag'
     ],
     '🇪🇪': [
         'Marcajul Estoniei',
         ':ee:',
-        'Steagul estonian'
+        'Steagul estonian',
+        'steag'
     ],
     '🇪🇬': [
         'Marcajul Egiptului',
         ':eg:',
-        'Steagul egiptean'
+        'Steagul egiptean',
+        'steag'
     ],
     '🇪🇭': [
         'Marcajul Saharei Occidentale',
         ':eh:',
-        'Steagul din Sahara Occidentală'
+        'Steagul din Sahara Occidentală',
+        'steag'
     ],
     '🇪🇷': [
         'Steagul Eritreei',
         ':er:',
-        'Eritrean Flag'
+        'Eritrean Flag',
+        'steag'
     ],
     '🇪🇹': [
         'Steagul Etiopiei',
         ':et:',
-        'Ethiopian Flag'
+        'Ethiopian Flag',
+        'steag'
     ],
     '🇪🇸': [
         'Marcajul Spaniei',
         ':es:',
-        'Steagul Spaniei'
+        'Steagul Spaniei',
+        'steag'
     ],
     '🇫🇮': [
         'Marcajul Finlandei',
         ':fi:',
-        'Flag finlandez'
+        'Flag finlandez',
+        'steag'
     ],
     '🇫🇯': [
         'Marcajul Fiji',
         ':fj:',
-        'Fijian Flag'
+        'Fijian Flag',
+        'steag'
     ],
     '🇫🇰': [
         'Steagul Insulelor Falkland',
         ':fk:',
-        'Falklander Flag'
+        'Falklander Flag',
+        'steag'
     ],
     '🇫🇲': [
         'Steagul Microneziei',
         ':fm:',
-        'Steagul Microneziei'
+        'steag'
     ],
     '🇫🇴': [
         'Steagul Insulelor Feroe',
         ':fo:',
-        'Faroe Islander Flag'
+        'Faroe Islander Flag',
+        'steag'
     ],
     '🇫🇷': [
         'Marcajul Franței',
         ':fr:',
-        'Steagul francez'
+        'Steagul francez',
+        'steag'
     ],
     '🇬🇦': [
         'Steagul Gabonului',
         ':ga:',
-        'Drapelul gabonez'
+        'Drapelul gabonez',
+        'steag'
     ],
     '🇬🇧': [
         'Steagul Marii Britanii',
@@ -6657,900 +13045,1083 @@ emojis_language[lang][7] = {
         'Steagul Britanic',
         'Marea Britanie',
         'Union Jack',
-        'UK'
+        'UK',
+        'steag'
     ],
     '🏴󠁧󠁢󠁥󠁮󠁧󠁿': [
-        'Flag of England',
+        'Steag: Anglia',
         ':england:',
         'St Georges Cross',
-        'English Flag'
+        'English Flag',
+        'steag'
     ],
     '🏴󠁧󠁢󠁷󠁬󠁳󠁿': [
-        'Flag of Wales',
+        'Steag: Țara Galilor',
         ':wales:',
         'Welsh Flag',
         'Red Dragon',
         'Baner Cymru',
-        'Y Ddraig Goch'
+        'Y Ddraig Goch',
+        'steag'
     ],
     '🏴󠁧󠁢󠁳󠁣󠁴󠁿': [
-        'Flag of Scotland',
+        'Steag: Scoția',
         ':scotland:',
         'Scottish Flag',
         'St Andrews Cross',
-        'Saltire'
+        'Saltire',
+        'steag'
     ],
     '🇬🇩': [
         'Marcajul lui Grenada',
         ':gd:',
-        'Steagul Grenadian'
+        'Steagul Grenadian',
+        'steag'
     ],
     '🇬🇪': [
         'Marcajul Georgiei',
         ':ge:',
-        'Steagul georgian'
+        'Steagul georgian',
+        'steag'
     ],
     '🇬🇫': [
         'Steagul Guyanei Franceze',
         ':gf:',
-        'Steagul Guineei Franceze'
+        'Steagul Guineei Franceze',
+        'steag'
     ],
     '🇬🇬': [
         'Steagul Guernsey',
         ':gg:',
-        'Guernsey Flag'
+        'Guernsey Flag',
+        'steag'
     ],
     '🇬🇭': [
         'Steagul Ghanei',
         ':gh:',
-        'Flag Ghanaian'
+        'Flag Ghanaian',
+        'steag'
     ],
     '🇬🇮': [
         'Marcajul Gibraltarului',
         ':gi:',
-        'Flag Gibraltarian'
+        'Flag Gibraltarian',
+        'steag'
     ],
     '🇬🇱': [
         'Marcajul Groenlandei',
         ':gl:',
-        'Greenlandic Flag'
+        'Greenlandic Flag',
+        'steag'
     ],
     '🇬🇲': [
         'Marcajul Gambia',
         ':gm:',
-        'Gambian Flag'
+        'Gambian Flag',
+        'steag'
     ],
     '🇬🇳': [
         'Marcajul Guineei',
         ':gn:',
-        'Guinean Flag'
+        'Guinean Flag',
+        'steag'
     ],
     '🇬🇵': [
         'Marcajul Guadelupei',
         ':gp:',
-        'Steagul Guadelupei'
+        'Steagul Guadelupei',
+        'steag'
     ],
     '🇬🇶': [
         'Marcajul Guineei Ecuatoriale',
         ':gq:',
         'Equatorial Guinean Flag',
-        'Steagul Equatoguinean'
+        'Steagul Equatoguinean',
+        'steag'
     ],
     '🇬🇷': [
         'Pavilionul Greciei',
         ':gr:',
-        'Drapelul grecesc'
+        'Drapelul grecesc',
+        'steag'
     ],
     '🇬🇸': [
         'Steagul Georgiei de Sud și Insulele Sandwich de Sud',
-        ':gs:'
+        ':gs:',
+        'steag'
     ],
     '🇬🇹': [
         'Marcajul Guatemalei',
         ':gt:',
-        'Guatemalan Flag'
+        'Guatemalan Flag',
+        'steag'
     ],
     '🇬🇺': [
         'Marcajul Guam',
         ':gu:',
         'Steagul guamanian',
-        'Marcajul Camorro'
+        'Marcajul Camorro',
+        'steag'
     ],
     '🇬🇼': [
         'Steagul Guineei - Bissau',
         ':gw:',
-        'Guinea-Bissau Flag'
+        'Guinea-Bissau Flag',
+        'steag'
     ],
     '🇬🇾': [
         'Steagul Guyanei',
         ':gy:',
-        'Steagul guyanez'
+        'Steagul guyanez',
+        'steag'
     ],
     '🇭🇰': [
         'Steagul SAR din Hong Kong',
         ':hk:',
-        'Steagul Hong Kong'
+        'Steagul Hong Kong',
+        'steag'
     ],
     '🇭🇲': [
         'Steagul Insulelor Heard & McDonald',
         ':hm:',
-        'Steag: Insulele Heard & McDonald'
+        'Steag: Insulele Heard & McDonald',
+        'steag'
     ],
     '🇭🇳': [
         'Marcajul Honduras-ului',
         ':hn:',
-        'Steagul Honduran'
+        'Steagul Honduran',
+        'steag'
     ],
     '🇭🇷': [
         'Marcajul Croației',
         ':hr:',
-        'Marcajul croat'
+        'Marcajul croat',
+        'steag'
     ],
     '🇭🇹': [
         'Marcajul din Haiti',
         ':ht:',
-        'Haitian Flag'
+        'Haitian Flag',
+        'steag'
     ],
     '🇭🇺': [
         'Marcajul Ungariei',
         ':hu:',
-        'Flag maghiar'
+        'Flag maghiar',
+        'steag'
     ],
     '🇮🇨': [
         'Drapelul Insulelor Canare',
-        ':ic:'
+        ':ic:',
+        'steag'
     ],
     '🇮🇩': [
         'Marcajul Indoneziei',
         ':id:',
-        'drapelul indonezian'
+        'drapelul indonezian',
+        'steag'
     ],
     '🇮🇪': [
         'Marcajul Irlandei',
         ':ie:',
-        'Steagul irlandez'
+        'Steagul irlandez',
+        'steag'
     ],
     '🇮🇱': [
         'Steagul Israelului',
         ':il:',
-        'Steagul israelian'
+        'Steagul israelian',
+        'steag'
     ],
     '🇮🇲': [
         'Marcajul Insulei Man',
         ':im:',
-        'Manx Flag'
+        'Manx Flag',
+        'steag'
     ],
     '🇮🇳': [
         'Marcajul Indiei',
         ':in:',
-        'Drapelul indian'
+        'Drapelul indian',
+        'steag'
     ],
     '🇮🇴': [
         'Marcajul teritoriului britanic din Oceanul Indian',
         ':io:',
-        'Steagul Teritoriului Britanic din Oceanul Indian'
+        'Steagul Teritoriului Britanic din Oceanul Indian',
+        'steag'
     ],
     '🇮🇶': [
         'Marcajul Irakului',
         ':iq:',
-        'Iraqi Flag'
+        'Iraqi Flag',
+        'steag'
     ],
     '🇮🇷': [
         'Steagul Iranului',
         ':ir:',
-        'Drapelul iranian'
+        'Drapelul iranian',
+        'steag'
     ],
     '🇮🇸': [
         'Marcajul Islandei',
         ':is:',
-        'Steagul islandez'
+        'Steagul islandez',
+        'steag'
     ],
     '🇮🇹': [
         'Marcajul Italiei',
         ':it:',
-        'Steagul italian'
+        'Steagul italian',
+        'steag'
     ],
     '🇯🇪': [
         'Marcajul lui Jersey',
         ':je:',
-        'Steagul Jersey'
+        'Steagul Jersey',
+        'steag'
     ],
     '🇯🇲': [
         'Marcajul Jamaica',
         ':jm:',
-        'Steagul jamaican'
+        'Steagul jamaican',
+        'steag'
     ],
     '🇯🇴': [
         'Marcajul Iordaniei',
         ':jo:',
-        'Drapelul iordanian'
+        'Drapelul iordanian',
+        'steag'
     ],
     '🇯🇵': [
         'Marcajul Japoniei',
         ':jp:',
-        'Pavilion japonez'
+        'Pavilion japonez',
+        'steag'
     ],
     '🇰🇪': [
         'Marcajul Kenyei',
         ':ke:',
-        'Flag kenyan'
+        'Flag kenyan',
+        'steag'
     ],
     '🇰🇬': [
         'Steagul Kârgâzstanului',
         ':kg:',
-        'Kyrgyzstani Flag'
+        'Kyrgyzstani Flag',
+        'steag'
     ],
     '🇰🇭': [
         'Marcajul Cambodgiei',
         ':kh:',
-        'Marcajul cambodgian'
+        'Marcajul cambodgian',
+        'steag'
     ],
     '🇰🇮': [
         'Steagul lui Kiribati',
         ':ki:',
-        'Steagul I-Kiribati'
+        'Steagul I-Kiribati',
+        'steag'
     ],
     '🇰🇲': [
         'Marcajul Comorelor',
         ':km:',
-        'Marcajul Coranului'
+        'Marcajul Coranului',
+        'steag'
     ],
     '🇰🇳': [
         'Steagul Sfântului Kitts & Nevis',
-        ':kn:'
+        ':kn:',
+        'steag'
     ],
     '🇰🇵': [
         'Steagul Coreei de Nord',
         ':kp:',
-        'Steagul nord-coreean'
+        'Steagul nord-coreean',
+        'steag'
     ],
     '🇰🇷': [
         'Marcajul Coreei de Sud',
         ':kr:',
-        'Drapelul sud-coreean'
+        'Drapelul sud-coreean',
+        'steag'
     ],
     '🇰🇼': [
         'Marcajul Kuwaitului',
         ':kw:',
-        'Kuwaiti Flag'
+        'Kuwaiti Flag',
+        'steag'
     ],
     '🇰🇾': [
         'Steagul Insulelor Cayman',
         ':ky:',
-        'Steagul Caymanian'
+        'Steagul Caymanian',
+        'steag'
     ],
     '🇰🇿': [
         'Marcajul Kazahstanului',
         ':kz:',
         'Kazakhstani Flag',
-        'Kazakh Flag'
+        'Kazakh Flag',
+        'steag'
     ],
     '🇱🇦': [
         'Marcajul Laos',
         ':la:',
         'Steagul Laotian',
-        'Steagul Laos'
+        'Steagul Laos',
+        'steag'
     ],
     '🇱🇧': [
         'Marcajul Libanului',
         ':lb:',
-        'Steagul libanez'
+        'Steagul libanez',
+        'steag'
     ],
     '🇱🇨': [
         'Steagul Sfântului Lucia',
-        ':lc:'
+        ':lc:',
+        'steag'
     ],
     '🇱🇮': [
         'Marcajul Liechtensteinului',
         ':lt:',
-        'drapelul Liechtensteiner'
+        'drapelul Liechtensteiner',
+        'steag'
     ],
     '🇱🇰': [
         'Pavilionul Sri Lanka',
         ':lk:',
-        'Steagul srilankez'
+        'Steagul srilankez',
+        'steag'
     ],
     '🇱🇷': [
         'Marcajul Liberiei',
         ':lr:',
-        'Steagul Liberian'
+        'Steagul Liberian',
+        'steag'
     ],
     '🇱🇸': [
-        'Flag of Lesotho',
+        'Steag: Lesotho',
         ':ls:',
-        'Basotho Flag'
+        'Basotho Flag',
+        'steag'
     ],
     '🇱🇹': [
         'Marcajul Lituaniei',
         ':lt:',
-        'Drapelul lituanian'
+        'Drapelul lituanian',
+        'steag'
     ],
     '🇱🇺': [
         'Marcajul Luxemburgului',
         ':lu:',
-        'drapelul luxemburghez'
+        'drapelul luxemburghez',
+        'steag'
     ],
     '🇱🇻': [
         'Marcajul Letoniei',
         ':lv:',
-        'Flag leton'
+        'Flag leton',
+        'steag'
     ],
     '🇱🇾': [
         'Marcajul Libiei',
         ':ly:',
-        'Pavilionul libian'
+        'Pavilionul libian',
+        'steag'
     ],
     '🇲🇦': [
         'Steagul Marocului',
         ':ma:',
-        'Pavilionul marocan'
+        'Pavilionul marocan',
+        'steag'
     ],
     '🇲🇨': [
         'Marcajul Monaco',
         ':mc:',
-        'Steagul cu gaze'
+        'Steagul cu gaze',
+        'steag'
     ],
     '🇲🇩': [
         'Marcajul Moldovei',
         ':md:',
-        'Marcajul moldovenesc'
+        'Marcajul moldovenesc',
+        'steag'
     ],
     '🇲🇪': [
         'Marcajul Muntenegrului',
         ':me:',
-        'Flag muntenegrean'
+        'Flag muntenegrean',
+        'steag'
     ],
     '🇲🇫': [
         'Steagul Sfântului Martin',
         ':mf:',
-        'Flag: St. Martin'
+        'Flag: St. Martin',
+        'steag'
     ],
     '🇲🇬': [
         'Marcajul Madagascarului',
         ':mg:',
-        'Madagascan Flag'
+        'Madagascan Flag',
+        'steag'
     ],
     '🇲🇭': [
         'Marshall Insulele Marshall',
         ':mh:',
-        'Marshallese Flag'
+        'Marshallese Flag',
+        'steag'
     ],
     '🇲🇰': [
         'Drapelul Macedoniei',
         ':mk:',
-        'Drapelul macedonean'
+        'Drapelul macedonean',
+        'steag'
     ],
     '🇲🇱': [
         'Marcajul Mali',
         ':ml:',
-        'Steagul Malian'
+        'Steagul Malian',
+        'steag'
     ],
     '🇲🇲': [
         'Pavilionul Myanmar (Burma)',
         ':mm:',
         'Steagul Myanmarese',
         'Marcajul pentru Birmania',
-        'Flag birmanez'
+        'Flag birmanez',
+        'steag'
     ],
     '🇲🇳': [
         'Steagul Mongoliei',
         ':mn:',
-        'Flag mongol'
+        'Flag mongol',
+        'steag'
     ],
     '🇲🇴': [
         'Steagul Macau Sar China',
         ':mo:',
-        'Steagul Macanez'
+        'Steagul Macanez',
+        'steag'
     ],
     '🇲🇵': [
         'Steagul Insulelor Mariane de Nord',
         ':mp:',
-        'Steagul Microneziei'
+        'Steagul Microneziei',
+        'steag'
     ],
     '🇲🇶': [
         'Marcajul din Martinica',
         ':mq:',
         'Steagul arborelui din Martinica',
-        'Martinicais Flag'
+        'Martinicais Flag',
+        'steag'
     ],
     '🇲🇷': [
         'Marcajul Mauritaniei',
         ':mr:',
-        'Steagul mauritan'
+        'Steagul mauritan',
+        'steag'
     ],
     '🇲🇸': [
-        'Flag of Montserrat',
+        'Steag: Montserrat',
         ':ms:',
-        'Montserratian Flag'
+        'Montserratian Flag',
+        'steag'
     ],
     '🇲🇹': [
         'Marcajul Maltei',
         ':mt:',
-        'Maltese Flag'
+        'Maltese Flag',
+        'steag'
     ],
     '🇲🇺': [
-        'Flag of Mauritius',
+        'Steag: Mauritius',
         ':mu:',
-        'Steagul mauritian'
+        'Steagul mauritian',
+        'steag'
     ],
     '🇲🇻': [
         'Steagul Maldivelor',
         ':mv:',
-        'Steagul Maldivian'
+        'Steagul Maldivian',
+        'steag'
     ],
     '🇲🇼': [
         'Marcajul Malawi',
         ':mw:',
-        'Malawian Flag'
+        'Malawian Flag',
+        'steag'
     ],
     '🇲🇽': [
         'Marcajul Mexic',
         ':mx:',
-        'Steagul mexican'
+        'Steagul mexican',
+        'steag'
     ],
     '🇲🇾': [
         'Marcajul Malaysiei',
         ':my:',
-        'Malaysian Flag'
+        'Malaysian Flag',
+        'steag'
     ],
     '🇲🇿': [
         'Marcajul Mozambic',
         ':mz:',
-        'Steagul Mozambican'
+        'Steagul Mozambican',
+        'steag'
     ],
     '🇳🇦': [
         'Marcajul Namibiei',
         ':na:',
-        'Namibian Flag'
+        'Namibian Flag',
+        'steag'
     ],
     '🇳🇨': [
         'Marcajul Noua Caledonie',
         ':nc:',
-        'Noul steag Caledonian'
+        'Noul steag Caledonian',
+        'steag'
     ],
     '🇳🇪': [
         'Marcajul Nigerului',
         ':ne:',
-        'Drapelul Nigerien'
+        'Drapelul Nigerien',
+        'steag'
     ],
     '🇳🇫': [
         'Steagul Insulei Norfolk',
         ':nf:',
-        'Steagul Insulei Norfolk'
+        'steag'
     ],
     '🇳🇬': [
         'Marcajul Nigeriei',
         ':ng:',
-        'Steagul nigerian'
+        'Steagul nigerian',
+        'steag'
     ],
     '🇳🇮': [
-        'Flag of Nicaragua',
+        'Steag: Nicaragua',
         ':ni:',
-        'Nicaraguan Flag'
+        'Nicaraguan Flag',
+        'steag'
     ],
     '🇳🇱': [
         'Steagul Țărilor de Jos',
         ':nl:',
         'Drapelul olandez',
-        'Olanda'
+        'Olanda',
+        'steag'
     ],
     '🇳🇴': [
         'Marcajul Norvegiei',
         ':no:',
-        'Drapelul norvegian'
+        'Drapelul norvegian',
+        'steag'
     ],
     '🇳🇵': [
         'Marcajul Nepalului',
         ':np:',
-        'Steagul nepalez'
+        'Steagul nepalez',
+        'steag'
     ],
     '🇳🇷': [
         'Marcajul lui Nauru',
         ':nr:',
-        'Nauruan Flag'
+        'Nauruan Flag',
+        'steag'
     ],
     '🇳🇺': [
         'Marcajul nodului',
         ':nu:',
-        'Niuean Flag'
+        'Niuean Flag',
+        'steag'
     ],
     '🇳🇿': [
         'Steagul Noii Zeelande',
         ':nz:',
-        'Drapel Kiwi'
+        'Drapel Kiwi',
+        'steag'
     ],
     '🇴🇲': [
         'Marcajul lui Oman',
         ':om:',
-        'Steagul Omani'
+        'Steagul Omani',
+        'steag'
     ],
     '🇵🇦': [
         'Steagul Panamei',
         ':pa:',
-        'Steagul Panamanian'
+        'Steagul Panamanian',
+        'steag'
     ],
     '🇵🇪': [
         'Marcajul Peru',
         ':pe:',
-        'Steagul peruvian'
+        'Steagul peruvian',
+        'steag'
     ],
     '🇵🇫': [
         'Marcajul Polinezia Franceză',
         ':pf:',
-        'Flag polinezian francez'
+        'Flag polinezian francez',
+        'steag'
     ],
     '🇵🇬': [
         'Marcajul Papua Noua Guinee',
         ':pg:',
         'Flag PNG',
-        'Papua New Guinean Flag'
+        'Papua New Guinean Flag',
+        'steag'
     ],
     '🇵🇭': [
         'Marcajul Filipinelor',
-        ':ph:'
+        ':ph:',
+        'steag'
     ],
     '🇵🇰': [
         'Marcajul Pakistanului',
         ':pk:',
-        'Steagul pakistanez'
+        'Steagul pakistanez',
+        'steag'
     ],
     '🇵🇱': [
         'Marcajul Poloniei',
         ':pl:',
-        'Flag polonez'
+        'Flag polonez',
+        'steag'
     ],
     '🇵🇲': [
         'Steagul Saint Pierre & Miquelon',
-        ':pm:'
+        ':pm:',
+        'steag'
     ],
     '🇵🇳': [
         'Marcajul Pitcairn',
-        ':pn:'
+        ':pn:',
+        'steag'
     ],
     '🇵🇷': [
         'Marcajul Puerto Rico',
         ':pr:',
-        'Puerto Rican Flag'
+        'Puerto Rican Flag',
+        'steag'
     ],
     '🇵🇸': [
         'Steagul Teritoriilor Palestiniene',
         ':ps:',
-        'Palestine'
+        'Palestine',
+        'steag'
     ],
     '🇵🇹': [
         'Marcajul Portugaliei',
         ':pt:',
-        'Steagul Portugaliei'
+        'Steagul Portugaliei',
+        'steag'
     ],
     '🇵🇼': [
         'Pavilionul Palau',
         ':pw:',
-        'Steagul Palauan'
+        'Steagul Palauan',
+        'steag'
     ],
     '🇵🇾': [
         'Marcajul Paraguay',
         ':py:',
-        'Paraguayan Flag'
+        'Paraguayan Flag',
+        'steag'
     ],
     '🇶🇦': [
         'Marcajul Qatarului',
         ':qa:',
-        'Steagul Qatarului'
+        'Steagul Qatarului',
+        'steag'
     ],
     '🇷🇪': [
         'Marcajul Republicii ReThereunion',
         ':re:',
-        'Retrocedentul de steag'
+        'Retrocedentul de steag',
+        'steag'
     ],
     '🇷🇴': [
         'Marcajul României',
         ':ro:',
-        'Marcajul României'
+        'steag'
     ],
     '🇷🇸': [
         'Marcajul Serbiei',
         ':rs:',
-        'Drapelul sârbesc'
+        'Drapelul sârbesc',
+        'steag'
     ],
     '🇷🇺': [
         'Marcajul Rusiei',
         ':ru:',
-        'Steagul rus'
+        'Steagul rus',
+        'steag'
     ],
     '🇷🇼': [
-        'Flag of Rwanda',
+        'Steag: Rwanda',
         ':rw:',
-        'Rwandan Flag'
+        'Rwandan Flag',
+        'steag'
     ],
     '🇸🇦': [
         'Pavilionul Arabiei Saudite',
         ':sa:',
-        'Steagul Arabiei Saudite'
+        'Steagul Arabiei Saudite',
+        'steag'
     ],
     '🇸🇧': [
         'Steagul Insulelor Solomon',
         ':sb:',
-        'Solomon Islander Flag'
+        'Solomon Islander Flag',
+        'steag'
     ],
     '🇸🇨': [
         'Marcajul Republicii Seychelles',
         ':sc:',
-        'Seychellois Flag'
+        'Seychellois Flag',
+        'steag'
     ],
     '🇸🇩': [
         'Drapelul Sudanului',
         ':sd:',
-        'Sudanese Flag'
+        'Sudanese Flag',
+        'steag'
     ],
     '🇸🇪': [
         'Marcajul Suediei',
         ':se:',
-        'Steagul suedez'
+        'Steagul suedez',
+        'steag'
     ],
     '🇸🇬': [
         'Steagul Singapore',
         ':sg:',
-        'Steagul singaporean'
+        'Steagul singaporean',
+        'steag'
     ],
     '🇸🇭': [
         'Steagul Sfântului Elena',
-        ':sh:'
+        ':sh:',
+        'steag'
     ],
     '🇸🇮': [
         'Marcajul Sloveniei',
         ':si:',
-        'Drapelul sloven'
+        'Drapelul sloven',
+        'steag'
     ],
     '🇸🇯': [
         'Drapelul Svalbard & Jan Mayen',
-        ':sj:'
+        ':sj:',
+        'steag'
     ],
     '🇸🇰': [
         'Marcajul Slovaciei',
         ':sk:',
         'Steagul slovac',
-        'Slovakian Flag'
+        'Slovakian Flag',
+        'steag'
+    ],
+    '🇨🇶': [
+        'Steag: Sark',
+        ':sark:',
+        'Sark Flag',
+        'flag',
+        'steag'
     ],
     '🇸🇱': [
         'Marcajul Sierra Leone',
         ':sl:',
-        'Sierra Leonean Flag'
+        'Sierra Leonean Flag',
+        'steag'
     ],
     '🇸🇲': [
         'Steagul Republicii San Marino',
         ':sm:',
-        'Steagul sammarinez'
+        'Steagul sammarinez',
+        'steag'
     ],
     '🇸🇳': [
         'Steagul Senegalului',
         ':sn:',
-        'Steagul Sengalez'
+        'Steagul Sengalez',
+        'steag'
     ],
     '🇸🇴': [
         'Marcajul Somaliei',
         ':so:',
-        'Somalian Flag'
+        'Somalian Flag',
+        'steag'
     ],
     '🇸🇷': [
         'Steagul Surinamului',
         ':sr:',
-        'Steagul de Surinamer'
+        'Steagul de Surinamer',
+        'steag'
     ],
     '🇸🇸': [
         'Steagul Sudanului de Sud',
         ':ss:',
-        'Pavilionul Sudanului de Sud'
+        'Pavilionul Sudanului de Sud',
+        'steag'
     ],
     '🇸🇹': [
         'Marcajul Sa<unk> o Tome<unk> & Primise',
-        ':st:'
+        ':st:',
+        'steag'
     ],
     '🇸🇻': [
         'Marcajul lui El Salvador',
         ':sv:',
-        'El Salvadorian Flag'
+        'El Salvadorian Flag',
+        'steag'
     ],
     '🇸🇽': [
         'Steagul Sint Maarten',
-        ':sx:'
+        ':sx:',
+        'steag'
     ],
     '🇸🇾': [
         'Marcajul Siriei',
         ':sy:',
-        'Steagul sirian'
+        'Steagul sirian',
+        'steag'
     ],
     '🇸🇿': [
         'Pavilionul Swaziland',
         ':sz:',
-        'Flag Eswatini'
+        'Flag Eswatini',
+        'steag'
     ],
     '🇹🇦': [
-        'Flag of Tristan Da Cunha',
-        ':ta:'
+        'Steag: Tristan da Cunha',
+        ':ta:',
+        'steag'
     ],
     '🇹🇨': [
         'Steagul Insulelor Turks & Caicos',
-        ':tc:'
+        ':tc:',
+        'steag'
     ],
     '🇹🇩': [
         'Marcajul Ciad',
         ':td:',
-        'Steagul chadian'
+        'Steagul chadian',
+        'steag'
     ],
     '🇹🇫': [
         'Steagul Teritoriilor Sudice, Franceze',
         ':tf:',
-        'Steagul Francez de Sud'
+        'Steagul Francez de Sud',
+        'steag'
     ],
     '🇹🇬': [
         'Marcajul Togo',
         ':tg:',
-        'Togolese Flag'
+        'Togolese Flag',
+        'steag'
     ],
     '🇹🇭': [
         'Marcajul Thailandei',
         ':th:',
-        'Tailandez Flag'
+        'Tailandez Flag',
+        'steag'
     ],
     '🇹🇯': [
         'Marcajul Tadjikistanului',
         ':tj:',
-        'Steagul tadjic'
+        'Steagul tadjic',
+        'steag'
     ],
     '🇹🇰': [
         'Flag Tokelau',
         ':tk:',
-        'Tokelauan Flag'
+        'Tokelauan Flag',
+        'steag'
     ],
     '🇹🇱': [
         'Marcajul Timor-Leste',
         ':tl:',
         'Marcaj Timor-Leste',
-        'Flag Timorese de Est'
+        'Flag Timorese de Est',
+        'steag'
     ],
     '🇹🇲': [
         'Marcajul Turkmenistanului',
         ':tm:',
-        'Turkmen Flag'
+        'Turkmen Flag',
+        'steag'
     ],
     '🇹🇳': [
         'Marcajul Tunisiei',
         ':tn:',
-        'Drapelul tunisian'
+        'Drapelul tunisian',
+        'steag'
     ],
     '🇹🇴': [
         'Steagul Tongei',
         ':to:',
-        'Tongan Flag'
+        'Tongan Flag',
+        'steag'
     ],
     '🇹🇷': [
         'Marcajul Turciei',
         ':tr:',
-        'Steagul Turciei'
+        'Steagul Turciei',
+        'steag'
     ],
     '🇹🇹': [
         'Steagul Trinidad & Tobago',
-        ':tt:'
+        ':tt:',
+        'steag'
     ],
     '🇹🇻': [
         'Marcajul Tuvalu',
         ':tv:',
-        'Steagul Tuvaluan'
+        'Steagul Tuvaluan',
+        'steag'
     ],
     '🇹🇼': [
         'Marcajul Taiwanului',
         ':tw:',
-        'Drapelul taiwanez'
+        'Drapelul taiwanez',
+        'steag'
     ],
     '🇹🇿': [
         'Marcajul Tanzaniei',
         ':tz:',
-        'Tanzanian Flag'
+        'Tanzanian Flag',
+        'steag'
     ],
     '🇺🇦': [
         'Marcajul Ucrainei',
         ':ua:',
-        'Drapelul ucrainean'
+        'Drapelul ucrainean',
+        'steag'
     ],
     '🇺🇬': [
         'Marcajul Uganda',
         ':ug:',
-        'Flag ugandez'
+        'Flag ugandez',
+        'steag'
     ],
     '🇺🇲': [
         'Steag: Insulele Îndepărtate ale SUA',
-        ':um:'
+        ':um:',
+        'steag'
     ],
     '🇺🇸': [
         'Steagul Statelor Unite',
         ':us:',
         'Steagul American',
-        'Steagul SUA'
+        'Steagul SUA',
+        'steag'
     ],
     '🇺🇾': [
-        'Flag of Uruguay',
+        'Steag: Uruguay',
         ':uy:',
-        'Uruguayan Flag'
+        'Uruguayan Flag',
+        'steag'
     ],
     '🇺🇿': [
-        'Flag of Uzbekistan',
+        'Steag: Uzbekistan',
         ':uz:',
         'Uzbekistani Flag',
-        'Uzbek Flag'
+        'Uzbek Flag',
+        'steag'
     ],
     '🇻🇦': [
         'Flag Sfântul Scaun',
         ':va:',
-        'Drapelul Vanticanien'
+        'Drapelul Vanticanien',
+        'steag'
     ],
     '🇻🇨': [
         'Steagul Saint Vincent & Grenadine',
-        ':vc:'
+        ':vc:',
+        'steag'
     ],
     '🇻🇪': [
         'Marcajul Venezuelei',
         ':ve:',
-        'Flag venezuelan'
+        'Flag venezuelan',
+        'steag'
     ],
     '🇻🇬': [
         'Flag Insulele Virgine Britanice',
         ':vg:',
-        'Virgin britanic Islander Flag'
+        'Virgin britanic Islander Flag',
+        'steag'
     ],
     '🇻🇮': [
         'Flag Insulele Virgine Americane',
         ':vi:',
-        'Fecioara americană Islander Flag'
+        'Fecioara americană Islander Flag',
+        'steag'
     ],
     '🇻🇳': [
         'Marcajul din Vietnam',
         ':vn:',
-        'Steagul vietnamez'
+        'Steagul vietnamez',
+        'steag'
     ],
     '🇻🇺': [
-        'Flag of Vanuatu',
+        'Steag: Vanuatu',
         ':vu:',
-        'Ni-Vanuatu Flag'
+        'Ni-Vanuatu Flag',
+        'steag'
     ],
     '🇼🇫': [
         'Steagul Wallis & Futuna',
-        ':wf:'
+        ':wf:',
+        'steag'
     ],
     '🇼🇸': [
         'Marcajul Samoa',
         ':ws:',
-        'Samoan Flag'
+        'Samoan Flag',
+        'steag'
     ],
     '🇽🇰': [
         'Steagul Kosovo',
         ':xk:',
-        'Kosovar Flag'
+        'Kosovar Flag',
+        'steag'
     ],
     '🇾🇪': [
         'Marcajul Yemenului',
         ':ye:',
-        'Steagul Yemenului'
+        'Steagul Yemenului',
+        'steag'
     ],
     '🇾🇹': [
         'Marcajul Mayotte',
         ':yt:',
-        'Marcajul Mayotte'
+        'steag'
     ],
     '🇿🇦': [
         'Steagul Africii de Sud',
         ':za:',
-        'Drapelul sud-african'
+        'Drapelul sud-african',
+        'steag'
     ],
     '🇿🇲': [
         'Marcajul Zambia',
         ':zm:',
-        'Zambian Flag'
+        'Zambian Flag',
+        'steag'
     ],
     '🇿🇼': [
         'Marcajul Zimbabwe',
         ':zw:',
         'Flag Zimbabwe',
-        'Zim Flag'
+        'Zim Flag',
+        'steag'
     ]
 };
 /*sports*/
@@ -7561,7 +14132,10 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Rock Climber Bărbat',
         'Cântăreață de om',
-        ':man:'
+        ':man:',
+        'bărbat care se cațără',
+        'cățărare',
+        'cățărătoare'
     ],
     '🧗{{skin_tone}}‍♀️': [
         'Căţărare Femeie',
@@ -7569,7 +14143,10 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Rock Climber Femeie',
         'Cântăreață Woman',
-        ':woman:'
+        ':woman:',
+        'cățărare',
+        'cățărător',
+        'femeie care se cațără'
     ],
     '🧗{{skin_tone}}': [
         'Căţărare persoană',
@@ -7577,138 +14154,301 @@ emojis_language[lang][8] = {
         ':climbing:',
         'Cântăreață Persoană Rock',
         'Cântăreață de om',
-        ':person:'
+        ':person:',
+        'cățărare',
+        'cățărător',
+        'munte',
+        'persoană care se cațără'
     ],
     '🏇{{skin_tone}}': [
         'Curse de cal',
         ':horse_racing:',
         'Cursa cabalinelor',
-        'Jockey'
+        'Jockey',
+        'cai',
+        'cal',
+        'cal de cursă',
+        'călăreț',
+        'călărit',
+        'concurs',
+        'cursă',
+        'curse de cai',
+        'echitație',
+        'jocheu',
+        'sport'
     ],
-    '⛷{{skin_tone}}‍️': [
-        'Schiță',
-        ':skier:'
+    '⛷️': [
+        'Persoană care schiază',
+        ':skier:',
+        'ski',
+        'snow',
+        'nea',
+        'omăt',
+        'schi',
+        'schior',
+        'zăpadă'
     ],
     '🏂{{skin_tone}}': [
-        'Snowboarder',
-        ':snowboarder:'
+        'Persoană care practică snow-board',
+        ':snowboarder:',
+        'placă',
+        'practicant de snow-board',
+        'snow-boarder',
+        'snowboard',
+        'sport',
+        'zăpadă'
     ],
-    '🏌️{{skin_tone}}‍♂️': [
-        'Man Golfer',
+    '🏌{{skin_tone}}‍♂️': [
+        'Bărbat care joacă golf',
         ':man_golfer:',
         ':golfer:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'golf'
     ],
-    '🏌️{{skin_tone}}‍♀️': [
+    '🏌{{skin_tone}}‍♀️': [
         'Golfer Woman',
         ':woman_golfer:',
         ':golfer:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care joacă golf',
+        'golf',
+        'minge'
     ],
-    '🏌️{{skin_tone}}': [
+    '🏌{{skin_tone}}': [
         'Golfer Persoană',
         ':person_golfer:',
         ':golfer:',
-        ':person:'
+        ':person:',
+        'băiat de mingi',
+        'golf',
+        'jucător de golf',
+        'minge',
+        'persoană care joacă golf',
+        'sport'
     ],
     '🏄{{skin_tone}}‍♂️': [
         'Navighează Man',
         ':man_surfer:',
         ':surfer:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care practică surfing',
+        'surfing'
     ],
     '🏄{{skin_tone}}‍♀️': [
         'Navigare Femeie',
         ':woman_surfer:',
         ':surfer:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care face surf',
+        'femeie care practică surfing',
+        'ocean',
+        'placă de surf',
+        'surfer',
+        'surfing',
+        'valuri'
+    ],
+    '🛶': [
+        'Canoe',
+        ':canoe:',
+        'Sports',
+        'Boat',
+        'barcă'
+    ],
+    '🛹': [
+        'Skateboard',
+        ':skateboard:',
+        'Sports',
+        'board',
+        'skate',
+        'skater',
+        'wheels',
+        'placă',
+        'roți',
+        'sport'
     ],
     '🏄{{skin_tone}}': [
         'Persoană care navighează',
         ':person_surfer:',
         ':surfer:',
-        ':person:'
+        ':person:',
+        'ocean',
+        'persoană care face surf',
+        'persoană care practică surfing',
+        'placă',
+        'plajă',
+        'sport',
+        'surfer',
+        'surfing',
+        'valuri'
     ],
     '🚣{{skin_tone}}‍♂️': [
         'Barca arcașilor din Om',
         ':man_rowing_boat:',
         ':rowing_boat:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care vâslește în barcă',
+        'barcă',
+        'vâsle'
     ],
     '🚣{{skin_tone}}‍♀️': [
         'Barca de arsură Woman',
         ':woman_rowing_boat:',
         ':rowing_boat:',
-        ':woman:'
+        ':woman:',
+        'barcă',
+        'barcă cu vâsle',
+        'femeie',
+        'femeie care vâslește',
+        'femeie care vâslește în barcă',
+        'lac',
+        'pescuit',
+        'râu',
+        'vâsle'
     ],
     '🚣{{skin_tone}}': [
         'Barcă de cazare Persoană',
         ':person_rowing_boat:',
         ':rowing_boat:',
-        ':person:'
+        ':person:',
+        'barcă',
+        'barcă cu vâsle',
+        'canoe',
+        'croazieră',
+        'lac',
+        'persoană care vâslește',
+        'persoană care vâslește în barcă',
+        'pescuit',
+        'rafting',
+        'râu',
+        'vâsle',
+        'vâslit'
     ],
     '🏊{{skin_tone}}‍♂️': [
         'Înotător de om',
         ':man_swimming:',
         ':swimming:',
-        'Înotător de om',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care înoată',
+        'înot',
+        'natație'
     ],
     '🏊{{skin_tone}}‍♀️': [
         'Înotare Femei',
         ':woman_swimming:',
         ':swimming:',
         'Înotător de Femei',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care înoată',
+        'înot',
+        'înotătoare',
+        'natație',
+        'sport'
     ],
     '🏊{{skin_tone}}': [
         'Înotat de persoană',
         ':person_swimming:',
         ':swimming:',
         'Înotător persoană',
-        ':person:'
+        ':person:',
+        'craul',
+        'înot',
+        'înotător',
+        'natație',
+        'persoană care înoată',
+        'sport',
+        'stilul liber',
+        'triatlon'
     ],
-    '⛹{{skin_tone}}‍️‍♂️': [
+    '⛹{{skin_tone}}‍♂️': [
         'Minge Bărbat',
         ':man_bouncing_ball:',
         ':bouncing_ball:',
         'Jucător de baschet Man',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care bate mingea',
+        'minge'
     ],
-    '⛹️{{skin_tone}}‍♀️': [
+    '⛹{{skin_tone}}‍♀️': [
         'Minge de salt Woman',
         ':woman_bouncing_ball:',
         ':boucing_ball:',
         'Jucător de baschet Woman',
-        ':woman:'
+        ':woman:',
+        'baschet',
+        'femeie',
+        'femeie care bate mingea',
+        'femeie cu minge',
+        'jucătoare de baschet',
+        'minge'
     ],
-    '⛹️{{skin_tone}}': [
+    '⛹{{skin_tone}}': [
         'Minge Povestire Persoană',
         ':person_bouncing_ball:',
         ':boucing_ball:',
         'Player Persoană de Baschet',
-        ':person:'
+        ':person:',
+        'baschet',
+        'dribling',
+        'jucător de baschet',
+        'minge',
+        'om',
+        'persoană care bate mingea',
+        'persoană cu minge',
+        'sport'
     ],
-    '🏋️{{skin_tone}}‍♂️': [
+    '🏋{{skin_tone}}‍♂️': [
         'Greutăţile Omului Ridicat',
         ':man_lifting_weights:',
         ':lifting_weights:',
         'Man Haltteră',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care ridică greutăți',
+        'bărbat care ridică haltere',
+        'greutăți',
+        'haltere',
+        'halterofil'
     ],
-    '🏋️{{skin_tone}}‍♀️': [
+    '🏋{{skin_tone}}‍♀️': [
         'Greutatea Ridicării Femeiei',
         ':woman_lifting_weights:',
         ':lifting_weights:',
         'Halteră Femeie',
-        ':woman:'
+        ':woman:',
+        'antrenament',
+        'femeie',
+        'femeie care ridică greutăți',
+        'femeie care ridică haltere',
+        'femeie cu haltere',
+        'greutăți',
+        'haltere',
+        'halterofilă'
     ],
-    '🏋️{{skin_tone}}': [
+    '🏋{{skin_tone}}': [
         'Greutățile de ridicare ale persoanei',
         ':person_lifting_weights:',
         ':lifting_weights:',
         'Halterator persoană',
-        ':person:'
+        ':person:',
+        'antrenament',
+        'bărbat care ridică greutăți',
+        'culturism',
+        'culturist',
+        'greutăți',
+        'haltere',
+        'halterofil',
+        'persoană',
+        'persoană care ridică greutăți',
+        'sală',
+        'sport'
     ],
     '🚴{{skin_tone}}‍♂️': [
         'Biciclete pentru bărbat',
@@ -7716,7 +14456,13 @@ emojis_language[lang][8] = {
         ':biking:',
         'Ciclist mamar',
         'Ciclist masculin',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat pe bicicletă',
+        'bicicletă',
+        'biciclist',
+        'ciclism',
+        'ciclist'
     ],
     '🚴{{skin_tone}}‍♀️': [
         'Ciclism Woman',
@@ -7724,138 +14470,290 @@ emojis_language[lang][8] = {
         ':biking:',
         'Ciclist Woman',
         'Ciclist feminin',
-        ':woman:'
+        ':woman:',
+        'bicicletă',
+        'biciclistă',
+        'biclă',
+        'ciclism',
+        'ciclistă',
+        'femeie',
+        'femeie pe bicicletă',
+        'sport'
     ],
     '🚴{{skin_tone}}': [
         'Persoana cu bicicleta',
         ':person_biking:',
         ':biking:',
         'Ciclist persoană',
-        'Ciclist persoană',
-        ':person:'
+        ':person:',
+        'bicicletă',
+        'biciclist',
+        'biclă',
+        'ciclism',
+        'ciclist',
+        'persoană pe bicicletă',
+        'sport'
     ],
     '🚵{{skin_tone}}‍♂️': [
         'Ciclism de munte Man',
         ':man_mountain_bike:',
         ':mountain_bike:',
         'Biciclist de munte Man',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat pe bicicletă montană',
+        'bicicletă',
+        'biciclist',
+        'ciclist',
+        'montan'
     ],
     '🚵{{skin_tone}}‍♀️': [
         'Ciclism de munte Woman',
         ':woman_mountain_bike:',
         ':mountain_bike:',
         'Ciclu de munte Woman',
-        ':woman:'
+        ':woman:',
+        'bicicletă',
+        'biciclistă',
+        'biclă',
+        'ciclism',
+        'ciclistă',
+        'femeie',
+        'femeie pe bicicletă montană',
+        'montan',
+        'munte'
     ],
     '🚵{{skin_tone}}': [
         'Ciclism pe munte',
         ':person_mountain_bike:',
         ':mountain_bike:',
         'Motocicliști de munte',
-        ':person:'
+        ':person:',
+        'bicicletă',
+        'biciclist',
+        'biclă',
+        'ciclism',
+        'ciclist',
+        'montan',
+        'munte',
+        'persoană pe bicicletă montană',
+        'persoană pe mountain bike',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♂️': [
         'Bărbat cu coșul',
         ':man_cartwheeling:',
         ':cartwheeling:',
         'Bărbat cu coş',
-        ':man:'
+        ':man:',
+        'activ',
+        'bărbat',
+        'bărbat care face roata',
+        'dat peste cap',
+        'entuziast',
+        'face roata',
+        'gimnast',
+        'gimnastică',
+        'roata',
+        'sport'
     ],
     '🤸{{skin_tone}}‍♀️': [
         'Cartografiere Woman',
         ':woman_cartwheeling:',
         ':cartwheeling:',
         'Cartușul de Femei',
-        ':woman:'
+        ':woman:',
+        'activă',
+        'entuziastă',
+        'face roata',
+        'femeie',
+        'femeie care face roata',
+        'gimnastă',
+        'gimnastică',
+        'roata',
+        'sport'
     ],
     '🤸{{skin_tone}}': [
         'Cartografiere persoană',
         ':person_cartwheeling:',
         ':cartwheeling:',
         'Cartușul Persoanei',
-        ':person:'
+        ':person:',
+        'activă',
+        'dat peste cap',
+        'entuziastă',
+        'face roata',
+        'gimnastică',
+        'om',
+        'persoană',
+        'persoană care face roata',
+        'sport'
     ],
-    '🤼‍♂️': [
+    '🤼{{skin_tone}}‍♂️': [
         'Lupte Bărbați',
         ':men_wrestling:',
         ':wrestling:',
         'Lupte',
         'Luptători',
-        ':man:'
+        ':man:',
+        'bărbat care practică wrestling',
+        'bărbați',
+        'meci',
+        'ring',
+        'sport',
+        'turneu',
+        'wrestling'
     ],
-    '🤼‍♀️': [
+    '🤼{{skin_tone}}‍♀️': [
         'Luptele feminine',
         ':women_wrestling:',
         ':wrestling:',
         'Lupte',
         'Luptători',
-        ':woman:'
+        ':woman:',
+        'femei',
+        'femeie care practică wrestling',
+        'luptă',
+        'luptătoare',
+        'ring',
+        'sport',
+        'wrestling'
     ],
-    '🤼': [
+    '🤼{{skin_tone}}': [
         'Lupte cu persoane',
         ':people_wrestling:',
         ':wrestling:',
         'Lupte',
         'Luptători',
-        ':person:'
+        ':person:',
+        'luptă',
+        'luptător',
+        'meci',
+        'om',
+        'persoane care practică wrestling',
+        'ring',
+        'sport'
     ],
     '🤽{{skin_tone}}‍♂️': [
         'Polo de apă pentru bărbat',
         ':man_playing_water_polo:',
         ':playing_water_polo:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care joacă polo pe apă',
+        'jucător de polo',
+        'jucător polo pe apă',
+        'polo pe apă',
+        'sport',
+        'sport acvatic',
+        'sport nautic'
     ],
     '🤽{{skin_tone}}‍♀️': [
         'Polo de apă feminin',
         ':woman_playing_water_polo:',
         ':playing_water_polo:',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care joacă polo pe apă',
+        'jucătoare polo pe apă',
+        'polo pe apă',
+        'sport',
+        'sport acvatic',
+        'sport nautic'
     ],
     '🤽{{skin_tone}}': [
         'Persoana care joacă Polo de apă',
         ':person_playing_water_polo:',
         ':playing_water_polo:',
-        ':person:'
+        ':person:',
+        'apă',
+        'om',
+        'persoană',
+        'persoană care joacă polo pe apă',
+        'polo',
+        'polo pe apă',
+        'sport',
+        'sport acvatic',
+        'sport nautic'
     ],
     '🤾{{skin_tone}}‍♂️': [
         'Handbal Jucat Bărbat',
         ':man_playing_handball:',
         ':playing_handball:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care joacă handbal',
+        'handbal',
+        'handbalist',
+        'sport'
     ],
     '🤾{{skin_tone}}‍♀️': [
         'Mingea Jucării Femei',
         ':woman_playing_handball:',
         ':playing_handball:',
-        ':woman:'
+        ':woman:',
+        'aruncă',
+        'femeie',
+        'femeie care joacă handbal',
+        'handbal',
+        'handbalistă',
+        'prinde',
+        'sport'
     ],
     '🤾{{skin_tone}}': [
         'Handbal Jucat Persoană',
         ':person_playing_handball:',
         ':playing_handball:',
-        ':person:'
+        ':person:',
+        'aruncă mingea',
+        'handbal',
+        'minge',
+        'om',
+        'persoană',
+        'persoană care joacă handbal',
+        'prinde mingea',
+        'sport'
     ],
     '🤹{{skin_tone}}‍♂️': [
         'Jugăiască bărbat',
         ':man_juggling:',
         ':juggling:',
         'Juggler masculin',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care jongleză',
+        'jongla',
+        'jongler',
+        'jonglerie',
+        'multitasking'
     ],
     '🤹{{skin_tone}}‍♀️': [
         'Jugiliere Femeie',
         ':woman_juggling:',
         ':juggling:',
         'Juggler Femeie',
-        ':woman:'
+        ':woman:',
+        'femeie',
+        'femeie care jonglează',
+        'jongla',
+        'jongler',
+        'jonglerie',
+        'multitasking'
     ],
     '🤹{{skin_tone}}': [
         'Bagheta Persoanei',
         ':person_juggling:',
         ':juggling:',
         'Juggler persoană',
-        ':person:'
+        ':person:',
+        'abilitate',
+        'echilibru',
+        'jongla',
+        'jongler',
+        'jonglerie',
+        'multitasking',
+        'persoană',
+        'persoană care jonglează'
     ],
     '🧘{{skin_tone}}‍♂️': [
         'Om în poziția de Lotus',
@@ -7865,7 +14763,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Cruce cu picior',
         'Yoga',
-        ':man:'
+        ':man:',
+        'bărbat în poziția lotus',
+        'meditație'
     ],
     '🧘{{skin_tone}}‍♀️': [
         'Femeie în poziția de Lotus',
@@ -7875,7 +14775,9 @@ emojis_language[lang][8] = {
         'Zen',
         'Cruce cu picior',
         'Yoga',
-        ':woman:'
+        ':woman:',
+        'femeie în poziția lotus',
+        'meditație'
     ],
     '🧘{{skin_tone}}': [
         'Persoana în poziția de Lotus',
@@ -7885,61 +14787,181 @@ emojis_language[lang][8] = {
         'Zen',
         'Cruce cu picior',
         'Yoga',
-        ':person:'
+        ':person:',
+        'meditație',
+        'persoană în poziția lotus',
+        'personă în poziția lotus'
     ],
     '🏃{{skin_tone}}‍♂️': [
         'Bărbat care rulează',
         ':man_running:',
         ':running:',
-        ':man:'
+        ':man:',
+        'alergare',
+        'bărbat',
+        'bărbat care aleargă',
+        'fugă',
+        'maraton'
     ],
     '🏃{{skin_tone}}‍♀️': [
         'Femei care rulează',
         ':woman_running:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'alergare',
+        'alergător',
+        'femeie',
+        'femeie alergând',
+        'femeie care aleargă',
+        'femeie care fuge',
+        'femeie fugind',
+        'fugă',
+        'grabă',
+        'grăbește-te',
+        'maraton',
+        'rapid',
+        'repede',
+        'vin',
+        'viteză'
     ],
     '🏃{{skin_tone}}': [
         'Persoană care rulează',
         ':person_running:',
         ':running:',
-        ':person:'
+        ':person:',
+        'alergare',
+        'cursă',
+        'fugă',
+        'grabă',
+        'grăbește-te',
+        'maraton',
+        'persoană',
+        'persoană care aleargă',
+        'rapid',
+        'repede',
+        'sport',
+        'vin',
+        'viteză'
     ],
     '🏃{{skin_tone}}‍♂️‍➡️': [
-        'Man Running Facing Right',
+        'Bărbat care aleargă: orientate spre dreapta',
         ':man_running_facing_right:',
         ':running:',
-        ':man:'
+        ':man:',
+        'alergare',
+        'bărbat',
+        'bărbat care aleargă',
+        'dreapta',
+        'fugă',
+        'maraton',
+        'orientate',
+        'spre'
+    ],
+    '🧑{{skin_tone}}‍🩰': [
+        'Balerin sau balerină',
+        ':ballet_dancer:',
+        'ballet',
+        'dancer',
+        'balet',
+        'dansatoare',
+        'dansator'
     ],
     '🏃{{skin_tone}}‍♀️‍➡️': [
-        'Woman Running Facing Right',
+        'Femeie care aleargă: orientate spre dreapta',
         'woman_running_facing_right:',
         ':running:',
-        ':woman:'
+        ':woman:',
+        'alergare',
+        'alergător',
+        'dreapta',
+        'femeie',
+        'femeie alergând',
+        'femeie care aleargă',
+        'femeie care fuge',
+        'femeie fugind',
+        'fugă',
+        'grabă',
+        'grăbește-te',
+        'maraton',
+        'orientate',
+        'rapid',
+        'repede',
+        'spre',
+        'vin',
+        'viteză'
     ],
     '🏃{{skin_tone}}‍➡️': [
-        'Person Running Facing Right',
+        'Persoană care aleargă: orientate spre dreapta',
         ':person_running_facing_right:',
         ':running:',
-        ':person:'
+        ':person:',
+        'alergare',
+        'cursă',
+        'dreapta',
+        'fugă',
+        'grabă',
+        'grăbește-te',
+        'maraton',
+        'orientate',
+        'persoană',
+        'persoană care aleargă',
+        'rapid',
+        'repede',
+        'sport',
+        'spre',
+        'vin',
+        'viteză'
     ],
     '🕺{{skin_tone}}': [
         'Dans pentru om',
         ':man_dancing:',
         ':dancing:',
-        ':man:'
+        ':man:',
+        'bărbat',
+        'bărbat care dansează',
+        'dans',
+        'dansator',
+        'elegant',
+        'femeie',
+        'festiv',
+        'flamenco',
+        'hai la dans',
+        'ritm',
+        'salsa',
+        'tango'
     ],
     '💃{{skin_tone}}': [
         'Dans feminin',
         ':woman_dancing:',
         ':dancing:',
-        ':woman:'
+        ':woman:',
+        'dans',
+        'dansatoare',
+        'dansator',
+        'elegant',
+        'femeie',
+        'festiv',
+        'flamenco',
+        'hai la dans',
+        'pasiune',
+        'persoană',
+        'ritm',
+        'salsa',
+        'tango'
     ],
     '🤺': [
         'Fenomenul Persoanei',
         ':person_fencing:',
         'Fancer',
-        ':fencing:'
+        ':fencing:',
+        'persoană care practică scrima',
+        'sabie',
+        'scrimă',
+        'scrimer',
+        'scrimeră',
+        'spadă',
+        'spadasin',
+        'sport'
     ],
     '🏆': [
         'Trofeu',
@@ -7947,14 +14969,28 @@ emojis_language[lang][8] = {
         'Campionat',
         'Câștigător',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'campion',
+        'campionii',
+        'cupă',
+        'premiu',
+        'sport',
+        'victorie'
     ],
     '🏅': [
         'Medalie sport',
         ':sports_medal:',
         ':medal:',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'aur',
+        'câștigător',
+        'învingător',
+        'medalie',
+        'medalie sportivă',
+        'performanță',
+        'premiu',
+        'sport'
     ],
     '🥇': [
         'Medalie loc 1',
@@ -7963,7 +14999,13 @@ emojis_language[lang][8] = {
         'Medalie primul loc',
         'Medalie de aur',
         ':yellow:',
-        ':gold:'
+        ':gold:',
+        'aur',
+        'locul întâi',
+        'medalie',
+        'medalie locul I',
+        'primul',
+        'primul loc'
     ],
     '🥈': [
         'Medalie Locul 2',
@@ -7973,45 +15015,71 @@ emojis_language[lang][8] = {
         'Medalie de argint',
         ':gray:',
         ':grey:',
-        ':silver:'
+        ':silver:',
+        'al doilea',
+        'argint',
+        'locul doi',
+        'medalie'
     ],
     '🥉': [
         'Medalie Locul 3',
         ':third_place_medal:',
         ':bronze_medal:',
-        'Medalie Locul 3',
         'Medalie de bronz',
         ':brown:',
-        ':bronze:'
+        ':bronze:',
+        'al treilea',
+        'bronz',
+        'locul trei',
+        'medalie',
+        'medalie locul III'
     ],
     '⚽': [
         'Fotbal',
         ':football:',
-        'Fotbal',
         ':white:',
-        ':black:'
+        ':black:',
+        'minge',
+        'minge de fotbal',
+        'sport'
     ],
     '⚾': [
         'Baseball',
         ':baseball:',
         'Softball',
-        ':white:'
+        ':white:',
+        'minge',
+        'sport'
     ],
     '🥎': [
         'Softball',
         ':softball:',
-        ':yellow:'
+        ':yellow:',
+        'baseball',
+        'mănușă',
+        'minge',
+        'oină',
+        'sport',
+        'subraț'
     ],
     '🏀': [
         'Baschet',
         ':basketball:',
         ':orange:',
-        'Baschet şi Hoop'
+        'Baschet şi Hoop',
+        'coș',
+        'minge',
+        'sport'
     ],
     '🏐': [
         'Volei',
         ':volleyball:',
-        ':white:'
+        ':white:',
+        'joc',
+        'mână',
+        'meci',
+        'minge',
+        'sport'
     ],
     '🏈': [
         'Fotbal american',
@@ -8019,7 +15087,12 @@ emojis_language[lang][8] = {
         'Fotbal',
         'Gridiron',
         'Superbowl',
-        ':brown:'
+        ':brown:',
+        'american',
+        'balon oval',
+        'minge',
+        'sport',
+        'super bowl'
     ],
     '🏉': [
         'Fotbal Rugby',
@@ -8027,7 +15100,11 @@ emojis_language[lang][8] = {
         'Fotbal',
         'Liga',
         'Ruga',
-        'Uniune'
+        'Uniune',
+        'balon oval',
+        'minge',
+        'rugby',
+        'sport'
     ],
     '🎾': [
         'Tenis',
@@ -8035,64 +15112,109 @@ emojis_language[lang][8] = {
         ':ball:',
         'Minge',
         'Rachetă',
-        'Rachetă',
-        ':yellow:'
+        ':yellow:',
+        'sport'
     ],
     '🥏': [
         'Disc zburător',
         ':flying_disk:',
-        'Frisbee'
+        'Frisbee',
+        'disc'
     ],
     '🎳': [
         'Aruncare',
         ':bowling:',
         'Fixări',
         'Teme',
-        'Zece arcuri cu pin'
+        'Zece arcuri cu pin',
+        'bilă',
+        'bowling',
+        'joc',
+        'minge',
+        'popice',
+        'sport',
+        'strike'
     ],
     '🏏': [
         'Crichet',
         ':cricket:',
         'Liliac',
-        'Minge'
+        'Minge',
+        'bâtă',
+        'joc',
+        'meci',
+        'sport'
     ],
     '🏑': [
         'Hockey câmp',
         ':field_hockey:',
         'Minge',
-        'Fixează'
+        'Fixează',
+        'câmp',
+        'crosă',
+        'gazon',
+        'hochei',
+        'hochei de câmp',
+        'meci',
+        'sport'
     ],
     '🏒': [
         'Hockey de gheață',
         ':ice_hockey:',
         'Minge',
-        'Fixează'
+        'Fixează',
+        'crosă',
+        'crosă și puc de hochei',
+        'gheață',
+        'hochei',
+        'hochei pe gheață',
+        'meci',
+        'puc',
+        'sport'
     ],
     '🥍': [
         'Lacrosse',
         ':lacrosse:',
         'Minge',
         'Fixează',
-        ':red:'
+        ':red:',
+        'băț',
+        'crosă',
+        'gol',
+        'plasă',
+        'poartă',
+        'sport'
     ],
     '🏓': [
-        'Ping Pong',
+        'Ping pong',
         ':ping_pong:',
         ':table_tennis:',
         'Tenis de masă',
         'Minge',
-        'Paddle'
+        'Paddle',
+        'joc',
+        'paletă',
+        'pingpong',
+        'sport'
     ],
     '🏸': [
         'Badminton',
         ':badminton:',
         'Shuttlecock',
-        'Rachetă'
+        'Rachetă',
+        'fluturaș',
+        'sport'
     ],
     '🥊': [
         'Mânuşi de Box',
         ':boxing_glove:',
-        ':red:'
+        ':red:',
+        'box',
+        'mănușă',
+        'mănușă de box',
+        'mănuși',
+        'pugilism',
+        'sport'
     ],
     '🥋': [
         'Arte marțiale uniforme',
@@ -8102,52 +15224,107 @@ emojis_language[lang][8] = {
         ':kung_fu:',
         'Judo',
         'Karat',
-        'Kung fu'
+        'Kung fu',
+        'arte marțiale',
+        'costum',
+        'costum arte marțiale',
+        'karate',
+        'sport',
+        'taekwondo',
+        'uniformă'
     ],
     '⛳': [
         'Steag în gură',
         ':flag_in_hole:',
         ':golf_flag:',
-        'Steagul Golf'
+        'Steagul Golf',
+        'gaură',
+        'golf',
+        'joc',
+        'sport',
+        'steag',
+        'steag în gaură la golf'
     ],
     '⛸️': [
         'Pisică de gheață',
         ':ice_skate:',
-        'Patinaj'
+        'Patinaj',
+        'gheață',
+        'patină',
+        'patină de gheață',
+        'patinaj pe gheață',
+        'patinoar'
     ],
     '🎣': [
         'Pescuit',
         ':fishing:',
         'Camp',
         'Pești',
-        'District de pescuit'
+        'District de pescuit',
+        'agrement',
+        'pește',
+        'sport',
+        'undiță'
     ],
     '🎽': [
         'Tricou care rulează',
         ':running_shirt:',
         'Unghiul',
-        'Spălare'
+        'Spălare',
+        'alergare',
+        'alergări',
+        'atletism',
+        'maiou',
+        'sport',
+        'tricou',
+        'tricou de alegare'
     ],
     '🎿': [
         'Schiță',
         ':skis:',
         'Ski',
-        'Pornire'
+        'Pornire',
+        'nea',
+        'omăt',
+        'pârtie',
+        'schi',
+        'schiuri',
+        'sport',
+        'zăpadă'
     ],
     '🛷': [
         'Luminat',
-        ':sled:'
+        ':sled:',
+        'nea',
+        'omăt',
+        'pârtie',
+        'sanie',
+        'săniuș',
+        'săniuță',
+        'zăpadă'
     ],
     '🥌': [
         'Piatră curlină',
-        ':curling_stone:'
+        ':curling_stone:',
+        'curling',
+        'joc',
+        'piatră',
+        'piatră de curling',
+        'sport'
     ],
     '🎯': [
         'Lovitură directă',
         ':direct_hit:',
         'Arcași',
         'Bullseye',
-        'Diagrame'
+        'Diagrame',
+        'aruncare',
+        'centru',
+        'darts',
+        'divertisment',
+        'fix la țintă',
+        'reușită',
+        'țintă'
     ],
     '🎱': [
         'Lot 8 Minge',
@@ -8155,7 +15332,13 @@ emojis_language[lang][8] = {
         'Minge de cos',
         'Amânător',
         'Miliarde',
-        ':black:'
+        ':black:',
+        '8',
+        'bilă',
+        'biliard',
+        'gaură',
+        'joc',
+        'opt'
     ],
     '🎮': [
         'Controler de jocuri video',
@@ -8165,21 +15348,42 @@ emojis_language[lang][8] = {
         'Playstation',
         'Xbox',
         'Gamepad',
-        'Ba U'
+        'Ba U',
+        'controller',
+        'divertisment',
+        'joc',
+        'joc video'
     ],
     '♟️': [
         'Pionul negru de șah',
         ':black_chess_pawn:',
-        ':black:'
+        ':black:',
+        'consumabil',
+        'de sacrificiu',
+        'pion de șah',
+        'șah'
     ],
     '🏹': [
         'Arc și săgeată',
         ':arch:',
-        'Arc'
+        'Arc',
+        'arc cu săgeată',
+        'arcaș',
+        'armă',
+        'instrument',
+        'săgeată',
+        'Săgetător',
+        'zodiac',
+        'zodie'
     ],
     '🥅': [
         'Obiectiv Net',
-        ':goal_net:'
+        ':goal_net:',
+        'gol',
+        'plasă',
+        'plasa porții',
+        'poartă',
+        'sport'
     ],
     '🀄': [
         'Dragon Roșu Mahjong',
@@ -8187,7 +15391,10 @@ emojis_language[lang][8] = {
         'Mahjong',
         'Mahjong Tile',
         '中',
-        'Dragonul Roșu Mahjong Tile'
+        'Dragonul Roșu Mahjong Tile',
+        'dragon roșu la mahjong',
+        'joc',
+        'roșu'
     ],
     '🎴': [
         'Carduri de redare flori',
@@ -8195,7 +15402,14 @@ emojis_language[lang][8] = {
         'Pagină de carduri',
         'Hanafuda',
         'Hwatu',
-        'Carduri de redare'
+        'Carduri de redare',
+        'carte',
+        'carte de joc japoneză pentru august',
+        'cărți de joc',
+        'cărți de joc cu flori',
+        'floare',
+        'japonia',
+        'joc'
     ]
 };
 /*travel and places*/
@@ -8204,379 +15418,819 @@ emojis_language[lang][9] = {
         'Locomotivă Steam',
         ':steam_train:',
         'Antrenare Steam',
-        'Locomotivă feroviară'
+        'Locomotivă feroviară',
+        'aburi',
+        'călătorie',
+        'cale ferată',
+        'locomotivă',
+        'motor',
+        'transport',
+        'tren',
+        'tren cu aburi'
     ],
     '🚃': [
         'Mașină feroviară',
         ':railway_car:',
         'Cale ferată',
-        'Cale ferată',
         'Transportul feroviar',
-        'Vagon feroviar'
+        'Vagon feroviar',
+        'electric',
+        'șină',
+        'tramvai',
+        'transport',
+        'troleibuz',
+        'troleu',
+        'vagon',
+        'vagon de tramvai'
     ],
     '🚄': [
         'Antrenare de mare viteză',
-        ':high_speed_train:'
+        ':high_speed_train:',
+        'cale ferată',
+        'tren',
+        'tren de mare viteză',
+        'viteză'
     ],
     '🚅': [
         'Antrenare Gloanțe',
         ':bullet_train:',
         'Shinkansen',
-        'Tren de mare viteză cu nucă glonț'
+        'Tren de mare viteză cu nucă glonț',
+        'aerodinamic',
+        'cale ferată',
+        'tren',
+        'tren de mare viteză cu vârf aerodinamic',
+        'viteză'
     ],
     '🚆': [
         'Tren',
-        ':train:'
+        ':train:',
+        'cale ferată',
+        'șine',
+        'sosire',
+        'sosit'
     ],
     '🚇': [
         'Subsol',
         ':underground:',
         'Tub',
         'Metro',
-        'metrou'
+        'metrou',
+        'călătorie',
+        'tren',
+        'tunel'
     ],
     '🚈': [
         'Cale ferată ușoară',
         ':light_rail:',
-        'Tren'
+        'Tren',
+        'cale ferată',
+        'monorai',
+        'șină',
+        'șine',
+        'sosire',
+        'sosit',
+        'tren ușor'
     ],
     '🚊': [
         'Tren',
-        ':tram:'
+        ':tram:',
+        'tramvai',
+        'transport',
+        'troleibuz',
+        'troleu'
     ],
     '🚝': [
-        'Monorail',
+        'Monorai',
         ':monorail:',
-        'Tren'
+        'Tren',
+        'monoșină',
+        'vehicul'
     ],
     '🚞': [
         'Calea ferată montană',
         ':mountain_railway:',
         'Funicular',
-        'Antreneaza si Munte'
+        'Antreneaza si Munte',
+        'călătorie',
+        'cale ferată',
+        'cale ferată montană',
+        'excursie',
+        'munte',
+        'șină montană',
+        'vagon'
     ],
     '🚋': [
         'Mașină de tren',
-        ':tram_car:'
+        ':tram_car:',
+        'autobuz',
+        'tramvai',
+        'troleibuz',
+        'troleu',
+        'vagon',
+        'vagon de tramvai'
     ],
     '🚌': [
         'Autobuz',
         ':bus:',
-        'Antrenor'
+        'Antrenor',
+        'școală',
+        'transport',
+        'vehicul'
     ],
     '🚍': [
         'Autobuz viitor',
         ':front_of_bus:',
-        'Fața autobuzului'
+        'Fața autobuzului',
+        'autobuz',
+        'autobuz care se apropie',
+        'autoturism',
+        'autovehicul',
+        'mașini',
+        'sosire',
+        'vehicul'
     ],
     '🚎': [
-        'Trolleybus',
+        'Troleibuz',
         ':trolleybus:',
-        'Autobuz Electric'
+        'Autobuz Electric',
+        'autobuz',
+        'tramvai',
+        'transport',
+        'transport în comun',
+        'troleu',
+        'vehicul'
     ],
     '🚐': [
-        'Minibus',
+        'Microbuz',
         ':minibus:',
         'Minivan',
-        'Oameni - Mover'
+        'Oameni - Mover',
+        'autobuz',
+        'condus',
+        'furgonetă',
+        'șofat',
+        'transport',
+        'vehicul'
     ],
     '🚑': [
         'Ambulanță',
-        ':ambulance:'
+        ':ambulance:',
+        'urgență',
+        'vehicul'
     ],
     '🚒': [
         'Motor de foc',
         ':fire_engine:',
         'Departamentul de incendiu',
-        'Camion cu incendiu'
+        'Camion cu incendiu',
+        'incendiu',
+        'mașină de pompieri',
+        'pompieri',
+        'vehicul'
     ],
     '🚓': [
         'Mașină de poliție',
         ':police_car:',
         'Cop Mașină',
-        'O mașină de poliție laterală'
+        'O mașină de poliție laterală',
+        'autovehicul',
+        'gardă',
+        'miliție',
+        'patrula',
+        'patrulă',
+        'poliție'
     ],
     '🚔': [
         'Mașină de poliție în curs',
         ':front_of_police_car:',
         'Frontul Casei de Poliție',
-        'Cop Mașină'
+        'Cop Mașină',
+        'autovehicul',
+        'mașină',
+        'mașină de poliție care se apropie',
+        'poliție',
+        'sosire'
     ],
     '🚕': [
         'Taxi',
         ':taxi:',
         'New York Taxi',
-        'Lateral de Taxi'
+        'Lateral de Taxi',
+        'autovehicul',
+        'mașină',
+        'taxi galben',
+        'taximetrie',
+        'taximetrist'
     ],
     '🚖': [
-        'Taxi',
+        'Taxi care se apropie',
         ':front_of_taxi:',
         'Taxi viitoare',
-        'Fața Taxi-ului'
+        'Fața Taxi-ului',
+        'apropiere',
+        'autovehicul',
+        'condus',
+        'mașină',
+        'șofat',
+        'taxi galben',
+        'taximetrie',
+        'taximetrist',
+        'uber'
     ],
     '🚗': [
-        'Automobile',
+        'Automobil',
         ':car:',
         'Mașină roșie',
         'Lateral al mașinii',
-        'Mașină'
+        'Mașină',
+        'condus',
+        'șofat',
+        'vehicul'
     ],
     '🚘': [
         'Automobile în curs',
         ':front_of_car:',
         'Mașină roșie',
-        'Fața mașinii'
+        'Fața mașinii',
+        'a conduce',
+        'automobil care se apropie',
+        'automobile',
+        'condus',
+        'mașină',
+        'mașini',
+        'șofat',
+        'sosire',
+        'vehicul'
     ],
     '🚚': [
         'Camion de livrare',
         ':lorry:',
-        'Camion'
+        'Camion',
+        'camion de marfă',
+        'condus',
+        'livrare',
+        'marfă',
+        'șofat',
+        'vehicul'
     ],
     '🚛': [
         'Lună articulată',
         ':articulated_lorry:',
-        'Camion verde'
+        'Camion verde',
+        'articulat',
+        'camion',
+        'condus',
+        'șofat',
+        'vehicul'
     ],
     '🚜': [
         'Tractor',
         ':tractor:',
-        'Ferma'
+        'Ferma',
+        'agricultură',
+        'vehicul'
     ],
     '🛻': [
         'Camion de preluare',
-        ':pickup_truck:'
+        ':pickup_truck:',
+        'automobil',
+        'camion',
+        'camionetă',
+        'mașină',
+        'mașină papuc',
+        'transport'
     ],
     '🏎️': [
         'Mașină de curse',
         ':racing_car:',
         'F1',
         'Formula Unu',
-        'Mașină de cursă'
+        'Mașină de cursă',
+        'cursă',
+        'curse',
+        'întrecere',
+        'mașină'
     ],
     '🏍️': [
         'Motocicletă',
         ':motorbike:',
-        'Motocicletă'
+        'curse',
+        'motor',
+        'transport'
     ],
     '🛵': [
         'Trotinetă auto',
         ':motor_scooter:',
         'Vespa',
         'Motocicletă',
-        'Motocicletă'
+        'motor',
+        'motoretă',
+        'motoscuter',
+        'scooter',
+        'scuter'
     ],
     '🛺': [
-        'Auto Rickshaw',
+        'Autoricșă',
         ':auto_rickshaw:',
-        'Tuk Tuk'
+        'Tuk Tuk',
+        'transport'
     ],
     '🚲': [
         'Bicicletă',
         ':bike:',
-        'Bicicletă'
+        'biclă',
+        'ciclism',
+        'ciclist',
+        'spinning',
+        'vehicul'
     ],
     '🛴': [
         'Dă afară trotineta',
-        ':kick_scooter:'
+        ':kick_scooter:',
+        'scooter',
+        'scuter',
+        'trotinetă'
     ],
     '⛵': [
         'Barca de escale',
         ':sailboat:',
         'Dinghy',
-        'Iaht'
+        'Iaht',
+        'barcă',
+        'barcă cu pânze',
+        'navigație',
+        'pânze',
+        'stațiune',
+        'yacht'
     ],
     '🚤': [
         'Barcă de viteză',
         ':speedboat:',
         'Motorbarcă',
-        'Bandă'
+        'Bandă',
+        'barcă',
+        'barcă cu motor',
+        'călătorie',
+        'iaht',
+        'lac',
+        'lux',
+        'miliardar',
+        'milionar',
+        'motor',
+        'șalupă',
+        'vară',
+        'viteză'
     ],
     '🛳️': [
         'Navă de pasageri',
-        ':passenger_ship:'
+        ':passenger_ship:',
+        'croazieră',
+        'navă',
+        'pasageri',
+        'vapor',
+        'vas de pasageri'
     ],
     '⛴️': [
         'Fericire',
-        ':ferry:'
+        ':ferry:',
+        'ambarcațiune',
+        'feribot',
+        'navă',
+        'pasageri',
+        'transport',
+        'vapor'
     ],
     '🛥️': [
         'Barcă cu motor',
-        ':motor_boat:'
+        ':motor_boat:',
+        'barcă',
+        'iaht',
+        'motonavă',
+        'motor',
+        'șalupă',
+        'vapor',
+        'viteză'
     ],
     '🚢': [
         'Navă de croazieră',
-        ':cruise_ship:'
+        ':cruise_ship:',
+        'călătorie',
+        'maritim',
+        'navă',
+        'naval',
+        'navigație',
+        'pasageri',
+        'vapor',
+        'vas'
     ],
     '✈️': [
         'Avion',
         ':airplane:',
-        'Aeroplane'
+        'Aeroplane',
+        'aeronavă',
+        'călătorie',
+        'voiaj',
+        'zbor'
+    ],
+    '🌁': [
+        'Încețoșat',
+        ':foggy:',
+        'Travel',
+        'fog',
+        'ceață',
+        'meteo',
+        'vreme'
+    ],
+    '🌉': [
+        'Pod luminat noaptea',
+        ':bridge_at_night:',
+        'Travel',
+        'at',
+        'bridge',
+        'night',
+        'lumină',
+        'noapte',
+        'pod'
+    ],
+    '🚙': [
+        'Vehicul recreațional',
+        ':sport_utility_vehicle:',
+        'Travel',
+        'SUV',
+        'car',
+        'drive',
+        'recreational',
+        'sport',
+        'sportutility',
+        'utility',
+        'vehicle',
+        'călătorie',
+        'călătorii',
+        'jeep',
+        'mașină',
+        'vacanță',
+        'vehicul'
     ],
     '🛩️': [
         'Avion mic',
         ':small_airplane:',
-        'Avion mic'
+        'aeronavă mică',
+        'avion',
+        'avion de mici dimensiuni',
+        'ușor'
     ],
     '🚁': [
         'Elicopter',
-        ':helicopter:'
+        ':helicopter:',
+        'călătorie',
+        'elice',
+        'vehicul',
+        'zbor'
     ],
     '🚟': [
         'Suspensie feroviară',
-        ':suspension_railway:'
+        ':suspension_railway:',
+        'cabluri',
+        'cale ferată',
+        'cale ferată suspendată',
+        'șine'
     ],
     '🚠': [
         'Cablu de munte',
-        ':mountain_cableway:'
+        ':mountain_cableway:',
+        'cablu',
+        'gondolă',
+        'munte',
+        'schi',
+        'telecabină montană',
+        'telegondolă',
+        'transport'
     ],
     '🚡': [
         'Tramvai Aerial',
         ':aerial_tramway:',
         'Mașină de cablu',
         'Gondola',
-        'Calea'
+        'Calea',
+        'cablu',
+        'gondolă',
+        'telecabină',
+        'telegondolă',
+        'tramvai aerian',
+        'transport'
     ],
     '🛰️': [
         'Satelit',
-        ':satellite:'
+        ':satellite:',
+        'cosmos',
+        'spațiu'
     ],
     '🚀': [
         'Rachetă',
         ':rocket:',
-        'Shuttle Spațiu'
+        'Shuttle Spațiu',
+        'călătorie',
+        'cosmos',
+        'lansare',
+        'rachete',
+        'spațiu'
     ],
     '🛸': [
         'Fotbal zburător',
         ':flying_saucer:',
-        'OZM'
+        'OZM',
+        'extratereștrii',
+        'extraterestru',
+        'farfurie zburătoare',
+        'OZN'
     ],
     '🚉': [
         'Stație de tren',
         ':train_station:',
-        'Platforma de tren'
+        'Platforma de tren',
+        'cale ferată',
+        'gară',
+        'haltă',
+        'stație',
+        'tren'
     ],
     '🚏': [
         'Stop autobuz',
-        ':bus_stop:'
+        ':bus_stop:',
+        'autobuz',
+        'oprire',
+        'stație de autobuz'
     ],
     '🛣️': [
         'Autostradă',
         ':motorway:',
         'Drumuri',
-        'Autostradă',
-        'Interstat'
+        'Interstat',
+        'autovehicule',
+        'drum',
+        'șosea'
     ],
     '🛤️': [
         'Urmărire cale ferată',
-        ':railway_track:'
+        ':railway_track:',
+        'cale ferată',
+        'șină',
+        'șine',
+        'șine de tren',
+        'tren'
     ],
     '🛫': [
         'Plecare avion',
         ':airplane_departure:',
-        'Dezactivare'
+        'Dezactivare',
+        'aeronavă',
+        'avion',
+        'călătorie',
+        'check in',
+        'check-in',
+        'decolare',
+        'îmbarcare',
+        'plecare',
+        'plecări'
     ],
     '🛬': [
         'Sosirea avioanelor',
         ':airplane_arrival:',
         'Acoperire avion',
-        'Aterizare'
+        'Aterizare',
+        'aeronavă',
+        'avion',
+        'pistă',
+        'sosire',
+        'sosiri'
     ],
     '🗾': [
         'Harta Japoniei',
-        ':map_of_japan:'
+        ':map_of_japan:',
+        'hartă',
+        'japonia'
     ],
     '⛰️': [
         'Munte',
-        ':mountain:'
+        ':mountain:',
+        'masiv',
+        'pisc',
+        'stâncă',
+        'vârf'
+    ],
+    '🛘': [
+        'Alunecare de teren',
+        ':landslide:',
+        'avalanche',
+        'danger',
+        'disaster',
+        'earthquake',
+        'mountain',
+        'mudslide',
+        'rocks',
+        'avalanșă',
+        'căderi de pietre',
+        'cutremur',
+        'dezastru',
+        'munte',
+        'pericol',
+        'stânci'
     ],
     '🏔️': [
         'Muntele cu zăpadă tăiat',
-        ':snow_capped_mountain:'
+        ':snow_capped_mountain:',
+        'culme',
+        'frig',
+        'munte',
+        'vârf',
+        'vârf de munte înzăpezit',
+        'vârf înzăpezit',
+        'versant',
+        'zăpadă'
     ],
     '🌋': [
         'Vulcan',
-        ':volcano:'
+        ':volcano:',
+        'erupție',
+        'lavă',
+        'munte',
+        'natură'
     ],
     '🗻': [
         'Montare Fuji',
         ':mount_fuji:',
-        'Fuji-san'
+        'Fuji-san',
+        'fuji',
+        'munte',
+        'muntele fuji',
+        'natură'
     ],
     '🏕️': [
         'Campare',
         ':camping:',
-        'Tabără'
+        'Tabără',
+        'a merge cu cortul',
+        'camping',
+        'cort',
+        'la cort'
     ],
     '🏖️': [
         'Plajă cu Umbrella',
-        ':beach_with_umbrella:'
+        ':beach_with_umbrella:',
+        'apă',
+        'plajă',
+        'umbrelă',
+        'umbrelă pe plajă'
     ],
     '🏜️': [
-        'Desert',
-        ':desert:'
+        'Deșert',
+        ':desert:',
+        'nisip'
     ],
     '🏝️': [
         'Insula deşertului',
-        ':desert_island:'
+        ':desert_island:',
+        'deșert',
+        'insulă',
+        'insulă pustie',
+        'pustiu'
     ],
     '🏞️': [
         'Parcul național',
-        ':national_park:'
+        ':national_park:',
+        'parc',
+        'parc național',
+        'rezervație',
+        'rezervație naturală'
     ],
     '🏟️': [
         'Stadion',
         ':stadium:',
         'Bunicuri',
-        'Stadionul sportiv'
+        'Stadionul sportiv',
+        'arenă',
+        'public',
+        'sport'
     ],
     '🏛️': [
         'Clădire clasică',
         ':classical_building:',
         'Greacă',
-        'Roma'
+        'Roma',
+        'antic',
+        'arhitectură',
+        'clădire',
+        'clasic',
+        'stil'
     ],
     '🏗️': [
         'Construcții de clădiri',
         ':building_construction:',
-        'Macara'
+        'Macara',
+        'clădire',
+        'clădire în construcție',
+        'construcție',
+        'șantier'
+    ],
+    '🧱': [
+        'Cărămidă',
+        ':brick:',
+        'Construction',
+        'bricks',
+        'clay',
+        'mortar',
+        'wall',
+        'argilă',
+        'cărămizi',
+        'perete',
+        'zid',
+        'zidărie'
     ],
     '🏘️': [
         'Clădiri de case',
         ':houses_building:',
-        'Grup de camere'
+        'Grup de camere',
+        'cartier de case',
+        'casă',
+        'case',
+        'construcție'
     ],
     '🏚️': [
         'Clădirea clădirii Derelict',
         ':old_house:',
         'Casă abandonată',
         'Casă veche',
-        'Casă haunată'
+        'Casă haunată',
+        'abandon',
+        'abandonată',
+        'casă',
+        'casă părăsită',
+        'părăsit'
     ],
     '🏠': [
         'Acasă',
         ':home:',
-        'Clădirea casei'
+        'Clădirea casei',
+        'casă',
+        'casă dulce casă',
+        'casă la țară',
+        'casă pe pământ',
+        'clădire',
+        'locuință',
+        'suburbie'
     ],
     '🏡': [
         'Casă cu grădină',
         ':house_with_garden:',
-        'Casă și copaci'
+        'Casă și copaci',
+        'acasă',
+        'casă',
+        'casă cu curte',
+        'casă dulce casă',
+        'casă la țară',
+        'clădire',
+        'grădină',
+        'locuință',
+        'suburbie',
+        'verdeață'
     ],
     '🏢': [
         'Clădire birouri',
         ':office_building:',
         'Clădire oraș',
-        'Clădire high-Rise'
+        'Clădire high-Rise',
+        'birouri',
+        'bloc',
+        'bloc de birouri',
+        'clădire',
+        'clădire de birouri',
+        'corporatiști',
+        'job',
+        'muncă',
+        'office',
+        'slujbă'
     ],
     '🏣': [
         'Oficiul Postal Japonez',
         ':japanese_post_office:',
-        'Semn poștal japonez'
+        'Semn poștal japonez',
+        'clădire',
+        'japonez',
+        'japonia',
+        'oficiu poștal japonez',
+        'poștă',
+        'poștă japoneză'
     ],
     '🏤': [
         'Oficiul Poștal',
         ':european_post_office:',
-        'Oficiul Poștal European'
+        'Oficiul Poștal European',
+        'clădire',
+        'europa',
+        'european',
+        'oficiu poștal',
+        'poștă'
     ],
     '🏥': [
         'Spital',
@@ -8586,7 +16240,12 @@ emojis_language[lang][9] = {
         'Camera de urgenţă',
         'Accident și urgență',
         'Crucea Roșie',
-        'Medicală'
+        'Medicală',
+        'clădire',
+        'doctor',
+        'medic',
+        'medicină',
+        'sănătate'
     ],
     '🏦': [
         'Bancă',
@@ -8594,18 +16253,24 @@ emojis_language[lang][9] = {
         'BK',
         'Bakkureru',
         'Sucursala băncii',
-        'Bakkureru'
+        'clădire'
     ],
     '🏨': [
         'Hotel',
         ':hotel:',
         'Cazare',
-        'O clădire'
+        'O clădire',
+        'clădire'
     ],
     '🏩': [
         'Iubire Hotel',
         ':love_hotel:',
-        'Iubire Hotel pentru Inimă'
+        'Iubire Hotel pentru Inimă',
+        'cazare',
+        'clădire',
+        'hotel',
+        'hotel de dragoste',
+        'iubire'
     ],
     '🏪': [
         'Magazin convenabil',
@@ -8613,19 +16278,38 @@ emojis_language[lang][9] = {
         'Magazin 24 ore',
         '7-11',
         'Magazin de colțuri',
-        'Kwik-E-Mart'
+        'Kwik-E-Mart',
+        '24',
+        '24 de ore',
+        'clădire',
+        'magazin',
+        'mic magazin de cartier',
+        'mixt',
+        'non-stop',
+        'nonstop',
+        'program nonstop',
+        'supermarket'
     ],
     '🏫': [
         'Școală',
         ':school:',
         'Turn cu ceas',
-        'Mijloc Elementar'
+        'Mijloc Elementar',
+        'clădire',
+        'educație',
+        'învățământ'
     ],
     '🏬': [
         'Magazin departament',
         ':department_store:',
         'Centru de cumpărături',
-        'Magazin'
+        'Magazin',
+        'clădire',
+        'etaj',
+        'magazin general',
+        'mare',
+        'raioane',
+        'universal'
     ],
     '🏭': [
         'Fabrică',
@@ -8633,117 +16317,230 @@ emojis_language[lang][9] = {
         'Industriale',
         'Industrie',
         'Poluare',
-        'Smog'
+        'Smog',
+        'clădire',
+        'producție',
+        'uzină'
     ],
     '🏯': [
         'Castel Japonez',
         ':japanese_castle:',
-        'Fortăreață'
+        'Fortăreață',
+        'castel',
+        'clădire',
+        'japonez',
+        'japonia'
     ],
     '🏰': [
         'Castelul European',
         ':european_castle:',
-        'Turrets'
+        'Turrets',
+        'castel',
+        'clădire',
+        'europa',
+        'european'
     ],
     '💒': [
         'Inimă Biserică',
         ':church_heart:',
         'Nuntă Biserică',
-        'Căsătorie'
+        'Căsătorie',
+        'biserică',
+        'capelă',
+        'ceremonie nupțială',
+        'inimă',
+        'nuntă',
+        'religie',
+        'romantic'
     ],
     '🗼': [
         'Turnul Tokyo',
         ':tokyo_tower:',
         'Turnul Eiffel',
-        'Turn roșu'
+        'Turn roșu',
+        'tokio',
+        'Tokyo',
+        'turn',
+        'turnul Tokio'
     ],
     '🗽': [
         'Statuia Libertății',
         ':statue_of_liberty:',
-        'New York'
+        'New York',
+        'libertate',
+        'ny',
+        'nyc',
+        'statuie'
     ],
     '⛪': [
         'Clădire Biserică',
         ':church_building:',
-        'Crucea'
+        'Crucea',
+        'binecuvântare',
+        'biserică',
+        'capelă',
+        'clădire',
+        'creștin',
+        'creștinism',
+        'cruce',
+        'religie',
+        'rugăciune'
     ],
     '🕌': [
         'Moschee',
         ':mosque:',
         'Acoperiș Domed',
-        'Minaret'
+        'Minaret',
+        'cult',
+        'islam',
+        'masjid',
+        'musulman',
+        'religie'
     ],
     '🛕': [
         'Templu Hindu',
-        ':hindu_temple:'
+        ':hindu_temple:',
+        'clădire',
+        'hinduism',
+        'hindus',
+        'templu'
     ],
     '🕍': [
-        'Synagogue',
+        'Sinagogă',
         ':synagogue:',
         'Evreiesc',
         'Synagog',
-        'Templu'
+        'Templu',
+        'cult',
+        'evreu',
+        'iudaism',
+        'iudeic',
+        'religie'
     ],
     '⛩️': [
         'Strălucire strălucitoare',
         ':shinto_shrine:',
-        'Kami-no-mich'
+        'Kami-no-mich',
+        'altar',
+        'cult',
+        'religie',
+        'sanctuar',
+        'shinto',
+        'templu'
     ],
     '🕋': [
-        'Kaaba',
+        'Lăcaș de cult islamic kaaba',
         ':kaaba:',
-        'Mecca'
+        'Mecca',
+        'cult',
+        'hajj',
+        'islam',
+        'kaaba',
+        'musulman',
+        'religie',
+        'umrah'
     ],
     '🏙️': [
-        'Cityscape',
-        ':cityscape:'
+        'Peisaj urban',
+        ':cityscape:',
+        'clădiri',
+        'oraș',
+        'orizont',
+        'orizont citadin',
+        'zgârie-nori'
     ],
     '⛱️': [
         'Umbrela pe pământ',
         ':beach_umbrella:',
-        'Umbrelă pe plajă'
+        'Umbrelă pe plajă',
+        'ploaie',
+        'soare',
+        'umbrelă',
+        'umbrelă pe sol'
     ],
     '🌄': [
         'Răsărit peste munți',
         ':sunrise_over_mountains:',
         'Dimineața',
-        'Răsărit'
+        'Răsărit',
+        'dimineață',
+        'munte',
+        'munți',
+        'răsărit după munți',
+        'soare'
     ],
     '🌅': [
         'Răsărit',
         ':sunrise:',
         ':sunset:',
-        'Amortizor'
+        'Amortizor',
+        'dimineață',
+        'natură',
+        'soare'
     ],
     '🌆': [
         'Cityscape la Dusk',
         ':cityscape_at_dusk:',
         'Oras Cer Portocaliu',
-        'Oraș Dusk'
+        'Oraș Dusk',
+        'apus',
+        'clădire',
+        'clădiri',
+        'înserare',
+        'oraș',
+        'panoramă urbană la apus',
+        'peisaj urban la apus',
+        'seară',
+        'soare',
+        'zgârie-nori'
     ],
     '🌇': [
         'Sunset peste clădiri',
         ':sunset_over_buildings:',
-        'Sunet oraș'
+        'Sunet oraș',
+        'amurg',
+        'apus',
+        'clădire',
+        'clădiri',
+        'crepuscul',
+        'înserare',
+        'soare'
     ],
     '🌃': [
         'Noapte cu stele',
         ':night_with_stars:',
         'Oraș noaptea',
-        'Noapte înstelată'
+        'Noapte înstelată',
+        'noapte',
+        'oraș',
+        'stele'
     ],
     '🗿': [
-        'Moai',
+        'Statuie moai',
         ':moai:',
         'Statuie Insula Paştelui',
         'Călăreț de oameni',
-        'Statuie Moyai'
+        'Statuie Moyai',
+        'călătorie',
+        'față',
+        'față de piatră',
+        'insula paștelui',
+        'statuie',
+        'voiaj'
     ],
     '🌠': [
         'Steaua de tragere',
         ':shooting_star:',
         'Când îți dorești după o stea',
-        'Meteoroid'
+        'Meteoroid',
+        'cădere',
+        'cer',
+        'cometă',
+        'meteor',
+        'noapte',
+        'spațiu',
+        'stea',
+        'stea căzătoare'
     ],
     '🌌': [
         'Calea lăptoasă',
@@ -8752,7 +16549,9 @@ emojis_language[lang][9] = {
         'Cer de noapte',
         'Spațiu',
         'Stele',
-        'Univers'
+        'Univers',
+        'calea lactee',
+        'constelație'
     ],
     '🎑': [
         'Ceremonia de vizualizare a lunii',
@@ -8760,23 +16559,41 @@ emojis_language[lang][9] = {
         'Iarbe, Găluște și Lună',
         'Culege Luna',
         'Festivalul Mid-Autumn',
-        'Tsukimi'
+        'Tsukimi',
+        'ceremonia lunii',
+        'ceremonie',
+        'lună',
+        'sărbătoare'
     ],
     '🛖': [
         'Colibă',
-        ':hut:'
+        ':hut:',
+        'adăpost',
+        'casă',
+        'căsuță',
+        'cocioabă',
+        'iurtă',
+        'loc'
     ],
     '🎢': [
         'Coaster Roller',
         ':roller_coaster:',
         'Rollercoaster',
-        'Parc tematic'
+        'Parc tematic',
+        'adrenalină',
+        'montagne russe',
+        'parc de distracție',
+        'parc de distracții'
     ],
     '🛝': [
-        'Playground Slide',
+        'Tobogan pentru joacă',
         ':playground_slide:',
         'Copil',
-        'Copii'
+        'Copii',
+        'joacă',
+        'parc de distracții',
+        'parc tematic',
+        'tobogan'
     ]
 };
 /*technologies (smartphones, laptops, etc.) and office*/
@@ -8785,69 +16602,134 @@ emojis_language[lang][10] = {
         'Vizionează',
         ':watch:',
         'Temporizare',
-        'Vizionare Apple'
+        'Vizionare Apple',
+        'ceas',
+        'ceas de mână',
+        'timp'
     ],
     '⏰': [
         'Ceas de alarmă',
-        ':alarm_clock:'
+        ':alarm_clock:',
+        'alarmă',
+        'așteptare',
+        'ceas',
+        'ceas deșteptător',
+        'oră',
+        'târziu'
     ],
     '⏱️': [
         'Cronometru',
-        ':stopwatch:'
+        ':stopwatch:',
+        'ceas',
+        'oră',
+        'timp'
     ],
     '⏲️': [
         'Ceas cronometru',
-        ':timer_clock:'
+        ':timer_clock:',
+        'ceas',
+        'cronometru',
+        'temporizator'
     ],
     '🕰️': [
         'Ceas Mantelpiece',
-        ':mantelpiece_clock:'
+        ':mantelpiece_clock:',
+        'ceas',
+        'ceas de șemineu',
+        'ceas pentru etajeră',
+        'oră',
+        'timp'
     ],
     '🧭': [
         'Busolă',
-        ':compass:'
+        ':compass:',
+        'compas',
+        'direcție',
+        'magnetic',
+        'navigație',
+        'orientare',
+        'pol'
     ],
     '🕹️': [
         'Joystick',
-        ':joystick:'
+        ':joystick:',
+        'joc',
+        'manetă',
+        'video'
     ],
     '🎙️': [
         'Microfon Studio',
-        ':studio_microphone:'
+        ':studio_microphone:',
+        'microfon',
+        'microfon de studio',
+        'muzică',
+        'studio'
     ],
     '🎚️': [
         'Slider nivel',
-        ':level_slider:'
+        ':level_slider:',
+        'ajustare',
+        'ajustare volum',
+        'glisor',
+        'glisor de nivel',
+        'muzică',
+        'nivel'
     ],
     '🎛️': [
         'Butoane de control',
-        ':control_knobs:'
+        ':control_knobs:',
+        'butoane',
+        'butoane de volum',
+        'muzică',
+        'reglaj',
+        'reglare'
     ],
     '📻': [
         'Radio',
         ':radio:',
         'Radio digital',
-        'Wireless'
+        'Wireless',
+        'divertisment',
+        'tbt',
+        'video'
     ],
     '📱': [
         'Telefon mobil',
         ':mobile_phone:',
         'Smartphone',
         'iPhone',
-        'Telefon mobil',
-        'Device'
+        'Device',
+        'celular',
+        'comunicare',
+        'dispozitiv',
+        'mobil',
+        'mobilitate',
+        'telefon'
     ],
     '📲': [
         'Telefon mobil cu săgeată dreapta la stânga',
         ':phone_call:',
         'Apel telefonic',
-        'Punct la telefon'
+        'Punct la telefon',
+        'celular',
+        'comunicare',
+        'dispozitiv',
+        'mobil',
+        'primire',
+        'primit',
+        'recepție',
+        'recepționa',
+        'săgeată',
+        'telefon',
+        'telefon mobil cu săgeată'
     ],
     '☎️': [
         'Telefon Negru',
         ':rotary_phone:',
         'Telefon rotativ',
-        ':red:'
+        ':red:',
+        'fix',
+        'telefon'
     ],
     '📞': [
         'Receptor Telefon',
@@ -8855,35 +16737,51 @@ emojis_language[lang][10] = {
         'Handset',
         'Telefon',
         ':black:',
-        'Device'
+        'Device',
+        'comunicare',
+        'receptor',
+        'receptor de telefon',
+        'voip'
     ],
     '📟': [
         'Pager',
         ':pager:',
         'Bip',
-        'Somn'
+        'Somn',
+        'comunicare',
+        'dispozitiv'
     ],
     '📠': [
         'Mașina de fax',
         ':fax_machine:',
         'Facsimile',
-        'Fax'
+        'Fax',
+        'comunicare',
+        'dispozitiv',
+        'echipament fax'
     ],
     '🔋': [
         'Baterie',
         ':battery:',
         'Baterie AA',
-        'Baterie telefon'
+        'Baterie telefon',
+        'energie'
     ],
     '🔌': [
         'Plug Electric',
         ':power_cable:',
         'AC Adaptor',
         'Cablu de putere',
-        'Plug de alimentare'
+        'Plug de alimentare',
+        'electric',
+        'electricitate',
+        'fișă',
+        'fișă electrică',
+        'priză',
+        'ștecher'
     ],
     '💻': [
-        'Laptop',
+        'Computer laptop',
         ':laptop:',
         ':computer:',
         'Notebook',
@@ -8891,7 +16789,13 @@ emojis_language[lang][10] = {
         'PC',
         'MacBook',
         'Surface',
-        'Device'
+        'Device',
+        'birou',
+        'calculator',
+        'computer',
+        'computer personal',
+        'laptop',
+        'portabil'
     ],
     '🖥️': [
         'Calculator desktop',
@@ -8899,26 +16803,51 @@ emojis_language[lang][10] = {
         ':computer:',
         'iMac',
         'PC',
-        'Device'
+        'Device',
+        'birou',
+        'calculator',
+        'computer',
+        'computer de birou',
+        'desktop',
+        'monitor'
     ],
     '🖨️': [
         'Imprimantă',
         ':printer:',
-        'Device'
+        'Device',
+        'calculator',
+        'computer',
+        'imprimare',
+        'printa',
+        'printer',
+        'tipărire'
     ],
     '⌨️': [
-        'Computer Keyboard',
+        'Tastatură',
         ':keyboard:',
-        ':computer_keyboard:'
+        ':computer_keyboard:',
+        'calculator',
+        'computer',
+        'taste'
     ],
     '🖱️': [
         'Șoricel computer',
         ':computer_mouse:',
-        'Șoricel Trei Butoane'
+        'Șoricel Trei Butoane',
+        'calculator',
+        'computer',
+        'dispozitiv',
+        'maus',
+        'mouse',
+        'periferic'
     ],
     '🖲️': [
         'Trackball',
-        ':trackball:'
+        ':trackball:',
+        'calculator',
+        'computer',
+        'dispozitiv',
+        'periferic'
     ],
     '💽': [
         'Disc de calculator',
@@ -8927,59 +16856,132 @@ emojis_language[lang][10] = {
         'CD',
         'DVD',
         'Blu-ray',
-        'BD'
+        'BD',
+        'calculator',
+        'computer',
+        'date',
+        'disc',
+        'disc de computer',
+        'optic',
+        'stocare',
+        'unitate optică'
     ],
     '💾': [
         'Disc floppy',
         ':floppy_disk:',
         '3,5′ disc',
-        'Disc'
+        'Disc',
+        'calculator',
+        'computer',
+        'dischetă',
+        'floppy',
+        'floppy disk',
+        'stocare'
     ],
     '💿': [
         'Disc optic',
         ':cd:',
         'CD',
         'CD-ROM',
-        'Disc compact'
+        'Disc compact',
+        'blu-ray',
+        'calculator',
+        'compact',
+        'computer',
+        'date',
+        'disc',
+        'dvd',
+        'optic',
+        'unitate optică'
     ],
     '📀': [
-        'DVD',
+        'Dvd',
         'DVD-ROM',
         ':dvd:',
-        'DVD video'
+        'DVD video',
+        'blu-ray',
+        'calculator',
+        'cd',
+        'computer',
+        'disc',
+        'optic'
     ],
     '🎥': [
         'Cameră de film',
         ':movie_camera:',
-        'Cameră de film',
         'Hollywood',
-        'Film'
+        'Film',
+        'a filma',
+        'aparat de filmat',
+        'bollywood',
+        'cameră',
+        'cameră video profesională',
+        'cameră video profesionistă',
+        'cinema',
+        'filmare',
+        'înregistrare'
     ],
     '🎞️': [
         'Cadre de film',
-        ':film_frames:'
+        ':film_frames:',
+        'cadre',
+        'cinema',
+        'cinematograf',
+        'clișeu',
+        'film',
+        'negative de film',
+        'peliculă',
+        'peliculă de film',
+        'rolă de film'
     ],
     '📽️': [
         'Proiector de film',
-        ':film_projector:'
+        ':film_projector:',
+        'cinema',
+        'cinematograf',
+        'film',
+        'imagini',
+        'proiector',
+        'video'
     ],
     '📺': [
         'Televiziune',
         ':tv:',
-        'Televizor'
+        'Televizor',
+        'tv',
+        'video'
     ],
     '📷': [
         'Camera digitală',
-        ':digital_camera:'
+        ':digital_camera:',
+        'aparat de fotografiat',
+        'călătorie',
+        'cameră',
+        'cameră foto',
+        'excursie',
+        'fotografie',
+        'poză',
+        'selfie',
+        'video'
     ],
     '📸': [
         'Cameră foto cu flash',
-        ':camera_flash:'
+        ':camera_flash:',
+        'aparat de fotografiat',
+        'bliț',
+        'cameră',
+        'cameră foto cu bliț',
+        'fotografie',
+        'video'
     ],
     '📹': [
         'Cameră video',
         ':video_camera:',
-        'Camcorder'
+        'Camcorder',
+        'amator',
+        'cameră',
+        'filmare',
+        'video'
     ],
     '📼': [
         'Video',
@@ -8987,7 +16989,9 @@ emojis_language[lang][10] = {
         'VHS',
         'RCV',
         'Captură video',
-        'Video'
+        'casetă',
+        'modă veche',
+        'vintage'
     ],
     '💳': [
         'Card de Credit',
@@ -8997,97 +17001,213 @@ emojis_language[lang][10] = {
         'Diners Club',
         'American Express',
         'Mastercard',
-        'Card VISA'
+        'Card VISA',
+        'bancă',
+        'bani',
+        'card',
+        'card bancar',
+        'cash',
+        'credit',
+        'numerar',
+        'plată',
+        'plătit',
+        'taxă'
     ],
     '📧': [
         'E-mail',
         ':email:',
-        'E-mail'
+        'corespondență',
+        'electronic',
+        'email',
+        'mail',
+        'mesaj',
+        'plic',
+        'scrisoare'
     ],
     '📨': [
         'Plic de Intrare',
         ':incoming_envelope:',
         'Plic cu linii',
-        'Plic Rapid'
+        'Plic Rapid',
+        'e-mail',
+        'email',
+        'mail',
+        'mesaj',
+        'plic',
+        'poștă',
+        'primit',
+        'recepționat',
+        'scrisoare',
+        'sosire',
+        'trimis',
+        'trimit',
+        'vine'
     ],
     '📩': [
         'Plic cu săgeată descendentă deasupra',
         ':insert_in_envelope:',
         'Plic Săgeată jos',
-        'Inserare in Plic'
+        'Inserare in Plic',
+        'comunicare',
+        'e-mail',
+        'email',
+        'expediat',
+        'jos',
+        'mail',
+        'mesaj',
+        'plecare',
+        'plic',
+        'plic cu săgeată',
+        'poștă',
+        'primit',
+        'recepționat',
+        'săgeată',
+        'scrisoare',
+        'trimis'
     ],
     '📤': [
         'Tavă de expediere',
-        ':outbox_tray:'
+        ':outbox_tray:',
+        'corespondență',
+        'cutie',
+        'cutie poștală',
+        'e-mail',
+        'email',
+        'expediere',
+        'mail',
+        'mesaj',
+        'scrisoare',
+        'tavă',
+        'tăviță de ieșire',
+        'trimise',
+        'trimitere'
     ],
     '📥': [
         'Tavă Inbox',
-        ':inbox_tray:'
+        ':inbox_tray:',
+        'corespondență',
+        'cutie',
+        'cutie poștală',
+        'e-mail',
+        'email',
+        'inbox',
+        'inbox gol',
+        'inbox zero',
+        'mesaj',
+        'primire',
+        'recepționare',
+        'scrisoare',
+        'tăviță de intrare'
     ],
     '📮': [
-        'Postbox',
-        ':postbox:'
+        'Cutie poștală',
+        ':postbox:',
+        'corespondență',
+        'poștă'
     ],
     '📁': [
         'Dosar fișier',
         ':file_folder:',
         'Dosar',
         'Director',
-        'Folder Fișiere Închis'
+        'Folder Fișiere Închis',
+        'dosar cu fișiere',
+        'dosar de arhivare',
+        'fișier',
+        'fișiere'
     ],
     '📂': [
         'Deschide directorul de fișiere',
         ':open_file_folder:',
-        'Director'
+        'Director',
+        'deschis',
+        'dosar',
+        'dosar cu fișiere deschis',
+        'dosar de arhivare deschis',
+        'fișier',
+        'fișiere'
     ],
     '🗂️': [
         'Dividende Indice Card',
-        ':card_index_dividers:'
+        ':card_index_dividers:',
+        'dosare',
+        'index',
+        'organizare',
+        'separatoare',
+        'separatoare de dosare'
     ],
     '📅': [
         'Calendar',
         ':calendar:',
         '17 iulie',
-        'Ziua Mondială Emoji'
+        'Ziua Mondială Emoji',
+        'dată'
     ],
     '🗓️': [
         'Tastatură Calendar Spiral',
-        ':spiral_calendar_pad:'
+        ':spiral_calendar_pad:',
+        'calendar',
+        'calendar cu spirală',
+        'spirală'
     ],
     '📆': [
         'Calendar dezactivat',
         ':day_calendar:',
         'Calendar de zile',
-        'Calendar de birou'
+        'Calendar de birou',
+        'calendar',
+        'calendar cu file detașabile'
     ],
     '📈': [
         'Grafic Creștere',
         ':increasing_chart:',
         'Grafic pozitiv',
         'Grafic punctaj sus',
-        'Grafic cu tendințe în sus'
+        'Grafic cu tendințe în sus',
+        'creștere',
+        'date',
+        'diagramă',
+        'grafic ascendent',
+        'tendință'
     ],
     '📉': [
         'Decriptare diagramă',
         ':decreasing_chart:',
         'Grafic negativ',
         'Grafic punctaj jos',
-        'Grafic cu tendinţe descendente'
+        'Grafic cu tendinţe descendente',
+        'curbă negativă',
+        'diagramă',
+        'grafic descendent',
+        'scădere',
+        'tendință'
     ],
     '📊': [
         'Bară Grafic',
         ':bar_chart:',
-        'Grafic bare'
+        'Grafic bare',
+        'bare',
+        'coloane',
+        'diagramă',
+        'diagramă cu bare',
+        'grafic'
     ],
     '📌': [
-        'Pushpin',
+        'Piuneză',
         ':pushpin:',
         'Thumb Tack',
-        ':red:'
+        ':red:',
+        'ac',
+        'colaj',
+        'fixare',
+        'pioneză'
     ],
     '📋': [
-        'Clipboard',
-        ':clipboard:'
+        'Planșetă',
+        ':clipboard:',
+        'listă cu lucruri de făcut',
+        'listă cu notițe',
+        'notițe'
     ],
     '📍': [
         'Rotund Pushpin',
@@ -9096,26 +17216,55 @@ emojis_language[lang][10] = {
         'Fixare hartă',
         'Fixează',
         'Pin roșu',
-        ':red:'
+        ':red:',
+        'ac cu gămălie',
+        'ac cu gămălie rotundă',
+        'bold',
+        'hartă',
+        'indicator',
+        'locație',
+        'pin',
+        'piuneză'
     ],
     '📎': [
         'Hârtie',
         ':paperclip:',
-        'Clipire'
+        'Clipire',
+        'agrafă',
+        'agrafă de birou',
+        'agrafă de hârtie'
     ],
     '📏': [
         'Regulă dreaptă',
-        ':straight_ruler:'
+        ':straight_ruler:',
+        'linie',
+        'margine dreaptă',
+        'măsurare',
+        'matematică',
+        'riglă'
     ],
     '📐': [
         'Regulă triunghiulară',
         ':triangular_ruler:',
-        'Regulă triunghi'
+        'Regulă triunghi',
+        'echer',
+        'linie',
+        'măsurare',
+        'matematică',
+        'riglă',
+        'triunghi',
+        'unghi',
+        'unghi drept'
     ],
     '✂️': [
         'Foarfece',
         ':scissors:',
-        'Tăiere'
+        'Tăiere',
+        'a tăia',
+        'croitorie',
+        'foarfecă',
+        'hârtie',
+        'instrument'
     ],
     '✏️': [
         'Creion',
@@ -9126,168 +17275,351 @@ emojis_language[lang][10] = {
         'Nou negru',
         ':black_nib:',
         'Stiloul injector Nib',
-        'Stiloul injector'
+        'Stiloul injector',
+        'peniță',
+        'peniță neagră',
+        'stilou'
     ],
     '🖋️': [
         'Stiloul injector',
         ':fountain_pen:',
-        'Stânga inferioară a fântânii'
+        'Stânga inferioară a fântânii',
+        'cerneală',
+        'peniță',
+        'rezervor',
+        'stilou'
     ],
     '🖊️': [
         'Stiloul',
         ':pen:',
         'Stânga inferioară a stiloului injector (pen-ului)',
-        'Stiloul injector'
+        'Stiloul injector',
+        'cariocă',
+        'mină',
+        'pastă',
+        'pix',
+        'stilou'
     ],
     '🖌️': [
         'Vopsea',
         ':paintbrush:',
         'Periază',
-        'Stânga joasă Vopsita'
+        'Stânga joasă Vopsita',
+        'pensulă',
+        'pictat',
+        'pictură'
     ],
     '🖍️': [
-        'Crayon',
+        'Creion colorat',
         ':crayon:',
-        'Crayon din stânga jos'
+        'Crayon din stânga jos',
+        'creion',
+        'creion cerat'
     ],
     '📝': [
         'Notă',
         ':memo:',
         'Memorandum',
-        'Notă',
-        'Creion și hârtie'
+        'Creion și hârtie',
+        'comunicare',
+        'creion',
+        'informații',
+        'media',
+        'memo',
+        'notiță',
+        'scriere'
     ],
     '🗑️': [
         'Coș de gunoi',
         ':wastepaper_basket:',
         'Conservă de Gunoi',
-        'Coș de gunoi',
-        'Conservă de gunoi'
+        'coș',
+        'gunoi'
     ],
     '📡': [
         'Antenă Satelit',
-        ':satellite_antenna:'
+        ':satellite_antenna:',
+        'antenă',
+        'comunicare',
+        'contact',
+        'extratereștri',
+        'satelit',
+        'știință'
     ],
     '🔭': [
         'Telescop',
         ':telescope:',
-        'Privire'
+        'Privire',
+        'cercetare',
+        'contact',
+        'extratereștri',
+        'extraterestru',
+        'instrument',
+        'spațiu',
+        'stele',
+        'știință'
     ],
     '🔬': [
         'Microscop',
         ':microscope:',
         'Magnify',
-        'Ştiinţă'
+        'Ştiinţă',
+        'cercetare',
+        'experiment',
+        'instrument',
+        'laborator',
+        'medical',
+        'știință'
     ],
     '📭': [
         'Deschide căsuța poștală cu steag scăzut',
-        ':open_mailbox_lowered:'
+        ':open_mailbox_lowered:',
+        'căsuță poștală',
+        'căsuță poștală goală',
+        'corespondență',
+        'cutie poștală',
+        'cutie poștală deschisă cu steagul jos',
+        'cutie poștală goală',
+        'deschis',
+        'poștă'
     ],
     '📬': [
         'Deschide căsuța poștală cu steag ridicat',
         ':open_mailbox_raised:',
-        'Deschide căsuța poștală'
+        'Deschide căsuța poștală',
+        'căsuță poștală deschisă cu steagul sus',
+        'căsuță poștală plină',
+        'corespondență',
+        'cutie poștală',
+        'cutie poștală deschisă cu steagul sus',
+        'cutie poștală plină',
+        'deschis',
+        'poștă'
     ],
     '📪': [
         'Căsuță poștală închisă cu steag scăzut',
-        ':closed_mailbox_lowered:'
+        ':closed_mailbox_lowered:',
+        'căsuță poștală închisă cu steagul jos',
+        'corespondență',
+        'cutie poștală',
+        'cutie poștală închisă cu steagul jos',
+        'închis',
+        'poștă',
+        'scrisoare'
     ],
     '📫': [
         'Căsuță poștală închisă cu steag ridicat',
-        ':closed_mailbox_raised:'
+        ':closed_mailbox_raised:',
+        'căsuță poștală închisă cu steagul sus',
+        'corespondență',
+        'cutie poștală',
+        'cutie poștală închisă cu steagul sus',
+        'închis',
+        'poștă'
     ],
     '📰': [
         'Ziar',
-        ':newspaper:'
+        ':newspaper:',
+        'comunicare',
+        'gazetă',
+        'hârtie',
+        'presă',
+        'publicație',
+        'știri'
     ],
     '🗞️': [
         'Ziar de ridicare',
         ':rolled_up_newspaper:',
-        'Livrarea Ziarului'
+        'Livrarea Ziarului',
+        'gazetă',
+        'hârtie',
+        'publicație',
+        'rulat',
+        'știre',
+        'știri',
+        'ziar',
+        'ziar înfășurat'
     ],
     '📄': [
         'Pagină în sus',
         ':printed_page:',
-        'Pagină tipărită'
+        'Pagină tipărită',
+        'coală',
+        'document',
+        'pagină',
+        'pagină cu fața în sus'
     ],
     '📜': [
         'Derulează',
         ':scroll:',
         'Gradul',
-        'Parchment'
+        'Parchment',
+        'hârtie',
+        'pergament',
+        'rulou',
+        'scriere',
+        'sul'
     ],
     '📃': [
         'Pagina cu Curl',
         ':curled_page:',
         'Curled Page',
-        'Curly Page'
+        'Curly Page',
+        'coală',
+        'document',
+        'pagină',
+        'pagină îndoită',
+        'pagină răsucită',
+        'pagină rulată',
+        'rulare'
     ],
     '📓': [
         'Caiet',
         ':notebook:',
-        'Cartea Albă și Neagră'
+        'Cartea Albă și Neagră',
+        'carnet'
     ],
     '📔': [
         'Caiet cu copertă decorativă',
-        ':notebook_decorative_cover:'
+        ':notebook_decorative_cover:',
+        'caiet',
+        'carnet',
+        'carte',
+        'copertă',
+        'decorațiune',
+        'educație',
+        'învățământ',
+        'notițe',
+        'școală',
+        'scriere',
+        'scris'
     ],
     '📕': [
         'Carte închisă',
         ':closed_book:',
         'Carte Roșie',
         'Textbook roșu',
-        ':red:'
+        ':red:',
+        'carte',
+        'educație',
+        'închis',
+        'învățământ'
     ],
     '📖': [
         'Deschide cartea',
         ':open_book:',
         'Carte',
-        'Nouă'
+        'Nouă',
+        'bibliotecă',
+        'carte deschisă',
+        'citit',
+        'cunoaștere',
+        'cunoștiințe',
+        'deschis',
+        'educație',
+        'facultate',
+        'învățământ',
+        'roman',
+        'școală'
     ],
     '📗': [
         'Carte verde',
         ':green_book:',
         'Cartea verde',
-        ':green:'
+        ':green:',
+        'bibliotecă',
+        'carte',
+        'citit',
+        'educație',
+        'facultate',
+        'învățământ',
+        'școală',
+        'verde'
     ],
     '📘': [
         'Cartea Albastră',
         ':blue_book:',
-        'Cartea albastră',
-        ':blue:'
+        ':blue:',
+        'albastră',
+        'bibliotecă',
+        'carte',
+        'citit',
+        'educație',
+        'învățământ'
     ],
     '📙': [
         'Carte Portocalie',
         ':orange_book:',
         'Textbook portocaliu',
-        ':orange:'
+        ':orange:',
+        'bibliotecă',
+        'carte',
+        'citit',
+        'educație',
+        'învățământ',
+        'portocaliu'
     ],
     '📚': [
         'Cărți',
         ':books:',
         'Plăcinte de cărți',
-        'Stivă de cărți'
+        'Stivă de cărți',
+        'bibliotecă',
+        'carte',
+        'cunoștiințe',
+        'educație',
+        'facultate',
+        'învățat',
+        'învățătură',
+        'romane',
+        'școală',
+        'studii',
+        'studiu'
     ],
     '🗳️': [
         'Ballot Box cu Balot',
         ':ballot_box:',
         'Căsuță de vot',
-        'Votare'
+        'Votare',
+        'cutie',
+        'formular de vot',
+        'urnă de votare',
+        'urnă de votare cu vot',
+        'vot'
     ],
     '🗄️': [
         'Cabinet de fișiere',
         ':file_cabinet:',
-        'Cabinet de depozitare'
+        'Cabinet de depozitare',
+        'arhivă',
+        'birou',
+        'dulap',
+        'fișet',
+        'îndosariere',
+        'sertare'
     ],
     '🗃️': [
         'Cutie cu Fișiere Card',
-        ':card_file_box:'
+        ':card_file_box:',
+        'cutie',
+        'cutie de îndosariere',
+        'dosar',
+        'fișiere',
+        'îndosariere',
+        'organizare'
     ],
     '🖇️': [
         'Paperclipuri asociate',
         ':linked_paperclips:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'agrafă',
+        'agrafe',
+        'agrafe de birou unite',
+        'agrafe de hârtie înlănțuite',
+        'agrafe unite',
+        'înlănțuire',
+        'unire'
     ]
 };
 /*clothes and accessories*/
@@ -9296,107 +17628,248 @@ emojis_language[lang][11] = {
         'Amprente',
         ':footprints:',
         'Picioare',
-        'Plafoane'
+        'Plafoane',
+        'desculț',
+        'haine',
+        'pe drum',
+        'picioarele goale',
+        'talpă',
+        'urmă',
+        'urme de pași'
     ],
     '👓': [
         'Ochelari',
         ':glasses:',
-        'Eveyglasses'
+        'Eveyglasses',
+        'ochelari de soare',
+        'ochelari de vedere',
+        'ochi',
+        'vedere'
     ],
     '🕶️': [
         'Pahare de soare',
-        ':sunglasses:'
+        ':sunglasses:',
+        'întunecat',
+        'ochelari',
+        'ochelari de soare',
+        'ochi',
+        'protecție',
+        'soare'
     ],
     '🥽': [
         'Ochelari',
-        ':goggles:'
+        ':goggles:',
+        'înot',
+        'ochelari de protecție',
+        'protecția vederii',
+        'protecție oculară',
+        'schi',
+        'scuba',
+        'scufundări',
+        'sudură'
     ],
     '🥼': [
         'Palton de laborator',
-        ':lab_coat:'
+        ':lab_coat:',
+        'cămașă',
+        'doctor',
+        'dr.',
+        'experiment',
+        'haină',
+        'halat',
+        'halat alb',
+        'halat de laborator',
+        'îmbrăcăminte',
+        'medic',
+        'om de știință'
     ],
     '👔': [
-        'Necktie',
+        'Cravată',
         ':necktie:',
         'Tricou de afaceri',
-        'Tricou și eviu.'
+        'Tricou și eviu.',
+        'angajat',
+        'birou',
+        'cămașă',
+        'haine',
+        'îmbrăcăminte',
+        'muncă',
+        'seriozitate'
     ],
     '👕': [
         'Tricou',
         ':t_shirt:',
         ':t-shirt:',
         'Tricou tehnic',
-        'Tricou polo'
+        'Tricou polo',
+        'albastru',
+        'cumpărături',
+        'haine',
+        'îmbrăcăminte',
+        'polo',
+        'shopping',
+        't-shirt'
     ],
     '👖': [
         'Jetoane',
         ':jeans:',
         'Denim',
         'Pantaloni',
-        'Pantaloni'
+        'albastru',
+        'blugi',
+        'casual',
+        'cumpărături',
+        'haine',
+        'îmbrăcăminte',
+        'jeans',
+        'jeanși',
+        'pantalon',
+        'shopping',
+        'weekend'
     ],
     '🧣': [
-        'Scarf',
-        ':scarf:'
+        'Eșarfă',
+        ':scarf:',
+        'frig',
+        'fular',
+        'gât',
+        'ger',
+        'înfofolit'
     ],
     '🧤': [
         'Mănuşi',
-        ':gloves:'
+        ':gloves:',
+        'mână',
+        'mănușă',
+        'mănuși',
+        'mânuși'
     ],
     '🧥': [
         'Palton',
-        ':coat:'
+        ':coat:',
+        'frig',
+        'geacă',
+        'ger',
+        'haină',
+        'înfofolit',
+        'jachetă',
+        'pardesiu'
     ],
     '🧦': [
-        'Socks',
-        ':socks:'
+        'Șosete',
+        ':socks:',
+        'ciorapi'
     ],
     '👗': [
-        'Dress',
+        'Rochie',
         ':dress:',
         'Fustă',
-        'Oras'
+        'Oras',
+        'cumpărături',
+        'damă',
+        'elegant',
+        'haine',
+        'îmbrăcăminte',
+        'shopping'
     ],
     '👘': [
-        'Kimono',
+        'Chimono',
         ':kimono:',
         'Oras de pătare',
-        'Dress japonez'
+        'Dress japonez',
+        'comod',
+        'haine',
+        'îmbrăcăminte',
+        'japonez',
+        'japonia',
+        'kimono',
+        'tradițional'
     ],
     '👙': [
-        'Bikini',
+        'Costum de baie',
         ':bikini:',
         'Bătăi',
-        'Costum'
+        'Costum',
+        'bikini',
+        'feminin',
+        'haine',
+        'îmbrăcăminte',
+        'înot',
+        'piscină',
+        'plajă',
+        'soare'
     ],
     '🩱': [
         'Costum de o piesă',
         'one_bucata_înotat',
-        'one-piece_swimsuit'
+        'one-piece_swimsuit',
+        'costum de baie',
+        'costum de baie întreg',
+        'costum de înot întreg',
+        'dres de baie',
+        'dres de baie întreg',
+        'îmbrăcăminte'
     ],
     '👚': [
         'Haine pentru femei',
         ':womans_clothes:',
-        'Haine pentru femei',
         'Blouse',
         'Tricou roz',
-        'Blouse'
+        'bluză',
+        'cămașă',
+        'cumpărături',
+        'damă',
+        'femeie',
+        'feminin',
+        'guler',
+        'haine',
+        'haine de damă',
+        'îmbrăcăminte',
+        'shopping'
     ],
     '👛': [
         'Ursor',
         ':purse:',
-        'Portofel'
+        'Portofel',
+        'accesorii',
+        'accesoriu',
+        'cumpărături',
+        'elegant',
+        'feminin',
+        'geantă',
+        'haine',
+        'îmbrăcăminte',
+        'monede',
+        'poșetă',
+        'shopping'
     ],
     '👜': [
         'Baghete',
-        ':handbag:'
+        ':handbag:',
+        'accesoriu',
+        'cumpărături',
+        'damă',
+        'feminin',
+        'geantă',
+        'geantă de mână',
+        'haine',
+        'îmbrăcăminte',
+        'poșetă',
+        'shopping'
     ],
     '👝': [
         'Sac de colibă',
         ':clutch_bag:',
         'Cioc',
         'Sac mic',
-        'Pouch'
+        'Pouch',
+        'accesoriu',
+        'clutch',
+        'geantă',
+        'gentuță',
+        'haine',
+        'îmbrăcăminte',
+        'poșetă'
     ],
     '🎒': [
         'Rucsac',
@@ -9404,15 +17877,31 @@ emojis_language[lang][11] = {
         'Sac',
         'Școala de Școală',
         'Satchel şcolar',
-        'Rucksack'
+        'Rucksack',
+        'drumeție',
+        'educație',
+        'geantă',
+        'ghiozdan',
+        'rechizite',
+        'școală',
+        'transport'
     ],
     '👞': [
-        'Mans Shoe',
+        'Pantof bărbătesc',
         ':mans_shoe:',
         'Mans Shoe',
         'Pantofi',
         'Afișare maro',
-        'Afișare Dress'
+        'Afișare Dress',
+        'bărbat',
+        'haine',
+        'îmbrăcăminte',
+        'încălțăminte',
+        'maro',
+        'masculin',
+        'picioare',
+        'picior',
+        'șut'
     ],
     '👟': [
         'Pantofi Atletic',
@@ -9421,38 +17910,104 @@ emojis_language[lang][11] = {
         'Sneaker',
         'Alergător',
         'Antrenor',
-        'Pantofi de Tenis'
+        'Pantofi de Tenis',
+        'adidași',
+        'alergare',
+        'atletic',
+        'atletism',
+        'îmbrăcăminte',
+        'încălțăminte',
+        'masculin',
+        'pantof sport',
+        'pantofi',
+        'rapid',
+        'repede',
+        'sport',
+        'șut',
+        'teniși'
     ],
     '🥾': [
         'Cizmă de șosete',
-        ':hiking_boot:'
+        ':hiking_boot:',
+        'bocanc',
+        'camping',
+        'cizmă',
+        'cizme maro',
+        'drumeție',
+        'expediție',
+        'gheată',
+        'în aer liber',
+        'încălțăminte',
+        'pantof'
     ],
     '🥿': [
         'Pantofi Plat',
-        ':flat_shoe:'
+        ':flat_shoe:',
+        'balerin',
+        'balerini',
+        'balet',
+        'cipici',
+        'confortabil',
+        'încălțăminte',
+        'mocasin',
+        'pantof fără toc',
+        'pantofi',
+        'papuc',
+        'tălpici'
     ],
     '👠': [
         'Pantofi Incalzit',
         ':high_heeled_shoe:',
         ':high_heel:',
         'Stiletto',
-        'Încălziri mari'
+        'Încălziri mari',
+        'cumpărături',
+        'damă',
+        'eleganță',
+        'femeie',
+        'feminin',
+        'haine',
+        'încălțăminte',
+        'modă',
+        'pantof cu toc',
+        'pantofi',
+        'rochie',
+        'shopping',
+        'toc',
+        'toc înalt',
+        'tocuri'
     ],
     '👡': [
-        'Womans Sandal',
+        'Sanda de damă',
         ':womans_sandal:',
         'Womans Sandal',
         'Nisip încălzit',
         'Nisip',
-        'Sandal'
+        'Sandal',
+        'căldură',
+        'damă',
+        'femeie',
+        'feminin',
+        'încălțăminte',
+        'pantof',
+        'pantofi',
+        'sandale'
     ],
     '👢': [
         'Cizme pentru femei',
         ':womans_boots_',
-        'Cizme pentru femei',
         'Cizme de cafea',
         'Cizme mari de genunchi',
-        'Cizme încălzite'
+        'Cizme încălzite',
+        'cizmă',
+        'cizmă de damă',
+        'cumpărături',
+        'femeie',
+        'feminin',
+        'încălțăminte',
+        'pantof',
+        'pantofi',
+        'shopping'
     ],
     '👑': [
         'Coroană',
@@ -9463,21 +18018,46 @@ emojis_language[lang][11] = {
         'Regal',
         'Prințesa',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'evul mediu',
+        'familie regală',
+        'îmbrăcăminte',
+        'încoronat',
+        'învingător',
+        'medieval',
+        'regalitate',
+        'rege'
     ],
     '👒': [
         'Pălărie',
         ':hat:',
         'Pălărie de femei',
         'Pălărie cu arc',
-        'Doamnelor şi piscina'
+        'Doamnelor şi piscina',
+        'accesorii',
+        'damă',
+        'femeie',
+        'feminin',
+        'haine',
+        'îmbrăcăminte',
+        'pălărie cu panglică',
+        'pălărie de damă'
     ],
     '🎩': [
         'Pălărie de sus',
         ':top_hat:',
         'Uzură oficială',
         'Groom',
-        ':black:'
+        ':black:',
+        'accesorii',
+        'eleganță',
+        'formal',
+        'haine',
+        'îmbrăcăminte',
+        'joben',
+        'magie',
+        'pălărie',
+        'patru ace'
     ],
     '🎓': [
         'Cap de gradare',
@@ -9487,12 +18067,25 @@ emojis_language[lang][11] = {
         'Panou de mortiere',
         'Universitate',
         'Capac Academic Patrat',
-        ':black:'
+        ':black:',
+        'absolvent',
+        'absolvire',
+        'educație',
+        'festiv',
+        'învățământ',
+        'pălărie',
+        'pălărie de absolvent',
+        'sărbătorire',
+        'student',
+        'tichie de absolvent'
     ],
     '🧢': [
         'Capac facut',
         ':billed_cap:',
-        'Cască de baseball'
+        'Cască de baseball',
+        'șapcă',
+        'șapcă cu cozoroc',
+        'șapcă de baseball'
     ],
     '⛑️': [
         'Coif cu Cruce Albă',
@@ -9502,44 +18095,81 @@ emojis_language[lang][11] = {
         ':rescue_workers_helmet:',
         'Cască a lucrătorilor de salvare',
         ':red:',
-        ':white:'
+        ':white:',
+        'ajutor',
+        'cască',
+        'cască de pompier salvator',
+        'cruce',
+        'față',
+        'prim ajutor'
     ],
     '💼': [
         'Servietă',
         ':briefcase:',
-        'Suitcase'
+        'Suitcase',
+        'birou',
+        'documente'
     ],
     '🎖️': [
         'Medalie militară',
         ':military_medal:',
         ':medal:',
         'Medalie',
-        'Medalie',
-        'Decorație militară'
+        'Decorație militară',
+        'decorație',
+        'militară',
+        'onoare',
+        'premiu',
+        'sărbătoare'
     ],
     '📿': [
         'Sărbători de rugăciune',
         ':prayer_beads:',
         'Sărbători Dhikr',
-        'Sead-uri Rosary'
+        'Sead-uri Rosary',
+        'îmbrăcăminte',
+        'lanț',
+        'mărgele',
+        'mătănii',
+        'meditație',
+        'religie',
+        'rugăciune'
     ],
     '🎗️': [
         'Reamintire Ribbo',
-        ':reminder_ribbo:'
+        ':reminder_ribbo:',
+        'comemorare',
+        'panglică',
+        'panglică „in memoriam”',
+        'susținere'
     ],
     '🤿': [
         'Mască de scufundare',
-        ':diving_mask:'
+        ':diving_mask:',
+        'mască de scufundări',
+        'mască pentru scufundări',
+        'scuba',
+        'scufundare cu tub de respirat',
+        'scufundări',
+        'snorkeling'
     ],
     '🦺': [
         'Vestă de siguranță',
-        ':safety_vest:'
+        ':safety_vest:',
+        'îmbrăcăminte',
+        'reflectorizant',
+        'siguranță',
+        'urgență',
+        'vestă',
+        'vestă reflectorizantă'
     ],
     '🥻': [
         'Sari',
         ':sari:',
         'Saree',
-        'Shar'
+        'Shar',
+        'îmbrăcăminte',
+        'rochie'
     ],
     '🩲': [
         'Scuturi',
@@ -9548,35 +18178,78 @@ emojis_language[lang][11] = {
         'Underwear',
         'Underpants',
         'Jocks',
-        'Panties'
+        'Panties',
+        'chilot',
+        'chiloți',
+        'costum de baie',
+        'îmbrăcăminte',
+        'lenjerie',
+        'slip',
+        'slip de baie'
     ],
     '🩳': [
         'Scurtături',
-        ':shorts:'
+        ':shorts:',
+        'boxeri',
+        'costum de baie',
+        'îmbrăcăminte',
+        'lenjerie',
+        'slip de baie',
+        'șort'
     ],
     '🛼': [
         'Skate de roller',
         ':roller_skate:',
         'Skate Inline',
-        'Derviș de Roller'
+        'Derviș de Roller',
+        'călătorii',
+        'patină',
+        'patină cu rotile',
+        'patinaj',
+        'patinat',
+        'rotile',
+        'sport'
     ],
     '🩴': [
         'Rotește podea',
         ':flip_flop:',
-        'Sandal Thong'
+        'Sandal Thong',
+        'încălțăminte',
+        'obiect',
+        'papuci de plajă',
+        'sandale',
+        'sandale de plajă',
+        'șlap',
+        'șlapi'
     ],
     '🪖': [
         'Coif militar',
-        ':military_helmet:'
+        ':military_helmet:',
+        'armată',
+        'cască',
+        'cască militară',
+        'luptător',
+        'militar',
+        'război',
+        'soldat'
     ],
     '🩰': [
         'Pantofi de balet',
         ':ballet_shoes:',
-        'Pantofi Pointe'
+        'Pantofi Pointe',
+        'balet',
+        'dans',
+        'încălțăminte',
+        'poante'
     ],
     '🩼': [
-        'Crutch',
-        ':crutch:'
+        'Cârjă',
+        ':crutch:',
+        'accidentare',
+        'baston',
+        'dizabilitate',
+        'sprijin',
+        'susținerea mersului'
     ]
 };
 /*hands and parts of body*/
@@ -9588,63 +18261,142 @@ emojis_language[lang][12] = {
         'La revedere',
         'Val de Mână',
         'Bună',
-        'Hi'
+        'Hi',
+        'adio',
+        'alo',
+        'am plecat',
+        'ciao',
+        'despărțire',
+        'face cu mâna',
+        'mână',
+        'mână fluturată',
+        'pa pa',
+        'pe mai încolo',
+        'salut',
+        'sărumâna',
+        'semn',
+        'servus'
     ],
-    '🖐️{{skin_tone}}': [
+    '🖐{{skin_tone}}': [
         'Adu-ne cântă cu degete',
         ':hand_splayed:',
         ':raised_hand_with_fingers_splayed:',
         ':hand_with_fingers_splayed:',
         'Cinci Mână',
         'Mână jucată',
-        'Mână Ridicată cu Jucat de Degete'
+        'Mână Ridicată cu Jucat de Degete',
+        'deget',
+        'degete',
+        'deschis',
+        'mână',
+        'mână ridicată cu degetele depărtate',
+        'oprește-te',
+        'oprire',
+        'stop'
     ],
     '🤚{{skin_tone}}': [
         'Ridicat în spatele Mânii',
         ':raised_back_of_hand:',
         ':back_of_hand:',
-        'Înapoi'
+        'Înapoi',
+        'dosul palmei',
+        'dosul palmei ridicat',
+        'mână',
+        'palmă',
+        'ridicat'
     ],
     '✋{{skin_tone}}': [
         'Mână ridicată',
         ':raised_hand:',
         ':hand:',
         'Mare Cinci',
-        'Oprește'
+        'Oprește',
+        'bate palma',
+        'cinci',
+        'deget',
+        'mână',
+        'oprește-te',
+        'oprire',
+        'palmă',
+        'stai',
+        'stop',
+        'sus'
     ],
     '🖖{{skin_tone}}': [
-        'Vulcan Salute',
+        'Salut vulcanian',
         ':vulcan_salute:',
         'Spock',
         'Listă de stele',
-        'Mână ridicată cu o parte între degetele de mijloc și inel'
+        'Mână ridicată cu o parte între degetele de mijloc și inel',
+        'deget',
+        'degete',
+        'gest',
+        'mâini',
+        'mână',
+        'salut',
+        'vulcan'
     ],
     '👌{{skin_tone}}': [
         'Ok Semn Mâna',
         ':ok_hand:',
         'Bine',
         'Perfect',
-        'Da'
+        'Da',
+        'am înțeles',
+        'bun',
+        'ca lumea',
+        'ciupi',
+        'ciupitură',
+        'de acord',
+        'fain',
+        'gest',
+        'mână',
+        'mișto',
+        'ok',
+        'semnul ok',
+        'super'
     ],
-    '✌️{{skin_tone}}': [
+    '✌{{skin_tone}}': [
         'Mâna Victoriei',
         ':victory_hand:',
         'Oferte aeriene',
         'Semn de pace',
-        'Semn V'
+        'Semn V',
+        'degete',
+        'învingător',
+        'mână',
+        'pace',
+        'semnul victoriei',
+        'v',
+        'victorie'
     ],
     '🤞{{skin_tone}}': [
         'Degete încrucişate',
         ':crossed_fingers:',
         'Fingere încrucișate',
         'Noroc bun',
-        'Adu-ne Indexul și Fingerele Medii Intersectate'
+        'Adu-ne Indexul și Fingerele Medii Intersectate',
+        'deget',
+        'degete',
+        'degete încrucișate',
+        'fals',
+        'ghinion',
+        'încrucișare',
+        'încrucișat',
+        'mână',
+        'minciună',
+        'noroc'
     ],
     '🤟{{skin_tone}}': [
         'Gesturi Dragostea ta',
         ':love_you_gesture:',
         ':i_love_you_hand_sign:',
-        'Te iubesc simbolul manual'
+        'Te iubesc simbolul manual',
+        'gest cu semnificația te iubesc',
+        'gest pentru te iubesc',
+        'mână',
+        'te iubesc',
+        'trei degete'
     ],
     '🤘{{skin_tone}}': [
         'Semnul Cornului',
@@ -9653,76 +18405,182 @@ emojis_language[lang][12] = {
         ':metal:',
         'Degete diavoli',
         'Metal greu',
-        'Rock pornit'
+        'Rock pornit',
+        'coarne',
+        'deget',
+        'degete',
+        'gest coarne',
+        'gest rock',
+        'mână',
+        'rock',
+        'rock and roll',
+        'rock n roll',
+        'rock on',
+        'semn coarne',
+        'semn rock',
+        'semnul cu coarne'
     ],
     '🤙{{skin_tone}}': [
         'Sună-mă pe Mâna',
         ':call_me_hand:',
         ':call_me:',
         'Mână de telefon',
-        'Shaka'
+        'Shaka',
+        'apela',
+        'mână',
+        'semnul sună-mă',
+        'suna',
+        'sună-mă'
     ],
     '🤏{{skin_tone}}': [
         'Mână de mâncărime',
-        ':pinching_hand:'
+        ':pinching_hand:',
+        'cantitate mică',
+        'ciupit',
+        'degete',
+        'mână cu degete apropiate',
+        'mână cu două degete apropiate',
+        'puțin',
+        'un pic',
+        'valoare mică'
     ],
     '👈{{skin_tone}}': [
         'Indicele înapoi stânga',
         ':backhand_index_pointing_left:',
         ':point_left:',
-        'Indicele White Stânga pentru înapoi'
+        'Indicele White Stânga pentru înapoi',
+        'arătător',
+        'deget',
+        'deget indicând spre stânga',
+        'dos de mână cu arătătorul spre stânga',
+        'dosul palmei',
+        'indica',
+        'mână',
+        'stânga'
     ],
     '👉{{skin_tone}}': [
         'Indicele înapoi dreapta',
         ':backhand_index_pointing_right:',
         ':point_right:',
-        'Indicele White Right Pointing Backhand'
+        'Indicele White Right Pointing Backhand',
+        'arătător',
+        'deget',
+        'deget indicând spre dreapta',
+        'dos de mână cu arătătorul spre dreapta',
+        'dosul palmei',
+        'dreapta',
+        'indica',
+        'mână'
     ],
     '👆{{skin_tone}}': [
         'Indicele înapoi sus',
         ':point_up_2:',
         ':backhand_index_pointing_up:',
         'Indicele White Up Pointing Backhand',
-        'Deget mijlociu'
+        'Deget mijlociu',
+        'arătător',
+        'deget',
+        'dos de mână cu arătătorul în sus',
+        'dos de mână cu degetul arătător îndreptat în sus',
+        'dosul palmei',
+        'indica',
+        'mână',
+        'sus'
     ],
     '👇{{skin_tone}}': [
         'Indexul Punctării Înapoi Jos',
         ':point_down:',
         ':backhand_index_pointing_down:',
         'Indicele White Down Backhand Index',
-        'Punctaj jos'
+        'Punctaj jos',
+        'arătător',
+        'deget',
+        'dos de mână cu arătătorul în jos',
+        'dos de mână cu degetul arătător îndreptat în jos',
+        'dosul palmei',
+        'indica',
+        'jos',
+        'mână'
     ],
     '☝{{skin_tone}}': [
         'Indicele Dinger sus',
         ':point_up:',
         ':index_pointing_up:',
         'Indicele White Up Pointing Index',
-        'Secret'
+        'Secret',
+        'deget',
+        'deget arătător îndreptat în sus',
+        'index indicând în sus',
+        'indicator',
+        'mână',
+        'sus'
     ],
     '🖕{{skin_tone}}': [
         'Deget mijlociu',
         ':middle_finger:',
         'Rotirea Pasărea',
         'Degete rudimentare',
-        'Mână inversată cu Finger de Mijloc extins'
+        'Mână inversată cu Finger de Mijloc extins',
+        'deget',
+        'degetul mijlociu',
+        'fmm',
+        'gest',
+        'insultă',
+        'mână',
+        'mijlociu'
     ],
     '👍{{skin_tone}}': [
         'Înregistrează-te pentru Aranjări',
         ':thumbs_up_sign:',
         'Apreciere',
-        'Da'
+        'Da',
+        '+1',
+        'am înțeles',
+        'aprobare',
+        'bine',
+        'bun',
+        'de acord',
+        'deget',
+        'fain',
+        'like',
+        'mână',
+        'mișto',
+        'ok',
+        'pozitiv',
+        'semn de aprobare',
+        'super'
     ],
     '👎{{skin_tone}}': [
         'Semnare umbs Jos',
         ':thumbs_down_sign:',
         'Greșit',
         'Dislike',
-        'Nr'
+        'Nr',
+        '-1',
+        'așa nu',
+        'deget',
+        'degetul mare',
+        'dezaprobare',
+        'jos',
+        'mână',
+        'negativ',
+        'nu',
+        'nu e bine',
+        'prost',
+        'rău',
+        'semn de dezaprobare'
     ],
     '✊{{skin_tone}}': [
         'Fist ridicat',
         ':raised_fist:',
-        'Pompă rapidă'
+        'Pompă rapidă',
+        'încleștat',
+        'lovitură',
+        'mână',
+        'pumn',
+        'pumn ridicat',
+        'pumn strâns',
+        'solidaritate'
     ],
     '👊{{skin_tone}}': [
         'În curând',
@@ -9732,21 +18590,52 @@ emojis_language[lang][12] = {
         'Pompă rapidă',
         'Prânz',
         'Închis fir',
-        'Semn ascuns'
+        'Semn ascuns',
+        'bro',
+        'bum',
+        'de acord',
+        'frate',
+        'încleștare',
+        'încleștat',
+        'lovitură',
+        'lovitură de pumn',
+        'mână',
+        'pe mai încolo',
+        'pumn',
+        'sigur',
+        'strâns'
     ],
     '🤛{{skin_tone}}': [
         'Pompă de foc stânga',
-        ':left_fist_bump:'
+        ':left_fist_bump:',
+        'pumn',
+        'pumn spre stânga',
+        'spre stânga',
+        'stânga'
     ],
     '🤜{{skin_tone}}': [
         'Pompă de foc dreapta',
-        ':_dreapta:bump:'
+        ':_dreapta:bump:',
+        'dreapta',
+        'pumn',
+        'pumn spre dreapta',
+        'spre dreapta'
     ],
     '🤌{{skin_tone}}': [
         'Degete prinse',
         ':pinched_fingers:',
         'Ma Che Vuoi',
-        'Pursul degetului'
+        'Pursul degetului',
+        'degete',
+        'degete strânse',
+        'explicație',
+        'gest',
+        'gest cu mâna',
+        'gest italian',
+        'interogație',
+        'Italia',
+        'mână',
+        'sarcastic'
     ],
     '👏{{skin_tone}}': [
         'Semnul Clapping Hands',
@@ -9756,7 +18645,22 @@ emojis_language[lang][12] = {
         'Clap',
         'Clapare',
         'Golf Clap',
-        'Etapa de aplicare'
+        'Etapa de aplicare',
+        'aplauda',
+        'aprobare',
+        'bine așa',
+        'bravo',
+        'felicitări',
+        'fericire',
+        'foarte bine',
+        'încântare',
+        'încântat',
+        'mâini',
+        'mâini care aplaudă',
+        'rugă',
+        'rugăciune',
+        'super',
+        'tare'
     ],
     '🙌{{skin_tone}}': [
         'Persoană care aduce ambele mâini în celebrare',
@@ -9768,23 +18672,58 @@ emojis_language[lang][12] = {
         'Miracol Festivus',
         'Hallelujah',
         'Laudă Mâinile',
-        'Două mâini'
+        'Două mâini',
+        'bravo',
+        'celebrare',
+        'elogiere',
+        'exclamare',
+        'felicitări',
+        'laudă',
+        'mâini',
+        'mâini ridicate',
+        'persoană cu mâinile sus',
+        'ridicat',
+        'sărbătoare',
+        'sărbătorit',
+        'ura'
     ],
     '👐{{skin_tone}}': [
         'Deschideți semnul pentru mâini',
         ':open_hands_sign:',
         'Hug',
-        'Mâinile de jazz'
+        'Mâinile de jazz',
+        'cu mâinile curate',
+        'deschis',
+        'deschise',
+        'îmbrățișare',
+        'jazz',
+        'mâini',
+        'mână',
+        'nevinovăție',
+        'palme'
     ],
     '🤲{{skin_tone}}': [
         'Palme sus impreuna',
         ':palms_up_together:',
-        'Dua'
+        'Dua',
+        'dorință',
+        'mâini aduse ca pentru rugăciune',
+        'mâini împreunate',
+        'palme ridicate împreună',
+        'rugăciune'
     ],
     '🤝{{skin_tone}}': [
-        'Handshake',
+        'Strângere de mână',
         ':handshake:',
-        'Mâini agitate'
+        'Mâini agitate',
+        'a da mâna',
+        'acord',
+        'hai noroc',
+        'întâlnire',
+        'înțelegere',
+        'mâini',
+        'mână',
+        'noroc'
     ],
     '🙏{{skin_tone}}': [
         'Mâini pliate',
@@ -9793,157 +18732,390 @@ emojis_language[lang][12] = {
         'Te rog',
         'Rugăciune',
         'Vă mulţumim',
-        'Persoană cu mâini pliate'
+        'Persoană cu mâini pliate',
+        'apreciez',
+        'bate cupa',
+        'bate palma',
+        'binecuvântat',
+        'cere',
+        'cupa',
+        'hai',
+        'mâini',
+        'mâini unite',
+        'merci',
+        'mersi',
+        'mulțumesc',
+        'mulțumiri',
+        'plecăciune',
+        'ruga'
     ],
     '✍{{skin_tone}}': [
         'Mână de scris',
-        ':writing_hand:'
+        ':writing_hand:',
+        'mână',
+        'mână care scrie',
+        'mână scriind',
+        'scriere',
+        'scris'
     ],
     '🫱{{skin_tone}}': [
         'Mână din dreapta',
-        ':rightwards_hand:'
+        ':rightwards_hand:',
+        'dreapta',
+        'la dreapta',
+        'mână',
+        'mână spre dreapta',
+        'spre dreapta'
     ],
     '🫲{{skin_tone}}': [
         'Mână din stânga',
-        ':leftwards_hand:'
+        ':leftwards_hand:',
+        'la stânga',
+        'mână',
+        'mână spre stânga',
+        'spre stânga',
+        'stânga'
     ],
     '🫳{{skin_tone}}': [
         'Palm Jos Mână',
-        ':palm_down_hand:'
+        ':palm_down_hand:',
+        'concedia',
+        'ești liber',
+        'mână cu palma în jos',
+        'poți să pleci',
+        'renunță',
+        'respinge',
+        'scapă din mână',
+        'uș'
     ],
     '🫴{{skin_tone}}': [
         'Mână de Palm Up',
-        ':palm_up_hand:'
+        ':palm_up_hand:',
+        'atrage',
+        'chemare',
+        'mână cu palma în sus',
+        'oferi',
+        'prinde',
+        'vino'
     ],
     '🫰{{skin_tone}}': [
         'Adu-ne Finger Index şi Thumb Crossed',
-        ':hand_with_index_finger_and_thumb_crossed:'
+        ':hand_with_index_finger_and_thumb_crossed:',
+        'afecțiune',
+        'bani',
+        'ciubuc',
+        'inimioară',
+        'iubire',
+        'mână cu degetul mare și arătătorul încrucișate',
+        'pocnet',
+        'scump'
     ],
     '🫵{{skin_tone}}': [
         'Indicele de punctaj la vizualizator',
-        ':index_pointing_at_the_viewer:'
+        ':index_pointing_at_the_viewer:',
+        'arăta',
+        'deget arătător îndreptat spre privitor',
+        'indica',
+        'tu'
     ],
     '🫶{{skin_tone}}': [
         'Mâini ale inimii',
         ':heart_hands:',
-        'Dragoste'
+        'Dragoste',
+        'iubire',
+        'mâini care formează o inimă'
     ],
     '💪{{skin_tone}}': [
         'Bicepi Flexi',
         ':flexed_biceps:',
         'Braţ flăcat Muşchi',
         'Musle',
-        'Puternic'
+        'Puternic',
+        'a flexa',
+        'bandă desenată',
+        'biceps',
+        'braț',
+        'corp',
+        'culturism',
+        'culturist',
+        'fitness',
+        'flexat',
+        'forță',
+        'forțos',
+        'greutate',
+        'haltere',
+        'încorda',
+        'încordat',
+        'mușchi',
+        'musculos',
+        'pătrățele',
+        'sală'
     ],
     '🦵{{skin_tone}}': [
         'Picior',
-        ':leg:'
+        ':leg:',
+        'coapsă',
+        'gambă',
+        'genunchi',
+        'laba piciorului',
+        'membru',
+        'pas',
+        'picior îndoit',
+        'pulpă',
+        'șut'
     ],
     '🦶{{skin_tone}}': [
         'Picior',
-        ':foot:'
+        ':foot:',
+        'călcat',
+        'gleznă',
+        'labă',
+        'laba piciorului',
+        'strivire',
+        'șut'
     ],
     '👂{{skin_tone}}': [
         'Uz',
         ':ear:',
         'Urechi',
         'Audiere',
-        'Ascultare'
+        'Ascultare',
+        'asculta',
+        'auz',
+        'cap',
+        'corp',
+        'sunet',
+        'trage cu urechea',
+        'ureche'
     ],
     '👃{{skin_tone}}': [
         'Nuci',
         ':nose:',
         'Topirea',
         'Sniffing',
-        'Stinky'
+        'Stinky',
+        'bagă nasul',
+        'băgăcios',
+        'corp',
+        'curios',
+        'miroase',
+        'miros',
+        'nări',
+        'nas'
     ],
     '🦻{{skin_tone}}': [
         'Uz cu ajutor pentru audiere',
-        ':ear_with_hearing_aid:'
+        ':ear_with_hearing_aid:',
+        'accesibilitate',
+        'aparat auditiv',
+        'deficiență de auz',
+        'deficiențe auditive',
+        'hipoacuzie',
+        'surd',
+        'surzenie',
+        'ureche cu aparat auditiv',
+        'ureche cu proteză auditivă'
     ],
     '🧠': [
         'Creier',
         ':brain:',
-        ':pink:'
+        ':pink:',
+        'deștept',
+        'inteligent',
+        'inteligență'
     ],
     '🦷': [
         'Dinte',
         ':tooth:',
-        ':white:'
+        ':white:',
+        'alb',
+        'dentist',
+        'dinți',
+        'măsele',
+        'stomatolog'
     ],
     '👀': [
         'Ochi',
         ':eyes:',
-        'Ochi',
         'Ochi schimbători',
-        'Ochi Minunați'
+        'Ochi Minunați',
+        'căsca ochii',
+        'corp',
+        'doamne ferește',
+        'doi',
+        'față',
+        'mă uit',
+        'ochi căscați',
+        'omg',
+        'poftim',
+        'privire',
+        'trage cu ochiul',
+        'uita',
+        'văd',
+        'vedea'
     ],
     '👁️': [
         'Ochi',
         ':eye:',
-        'Un singur ochi'
+        'Un singur ochi',
+        '1 ochi',
+        'corp',
+        'un ochi',
+        'vedere'
     ],
     '👅': [
         'Limba afisata',
         ':tongue_out:',
-        ':red:'
+        ':red:',
+        'corp',
+        'gust',
+        'limbă',
+        'linge',
+        'lins',
+        'sorbi'
     ],
     '👄': [
         'Gură',
         ':mouth:',
         'Umplutură de sărut',
         'Buze',
-        ':red:'
+        ':red:',
+        'corp',
+        'dinți',
+        'frumusețe',
+        'pupic',
+        'ruj',
+        'sărut'
     ],
     '🫦': [
         'Buză de intrare',
         ':biting_lip:',
         'Buze',
-        ':red:'
+        ':red:',
+        'anxietate',
+        'buză mușcată',
+        'flirt',
+        'frică',
+        'îngrijorare',
+        'neliniște',
+        'neplăcut',
+        'nervozitate',
+        'ruj',
+        'sărut'
     ],
     '🫀': [
         'Inimă anatomică',
         ':anatomical_heart:',
-        ':red:'
+        ':red:',
+        'anatomic',
+        'cardiologie',
+        'cord',
+        'inimă',
+        'organ',
+        'puls'
     ],
     '🫁': [
         'Plămâni',
         ':lungs:',
-        ':red:'
+        ':red:',
+        'expirare',
+        'inhalare',
+        'inspirare',
+        'organ',
+        'respirare',
+        'respirație'
     ],
     '🦾': [
         'Braţ mecanic',
         ':mechanical_arm:',
         'Puternic',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accesibilitate',
+        'braț mecanic',
+        'braț protetic',
+        'protetic',
+        'proteză',
+        'proteză de braț',
+        'proteză de mână',
+        'proteză robotică'
     ],
     '🦿': [
         'Picior mecanic',
         ':mechanical_leg:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'accesibilitate',
+        'picior protetic',
+        'protetic',
+        'proteză',
+        'proteză de picior',
+        'proteză robotică'
     ],
     '💅{{skin_tone}}': [
         'Cale poloneză',
         ':nail_polish:',
         'Degete',
         'Manicure',
-        'Nonchalant'
+        'Nonchalant',
+        'cosmetice',
+        'lac de unghii',
+        'lăcuit',
+        'manichiură',
+        'ojă',
+        'ojă pe unghii',
+        'plictiseală',
+        'sunt gata',
+        'unghie',
+        'unghii'
     ],
     '🤳{{skin_tone}}': [
         'Auto-fie',
         ':selfie:',
         'Camera telefonică',
-        'Mână de Selfie'
+        'Mână de Selfie',
+        'aparat de fotografiat',
+        'camera',
+        'mobil',
+        'selfie',
+        'telefon'
     ],
     '🫸{{skin_tone}}': [
-        'Rightwards Pushing Hand',
-        ':rightwards_pushing_hand:'
+        'Mână care împinge spre dreapta',
+        ':rightwards_pushing_hand:',
+        'așteaptă',
+        'bate palma',
+        'împinge',
+        'refuz',
+        'spre dreapta',
+        'stop'
     ],
     '🫷{{skin_tone}}': [
-        'Leftwards Pushing Hand',
-        ':leftwards_pushing_hand:'
+        'Mână care împinge spre stânga',
+        ':leftwards_pushing_hand:',
+        'așteaptă',
+        'bate palma',
+        'împinge',
+        'refuz',
+        'spre stânga',
+        'stop'
+    ],
+    '🫆': [
+        'Amprentă',
+        ':fingerprint:',
+        'clue',
+        'crime',
+        'detective',
+        'forensics',
+        'identity',
+        'mystery',
+        'print',
+        'safety',
+        'trace',
+        'criminalistică',
+        'identitate',
+        'investigație',
+        'siguranță'
     ]
 };
 /*other*/
@@ -9953,22 +19125,62 @@ emojis_language[lang][13] = {
         ':pile_of_poo:',
         'Câini Pământ',
         'Poc zâmbet',
-        ':brown:'
+        ':brown:',
+        'caca',
+        'comic',
+        'duhnește',
+        'duhoare',
+        'față',
+        'fml',
+        'gură',
+        'monstru',
+        'ochi',
+        'pute',
+        'puturos',
+        'rahat',
+        'răhățel',
+        'urât mirositor'
     ],
     '💋': [
         'Marcă sărutată',
         ':kiss_mark:',
         'Umplutură de sărut',
-        ':red:'
+        ':red:',
+        'buze',
+        'emoție',
+        'inimă',
+        'întâlnire',
+        'romantic',
+        'roșu',
+        'sărut',
+        'sentiment',
+        'sexy',
+        'urmă de sărut',
+        'urme de buze'
     ],
     '🦴': [
         'Oase',
-        ':bone:'
+        ':bone:',
+        'câine',
+        'iadeș',
+        'mâncare',
+        'os',
+        'schelet'
     ],
     '🧳': [
         'Poreclă',
         ':luggage:',
-        'Suitcase'
+        'Suitcase',
+        'bagaj',
+        'călătorie',
+        'geamantan',
+        'geantă de voiaj',
+        'geantă roller',
+        'împachetare',
+        'împachetat',
+        'troler',
+        'valiză',
+        'voiaj'
     ],
     '🌂': [
         'Umbrelă închisă',
@@ -9976,40 +19188,86 @@ emojis_language[lang][13] = {
         'Umbrela intampinata',
         'Umbrela roz',
         ':pink:',
-        ':purple:'
+        ':purple:',
+        'accesoriu',
+        'ploaie',
+        'strâns',
+        'umbrelă'
     ],
     '☂️': [
         'Umbrelă',
         ':umbrella:',
-        ':purple:'
+        ':purple:',
+        'accesoriu',
+        'deschis',
+        'ploaie'
     ],
     '☔': [
         'Umbrela cu ploi picate',
         ':umbrella_with_rain_drops:',
         ':umbrella:',
         'Colectare',
-        'Rainy'
+        'Rainy',
+        'meteo',
+        'picături',
+        'ploaie',
+        'stropi de ploaie',
+        'umbrelă',
+        'umbrelă cu picături de ploaie',
+        'umbrelă cu stopi de ploaie',
+        'vreme'
     ],
     '🧵': [
         'Spool de discuchar@@0ii',
-        ':spool_of_thread:'
+        ':spool_of_thread:',
+        'ac',
+        'ac de cusut',
+        'ață',
+        'bobină',
+        'coardă',
+        'croitorie',
+        'cusut',
+        'fir',
+        'mosor'
     ],
     '🧶': [
         'Minge de Yarn',
-        ':ball_of_yarn:'
+        ':ball_of_yarn:',
+        'croșeta',
+        'croșetat',
+        'fir textil',
+        'ghem',
+        'împletit',
+        'lână',
+        'tricot',
+        'tricota',
+        'tricotat'
     ],
     '💄': [
-        'Lipstick',
+        'Ruj',
         ':lipstick:',
         'Pierdere de buze',
         'Machiaj',
-        ':red:'
+        ':red:',
+        'cosmetice',
+        'farduri',
+        'întâlnire',
+        'ruj de buze'
     ],
     '💍': [
         'Sună',
         ':ring:',
         'Inel de diamant',
-        'Angajament Inel'
+        'Angajament Inel',
+        'briliant',
+        'căsătorie',
+        'diamant',
+        'inel',
+        'logodnă',
+        'nuntă',
+        'romantic',
+        'scânteietor',
+        'strălucitor'
     ],
     '💎': [
         'Piatră de Piatră',
@@ -10017,8 +19275,15 @@ emojis_language[lang][13] = {
         'Diamant',
         'Bijuterie',
         'Piatră',
-        'Bijuterie',
-        ':blue:'
+        ':blue:',
+        'bani',
+        'căsătorie',
+        'logodnă',
+        'nestemată',
+        'nuntă',
+        'piatră prețioasă',
+        'romantic',
+        'valoare'
     ],
     '💥': [
         'Simbol de coliziune',
@@ -10027,13 +19292,37 @@ emojis_language[lang][13] = {
         'Explodare',
         'Impactul',
         'Parc roșu',
-        'Explozie'
+        'Explozie',
+        'a exploda',
+        'bandă desenată',
+        'benzi desenate',
+        'bombă',
+        'bum',
+        'ciocnire',
+        'coliziune',
+        'comic',
+        'desen',
+        'desene',
+        'impact',
+        'izbitură',
+        'lovitură'
     ],
     '💫': [
         'Simbol asistent',
         ':dizzy_symbol:',
         'Cerc și stea',
-        ':yellow:'
+        ':yellow:',
+        'amețeală',
+        'amețit',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desene',
+        'stea căzătoare',
+        'stele',
+        'steluțe',
+        'strălucire',
+        'strălucitor'
     ],
     '💦': [
         'Simbol de transpirație strălucitoare',
@@ -10042,7 +19331,23 @@ emojis_language[lang][13] = {
         'Pantaloni',
         'Apă împrăștiată',
         'Picături de apă',
-        ':blue:'
+        ':blue:',
+        'amuzant',
+        'apă',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desene',
+        'efort',
+        'picătură',
+        'picături',
+        'picături de transpirație',
+        'sală',
+        'sport',
+        'stropi',
+        'stropit',
+        'sudoare',
+        'transpirație'
     ],
     '💨': [
         'Spălare neregulată',
@@ -10052,7 +19357,22 @@ emojis_language[lang][13] = {
         'Vedere',
         'Vânt',
         'Simbol Dash',
-        'Gust de vânt'
+        'Gust de vânt',
+        'alergare',
+        'am șters-o',
+        'bandă desenată',
+        'dispar',
+        'dispărut',
+        'dus',
+        'fug',
+        'fugă',
+        'fum',
+        'grabă',
+        'nor',
+        'nor de praf',
+        'pârț',
+        'praf',
+        'viteză'
     ],
     '🌬️': [
         'Față vânt',
@@ -10060,7 +19380,14 @@ emojis_language[lang][13] = {
         'Vânt strălucitor',
         'Natura Maica',
         'Față de vânt',
-        ':white:'
+        ':white:',
+        'față',
+        'față suflând vânt',
+        'nor',
+        'suflă',
+        'suflare',
+        'suflu',
+        'vânt'
     ],
     '🐾': [
         'Printuri de Paw',
@@ -10068,14 +19395,22 @@ emojis_language[lang][13] = {
         'Printuri Pisică',
         'Câini Paw Printuri',
         'Kitten Paw Prints',
-        'Puppy Paw Printuri'
+        'Puppy Paw Printuri',
+        'labe',
+        'lăbuțe',
+        'picioare',
+        'urme',
+        'urme de lăbuțe'
     ],
     '🕸️': [
         'Web păianjen',
         ':spider_web:',
         'Cobweb',
         'Web',
-        'Păianjen'
+        'Păianjen',
+        'capcană',
+        'pânză',
+        'pânză de păianjen'
     ],
     '🦠': [
         'Microb',
@@ -10086,11 +19421,25 @@ emojis_language[lang][13] = {
         'Germ',
         'Microorganism',
         'Virus',
-        ':green:'
+        ':green:',
+        'amibă',
+        'bacterie',
+        'bacterii',
+        'biologie',
+        'știință'
     ],
     '💐': [
         'Buchet de flori',
-        ':bouquet_of_flowers:'
+        ':bouquet_of_flowers:',
+        'aniversare',
+        'buchet',
+        'dragoste',
+        'flori',
+        'întâlnire',
+        'iubire',
+        'plante',
+        'romantic',
+        'zi de naștere'
     ],
     '🌍': [
         'Globe prezintă Europa-Africa',
@@ -10101,7 +19450,13 @@ emojis_language[lang][13] = {
         'Planetă',
         'Lume',
         'Globe prezintă Europa şi Africa',
-        ':blue:'
+        ':blue:',
+        'africa',
+        'europa',
+        'Europa și Africa pe glob',
+        'glob pământesc',
+        'globul pământesc',
+        'Terra'
     ],
     '🌎': [
         'Globe Arata Americile',
@@ -10111,7 +19466,11 @@ emojis_language[lang][13] = {
         'Glob',
         'Planetă',
         'Lume',
-        ':blue:'
+        ':blue:',
+        'Americi',
+        'Americile pe glob',
+        'glob pământesc',
+        'Terra'
     ],
     '🌏': [
         'Globe prezintă Asia-Australia',
@@ -10122,14 +19481,28 @@ emojis_language[lang][13] = {
         'Planetă',
         'Lume',
         'Globe prezintă Asia şi Australia',
-        ':blue:'
+        ':blue:',
+        'asia',
+        'Asia și Australia pe glob',
+        'australia',
+        'glob pământesc',
+        'globul pământesc',
+        'Terra'
     ],
     '🌐': [
         'Glob cu Meridiani',
         ':globe_with_meridians:',
         'Internet',
         'World Wide Web',
-        'WWW'
+        'WWW',
+        'glob',
+        'glob cu meridiane',
+        'glob cu meridianele',
+        'glob pământesc',
+        'lume',
+        'meridiane',
+        'pământ',
+        'web'
     ],
     '🌑': [
         'Simbol Lună nouă',
@@ -10137,54 +19510,112 @@ emojis_language[lang][13] = {
         'Luna întunecată',
         'Umbra Lună',
         'Eclipse solare',
-        ':black:'
+        ':black:',
+        'întunecat',
+        'întuneric',
+        'lună',
+        'lună nouă',
+        'spațiu'
     ],
     '🌒': [
         'Simbol Lună Lună Waxing',
         ':waxing_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'concavă',
+        'crescătoare',
+        'creștere',
+        'lună',
+        'lună concavă în creștere',
+        'semilună',
+        'semilună în creștere',
+        'spațiu',
+        'vise'
     ],
     '🌓': [
         'Primul Simbolul Lunii',
         ':first_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'lună',
+        'lună în primul pătrar',
+        'pătrar',
+        'spațiu',
+        'unu'
     ],
     '🌔': [
         'Simbol Lună Gibbous',
         ':moon:',
         ':waxing_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'convexă',
+        'crescătoare',
+        'creștere',
+        'lună',
+        'lună convexă în creștere',
+        'semilună',
+        'spațiu'
     ],
     '🌕': [
         'Simbol Lună întreagă',
         ':full_moon:',
-        ':yellow:'
+        ':yellow:',
+        'lumină',
+        'lună',
+        'lună plină',
+        'plin',
+        'rotund',
+        'spațiu'
     ],
     '🌖': [
         'Simbol Lună Gibbous căzută',
         ':waning_gibbous_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'convexă',
+        'descreștere',
+        'lună',
+        'lună convexă în descreștere',
+        'lună descrescătoare',
+        'semilună',
+        'spațiu'
     ],
     '🌗': [
         'Ultimul simbol al lunii trimestrului',
         ':last_quarter_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'lună',
+        'lună în ultimul pătrar',
+        'pătrar',
+        'patru',
+        'spațiu'
     ],
     '🌘': [
         'Simbol Lună Lună Încălcată',
         ':waning_crescent_moon:',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'concavă',
+        'descreștere',
+        'lună',
+        'lună concavă în descreștere',
+        'lună crescătoare',
+        'semilună',
+        'spațiu'
     ],
     '🌙': [
         'Lună Crescentă',
         ':crescent_moon:',
-        ':yellow:'
+        ':yellow:',
+        'creștere',
+        'islam',
+        'lună',
+        'lună crescătoare',
+        'ramadan',
+        'semilună',
+        'spațiu'
     ],
     '🌚': [
         'Lună nouă cu față',
@@ -10194,7 +19625,12 @@ emojis_language[lang][13] = {
         'Luna Molester',
         ':black:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'față',
+        'întuneric',
+        'lună',
+        'rotundă',
+        'spațiu'
     ],
     '🌝': [
         'Lună întreagă cu față',
@@ -10202,19 +19638,35 @@ emojis_language[lang][13] = {
         'Moonface',
         'Zâmbet Lună',
         'Lună zâmbitoare',
-        ':yellow:'
+        ':yellow:',
+        'față',
+        'lună plină',
+        'lună plină cu față'
     ],
     '🌛': [
         'Prima Lună trimestrială cu față',
         ':first_quarter_moon_with_face:',
         ':first_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'față',
+        'lună',
+        'lună cu față în primul pătrar',
+        'pătrar',
+        'spațiu',
+        'unu'
     ],
     '🌜': [
         'Ultima Lună Quarter cu Face',
         ':last_quarter_moon_with_face:',
         ':last_quarter_moon_face:',
-        ':yellow:'
+        ':yellow:',
+        'față',
+        'lună',
+        'lună cu față',
+        'lună în ultimul pătrar cu față',
+        'pătrar',
+        'patru',
+        'vise'
     ],
     '🌞': [
         'Duminică cu fața',
@@ -10222,39 +19674,77 @@ emojis_language[lang][13] = {
         'Zâmbet Smiley',
         'Sunface',
         'Zâmbet Soare',
-        ':yellow:'
+        ':yellow:',
+        'căldură',
+        'față',
+        'însorit',
+        'luminos',
+        'meteo',
+        'plajă',
+        'raze',
+        'soare',
+        'soare cu față',
+        'vreme frumoasă',
+        'zi însorită'
     ],
     '☀️': [
         'Soare',
         ':sun:',
         'Insorit',
-        ':yellow:'
+        ':yellow:',
+        'însorit',
+        'lumină',
+        'luminos',
+        'meteo',
+        'raze',
+        'spațiu',
+        'strălucitor',
+        'vreme'
     ],
     '⭐': [
         'Stea',
         ':star:',
         'Stea medie albă',
-        ':yellow:'
+        ':yellow:',
+        'astronomie',
+        'stele',
+        'steluță'
     ],
     '🌟': [
         'Steaua strălucitoare',
         ':glowing_star:',
-        'Steaua strălucitoare',
-        ':yellow:'
+        ':yellow:',
+        'noapte',
+        'sclipici',
+        'sclipicios',
+        'sclipitor',
+        'stea',
+        'stea strălucitoare',
+        'strălucire',
+        'victorie'
     ],
     '☁️': [
         'Nor',
         ':cloud:',
         'Înnorat',
         'Depășire',
-        ':white:'
+        ':white:',
+        'meteo',
+        'norișor',
+        'vreme'
     ],
     '⛅': [
         'Norul din spatele soarelui',
         ':thunder_cloud_and_rain:',
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
-        ':white:'
+        ':white:',
+        'înnorat',
+        'meteo',
+        'nor',
+        'soare',
+        'soare în nori',
+        'vreme'
     ],
     '⛈️': [
         'Cloud cu iluminat și ploaie',
@@ -10262,7 +19752,17 @@ emojis_language[lang][13] = {
         ':thunder_cloud_rain:',
         ':cloud_with_lightning_and_rain:',
         'Thunder Cloud și Ploaie',
-        ':white:'
+        ':white:',
+        'fulger',
+        'furtună',
+        'nor',
+        'nor cu fulger și ploaie',
+        'ploaie',
+        'poaie cu fulger',
+        'soare',
+        'trăsnet',
+        'tunet',
+        'vreme'
     ],
     '🌤️': [
         'Soare alb cu Nor Mic',
@@ -10271,13 +19771,24 @@ emojis_language[lang][13] = {
         ':sun_small_cloud:',
         ':white_sun_small_cloud:',
         ':white_sun_with_small_cloud:',
-        ':white:'
+        ':white:',
+        'meteo',
+        'nor',
+        'soare',
+        'soare după un nor mic',
+        'vreme'
     ],
     '🌥️': [
         'Soare în spatele Norului Mare',
         ':sun_behind_large_cloud:',
         'Nor alb de soare în spatele soarelui',
-        ':white:'
+        ':white:',
+        'înnorat',
+        'meteo',
+        'nor',
+        'soare',
+        'soare după un nor mare',
+        'vreme'
     ],
     '🌦️': [
         'White Sun Behind Cloud cu ploaie',
@@ -10285,34 +19796,64 @@ emojis_language[lang][13] = {
         ':partly_sunny_rain:',
         ':white_sun_rain_cloud:',
         ':white_sun_behind_cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'meteo',
+        'nor',
+        'norișor',
+        'ploaie',
+        'soare',
+        'soare după nor cu ploaie',
+        'vreme'
     ],
     '🌧️': [
         'Nor cu ploaie',
         ':cloud_with_rain:',
-        ':white:'
+        ':white:',
+        'meteo',
+        'nor',
+        'norișor',
+        'ploaie',
+        'vreme'
     ],
     '🌨️': [
         'Cloud cu zăpadă',
         ':cloud_with_snow:',
-        ':white:'
+        ':white:',
+        'fulgi',
+        'ninsoare',
+        'nor',
+        'nor de ninsoare',
+        'vreme',
+        'zăpadă'
     ],
     '🌩️': [
         'Cloud cu Fulger',
         ':cloud_with_lightning:',
-        ':white:'
+        ':white:',
+        'fulger',
+        'nor',
+        'nor cu fulger',
+        'vreme'
     ],
     '🌪️': [
         'Tornadă',
         ':tornado:',
-        'Cloud cu Tornado'
+        'Cloud cu Tornado',
+        'meteo',
+        'nor',
+        'vânt',
+        'vârtej',
+        'vreme'
     ],
     '🌫️': [
-        'Fog',
+        'Ceață',
         ':fag:',
         ':white:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'meteo',
+        'nor',
+        'vreme'
     ],
     '🌈': [
         'Curcubeu',
@@ -10320,14 +19861,38 @@ emojis_language[lang][13] = {
         'Pridă Gay',
         'Curcubeul primar',
         'LGBTQIA+',
-        'LGBT+'
+        'LGBT+',
+        'cer',
+        'culori',
+        'gay',
+        'glbt',
+        'homosexual',
+        'lesbiane',
+        'lgbt',
+        'lgbtq',
+        'lgbtqia',
+        'natură',
+        'pride',
+        'queer',
+        'trans',
+        'transsexual',
+        'vreme'
     ],
     '❄️': [
         'fulg de zăpadă',
         ':snowflake:',
         'Ninsoare',
-        'Ninsoare',
-        ':white:'
+        ':white:',
+        'frig',
+        'fulg',
+        'fulg de nea',
+        'ger',
+        'meteo',
+        'nea',
+        'omăt',
+        'rece',
+        'vreme',
+        'zăpadă'
     ],
     '🌀': [
         'Ciclon',
@@ -10335,20 +19900,43 @@ emojis_language[lang][13] = {
         'Uragan',
         'Spirală',
         'Rotire',
-        'Tornadă'
+        'Tornadă',
+        'amețeală',
+        'amețit',
+        'meteo',
+        'taifun',
+        'vârtej',
+        'vortex',
+        'vreme'
     ],
     '⚡': [
         'Semn de tensiune mare',
         ':high_voltage_sign:',
         'Bolt de iluminat',
         'Thunderbolt',
-        'Tensiune mare'
+        'Tensiune mare',
+        'curent',
+        'electric',
+        'electricitate',
+        'fulger',
+        'înaltă tensiune',
+        'natură',
+        'pericol',
+        'tunet',
+        'voltaj',
+        'voltaj mare'
     ],
     '☃️': [
         'Om de zăpadă',
         ':snowman:',
         'Om de zăpadă cu fulgi de zăpadă',
-        ':white:'
+        ':white:',
+        'frig',
+        'ger',
+        'nea',
+        'om',
+        'omăt',
+        'zăpadă'
     ],
     '⛄': [
         'Om de zăpadă fără zăpadă',
@@ -10357,11 +19945,17 @@ emojis_language[lang][13] = {
         'Omul de zăpadă',
         'Olaf',
         'Om de zăpadă',
-        ':white:'
+        ':white:',
+        'frig',
+        'ger',
+        'om',
+        'zăpadă'
     ],
     '☄️': [
         'Cometa',
-        ':comet:'
+        ':comet:',
+        'cometă',
+        'spațiu'
     ],
     '🔥': [
         'Foc',
@@ -10370,21 +19964,64 @@ emojis_language[lang][13] = {
         'Fierbinte',
         'Lit',
         'Snapstreak',
-        ':red:'
+        ':red:',
+        'arde',
+        'arsură',
+        'căldură',
+        'flamă',
+        'lumină'
     ],
     '💧': [
-        'Droplet',
+        'Picătură',
         ':droplet:',
         'Apă',
         'Drop de apă',
-        ':blue:'
+        ':blue:',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desene',
+        'lacrimă',
+        'lichid',
+        'natură',
+        'rece',
+        'transpirație',
+        'trist',
+        'tristețe',
+        'vreme'
     ],
     '✨': [
         'Parchete',
         ':sparkles:',
         'scuipător',
         'Shiny',
-        'Nou'
+        'Nou',
+        '*',
+        'luminițe',
+        'magic',
+        'magie',
+        'scântei',
+        'sclipici',
+        'stea',
+        'steluță',
+        'steluțe',
+        'strălucire'
+    ],
+    '🫟': [
+        'Împroșcare',
+        ':splatter:',
+        'drip',
+        'holi',
+        'ink',
+        'liquid',
+        'mess',
+        'paint',
+        'spill',
+        'stain',
+        'pată',
+        'stropi',
+        'vărsa',
+        'vopsea'
     ],
     '🌊': [
         'Val de apă',
@@ -10392,53 +20029,96 @@ emojis_language[lang][13] = {
         'Plajă',
         'Val de ocean',
         'Marea',
-        ':blue:'
+        ':blue:',
+        'apă',
+        'mare',
+        'natură',
+        'ocean',
+        'surf',
+        'surfer',
+        'val'
     ],
     '🎄': [
         'Copac de Crăciun',
         'caramidă_copacul',
         'Crăciun',
-        'Copac de Crăciun',
-        ':green:'
+        ':green:',
+        'brad',
+        'brad de Crăciun',
+        'pom de crăciun',
+        'sărbătoare'
     ],
     '🎃': [
         'Jack-O-Lanternă',
         'pack_o_lantern',
         'Halloween',
         'Dovleac',
-        ':orange:'
+        ':orange:',
+        'bostan',
+        'dovleac cu felinar',
+        'față',
+        'felinar',
+        'jack-o-lantern',
+        'lanternă din dovleac',
+        'lumânare',
+        'sărbătoare'
     ],
     '🌻': [
         'Floare soarelui',
         ':sunflower:',
         'Floare galbenă',
-        ':yellow:'
+        ':yellow:',
+        'câmp',
+        'floare',
+        'floarea soarelui',
+        'galben',
+        'plantă',
+        'soare'
     ],
     '🌼': [
-        'Blossom',
+        'Boboc',
         ':blossom:',
         'Floare înflorire',
         'Daisy',
         'Floare galbenă',
-        ':yellow:'
+        ':yellow:',
+        'eforescență',
+        'floare',
+        'înflorire',
+        'păpădie',
+        'plantă'
     ],
     '🌷': [
-        'Tulip',
+        'Lalea',
         ':tulip:',
-        ':pink:'
+        ':pink:',
+        'floare',
+        'mugur',
+        'plantă',
+        'primăvară'
     ],
     '🌹': [
         'Floare Trandafir',
         ':rose_flower:',
         'Trandafir Roșu',
-        ':red:'
+        ':red:',
+        'elegant',
+        'floare',
+        'frumusețe',
+        'iubire',
+        'plantă',
+        'roșu',
+        'trandafir'
     ],
     '☘️': [
-        'Shamrock',
+        'Trifoi',
         ':shamrock:',
         'Clover',
         'Trefoil',
-        ':green:'
+        ':green:',
+        'irlandez',
+        'noroc',
+        'plantă'
     ],
     '🍀': [
         'Clover cu patru frunze',
@@ -10447,14 +20127,28 @@ emojis_language[lang][13] = {
         'Irlanda',
         'Norocos',
         'Fortăreață',
-        ':green:'
+        ':green:',
+        'frunze',
+        'irlandez',
+        'noroc',
+        'patru',
+        'patru foi',
+        'plantă',
+        'trifoi',
+        'trifoi cu patru foi'
     ],
     '🌸': [
-        'Cherry Blossom',
+        'Floare de cireș',
         ':cherry_blossom:',
         'Floare roz',
         'Sakura',
-        ':pink:'
+        ':pink:',
+        'cireș',
+        'floare',
+        'parfum',
+        'plantă',
+        'pom',
+        'primăvară'
     ],
     '💮': [
         'Floare albă',
@@ -10462,64 +20156,147 @@ emojis_language[lang][13] = {
         'Cherry Blossom',
         'Hârtie Doy',
         'Timbru bun',
-        ':white:'
+        ':white:',
+        'floare',
+        'puritate'
     ],
     '🌺': [
         'Hibiscus',
         ':hibiscus:',
-        ':red:'
+        ':red:',
+        'floare',
+        'plantă'
     ],
     '🏵️': [
         'Rozetă',
         ':rosette:',
         ':orange:',
-        ':yellow:'
+        ':yellow:',
+        'floare',
+        'plantă'
+    ],
+    '🥀': [
+        'Floare ofilită',
+        ':wilted_rose:',
+        'Wilted Flower',
+        ':rose:',
+        ':wilted_flower:',
+        'Dying Flower',
+        'Dead Flower',
+        ':red:',
+        'dying',
+        'flower',
+        'wilted',
+        'floare',
+        'ofilire',
+        'ofilit',
+        'trandafir'
     ],
     '🌱': [
-        'Seedling',
+        'Răsad',
         ':seedling:',
         'Primăvară',
         'Sprout',
         'Sporire',
-        ':green:'
+        ':green:',
+        'înmuguri',
+        'lăstar',
+        'mugur',
+        'muguri',
+        'plantă'
     ],
     '🌲': [
         'Arbore Evergreen',
         ':evergreen_tree:',
         'Arbore Fir',
         'Pin de pin',
-        ':green:'
+        ':green:',
+        'arbore conifer',
+        'brad',
+        'conifer',
+        'copac',
+        'crăciun',
+        'pom de crăciun'
     ],
     '🌳': [
         'Copac deciduos',
         ':deciduous_tree:',
         'Copac rotunjit',
-        ':green:'
+        ':green:',
+        'arbore foios',
+        'copac',
+        'frunze căzătoare',
+        'pădure verde'
+    ],
+    '🪾': [
+        'Copac desfrunzit',
+        ':leafless_tree:',
+        'bare',
+        'barren',
+        'branches',
+        'dead',
+        'drought',
+        'leafless',
+        'tree',
+        'trunk',
+        'winter',
+        'wood',
+        'arid',
+        'copac fără frunze',
+        'iarnă',
+        'nefertil',
+        'neroditor',
+        'secetă',
+        'sterp'
     ],
     '🌴': [
         'Palm Copac',
         ':palm_tree:',
         'Arbore de cocos',
-        ':green:'
+        ':green:',
+        'copac',
+        'exotic',
+        'palmier',
+        'plajă',
+        'tropical'
     ],
     '🎋': [
         'Copac Tanabata',
         ':tanabata_tree:',
         'Tanabata',
-        'Arbore dorinte'
+        'Arbore dorinte',
+        'copac',
+        'japonez',
+        'japonia',
+        'sărbătoare',
+        'steag'
     ],
     '🎍': [
         'Decorație Pin',
         ':pine_decoration:',
         'Bambus',
         'Kadomatu',
-        'Decorare de An Nou'
+        'Decorare de An Nou',
+        'decor',
+        'decorațiune de pin',
+        'decorațiune japoneză de pin',
+        'japonez',
+        'japoneză',
+        'pin',
+        'plantă',
+        'sărbătoare'
     ],
     '🌵': [
         'Cactus',
         ':cactus:',
         'Desert',
-        ':green:'
+        ':green:',
+        'arid',
+        'deșert',
+        'natură',
+        'plantă',
+        'secetă',
+        'țepi'
     ],
     '🌾': [
         'Capul orezului',
@@ -10527,14 +20304,25 @@ emojis_language[lang][13] = {
         'Decupați',
         'Agricultură',
         'Grâu',
-        'Urechea orezului'
+        'Urechea orezului',
+        'apă',
+        'cereală',
+        'grâne',
+        'orez',
+        'plantă',
+        'snop',
+        'snop de orez',
+        'spic'
     ],
     '🌿': [
         'Iarbă',
         ':herb:',
         'Decupați',
         'Plantă',
-        ':green:'
+        ':green:',
+        'condiment',
+        'frunză',
+        'plantă aromatică'
     ],
     '🍁': [
         'Frunză de Arțar',
@@ -10542,7 +20330,10 @@ emojis_language[lang][13] = {
         'Canada',
         'Canadiană',
         'Arțar',
-        ':brown:'
+        ':brown:',
+        'frunză',
+        'frunză în cădere',
+        'roșu'
     ],
     '🍂': [
         'Frunză de căzut',
@@ -10552,7 +20343,13 @@ emojis_language[lang][13] = {
         'Frunze maro',
         'Frunze de căderi',
         'Frunze de căzut',
-        ':brown:'
+        ':brown:',
+        'cădere',
+        'frunză',
+        'frunză în cădere',
+        'frunze',
+        'frunze căzătoare',
+        'toamnă'
     ],
     '🍃': [
         'Frunză Flutter în vânt',
@@ -10560,17 +20357,31 @@ emojis_language[lang][13] = {
         ':leaves:',
         'Frunze verzi',
         'Primăvară',
-        ':green:'
+        ':green:',
+        'frunză',
+        'frunză în aer',
+        'frunză plutind în aer',
+        'plutire',
+        'vânt'
     ],
     '🪴': [
         'Instalație potentă',
         ':potted_plant:',
-        ':green:'
+        ':green:',
+        'casă',
+        'crește',
+        'cultiva',
+        'decor',
+        'ghiveci',
+        'plantă',
+        'plantă în ghiveci'
     ],
     '🪸': [
         'Coral',
         ':coral:',
-        'Schimbările climatice'
+        'Schimbările climatice',
+        'ocean',
+        'recif'
     ],
     '🪷': [
         'Lotus',
@@ -10578,74 +20389,167 @@ emojis_language[lang][13] = {
         'Puritate',
         'Frumusețe',
         'Calimeală',
-        'Serenitate'
+        'Serenitate',
+        'budism',
+        'floare',
+        'hinduism',
+        'India',
+        'nufăr',
+        'Vietnam'
     ],
     '🪻': [
-        'Hyacinth',
+        'Zambilă',
         ':hyacinth:',
         'Purple flower',
-        ':purple:'
+        ':purple:',
+        'floare',
+        'gura leului',
+        'hyacinthus',
+        'iacint',
+        'lavandă',
+        'lila',
+        'lupin',
+        'primăvară',
+        'violet'
     ],
     '🫛': [
-        'Pea Pod',
+        'Păstaie de mazăre',
         ':pea_pod:',
-        ':green:'
+        ':green:',
+        'boabe',
+        'edamame',
+        'legumă',
+        'leguminoasă',
+        'mazăre',
+        'păstaie'
     ],
     '🫚': [
-        'Ginger root',
+        'Rădăcină de ghimbir',
         ':ginger:',
         'Spice',
         'Flavour',
-        ':brown:'
+        ':brown:',
+        'bere',
+        'condiment',
+        'rădăcină'
     ],
     '🔑': [
         'Cheie',
         ':key:',
         'Cheie de aur',
         ':gold:',
-        ':yellow:'
+        ':yellow:',
+        'descuia',
+        'încuia',
+        'lacăt',
+        'parolă'
     ],
     '🗝️': [
         'Cheie veche',
         ':old_key:',
-        ':brown:'
+        ':brown:',
+        'cheie',
+        'închis',
+        'încuiat',
+        'indiciu',
+        'lacăt',
+        'vechi',
+        'vechime'
     ],
     '🔨': [
         'Ciocan',
         ':hammer:',
         'Ciocan de CDrept',
         'Handyman',
-        'Unelte'
+        'Unelte',
+        'bricolaj',
+        'construcții',
+        'cui',
+        'instrument',
+        'reparații',
+        'unealtă'
     ],
     '⛏️': [
         'Alege',
         ':pick:',
-        'Târnăcop'
+        'Târnăcop',
+        'ciocan',
+        'instrument',
+        'minerit',
+        'pământ',
+        'săpat',
+        'unealtă'
     ],
     '🪓': [
         'Topor',
         ':axe:',
-        'pompier'
+        'pompier',
+        'despica',
+        'lemn',
+        'reteza',
+        'secure',
+        'tăiat',
+        'toporișcă'
     ],
     '🪚': [
         'Fierăstrău de dulgher',
-        ':carpentry_saw:'
+        ':carpentry_saw:',
+        'cherestea',
+        'dulgher',
+        'ferăstrău',
+        'fierăstrău',
+        'fierăstrău pentru tămplărie',
+        'instrument',
+        'lemne',
+        'obiect',
+        'sculă',
+        'tăiat',
+        'tăiere',
+        'tâmplar',
+        'unealtă'
     ],
     '🪛': [
         'Șofer',
-        ':screwdriver:'
+        ':screwdriver:',
+        'instrument',
+        'meșter',
+        'priceput',
+        'repara',
+        'sculă',
+        'șurub',
+        'șurubelniță',
+        'unealtă'
     ],
     '🪝': [
         'Cârlig',
-        ':hook:'
+        ':hook:',
+        'ademenit',
+        'agățat',
+        'argument de vânzare',
+        'captură',
+        'momeală',
+        'obiect',
+        'pescuit'
     ],
     '🪠': [
-        'Plunger',
-        ':plunger:'
+        'Pompă de aspirare',
+        ':plunger:',
+        'chiuvetă',
+        'desfundare',
+        'instalator',
+        'obiect',
+        'pompă',
+        'pompă de desfundat',
+        'toaletă',
+        'ventuză'
     ],
     '🪣': [
         'Găleată',
-        ':bucket:'
+        ':bucket:',
+        'căldare',
+        'obiect',
+        'recipient',
+        'vas'
     ],
     '🔩': [
         'Nut și Bolt',
@@ -10653,7 +20557,13 @@ emojis_language[lang][13] = {
         'Bolt',
         'Ecran',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bricolaj',
+        'instrument',
+        'piuliță',
+        'șurub',
+        'șurub și piuliță',
+        'unealtă'
     ],
     '🗜️': [
         'Climbare',
@@ -10662,66 +20572,127 @@ emojis_language[lang][13] = {
         'WinZip',
         'Compresie',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'comprimare',
+        'instrument',
+        'menghină',
+        'strânsoare',
+        'unealtă'
     ],
     '🔒': [
         'Blocat',
         ':locked:',
         'Blocare închisă',
-        'Padlock'
+        'Padlock',
+        'închis',
+        'încuiat',
+        'lacăt',
+        'privat',
+        'siguranță'
     ],
     '🔓': [
         'Deblocat',
         ':unlocked:',
         'Deschide Padlock',
-        'Deschide Blocare'
+        'Deschide Blocare',
+        'debloca',
+        'deschide',
+        'deschis',
+        'descuia',
+        'descuiat',
+        'lacăt',
+        'spart'
     ],
     '🔏': [
         'Blocat cu stiloul injector',
         ':locked_with_pen:',
         'Blocare şi stilou injector',
         'Blocaţi cu Stiloul Funtain',
-        'Blocaţi cu stiloul injector (pen-ul) preumplut'
+        'Blocaţi cu stiloul injector (pen-ul) preumplut',
+        'cerneală',
+        'confidențialitate',
+        'lacăt',
+        'lacăt cu stilou',
+        'peniță',
+        'stilou'
     ],
     '🔐': [
         'Blocat cu Cheie',
         ':locked_with_key:',
-        'Blocare închisă cu cheie'
+        'Blocare închisă cu cheie',
+        'cheie',
+        'închis',
+        'încuiat',
+        'lacăt',
+        'lacăt de bicicletă',
+        'lacăt închis cu cheie',
+        'securizat',
+        'sigur',
+        'siguranță'
     ],
     '🗡️': [
-        'Dagger',
+        'Pumnal',
         ':dagger:',
         'Armă de cuţit',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'armă',
+        'cuțit'
     ],
     '⚔️': [
         'Sabie încrucişată',
         ':crossed_swords:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'arme',
+        'bătălie',
+        'încrucișare',
+        'încrucișate',
+        'luptă',
+        'săbii încrucișate',
+        'spade'
     ],
     '🔫': [
-        'Pistol',
+        'Pistol cu apă',
         ':pistol:',
         'Tun',
         'Revolver',
         'Tun glisant',
         'Tun de apă',
-        'Pistol de apă'
+        'Pistol de apă',
+        'armă',
+        'armă de foc',
+        'pistol',
+        'pistolet'
     ],
     '🧰': [
         'Utilitare',
         ':toolbox:',
-        ':red:'
+        ':red:',
+        'cufăr',
+        'cutie',
+        'cutie de scule',
+        'cutie roșie',
+        'instrument',
+        'ladă',
+        'mecanic',
+        'sculă',
+        'trusă de scule',
+        'unealtă',
+        'unelte'
     ],
     '🧲': [
         'Magnet',
         ':magnet:',
-        ':red:'
+        ':red:',
+        'atracție',
+        'formă de u',
+        'magnetic',
+        'potcoavă',
+        'pozitiv negativ'
     ],
     '💉': [
-        'Syringe',
+        'Seringă',
         ':syringe:',
         'Donaţii de sânge',
         'Test de sânge',
@@ -10729,51 +20700,106 @@ emojis_language[lang][13] = {
         'Vaccinarea',
         'sânge',
         'bolnav',
-        'ill'
+        'ill',
+        'antigripal',
+        'boală',
+        'doctor',
+        'injecție',
+        'medicament',
+        'siringă',
+        'tratament',
+        'vaccin',
+        'vaccinare'
     ],
     '🧬': [
         'ADN',
         ':dna:',
-        'Helix dublu ADN'
+        'Helix dublu ADN',
+        'biolog',
+        'biologă',
+        'biologie',
+        'evoluție',
+        'evoluționism',
+        'genă',
+        'gene',
+        'genetică',
+        'viață'
     ],
     '🧪': [
         'Test tub',
         ':test_tube:',
-        ':green:'
+        ':green:',
+        'chimie',
+        'chimist',
+        'eprubetă',
+        'experiment',
+        'farmacist',
+        'laborator',
+        'știință'
     ],
     '🛏️': [
         'Pat',
         ':bed:',
-        'Cameră'
+        'Cameră',
+        'cazare',
+        'hotel',
+        'somn'
     ],
     '🛋️': [
         'Cupă și Lampă',
         ':couch_and_lamp:',
         'Lounge',
         'Setari',
-        'Sofa'
+        'Sofa',
+        'canapea',
+        'canapea și lampă',
+        'hotel',
+        'lampă',
+        'lumină',
+        'veioză'
     ],
     '🪑': [
         'Scaun',
-        ':chair:'
+        ':chair:',
+        'loc',
+        'mobilă',
+        'mobilier',
+        'șezut',
+        'stat jos'
     ],
     '🚪': [
         'Ușă',
         ':door:',
-        'Ușă',
-        'Ușă din față'
+        'Ușă din față',
+        'dulap',
+        'ușa de la intrare'
     ],
     '🪟': [
         'Fereastră',
-        ':window:'
+        ':window:',
+        'aer proaspăt',
+        'casă',
+        'deschidere',
+        'geam',
+        'obiect',
+        'ramă',
+        'transparent',
+        'vedere'
     ],
     '🪜': [
         'Scară',
-        ':ladder:'
+        ':ladder:',
+        'obiect',
+        'treaptă',
+        'urca'
     ],
     '🪞': [
         'Oglindă',
-        ':mirror:'
+        ':mirror:',
+        'obiect',
+        'oglindire',
+        'reflectare',
+        'reflexie'
     ],
     '🚽': [
         'Toaletă',
@@ -10782,78 +20808,145 @@ emojis_language[lang][13] = {
         'Loo',
         'Restaurare',
         'WC',
-        ':white:'
+        ':white:',
+        'budă'
     ],
     '🚿': [
         'Duș',
         ':shower:',
         'Capul dușului',
-        ':shower:'
+        'apă'
     ],
     '🛁': [
-        'Bathtub',
+        'Cadă',
         ':bathtub:',
         'Bată cu balon',
-        ':shower:'
+        ':shower:',
+        'baie'
     ],
     '🧴': [
         'Flacon de loţiune',
-        ':location_bottle:'
+        ':location_bottle:',
+        'anti-UV',
+        'cremă',
+        'cremă hidratantă',
+        'flacon de loțiune',
+        'loțiune',
+        'loțiune UV',
+        'protecție solară',
+        'șampon',
+        'unguent'
     ],
     '🧷': [
         'Fixare de siguranţă',
         ':safety_pin:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'ac de siguranță',
+        'agrafă',
+        'clamă',
+        'scutec'
     ],
     '🧺': [
         'Coș',
         ':basket:',
-        ':brown:'
+        ':brown:',
+        'agricultură',
+        'picnic',
+        'recoltă',
+        'rufe'
     ],
     '🧻': [
         'Rolul hârtiei',
         ':roll_of_paper:',
         'Hârtie de toaletă',
-        ':white:'
+        ':white:',
+        'hârtie igienică',
+        'prosop de hârtie',
+        'rolă de hârtie',
+        'sul de hârtie'
     ],
     '🧼': [
         'Bară de săpun',
         ':bar_of_soap:',
         'Tidy',
         'Clean',
-        'Scrub'
+        'Scrub',
+        'baie',
+        'clăbuc',
+        'curat',
+        'curățare',
+        'curățat',
+        'curățenie',
+        'îmbăiere',
+        'săpun',
+        'săpunieră',
+        'spălare',
+        'spumă'
     ],
     '🧽': [
         'Ciob',
         ':sponge:',
-        ':yellow:'
+        ':yellow:',
+        'absorbant',
+        'burete',
+        'curățare',
+        'curățat',
+        'curățenie',
+        'poros',
+        'stoarcere'
     ],
     '🧯': [
         'Stingător de incendiu',
         ':fire_extinguisher:',
-        ':red:'
+        ':red:',
+        'anti-incendiu',
+        'extinctor',
+        'foc',
+        'înăbușire',
+        'incendiu',
+        'stingător',
+        'stinge',
+        'stingere'
     ],
     '🚬': [
         'Țigarete',
         ':cigarette:',
-        'Simbol de fum'
+        'Simbol de fum',
+        'fum',
+        'fumat',
+        'scrum',
+        'țigară'
     ],
     '⚰️': [
         'Cuptor',
         ':coffin:',
         'Casket',
         'Funeral',
-        ':brown:'
+        ':brown:',
+        'coșciug',
+        'înmormântare',
+        'moarte',
+        'mort',
+        'sicriu',
+        'vampir'
     ],
     '⚱️': [
         'Urn funerar',
         ':funeral_urn:',
-        'Vază'
+        'Vază',
+        'cenușă',
+        'incinerare',
+        'înmormântare',
+        'moarte',
+        'urnă',
+        'urnă funerară'
     ],
     '🛡️': [
         'Scut',
-        ':shield:'
+        ':shield:',
+        'armă',
+        'protecție'
     ],
     '⚙️': [
         'Unelte',
@@ -10861,16 +20954,137 @@ emojis_language[lang][13] = {
         'Setări',
         'Opţiuni',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'instrument',
+        'roată',
+        'roată dințată',
+        'roată zimțată',
+        'rotiță',
+        'rotiță dințată',
+        'rotiță zimțată',
+        'zimți'
+    ],
+    '⚒️': [
+        'Ciocan și daltă',
+        ':hammer_and_pick:',
+        'Tools',
+        'hammer',
+        'pick',
+        'tool',
+        'cheie',
+        'ciocan',
+        'daltă',
+        'instrument',
+        'târnăcop'
+    ],
+    '🛠️': [
+        'Ciocan și cheie fixă',
+        ':hammer_and_wrench:',
+        'Tools',
+        'hammer',
+        'spanner',
+        'tool',
+        'wrench',
+        'cheie de piulițe',
+        'cheie fixă',
+        'cheie franceză',
+        'ciocan',
+        'ciocan și cheie',
+        'instrument',
+        'unealtă'
+    ],
+    '🔧': [
+        'Cheie fixă',
+        ':wrench:',
+        'Tools',
+        'home',
+        'improvement',
+        'spanner',
+        'tool',
+        'bricolaj',
+        'cheie de piulițe',
+        'cheie franceză',
+        'instrument',
+        'piuliță',
+        'reparare',
+        'reparații'
+    ],
+    '📒': [
+        'Registru',
+        ':ledger:',
+        'Office',
+        'notebook',
+        'caiet de notițe',
+        'carnet',
+        'date'
+    ],
+    '💹': [
+        'Grafic ascendent cu yen',
+        ':chart_increasing_with_yen:',
+        'Office',
+        'bank',
+        'chart',
+        'currency',
+        'graph',
+        'growth',
+        'increasing',
+        'market',
+        'money',
+        'rise',
+        'trend',
+        'upward',
+        'yen',
+        'bancă',
+        'bani',
+        'creștere',
+        'grafic',
+        'în sus',
+        'piață',
+        'piață valutară',
+        'valută'
+    ],
+    '✉️': [
+        'Plic',
+        ':envelope:',
+        'Office',
+        'Email',
+        'e-mail',
+        'letter',
+        'scrisoare'
+    ],
+    '🗒️': [
+        'Blocnotes cu spirală',
+        ':spiral_notepad:',
+        'Office',
+        'note',
+        'notepad',
+        'pad',
+        'spiral',
+        'caiet cu spirală',
+        'carnet',
+        'notițe',
+        'spirală'
     ],
     '⚖️': [
         'Scala soldului',
         ':balance_scale:',
-        'Scalele justiției'
+        'Scalele justiției',
+        'balanță',
+        'cântar',
+        'cântărit',
+        'dreptate',
+        'egalitate',
+        'greutate',
+        'instrument',
+        'justiție',
+        'zodiac',
+        'zodie'
     ],
     '⛓️': [
         'Lanțuri',
-        ':chains:'
+        ':chains:',
+        'lanț',
+        'zale'
     ],
     '🔗': [
         'Link-ul',
@@ -10879,17 +21093,28 @@ emojis_language[lang][13] = {
         'Hiperlink',
         'Lanț conectat',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'conexiune',
+        'legătură',
+        'link',
+        'verigă',
+        'za',
+        'zale'
     ],
     '⛓️‍💥': [
-        'Broken chain',
+        'Lanț rupt',
         ':broken_chain:',
         'Chain',
         'Hyperlink',
         'Linked Chain',
         'Unlinked chain',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cătușe',
+        'lanț',
+        'libertate',
+        'rupere',
+        'rupt'
     ],
     '💀': [
         'Craniu',
@@ -10897,19 +21122,46 @@ emojis_language[lang][13] = {
         'Deces',
         'Craniu gri',
         'Schelet',
-        ':white:'
+        ':white:',
+        'am murit',
+        'basm',
+        'cap',
+        'corp',
+        'față',
+        'moarte',
+        'monstru',
+        'mor',
+        'mort',
+        'poveste'
     ],
     '☠️': [
         'Craniu și Arbalete',
         ':skull_and_crossbones:',
-        ':white:'
+        ':white:',
+        'craniu',
+        'craniu cu oase încrucișate',
+        'față',
+        'moarte',
+        'monstru',
+        'mort',
+        'oase',
+        'oase încrucișate',
+        'os'
     ],
     '🎡': [
         'Roată de ferris',
         ':ferris_wheel:',
         'Roată mare',
         'Fairgroundl',
-        'Roată de observație'
+        'Roată de observație',
+        'bâlci',
+        'carnaval',
+        'distracție',
+        'parc de distracții',
+        'parc tematic',
+        'roată',
+        'roata mare',
+        'roata mare de carnaval'
     ],
     '⛽': [
         'Pompă de combustibil',
@@ -10917,7 +21169,13 @@ emojis_language[lang][13] = {
         'Ulei',
         'Benzină',
         'Gaze',
-        ':red:'
+        ':red:',
+        'alimentare',
+        'benzinărie',
+        'combustibil',
+        'diesel',
+        'pompă',
+        'pompă de alimentare la benzinărie'
     ],
     '🚨': [
         'Maşinile de poliţie se dezlănţuie uşor',
@@ -10926,7 +21184,19 @@ emojis_language[lang][13] = {
         'Lumină de urgență',
         'Lumină intermitentă',
         'Siren',
-        ':red:'
+        ':red:',
+        'alertă',
+        'far',
+        'girofar',
+        'girofar de poliție',
+        'lumină',
+        'mașină',
+        'mașină de poliție',
+        'poliție',
+        'semnal luminos',
+        'sirenă',
+        'sirene',
+        'urgență'
     ],
     '🚥': [
         'Lumină orizontală de trafic',
@@ -10934,7 +21204,14 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'intersecție',
+        'lumini',
+        'semafor',
+        'semafor orizontal',
+        'semnal',
+        'stop',
+        'trafic'
     ],
     '🚦': [
         'Lumina de trafic vertical',
@@ -10942,42 +21219,80 @@ emojis_language[lang][13] = {
         ':green:',
         ':red:',
         ':yellow:',
-        ':orange:'
+        ':orange:',
+        'condus',
+        'intersecție',
+        'semafor',
+        'semafor vertical',
+        'semnal',
+        'șofat',
+        'stop',
+        'trafic'
     ],
     '⚓': [
         'Anchor de tip Admirtern',
         ':anchor:',
-        'Pescara'
+        'Pescara',
+        'ancoră',
+        'ancorare',
+        'instrument',
+        'navă',
+        'vapor',
+        'vas'
     ],
     '🚧': [
         'Semn de construcție',
         ':construction_sign:',
         'Semn Negru și Galben Striped',
         ':yellow:',
-        ':black:'
+        ':black:',
+        'barieră',
+        'construcție',
+        'indicator',
+        'șantier'
     ],
     '🪂': [
-        'Parachute',
-        ':parachute:'
+        'Parașută',
+        ':parachute:',
+        'deltaplanorism',
+        'parasailing',
+        'parașutism',
+        'salt cu parașuta',
+        'sport'
     ],
     '💺': [
         'Scaun',
         ':seat:',
-        'Avion avion cu autobuzul'
+        'Avion avion cu autobuzul',
+        'loc',
+        'loc în mijloc de transport',
+        'loc liber',
+        'transport'
     ],
     '🪐': [
-        'Saturn',
-        ':saturn:'
+        'Planetă cu inele',
+        ':saturn:',
+        'saturn',
+        'saturnian',
+        'spațiu'
     ],
     '🎆': [
         'Artificii',
         ':fireworks:',
-        'Explozie'
+        'Explozie',
+        'bum',
+        'cer',
+        'divertisment',
+        'sărbătoare'
     ],
     '🎇': [
-        'Senko Hanabi',
+        'Foc bengal',
         ':senko_hanabi:',
-        'Sparkler Artificii'
+        'Sparkler Artificii',
+        'artificii',
+        'petrecere',
+        'sărbătoare',
+        'scântei'
     ],
     '💷': [
         'Bancnota de liră',
@@ -10987,16 +21302,42 @@ emojis_language[lang][13] = {
         'Douăzeci de Note',
         'Bnot cu panou liră',
         ':purple:',
-        'Money'
+        'Money',
+        'bancă',
+        'bancnotă',
+        'bancnotă liră sterlină',
+        'bancnotă lire sterline',
+        'bani',
+        'cash',
+        'hârtie',
+        'liră',
+        'liră sterlină',
+        'lire',
+        'lire sterline',
+        'miliard',
+        'milion',
+        'monedă',
+        'valută'
     ],
     '💶': [
-        'Euro Banknote',
+        'Bancnotă euro',
         ':euro:',
         ':euro_banknote:',
         '100 € Notă',
         'Bnotă cu panou Euro',
         ':blue:',
-        'Money'
+        'Money',
+        '100',
+        'bancă',
+        'bancnotă',
+        'bani',
+        'bogat',
+        'cash',
+        'euro',
+        'hârtie',
+        'monedă',
+        'o sută',
+        'valută'
     ],
     '💵': [
         'Bancnote Dolar',
@@ -11007,7 +21348,16 @@ emojis_language[lang][13] = {
         'Factura Dolar',
         'Dolar american',
         ':green:',
-        'Money'
+        'Money',
+        'bancă',
+        'bancnotă',
+        'bani',
+        'dolar',
+        'dolari',
+        'hârtie',
+        'monedă',
+        'monedă de schimb',
+        'valută'
     ],
     '💴': [
         'Bancnota Yen',
@@ -11017,119 +21367,273 @@ emojis_language[lang][13] = {
         'Notă Yen',
         'Bannote cu panou Yen',
         ':yellow:',
-        'Money'
+        'Money',
+        'bancnotă',
+        'bani',
+        'cash',
+        'hârtie',
+        'monedă',
+        'monedă de schimb',
+        'valută',
+        'yen'
     ],
     '⛺': [
         'Cort de Campare',
-        ':camping_tent:'
+        ':camping_tent:',
+        'a merge cu cortul',
+        'camping',
+        'cort'
     ],
     '⛲': [
         'Fantana',
         ':fountain:',
         'Caracteristica apei',
         'Fântâna de apă',
-        'Parc'
+        'Parc',
+        'apă',
+        'fântână',
+        'fântână arteziană'
     ],
     '💰': [
         'Sac de Bani',
         ':money_bag:',
         'Moneybaguri',
         'Bogat',
-        '$'
+        '$',
+        'bancă',
+        'bani',
+        'bogăție',
+        'cash',
+        'câștig',
+        'câștigat',
+        'dolar',
+        'dolari',
+        'miliard',
+        'milion',
+        'numerar',
+        'pariu',
+        'plată',
+        'plătit',
+        'preț',
+        'pungă',
+        'pungă cu bani',
+        'sac',
+        'sac cu bani'
+    ],
+    '🪎': [
+        'Cufăr de comori',
+        ':treasure_chest:',
+        'gem',
+        'gold',
+        'jewels',
+        'loot',
+        'money',
+        'prize',
+        'silver',
+        'valuables',
+        'wealth',
+        'argint',
+        'aur',
+        'bani',
+        'bijuterii',
+        'bogăție',
+        'nestemate',
+        'pradă',
+        'premiu',
+        'valori'
     ],
     '💸': [
         'Bani cu aripi',
         ':money_with_wings:',
         'Bani zburători',
-        ' Pierderea banilor'
+        ' Pierderea banilor',
+        'aripi',
+        'bancă',
+        'bancnotă',
+        'bani',
+        'bani înaripați',
+        'cash',
+        'hârtie',
+        'miliard',
+        'milion',
+        'numerar',
+        'plată',
+        'zbor'
     ],
     '🏷️': [
         'Etichetă etichetă',
-        ':label_tag:'
+        ':label_tag:',
+        'etichetă'
     ],
     '🔖': [
         'Marcaj',
         ':bookmark:',
         'Etichetă preț',
-        'Etichetă'
+        'Etichetă',
+        'carte',
+        'marcator',
+        'pagină',
+        'semn',
+        'semn de carte'
     ],
     '📑': [
         'Ferestre de carte',
         ':bookmark_tabs:',
-        ':white:'
+        ':white:',
+        'hârtie',
+        'marcaj',
+        'marcatoare de pagini',
+        'marcator',
+        'semn',
+        'semn de carte'
     ],
     '📯': [
         'Corn Poștal',
         ':postal_horn:',
         'Bugle',
-        'Corn Francez'
+        'Corn Francez',
+        'corn',
+        'goarnă',
+        'poștă',
+        'trâmbiță',
+        'trompetă'
     ],
     '🪁': [
-        'Kite',
+        'Zmeu',
         ':kite:',
-        ':purple:'
+        ':purple:',
+        'înălța',
+        'plana',
+        'pluti',
+        'zbura'
     ],
     '🪀': [
-        'Yo-Yo',
+        'Yo-yo',
         ':yo_yo:',
-        ':yo-yo:'
+        ':yo-yo:',
+        'fluctua',
+        'jucărie',
+        'yoyo'
     ],
     '🎊': [
-        'Confetti Ball',
+        'Minge cu confetti',
         ':confetti_ball:',
-        'Confetti'
+        'Confetti',
+        'aniversare',
+        'confeti',
+        'petrecere',
+        'sărbătoare'
     ],
     '🎉': [
         'Popper petrecere',
         ':party_popper:',
         'Sărbătorire',
-        'Pălărie de petrecere'
+        'Pălărie de petrecere',
+        'aniversare',
+        'bravo',
+        'con',
+        'confeti',
+        'confetti',
+        'entuziasm',
+        'entuziasmat',
+        'felicitări',
+        'petrecere',
+        'sărbătoare',
+        'super',
+        'tun cu confetti',
+        'zi de naștere'
     ],
     '🎈': [
         'Balon',
         ':balloon:',
         'Petrecere',
         'Balon roșu',
-        ':red:'
+        ':red:',
+        'aer',
+        'festiv',
+        'sărbătoare',
+        'zi de naștere'
     ],
     '🌡️': [
         'Termometer',
         ':thermometer:',
         'Vreme fierbinte',
         'Temperatură',
-        ':red:'
+        ':red:',
+        'mercur',
+        'meteo',
+        'termometru',
+        'vreme'
     ],
     '🛢️': [
         'Tambur de petrol',
-        ':oil_drum:'
+        ':oil_drum:',
+        'butoi',
+        'butoi de combustibil',
+        'combustibil',
+        'petrol'
     ],
     '💣': [
         'Bombă',
         ':bomb:',
-        'explozie'
+        'explozie',
+        'bandă desenată',
+        'benzi desenate',
+        'bum',
+        'desen',
+        'desene',
+        'fierbinte',
+        'fitil',
+        'periculos'
     ],
     '🔪': [
         'Cuţit de bucătărie',
         ':kitchen_knife:',
         'Cuţit',
         'Cuţit măcelar',
-        'Hocho'
+        'Hocho',
+        'armă',
+        'bucătar',
+        'bucătărie',
+        'chef',
+        'cuțit',
+        'cuțit de bucătărie',
+        'gătit',
+        'instrument',
+        'unealtă'
     ],
     '🏺': [
-        'Amphora',
+        'Amforă',
         ':amphora:',
         'Borcan',
-        'Vază'
+        'Vază',
+        'băut',
+        'gătit',
+        'horoscop',
+        'ulcior',
+        'urcior',
+        'vărsător',
+        'vas',
+        'zodiac',
+        'zodie'
     ],
     '🗺️': [
         'Harta Lumii',
-        ':world_map:'
+        ':world_map:',
+        'hartă',
+        'lume'
     ],
     '🎼': [
         'Scor muzical',
         ':musical_score:',
         'Muzică placă',
-        'Treble Clef'
+        'Treble Clef',
+        'cheia sol',
+        'cheie sol',
+        'muzică',
+        'notă muzicală',
+        'partitură',
+        'portativ'
     ],
     '🎬': [
         'Secţiune Clapper',
@@ -11137,84 +21641,206 @@ emojis_language[lang][13] = {
         'Taie',
         'Acțiune',
         'Director',
-        'Zâmbetul filmului'
+        'Zâmbetul filmului',
+        'clachetă',
+        'film',
+        'filmare',
+        'motor'
     ],
     '🎻': [
         'Violent',
         ':violin:',
         'Cvartet string',
-        'Cel mai mic violonist'
+        'Cel mai mic violonist',
+        'instrument',
+        'instrument muzical',
+        'muzică',
+        'vioară'
     ],
     '🎺': [
         'Trompete',
         ':trumpet:',
         'Corn',
-        'Jazz'
+        'Jazz',
+        'instrument',
+        'muzică',
+        'trompetă'
+    ],
+    '🪊': [
+        'Trombon',
+        ':trombone:',
+        'brass',
+        'instrument',
+        'jazz',
+        'music',
+        'sad',
+        'slide',
+        'alămuri',
+        'culisă',
+        'muzică',
+        'suflat',
+        'trist'
     ],
     '🎸': [
         'Chitară',
         ':guitar:',
         'Chitară acustică',
         'Bass chitară',
-        'Chitară electrică'
+        'Chitară electrică',
+        'instrument',
+        'instrument muzical',
+        'muzică',
+        'strat'
     ],
     '🎷': [
         'Saxofonă',
         ':saxophone:',
         'Jazz',
-        'Sax'
+        'Sax',
+        'instrument',
+        'muzică',
+        'saxofon'
     ],
     '🥁': [
         'Tambur',
         ':drum:',
-        'Tambur cu beţe'
+        'Tambur cu beţe',
+        'bețe de tobă',
+        'muzică',
+        'tobă'
     ],
     '🎹': [
         'Pian',
         ':piano:',
         'Tastatură muzicală',
         ':white:',
-        ':black:'
+        ':black:',
+        'clape',
+        'claviatură',
+        'claviatură muzicală',
+        'instrument',
+        'instrument muzical',
+        'muzică'
     ],
     '🪕': [
         'Banjo',
-        ':banjo:'
+        ':banjo:',
+        'coarde',
+        'corzi',
+        'instrument',
+        'muzică',
+        'strune'
     ],
     '🪗': [
-        'Accordion',
-        ':accordion:'
+        'Acordeon',
+        ':accordion:',
+        'armonică',
+        'burduf',
+        'concertină',
+        'instrument',
+        'muzică'
     ],
     '🪘': [
         'Tambur lung',
-        ':long_drum:'
+        ':long_drum:',
+        'bătaie',
+        'conga',
+        'instrument',
+        'muzică',
+        'ritm',
+        'tobă',
+        'tobă înaltă'
+    ],
+    '🪉': [
+        'Harpă',
+        ':harp:',
+        'cupid',
+        'instrument',
+        'love',
+        'music',
+        'orchestra',
+        'cupidon',
+        'dragoste',
+        'muzică',
+        'orchestră'
+    ],
+    '🫈': [
+        'Creatură păroasă',
+        ':harp:',
+        'Music',
+        'Instrument',
+        'bigfoot',
+        'cryptid',
+        'forest',
+        'giant',
+        'hairy',
+        'sasquatch',
+        'woodwose',
+        'yeti',
+        'criptid',
+        'gigant',
+        'pădure',
+        'păros'
     ],
     '🎨': [
         'Paleta artistului',
         ':artist_palette:',
         'Artă',
-        'Pictură'
+        'Pictură',
+        'artist',
+        'artistic',
+        'colorat',
+        'creativ',
+        'culori',
+        'desen',
+        'divertisment',
+        'muzeu',
+        'paletă',
+        'paletă de pictor',
+        'pictor'
     ],
     '🧩': [
         'Piesă de exerciții',
         ':puzzle_piece:',
         'Piesă de Puzzle din Jigsaw',
-        ':green:'
+        ':green:',
+        'componentă',
+        'indiciu',
+        'joc de puzzle',
+        'logică',
+        'mozaic',
+        'piesă',
+        'piesă de puzzle',
+        'potrivire',
+        'puzzle'
     ],
     '🎲': [
         'Die de joc',
         ':game_die:',
         'Șoareci',
-        ':white:'
+        ':white:',
+        'divertisment',
+        'joc',
+        'noroc',
+        'zar'
     ],
     '🎭': [
         'Efectuează Arte',
         'performant_arts',
         'Teatru',
-        'Teatru',
         'Mască de Drama',
         'Teatru grec măşti',
         'Masca de Tragedie și Comedie',
-        'Venituri'
+        'Venituri',
+        'actor',
+        'actriță',
+        'artă',
+        'arte interpretative',
+        'divertisment',
+        'mască',
+        'măști',
+        'shakespeare',
+        'spectacol'
     ],
     '🔍': [
         'Magie Sticlă Stânga',
@@ -11224,7 +21850,17 @@ emojis_language[lang][13] = {
         'Căutare Iconiță',
         'Sticlă lupă cu punct de stânga',
         'Găsește',
-        ':transparent:'
+        ':transparent:',
+        'căutare',
+        'instrument',
+        'laborator',
+        'lupă',
+        'lupă înclinată spre stânga',
+        'lupă orientată spre stânga',
+        'mărire',
+        'sticlă',
+        'știință',
+        'unealtă'
     ],
     '🔎': [
         'Sticlă luptă dreapta',
@@ -11234,7 +21870,18 @@ emojis_language[lang][13] = {
         'Căutare Iconiță',
         'Sticlă lupă cu vârf spre dreapta',
         'Găsește',
-        ':transparent:'
+        ':transparent:',
+        'căutare',
+        'contact',
+        'instrument',
+        'laborator',
+        'lupă',
+        'lupă înclinată spre dreapta',
+        'lupă orientată spre dreapta',
+        'mărire',
+        'sticlă',
+        'știință',
+        'unealtă'
     ],
     '⌛': [
         'Ghid oraș',
@@ -11246,7 +21893,13 @@ emojis_language[lang][13] = {
         'Empty',
         'Ended',
         'Finished',
-        'Sand Clock'
+        'Sand Clock',
+        'clepsidră',
+        'clepsidră cu nisipul scurs',
+        'cronometru',
+        'nisip',
+        'temporizator',
+        'timp'
     ],
     '⏳': [
         'Ghid oraș nu s-a terminat',
@@ -11257,7 +21910,17 @@ emojis_language[lang][13] = {
         'Time',
         'Egg timer',
         'Flowing',
-        'Sand Clock'
+        'Sand Clock',
+        'așteptare',
+        'clepsidră',
+        'clepsidră cu nisip care se scurge',
+        'clepsidră în care curge nisipul',
+        'cronometru',
+        'curgere',
+        'nisip',
+        'ore',
+        'temporizator',
+        'timp'
     ],
     '🕐': [
         'Un OClock',
@@ -11266,7 +21929,15 @@ emojis_language[lang][13] = {
         'Ceas cu fața unui OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1:00',
+        '13:00',
+        'ceas',
+        'oră',
+        'ora unu',
+        'ora unu fix',
+        'unu',
+        'unu fix'
     ],
     '🕜': [
         'Ceas Face O treizeci',
@@ -11274,7 +21945,16 @@ emojis_language[lang][13] = {
         ':one_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '1',
+        '1:30',
+        '13:30',
+        '30',
+        'ceas',
+        'jumate',
+        'oră',
+        'ora unu și jumătate',
+        'unu treizeci'
     ],
     '🕑': [
         'Două OClock',
@@ -11283,7 +21963,16 @@ emojis_language[lang][13] = {
         'OClock Ceas Face Doi',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14:00',
+        '2',
+        '2:00',
+        'ceas',
+        'două',
+        'fix',
+        'oră',
+        'ora două',
+        'ora două fix'
     ],
     '🕝': [
         'Față de ceas două-treizeci',
@@ -11291,7 +21980,17 @@ emojis_language[lang][13] = {
         ':two_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '14:30',
+        '2',
+        '2:30',
+        '30',
+        'ceas',
+        'două',
+        'două treizeci',
+        'jumate',
+        'oră',
+        'ora două și jumătate'
     ],
     '🕒': [
         'Trei OClock',
@@ -11300,7 +21999,15 @@ emojis_language[lang][13] = {
         'Ceas Ceas Face Three OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15:00',
+        '3:00',
+        'ceas',
+        'oră',
+        'ora trei',
+        'ora trei fix',
+        'trei',
+        'trei fix'
     ],
     '🕞': [
         'Ceas față trei-treizeci',
@@ -11308,7 +22015,15 @@ emojis_language[lang][13] = {
         ':three_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '15:30',
+        '3:30',
+        '30',
+        'ceas',
+        'jumate',
+        'oră',
+        'ora trei și jumătate',
+        'trei treizeci'
     ],
     '🕓': [
         'Patru OClock',
@@ -11317,7 +22032,17 @@ emojis_language[lang][13] = {
         'Ceas cu fața patru',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '16:00',
+        '4',
+        '4:00',
+        'ceas',
+        'fix',
+        'oră',
+        'ora patru',
+        'ora patru fix',
+        'patru'
     ],
     '🕟': [
         'Ceas Față Four-treizeci',
@@ -11325,7 +22050,15 @@ emojis_language[lang][13] = {
         ':four_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '16:30',
+        '30',
+        '4:30',
+        'ceas',
+        'jumate',
+        'oră',
+        'ora patru și jumătate',
+        'patru treizeci'
     ],
     '🕔': [
         'Cinci OClock',
@@ -11334,7 +22067,17 @@ emojis_language[lang][13] = {
         'Ceas Ceas Face 5 OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '17:00',
+        '5',
+        '5:00',
+        'ceas',
+        'cinci',
+        'fix',
+        'oră',
+        'ora cinci',
+        'ora cinci fix'
     ],
     '🕠': [
         'Față ceas cinci-treizeci',
@@ -11342,7 +22085,18 @@ emojis_language[lang][13] = {
         ':five_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '17:30',
+        '30',
+        '5',
+        '5:30',
+        'ceas',
+        'cinci',
+        'cinci treizeci',
+        'jumate',
+        'oră',
+        'ora cinci și jumătate',
+        'timp'
     ],
     '🕕': [
         'Șase OClock',
@@ -11351,7 +22105,16 @@ emojis_language[lang][13] = {
         'Ceas Otalaj cu față Six',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18:00',
+        '6',
+        '6:00',
+        'ceas',
+        'fix',
+        'ora șase',
+        'ora șase fix',
+        'șase',
+        'timp'
     ],
     '🕡': [
         'Ceas față șase-treizeci',
@@ -11359,7 +22122,18 @@ emojis_language[lang][13] = {
         ':six_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '18:30',
+        '30',
+        '6',
+        '6:30',
+        'ceas',
+        'jumate',
+        'oră',
+        'ora șase și jumătate',
+        'șase',
+        'timp',
+        'treizeci'
     ],
     '🕖': [
         'Șapte OClock',
@@ -11368,7 +22142,16 @@ emojis_language[lang][13] = {
         'Ceas Ceas Face Seven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '19:00',
+        '7:00',
+        'ceas',
+        'fix',
+        'oră',
+        'ora șapte',
+        'ora șapte fix',
+        'șapte'
     ],
     '🕢': [
         'Ceas față șaptezeci',
@@ -11376,7 +22159,19 @@ emojis_language[lang][13] = {
         ':sever_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '19:30',
+        '30',
+        '7',
+        '7:30',
+        'ceas',
+        'jumătate',
+        'jumate',
+        'oră',
+        'ora șapte și jumătate',
+        'șapte',
+        'șapte treizeci',
+        'timp'
     ],
     '🕗': [
         'Opt OClock',
@@ -11385,7 +22180,16 @@ emojis_language[lang][13] = {
         'Oprire ceas cu 24 de ore',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20:00',
+        '8:00',
+        'ceas',
+        'opt',
+        'opt fix',
+        'oră',
+        'ora opt',
+        'ora opt fix',
+        'timp'
     ],
     '🕣': [
         'Ceas față optzeci și treizeci',
@@ -11393,7 +22197,18 @@ emojis_language[lang][13] = {
         ':eight_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '20:30',
+        '30',
+        '8',
+        '8:30',
+        'ceas',
+        'jumate',
+        'opt treizeci',
+        'oră',
+        'ora opt și jumătate',
+        'timp',
+        'treizeci'
     ],
     '🕘': [
         'Nouă OClock',
@@ -11402,7 +22217,15 @@ emojis_language[lang][13] = {
         'Ceas Ceas Nine OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21:00',
+        '9:00',
+        'ceas',
+        'nouă',
+        'nouă fix',
+        'oră',
+        'ora nouă',
+        'ora nouă fix'
     ],
     '🕤': [
         'Ceas față nouă - treizeci',
@@ -11410,7 +22233,18 @@ emojis_language[lang][13] = {
         ':nine_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '21:30',
+        '30',
+        '9',
+        '9:30',
+        'ceas',
+        'jumate',
+        'nouă',
+        'nouă treizeci',
+        'oră',
+        'ora nouă și jumătate',
+        'timp'
     ],
     '🕙': [
         'Zece OClock',
@@ -11419,7 +22253,16 @@ emojis_language[lang][13] = {
         'Ceasul cu fața Ten OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '10:00',
+        '22:00',
+        'ceas',
+        'fix',
+        'oră',
+        'ora zece',
+        'ora zece fix',
+        'zece'
     ],
     '🕥': [
         'Ceas Face Ten-treizeci',
@@ -11427,16 +22270,34 @@ emojis_language[lang][13] = {
         ':ten_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '10',
+        '10:30',
+        '22:30',
+        '30',
+        'ceas',
+        'jumate',
+        'oră',
+        'ora zece și jumătate',
+        'timp',
+        'treizeci',
+        'zece'
     ],
     '🕚': [
-        'Eleven OClock',
+        'Ora unsprezece fix',
         ':click11:',
         ':eleven_oclock:',
         'Ceas Ceas Eleven OClock',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11:00',
+        '23:00',
+        'ceas',
+        'oră',
+        'ora unsprezece',
+        'unsprezece',
+        'unsprezece fix'
     ],
     '🕦': [
         'Ceas Face Eleven-treizeci',
@@ -11444,7 +22305,17 @@ emojis_language[lang][13] = {
         ':eleven_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '11',
+        '11:30',
+        '23:30',
+        '30',
+        'ceas',
+        'oră',
+        'ora unsprezece și jumătate',
+        'unșpe',
+        'unșpe jumate',
+        'unsprezece treizeci'
     ],
     '🕛': [
         'Douăsprezece OClock',
@@ -11453,7 +22324,20 @@ emojis_language[lang][13] = {
         'Ceas de doisprezece Ochiuri',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '00',
+        '00:00',
+        '12',
+        '12:00',
+        'amiază',
+        'ceas',
+        'doișpe',
+        'doisprezece fix',
+        'miezul nopții',
+        'oră',
+        'ora douăsprezece',
+        'ora douăsprezece fix',
+        'timp'
     ],
     '🕧': [
         'Ceas Față 12 - treizeci',
@@ -11461,14 +22345,29 @@ emojis_language[lang][13] = {
         ':twelve_thirty:',
         ':gray:',
         ':grey:',
-        'Time'
+        'Time',
+        '12:30',
+        '30',
+        'ceas',
+        'doisprezece treizeci',
+        'douăsprezece treizeci',
+        'jumate',
+        'oră',
+        'ora douăsprezece și jumătate'
     ],
     '♨️': [
         'Arcuri Populare',
         ':hot_springs:',
         'Onsen',
         'Steam',
-        ':red:'
+        ':red:',
+        'aburi',
+        'apă',
+        'căldură',
+        'fierbinte',
+        'izvoare termale',
+        'izvor',
+        'izvor termal'
     ],
     '💈': [
         'Camp grătar',
@@ -11477,20 +22376,60 @@ emojis_language[lang][13] = {
         'Tungi barbare',
         'Hairdresser',
         ':blue:',
-        ':red:'
+        ':red:',
+        'bărbier',
+        'bărbierit',
+        'culoare',
+        'indicator',
+        'ras',
+        'semn de bărbier',
+        'semn de frizerie',
+        'stâlp de bărbier',
+        'tuns',
+        'tunsoare'
     ],
     '🎪': [
         'Cort de circ',
         ':circus_tent:',
         'Mare sus',
-        'Circ'
+        'Circ',
+        'cort'
     ],
     '💢': [
         'Simbol furie',
         ':anger_symbol:',
         'Semn furie',
         'Pop Vein',
-        ':red:'
+        ':red:',
+        'bandă desenată',
+        'benzi desenate',
+        'comic',
+        'desen',
+        'desene',
+        'furie',
+        'furios',
+        'semn al furiei',
+        'simbol mânie',
+        'supărare',
+        'supărat'
+    ],
+    '🫯': [
+        'Nor de bătaie',
+        ':fight_cloud:',
+        'argument',
+        'brawl',
+        'debate',
+        'disagreement',
+        'fight',
+        'ruckus',
+        'wrestle',
+        'bătaie',
+        'ceartă',
+        'dezacord',
+        'luptă',
+        'scandal',
+        'tărăboi',
+        'wrestling'
     ],
     '🗯️': [
         'Căsuță Anger Dreapta',
@@ -11498,15 +22437,30 @@ emojis_language[lang][13] = {
         ':anger_right:',
         'Zig Zag Bubble',
         'Căsuță de vorbire furioasă',
-        ':white:'
+        ':white:',
+        'balon',
+        'balon de dialog furios la dreapta',
+        'desen',
+        'furie',
+        'furios',
+        'nervi',
+        'nervos',
+        'supărare',
+        'supărat'
     ],
     '🗨️': [
         'Căsuță de vorbire Stânga',
         ':left_speech_bubble:',
-        ':speech_left:'
+        ':speech_left:',
+        'balon',
+        'balon de dialog la stânga',
+        'desen',
+        'dialog',
+        'stânga',
+        'vorbire'
     ],
     '💊': [
-        'Pill',
+        'Pastilă',
         ':pill:',
         'Capsulă',
         'Tabletă',
@@ -11514,35 +22468,67 @@ emojis_language[lang][13] = {
         'Bicat',
         'ill',
         ':yellow:',
-        ':red:'
+        ':red:',
+        'boală',
+        'bolnav',
+        'doctor',
+        'doctorie',
+        'doctorii',
+        'farmacie',
+        'medic',
+        'medicament',
+        'pastile',
+        'pilulă',
+        'tratament',
+        'vitamine'
     ],
     '🎎': [
         'Doli',
         ':dolls:',
         'Hinamatsuri',
         'Dolduri imperiale',
-        'Papagale japoneze'
+        'Papagale japoneze',
+        'festival',
+        'japonez',
+        'Japonia',
+        'păpușă',
+        'păpuși',
+        'păpuși japoneze',
+        'sărbătoare'
     ],
     '🎏': [
         'Streamer de Cap',
         ':carp_streamer:',
         'Steagul peștelui',
         'Koinobori',
-        'Sock-uri pentru vânt'
+        'Sock-uri pentru vânt',
+        'crap',
+        'crap decorativ în vânt',
+        'sărbătoare',
+        'vânt'
     ],
     '🎐': [
         'Școală de vânt',
         ':wind_chime:',
         'Furin',
         'Meduză',
-        'Bell vânt'
+        'Bell vânt',
+        'clopoței de vânt',
+        'clopoțel',
+        'vânt'
     ],
     '🎀': [
         'Arc de panglică',
         ':ribbon_bow:',
         'Arc roz',
         'Arc',
-        ':pink:'
+        ':pink:',
+        'aniversare',
+        'festiv',
+        'fundă',
+        'fundiță',
+        'panglică',
+        'sărbătoare'
     ],
     '🎁': [
         'Cadou împachetat',
@@ -11552,31 +22538,62 @@ emojis_language[lang][13] = {
         'Cadou',
         'Cutie cadou',
         'Prezent',
-        'Cadou înglobat'
+        'Cadou înglobat',
+        'aniversare',
+        'crăciun',
+        'cutie',
+        'cutie cu fundă',
+        'fundă',
+        'fundiță',
+        'împachetat',
+        'petrecere',
+        'sărbătoare',
+        'surpriză',
+        'zi de naștere'
     ],
     '🎫': [
         'Bilet',
         ':ticket:',
         'Stub de bilete',
-        'Bilet turneu mondial'
+        'Bilet turneu mondial',
+        'cotor',
+        'intrare',
+        'tichet'
     ],
     '🃏': [
         'Jucător',
         ':joker:',
         'Card de Joker',
-        'Card de joc Joker Negru'
+        'Card de joc Joker Negru',
+        'carte',
+        'cărți',
+        'joc',
+        'joker',
+        'păcălici'
     ],
     '💡': [
         'Bulb ușor',
         ':light_bulb:',
         'Idea',
-        'Bulă ușoară electrică'
+        'Bulă ușoară electrică',
+        'bandă desenată',
+        'bec',
+        'benzi desenate',
+        'comic',
+        'desene',
+        'electric',
+        'electricitate',
+        'idee',
+        'lumină'
     ],
     '🔦': [
         'Lanternă',
         ':flashlight:',
-        'Lanternă',
-        'Lanternă electrică'
+        'Lanternă electrică',
+        'baterie',
+        'electric',
+        'instrument',
+        'lumină'
     ],
     '🏮': [
         'Lanternă roşie',
@@ -11585,61 +22602,107 @@ emojis_language[lang][13] = {
         ':red_paper_lantern:',
         'Lanternă asiatică',
         'Lanternă japoneză',
-        'Lanternă roşie',
         'Lanternă selectată',
-        ':red:'
+        ':red:',
+        'bar',
+        'felinar',
+        'felinar din hârtie roșie',
+        'hârtie',
+        'lampion',
+        'lumină',
+        'restaurant',
+        'roșu'
     ],
     '📦': [
         'Pachet',
         ':package:',
         'Cutie',
         'Colet',
-        ':brown:'
+        ':brown:',
+        'comunicare',
+        'livrare',
+        'poștă',
+        'transport',
+        'vamă'
     ],
     '📇': [
         'Card de Index',
         ':card_index:',
         'Rolodex',
         'Card de sistem',
-        'Indicele Cardului'
+        'Indicele Cardului',
+        'cărți de vizită',
+        'fișier rotativ',
+        'index',
+        'index de carduri',
+        'modă veche',
+        'repertoriu',
+        'vintage'
     ],
     '🕳️': [
         'Gaură',
         ':hole:',
-        ':black:'
+        ':black:',
+        'groapă',
+        'hău'
     ],
     '👁️‍🗨️': [
         'Sunt un martor',
         ':eye_in_speech_bubble:',
         ':eye_speech_bubble:',
         ':eye-in-speech-bubble:',
-        'Ochi în Căsuță de vorbire'
+        'Ochi în Căsuță de vorbire',
+        'balon de dialog',
+        'martor',
+        'ochi',
+        'ochi în balon de dialog'
     ],
     '⚜️': [
-        'Fleur-de-lis',
+        'Floare de crin stilizată',
         ':fleur_de_lis:',
         'Cercetaș',
-        'Sfinți de Orleans Nou'
+        'Sfinți de Orleans Nou',
+        'cavaleri',
+        'crin',
+        'fleur de lis',
+        'floare de crin'
     ],
     '⚗️': [
-        'Alembic',
-        ':alembic:'
+        'Alambic',
+        ':alembic:',
+        'chimie',
+        'instrument'
     ],
     '🕯️': [
         'Lumânare',
         ':candle:',
-        ':white:'
+        ':white:',
+        'flacără',
+        'lumină'
     ],
     '🖼️': [
         'Imagine încadrată',
         ':framed_picture:',
         'Pictură',
         'Ramă imagine',
-        'Cadru cu imagine'
+        'Cadru cu imagine',
+        'artă',
+        'înrămat',
+        'muzeu',
+        'ramă',
+        'tablou',
+        'tablou cu ramă'
     ],
     '🛍️': [
         'Coșuri de cumpărături',
-        ':shopping_bags:'
+        ':shopping_bags:',
+        'cumpărături',
+        'plasă',
+        'plase de cumpărături',
+        'pungă',
+        'sacoșe de cumpărături',
+        'shopping',
+        'transport'
     ],
     '🛒': [
         'Coș de cumpărături',
@@ -11648,36 +22711,68 @@ emojis_language[lang][13] = {
         ':shopping_trolley:',
         ':gray:',
         ':grey:',
-        'Market'
+        'Market',
+        'cărucior',
+        'cărucior de cumpărături',
+        'coș',
+        'cumpărături'
     ],
     '🎟️': [
         'Tichete de admitere',
         ':admission_tickets:',
         'Theater',
         'Theatre',
-        'Party'
+        'Party',
+        'acces',
+        'bilet',
+        'bilete de intrare',
+        'intrare',
+        'tichet'
     ],
     '🛎️': [
-        'Bellhop Bell',
+        'Sonerie de recepție',
         ':bellhop_bell:',
         ':yellow:',
         ':gold:',
         'Hotel',
-        'Reception'
+        'Reception',
+        'clopoțel',
+        'recepție',
+        'sonerie'
     ],
     '🧾': [
         'Chitanță',
         ':receipt:',
         ':white:',
-        'Bill'
+        'Bill',
+        'contabilitate',
+        'dovadă',
+        'evidență',
+        'evidențe',
+        'factură',
+        'proces-verbal',
+        'recipisă'
     ],
     '🧮': [
-        'Abacus',
-        ':abacus:'
+        'Abac',
+        ':abacus:',
+        'calcul',
+        'calculator',
+        'calcule',
+        'numărătoare',
+        'socotitoare'
     ],
     '🧫': [
-        'Petri Dish',
-        ':petri_dish:'
+        'Vas Petri',
+        ':petri_dish:',
+        'bacterie',
+        'bacterii',
+        'biolog',
+        'biologă',
+        'biologie',
+        'cultură',
+        'laborator',
+        'pipetă'
     ],
     '🧹': [
         'Cameră',
@@ -11686,7 +22781,13 @@ emojis_language[lang][13] = {
         'Glisare',
         ':yellow:',
         'Tidy',
-        'Clean'
+        'Clean',
+        'curățat',
+        'curățenie',
+        'mătură',
+        'măturat',
+        'vrăjitoare',
+        'zbor'
     ],
     '🎰': [
         'Mașina Slot',
@@ -11694,7 +22795,14 @@ emojis_language[lang][13] = {
         'Cazinou',
         'Mașină de fructe',
         'Jocuri',
-        'Mașina Poker'
+        'Mașina Poker',
+        'joc',
+        'joc de noroc',
+        'jocuri mecanice',
+        'manetă',
+        'noroc',
+        'păcănele',
+        'slots'
     ],
     '🦽': [
         'Scaun rulant manual',
@@ -11703,7 +22811,11 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accesibilitate',
+        'scaun cu rotile manual',
+        'scaun rulant',
+        'transport'
     ],
     '🦼': [
         'Scaun rulant motorizat',
@@ -11712,56 +22824,113 @@ emojis_language[lang][13] = {
         'invalid',
         'disability',
         'accessibility',
-        'mobility'
+        'mobility',
+        'accesibilitate',
+        'scaun cu rotile electric',
+        'scaun cu rotile motorizat',
+        'scaun rulant electric',
+        'transport'
     ],
     '🪔': [
         'Lampă Diya',
-        ':diya_lamp:'
+        ':diya_lamp:',
+        'diya',
+        'lampă',
+        'ulei'
     ],
     '🦯': [
-        'White Cane',
-        ':whie_cane:'
+        'Baston pentru nevăzători',
+        ':whie_cane:',
+        'accesibilitate',
+        'baston pentru orbi',
+        'nevăzător',
+        'orb'
     ],
     '🩸': [
         'Scădere de sânge',
         ':drop_of_blood:',
-        ':red:'
+        ':red:',
+        'ciclu',
+        'donare de sânge',
+        'medicină',
+        'menstruație',
+        'picătură de sânge',
+        'rană',
+        'sânge',
+        'sângerare'
     ],
     '🩹': [
         'Bandaj adeziv',
-        ':adhesive_bandage:'
+        ':adhesive_bandage:',
+        'bandaj',
+        'leucoplast',
+        'plasture'
     ],
     '🩺': [
         'Stetoscop',
-        ':stethoscope:'
+        ':stethoscope:',
+        'doctor',
+        'inimă',
+        'medicină'
     ],
     '🪶': [
         'Pană',
         ':feather:',
-        'Animal'
+        'Animal',
+        'pasăre',
+        'penaj',
+        'ușor',
+        'zbor'
     ],
     '🪤': [
         'Capcană cu mouse-ul',
-        ':mouse_trap:'
+        ':mouse_trap:',
+        'ademeni',
+        'capcană',
+        'capcană de șoareci',
+        'cursă de șoareci',
+        'momeală'
     ],
     '🫖': [
-        'Teapot',
-        ':teapot:'
+        'Ceainic',
+        ':teapot:',
+        'băutură',
+        'ceai',
+        'mâncare',
+        'obiect'
     ],
     '🪨': [
         'Piatră',
         ':rock:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'bolovan',
+        'greu',
+        'rocă',
+        'solid',
+        'stâncă',
+        'tare'
     ],
     '🪵': [
         'Lemn',
         ':wood:',
-        ':brown:'
+        ':brown:',
+        'buștean',
+        'buturugă',
+        'cherestea',
+        'masă lemnoasă'
     ],
     '🪄': [
         'Bagheta Magică',
-        ':magin_wand:'
+        ':magin_wand:',
+        'baghetă magică',
+        'magician',
+        'magie',
+        'scamatorie',
+        'vrajă',
+        'vrăjitoare',
+        'vrăjitor',
+        'vrăjitorie'
     ],
     '🔮': [
         'Minge de cristal',
@@ -11770,66 +22939,161 @@ emojis_language[lang][13] = {
         'Teller Fortune',
         'Psihic',
         'Cristal Violet',
-        ':purple:'
+        ':purple:',
+        'a ghici',
+        'basm',
+        'cristal',
+        'fantezie',
+        'glob',
+        'glob de cristal',
+        'instrument',
+        'magie',
+        'noroc',
+        'poveste',
+        'soartă',
+        'viitor'
     ],
     '🪅': [
         'Parametri',
         ':pinata:',
-        ':piñata:'
+        ':piñata:',
+        'bomboane',
+        'cinco de mayo',
+        'mexican',
+        'petrecere',
+        'piñata',
+        'sărbătoare',
+        'sărbătorire'
     ],
     '🪆': [
         'Papusi de încarcerare',
         ':nesting_dolls:',
-        'Matryoshka'
+        'Matryoshka',
+        'jucărie',
+        'lemn',
+        'matrioșka',
+        'păpușă',
+        'rusească',
+        'rusesc',
+        'Rusia'
     ],
     '🪡': [
         'Acul de cusut',
-        ':swing_needle:'
+        ':swing_needle:',
+        'ac',
+        'ac de cusut',
+        'ac și ață',
+        'activitate',
+        'ață',
+        'broderie',
+        'croitorie',
+        'cusut'
     ],
     '🪢': [
         'Nod',
         ':knot:',
         ':red:',
-        ':blue:'
+        ':blue:',
+        'ață',
+        'fir',
+        'frânghie',
+        'încurcătură',
+        'infinit',
+        'lega',
+        'sfoară'
     ],
     '🪙': [
         'Monedă',
-        ':coin:'
+        ':coin:',
+        'argint',
+        'aur',
+        'bani',
+        'bogăție',
+        'comoară',
+        'dolar',
+        'euro',
+        'metal'
     ],
     '🪃': [
-        'Boomerang',
+        'Bumerang',
         ':boomerang:',
-        ':brown:'
+        ':brown:',
+        'armă',
+        'înapoi',
+        'recuperare',
+        'repercusiune',
+        'revenire'
     ],
     '🪥': [
         'Căsuță de dinți',
-        ':toothbrush:'
+        ':toothbrush:',
+        'baie',
+        'curățare',
+        'dantură',
+        'dentară',
+        'dinte',
+        'igienă',
+        'obiect',
+        'periaj',
+        'periere',
+        'periuță de dinți'
     ],
     '🪦': [
         'Piatră căști',
         ':headstone:',
         ':gray:',
-        ':grey:'
+        ':grey:',
+        'cimitir',
+        'groapă',
+        'înmormântare',
+        'loc de veci',
+        'mormânt',
+        'mort',
+        'odihnească-se în pace',
+        'piatră funerară',
+        'rip',
+        'somn de veci'
     ],
     '🪧': [
-        'Placard',
-        ':placard:'
+        'Placardă',
+        ':placard:',
+        'anunț',
+        'demonstrație',
+        'grevă',
+        'pancartă',
+        'picheta',
+        'protest',
+        'semn',
+        'tablă'
     ],
     '🪒': [
-        'Razor',
-        ':razor:'
+        'Brici',
+        ':razor:',
+        'ascuțit',
+        'bărbierit',
+        'lamă de ras',
+        'ras'
     ],
     '🫙': [
         'Borcan',
         ':jar:',
-        ':transparent:'
+        ':transparent:',
+        'condiment',
+        'depozitare',
+        'gol',
+        'recipient',
+        'sos'
     ],
     '🛞': [
         'Roată',
         ':wheel:',
         'Vehicule',
         'Mașini',
-        ':black:'
+        ':black:',
+        'anvelopă',
+        'cauciuc',
+        'cerc',
+        'învârti'
     ],
     '🛟': [
         'Buzdugan de sonerie',
@@ -11841,7 +23105,12 @@ emojis_language[lang][13] = {
         'Apă',
         'Lifeesaving',
         ':red:',
-        ':white:'
+        ':white:',
+        'colac de salvare',
+        'plută',
+        'pluti',
+        'plutire',
+        'salvare'
     ],
     '🪬': [
         'Hamsa',
@@ -11856,12 +23125,24 @@ emojis_language[lang][13] = {
         'Orientări',
         'Putere Feminină',
         'Credință',
-        ':blue:'
+        ':blue:',
+        'amuletă',
+        'Fatima',
+        'Fecioara Maria',
+        'mână',
+        'Miriam'
     ],
     '🪩': [
         'Minge oglindă',
         ':mirror_ball:',
-        'Minge discotecă'
+        'Minge discotecă',
+        'dans',
+        'disco',
+        'glob cu oglinzi',
+        'glob disco',
+        'petrecere',
+        'sclipici',
+        'strălucire'
     ],
     '🪫': [
         'Baterie descărcată',
@@ -11872,13 +23153,22 @@ emojis_language[lang][13] = {
         'Device',
         'Smartphone',
         'Computer',
-        'Console'
+        'Console',
+        'baterie cosumată',
+        'baterie slabă',
+        'electronic',
+        'energie scăzută'
     ],
     '🩻': [
-        'X-Ray',
+        'Radiografie',
         ':x_ray:',
         ':x-ray:',
-        ':blue:'
+        ':blue:',
+        'doctor',
+        'medical',
+        'oase',
+        'raze x',
+        'schelet'
     ],
     '🫧': [
         'Bule',
@@ -11886,7 +23176,13 @@ emojis_language[lang][13] = {
         'Suporturi de sapun',
         'Carbonare',
         'Personalitate Efervescentă',
-        ':transparent:'
+        ':transparent:',
+        'baloane de săpun',
+        'balonașe',
+        'clăbuci',
+        'curat',
+        'săpun',
+        'subacvatic'
     ],
     '🪪': [
         'Card de identificare',
@@ -11896,13 +23192,29 @@ emojis_language[lang][13] = {
         'ID',
         'Country',
         'Security',
-        'Travel'
+        'Travel',
+        'act de identitate',
+        'buletin',
+        'carte de identitate',
+        'legitimație',
+        'permis',
+        'securitate'
     ],
     '🧿': [
-        'Nazar Amulet',
+        'Amuletă nazar',
         ':nazar_amulet:',
         'Ochi Răi',
-        ':blue:'
+        ':blue:',
+        'albastru',
+        'amuletă',
+        'deochi',
+        'farmec',
+        'mărgea',
+        'mărgică',
+        'noroc',
+        'ochiul magic',
+        'ochiul răului',
+        'talisman'
     ],
     '🧸': [
         'Urs Teddy',
@@ -11911,40 +23223,170 @@ emojis_language[lang][13] = {
         ':brown:',
         'Baby',
         'Child',
-        'Children'
+        'Children',
+        'jucărie',
+        'pluș',
+        'urs',
+        'ursuleț',
+        'ursuleț de pluș'
     ],
     '🪽': [
-        'Wing',
+        'Aripă',
         ':wing:',
         'Fly',
-        ':white:'
+        ':white:',
+        'angelic',
+        'aviație',
+        'mitologie',
+        'pasăre',
+        'zbor'
     ],
     '🪭': [
-        'Folding Hand Fan',
+        'Eventai pliabil',
         ':folding_hand_fan:',
         'Fan',
         'Manual fan',
         'Summer',
-        ':red:'
+        ':red:',
+        'caniculă',
+        'dans',
+        'evantai',
+        'evantai pliabil',
+        'fâlfâit',
+        'răcire',
+        'răcorire',
+        'timiditate'
     ],
     '🪮': [
-        'Hair Pick',
+        'Pieptene cu dinți lungi',
         ':hair_pick:',
         'Black culture',
         'Black pride',
-        ':black:'
+        ':black:',
+        'afro',
+        'creț',
+        'păr',
+        'pieptene'
     ],
     '🪈': [
-        'Flute',
+        'Flaut',
         ':flute:',
         'Plastic flute',
         'Metal plute',
         'Bamboo flute',
         'Musical instrument',
-        ':brown:'
+        ':brown:',
+        'fluier',
+        'instrument de suflat din lemn',
+        'muzică',
+        'tub'
     ],
     '🪇': [
         'Maracas',
-        ':maracas:'
+        ':maracas:',
+        'instrument',
+        'muzică',
+        'percuție',
+        'scuturat',
+        'zornăit'
+    ],
+    '🪏': [
+        'Lopată',
+        ':wampum_belt:',
+        'Indigenous people',
+        'Iroquois',
+        'Native Americans',
+        'Wampum',
+        'bury',
+        'dig',
+        'garden',
+        'hole',
+        'plant',
+        'scoop',
+        'shovel',
+        'snow',
+        'spade',
+        'cazma',
+        'excavare',
+        'groapă',
+        'săpa',
+        'săpături'
+    ],
+    '🧨': [
+        'Petardă',
+        ':firecracker:',
+        'Party',
+        'dynamite',
+        'explosive',
+        'fire',
+        'fireworks',
+        'light',
+        'pop',
+        'popping',
+        'spark',
+        'artificii',
+        'bum',
+        'dinamită',
+        'explozibil',
+        'exploziv',
+        'foc',
+        'lumină',
+        'pocnet',
+        'pocnitoare',
+        'scânteie'
+    ],
+    '🧧': [
+        'Plic roșu',
+        ':red_envelope:',
+        'Gift',
+        'envelope',
+        'good',
+        'hóngbāo',
+        'lai',
+        'luck',
+        'money',
+        'red',
+        'see',
+        'bani',
+        'cadou',
+        'dar',
+        'noroc'
+    ],
+    '📣': [
+        'Megafon',
+        ':megaphone:',
+        'Announcement',
+        'cheering',
+        'sound',
+        'difuzare',
+        'difuzor',
+        'galerie',
+        'sunet'
+    ],
+    '🎤': [
+        'Microfon',
+        ':microphone:',
+        'Music',
+        'karaoke',
+        'mic',
+        'sing',
+        'sound',
+        'cântec',
+        'muzică',
+        'sunet',
+        'voce'
+    ],
+    '🎠': [
+        'Căluț de carusel',
+        ':carousel_horse:',
+        'Travel',
+        'carousel',
+        'entertainment',
+        'horse',
+        'cal',
+        'căluț',
+        'carusel',
+        'distracție',
+        'divertisment'
     ]
 };
