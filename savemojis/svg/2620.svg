@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="16.5" y="94.5" width="100" height="12" rx="6" fill="#c8bda9" transform="rotate(30 66.5 100.5)"/>
+  <circle cx="20.2" cy="80.7" r="7.5" fill="#c8bda9"/>
+  <circle cx="26.2" cy="70.3" r="7.5" fill="#c8bda9"/>
+  <circle cx="106.8" cy="130.7" r="7.5" fill="#c8bda9"/>
+  <circle cx="112.8" cy="120.3" r="7.5" fill="#c8bda9"/>
+  <rect x="14" y="92" width="100" height="12" rx="6" fill="#f3eee4" transform="rotate(30 64 98)"/>
+  <circle cx="17.7" cy="78.2" r="7.5" fill="#f3eee4"/>
+  <circle cx="23.7" cy="67.8" r="7.5" fill="#f3eee4"/>
+  <circle cx="104.3" cy="128.2" r="7.5" fill="#f3eee4"/>
+  <circle cx="110.3" cy="117.8" r="7.5" fill="#f3eee4"/>
+  <rect x="16.5" y="94.5" width="100" height="12" rx="6" fill="#c8bda9" transform="rotate(-30 66.5 100.5)"/>
+  <circle cx="26.2" cy="130.7" r="7.5" fill="#c8bda9"/>
+  <circle cx="20.2" cy="120.3" r="7.5" fill="#c8bda9"/>
+  <circle cx="112.8" cy="80.7" r="7.5" fill="#c8bda9"/>
+  <circle cx="106.8" cy="70.3" r="7.5" fill="#c8bda9"/>
+  <rect x="14" y="92" width="100" height="12" rx="6" fill="#f3eee4" transform="rotate(-30 64 98)"/>
+  <circle cx="23.7" cy="128.2" r="7.5" fill="#f3eee4"/>
+  <circle cx="17.7" cy="117.8" r="7.5" fill="#f3eee4"/>
+  <circle cx="110.3" cy="78.2" r="7.5" fill="#f3eee4"/>
+  <circle cx="104.3" cy="67.8" r="7.5" fill="#f3eee4"/>
+  <g transform="matrix(0.74 0 0 0.74 17 0)"><circle cx="67" cy="55" r="48" fill="#c8bda9"/><rect x="39" y="75" width="56" height="38" rx="14" fill="#c8bda9"/><circle cx="64" cy="52" r="47" fill="#f3eee4"/><rect x="36" y="72" width="56" height="38" rx="14" fill="#f3eee4"/><ellipse cx="44" cy="60" rx="13" ry="14" fill="#3d3346"/><ellipse cx="84" cy="60" rx="13" ry="14" fill="#3d3346"/><circle cx="47" cy="56" r="3" fill="#ffffff" fill-opacity="0.3"/><circle cx="87" cy="56" r="3" fill="#ffffff" fill-opacity="0.3"/><path d="M62.88 76.24Q64 74 65.12 76.24L68.88 83.76Q70 86 67.5 86L60.5 86Q58 86 59.12 83.76Z" fill="#3d3346"/><rect x="48" y="94" width="4" height="14" rx="2" fill="#c8bda9"/><rect x="58" y="94" width="4" height="14" rx="2" fill="#c8bda9"/><rect x="68" y="94" width="4" height="14" rx="2" fill="#c8bda9"/><rect x="78" y="94" width="4" height="14" rx="2" fill="#c8bda9"/><ellipse cx="40" cy="22" rx="16" ry="8" fill="#ffffff" fill-opacity="0.7" transform="rotate(-30 40 22)"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="66" y="0" width="129.06" height="8" rx="4" fill="#5aa83a" transform="rotate(97.59 70 4)"/>
+  <rect x="56" y="40" width="12" height="3" rx="1.5" fill="#3e8f33" transform="rotate(-8 62 41)"/>
+  <rect x="52" y="84" width="12" height="3" rx="1.5" fill="#3e8f33" transform="rotate(-8 58 85)"/>
+  <path d="M0 0C12 -9 30 -9 40 0C30 9 12 9 0 0Z" fill="#469a2e" transform="translate(66 30) rotate(-20) translate(1.5 2)"/>
+  <path d="M0 0C12 -9 30 -9 40 0C30 9 12 9 0 0Z" fill="#6cc24a" transform="translate(66 30) rotate(-20)"/>
+  <path d="M0 0C12.6 -9 31.5 -9 42 0C31.5 9 12.6 9 0 0Z" fill="#469a2e" transform="translate(62 52) rotate(-170) translate(1.5 2)"/>
+  <path d="M0 0C12.6 -9 31.5 -9 42 0C31.5 9 12.6 9 0 0Z" fill="#6cc24a" transform="translate(62 52) rotate(-170)"/>
+  <path d="M0 0C12 -9 30 -9 40 0C30 9 12 9 0 0Z" fill="#469a2e" transform="translate(58 76) rotate(-10) translate(1.5 2)"/>
+  <path d="M0 0C12 -9 30 -9 40 0C30 9 12 9 0 0Z" fill="#6cc24a" transform="translate(58 76) rotate(-10)"/>
+  <rect x="89" y="15" width="10" height="2" rx="1" fill="#7f8a9a" transform="rotate(90 90 16)"/>
+  <rect x="82" y="24" width="16" height="32" rx="3" fill="#ff6f9a" transform="rotate(8 90 30)"/>
+  <rect x="86" y="30" width="8" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.7" transform="rotate(8 90 30)"/>
+  <rect x="25" y="43" width="10" height="2" rx="1" fill="#7f8a9a" transform="rotate(90 26 44)"/>
+  <rect x="18" y="52" width="16" height="32" rx="3" fill="#ffc83a" transform="rotate(-8 26 58)"/>
+  <rect x="22" y="58" width="8" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.7" transform="rotate(-8 26 58)"/>
+  <rect x="95" y="65" width="10" height="2" rx="1" fill="#7f8a9a" transform="rotate(90 96 66)"/>
+  <rect x="88" y="74" width="16" height="32" rx="3" fill="#4fb3f0" transform="rotate(6 96 80)"/>
+  <rect x="92" y="80" width="8" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.7" transform="rotate(6 96 80)"/>
+  <rect x="29" y="83" width="10" height="2" rx="1" fill="#7f8a9a" transform="rotate(90 30 84)"/>
+  <rect x="22" y="92" width="16" height="32" rx="3" fill="#7b55e0" transform="rotate(-6 30 98)"/>
+  <rect x="26" y="98" width="8" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.7" transform="rotate(-6 30 98)"/>
+</svg>

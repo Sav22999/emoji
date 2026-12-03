@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3 3.5)"><ellipse cx="78" cy="40" rx="24" ry="9" fill="#a9c8e0" transform="rotate(-35 78 40)"/><ellipse cx="88" cy="54" rx="22" ry="8" fill="#a9c8e0" transform="rotate(-10 88 54)"/></g>
+  <ellipse cx="78" cy="40" rx="24" ry="9" fill="#d8eefc" transform="rotate(-35 78 40)"/>
+  <ellipse cx="88" cy="54" rx="22" ry="8" fill="#d8eefc" transform="rotate(-10 88 54)"/>
+  <rect x="50.7" y="64.7" width="26.68" height="2.6" rx="1.3" fill="#4a3c36" transform="rotate(131.63 52 66)"/>
+  <rect x="34.8" y="82.8" width="33.7" height="2.4" rx="1.2" fill="#4a3c36" transform="rotate(116.57 36 84)"/>
+  <rect x="58.7" y="64.7" width="24.69" height="2.6" rx="1.3" fill="#4a3c36" transform="rotate(84.81 60 66)"/>
+  <rect x="60.8" y="86.8" width="30.68" height="2.4" rx="1.2" fill="#4a3c36" transform="rotate(98.13 62 88)"/>
+  <rect x="66.7" y="64.7" width="32.6" height="2.6" rx="1.3" fill="#4a3c36" transform="rotate(36.87 68 66)"/>
+  <rect x="90.8" y="82.8" width="35.2" height="2.4" rx="1.2" fill="#4a3c36" transform="rotate(52.43 92 84)"/>
+  <g transform="translate(3 3.5)"><ellipse cx="86" cy="70" rx="26" ry="7" fill="#4a3c36" transform="rotate(20 86 70)"/><ellipse cx="56" cy="62" rx="10" ry="8" fill="#4a3c36"/><circle cx="38" cy="54" r="9" fill="#4a3c36"/></g>
+  <ellipse cx="86" cy="70" rx="26" ry="7" fill="#6a5a52" transform="rotate(20 86 70)"/>
+  <ellipse cx="56" cy="62" rx="10" ry="8" fill="#6a5a52"/>
+  <circle cx="38" cy="54" r="9" fill="#6a5a52"/>
+  <rect x="80" y="64" width="2.4" height="12" rx="1.2" fill="#d8c8b8" transform="rotate(20 80 70)"/>
+  <rect x="88" y="66.8" width="2.4" height="12" rx="1.2" fill="#d8c8b8" transform="rotate(20 88 70)"/>
+  <rect x="96" y="69.6" width="2.4" height="12" rx="1.2" fill="#d8c8b8" transform="rotate(20 96 70)"/>
+  <rect x="30.8" y="56.8" width="35.2" height="2.4" rx="1.2" fill="#4a3c36" transform="rotate(142.43 32 58)"/>
+  <rect x="35" y="45" width="13.66" height="2" rx="1" fill="#4a3c36" transform="rotate(-120.96 36 46)"/>
+  <rect x="39" y="45" width="12.77" height="2" rx="1" fill="#4a3c36" transform="rotate(-68.2 40 46)"/>
+  <circle cx="36" cy="52" r="4.5" fill="#e8403c"/>
+  <circle cx="37.5" cy="50.5" r="1.5" fill="#ffffff" fill-opacity="0.9"/>
+</svg>

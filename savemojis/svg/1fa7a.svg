@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="34.3" y="10.3" width="39.06" height="5" rx="2.5" fill="#6f7a8a" transform="rotate(93.37 36.8 12.8)"/>
+  <rect x="31.5" y="7.5" width="39.06" height="5" rx="2.5" fill="#9aa5b4" transform="rotate(93.37 34 10)"/>
+  <rect x="70.3" y="10.3" width="39.06" height="5" rx="2.5" fill="#6f7a8a" transform="rotate(86.63 72.8 12.8)"/>
+  <rect x="67.5" y="7.5" width="39.06" height="5" rx="2.5" fill="#9aa5b4" transform="rotate(86.63 70 10)"/>
+  <circle cx="34" cy="10" r="5" fill="#4a5260"/>
+  <circle cx="70" cy="10" r="5" fill="#4a5260"/>
+  <path d="M78.3 46.8A23.5 23.5 0 0 1 31.3 46.8A3.5 3.5 0 0 1 38.3 46.8A16.5 16.5 0 0 0 71.3 46.8A3.5 3.5 0 0 1 78.3 46.8Z" fill="#2f3540"/>
+  <path d="M75.5 44A23.5 23.5 0 0 1 28.5 44A3.5 3.5 0 0 1 35.5 44A16.5 16.5 0 0 0 68.5 44A3.5 3.5 0 0 1 75.5 44Z" fill="#4a5260"/>
+  <rect x="51.3" y="63.3" width="27" height="7" rx="3.5" fill="#2f3540" transform="rotate(90 54.8 66.8)"/>
+  <rect x="48.5" y="60.5" width="27" height="7" rx="3.5" fill="#4a5260" transform="rotate(90 52 64)"/>
+  <path d="M80.8 116.3A29.5 29.5 0 0 1 51.3 86.8A3.5 3.5 0 0 1 58.3 86.8A22.5 22.5 0 0 0 80.8 109.3A3.5 3.5 0 0 1 80.8 116.3Z" fill="#2f3540"/>
+  <path d="M78 113.5A29.5 29.5 0 0 1 48.5 84A3.5 3.5 0 0 1 55.5 84A22.5 22.5 0 0 0 78 106.5A3.5 3.5 0 0 1 78 113.5Z" fill="#4a5260"/>
+  <rect x="77.3" y="109.3" width="25" height="7" rx="3.5" fill="#2f3540" transform="rotate(0 80.8 112.8)"/>
+  <rect x="74.5" y="106.5" width="25" height="7" rx="3.5" fill="#4a5260" transform="rotate(0 78 110)"/>
+  <circle cx="103.5" cy="95.5" r="18" fill="#9aa5b4"/>
+  <circle cx="100" cy="92" r="18" fill="#cfd7e2"/>
+  <circle cx="100" cy="92" r="11" fill="#6f7a8a"/>
+  <circle cx="96" cy="88" r="4" fill="#ffffff" fill-opacity="0.6"/>
+  <path d="M110.3 86.8A29.5 29.5 0 0 1 80.8 116.3A3.5 3.5 0 0 1 80.8 109.3A22.5 22.5 0 0 0 103.3 86.8A3.5 3.5 0 0 1 110.3 86.8Z" fill="#2f3540"/>
+  <path d="M107.5 84A29.5 29.5 0 0 1 78 113.5A3.5 3.5 0 0 1 78 106.5A22.5 22.5 0 0 0 100.5 84A3.5 3.5 0 0 1 107.5 84Z" fill="#4a5260"/>
+</svg>

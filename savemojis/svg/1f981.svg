@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="66" cy="68" r="56" fill="#a04910"/>
+  <circle cx="63" cy="64.5" r="53" fill="#c8641f"/>
+  <circle cx="107.43" cy="76.41" r="13" fill="#c8641f"/>
+  <circle cx="95.53" cy="97.03" r="13" fill="#c8641f"/>
+  <circle cx="74.91" cy="108.93" r="13" fill="#c8641f"/>
+  <circle cx="51.09" cy="108.93" r="13" fill="#c8641f"/>
+  <circle cx="30.47" cy="97.03" r="13" fill="#c8641f"/>
+  <circle cx="18.57" cy="76.41" r="13" fill="#c8641f"/>
+  <circle cx="18.57" cy="52.59" r="13" fill="#c8641f"/>
+  <circle cx="30.47" cy="31.97" r="13" fill="#c8641f"/>
+  <circle cx="51.09" cy="20.07" r="13" fill="#c8641f"/>
+  <circle cx="74.91" cy="20.07" r="13" fill="#c8641f"/>
+  <circle cx="95.53" cy="31.97" r="13" fill="#c8641f"/>
+  <circle cx="107.43" cy="52.59" r="13" fill="#c8641f"/>
+  <circle cx="43" cy="41.5" r="10" fill="#e0962e"/>
+  <circle cx="40" cy="38" r="10" fill="#f7bd52"/>
+  <circle cx="89" cy="41.5" r="10" fill="#e0962e"/>
+  <circle cx="86" cy="38" r="10" fill="#f7bd52"/>
+  <circle cx="40" cy="38" r="5" fill="#e88a3a"/>
+  <circle cx="86" cy="38" r="5" fill="#e88a3a"/>
+  <circle cx="66" cy="71.5" r="35" fill="#e0962e"/>
+  <circle cx="63" cy="68" r="35" fill="#f7bd52"/>
+  <circle cx="55" cy="86" r="11" fill="#fff0d6"/>
+  <circle cx="71" cy="86" r="11" fill="#fff0d6"/>
+  <ellipse cx="50" cy="62" rx="5" ry="7" fill="#45290c"/>
+  <circle cx="52" cy="59.06" r="2.1" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="76" cy="62" rx="5" ry="7" fill="#45290c"/>
+  <circle cx="78" cy="59.06" r="2.1" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="63" cy="78" rx="8" ry="6" fill="#45290c"/>
+  <ellipse cx="60.6" cy="75.9" rx="2.56" ry="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M64.59 87.25A7.2 7.2 0 0 1 50.41 87.25A1.7 1.7 0 0 1 53.76 86.66A3.8 3.8 0 0 0 61.24 86.66A1.7 1.7 0 0 1 64.59 87.25Z" fill="#45290c"/>
+  <path d="M75.59 87.25A7.2 7.2 0 0 1 61.41 87.25A1.7 1.7 0 0 1 64.76 86.66A3.8 3.8 0 0 0 72.24 86.66A1.7 1.7 0 0 1 75.59 87.25Z" fill="#45290c"/>
+  <ellipse cx="30" cy="30" rx="11" ry="5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-40 30 30)"/>
+</svg>

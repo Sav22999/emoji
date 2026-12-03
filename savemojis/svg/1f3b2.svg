@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M14 44Q14 34 22.87 29.39L55.13 12.61Q64 8 72.87 12.61L105.13 29.39Q114 34 114 44L114 84Q114 94 105.13 98.61L72.87 115.39Q64 120 55.13 115.39L22.87 98.61Q14 94 14 84Z" fill="#c8d0dc" transform="translate(3 3)"/>
+  <path d="M14 44Q14 34 22.87 29.39L55.13 12.61Q64 8 72.87 12.61L105.13 29.39Q114 34 114 44L114 84Q114 94 105.13 98.61L72.87 115.39Q64 120 55.13 115.39L22.87 98.61Q14 94 14 84Z" fill="#d5dce6" transform="translate(-1.5 -1.5)"/>
+  <path d="M14 40Q14 34 19.32 36.77L58.68 57.23Q64 60 64 66L64 114Q64 120 58.68 117.23L19.32 96.77Q14 94 14 88Z" fill="#f2f4f8"/>
+  <path d="M64 66Q64 60 69.32 57.23L108.68 36.77Q114 34 114 40L114 88Q114 94 108.68 96.77L69.32 117.23Q64 120 64 114Z" fill="#dde3eb"/>
+  <path d="M58.68 10.77Q64 8 69.32 10.77L108.68 31.23Q114 34 108.68 36.77L69.32 57.23Q64 60 58.68 57.23L19.32 36.77Q14 34 19.32 31.23Z" fill="#ffffff"/>
+  <ellipse cx="64" cy="34" rx="9" ry="5" fill="#e8403c"/>
+  <ellipse cx="30" cy="56" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(-20 30 56)"/>
+  <ellipse cx="48" cy="90" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(-20 48 90)"/>
+  <ellipse cx="39" cy="73" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(-20 39 73)"/>
+  <ellipse cx="78" cy="66" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(20 78 66)"/>
+  <ellipse cx="100" cy="56" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(20 100 56)"/>
+  <ellipse cx="78" cy="98" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(20 78 98)"/>
+  <ellipse cx="100" cy="88" rx="5" ry="6.5" fill="#2a2e38" transform="rotate(20 100 88)"/>
+</svg>

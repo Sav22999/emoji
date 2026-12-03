@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M6 30Q34 18 64 32Q94 18 122 30V114Q94 104 64 116Q34 104 6 114Z" fill="#2a50a8" transform="translate(3.5 3.5)"/>
+  <path d="M6 30Q34 18 64 32Q94 18 122 30V114Q94 104 64 116Q34 104 6 114Z" fill="#3d6fd6"/>
+  <path d="M12 24Q38 14 62 26V108Q38 98 12 106Z" fill="#fbf7ee"/>
+  <path d="M116 24Q90 14 66 26V108Q90 98 116 106Z" fill="#efe8d6"/>
+  <path d="M20 39Q38 32 54 40V43Q38 35 20 42Z" fill="#b5bfcc"/>
+  <path d="M74 40Q90 32 108 39V42Q90 35 74 43Z" fill="#b5bfcc"/>
+  <path d="M20 51Q38 44 54 52V55Q38 47 20 54Z" fill="#b5bfcc"/>
+  <path d="M74 52Q90 44 108 51V54Q90 47 74 55Z" fill="#b5bfcc"/>
+  <path d="M20 63Q38 56 54 64V67Q38 59 20 66Z" fill="#b5bfcc"/>
+  <path d="M74 64Q90 56 108 63V66Q90 59 74 67Z" fill="#b5bfcc"/>
+  <path d="M20 75Q38 68 54 76V79Q38 71 20 78Z" fill="#b5bfcc"/>
+  <path d="M74 76Q90 68 108 75V78Q90 71 74 79Z" fill="#b5bfcc"/>
+  <path d="M20 87Q38 80 54 88V91Q38 83 20 90Z" fill="#b5bfcc"/>
+  <path d="M74 88Q90 80 108 87V90Q90 83 74 91Z" fill="#b5bfcc"/>
+  <rect x="62" y="26" width="4" height="84" rx="2" fill="#d9cfbb"/>
+  <ellipse cx="26" cy="28" rx="8" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-18 26 28)"/>
+</svg>

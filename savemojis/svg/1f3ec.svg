@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="6" y="28" width="116" height="92" rx="5" fill="#e0ac4a"/>
+  <rect x="6" y="28" width="113" height="88.5" rx="4" fill="#ffd884"/>
+  <rect x="6" y="22" width="116" height="12" rx="4" fill="#c9861a"/>
+  <rect x="14" y="40" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="14" y="40" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M20 42h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="14" y="68" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="14" y="68" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M20 70h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="50" y="40" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="50" y="40" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M56 42h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="50" y="68" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="50" y="68" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M56 70h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="86" y="40" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="86" y="40" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M92 42h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="86" y="68" width="30" height="22" rx="4" fill="#86c9ee"/>
+  <rect x="86" y="68" width="28.5" height="20" rx="4" fill="#c4ebff"/>
+  <path d="M92 70h6.6l-9 17h-3Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="50" y="96" width="28" height="24" rx="3" fill="#8fd0f5"/>
+  <rect x="63" y="96" width="2" height="24" rx="0" fill="#5f6978"/>
+  <rect x="13" y="4" width="3" height="22" rx="1.5" fill="#636d7c"/>
+  <path d="M16 5H28L24 10L28 15H16Z" fill="#f2445f"/>
+  <rect x="33" y="4" width="3" height="22" rx="1.5" fill="#636d7c"/>
+  <path d="M36 5H48L44 10L48 15H36Z" fill="#4f8df5"/>
+  <rect x="89" y="4" width="3" height="22" rx="1.5" fill="#636d7c"/>
+  <path d="M92 5H104L100 10L104 15H92Z" fill="#3dbb73"/>
+  <rect x="109" y="4" width="3" height="22" rx="1.5" fill="#636d7c"/>
+  <path d="M112 5H124L120 10L124 15H112Z" fill="#9a72ee"/>
+  <rect x="10" y="96" width="34" height="18" rx="3" fill="#f2445f"/>
+  <rect x="84" y="96" width="34" height="18" rx="3" fill="#4f8df5"/>
+  <rect x="14" y="100" width="18" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.6"/>
+</svg>

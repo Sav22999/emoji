@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="33" cy="53" r="22" fill="#b4bfcf"/>
+  <circle cx="55" cy="35" r="24" fill="#b4bfcf"/>
+  <circle cx="85" cy="33" r="24" fill="#b4bfcf"/>
+  <circle cx="107" cy="53" r="20" fill="#b4bfcf"/>
+  <circle cx="87" cy="73" r="22" fill="#b4bfcf"/>
+  <circle cx="53" cy="73" r="22" fill="#b4bfcf"/>
+  <circle cx="69" cy="55" r="28" fill="#b4bfcf"/>
+  <circle cx="33" cy="99" r="9" fill="#b4bfcf"/>
+  <circle cx="19" cy="117" r="6" fill="#b4bfcf"/>
+  <circle cx="30" cy="50" r="22" fill="#f7f9fc"/>
+  <circle cx="52" cy="32" r="24" fill="#f7f9fc"/>
+  <circle cx="82" cy="30" r="24" fill="#f7f9fc"/>
+  <circle cx="104" cy="50" r="20" fill="#f7f9fc"/>
+  <circle cx="84" cy="70" r="22" fill="#f7f9fc"/>
+  <circle cx="50" cy="70" r="22" fill="#f7f9fc"/>
+  <circle cx="66" cy="52" r="28" fill="#f7f9fc"/>
+  <circle cx="30" cy="96" r="9" fill="#f7f9fc"/>
+  <circle cx="16" cy="114" r="6" fill="#f7f9fc"/>
+  <ellipse cx="42" cy="24" rx="12" ry="5" fill="#ffffff" fill-opacity="0.9" transform="rotate(-20 42 24)"/>
+</svg>

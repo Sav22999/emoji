@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3.5 3.5)"><rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/></g>
+  <rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/>
+  <g transform="translate(3.5 3.5)"><path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#22262f"/></g>
+  <path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#3a3f4c"/>
+  <path d="M54 87L64 99L74 87Z" fill="#4a2e1f"/>
+  <ellipse cx="30" cy="102" rx="9" ry="4" fill="#ffffff" fill-opacity="0.3" transform="rotate(-25 30 102)"/>
+  <g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#4a2e1f"/><circle cx="96" cy="60" r="7" fill="#4a2e1f"/></g>
+  <circle cx="32" cy="60" r="7" fill="#64412d"/>
+  <circle cx="96" cy="60" r="7" fill="#64412d"/>
+  <g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#4a2e1f"/></g>
+  <circle cx="64" cy="54" r="32" fill="#64412d"/>
+  <ellipse cx="52" cy="58" rx="4.6" ry="6" fill="#45290c"/>
+  <circle cx="53.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="76" cy="58" rx="4.6" ry="6" fill="#45290c"/>
+  <circle cx="77.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M74.43 69.52A12.3 12.3 0 0 1 53.57 69.52A2.3 2.3 0 0 1 57.47 67.08A7.7 7.7 0 0 0 70.53 67.08A2.3 2.3 0 0 1 74.43 69.52Z" fill="#45290c"/>
+  <g transform="translate(3.5 3.5)"><path d="M30 60C27 34 42 15 66 15C88 15 101 31 98 58L94 60C92 50 88 43 82 40C70 44 52 43 40 36C36 44 34 52 34 60Z" fill="#191311"/></g>
+  <path d="M30 60C27 34 42 15 66 15C88 15 101 31 98 58L94 60C92 50 88 43 82 40C70 44 52 43 40 36C36 44 34 52 34 60Z" fill="#2c2320"/>
+  <g transform="translate(3.5 3.5)"><rect x="40" y="12" width="48" height="18" rx="5" fill="#1b1e25"/></g>
+  <rect x="40" y="12" width="48" height="18" rx="5" fill="#2f333d"/>
+  <g transform="translate(3.5 3.5)"><path d="M61.1 0.75Q64 0 66.9 0.75L111.1 12.25Q114 13 111.1 13.75L66.9 25.25Q64 26 61.1 25.25L16.9 13.75Q14 13 16.9 12.25Z" fill="#1b1e25"/></g>
+  <path d="M61.1 0.75Q64 0 66.9 0.75L111.1 12.25Q114 13 111.1 13.75L66.9 25.25Q64 26 61.1 25.25L16.9 13.75Q14 13 16.9 12.25Z" fill="#2f333d"/>
+  <rect x="62.5" y="11.5" width="43.2" height="3" rx="1.5" fill="#ffc83a" transform="rotate(5.71 64 13)"/>
+  <rect x="102.5" y="15.5" width="22.1" height="3" rx="1.5" fill="#ffc83a" transform="rotate(83.99 104 17)"/>
+  <ellipse cx="106" cy="40" rx="4" ry="6" fill="#ffc83a"/>
+  <ellipse cx="47" cy="30" rx="9" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 47 30)"/>
+</svg>

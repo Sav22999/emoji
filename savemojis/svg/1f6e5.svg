@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="4" y="70" width="10" height="26" rx="4" fill="#3a4252"/>
+  <rect x="2" y="66" width="16" height="10" rx="4" fill="#636d7c"/>
+  <rect x="58" y="18" width="4" height="30" rx="2" fill="#6a4632"/>
+  <path d="M62 20L82 26L62 32Z" fill="#f2445f"/>
+  <rect x="44" y="44" width="46" height="26" rx="8" fill="#ccd6e2"/>
+  <rect x="44" y="44" width="43" height="22.5" rx="7" fill="#f7f9fc"/>
+  <rect x="52" y="50" width="14" height="12" rx="3" fill="#86c9ee"/>
+  <rect x="52" y="50" width="12.5" height="10" rx="3" fill="#c4ebff"/>
+  <path d="M54.8 52h3.08l-4.2 7h-1.4Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="70" y="50" width="14" height="12" rx="3" fill="#86c9ee"/>
+  <rect x="70" y="50" width="12.5" height="10" rx="3" fill="#c4ebff"/>
+  <path d="M72.8 52h3.08l-4.2 7h-1.4Z" fill="#ffffff" fill-opacity="0.55"/>
+  <path d="M12 68H104C114 68 120 72 124 78L110 98H22Z" fill="#1a9a8e" transform="translate(3 3.5)"/>
+  <path d="M12 68H104C114 68 120 72 124 78L110 98H22Z" fill="#2ec4b6"/>
+  <path d="M12 68H104C110 68 114 70 117 72H12Z" fill="#ffffff" fill-opacity="0.9"/>
+  <path d="M4 100Q14 92 24 100T44 100T64 100T84 100T104 100T124 100V118Q124 124 118 124H10Q4 124 4 118Z" fill="#2c8fd6"/>
+  <path d="M4 100Q14 92 24 100T44 100T64 100T84 100T104 100T124 100V108H4Z" fill="#4fb3f0"/>
+  <rect x="18" y="110" width="20" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="78" y="112" width="24" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

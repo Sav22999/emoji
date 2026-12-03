@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M13 67A54 54 0 1 0 121 67A54 54 0 1 0 13 67ZM52 67A15 15 0 1 0 82 67A15 15 0 1 0 52 67Z" fill-rule="evenodd" fill="#b8742e"/>
+  <path d="M10 64A54 54 0 1 0 118 64A54 54 0 1 0 10 64ZM49 64A15 15 0 1 0 79 64A15 15 0 1 0 49 64Z" fill-rule="evenodd" fill="#e8a552"/>
+  <path d="M64 16C92 16 112 36 112 62C112 72 104 72 102 80C100 88 92 86 88 92C84 98 76 96 72 102C66 108 58 100 52 102C44 104 40 96 34 94C26 90 26 84 22 80C16 74 16 70 16 62C16 36 36 16 64 16ZM49 64A15 15 0 1 0 79 64A15 15 0 1 0 49 64Z" fill-rule="evenodd" fill="#ff7aa6"/>
+  <path d="M45 64A19 19 0 0 1 83 64A2 2 0 0 1 79 64A15 15 0 0 0 49 64A2 2 0 0 1 45 64Z" fill="#c8607e"/>
+  <rect x="36" y="32.4" width="8" height="3.2" rx="1.6" fill="#4fb3f0" transform="rotate(30 40 34)"/>
+  <rect x="54" y="24.4" width="8" height="3.2" rx="1.6" fill="#ffcf3a" transform="rotate(-20 58 26)"/>
+  <rect x="78" y="28.4" width="8" height="3.2" rx="1.6" fill="#5cc24a" transform="rotate(60 82 30)"/>
+  <rect x="94" y="44.4" width="8" height="3.2" rx="1.6" fill="#ffffff" transform="rotate(10 98 46)"/>
+  <rect x="96" y="64.4" width="8" height="3.2" rx="1.6" fill="#7b55e0" transform="rotate(-40 100 66)"/>
+  <rect x="26" y="52.4" width="8" height="3.2" rx="1.6" fill="#4fb3f0" transform="rotate(80 30 54)"/>
+  <rect x="24" y="70.4" width="8" height="3.2" rx="1.6" fill="#ffcf3a" transform="rotate(20 28 72)"/>
+  <rect x="40" y="86.4" width="8" height="3.2" rx="1.6" fill="#5cc24a" transform="rotate(-30 44 88)"/>
+  <rect x="64" y="90.4" width="8" height="3.2" rx="1.6" fill="#ffffff" transform="rotate(40 68 92)"/>
+  <rect x="82" y="82.4" width="8" height="3.2" rx="1.6" fill="#7b55e0" transform="rotate(-10 86 84)"/>
+  <rect x="40" y="50.4" width="8" height="3.2" rx="1.6" fill="#4fb3f0" transform="rotate(0 44 52)"/>
+  <rect x="82" y="52.4" width="8" height="3.2" rx="1.6" fill="#ffcf3a" transform="rotate(70 86 54)"/>
+  <ellipse cx="36" cy="32" rx="12" ry="5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-40 36 32)"/>
+</svg>

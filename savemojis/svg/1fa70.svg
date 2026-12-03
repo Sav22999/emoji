@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(84 64) rotate(18) scale(.8) translate(-64 -64)"><path d="M64 8C84 8 92 30 90 62C88 96 80 120 64 120C48 120 40 96 38 62C36 30 44 8 64 8Z" fill="#e88aa8" transform="translate(3.5 3.5)"/><path d="M64 8C84 8 92 30 90 62C88 96 80 120 64 120C48 120 40 96 38 62C36 30 44 8 64 8Z" fill="#ffb3cb"/><ellipse cx="64" cy="76" rx="16" ry="30" fill="#e0608a"/><ellipse cx="64" cy="70" rx="13" ry="24" fill="#c84a74"/><ellipse cx="52" cy="26" rx="4" ry="8" fill="#ffffff" fill-opacity="0.5" transform="rotate(10 52 26)"/></g>
+  <g transform="translate(46 62) rotate(-14) scale(.8) translate(-64 -64)"><path d="M64 8C84 8 92 30 90 62C88 96 80 120 64 120C48 120 40 96 38 62C36 30 44 8 64 8Z" fill="#e88aa8" transform="translate(3.5 3.5)"/><path d="M64 8C84 8 92 30 90 62C88 96 80 120 64 120C48 120 40 96 38 62C36 30 44 8 64 8Z" fill="#ffb3cb"/><ellipse cx="64" cy="76" rx="16" ry="30" fill="#e0608a"/><ellipse cx="64" cy="70" rx="13" ry="24" fill="#c84a74"/><ellipse cx="52" cy="26" rx="4" ry="8" fill="#ffffff" fill-opacity="0.5" transform="rotate(10 52 26)"/></g>
+  <path d="M60 86C70 100 90 104 100 120L94 122C84 110 68 104 58 92Z" fill="#ff8fb3"/>
+  <path d="M66 86C56 104 36 110 28 124L22 120C32 106 50 98 60 84Z" fill="#ff8fb3"/>
+</svg>

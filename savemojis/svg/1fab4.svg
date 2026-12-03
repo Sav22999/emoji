@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M64 70Q59 33.2 22 30Q27 66.8 64 70Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 70Q59 33.2 22 30Q27 66.8 64 70Z" fill="#5cb34a"/>
+  <rect x="57.86" y="64.1" width="38.74" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-136.4 58.96 65.2)"/>
+  <path d="M64 70Q101 66.8 106 30Q69 33.2 64 70Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 70Q101 66.8 106 30Q69 33.2 64 70Z" fill="#5cb34a"/>
+  <rect x="67.94" y="64.1" width="38.74" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-43.6 69.04 65.2)"/>
+  <path d="M64 70Q77.32 32.52 46 8Q32.68 45.48 64 70Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 70Q77.32 32.52 46 8Q32.68 45.48 64 70Z" fill="#5cb34a"/>
+  <rect x="60.74" y="61.46" width="42.87" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-106.19 61.84 62.56)"/>
+  <path d="M64 70Q96.32 46.2 84 8Q51.68 31.8 64 70Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 70Q96.32 46.2 84 8Q51.68 31.8 64 70Z" fill="#5cb34a"/>
+  <rect x="65.3" y="61.46" width="43.24" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-72.12 66.4 62.56)"/>
+  <path d="M64 74Q42.84 52 14 62Q35.16 84 64 74Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 74Q42.84 52 14 62Q35.16 84 64 74Z" fill="#5cb34a"/>
+  <rect x="56.9" y="71.46" width="34.59" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-166.5 58 72.56)"/>
+  <path d="M64 74Q92.84 84 114 62Q85.16 52 64 74Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M64 74Q92.84 84 114 62Q85.16 52 64 74Z" fill="#5cb34a"/>
+  <rect x="68.9" y="71.46" width="34.59" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-13.5 70 72.56)"/>
+  <path d="M30 70H98L90 120H38Z" fill="#bc5020" transform="translate(3 3.5)"/>
+  <path d="M30 70H98L90 120H38Z" fill="#e2703a"/>
+  <rect x="29" y="67.5" width="76" height="14" rx="6" fill="#c8602a"/>
+  <rect x="26" y="64" width="76" height="14" rx="6" fill="#f08a4a"/>
+  <ellipse cx="42" cy="92" rx="4" ry="12" fill="#ffffff" fill-opacity="0.4"/>
+</svg>

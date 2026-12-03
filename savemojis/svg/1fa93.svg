@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="rotate(-30 64 64)"><rect x="61.28" y="12.78" width="11" height="116" rx="5.5" fill="#9a6230"/><rect x="60" y="8" width="11" height="116" rx="5.5" fill="#c98a4b"/><path d="M64 16H44Q18 18 10 42Q18 66 44 66H64Z" fill="#6f7a8a" transform="translate(1.28 4.78)"/><path d="M64 16H44Q18 18 10 42Q18 66 44 66H64Z" fill="#9aa5b4"/><path d="M18 42Q20 26 34 21Q26 32 26 42Q26 54 34 62Q20 58 18 42Z" fill="#e8edf3"/></g>
+</svg>

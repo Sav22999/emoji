@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M18 120L46 52L86 92Z" fill="#d98a1c"/>
+  <path d="M16 116L44 48L84 88Z" fill="#ffc83a"/>
+  <path d="M27 90L36 68L58 90L49 94Z" fill="#7b55e0"/>
+  <path d="M19 109L23 100L36 112L28 114Z" fill="#7b55e0"/>
+  <ellipse cx="40" cy="66" rx="3" ry="9" fill="#ffffff" fill-opacity="0.45" transform="rotate(22 40 66)"/>
+  <rect x="64" y="18" width="6" height="18" rx="3" fill="#ff6f9a" transform="rotate(30 67 27)"/>
+  <rect x="96" y="42" width="6" height="18" rx="3" fill="#4fb3f0" transform="rotate(-40 99 51)"/>
+  <circle cx="86" cy="20" r="5" fill="#5cb34a"/>
+  <circle cx="110" cy="70" r="5" fill="#ffc83a"/>
+  <circle cx="54" cy="34" r="4" fill="#4fb3f0"/>
+  <path d="M91.88 34.61A12.25 12.25 0 0 1 104.12 13.39A2.25 2.25 0 0 1 101.88 17.29A7.75 7.75 0 0 0 94.12 30.71A2.25 2.25 0 0 1 91.88 34.61Z" fill="#e0403b"/>
+  <path d="M81.95 92.92A11.25 11.25 0 0 1 78.05 115.08A2.25 2.25 0 0 1 78.83 110.65A6.75 6.75 0 0 0 81.17 97.35A2.25 2.25 0 0 1 81.95 92.92Z" fill="#7b55e0"/>
+</svg>

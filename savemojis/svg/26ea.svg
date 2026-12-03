@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="80" y="4" width="5" height="22" rx="2" fill="#d4901c"/>
+  <rect x="74" y="10" width="17" height="5" rx="2" fill="#d4901c"/>
+  <path d="M71 48Q68 48 69.27 45.28L80.73 20.72Q82 18 83.27 20.72L94.73 45.28Q96 48 93 48Z" fill="#33496a" transform="translate(3 3.5)"/>
+  <path d="M71 48Q68 48 69.27 45.28L80.73 20.72Q82 18 83.27 20.72L94.73 45.28Q96 48 93 48Z" fill="#4f6a8f"/>
+  <rect x="70" y="46" width="24" height="74" rx="3" fill="#ccd6e2"/>
+  <rect x="70" y="46" width="21" height="70.5" rx="2" fill="#f7f9fc"/>
+  <path d="M76 70V62C76 58 79 56 82 56C85 56 88 58 88 62V70Z" fill="#3a4252"/>
+  <path d="M8 74Q4 74 6.83 71.17L35.17 42.83Q38 40 40.83 42.83L69.17 71.17Q72 74 68 74Z" fill="#33496a" transform="translate(3 3.5)"/>
+  <path d="M8 74Q4 74 6.83 71.17L35.17 42.83Q38 40 40.83 42.83L69.17 71.17Q72 74 68 74Z" fill="#4f6a8f"/>
+  <rect x="10" y="72" width="60" height="48" rx="3" fill="#ccd6e2"/>
+  <rect x="10" y="72" width="57" height="44.5" rx="2" fill="#f7f9fc"/>
+  <path d="M30 120V102C30 96 34 92 40 92C46 92 50 96 50 102V120Z" fill="#8c5326"/>
+  <circle cx="40" cy="82" r="6" fill="#8fd0f5"/>
+  <rect x="16" y="92" width="8" height="14" rx="4" fill="#86c9ee"/>
+  <rect x="16" y="92" width="6.5" height="12" rx="4" fill="#c4ebff"/>
+  <rect x="18" y="94" width="2" height="7" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="56" y="92" width="8" height="14" rx="4" fill="#86c9ee"/>
+  <rect x="56" y="92" width="6.5" height="12" rx="4" fill="#c4ebff"/>
+  <rect x="58" y="94" width="2" height="7" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M98 100L112 100L108 124H102Z" fill="#c72a43" transform="translate(3.5 3.5)"/>
+  <path d="M98 100L112 100L108 124H102Z" fill="#f2445f"/>
+  <path d="M6 104Q4 90 20 86Q40 82 58 92Q70 98 82 86L102 58Q108 50 114 52Q122 56 120 66L112 100Q110 106 104 106H12Q6 106 6 104Z" fill="#c72a43" transform="translate(3.5 3.5)"/>
+  <path d="M6 104Q4 90 20 86Q40 82 58 92Q70 98 82 86L102 58Q108 50 114 52Q122 56 120 66L112 100Q110 106 104 106H12Q6 106 6 104Z" fill="#f2445f"/>
+  <path d="M58 92Q70 98 82 86L102 58Q106 54 110 56Q102 80 96 90Q84 104 66 100Q60 98 58 92Z" fill="#8f1d32"/>
+  <rect x="6" y="102" width="104" height="5" rx="2.5" fill="#8f1d32"/>
+  <ellipse cx="22" cy="92" rx="8" ry="3" fill="#ffffff" fill-opacity="0.55" transform="rotate(-15 22 92)"/>
+</svg>

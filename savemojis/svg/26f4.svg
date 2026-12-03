@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="64" y="24" width="12" height="18" rx="3" fill="#2f67cf"/>
+  <rect x="64" y="24" width="12" height="5" rx="2" fill="#2b2f3a"/>
+  <rect x="28" y="38" width="72" height="20" rx="6" fill="#ccd6e2"/>
+  <rect x="28" y="38" width="69" height="16.5" rx="5" fill="#f7f9fc"/>
+  <rect x="34" y="43" width="60" height="9" rx="3" fill="#86c9ee"/>
+  <rect x="34" y="43" width="58.5" height="7" rx="3" fill="#c4ebff"/>
+  <path d="M46 45h13.2l-18 4h-6Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="10" y="56" width="108" height="16" rx="4" fill="#ccd6e2"/>
+  <rect x="10" y="56" width="105" height="12.5" rx="3" fill="#f7f9fc"/>
+  <path d="M4 70H124L114 102H14Z" fill="#2c8fd6" transform="translate(3 3.5)"/>
+  <path d="M4 70H124L114 102H14Z" fill="#4fb3f0"/>
+  <path d="M4 70H124L122 76H6Z" fill="#ffffff"/>
+  <rect x="18" y="80" width="16" height="14" rx="3" fill="#2b303b"/>
+  <rect x="40" y="80" width="16" height="14" rx="3" fill="#2b303b"/>
+  <rect x="62" y="80" width="16" height="14" rx="3" fill="#2b303b"/>
+  <rect x="84" y="80" width="16" height="14" rx="3" fill="#2b303b"/>
+  <rect x="16" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="26" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="36" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="46" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="56" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="66" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="76" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="86" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="96" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <rect x="106" y="61" width="6" height="6" rx="2" fill="#4f8df5"/>
+  <path d="M4 102Q14 94 24 102T44 102T64 102T84 102T104 102T124 102V118Q124 124 118 124H10Q4 124 4 118Z" fill="#2c8fd6"/>
+  <path d="M4 102Q14 94 24 102T44 102T64 102T84 102T104 102T124 102V110H4Z" fill="#4fb3f0"/>
+  <rect x="18" y="112" width="20" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="78" y="114" width="24" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

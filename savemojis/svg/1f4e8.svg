@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(70 68) rotate(-14) scale(.78) translate(-64 -64)"><rect x="11.5" y="31.5" width="112" height="76" rx="8" fill="#c9d2de"/><rect x="8" y="28" width="112" height="76" rx="8" fill="#f4f7fb"/><path d="M10 100L56 64Q64 58 72 64L118 100Z" fill="#e2e8f0"/><path d="M8 34Q8 28 16 30L58 64Q64 69 70 64L112 30Q120 28 120 34V36L72 72Q64 78 56 72L8 36Z" fill="#c9d2de"/><path d="M10 30L58 62Q64 66 70 62L118 30Z" fill="#ffffff"/><ellipse cx="22" cy="40" rx="8" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-20 22 40)"/></g>
+  <rect x="9" y="57" width="28.68" height="6" rx="3" fill="#4fb3f0" transform="rotate(-14.04 12 60)"/>
+  <rect x="9" y="77" width="36.92" height="6" rx="3" fill="#4fb3f0" transform="rotate(-14.04 12 80)"/>
+  <rect x="9" y="97" width="30.74" height="6" rx="3" fill="#4fb3f0" transform="rotate(-14.04 12 100)"/>
+  <rect x="101.5" y="7.5" width="19.14" height="5" rx="2.5" fill="#ffc83a" transform="rotate(135 104 10)"/>
+  <rect x="113.5" y="15.5" width="18.42" height="5" rx="2.5" fill="#ffc83a" transform="rotate(153.43 116 18)"/>
+  <rect x="95.5" y="-0.5" width="18.42" height="5" rx="2.5" fill="#ffc83a" transform="rotate(116.57 98 2)"/>
+</svg>

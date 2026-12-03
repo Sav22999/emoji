@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="30" y="18" width="82" height="104" rx="8" fill="#c9b896"/>
+  <rect x="28" y="16" width="80" height="100" rx="8" fill="#fbf7ee"/>
+  <rect x="19.5" y="11.5" width="84" height="104" rx="8" fill="#c83f6c"/>
+  <rect x="16" y="8" width="84" height="104" rx="8" fill="#f06292"/>
+  <rect x="16" y="8" width="14" height="104" rx="7" fill="#c83f6c"/>
+  <rect x="28" y="8" width="3" height="104" rx="1.5" fill="#000000" fill-opacity="0.12"/>
+  <rect x="36" y="18" width="56" height="84" rx="6" fill="#ffd84d"/>
+  <rect x="40" y="22" width="48" height="76" rx="4" fill="#f06292"/>
+  <path d="M63.34 45.89Q64 44 64.66 45.89L66.84 52.05Q67.5 53.94 69.47 53.57L75.89 52.37Q77.86 52 76.55 53.52L72.3 58.48Q71 60 72.3 61.52L76.55 66.48Q77.86 68 75.89 67.63L69.47 66.43Q67.5 66.06 66.84 67.95L64.66 74.11Q64 76 63.34 74.11L61.16 67.95Q60.5 66.06 58.53 66.43L52.11 67.63Q50.14 68 51.45 66.48L55.7 61.52Q57 60 55.7 58.48L51.45 53.52Q50.14 52 52.11 52.37L58.53 53.57Q60.5 53.94 61.16 52.05Z" fill="#ffd84d"/>
+  <circle cx="64" cy="60" r="5" fill="#fff8ec"/>
+  <circle cx="46" cy="30" r="4" fill="#ffd84d"/>
+  <circle cx="82" cy="30" r="4" fill="#ffd84d"/>
+  <circle cx="46" cy="90" r="4" fill="#ffd84d"/>
+  <circle cx="82" cy="90" r="4" fill="#ffd84d"/>
+  <ellipse cx="48" cy="70" rx="4" ry="18" fill="#ffffff" fill-opacity="0.3" transform="rotate(8 48 70)"/>
+</svg>

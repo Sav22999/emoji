@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M4 118V96L58 30C70 18 86 16 98 22L124 36V118Z" fill="#8c5f39" transform="translate(3 3.5)"/>
+  <path d="M4 118V96L58 30C70 18 86 16 98 22L124 36V118Z" fill="#b88456"/>
+  <path d="M58 30C70 18 86 16 98 22L124 36V46C104 38 86 36 72 44Z" fill="#6fd06a"/>
+  <path d="M30 70L62 44C72 52 70 70 54 80C46 84 36 80 30 70Z" fill="#8c5f39"/>
+  <circle cx="24" cy="94.5" r="9" fill="#5f6978"/>
+  <circle cx="22" cy="92" r="9" fill="#a4adba"/>
+  <circle cx="19.3" cy="89.3" r="2.7" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="42" cy="106.5" r="7" fill="#5f6978"/>
+  <circle cx="40" cy="104" r="7" fill="#a4adba"/>
+  <circle cx="37.9" cy="101.9" r="2.1" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="18" cy="112.5" r="6" fill="#5f6978"/>
+  <circle cx="16" cy="110" r="6" fill="#a4adba"/>
+  <circle cx="14.2" cy="108.2" r="1.8" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="54" cy="94.5" r="5" fill="#5f6978"/>
+  <circle cx="52" cy="92" r="5" fill="#a4adba"/>
+  <circle cx="50.5" cy="90.5" r="1.5" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="10" cy="84.5" r="4" fill="#5f6978"/>
+  <circle cx="8" cy="82" r="4" fill="#a4adba"/>
+  <circle cx="6.8" cy="80.8" r="1.2" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="34" cy="60" r="10" fill="#e9dccb" fill-opacity="0.7"/>
+  <circle cx="46" cy="52" r="8" fill="#e9dccb" fill-opacity="0.7"/>
+  <circle cx="24" cy="74" r="7" fill="#e9dccb" fill-opacity="0.6"/>
+</svg>

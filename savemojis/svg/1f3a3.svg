@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M9.01 119.79A126.75 126.75 0 0 1 99.14 7.13A3 3 0 0 1 100.86 12.87A120.75 120.75 0 0 0 14.99 120.21A3 3 0 0 1 9.01 119.79Z" fill="#3a3f4b"/>
+  <rect x="7.5" y="115.5" width="39" height="9" rx="4.5" fill="#c98a4b" transform="rotate(-53.13 12 120)"/>
+  <circle cx="30" cy="104" r="6" fill="#9aa6b6"/>
+  <rect x="99" y="9" width="64.13" height="2" rx="1" fill="#7f8a9a" transform="rotate(86.31 100 10)"/>
+  <g transform="translate(104 92) rotate(-90)"><path d="M-22 0C-12 -14 12 -14 22 0C12 14 -12 14 -22 0Z" fill="#2c8fd6" transform="translate(2 2)"/><path d="M-22 0C-12 -14 12 -14 22 0C12 14 -12 14 -22 0Z" fill="#4fb3f0"/><path d="M20 0L34 -12V12Z" fill="#2c8fd6" transform="translate(2 2)"/><path d="M20 0L34 -12V12Z" fill="#4fb3f0"/><circle cx="-12" cy="-2" r="3.5" fill="#ffffff"/><circle cx="-12" cy="-2" r="1.8" fill="#45290c"/><path d="M8.25 -7.36A8.5 8.5 0 0 1 8.25 7.36A1.5 1.5 0 0 1 6.75 4.76A5.5 5.5 0 0 0 6.75 -4.76A1.5 1.5 0 0 1 8.25 -7.36Z" fill="#2c8fd6"/><ellipse cx="-6" cy="-6" rx="6" ry="2.5" fill="#ffffff" fill-opacity="0.5" transform="rotate(-10 -6 -6)"/></g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#ef9a1c" transform="matrix(0.93 0.05 -0.05 0.93 65.29 76.38)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#ffc83a" transform="matrix(0.93 0.05 -0.05 0.93 62.29 72.88)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#ef9a1c" transform="matrix(0.92 -0.11 0.11 0.92 53.84 75.87)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#ffc83a" transform="matrix(0.92 -0.11 0.11 0.92 50.84 72.37)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#ef9a1c" transform="matrix(0.89 -0.27 0.27 0.89 42.4 77.76)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#ffc83a" transform="matrix(0.89 -0.27 0.27 0.89 39.4 74.26)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#ef9a1c" transform="matrix(0.83 -0.42 0.42 0.83 31.74 82.34)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#ffc83a" transform="matrix(0.83 -0.42 0.42 0.83 28.74 78.84)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#ef9a1c" transform="matrix(0.9 -0.23 0.23 0.9 50.94 88.12)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#ffc83a" transform="matrix(0.9 -0.23 0.23 0.9 47.94 84.62)"/>
+  <ellipse cx="39.67" cy="77.49" rx="8.94" ry="4.92" fill="#ffffff" fill-opacity="0.5" transform="rotate(-35 39.67 77.49)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#ef9a1c" transform="matrix(0.84 -0.41 0.41 0.84 50.94 88.12)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#ffc83a" transform="matrix(0.84 -0.41 0.41 0.84 47.94 84.62)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#ef9a1c" transform="matrix(0.32 -0.88 0.88 0.32 35.34 102.56)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#ffc83a" transform="matrix(0.32 -0.88 0.88 0.32 32.34 99.06)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#ef9a1c" transform="matrix(-0.83 -0.42 -0.42 0.83 102.26 82.34)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#ffc83a" transform="matrix(-0.83 -0.42 -0.42 0.83 99.26 78.84)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#ef9a1c" transform="matrix(-0.89 -0.27 -0.27 0.89 91.6 77.76)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#ffc83a" transform="matrix(-0.89 -0.27 -0.27 0.89 88.6 74.26)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#ef9a1c" transform="matrix(-0.92 -0.11 -0.11 0.92 80.16 75.87)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#ffc83a" transform="matrix(-0.92 -0.11 -0.11 0.92 77.16 72.37)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#ef9a1c" transform="matrix(-0.93 0.05 0.05 0.93 68.71 76.38)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#ffc83a" transform="matrix(-0.93 0.05 0.05 0.93 65.71 72.88)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#ef9a1c" transform="matrix(-0.9 -0.23 -0.23 0.9 83.06 88.12)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#ffc83a" transform="matrix(-0.9 -0.23 -0.23 0.9 80.06 84.62)"/>
+  <ellipse cx="70.45" cy="77.49" rx="8.94" ry="4.92" fill="#ffffff" fill-opacity="0.5" transform="rotate(-35 70.45 77.49)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#ef9a1c" transform="matrix(-0.32 -0.88 -0.88 0.32 98.66 102.56)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#ffc83a" transform="matrix(-0.32 -0.88 -0.88 0.32 95.66 99.06)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#ef9a1c" transform="matrix(-0.84 -0.41 -0.41 0.84 83.06 88.12)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#ffc83a" transform="matrix(-0.84 -0.41 -0.41 0.84 80.06 84.62)"/>
+  <rect x="9" y="19" width="17.66" height="6" rx="3" fill="#7cc3f2" transform="rotate(-120.96 12 22)"/>
+  <rect x="61" y="11" width="16" height="6" rx="3" fill="#7cc3f2" transform="rotate(-90 64 14)"/>
+  <rect x="113" y="19" width="17.66" height="6" rx="3" fill="#7cc3f2" transform="rotate(-59.04 116 22)"/>
+</svg>

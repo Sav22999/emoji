@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="61" y="8" width="6" height="82" rx="3" fill="#6a4632"/>
+  <path d="M55.9 17.4Q58 14 58 18L58 78Q58 82 54 82L20 82Q16 82 18.1 78.6Z" fill="#dcbf86" transform="translate(3 3.5)"/>
+  <path d="M55.9 17.4Q58 14 58 18L58 78Q58 82 54 82L20 82Q16 82 18.1 78.6Z" fill="#fff1d0"/>
+  <path d="M72.14 25.38Q70 22 70 26L70 78Q70 82 74 82L104 82Q108 82 105.86 78.62Z" fill="#e0861a" transform="translate(3 3.5)"/>
+  <path d="M72.14 25.38Q70 22 70 26L70 78Q70 82 74 82L104 82Q108 82 105.86 78.62Z" fill="#ffb22e"/>
+  <rect x="62" y="4" width="16" height="10" rx="2" fill="#f2445f"/>
+  <path d="M10 86H118L104 106H26Z" fill="#b12a2f" transform="translate(3 3.5)"/>
+  <path d="M10 86H118L104 106H26Z" fill="#e0403b"/>
+  <path d="M10 86H118L116 89H12Z" fill="#fff1dc"/>
+  <path d="M4 104Q14 96 24 104T44 104T64 104T84 104T104 104T124 104V118Q124 124 118 124H10Q4 124 4 118Z" fill="#2c8fd6"/>
+  <path d="M4 104Q14 96 24 104T44 104T64 104T84 104T104 104T124 104V112H4Z" fill="#4fb3f0"/>
+  <rect x="18" y="114" width="20" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="78" y="116" width="24" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

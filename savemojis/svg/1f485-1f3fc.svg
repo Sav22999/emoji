@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#d3a376" transform="matrix(1.19 -0.13 0.13 1.19 22.06 86)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#ecc79f" transform="matrix(1.19 -0.13 0.13 1.19 19.06 82.5)"/>
+  <rect x="-4.8" y="-29.44" width="9.6" height="11.84" rx="4.64" fill="#f2445f" transform="matrix(1.19 -0.13 0.13 1.19 19.06 82.5)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#d3a376" transform="matrix(1.06 0.56 -0.56 1.06 73.22 83.17)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#ecc79f" transform="matrix(1.06 0.56 -0.56 1.06 70.22 79.67)"/>
+  <rect x="-3.72" y="-36.02" width="7.44" height="9.18" rx="3.6" fill="#f2445f" transform="matrix(1.06 0.56 -0.56 1.06 70.22 79.67)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#d3a376" transform="matrix(1.08 0.52 -0.52 1.08 62 73.57)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#ecc79f" transform="matrix(1.08 0.52 -0.52 1.08 59 70.07)"/>
+  <rect x="-4.08" y="-44.82" width="8.16" height="10.06" rx="3.94" fill="#f2445f" transform="matrix(1.08 0.52 -0.52 1.08 59 70.07)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#d3a376" transform="matrix(1.1 0.47 -0.47 1.1 48.89 66.43)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#ecc79f" transform="matrix(1.1 0.47 -0.47 1.1 45.89 62.93)"/>
+  <rect x="-4.2" y="-48.76" width="8.4" height="10.36" rx="4.06" fill="#f2445f" transform="matrix(1.1 0.47 -0.47 1.1 45.89 62.93)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#d3a376" transform="matrix(1.12 0.43 -0.43 1.12 34.44 62.62)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#ecc79f" transform="matrix(1.12 0.43 -0.43 1.12 31.44 59.12)"/>
+  <rect x="-4.08" y="-43.82" width="8.16" height="10.06" rx="3.94" fill="#f2445f" transform="matrix(1.12 0.43 -0.43 1.12 31.44 59.12)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#d3a376" transform="matrix(1.1 0.49 -0.49 1.1 49.35 83.7)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#ecc79f" transform="matrix(1.1 0.49 -0.49 1.1 46.35 80.2)"/>
+  <ellipse cx="33.36" cy="70.82" rx="11.52" ry="6.33" fill="#ffffff" fill-opacity="0.5" transform="rotate(-35 33.36 70.82)"/>
+  <rect x="92" y="84" width="26" height="30" rx="8" fill="#c72a43"/>
+  <rect x="89" y="80" width="26" height="30" rx="8" fill="#f2445f"/>
+  <rect x="95" y="66" width="14" height="16" rx="4" fill="#2b303b"/>
+  <ellipse cx="96" cy="90" rx="3" ry="7" fill="#ffffff" fill-opacity="0.5" transform="rotate(10 96 90)"/>
+</svg>

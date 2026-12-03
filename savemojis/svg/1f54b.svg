@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M14 40L64 22L114 40V104L64 122L14 104Z" fill="#16191f"/>
+  <path d="M14 40L64 56V122L14 104Z" fill="#2b2f3a"/>
+  <path d="M64 56L114 40V104L64 122Z" fill="#1f232b"/>
+  <path d="M14 40L64 22L114 40L64 56Z" fill="#3a3f4c"/>
+  <path d="M14 52L64 68V76L14 60Z" fill="#ffc83a"/>
+  <path d="M64 68L114 52V60L64 76Z" fill="#d4a020"/>
+  <path d="M78 82L94 77V104L78 109Z" fill="#ffc83a"/>
+  <path d="M80 85L92 81V102L80 106Z" fill="#d4a020"/>
+</svg>

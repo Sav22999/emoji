@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="52" y="70" width="9" height="44" rx="4.5" fill="#935626"/>
+  <rect x="98" y="68" width="9" height="46" rx="4.5" fill="#935626"/>
+  <g transform="translate(3 3.5)"><ellipse cx="76" cy="62" rx="34" ry="18" fill="#935626"/><path d="M40 66L24 30C22 20 38 14 46 22L62 50Z" fill="#935626"/><ellipse cx="20" cy="38" rx="18" ry="10" fill="#935626" transform="rotate(50 20 38)"/><rect x="44" y="68" width="10" height="46" rx="5" fill="#935626"/><rect x="90" y="66" width="10" height="48" rx="5" fill="#935626"/><path d="M33 22Q30 22 31.05 19.19L34.95 8.81Q36 6 37.05 8.81L40.95 19.19Q42 22 39 22Z" fill="#935626"/></g>
+  <ellipse cx="76" cy="62" rx="34" ry="18" fill="#b8763e"/>
+  <path d="M40 66L24 30C22 20 38 14 46 22L62 50Z" fill="#b8763e"/>
+  <ellipse cx="20" cy="38" rx="18" ry="10" fill="#b8763e" transform="rotate(50 20 38)"/>
+  <rect x="44" y="68" width="10" height="46" rx="5" fill="#b8763e"/>
+  <rect x="90" y="66" width="10" height="48" rx="5" fill="#b8763e"/>
+  <path d="M33 22Q30 22 31.05 19.19L34.95 8.81Q36 6 37.05 8.81L40.95 19.19Q42 22 39 22Z" fill="#b8763e"/>
+  <rect x="44" y="107" width="10" height="7" rx="2.5" fill="#3a2a20"/>
+  <rect x="90" y="107" width="10" height="7" rx="2.5" fill="#3a2a20"/>
+  <rect x="52" y="107" width="9" height="7" rx="2.5" fill="#2a1c14"/>
+  <rect x="98" y="107" width="9" height="7" rx="2.5" fill="#2a1c14"/>
+  <path d="M106 54C118 56 124 72 120 98C116 86 110 76 104 66Z" fill="#4e2e1a"/>
+  <path d="M40 18C50 18 58 30 64 46L56 52C50 40 44 30 36 24Z" fill="#4e2e1a"/>
+  <ellipse cx="26" cy="30" rx="3.6" ry="4.6" fill="#45290c"/>
+  <circle cx="27.44" cy="28.07" r="1.51" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="10" cy="50" rx="2.4" ry="3" fill="#3a2a20" transform="rotate(50 10 50)"/>
+  <ellipse cx="68" cy="52" rx="12" ry="4" fill="#ffffff" fill-opacity="0.45" transform="rotate(-12 68 52)"/>
+</svg>

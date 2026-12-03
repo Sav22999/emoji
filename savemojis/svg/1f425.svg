@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="51.75" y="101.75" width="18.64" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(98.13 54 104)"/>
+  <rect x="49.75" y="115.75" width="14.5" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(180 52 118)"/>
+  <rect x="49.75" y="115.75" width="12.75" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(-14.04 52 118)"/>
+  <rect x="79.75" y="101.75" width="18.64" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(98.13 82 104)"/>
+  <rect x="77.75" y="115.75" width="14.5" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(180 80 118)"/>
+  <rect x="77.75" y="115.75" width="12.75" height="4.5" rx="2.25" fill="#f08a24" transform="rotate(-14.04 80 118)"/>
+  <g transform="translate(3 3.5)"><ellipse cx="22" cy="70" rx="14" ry="9" fill="#f0a81c" transform="rotate(-30 22 70)"/><ellipse cx="106" cy="70" rx="14" ry="9" fill="#f0a81c" transform="rotate(30 106 70)"/><circle cx="64" cy="66" r="42" fill="#f0a81c"/><path d="M58 26C56 16 62 10 66 18C70 10 78 14 72 26Z" fill="#f0a81c"/></g>
+  <ellipse cx="22" cy="70" rx="14" ry="9" fill="#ffd23f" transform="rotate(-30 22 70)"/>
+  <ellipse cx="106" cy="70" rx="14" ry="9" fill="#ffd23f" transform="rotate(30 106 70)"/>
+  <circle cx="64" cy="66" r="42" fill="#ffd23f"/>
+  <path d="M58 26C56 16 62 10 66 18C70 10 78 14 72 26Z" fill="#ffd23f"/>
+  <ellipse cx="48" cy="58" rx="5.5" ry="7.5" fill="#45290c"/>
+  <circle cx="50.2" cy="54.85" r="2.31" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="80" cy="58" rx="5.5" ry="7.5" fill="#45290c"/>
+  <circle cx="82.2" cy="54.85" r="2.31" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M54 70L74 70L64 84Z" fill="#e07f12" transform="translate(3 3.5)"/>
+  <path d="M54 70L74 70L64 84Z" fill="#ffa62b"/>
+  <ellipse cx="36" cy="76" rx="7" ry="4.5" fill="#ff6f7f" fill-opacity="0.45"/>
+  <ellipse cx="92" cy="76" rx="7" ry="4.5" fill="#ff6f7f" fill-opacity="0.45"/>
+  <ellipse cx="44" cy="40" rx="11" ry="6" fill="#ffffff" fill-opacity="0.55" transform="rotate(-30 44 40)"/>
+  <circle cx="28" cy="54" r="3" fill="#ffffff" fill-opacity="0.4"/>
+</svg>

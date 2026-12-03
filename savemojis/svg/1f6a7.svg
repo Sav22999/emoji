@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="20" y="50" width="8" height="74" rx="3" fill="#8792a2"/>
+  <rect x="100" y="50" width="8" height="74" rx="3" fill="#8792a2"/>
+  <rect x="12" y="116" width="24" height="8" rx="4" fill="#636d7c"/>
+  <rect x="92" y="116" width="24" height="8" rx="4" fill="#636d7c"/>
+  <rect x="6" y="48" width="116" height="26" rx="6" fill="#d4700f"/>
+  <rect x="6" y="48" width="113" height="22.5" rx="5" fill="#ff9a2e"/>
+  <path d="M22 48H34L24 70.5H12Z" fill="#ffffff"/>
+  <path d="M46 48H58L48 70.5H36Z" fill="#ffffff"/>
+  <path d="M70 48H82L72 70.5H60Z" fill="#ffffff"/>
+  <path d="M94 48H106L96 70.5H84Z" fill="#ffffff"/>
+  <rect x="6" y="84" width="116" height="26" rx="6" fill="#d4700f"/>
+  <rect x="6" y="84" width="113" height="22.5" rx="5" fill="#ff9a2e"/>
+  <path d="M22 84H34L24 106.5H12Z" fill="#ffffff"/>
+  <path d="M46 84H58L48 106.5H36Z" fill="#ffffff"/>
+  <path d="M70 84H82L72 106.5H60Z" fill="#ffffff"/>
+  <path d="M94 84H106L96 106.5H84Z" fill="#ffffff"/>
+  <rect x="54" y="30" width="20" height="16" rx="5" fill="#3a4252"/>
+  <circle cx="64" cy="30" r="12" fill="#ffb22e"/>
+  <circle cx="62" cy="28" r="9" fill="#ffd84d"/>
+  <circle cx="60" cy="25" r="3" fill="#ffffff" fill-opacity="0.7"/>
+</svg>

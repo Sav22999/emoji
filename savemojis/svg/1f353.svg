@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M64 120C30 104 14 70 18 46C22 26 44 24 64 30C84 24 106 26 110 46C114 70 98 104 64 120Z" fill="#b8222e" transform="translate(4 4)"/>
+  <path d="M64 120C30 104 14 70 18 46C22 26 44 24 64 30C84 24 106 26 110 46C114 70 98 104 64 120Z" fill="#ee3c48"/>
+  <ellipse cx="40" cy="50" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="64" cy="52" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="88" cy="50" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="30" cy="68" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="52" cy="68" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="76" cy="68" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="98" cy="68" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="42" cy="86" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="64" cy="86" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="86" cy="86" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="54" cy="102" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <ellipse cx="74" cy="102" rx="2.2" ry="3.4" fill="#ffe08a"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#469a2e" transform="translate(64 30) rotate(-160) translate(1.5 2)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#6cc24a" transform="translate(64 30) rotate(-160)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#469a2e" transform="translate(64 30) rotate(-120) translate(1.5 2)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#6cc24a" transform="translate(64 30) rotate(-120)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#469a2e" transform="translate(64 30) rotate(-60) translate(1.5 2)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#6cc24a" transform="translate(64 30) rotate(-60)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#469a2e" transform="translate(64 30) rotate(-20) translate(1.5 2)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#6cc24a" transform="translate(64 30) rotate(-20)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#469a2e" transform="translate(64 30) rotate(-90) translate(1.5 2)"/>
+  <path d="M0 0C7.2 -8 18 -8 24 0C18 8 7.2 8 0 0Z" fill="#6cc24a" transform="translate(64 30) rotate(-90)"/>
+  <ellipse cx="36" cy="56" rx="6" ry="12" fill="#ffffff" fill-opacity="0.45" transform="rotate(25 36 56)"/>
+</svg>

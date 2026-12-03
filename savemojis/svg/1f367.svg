@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M30 42C30 14 46 6 64 6C82 6 98 14 98 42Z" fill="#ffffff"/>
+  <path d="M24 50C22 22 42 10 64 10C86 10 106 22 104 50Z" fill="#c8d8e8" transform="translate(3 3)"/>
+  <path d="M24 50C22 22 42 10 64 10C86 10 106 22 104 50Z" fill="#d5dce6" transform="translate(-1.6 -1.6)"/>
+  <path d="M24 50C22 22 42 10 64 10C86 10 106 22 104 50Z" fill="#ffffff"/>
+  <path d="M40 22C52 14 72 12 88 20C94 30 92 40 84 46C70 38 52 36 40 46C34 38 34 28 40 22Z" fill="#ff6a8a" fill-opacity="0.9"/>
+  <rect x="77.5" y="31.5" width="50.61" height="5" rx="2.5" fill="#a3aebd" transform="rotate(-37.87 80 34)"/>
+  <path d="M12 50H116C116 60 108 64 96 66L86 104H42L32 66C20 64 12 60 12 50Z" fill="#2c8fd6" transform="translate(3.5 3.5)"/>
+  <path d="M12 50H116C116 60 108 64 96 66L86 104H42L32 66C20 64 12 60 12 50Z" fill="#4fb3f0"/>
+  <rect x="38" y="100" width="52" height="10" rx="4" fill="#2c8fd6"/>
+  <rect x="30" y="112" width="68" height="10" rx="5" fill="#4fb3f0"/>
+  <ellipse cx="28" cy="56" rx="8" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-10 28 56)"/>
+</svg>

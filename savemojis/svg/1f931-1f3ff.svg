@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3.5 3.5)"><rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/></g>
+  <rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/>
+  <g transform="translate(3.5 3.5)"><path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#de4f7e"/></g>
+  <path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#ff79a6"/>
+  <path d="M54 87L64 99L74 87Z" fill="#4a2e1f"/>
+  <ellipse cx="30" cy="102" rx="9" ry="4" fill="#ffffff" fill-opacity="0.3" transform="rotate(-25 30 102)"/>
+  <g transform="translate(3.5 3.5)"><path d="M28 52C28 24 44 13 64 13C84 13 100 24 100 52L104 98C104 105 98 108 92 107L36 107C30 108 24 105 24 98Z" fill="#191311"/></g>
+  <path d="M28 52C28 24 44 13 64 13C84 13 100 24 100 52L104 98C104 105 98 108 92 107L36 107C30 108 24 105 24 98Z" fill="#2c2320"/>
+  <g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#4a2e1f"/><circle cx="96" cy="60" r="7" fill="#4a2e1f"/></g>
+  <circle cx="32" cy="60" r="7" fill="#64412d"/>
+  <circle cx="96" cy="60" r="7" fill="#64412d"/>
+  <g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#4a2e1f"/></g>
+  <circle cx="64" cy="54" r="32" fill="#64412d"/>
+  <path d="M58.34 57.96A7 7 0 0 1 45.66 57.96A2 2 0 0 1 49.28 56.27A3 3 0 0 0 54.72 56.27A2 2 0 0 1 58.34 57.96Z" fill="#45290c"/>
+  <path d="M82.34 57.96A7 7 0 0 1 69.66 57.96A2 2 0 0 1 73.28 56.27A3 3 0 0 0 78.72 56.27A2 2 0 0 1 82.34 57.96Z" fill="#45290c"/>
+  <path d="M74.43 69.52A12.3 12.3 0 0 1 53.57 69.52A2.3 2.3 0 0 1 57.47 67.08A7.7 7.7 0 0 0 70.53 67.08A2.3 2.3 0 0 1 74.43 69.52Z" fill="#45290c"/>
+  <g transform="translate(3.5 3.5)"><path d="M30 64C27 32 44 15 64 15C84 15 101 32 98 64C95 53 89 45 79 40C72 37 67 32 64 27C61 32 56 37 49 40C39 45 33 53 30 64Z" fill="#191311"/></g>
+  <path d="M30 64C27 32 44 15 64 15C84 15 101 32 98 64C95 53 89 45 79 40C72 37 67 32 64 27C61 32 56 37 49 40C39 45 33 53 30 64Z" fill="#2c2320"/>
+  <ellipse cx="47" cy="30" rx="9" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 47 30)"/>
+  <g transform="translate(3.5 3.5)"><ellipse cx="58" cy="118" rx="36" ry="18" fill="#8cc4ea" transform="rotate(-12 58 118)"/></g>
+  <ellipse cx="58" cy="118" rx="36" ry="18" fill="#bfe4ff" transform="rotate(-12 58 118)"/>
+  <g transform="translate(6 71.62) scale(0.56)"><g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#4a2e1f"/><circle cx="96" cy="60" r="7" fill="#4a2e1f"/></g><circle cx="32" cy="60" r="7" fill="#64412d"/><circle cx="96" cy="60" r="7" fill="#64412d"/><g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#4a2e1f"/></g><circle cx="64" cy="54" r="32" fill="#64412d"/><path d="M58.34 57.96A7 7 0 0 1 45.66 57.96A2 2 0 0 1 49.28 56.27A3 3 0 0 0 54.72 56.27A2 2 0 0 1 58.34 57.96Z" fill="#45290c"/><path d="M82.34 57.96A7 7 0 0 1 69.66 57.96A2 2 0 0 1 73.28 56.27A3 3 0 0 0 78.72 56.27A2 2 0 0 1 82.34 57.96Z" fill="#45290c"/><path d="M71.45 71.22A9.1 9.1 0 0 1 56.55 71.22A2.1 2.1 0 0 1 59.99 68.81A4.9 4.9 0 0 0 68.01 68.81A2.1 2.1 0 0 1 71.45 71.22Z" fill="#45290c"/><g transform="translate(3.5 3.5)"><path d="M60.21 28.5A9 9 0 1 1 69.56 32.86A2.5 2.5 0 0 1 68.69 27.94A4 4 0 1 0 64.54 26A2.5 2.5 0 0 1 60.21 28.5Z" fill="#191311"/><circle cx="58" cy="22" r="4" fill="#191311"/></g><path d="M60.21 28.5A9 9 0 1 1 69.56 32.86A2.5 2.5 0 0 1 68.69 27.94A4 4 0 1 0 64.54 26A2.5 2.5 0 0 1 60.21 28.5Z" fill="#2c2320"/><circle cx="58" cy="22" r="4" fill="#2c2320"/></g>
+  <g transform="translate(3.5 3.5)"><rect x="97.5" y="99.5" width="34.63" height="13" rx="6.5" fill="#de4f7e" transform="rotate(123.69 104 106)"/><rect x="85.5" y="117.5" width="45.06" height="13" rx="6.5" fill="#de4f7e" transform="rotate(-176.42 92 124)"/><circle cx="60" cy="122" r="7" fill="#4a2e1f"/></g>
+  <rect x="97.5" y="99.5" width="34.63" height="13" rx="6.5" fill="#ff79a6" transform="rotate(123.69 104 106)"/>
+  <rect x="85.5" y="117.5" width="45.06" height="13" rx="6.5" fill="#ff79a6" transform="rotate(-176.42 92 124)"/>
+  <circle cx="60" cy="122" r="7" fill="#64412d"/>
+</svg>

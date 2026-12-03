@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M22 8H106V116L106 118L98 112L90 118L82 112L74 118L66 112L58 118L50 112L42 118L34 112L26 118L22 116Z" fill="#c9d2de" transform="translate(3.5 3.5)"/>
+  <path d="M22 8H106V116L106 118L98 112L90 118L82 112L74 118L66 112L58 118L50 112L42 118L34 112L26 118L22 116Z" fill="#f4f7fb"/>
+  <rect x="32" y="20" width="40" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="88" y="20" width="10" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="32" y="31" width="56" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="88" y="31" width="10" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="32" y="42" width="48" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="88" y="42" width="10" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="32" y="53" width="56" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="88" y="53" width="10" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="32" y="64" width="36" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="88" y="64" width="10" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="32" y="82" width="66" height="3" rx="1.5" fill="#6f7a8a"/>
+  <rect x="32" y="92" width="30" height="6" rx="3" fill="#45290c"/>
+  <rect x="78" y="92" width="20" height="6" rx="3" fill="#45290c"/>
+</svg>

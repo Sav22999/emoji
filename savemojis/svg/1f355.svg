@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="14" y="18" width="100" height="22" rx="11" fill="#b8691f"/>
+  <path d="M23.45 35.22Q20 28 28 28L100 28Q108 28 104.55 35.22L67.45 112.78Q64 120 60.55 112.78Z" fill="#ffd24d"/>
+  <rect x="14" y="14" width="100" height="22" rx="11" fill="#d98a32"/>
+  <rect x="22" y="18" width="40" height="6" rx="3" fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="49.5" cy="51.5" r="9" fill="#a92e25"/>
+  <circle cx="48" cy="50" r="9" fill="#e04a3a"/>
+  <circle cx="44.85" cy="46.85" r="2.7" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="79.5" cy="53.5" r="8" fill="#a92e25"/>
+  <circle cx="78" cy="52" r="8" fill="#e04a3a"/>
+  <circle cx="75.2" cy="49.2" r="2.4" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="63.5" cy="79.5" r="8" fill="#a92e25"/>
+  <circle cx="62" cy="78" r="8" fill="#e04a3a"/>
+  <circle cx="59.2" cy="75.2" r="2.4" fill="#ffffff" fill-opacity="0.4"/>
+  <circle cx="67.5" cy="103.5" r="5" fill="#a92e25"/>
+  <circle cx="66" cy="102" r="5" fill="#e04a3a"/>
+  <circle cx="64.25" cy="100.25" r="1.5" fill="#ffffff" fill-opacity="0.4"/>
+</svg>

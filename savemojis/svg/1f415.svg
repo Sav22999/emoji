@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="54" y="70" width="11" height="42" rx="5.5" fill="#c7853b"/>
+  <rect x="100" y="68" width="11" height="44" rx="5.5" fill="#c7853b"/>
+  <g transform="translate(3 3.5)"><ellipse cx="74" cy="66" rx="36" ry="19" fill="#c7853b"/><rect x="26" y="36" width="28" height="38" rx="13" fill="#c7853b"/><circle cx="34" cy="38" r="19" fill="#c7853b"/><ellipse cx="20" cy="48" rx="15" ry="10" fill="#c7853b"/><rect x="40" y="68" width="12" height="44" rx="6" fill="#c7853b"/><rect x="88" y="66" width="12" height="46" rx="6" fill="#c7853b"/><rect x="99.5" y="53.5" width="35.83" height="9" rx="4.5" fill="#c7853b" transform="rotate(-63.43 104 58)"/></g>
+  <ellipse cx="74" cy="66" rx="36" ry="19" fill="#e9ac62"/>
+  <rect x="26" y="36" width="28" height="38" rx="13" fill="#e9ac62"/>
+  <circle cx="34" cy="38" r="19" fill="#e9ac62"/>
+  <ellipse cx="20" cy="48" rx="15" ry="10" fill="#e9ac62"/>
+  <rect x="40" y="68" width="12" height="44" rx="6" fill="#e9ac62"/>
+  <rect x="88" y="66" width="12" height="46" rx="6" fill="#e9ac62"/>
+  <rect x="99.5" y="53.5" width="35.83" height="9" rx="4.5" fill="#e9ac62" transform="rotate(-63.43 104 58)"/>
+  <ellipse cx="74" cy="76" rx="24" ry="7" fill="#ffffff" fill-opacity="0.25"/>
+  <path d="M40 22C52 20 56 32 54 46C52 56 44 58 42 50C40 40 38 30 40 22Z" fill="#8f5428"/>
+  <ellipse cx="30" cy="33" rx="4.5" ry="6" fill="#45290c"/>
+  <circle cx="31.8" cy="30.48" r="1.89" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="9" cy="44" rx="5.5" ry="4.5" fill="#45290c"/>
+  <ellipse cx="7.35" cy="42.42" rx="1.76" ry="1.12" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M22.46 56.51A8.5 8.5 0 0 1 12.75 57.36A1.5 1.5 0 0 1 14.25 54.76A5.5 5.5 0 0 0 20.54 54.21A1.5 1.5 0 0 1 22.46 56.51Z" fill="#45290c"/>
+  <ellipse cx="28" cy="24" rx="6" ry="3.5" fill="#ffffff" fill-opacity="0.5" transform="rotate(-30 28 24)"/>
+  <ellipse cx="64" cy="54" rx="12" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-12 64 54)"/>
+</svg>

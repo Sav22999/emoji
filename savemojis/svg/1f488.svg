@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="40" y="4" width="48" height="12" rx="6" fill="#c9d2de"/>
+  <rect x="40" y="4" width="46" height="10" rx="5" fill="#eef2f7"/>
+  <circle cx="64" cy="4" r="6" fill="#a4b0bf"/>
+  <rect x="40" y="112" width="48" height="12" rx="6" fill="#c9d2de"/>
+  <rect x="40" y="112" width="46" height="10" rx="5" fill="#eef2f7"/>
+  <rect x="46" y="16" width="36" height="96" rx="4" fill="#c9d2de"/>
+  <rect x="46" y="16" width="34" height="96" rx="4" fill="#ffffff"/>
+  <path d="M46 24L80 16V18L46 32Z" fill="#f2445f"/>
+  <path d="M46 38L80 24V32L46 46Z" fill="#4f8df5"/>
+  <path d="M46 52L80 38V46L46 60Z" fill="#f2445f"/>
+  <path d="M46 66L80 52V60L46 74Z" fill="#4f8df5"/>
+  <path d="M46 80L80 66V74L46 88Z" fill="#f2445f"/>
+  <path d="M46 94L80 80V88L46 102Z" fill="#4f8df5"/>
+  <path d="M46 108L80 94V102L46 112Z" fill="#f2445f"/>
+  <rect x="50" y="18" width="6" height="92" rx="3" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

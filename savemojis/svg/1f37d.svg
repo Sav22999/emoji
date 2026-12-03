@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(14 64) rotate(0) scale(0.95)"><rect x="-4" y="0" width="8" height="54" rx="4" fill="#a3aebd"/><rect x="-5" y="-4" width="10" height="54" rx="5" fill="#d4dbe5"/><path d="M-11 -40V-14C-11 -6 -6 -2 0 -2C6 -2 11 -6 11 -14V-40H8V-18H4V-40H1V-18H-1V-40H-4V-18H-8V-40Z" fill="#d4dbe5"/></g>
+  <g transform="translate(114 64) rotate(0) scale(0.95)"><rect x="-5" y="0" width="10" height="54" rx="5" fill="#d4dbe5"/><rect x="-1" y="4" width="5" height="46" rx="2.5" fill="#a3aebd" fill-opacity="0.5"/><path d="M-5 0V-44C-5 -50 0 -54 4 -50C6 -40 6 -20 5 0Z" fill="#d4dbe5"/><path d="M2 -2C3 -20 3 -40 1 -50C5 -46 6 -30 5 -2Z" fill="#a3aebd"/></g>
+  <circle cx="67" cy="67" r="42" fill="#c8d0dc"/>
+  <circle cx="64" cy="64" r="42" fill="#f6f8fb"/>
+  <circle cx="64" cy="64" r="32" fill="#e3e8ef"/>
+  <circle cx="64" cy="64" r="30" fill="#f6f8fb"/>
+  <ellipse cx="46" cy="40" rx="10" ry="4" fill="#ffffff" fill-opacity="0.6" transform="rotate(-35 46 40)"/>
+</svg>

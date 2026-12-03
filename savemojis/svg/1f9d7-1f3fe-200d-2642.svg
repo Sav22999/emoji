@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3.5 3.5)"><rect x="-6" y="-4" width="40" height="136" rx="6" fill="#a37850"/></g>
+  <rect x="-6" y="-4" width="40" height="136" rx="6" fill="#c79a6b"/>
+  <circle cx="28" cy="14" r="5" fill="#f2445f"/>
+  <circle cx="30" cy="60" r="5" fill="#4a87e6"/>
+  <circle cx="22" cy="96" r="5" fill="#57b847"/>
+  <circle cx="26" cy="36" r="5" fill="#ffd23f"/>
+  <circle cx="30" cy="116" r="5" fill="#9a6be0"/>
+  <rect x="74.5" y="68.5" width="85.29" height="3" rx="1.5" fill="#ff8a2b" transform="rotate(-64.06 76 70)"/>
+  <g transform="translate(2.5 2.5)"><rect x="56.75" y="49.75" width="24.39" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(149.74 62 55)"/><rect x="44.75" y="56.75" width="26.62" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(-172.87 50 62)"/><circle cx="34" cy="60" r="6.3" fill="#83502f"/><rect x="63.75" y="73.75" width="36.91" height="12.5" rx="6.25" fill="#36588f" transform="rotate(55.01 70 80)"/><rect x="77.75" y="93.75" width="33.09" height="12.5" rx="6.25" fill="#36588f" transform="rotate(119.05 84 100)"/><rect x="69.62" y="113.62" width="14.77" height="8.75" rx="4.38" fill="#22262f" transform="rotate(175.24 74 118)"/><rect x="63.75" y="73.75" width="36.58" height="12.5" rx="6.25" fill="#36588f" transform="rotate(138.37 70 80)"/><rect x="45.75" y="89.75" width="28.62" height="12.5" rx="6.25" fill="#36588f" transform="rotate(172.87 52 96)"/><rect x="31.62" y="93.62" width="14.77" height="8.75" rx="4.38" fill="#22262f" transform="rotate(175.24 36 98)"/><rect x="49.5" y="42.5" width="51.25" height="25" rx="12.5" fill="#2f63bf" transform="rotate(72.26 62 55)"/><rect x="56.75" y="49.75" width="40.18" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(-122.62 62 55)"/><rect x="40.75" y="24.75" width="30.3" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(-135 46 30)"/><circle cx="32" cy="16" r="6.3" fill="#83502f"/></g>
+  <rect x="56.75" y="49.75" width="24.39" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(149.74 62 55)"/>
+  <rect x="44.75" y="56.75" width="26.62" height="10.5" rx="5.25" fill="#2f63bf" transform="rotate(-172.87 50 62)"/>
+  <circle cx="34" cy="60" r="6.3" fill="#83502f"/>
+  <rect x="63.75" y="73.75" width="36.91" height="12.5" rx="6.25" fill="#36588f" transform="rotate(55.01 70 80)"/>
+  <rect x="77.75" y="93.75" width="33.09" height="12.5" rx="6.25" fill="#36588f" transform="rotate(119.05 84 100)"/>
+  <rect x="69.62" y="113.62" width="14.77" height="8.75" rx="4.38" fill="#22262f" transform="rotate(175.24 74 118)"/>
+  <rect x="63.75" y="73.75" width="36.58" height="12.5" rx="6.25" fill="#4e77b8" transform="rotate(138.37 70 80)"/>
+  <rect x="45.75" y="89.75" width="28.62" height="12.5" rx="6.25" fill="#4e77b8" transform="rotate(172.87 52 96)"/>
+  <rect x="31.62" y="93.62" width="14.77" height="8.75" rx="4.38" fill="#3a3f4c" transform="rotate(175.24 36 98)"/>
+  <rect x="49.5" y="42.5" width="51.25" height="25" rx="12.5" fill="#4a87e6" transform="rotate(72.26 62 55)"/>
+  <rect x="56.75" y="49.75" width="40.18" height="10.5" rx="5.25" fill="#4a87e6" transform="rotate(-122.62 62 55)"/>
+  <rect x="40.75" y="24.75" width="30.3" height="10.5" rx="5.25" fill="#4a87e6" transform="rotate(-135 46 30)"/>
+  <circle cx="32" cy="16" r="6.3" fill="#a36a44"/>
+  <g transform="translate(25 6.16) scale(0.52)"><g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#83502f"/><circle cx="96" cy="60" r="7" fill="#83502f"/></g><circle cx="32" cy="60" r="7" fill="#a36a44"/><circle cx="96" cy="60" r="7" fill="#a36a44"/><g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#83502f"/></g><circle cx="64" cy="54" r="32" fill="#a36a44"/><ellipse cx="52" cy="58" rx="4.6" ry="6" fill="#45290c"/><circle cx="53.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/><ellipse cx="76" cy="58" rx="4.6" ry="6" fill="#45290c"/><circle cx="77.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/><path d="M74.43 69.52A12.3 12.3 0 0 1 53.57 69.52A2.3 2.3 0 0 1 57.47 67.08A7.7 7.7 0 0 0 70.53 67.08A2.3 2.3 0 0 1 74.43 69.52Z" fill="#45290c"/><g transform="translate(3.5 3.5)"><path d="M30 60C27 34 42 15 66 15C88 15 101 31 98 58L94 60C92 50 88 43 82 40C70 44 52 43 40 36C36 44 34 52 34 60Z" fill="#191311"/></g><path d="M30 60C27 34 42 15 66 15C88 15 101 31 98 58L94 60C92 50 88 43 82 40C70 44 52 43 40 36C36 44 34 52 34 60Z" fill="#2c2320"/><ellipse cx="47" cy="30" rx="9" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 47 30)"/></g>
+</svg>

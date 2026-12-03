@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#83502f" transform="matrix(1.14 0.08 -0.08 1.14 96.92 74.02)"/>
+  <rect x="-6.2" y="-38" width="12.4" height="38" rx="6.2" fill="#a36a44" transform="matrix(1.14 0.08 -0.08 1.14 93.92 70.52)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#83502f" transform="matrix(1.15 0.03 -0.03 1.15 83.39 70)"/>
+  <rect x="-6.8" y="-47" width="13.6" height="47" rx="6.8" fill="#a36a44" transform="matrix(1.15 0.03 -0.03 1.15 80.39 66.5)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#83502f" transform="matrix(1.15 -0.02 0.02 1.15 69.18 68.86)"/>
+  <rect x="-7" y="-51" width="14" height="51" rx="7" fill="#a36a44" transform="matrix(1.15 -0.02 0.02 1.15 66.18 65.36)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#83502f" transform="matrix(1.14 -0.06 0.06 1.14 55.08 71.15)"/>
+  <rect x="-6.8" y="-46" width="13.6" height="46" rx="6.8" fill="#a36a44" transform="matrix(1.14 -0.06 0.06 1.14 52.08 67.65)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#83502f" transform="matrix(1.15 0 0 1.15 76.29 83.76)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#a36a44" transform="matrix(1.15 0 0 1.15 73.29 80.26)"/>
+  <ellipse cx="62.28" cy="71.59" rx="11" ry="6.05" fill="#ffffff" fill-opacity="0.5" transform="rotate(-35 62.28 71.59)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#83502f" transform="matrix(1.12 -0.24 0.24 1.12 76.29 83.76)"/>
+  <ellipse cx="-12" cy="15" rx="12" ry="15" fill="#a36a44" transform="matrix(1.12 -0.24 0.24 1.12 73.29 80.26)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#83502f" transform="matrix(0.8 -0.82 0.82 0.8 53.36 96.37)"/>
+  <rect x="-8" y="-32" width="16" height="32" rx="8" fill="#a36a44" transform="matrix(0.8 -0.82 0.82 0.8 50.36 92.87)"/>
+</svg>

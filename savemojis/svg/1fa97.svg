@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M36 22L44 30V98L36 106Z" fill="#f26a5a"/>
+  <path d="M44 30L52 22V106L44 98Z" fill="#c83f52"/>
+  <path d="M44 22L52 30V98L44 106Z" fill="#d6455d"/>
+  <path d="M52 30L60 22V106L52 98Z" fill="#a82f45"/>
+  <path d="M52 22L60 30V98L52 106Z" fill="#f26a5a"/>
+  <path d="M60 30L68 22V106L60 98Z" fill="#c83f52"/>
+  <path d="M60 22L68 30V98L60 106Z" fill="#d6455d"/>
+  <path d="M68 30L76 22V106L68 98Z" fill="#a82f45"/>
+  <path d="M68 22L76 30V98L68 106Z" fill="#f26a5a"/>
+  <path d="M76 30L84 22V106L76 98Z" fill="#c83f52"/>
+  <path d="M76 22L84 30V98L76 106Z" fill="#d6455d"/>
+  <path d="M84 30L92 22V106L84 98Z" fill="#a82f45"/>
+  <path d="M84 22L92 30V98L84 106Z" fill="#f26a5a"/>
+  <path d="M92 30L100 22V106L92 98Z" fill="#c83f52"/>
+  <rect x="11.5" y="17.5" width="32" height="100" rx="8" fill="#262b35"/>
+  <rect x="8" y="14" width="32" height="100" rx="8" fill="#3d4452"/>
+  <rect x="91.5" y="17.5" width="32" height="100" rx="8" fill="#262b35"/>
+  <rect x="88" y="14" width="32" height="100" rx="8" fill="#3d4452"/>
+  <rect x="92" y="26" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="35" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <rect x="92" y="40" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="49" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <rect x="92" y="54" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="63" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <rect x="92" y="68" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="77" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <rect x="92" y="82" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="91" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <rect x="92" y="96" width="24" height="11" rx="2" fill="#ffffff"/>
+  <rect x="92" y="105" width="14" height="6" rx="1.5" fill="#1c2027"/>
+  <circle cx="18" cy="30" r="4" fill="#ffd84d"/>
+  <circle cx="30" cy="38" r="4" fill="#ffd84d"/>
+  <circle cx="18" cy="46" r="4" fill="#ffd84d"/>
+  <circle cx="30" cy="54" r="4" fill="#ffd84d"/>
+  <circle cx="18" cy="62" r="4" fill="#ffd84d"/>
+  <circle cx="30" cy="70" r="4" fill="#ffd84d"/>
+  <circle cx="18" cy="78" r="4" fill="#ffd84d"/>
+  <circle cx="30" cy="86" r="4" fill="#ffd84d"/>
+  <circle cx="18" cy="94" r="4" fill="#ffd84d"/>
+  <circle cx="30" cy="102" r="4" fill="#ffd84d"/>
+  <ellipse cx="18" cy="22" rx="4" ry="3" fill="#ffffff" fill-opacity="0.4" transform="rotate(-20 18 22)"/>
+</svg>

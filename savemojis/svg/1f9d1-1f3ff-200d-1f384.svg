@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3.5 3.5)"><rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/></g>
+  <rect x="53" y="74" width="22" height="22" rx="8" fill="#4a2e1f"/>
+  <g transform="translate(3.5 3.5)"><path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#c22f3f"/></g>
+  <path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#ef4a5b"/>
+  <ellipse cx="30" cy="102" rx="9" ry="4" fill="#ffffff" fill-opacity="0.3" transform="rotate(-25 30 102)"/>
+  <rect x="58" y="96" width="12" height="40" rx="0" fill="#ffffff"/>
+  <g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#4a2e1f"/><circle cx="96" cy="60" r="7" fill="#4a2e1f"/></g>
+  <circle cx="32" cy="60" r="7" fill="#64412d"/>
+  <circle cx="96" cy="60" r="7" fill="#64412d"/>
+  <g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#4a2e1f"/></g>
+  <circle cx="64" cy="54" r="32" fill="#64412d"/>
+  <ellipse cx="52" cy="58" rx="4.6" ry="6" fill="#45290c"/>
+  <circle cx="53.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="76" cy="58" rx="4.6" ry="6" fill="#45290c"/>
+  <circle cx="77.6" cy="55.6" r="1.9" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M74.43 69.52A12.3 12.3 0 0 1 53.57 69.52A2.3 2.3 0 0 1 57.47 67.08A7.7 7.7 0 0 0 70.53 67.08A2.3 2.3 0 0 1 74.43 69.52Z" fill="#45290c"/>
+  <g transform="translate(3.5 3.5)"><path d="M28 68C23 34 40 13 66 13C90 13 105 32 100 68L95 68C94 56 91 47 85 42C72 48 50 47 40 38C37 47 35 57 34 68Z" fill="#c3c8d2"/></g>
+  <path d="M28 68C23 34 40 13 66 13C90 13 105 32 100 68L95 68C94 56 91 47 85 42C72 48 50 47 40 38C37 47 35 57 34 68Z" fill="#eef0f4"/>
+  <ellipse cx="47" cy="30" rx="9" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 47 30)"/>
+  <g transform="translate(3.5 3.5)"><path d="M30 34C30 10 50 0 72 4C92 8 106 22 112 44L100 46C96 32 90 24 82 22C86 26 94 30 96 38Z" fill="#c22f3f"/></g>
+  <path d="M30 34C30 10 50 0 72 4C92 8 106 22 112 44L100 46C96 32 90 24 82 22C86 26 94 30 96 38Z" fill="#ef4a5b"/>
+  <g transform="translate(2 2)"><rect x="26" y="28" width="76" height="13" rx="6.5" fill="#c9d0da"/><circle cx="108" cy="50" r="9" fill="#c9d0da"/></g>
+  <rect x="26" y="28" width="76" height="13" rx="6.5" fill="#f5f7fa"/>
+  <circle cx="108" cy="50" r="9" fill="#f5f7fa"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M30 56Q34 44 48 44H80Q94 44 98 56L114 108Q116 116 108 116H20Q12 116 14 108Z" fill="#c72a43" transform="translate(3.5 3.5)"/>
+  <path d="M30 56Q34 44 48 44H80Q94 44 98 56L114 108Q116 116 108 116H20Q12 116 14 108Z" fill="#f2445f"/>
+  <circle cx="66.1" cy="86.1" r="22" fill="#c9d2de"/>
+  <circle cx="64" cy="84" r="22" fill="#f4f7fb"/>
+  <circle cx="71" cy="71.88" r="3.4" fill="#9aa5b4"/>
+  <circle cx="76.79" cy="78.31" r="3.4" fill="#9aa5b4"/>
+  <circle cx="77.69" cy="86.91" r="3.4" fill="#9aa5b4"/>
+  <circle cx="73.37" cy="94.4" r="3.4" fill="#9aa5b4"/>
+  <circle cx="65.46" cy="97.92" r="3.4" fill="#9aa5b4"/>
+  <circle cx="57" cy="96.12" r="3.4" fill="#9aa5b4"/>
+  <circle cx="51.21" cy="89.69" r="3.4" fill="#9aa5b4"/>
+  <circle cx="50.31" cy="81.09" r="3.4" fill="#9aa5b4"/>
+  <circle cx="64" cy="84" r="6" fill="#e9493f"/>
+  <path d="M10 36C10 20 24 14 40 14H88C104 14 118 20 118 36Q118 44 108 44H94Q86 44 86 36V30H42V36Q42 44 34 44H20Q10 44 10 36Z" fill="#c72a43" transform="translate(3.5 3.5)"/>
+  <path d="M10 36C10 20 24 14 40 14H88C104 14 118 20 118 36Q118 44 108 44H94Q86 44 86 36V30H42V36Q42 44 34 44H20Q10 44 10 36Z" fill="#f2445f"/>
+  <ellipse cx="30" cy="22" rx="10" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-10 30 22)"/>
+  <ellipse cx="36" cy="64" rx="3" ry="8" fill="#ffffff" fill-opacity="0.4" transform="rotate(20 36 64)"/>
+</svg>

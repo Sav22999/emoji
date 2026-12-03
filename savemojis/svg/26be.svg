@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="68" cy="68" r="56" fill="#c8d0dc"/>
+  <circle cx="62.5" cy="62.5" r="56" fill="#d5dce6"/>
+  <circle cx="64" cy="64" r="56" fill="#ffffff"/>
+  <path d="M25.94 28.03A53.75 53.75 0 0 1 25.94 99.97A1.75 1.75 0 0 1 23.34 97.62A50.25 50.25 0 0 0 23.34 30.38A1.75 1.75 0 0 1 25.94 28.03Z" fill="#e8403c"/>
+  <rect x="23.07" y="31.84" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(-6 28.07 33.44)"/>
+  <rect x="28.5" y="41.25" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(6 33.5 42.85)"/>
+  <rect x="31.86" y="51.59" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(18 36.86 53.19)"/>
+  <rect x="33" y="62.4" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(30 38 64)"/>
+  <rect x="31.86" y="73.21" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(42 36.86 74.81)"/>
+  <rect x="28.5" y="83.55" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(54 33.5 85.15)"/>
+  <rect x="23.07" y="92.96" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(66 28.07 94.56)"/>
+  <path d="M102.06 99.97A53.75 53.75 0 0 1 102.06 28.03A1.75 1.75 0 0 1 104.66 30.38A50.25 50.25 0 0 0 104.66 97.62A1.75 1.75 0 0 1 102.06 99.97Z" fill="#e8403c"/>
+  <rect x="94.93" y="92.96" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(114 99.93 94.56)"/>
+  <rect x="89.5" y="83.55" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(126 94.5 85.15)"/>
+  <rect x="86.14" y="73.21" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(138 91.14 74.81)"/>
+  <rect x="85" y="62.4" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(150 90 64)"/>
+  <rect x="86.14" y="51.59" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(162 91.14 53.19)"/>
+  <rect x="89.5" y="41.25" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(174 94.5 42.85)"/>
+  <rect x="94.93" y="31.84" width="10" height="3.2" rx="1.6" fill="#e8403c" transform="rotate(186 99.93 33.44)"/>
+  <ellipse cx="40" cy="32" rx="13" ry="7" fill="#ffffff" fill-opacity="0.55" transform="rotate(-35 40 32)"/>
+  <circle cx="24" cy="54" r="3.5" fill="#ffffff" fill-opacity="0.39"/>
+</svg>

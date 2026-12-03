@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="13.5" y="19.5" width="108" height="98" rx="10" fill="#c9d2de"/>
+  <rect x="10" y="16" width="108" height="98" rx="10" fill="#f4f7fb"/>
+  <rect x="10" y="16" width="108" height="26" rx="10" fill="#f2445f"/>
+  <rect x="10" y="32" width="108" height="10" rx="0" fill="#f2445f"/>
+  <rect x="20" y="52" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="38.4" y="52" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="56.8" y="52" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="75.2" y="52" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="93.6" y="52" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="20" y="68" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="38.4" y="68" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="56.8" y="68" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="75.2" y="68" width="13.4" height="11" rx="3" fill="#f2445f"/>
+  <rect x="93.6" y="68" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="20" y="84" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="38.4" y="84" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="56.8" y="84" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="75.2" y="84" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="93.6" y="84" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="20" y="100" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="38.4" y="100" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="56.8" y="100" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="75.2" y="100" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="93.6" y="100" width="13.4" height="11" rx="3" fill="#dde3ea"/>
+  <rect x="32" y="8" width="8" height="18" rx="4" fill="#6f7a8a"/>
+  <rect x="34" y="10" width="3" height="12" rx="1.5" fill="#cfd7e2"/>
+  <rect x="60" y="8" width="8" height="18" rx="4" fill="#6f7a8a"/>
+  <rect x="62" y="10" width="3" height="12" rx="1.5" fill="#cfd7e2"/>
+  <rect x="88" y="8" width="8" height="18" rx="4" fill="#6f7a8a"/>
+  <rect x="90" y="10" width="3" height="12" rx="1.5" fill="#cfd7e2"/>
+  <ellipse cx="24" cy="26" rx="8" ry="2.5" fill="#ffffff" fill-opacity="0.4" transform="rotate(-10 24 26)"/>
+</svg>

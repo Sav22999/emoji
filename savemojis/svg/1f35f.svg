@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="37" y="30" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(-14 42 82)"/>
+  <rect x="35" y="28" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(-14 40 80)"/>
+  <rect x="49" y="22" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(-6 54 82)"/>
+  <rect x="47" y="20" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(-6 52 80)"/>
+  <rect x="61" y="16" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(0 66 82)"/>
+  <rect x="59" y="14" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(0 64 80)"/>
+  <rect x="73" y="22" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(6 78 82)"/>
+  <rect x="71" y="20" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(6 76 80)"/>
+  <rect x="85" y="30" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(14 90 82)"/>
+  <rect x="83" y="28" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(14 88 80)"/>
+  <rect x="43" y="26" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(-10 48 82)"/>
+  <rect x="41" y="24" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(-10 46 80)"/>
+  <rect x="67" y="20" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(4 72 82)"/>
+  <rect x="65" y="18" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(4 70 80)"/>
+  <rect x="79" y="26" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(10 84 82)"/>
+  <rect x="77" y="24" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(10 82 80)"/>
+  <rect x="55" y="19" width="10" height="70" rx="3" fill="#e8a81c" transform="rotate(-3 60 82)"/>
+  <rect x="53" y="17" width="10" height="70" rx="3" fill="#ffd24d" transform="rotate(-3 58 80)"/>
+  <path d="M18 56H110L98 116C97 120 94 122 90 122H38C34 122 31 120 30 116Z" fill="#b8232b" transform="translate(3.5 3.5)"/>
+  <path d="M18 56H110L98 116C97 120 94 122 90 122H38C34 122 31 120 30 116Z" fill="#e8403c"/>
+  <path d="M18 56H110L108 66C90 76 38 76 20 66Z" fill="#ff6a5a"/>
+  <path d="M46 84C52 96 76 96 82 84C80 106 48 106 46 84Z" fill="#ffd24d"/>
+  <ellipse cx="30" cy="76" rx="4" ry="14" fill="#ffffff" fill-opacity="0.45" transform="rotate(15 30 76)"/>
+</svg>

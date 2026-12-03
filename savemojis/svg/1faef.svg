@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(114.4 37) rotate(30) scale(0.62 0.62)"><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#e8961c"/></g>
+  <g transform="translate(111.1 33.1) rotate(30) scale(0.62 0.62)"><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#e8961c"/></g>
+  <g transform="translate(112 34) rotate(30) scale(0.62 0.62)"><rect x="-12.61" y="-8.97" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#ffd458"/><rect x="-14.61" y="-7.97" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#ffd458"/><rect x="-14.61" y="1.03" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#ffd458"/><rect x="-13.61" y="10.03" width="30" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#ffd458"/></g>
+  <ellipse cx="108.28" cy="31.52" rx="3.72" ry="1.86" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 108.28 31.52)"/>
+  <g transform="translate(20.4 107) rotate(-150) scale(0.6 0.6)"><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#e8961c"/></g>
+  <g transform="translate(17.1 103.1) rotate(-150) scale(0.6 0.6)"><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#e8961c"/></g>
+  <g transform="translate(18 104) rotate(-150) scale(0.6 0.6)"><rect x="-19.5" y="-11.06" width="32" height="32" rx="13" fill="#e8961c"/><rect x="-16" y="-10" width="32" height="32" rx="13" fill="#ffd458"/><rect x="-21.5" y="-10.06" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="-9" width="32" height="10" rx="5" fill="#ffd458"/><rect x="-21.5" y="-1.06" width="32" height="10" rx="5" fill="#e8961c"/><rect x="-18" y="0" width="32" height="10" rx="5" fill="#ffd458"/><rect x="-20.5" y="7.94" width="30" height="10" rx="5" fill="#e8961c"/><rect x="-17" y="9" width="30" height="10" rx="5" fill="#ffd458"/></g>
+  <ellipse cx="14.4" cy="101.6" rx="3.6" ry="1.8" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 14.4 101.6)"/>
+  <circle cx="32.5" cy="73" r="22" fill="#a9b3c3"/>
+  <circle cx="54.5" cy="53" r="24" fill="#a9b3c3"/>
+  <circle cx="82.5" cy="51" r="24" fill="#a9b3c3"/>
+  <circle cx="102.5" cy="73" r="22" fill="#a9b3c3"/>
+  <circle cx="78.5" cy="89" r="22" fill="#a9b3c3"/>
+  <circle cx="48.5" cy="91" r="22" fill="#a9b3c3"/>
+  <circle cx="66.5" cy="69" r="26" fill="#a9b3c3"/>
+  <circle cx="30" cy="70" r="22" fill="#eef1f6"/>
+  <circle cx="52" cy="50" r="24" fill="#eef1f6"/>
+  <circle cx="80" cy="48" r="24" fill="#eef1f6"/>
+  <circle cx="100" cy="70" r="22" fill="#eef1f6"/>
+  <circle cx="76" cy="86" r="22" fill="#eef1f6"/>
+  <circle cx="46" cy="88" r="22" fill="#eef1f6"/>
+  <circle cx="64" cy="66" r="26" fill="#eef1f6"/>
+  <ellipse cx="44" cy="40" rx="9" ry="4" fill="#ffffff" fill-opacity="0.8" transform="rotate(-25 44 40)"/>
+  <path d="M40.42 62.88Q41 61.5 41.58 62.88L43.07 66.47Q43.65 67.86 45.14 67.98L49.02 68.29Q50.51 68.41 49.37 69.39L46.42 71.91Q45.28 72.89 45.63 74.35L46.53 78.13Q46.88 79.59 45.6 78.81L42.28 76.78Q41 76 39.72 76.78L36.4 78.81Q35.12 79.59 35.47 78.13L36.37 74.35Q36.72 72.89 35.58 71.91L32.63 69.39Q31.49 68.41 32.98 68.29L36.86 67.98Q38.35 67.86 38.93 66.47Z" fill="#d99a10"/>
+  <path d="M39.42 61.38Q40 60 40.58 61.38L42.07 64.97Q42.65 66.36 44.14 66.48L48.02 66.79Q49.51 66.91 48.37 67.89L45.42 70.41Q44.28 71.39 44.63 72.85L45.53 76.63Q45.88 78.09 44.6 77.31L41.28 75.28Q40 74.5 38.72 75.28L35.4 77.31Q34.12 78.09 34.47 76.63L35.37 72.85Q35.72 71.39 34.58 70.41L31.63 67.89Q30.49 66.91 31.98 66.79L35.86 66.48Q37.35 66.36 37.93 64.97Z" fill="#ffd23a"/>
+  <path d="M84.42 70.88Q85 69.5 85.58 70.88L86.54 73.2Q87.12 74.59 88.61 74.71L91.11 74.91Q92.61 75.03 91.47 76L89.56 77.64Q88.42 78.61 88.77 80.07L89.35 82.51Q89.7 83.97 88.42 83.19L86.28 81.88Q85 81.1 83.72 81.88L81.58 83.19Q80.3 83.97 80.65 82.51L81.23 80.07Q81.58 78.61 80.44 77.64L78.53 76Q77.39 75.03 78.89 74.91L81.39 74.71Q82.88 74.59 83.46 73.2Z" fill="#d99a10"/>
+  <path d="M83.42 69.38Q84 68 84.58 69.38L85.54 71.7Q86.12 73.09 87.61 73.21L90.11 73.41Q91.61 73.53 90.47 74.5L88.56 76.14Q87.42 77.11 87.77 78.57L88.35 81.01Q88.7 82.47 87.42 81.69L85.28 80.38Q84 79.6 82.72 80.38L80.58 81.69Q79.3 82.47 79.65 81.01L80.23 78.57Q80.58 77.11 79.44 76.14L77.53 74.5Q76.39 73.53 77.89 73.41L80.39 73.21Q81.88 73.09 82.46 71.7Z" fill="#ffd23a"/>
+  <path d="M66.42 50.88Q67 49.5 67.58 50.88L68.01 51.93Q68.59 53.32 70.08 53.44L71.21 53.53Q72.71 53.65 71.57 54.62L70.71 55.36Q69.57 56.33 69.92 57.79L70.18 58.9Q70.53 60.35 69.25 59.57L68.28 58.98Q67 58.2 65.72 58.98L64.75 59.57Q63.47 60.35 63.82 58.9L64.08 57.79Q64.43 56.33 63.29 55.36L62.43 54.62Q61.29 53.65 62.79 53.53L63.92 53.44Q65.41 53.32 65.99 51.93Z" fill="#d99a10"/>
+  <path d="M65.42 49.38Q66 48 66.58 49.38L67.01 50.43Q67.59 51.82 69.08 51.94L70.21 52.03Q71.71 52.15 70.57 53.12L69.71 53.86Q68.57 54.83 68.92 56.29L69.18 57.4Q69.53 58.85 68.25 58.07L67.28 57.48Q66 56.7 64.72 57.48L63.75 58.07Q62.47 58.85 62.82 57.4L63.08 56.29Q63.43 54.83 62.29 53.86L61.43 53.12Q60.29 52.15 61.79 52.03L62.92 51.94Q64.41 51.82 64.99 50.43Z" fill="#ffd23a"/>
+  <rect x="3.5" y="23.5" width="22.89" height="5" rx="2.5" fill="#8a95a8" transform="rotate(26.57 6 26)"/>
+  <rect x="11.5" y="9.5" width="23.44" height="5" rx="2.5" fill="#8a95a8" transform="rotate(49.4 14 12)"/>
+  <rect x="117.5" y="107.5" width="20.23" height="5" rx="2.5" fill="#8a95a8" transform="rotate(-156.8 120 110)"/>
+</svg>

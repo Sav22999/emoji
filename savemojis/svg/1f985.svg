@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M60 60C48 40 26 24 4 22C10 30 12 36 10 42C16 42 20 46 20 50C26 50 30 54 30 58C38 58 46 62 50 70Z" fill="#5a3218" transform="translate(3 3.5)"/>
+  <path d="M60 60C48 40 26 24 4 22C10 30 12 36 10 42C16 42 20 46 20 50C26 50 30 54 30 58C38 58 46 62 50 70Z" fill="#7a4a28"/>
+  <g transform="matrix(-1 0 0 1 128 0)"><path d="M60 60C48 40 26 24 4 22C10 30 12 36 10 42C16 42 20 46 20 50C26 50 30 54 30 58C38 58 46 62 50 70Z" fill="#5a3218" transform="translate(3 3.5)"/><path d="M60 60C48 40 26 24 4 22C10 30 12 36 10 42C16 42 20 46 20 50C26 50 30 54 30 58C38 58 46 62 50 70Z" fill="#7a4a28"/></g>
+  <path d="M50 100L64 120L78 100Z" fill="#fbfbfb"/>
+  <g transform="translate(3 3.5)"><ellipse cx="64" cy="76" rx="18" ry="28" fill="#5a3218"/></g>
+  <ellipse cx="64" cy="76" rx="18" ry="28" fill="#7a4a28"/>
+  <g transform="translate(3 3.5)"><circle cx="64" cy="44" r="18" fill="#d8dde6"/></g>
+  <circle cx="64" cy="44" r="18" fill="#fbfbfb"/>
+  <ellipse cx="56" cy="42" rx="3.6" ry="4.8" fill="#45290c"/>
+  <circle cx="57.44" cy="39.98" r="1.51" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="72" cy="42" rx="3.6" ry="4.8" fill="#45290c"/>
+  <circle cx="73.44" cy="39.98" r="1.51" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="48" y="36" width="14" height="4" rx="2" fill="#5a3218" transform="rotate(15 55 38)"/>
+  <rect x="66" y="36" width="14" height="4" rx="2" fill="#5a3218" transform="rotate(-15 73 38)"/>
+  <path d="M56 50C58 46 70 46 72 50C72 58 68 64 62 66C64 60 60 56 56 54Z" fill="#e0962e" transform="translate(3 3.5)"/>
+  <path d="M56 50C58 46 70 46 72 50C72 58 68 64 62 66C64 60 60 56 56 54Z" fill="#ffc83a"/>
+  <ellipse cx="56" cy="104" rx="5" ry="4" fill="#ffc83a"/>
+  <ellipse cx="72" cy="104" rx="5" ry="4" fill="#ffc83a"/>
+  <ellipse cx="56" cy="34" rx="6" ry="3" fill="#ffffff" fill-opacity="0.45" transform="rotate(-30 56 34)"/>
+  <ellipse cx="22" cy="28" rx="8" ry="3" fill="#ffffff" fill-opacity="0.3" transform="rotate(-20 22 28)"/>
+</svg>

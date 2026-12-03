@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M64 30L4 14V46Z" fill="#ffe27a" fill-opacity="0.55"/>
+  <path d="M64 30L124 14V46Z" fill="#ffe27a" fill-opacity="0.55"/>
+  <path d="M40 22C40 12 50 6 64 6C78 6 88 12 88 22Z" fill="#c72a43"/>
+  <rect x="48" y="20" width="32" height="20" rx="4" fill="#3a4252"/>
+  <rect x="52" y="23" width="24" height="14" rx="3" fill="#ffe27a"/>
+  <circle cx="64" cy="30" r="5" fill="#ffffff"/>
+  <rect x="40" y="38" width="48" height="7" rx="3" fill="#3a4252"/>
+  <path d="M48 46H80L90 112H38Z" fill="#ccd6e2" transform="translate(3 3.5)"/>
+  <path d="M48 46H80L90 112H38Z" fill="#f7f9fc"/>
+  <path d="M46.4 58H81.6L83.4 72H44.6Z" fill="#f2445f"/>
+  <path d="M43.6 86H84.4L86.2 100H41.8Z" fill="#f2445f"/>
+  <rect x="58" y="104" width="12" height="10" rx="5" fill="#6a4632"/>
+  <path d="M10 124V114C24 106 40 108 52 112L76 110C90 106 106 106 118 114V124Z" fill="#8792a2"/>
+  <path d="M4 114Q14 106 24 114T44 114T64 114T84 114T104 114T124 114V118Q124 124 118 124H10Q4 124 4 118Z" fill="#2c8fd6"/>
+  <path d="M4 114Q14 106 24 114T44 114T64 114T84 114T104 114T124 114V122H4Z" fill="#4fb3f0"/>
+</svg>

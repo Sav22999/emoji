@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M12 30H116V48Q92 56 80 92Q78 98 72 98H56Q50 98 48 92Q36 56 12 48Z" fill="#2a50a8" transform="translate(3.5 3.5)"/>
+  <path d="M12 30H116V48Q92 56 80 92Q78 98 72 98H56Q50 98 48 92Q36 56 12 48Z" fill="#3d6fd6"/>
+  <rect x="12" y="30" width="104" height="12" rx="4" fill="#ffffff" fill-opacity="0.85"/>
+  <rect x="12" y="34" width="104" height="3" rx="1.5" fill="#9aa5b4"/>
+  <ellipse cx="30" cy="50" rx="8" ry="4" fill="#ffffff" fill-opacity="0.4" transform="rotate(-20 30 50)"/>
+</svg>

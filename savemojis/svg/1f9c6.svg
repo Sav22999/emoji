@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <ellipse cx="67" cy="101" rx="58" ry="18" fill="#d8dee8"/>
+  <ellipse cx="62.5" cy="96.5" rx="58" ry="18" fill="#d5dce6"/>
+  <ellipse cx="64" cy="98" rx="58" ry="18" fill="#ffffff"/>
+  <ellipse cx="64" cy="97" rx="41.76" ry="11.16" fill="#eef1f6"/>
+  <circle cx="41" cy="77" r="20" fill="#6a3a14"/>
+  <circle cx="38" cy="74" r="20" fill="#9a5a24"/>
+  <circle cx="32" cy="70" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="43" cy="77" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="36" cy="82" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="46" cy="68" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <ellipse cx="31" cy="66" rx="5" ry="3" fill="#ffffff" fill-opacity="0.35" transform="rotate(-35 31 66)"/>
+  <circle cx="93" cy="77" r="20" fill="#6a3a14"/>
+  <circle cx="90" cy="74" r="20" fill="#9a5a24"/>
+  <circle cx="84" cy="70" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="95" cy="77" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="88" cy="82" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="98" cy="68" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <ellipse cx="83" cy="66" rx="5" ry="3" fill="#ffffff" fill-opacity="0.35" transform="rotate(-35 83 66)"/>
+  <circle cx="67" cy="83" r="20" fill="#6a3a14"/>
+  <circle cx="64" cy="80" r="20" fill="#9a5a24"/>
+  <circle cx="58" cy="76" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="69" cy="83" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="62" cy="88" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="72" cy="74" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <ellipse cx="57" cy="72" rx="5" ry="3" fill="#ffffff" fill-opacity="0.35" transform="rotate(-35 57 72)"/>
+  <circle cx="55" cy="53" r="20" fill="#6a3a14"/>
+  <circle cx="52" cy="50" r="20" fill="#9a5a24"/>
+  <circle cx="46" cy="46" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="57" cy="53" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="50" cy="58" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="60" cy="44" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <ellipse cx="45" cy="42" rx="5" ry="3" fill="#ffffff" fill-opacity="0.35" transform="rotate(-35 45 42)"/>
+  <circle cx="81" cy="53" r="20" fill="#6a3a14"/>
+  <circle cx="78" cy="50" r="20" fill="#9a5a24"/>
+  <circle cx="72" cy="46" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="83" cy="53" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="76" cy="58" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <circle cx="86" cy="44" r="1.8" fill="#7aa040" fill-opacity="0.9"/>
+  <ellipse cx="71" cy="42" rx="5" ry="3" fill="#ffffff" fill-opacity="0.35" transform="rotate(-35 71 42)"/>
+</svg>

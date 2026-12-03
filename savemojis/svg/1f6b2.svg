@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M5.5 93.5A24 24 0 1 1 53.5 93.5A24 24 0 1 1 5.5 93.5ZM12.5 93.5A17 17 0 1 0 46.5 93.5A17 17 0 1 0 12.5 93.5Z" fill="#1d2028"/>
+  <path d="M4 92A24 24 0 1 1 52 92A24 24 0 1 1 4 92ZM11 92A17 17 0 1 0 45 92A17 17 0 1 0 11 92Z" fill="#2e333d"/>
+  <circle cx="28" cy="92" r="4" fill="#8792a2"/>
+  <rect x="44.2" y="91.2" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(180 45 92)"/>
+  <rect x="39.22" y="103.22" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-135 40.02 104.02)"/>
+  <rect x="27.2" y="108.2" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-90 28 109)"/>
+  <rect x="15.18" y="103.22" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-45 15.98 104.02)"/>
+  <path d="M77.5 93.5A24 24 0 1 1 125.5 93.5A24 24 0 1 1 77.5 93.5ZM84.5 93.5A17 17 0 1 0 118.5 93.5A17 17 0 1 0 84.5 93.5Z" fill="#1d2028"/>
+  <path d="M76 92A24 24 0 1 1 124 92A24 24 0 1 1 76 92ZM83 92A17 17 0 1 0 117 92A17 17 0 1 0 83 92Z" fill="#2e333d"/>
+  <circle cx="100" cy="92" r="4" fill="#8792a2"/>
+  <rect x="116.2" y="91.2" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(180 117 92)"/>
+  <rect x="111.22" y="103.22" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-135 112.02 104.02)"/>
+  <rect x="99.2" y="108.2" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-90 100 109)"/>
+  <rect x="87.18" y="103.22" width="35.6" height="1.6" rx="0.8" fill="#a4b0bf" transform="rotate(-45 87.98 104.02)"/>
+  <rect x="24.75" y="88.75" width="51.44" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(-57.72 28 92)"/>
+  <rect x="24.75" y="88.75" width="40.5" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(0 28 92)"/>
+  <rect x="58.75" y="88.75" width="45.79" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(-104.74 62 92)"/>
+  <rect x="48.75" y="50.75" width="46.55" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(2.86 52 54)"/>
+  <rect x="58.75" y="88.75" width="53.36" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(-50.19 62 92)"/>
+  <rect x="88.75" y="52.75" width="43.38" height="6.5" rx="3.25" fill="#f2445f" transform="rotate(77.47 92 56)"/>
+  <rect x="49.5" y="51.5" width="15.77" height="5" rx="2.5" fill="#3a4252" transform="rotate(-111.8 52 54)"/>
+  <rect x="36" y="38" width="24" height="8" rx="4" fill="#3a4252"/>
+  <rect x="89.5" y="53.5" width="23.44" height="5" rx="2.5" fill="#3a4252" transform="rotate(-102.53 92 56)"/>
+  <rect x="85" y="35" width="20.56" height="6" rx="3" fill="#3a4252" transform="rotate(-15.95 88 38)"/>
+  <circle cx="62" cy="92" r="7" fill="#636d7c"/>
+  <rect x="60" y="90" width="18.42" height="4" rx="2" fill="#636d7c" transform="rotate(56.31 62 92)"/>
+  <rect x="66" y="102" width="12" height="5" rx="2.5" fill="#3a4252"/>
+</svg>

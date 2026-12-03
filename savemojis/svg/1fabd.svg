@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(3 3.5)"><ellipse cx="93.79" cy="69.75" rx="40" ry="11" fill="#94b0d4" transform="rotate(108 93.79 69.75)"/><ellipse cx="80.96" cy="63.21" rx="40" ry="11" fill="#94b0d4" transform="rotate(126 80.96 63.21)"/><ellipse cx="70.79" cy="53.04" rx="40" ry="11" fill="#94b0d4" transform="rotate(144 70.79 53.04)"/><ellipse cx="64.25" cy="40.21" rx="40" ry="11" fill="#94b0d4" transform="rotate(162 64.25 40.21)"/><ellipse cx="62" cy="26" rx="40" ry="11" fill="#94b0d4" transform="rotate(180 62 26)"/></g>
+  <ellipse cx="93.79" cy="69.75" rx="40" ry="11" fill="#d4e3f5" transform="rotate(108 93.79 69.75)"/>
+  <ellipse cx="80.96" cy="63.21" rx="40" ry="11" fill="#d4e3f5" transform="rotate(126 80.96 63.21)"/>
+  <ellipse cx="70.79" cy="53.04" rx="40" ry="11" fill="#d4e3f5" transform="rotate(144 70.79 53.04)"/>
+  <ellipse cx="64.25" cy="40.21" rx="40" ry="11" fill="#d4e3f5" transform="rotate(162 64.25 40.21)"/>
+  <ellipse cx="62" cy="26" rx="40" ry="11" fill="#d4e3f5" transform="rotate(180 62 26)"/>
+  <g transform="translate(3 3.5)"><ellipse cx="93.92" cy="52.49" rx="26" ry="10" fill="#a9c0dc" transform="rotate(118 93.92 52.49)"/><ellipse cx="84.36" cy="44.47" rx="26" ry="10" fill="#a9c0dc" transform="rotate(142 84.36 44.47)"/><ellipse cx="78.89" cy="33.26" rx="26" ry="10" fill="#a9c0dc" transform="rotate(166 78.89 33.26)"/></g>
+  <ellipse cx="93.92" cy="52.49" rx="26" ry="10" fill="#e8f0fa" transform="rotate(118 93.92 52.49)"/>
+  <ellipse cx="84.36" cy="44.47" rx="26" ry="10" fill="#e8f0fa" transform="rotate(142 84.36 44.47)"/>
+  <ellipse cx="78.89" cy="33.26" rx="26" ry="10" fill="#e8f0fa" transform="rotate(166 78.89 33.26)"/>
+  <g transform="translate(3 3.5)"><ellipse cx="90" cy="30" rx="28" ry="15" fill="#b9cde6" transform="rotate(-10 90 30)"/></g>
+  <ellipse cx="90" cy="30" rx="28" ry="15" fill="#fbfdff" transform="rotate(-10 90 30)"/>
+  <ellipse cx="82" cy="24" rx="14" ry="5" fill="#ffffff" fill-opacity="0.7" transform="rotate(-10 82 24)"/>
+</svg>

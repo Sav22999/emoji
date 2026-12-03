@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="87.5" y="23.5" width="30" height="16" rx="5" fill="#c72a43"/>
+  <rect x="84" y="20" width="30" height="16" rx="5" fill="#f2445f"/>
+  <rect x="87.5" y="45.5" width="30" height="16" rx="5" fill="#d9701a"/>
+  <rect x="84" y="42" width="30" height="16" rx="5" fill="#ff9a2e"/>
+  <rect x="87.5" y="67.5" width="30" height="16" rx="5" fill="#3a9a4a"/>
+  <rect x="84" y="64" width="30" height="16" rx="5" fill="#5cc46a"/>
+  <rect x="87.5" y="89.5" width="30" height="16" rx="5" fill="#2c8fd6"/>
+  <rect x="84" y="86" width="30" height="16" rx="5" fill="#4fb3f0"/>
+  <path d="M22 8H86L106 28V120H22Z" fill="#d9cfbb" transform="translate(3.5 3.5)"/>
+  <path d="M22 8H86L106 28V120H22Z" fill="#fbf7ee"/>
+  <path d="M86 8V28H106Z" fill="#d9cfbb"/>
+  <rect x="34" y="36" width="40" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="34" y="47" width="64" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="34" y="58" width="58" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="34" y="69" width="64" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="34" y="80" width="40" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <rect x="34" y="91" width="56" height="4.5" rx="2.25" fill="#b5bfcc"/>
+  <ellipse cx="34" cy="20" rx="8" ry="3" fill="#ffffff" fill-opacity="0.5" transform="rotate(-20 34 20)"/>
+</svg>

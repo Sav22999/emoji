@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M47.23 28.38A8.28 8.28 0 0 1 47.23 12.62A2.5 2.5 0 0 1 48.77 17.38A3.28 3.28 0 0 0 48.77 23.62A2.5 2.5 0 0 1 47.23 28.38Z" fill="#ffffff" fill-opacity="0.8"/>
+  <path d="M48.77 1.62A8.28 8.28 0 0 1 48.77 17.38A2.5 2.5 0 0 1 47.23 12.62A3.28 3.28 0 0 0 47.23 6.38A2.5 2.5 0 0 1 48.77 1.62Z" fill="#ffffff" fill-opacity="0.8"/>
+  <path d="M63.23 28.38A8.28 8.28 0 0 1 63.23 12.62A2.5 2.5 0 0 1 64.77 17.38A3.28 3.28 0 0 0 64.77 23.62A2.5 2.5 0 0 1 63.23 28.38Z" fill="#ffffff" fill-opacity="0.8"/>
+  <path d="M64.77 1.62A8.28 8.28 0 0 1 64.77 17.38A2.5 2.5 0 0 1 63.23 12.62A3.28 3.28 0 0 0 63.23 6.38A2.5 2.5 0 0 1 64.77 1.62Z" fill="#ffffff" fill-opacity="0.8"/>
+  <path d="M79.23 28.38A8.28 8.28 0 0 1 79.23 12.62A2.5 2.5 0 0 1 80.77 17.38A3.28 3.28 0 0 0 80.77 23.62A2.5 2.5 0 0 1 79.23 28.38Z" fill="#ffffff" fill-opacity="0.8"/>
+  <path d="M80.77 1.62A8.28 8.28 0 0 1 80.77 17.38A2.5 2.5 0 0 1 79.23 12.62A3.28 3.28 0 0 0 79.23 6.38A2.5 2.5 0 0 1 80.77 1.62Z" fill="#ffffff" fill-opacity="0.8"/>
+  <rect x="-1" y="49" width="26" height="10" rx="5" fill="#4a505e" transform="rotate(0 4 54)"/>
+  <rect x="103" y="49" width="26" height="10" rx="5" fill="#4a505e" transform="rotate(0 108 54)"/>
+  <ellipse cx="64" cy="46" rx="52" ry="13" fill="#3a3f4b"/>
+  <ellipse cx="64" cy="48" rx="48" ry="10" fill="#e8803a"/>
+  <ellipse cx="40" cy="46" rx="6" ry="3.5" fill="#ffcf3a"/>
+  <ellipse cx="58" cy="50" rx="6" ry="3.5" fill="#5cc24a"/>
+  <ellipse cx="76" cy="45" rx="6" ry="3.5" fill="#e8403c"/>
+  <ellipse cx="90" cy="50" rx="6" ry="3.5" fill="#ffe0a0"/>
+  <ellipse cx="50" cy="44" rx="6" ry="3.5" fill="#b85a2a"/>
+  <path d="M12 46A52 13 0 0 0 116 46V96C116 112 100 120 82 120H46C28 120 12 112 12 96Z" fill="#3a3f4b" transform="translate(3.5 3.5)"/>
+  <path d="M12 46A52 13 0 0 0 116 46V96C116 112 100 120 82 120H46C28 120 12 112 12 96Z" fill="#5a6070"/>
+  <ellipse cx="24" cy="70" rx="4" ry="16" fill="#ffffff" fill-opacity="0.35" transform="rotate(10 24 70)"/>
+</svg>

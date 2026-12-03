@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#e5bc9c" transform="matrix(0 1.27 -1.27 0 65.69 89.3)"/>
+  <path d="M-25.06 -11.08Q-26.5 -24 -13.51 -23.51L13.01 -22.49Q26 -22 25.13 -9.03L23.37 17.03Q22.5 30 9.5 30L-7.5 30Q-20.5 30 -21.94 17.08Z" fill="#fbe0cb" transform="matrix(0 1.27 -1.27 0 62.69 85.8)"/>
+  <ellipse cx="46.64" cy="72.35" rx="12.23" ry="6.72" fill="#ffffff" fill-opacity="0.5" transform="rotate(-35 46.64 72.35)"/>
+  <rect x="-6.5" y="-30" width="13" height="30" rx="6.5" fill="#e5bc9c" transform="matrix(-0 -1.27 1.27 -0 94.35 112.22)"/>
+  <rect x="-6.5" y="-30" width="13" height="30" rx="6.5" fill="#fbe0cb" transform="matrix(-0 -1.27 1.27 -0 91.35 108.72)"/>
+  <rect x="-7.1" y="-30" width="14.2" height="30" rx="7.1" fill="#e5bc9c" transform="matrix(-0 -1.27 1.27 -0 98.8 97.19)"/>
+  <rect x="-7.1" y="-30" width="14.2" height="30" rx="7.1" fill="#fbe0cb" transform="matrix(-0 -1.27 1.27 -0 95.8 93.69)"/>
+  <rect x="-7.3" y="-30" width="14.6" height="30" rx="7.3" fill="#e5bc9c" transform="matrix(-0 -1.27 1.27 -0 100.08 81.4)"/>
+  <rect x="-7.3" y="-30" width="14.6" height="30" rx="7.3" fill="#fbe0cb" transform="matrix(-0 -1.27 1.27 -0 97.08 77.9)"/>
+  <rect x="-7.1" y="-30" width="14.2" height="30" rx="7.1" fill="#e5bc9c" transform="matrix(-0 -1.27 1.27 -0 97.53 65.74)"/>
+  <rect x="-7.1" y="-30" width="14.2" height="30" rx="7.1" fill="#fbe0cb" transform="matrix(-0 -1.27 1.27 -0 94.53 62.24)"/>
+  <rect x="-8.25" y="-42" width="16.5" height="42" rx="8.25" fill="#e5bc9c" transform="matrix(1.27 -0 0 1.27 63.14 63.83)"/>
+  <rect x="-8.25" y="-42" width="16.5" height="42" rx="8.25" fill="#fbe0cb" transform="matrix(1.27 -0 0 1.27 60.14 60.33)"/>
+  <rect x="-4.95" y="-39.36" width="9.9" height="12.21" rx="4.78" fill="#fdeadb" transform="matrix(1.27 -0 0 1.27 60.14 60.33)"/>
+  <ellipse cx="55.94" cy="27.17" rx="2.94" ry="10.7" fill="#ffffff" fill-opacity="0.45"/>
+</svg>

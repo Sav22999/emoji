@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(2 2)"><rect x="4" y="52" width="12" height="68" rx="5" fill="#7d5129"/><rect x="112" y="72" width="12" height="48" rx="5" fill="#7d5129"/><rect x="4" y="92" width="120" height="14" rx="4" fill="#7d5129"/></g>
+  <rect x="4" y="52" width="12" height="68" rx="5" fill="#a46e3e"/>
+  <rect x="112" y="72" width="12" height="48" rx="5" fill="#a46e3e"/>
+  <rect x="4" y="92" width="120" height="14" rx="4" fill="#a46e3e"/>
+  <g transform="translate(2 2)"><ellipse cx="34" cy="80" rx="22" ry="10" fill="#c9d0da"/></g>
+  <ellipse cx="34" cy="80" rx="22" ry="10" fill="#f5f7fa"/>
+  <g transform="translate(4 37) scale(0.5)"><g transform="translate(3.5 3.5)"><circle cx="32" cy="60" r="7" fill="#d3a376"/><circle cx="96" cy="60" r="7" fill="#d3a376"/></g><circle cx="32" cy="60" r="7" fill="#ecc79f"/><circle cx="96" cy="60" r="7" fill="#ecc79f"/><g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#d3a376"/></g><circle cx="64" cy="54" r="32" fill="#ecc79f"/><path d="M58.34 57.96A7 7 0 0 1 45.66 57.96A2 2 0 0 1 49.28 56.27A3 3 0 0 0 54.72 56.27A2 2 0 0 1 58.34 57.96Z" fill="#45290c"/><path d="M82.34 57.96A7 7 0 0 1 69.66 57.96A2 2 0 0 1 73.28 56.27A3 3 0 0 0 78.72 56.27A2 2 0 0 1 82.34 57.96Z" fill="#45290c"/><path d="M71.45 71.22A9.1 9.1 0 0 1 56.55 71.22A2.1 2.1 0 0 1 59.99 68.81A4.9 4.9 0 0 0 68.01 68.81A2.1 2.1 0 0 1 71.45 71.22Z" fill="#45290c"/><g transform="translate(3.5 3.5)"><path d="M28 68C23 34 40 13 66 13C90 13 105 32 100 68L95 68C94 56 91 47 85 42C72 48 50 47 40 38C37 47 35 57 34 68Z" fill="#4a2c16"/></g><path d="M28 68C23 34 40 13 66 13C90 13 105 32 100 68L95 68C94 56 91 47 85 42C72 48 50 47 40 38C37 47 35 57 34 68Z" fill="#6b4226"/><ellipse cx="47" cy="30" rx="9" ry="4.5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-35 47 30)"/></g>
+  <g transform="translate(3.5 3.5)"><path d="M44 74C64 64 96 66 116 76V96H44Z" fill="#2f63bf"/></g>
+  <path d="M44 74C64 64 96 66 116 76V96H44Z" fill="#4a87e6"/>
+  <rect x="44" y="76" width="18" height="20" rx="4" fill="#7cb0f2"/>
+  <path d="M86 22H100L88 34H100V38H82L94 26H86Z" fill="#7d8796"/>
+  <path d="M104 6H114L106 14H114V17H100L108 9H104Z" fill="#7d8796"/>
+</svg>

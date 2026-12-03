@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="6" y="40" width="50" height="4" rx="2" fill="#9adcff" transform="rotate(-8 6 42)"/>
+  <rect x="16" y="70" width="40" height="4" rx="2" fill="#9adcff" transform="rotate(-6 16 72)"/>
+  <rect x="30" y="100" width="34" height="4" rx="2" fill="#9adcff" transform="rotate(-6 30 102)"/>
+  <path d="M60 64Q108.8 68.1 118 20Q69.2 15.9 60 64Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M60 64Q108.8 68.1 118 20Q69.2 15.9 60 64Z" fill="#5cb34a"/>
+  <rect x="65.86" y="57.62" width="48.06" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-37.18 66.96 58.72)"/>
+  <path d="M40 110Q79.7 122.2 96 84Q56.3 71.8 40 110Z" fill="#5cb34a" transform="translate(3 3.5)"/>
+  <path d="M40 110Q79.7 122.2 96 84Q56.3 71.8 40 110Z" fill="#8fd66e"/>
+  <rect x="45.62" y="105.78" width="41.1" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-24.9 46.72 106.88)"/>
+  <rect x="58.5" y="62.5" width="14.31" height="3" rx="1.5" fill="#4a9a3a" transform="rotate(135 60 64)"/>
+  <rect x="38.5" y="108.5" width="13" height="3" rx="1.5" fill="#4a9a3a" transform="rotate(143.13 40 110)"/>
+</svg>

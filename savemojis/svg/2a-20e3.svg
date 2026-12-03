@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="#4c5c80"/>
+  <rect x="7" y="7" width="108" height="108" rx="23" fill="#6f82a8"/>
+  <ellipse cx="36" cy="24" rx="21" ry="8" fill="#ffffff" fill-opacity="0.45" transform="rotate(-24 36 24)"/>
+  <circle cx="18" cy="42" r="3.2" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="17" y="15" width="88" height="88" rx="18" fill="#4c5c80" fill-opacity="0.45"/>
+  <rect x="16" y="14" width="86" height="86" rx="18" fill="#8a9bc0"/>
+  <path d="M64.5 36.1L64.5 77.9A5.5 5.5 0 0 1 53.5 77.9L53.5 36.1A5.5 5.5 0 0 1 64.5 36.1ZM43.6 41.8L79.9 62.7A5.5 5.5 0 0 1 74.4 72.2L38.1 51.3A5.5 5.5 0 0 1 43.6 41.8ZM38.1 62.7L74.4 41.8A5.5 5.5 0 0 1 79.9 51.3L43.6 72.2A5.5 5.5 0 0 1 38.1 62.7Z" fill="#4c5c80" transform="translate(2.5 2.5)"/>
+  <path d="M64.5 36.1L64.5 77.9A5.5 5.5 0 0 1 53.5 77.9L53.5 36.1A5.5 5.5 0 0 1 64.5 36.1ZM43.6 41.8L79.9 62.7A5.5 5.5 0 0 1 74.4 72.2L38.1 51.3A5.5 5.5 0 0 1 43.6 41.8ZM38.1 62.7L74.4 41.8A5.5 5.5 0 0 1 79.9 51.3L43.6 72.2A5.5 5.5 0 0 1 38.1 62.7Z" fill="#ffffff"/>
+</svg>

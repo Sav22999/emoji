@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="58" fill="#2f67cf"/>
+  <circle cx="62" cy="61.5" r="55.5" fill="#4f8df5"/>
+  <circle cx="63" cy="62.5" r="46.4" fill="#dfe7f1"/>
+  <circle cx="62" cy="61.5" r="45.24" fill="#ffffff"/>
+  <circle cx="98.19" cy="61.5" r="3.85" fill="#45516a"/>
+  <circle cx="93.34" cy="79.6" r="2.26" fill="#8792a2"/>
+  <circle cx="80.1" cy="92.84" r="2.26" fill="#8792a2"/>
+  <circle cx="62" cy="97.69" r="3.85" fill="#45516a"/>
+  <circle cx="43.9" cy="92.84" r="2.26" fill="#8792a2"/>
+  <circle cx="30.66" cy="79.6" r="2.26" fill="#8792a2"/>
+  <circle cx="25.81" cy="61.5" r="3.85" fill="#45516a"/>
+  <circle cx="30.66" cy="43.4" r="2.26" fill="#8792a2"/>
+  <circle cx="43.9" cy="30.16" r="2.26" fill="#8792a2"/>
+  <circle cx="62" cy="25.31" r="3.85" fill="#45516a"/>
+  <circle cx="80.1" cy="30.16" r="2.26" fill="#8792a2"/>
+  <circle cx="93.34" cy="43.4" r="2.26" fill="#8792a2"/>
+  <rect x="58.38" y="57.88" width="28.95" height="7.24" rx="3.62" fill="#2b2f3a" transform="rotate(0 62 61.5)"/>
+  <rect x="59.51" y="59.01" width="37.55" height="4.98" rx="2.49" fill="#2b2f3a" transform="rotate(-90 62 61.5)"/>
+  <circle cx="62" cy="61.5" r="4.98" fill="#f2445f"/>
+  <ellipse cx="36.16" cy="32.1" rx="17.4" ry="8.12" fill="#ffffff" fill-opacity="0.55" transform="rotate(-35 36.16 32.1)"/>
+</svg>

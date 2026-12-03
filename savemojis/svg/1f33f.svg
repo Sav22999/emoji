@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="37.5" y="115.5" width="100.08" height="5" rx="2.5" fill="#4a9a3a" transform="rotate(-67.75 40 118)"/>
+  <path d="M45.4 104.8Q65.8 112.3 75.4 92.8Q55 85.3 45.4 104.8Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M45.4 104.8Q65.8 112.3 75.4 92.8Q55 85.3 45.4 104.8Z" fill="#5cb34a"/>
+  <rect x="47.9" y="102.26" width="22.56" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-21.8 49 103.36)"/>
+  <path d="M50.8 91.6Q41.2 72.1 20.8 79.6Q30.4 99.1 50.8 91.6Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M50.8 91.6Q41.2 72.1 20.8 79.6Q30.4 99.1 50.8 91.6Z" fill="#5cb34a"/>
+  <rect x="46.1" y="89.06" width="22.56" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-158.2 47.2 90.16)"/>
+  <path d="M56.2 78.4Q76.6 85.9 86.2 66.4Q65.8 58.9 56.2 78.4Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M56.2 78.4Q76.6 85.9 86.2 66.4Q65.8 58.9 56.2 78.4Z" fill="#5cb34a"/>
+  <rect x="58.7" y="75.86" width="22.56" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-21.8 59.8 76.96)"/>
+  <path d="M61.6 65.2Q52 45.7 31.6 53.2Q41.2 72.7 61.6 65.2Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M61.6 65.2Q52 45.7 31.6 53.2Q41.2 72.7 61.6 65.2Z" fill="#5cb34a"/>
+  <rect x="56.9" y="62.66" width="22.56" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-158.2 58 63.76)"/>
+  <path d="M67 52Q87.4 59.5 97 40Q76.6 32.5 67 52Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M67 52Q87.4 59.5 97 40Q76.6 32.5 67 52Z" fill="#5cb34a"/>
+  <rect x="69.5" y="49.46" width="22.56" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-21.8 70.6 50.56)"/>
+  <path d="M76 30Q90.8 21.6 84 6Q69.2 14.4 76 30Z" fill="#3f8f34" transform="translate(3 3.5)"/>
+  <path d="M76 30Q90.8 21.6 84 6Q69.2 14.4 76 30Z" fill="#5cb34a"/>
+  <rect x="75.86" y="26.02" width="18.14" height="2.2" rx="1.1" fill="#8fd66e" fill-opacity="0.8" transform="rotate(-71.57 76.96 27.12)"/>
+</svg>

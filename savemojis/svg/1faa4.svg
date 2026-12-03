@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M10 74L84 54L118 74L44 98Z" fill="#9a6230" transform="translate(3.5 3.5)"/>
+  <path d="M10 74L84 54L118 74L44 98Z" fill="#c98a4b"/>
+  <path d="M10 74L44 98V108L10 84Z" fill="#7a4a1e" transform="translate(3.5 3.5)"/>
+  <path d="M10 74L44 98V108L10 84Z" fill="#9a6230"/>
+  <path d="M44 98L118 74V84L44 108Z" fill="#9a6230" transform="translate(3.5 3.5)"/>
+  <path d="M44 98L118 74V84L44 108Z" fill="#b97a3c"/>
+  <rect x="30" y="72" width="57.85" height="4" rx="2" fill="#9aa5b4" transform="rotate(-15.07 32 74)"/>
+  <rect x="82" y="58" width="22.44" height="4" rx="2" fill="#9aa5b4" transform="rotate(40.6 84 60)"/>
+  <rect x="96" y="70" width="58.41" height="4" rx="2" fill="#9aa5b4" transform="rotate(162.9 98 72)"/>
+  <rect x="44" y="86" width="23.8" height="4" rx="2" fill="#9aa5b4" transform="rotate(-135 46 88)"/>
+  <path d="M72 70L98 62L100 74L76 82Z" fill="#ffd84d"/>
+  <circle cx="86" cy="70" r="2.5" fill="#e0961c"/>
+  <circle cx="80" cy="74" r="2" fill="#e0961c"/>
+</svg>

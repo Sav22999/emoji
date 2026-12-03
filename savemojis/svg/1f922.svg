@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="58" fill="#74ad35"/>
+  <circle cx="61" cy="60.5" r="53.5" fill="#a5d65a"/>
+  <ellipse cx="40" cy="30" rx="19" ry="10" fill="#ffffff" fill-opacity="0.55" transform="rotate(-32 40 30)"/>
+  <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
+  <rect x="34" y="52.75" width="20" height="6.5" rx="3.25" fill="#45290c" transform="rotate(18 44 56)"/>
+  <rect x="74" y="52.75" width="20" height="6.5" rx="3.25" fill="#45290c" transform="rotate(-18 84 56)"/>
+  <rect x="39" y="83" width="19.6" height="6" rx="3" fill="#45290c" transform="rotate(36.03 42 86)"/>
+  <rect x="50" y="91" width="19.6" height="6" rx="3" fill="#45290c" transform="rotate(-36.03 53 94)"/>
+  <rect x="61" y="83" width="19.6" height="6" rx="3" fill="#45290c" transform="rotate(36.03 64 86)"/>
+  <rect x="72" y="91" width="19.6" height="6" rx="3" fill="#45290c" transform="rotate(-36.03 75 94)"/>
+  <ellipse cx="28" cy="80" rx="9" ry="5" fill="#5f9a2a" fill-opacity="0.45"/>
+  <ellipse cx="100" cy="80" rx="9" ry="5" fill="#5f9a2a" fill-opacity="0.45"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="27" y="19" width="54.17" height="6" rx="3" fill="#3a4252" transform="rotate(85.24 30 22)"/>
+  <rect x="27" y="19" width="18" height="6" rx="3" fill="#3a4252" transform="rotate(180 30 22)"/>
+  <rect x="32" y="28" width="12" height="40" rx="5" fill="#2f67cf"/>
+  <rect x="32" y="28" width="10" height="38" rx="5" fill="#4f8df5"/>
+  <rect x="34" y="64" width="52" height="12" rx="5" fill="#2f67cf"/>
+  <rect x="34" y="64" width="50" height="10" rx="5" fill="#4f8df5"/>
+  <rect x="81.5" y="69.5" width="37.25" height="5" rx="2.5" fill="#3a4252" transform="rotate(60.26 84 72)"/>
+  <rect x="92" y="98" width="20" height="6" rx="3" fill="#3a4252"/>
+  <path d="M19.5 87.5A32 32 0 1 1 83.5 87.5A32 32 0 1 1 19.5 87.5ZM26.5 87.5A25 25 0 1 0 76.5 87.5A25 25 0 1 0 26.5 87.5Z" fill="#1d2028"/>
+  <path d="M18 86A32 32 0 1 1 82 86A32 32 0 1 1 18 86ZM25 86A25 25 0 1 0 75 86A25 25 0 1 0 25 86Z" fill="#2e333d"/>
+  <path d="M27 86A23 23 0 1 1 73 86A23 23 0 1 1 27 86ZM30 86A20 20 0 1 0 70 86A20 20 0 1 0 30 86Z" fill="#a4b0bf"/>
+  <rect x="69.1" y="85.1" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(180 70 86)"/>
+  <rect x="66.42" y="95.1" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(-150 67.32 96)"/>
+  <rect x="59.1" y="102.42" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(-120 60 103.32)"/>
+  <rect x="49.1" y="105.1" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(-90 50 106)"/>
+  <rect x="39.1" y="102.42" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(-60 40 103.32)"/>
+  <rect x="31.78" y="95.1" width="41.8" height="1.8" rx="0.9" fill="#a4b0bf" transform="rotate(-30 32.68 96)"/>
+  <circle cx="50" cy="86" r="5" fill="#636d7c"/>
+  <circle cx="105.5" cy="113.5" r="8" fill="#1d2028"/>
+  <circle cx="104" cy="112" r="8" fill="#2e333d"/>
+  <circle cx="104" cy="112" r="4" fill="#a4b0bf"/>
+  <circle cx="103.2" cy="111.2" r="3.36" fill="#d7dee8"/>
+  <circle cx="100.4" cy="108" r="1.28" fill="#ffffff" fill-opacity="0.35"/>
+</svg>

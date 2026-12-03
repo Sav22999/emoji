@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="58" fill="#ef9a1c"/>
+  <circle cx="61" cy="60.5" r="53.5" fill="#ffc83a"/>
+  <ellipse cx="40" cy="30" rx="19" ry="10" fill="#ffffff" fill-opacity="0.55" transform="rotate(-32 40 30)"/>
+  <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
+  <path d="M35.4 26.71A15 15 0 0 1 52.6 26.71A3 3 0 0 1 49.16 31.63A9 9 0 0 0 38.84 31.63A3 3 0 0 1 35.4 26.71Z" fill="#45290c"/>
+  <rect x="73" y="36" width="22" height="6.5" rx="3.25" fill="#45290c" transform="rotate(6 84 39)"/>
+  <ellipse cx="44" cy="54" rx="7" ry="9.5" fill="#45290c"/>
+  <circle cx="46.38" cy="50.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="84" cy="54" rx="7" ry="9.5" fill="#45290c"/>
+  <circle cx="86.38" cy="50.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="50" y="86.75" width="28" height="6.5" rx="3.25" fill="#45290c"/>
+  <circle cx="85" cy="55" r="17" fill="#bfe6ff" fill-opacity="0.35"/>
+  <path d="M69.5 55.5A17 17 0 1 1 103.5 55.5A17 17 0 1 1 69.5 55.5ZM74 55.5A12.5 12.5 0 1 0 99 55.5A12.5 12.5 0 1 0 74 55.5Z" fill-rule="evenodd" fill="#c98a10"/>
+  <path d="M68 54A17 17 0 1 1 102 54A17 17 0 1 1 68 54ZM72.5 54A12.5 12.5 0 1 0 97.5 54A12.5 12.5 0 1 0 72.5 54Z" fill-rule="evenodd" fill="#ffcf4a"/>
+  <rect x="98" y="66" width="3.5" height="54" rx="1.75" fill="#c98a10" transform="rotate(-12 99.75 66)"/>
+  <ellipse cx="78" cy="47" rx="5" ry="2.5" fill="#ffffff" fill-opacity="0.7" transform="rotate(-35 78 47)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="58" fill="#ef9a1c"/>
+  <circle cx="61" cy="60.5" r="53.5" fill="#ffc83a"/>
+  <ellipse cx="40" cy="30" rx="19" ry="10" fill="#ffffff" fill-opacity="0.55" transform="rotate(-32 40 30)"/>
+  <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
+  <path d="M32.72 51.9A12 12 0 0 1 55.28 51.9A3 3 0 0 1 49.64 53.95A6 6 0 0 0 38.36 53.95A3 3 0 0 1 32.72 51.9Z" fill="#45290c"/>
+  <path d="M72.72 51.9A12 12 0 0 1 95.28 51.9A3 3 0 0 1 89.64 53.95A6 6 0 0 0 78.36 53.95A3 3 0 0 1 72.72 51.9Z" fill="#45290c"/>
+  <path d="M83.9 81.55A25.25 25.25 0 0 1 44.1 81.55A3.25 3.25 0 0 1 49.22 77.54A18.75 18.75 0 0 0 78.78 77.54A3.25 3.25 0 0 1 83.9 81.55Z" fill="#45290c"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(31 77.5) rotate(0) scale(9)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(30 76) rotate(0) scale(9)"/>
+  <ellipse cx="27.75" cy="77.35" rx="1.44" ry="2.34" fill="#ffffff" fill-opacity="0.65"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <g transform="translate(4 14) rotate(-10 64 64)"><rect x="13.5" y="31.5" width="108" height="68" rx="8" fill="#d9849e"/><rect x="10" y="28" width="108" height="68" rx="8" fill="#f6b4c8"/><rect x="16" y="34" width="96" height="56" rx="5" fill="#fad2de"/><rect x="20" y="38" width="88" height="48" rx="4" fill="#f6b4c8"/><circle cx="64" cy="62" r="20" fill="#fad2de"/><rect x="55.03" y="49.78" width="15.73" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(53.75 56.85 51.6)"/><rect x="69.33" y="49.78" width="15.73" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(126.25 71.15 51.6)"/><rect x="62.18" y="59.53" width="14.69" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(90 64 61.35)"/><rect x="56.78" y="62.2" width="14.43" height="2.73" rx="1.37" fill="#985c6f" transform="rotate(0 58.15 63.56)"/><rect x="56.78" y="66.48" width="14.43" height="2.73" rx="1.37" fill="#985c6f" transform="rotate(0 58.15 67.85)"/><circle cx="32" cy="62" r="5" fill="#fad2de"/><circle cx="96" cy="62" r="5" fill="#fad2de"/><ellipse cx="28" cy="42" rx="8" ry="3" fill="#ffffff" fill-opacity="0.4" transform="rotate(-10 28 42)"/></g>
+  <rect x="13.5" y="33.5" width="108" height="68" rx="8" fill="#d9849e"/>
+  <rect x="10" y="30" width="108" height="68" rx="8" fill="#f6b4c8"/>
+  <rect x="16" y="36" width="96" height="56" rx="5" fill="#fad2de"/>
+  <rect x="20" y="40" width="88" height="48" rx="4" fill="#f6b4c8"/>
+  <circle cx="64" cy="64" r="20" fill="#fad2de"/>
+  <rect x="55.03" y="51.78" width="15.73" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(53.75 56.85 53.6)"/>
+  <rect x="69.33" y="51.78" width="15.73" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(126.25 71.15 53.6)"/>
+  <rect x="62.18" y="61.53" width="14.69" height="3.64" rx="1.82" fill="#985c6f" transform="rotate(90 64 63.35)"/>
+  <rect x="56.78" y="64.2" width="14.43" height="2.73" rx="1.37" fill="#985c6f" transform="rotate(0 58.15 65.56)"/>
+  <rect x="56.78" y="68.48" width="14.43" height="2.73" rx="1.37" fill="#985c6f" transform="rotate(0 58.15 69.85)"/>
+  <circle cx="32" cy="64" r="5" fill="#fad2de"/>
+  <circle cx="96" cy="64" r="5" fill="#fad2de"/>
+  <ellipse cx="28" cy="44" rx="8" ry="3" fill="#ffffff" fill-opacity="0.4" transform="rotate(-10 28 44)"/>
+</svg>

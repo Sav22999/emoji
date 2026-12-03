@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="50" y="82" width="11" height="28" rx="5.5" fill="#e2829a"/>
+  <rect x="94" y="82" width="11" height="28" rx="5.5" fill="#e2829a"/>
+  <path d="M107.54 61.08A9 9 0 1 1 120.5 65.79A2 2 0 0 1 118.5 62.33A5 5 0 1 0 111.3 59.71A2 2 0 0 1 107.54 61.08Z" fill="#e2829a"/>
+  <g transform="translate(3 3.5)"><ellipse cx="70" cy="68" rx="44" ry="28" fill="#e2829a"/><rect x="40" y="84" width="12" height="26" rx="6" fill="#e2829a"/><rect x="84" y="84" width="12" height="26" rx="6" fill="#e2829a"/></g>
+  <ellipse cx="70" cy="68" rx="44" ry="28" fill="#f9aebd"/>
+  <rect x="40" y="84" width="12" height="26" rx="6" fill="#f9aebd"/>
+  <rect x="84" y="84" width="12" height="26" rx="6" fill="#f9aebd"/>
+  <ellipse cx="27" cy="71.5" rx="9" ry="13" fill="#b8506a"/>
+  <ellipse cx="24" cy="68" rx="9" ry="13" fill="#f28aa1"/>
+  <ellipse cx="22" cy="64" rx="2.2" ry="3.2" fill="#b8506a"/>
+  <ellipse cx="22" cy="73" rx="2.2" ry="3.2" fill="#b8506a"/>
+  <path d="M45.97 44.5Q42 44 43.4 40.25L46.6 31.75Q48 28 49.94 31.5L56.06 42.5Q58 46 54.03 45.5Z" fill="#f28aa1"/>
+  <ellipse cx="38" cy="58" rx="4" ry="5.5" fill="#45290c"/>
+  <circle cx="39.6" cy="55.69" r="1.68" fill="#ffffff" fill-opacity="0.95"/>
+  <path d="M107.54 61.08A9 9 0 1 1 120.5 65.79A2 2 0 0 1 118.5 62.33A5 5 0 1 0 111.3 59.71A2 2 0 0 1 107.54 61.08Z" fill="#f9aebd"/>
+  <ellipse cx="42" cy="74" rx="6" ry="4" fill="#ff6f8f" fill-opacity="0.4"/>
+  <ellipse cx="60" cy="50" rx="14" ry="5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-15 60 50)"/>
+</svg>

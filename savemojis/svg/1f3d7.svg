@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="14" y="44" width="64" height="6" rx="2" fill="#ff9a2e"/>
+  <rect x="14" y="66" width="64" height="6" rx="2" fill="#ff9a2e"/>
+  <rect x="14" y="88" width="64" height="6" rx="2" fill="#ff9a2e"/>
+  <rect x="14" y="110" width="64" height="6" rx="2" fill="#ff9a2e"/>
+  <rect x="14" y="40" width="6" height="76" rx="2" fill="#df7316"/>
+  <rect x="34" y="40" width="6" height="76" rx="2" fill="#df7316"/>
+  <rect x="54" y="40" width="6" height="76" rx="2" fill="#df7316"/>
+  <rect x="72" y="40" width="6" height="76" rx="2" fill="#df7316"/>
+  <rect x="18.5" y="48.5" width="51.17" height="3" rx="1.5" fill="#df7316" fill-opacity="0.8" transform="rotate(48.37 20 50)"/>
+  <rect x="18.5" y="92.5" width="49.69" height="3" rx="1.5" fill="#df7316" fill-opacity="0.8" transform="rotate(-46.74 20 94)"/>
+  <rect x="90" y="16" width="10" height="106" rx="2" fill="#ffc83a"/>
+  <rect x="90" y="16" width="8" height="104" rx="2" fill="#ffd84d"/>
+  <rect x="90" y="21" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 22)"/>
+  <rect x="90" y="33" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 34)"/>
+  <rect x="90" y="45" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 46)"/>
+  <rect x="90" y="57" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 58)"/>
+  <rect x="90" y="69" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 70)"/>
+  <rect x="90" y="81" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 82)"/>
+  <rect x="90" y="93" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 94)"/>
+  <rect x="90" y="105" width="14.81" height="2" rx="1" fill="#e0a01c" transform="rotate(51.34 91 106)"/>
+  <rect x="24" y="10" width="104" height="8" rx="2" fill="#ffc83a"/>
+  <rect x="98" y="4" width="6" height="8" rx="2" fill="#3a4252"/>
+  <rect x="110" y="18" width="12" height="10" rx="2" fill="#636d7c"/>
+  <rect x="40" y="18" width="2.5" height="34" rx="1" fill="#3a4252"/>
+  <path d="M37 52H45L45 58Q41 62 37 58Z" fill="#636d7c"/>
+  <rect x="2" y="116" width="124" height="8" rx="4" fill="#a98463"/>
+</svg>

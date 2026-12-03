@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M18 10H98L112 24V118H18Z" fill="#d9cfbb" transform="translate(3.5 3.5)"/>
+  <path d="M18 10H98L112 24V118H18Z" fill="#fbf7ee"/>
+  <path d="M98 10V24H112Z" fill="#d9cfbb"/>
+  <rect x="26" y="30" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="37" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="44" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="51" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="58" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="74" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="81" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="88" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="95" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <rect x="26" y="102" width="78" height="2.2" rx="1" fill="#8a96a8"/>
+  <ellipse cx="42" cy="54" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 42 54)"/>
+  <rect x="45.02" y="32" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <path d="M45.3 32C48.6 37.5 56.3 39.7 53 48.5C53 43 49.7 40.8 46.4 39.7Z" fill="#45290c"/>
+  <ellipse cx="64" cy="47" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 64 47)"/>
+  <rect x="67.03" y="25" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <path d="M67.3 25C70.6 30.5 78.3 32.7 75 41.5C75 36 71.7 33.8 68.4 32.7Z" fill="#45290c"/>
+  <ellipse cx="88" cy="50" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 88 50)"/>
+  <rect x="91.03" y="28" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <ellipse cx="40" cy="98" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 40 98)"/>
+  <rect x="43.02" y="76" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <ellipse cx="62" cy="92" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 62 92)"/>
+  <rect x="65.03" y="70" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <path d="M65.3 70C68.6 75.5 76.3 77.7 73 86.5C73 81 69.7 78.8 66.4 77.7Z" fill="#45290c"/>
+  <ellipse cx="84" cy="101" rx="4.95" ry="3.58" fill="#45290c" transform="rotate(-25 84 101)"/>
+  <rect x="87.03" y="79" width="2.75" height="22.55" rx="1.38" fill="#45290c"/>
+  <path d="M87.3 79C90.6 84.5 98.3 86.7 95 95.5C95 90 91.7 87.8 88.4 86.7Z" fill="#45290c"/>
+</svg>

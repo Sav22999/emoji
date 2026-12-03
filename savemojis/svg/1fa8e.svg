@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M14 50Q14 22 40 22H88Q114 22 114 50V58H14Z" fill="#8f5424" transform="translate(3.5 3.5)"/>
+  <path d="M14 50Q14 22 40 22H88Q114 22 114 50V58H14Z" fill="#b8763c"/>
+  <rect x="17.5" y="61.5" width="100" height="58" rx="6" fill="#8f5424"/>
+  <rect x="14" y="58" width="100" height="58" rx="6" fill="#b8763c"/>
+  <rect x="14" y="58" width="100" height="7" rx="3" fill="#7a4a1e"/>
+  <rect x="26" y="24" width="8" height="92" rx="3" fill="#ffc83a"/>
+  <rect x="94" y="24" width="8" height="92" rx="3" fill="#ffc83a"/>
+  <rect x="14" y="52" width="100" height="8" rx="3" fill="#ffc83a"/>
+  <rect x="14" y="104" width="100" height="8" rx="3" fill="#ffc83a"/>
+  <rect x="57.5" y="55.5" width="20" height="24" rx="5" fill="#ef9a1c"/>
+  <rect x="54" y="52" width="20" height="24" rx="5" fill="#ffc83a"/>
+  <circle cx="64" cy="62" r="3.5" fill="#45290c"/>
+  <rect x="62.5" y="62" width="3" height="8" rx="1.5" fill="#45290c"/>
+  <path d="M101.24 32.85Q102 31 102.76 32.85L103.6 34.91Q104.35 36.76 106.35 36.91L108.56 37.07Q110.56 37.22 109.03 38.51L107.33 39.95Q105.8 41.24 106.28 43.18L106.81 45.34Q107.29 47.28 105.59 46.23L103.7 45.05Q102 44 100.3 45.05L98.41 46.23Q96.71 47.28 97.19 45.34L97.72 43.18Q98.2 41.24 96.67 39.95L94.97 38.51Q93.44 37.22 95.44 37.07L97.65 36.91Q99.65 36.76 100.4 34.91Z" fill="#ffffff"/>
+  <ellipse cx="40" cy="32" rx="10" ry="4" fill="#ffffff" fill-opacity="0.4" transform="rotate(-15 40 32)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="92" r="30" fill="#bcd0e6"/>
+  <circle cx="61" cy="88.5" r="27" fill="#ffffff"/>
+  <circle cx="64" cy="46" r="23" fill="#bcd0e6"/>
+  <circle cx="61.5" cy="43" r="20.5" fill="#ffffff"/>
+  <rect x="34" y="20" width="56" height="6" rx="3" fill="#2b2f3a"/>
+  <rect x="42" y="2" width="40" height="22" rx="5" fill="#3a3f4c"/>
+  <rect x="42" y="15" width="40" height="5" rx="0" fill="#e0403b"/>
+  <circle cx="54" cy="40" r="3.6" fill="#2b2f3a"/>
+  <circle cx="70" cy="40" r="3.6" fill="#2b2f3a"/>
+  <path d="M62 47L82 51L62 53Z" fill="#ff8a2e"/>
+  <path d="M40 60Q62 70 86 60L86 68Q62 78 40 68Z" fill="#e0403b"/>
+  <rect x="72" y="64" width="10" height="22" rx="4" fill="#c42f38" transform="rotate(-12 77 64)"/>
+  <circle cx="62" cy="84" r="3.4" fill="#2b2f3a"/>
+  <circle cx="62" cy="98" r="3.4" fill="#2b2f3a"/>
+  <rect x="30" y="80" width="29.61" height="4" rx="2" fill="#7a5134" transform="rotate(-141.34 32 82)"/>
+  <rect x="90" y="80" width="30.08" height="4" rx="2" fill="#7a5134" transform="rotate(-32.47 92 82)"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="66.5" y="26.5" width="45.21" height="7" rx="3.5" fill="#e8403c" transform="rotate(-47.12 70 30)"/>
+  <rect x="66.5" y="26.5" width="15.94" height="7" rx="3.5" fill="#e8403c" transform="rotate(-63.43 70 30)"/>
+  <path d="M26 36H102L92 118C91 121 88 122 85 122H43C40 122 37 121 36 118Z" fill="#c8303e" transform="translate(3.5 3.5)"/>
+  <path d="M26 36H102L92 118C91 121 88 122 85 122H43C40 122 37 121 36 118Z" fill="#ff5a6a"/>
+  <rect x="20" y="28" width="92" height="14" rx="7" fill="#c8d0dc"/>
+  <rect x="18" y="26" width="92" height="14" rx="7" fill="#f2f4f8"/>
+  <rect x="32" y="62" width="64" height="26" rx="6" fill="#ffffff" fill-opacity="0.9"/>
+  <path d="M63.23 66.85Q64 65 64.77 66.85L65.88 69.51Q66.65 71.36 68.64 71.52L71.52 71.75Q73.51 71.91 71.99 73.21L69.8 75.09Q68.28 76.39 68.74 78.34L69.41 81.14Q69.88 83.09 68.17 82.05L65.71 80.54Q64 79.5 62.29 80.54L59.83 82.05Q58.12 83.09 58.59 81.14L59.26 78.34Q59.72 76.39 58.2 75.09L56.01 73.21Q54.49 71.91 56.48 71.75L59.36 71.52Q61.35 71.36 62.12 69.51Z" fill="#ffcf3a"/>
+  <ellipse cx="36" cy="58" rx="3.5" ry="16" fill="#ffffff" fill-opacity="0.5" transform="rotate(6 36 58)"/>
+</svg>

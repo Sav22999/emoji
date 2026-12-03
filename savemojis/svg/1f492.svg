@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M0 .95C-.16 .8-1 .26-1-.3C-1-.76-.62-.96-.33-.96C-.15-.96-.04-.86 0-.7C.04-.86 .15-.96 .33-.96C.62-.96 1-.76 1-.3C1 .26 .16 .8 0 .95Z" fill="#f2445f" transform="translate(64 12) rotate(0) scale(11)"/>
+  <rect x="62" y="18" width="4" height="12" rx="2" fill="#d4901c"/>
+  <path d="M46 46Q42 46 44.83 43.17L61.17 26.83Q64 24 66.83 26.83L83.17 43.17Q86 46 82 46Z" fill="#e0558c" transform="translate(3 3.5)"/>
+  <path d="M46 46Q42 46 44.83 43.17L61.17 26.83Q64 24 66.83 26.83L83.17 43.17Q86 46 82 46Z" fill="#ff8ab8"/>
+  <rect x="46" y="44" width="36" height="30" rx="3" fill="#ccd6e2"/>
+  <rect x="46" y="44" width="33" height="26.5" rx="2" fill="#f7f9fc"/>
+  <circle cx="64" cy="56" r="7" fill="#ffd23f"/>
+  <path d="M12 78Q8 78 11.01 75.37L36.99 52.63Q40 50 44 50L84 50Q88 50 91.01 52.63L116.99 75.37Q120 78 116 78Z" fill="#e0558c" transform="translate(3 3.5)"/>
+  <path d="M12 78Q8 78 11.01 75.37L36.99 52.63Q40 50 44 50L84 50Q88 50 91.01 52.63L116.99 75.37Q120 78 116 78Z" fill="#ff8ab8"/>
+  <rect x="16" y="76" width="96" height="44" rx="4" fill="#ccd6e2"/>
+  <rect x="16" y="76" width="93" height="40.5" rx="3" fill="#f7f9fc"/>
+  <path d="M52 120V100C52 93 57 88 64 88C71 88 76 93 76 100V120Z" fill="#c9861a"/>
+  <rect x="63" y="90" width="2" height="30" rx="0" fill="#a8691a"/>
+  <rect x="24" y="86" width="16" height="18" rx="8" fill="#f4a8c8"/>
+  <rect x="24" y="86" width="14.5" height="16" rx="8" fill="#ffd0e4"/>
+  <path d="M27.2 88h3.52l-4.8 13h-1.6Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="88" y="86" width="16" height="18" rx="8" fill="#f4a8c8"/>
+  <rect x="88" y="86" width="14.5" height="16" rx="8" fill="#ffd0e4"/>
+  <path d="M91.2 88h3.52l-4.8 13h-1.6Z" fill="#ffffff" fill-opacity="0.55"/>
+</svg>

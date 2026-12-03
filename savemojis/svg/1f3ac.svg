@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="13.5" y="49.5" width="108" height="70" rx="6" fill="#1c2027"/>
+  <rect x="10" y="46" width="108" height="70" rx="6" fill="#2f3540"/>
+  <rect x="10" y="46" width="108" height="18" rx="4" fill="#3f4756"/>
+  <path d="M22 46H32L24 64H14Z" fill="#ffffff"/>
+  <path d="M42 46H52L44 64H34Z" fill="#ffffff"/>
+  <path d="M62 46H72L64 64H54Z" fill="#ffffff"/>
+  <path d="M82 46H92L84 64H74Z" fill="#ffffff"/>
+  <path d="M102 46H112L104 64H94Z" fill="#ffffff"/>
+  <rect x="20" y="74" width="88" height="3" rx="1.5" fill="#9aa5b4"/>
+  <rect x="20" y="88" width="88" height="3" rx="1.5" fill="#9aa5b4"/>
+  <rect x="64" y="74" width="3" height="34" rx="1.5" fill="#9aa5b4"/>
+  <g transform="rotate(-14 12 40)"><rect x="13.5" y="25.5" width="108" height="18" rx="4" fill="#1c2027"/><rect x="10" y="22" width="108" height="18" rx="4" fill="#2f3540"/><path d="M22 22H32L24 40H14Z" fill="#ffffff"/><path d="M42 22H52L44 40H34Z" fill="#ffffff"/><path d="M62 22H72L64 40H54Z" fill="#ffffff"/><path d="M82 22H92L84 40H74Z" fill="#ffffff"/><path d="M102 22H112L104 40H94Z" fill="#ffffff"/></g>
+  <circle cx="16" cy="42" r="5" fill="#9aa5b4"/>
+</svg>

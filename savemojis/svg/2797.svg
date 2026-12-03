@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M20 53L108 53A11 11 0 0 1 108 75L20 75A11 11 0 0 1 20 53ZM52 30A12 12 0 1 1 76 30A12 12 0 1 1 52 30ZM52 98A12 12 0 1 1 76 98A12 12 0 1 1 52 98Z" fill="#384260" transform="translate(3 3)"/>
+  <path d="M20 53L108 53A11 11 0 0 1 108 75L20 75A11 11 0 0 1 20 53ZM52 30A12 12 0 1 1 76 30A12 12 0 1 1 52 30ZM52 98A12 12 0 1 1 76 98A12 12 0 1 1 52 98Z" fill="#56627f"/>
+  <ellipse cx="58" cy="26" rx="4" ry="2.5" fill="#ffffff" fill-opacity="0.5" transform="rotate(-40 58 26)"/>
+</svg>

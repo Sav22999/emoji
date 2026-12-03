@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M53.21 31.17Q64 12 74.79 31.17L107.21 88.83Q118 108 96 108L32 108Q10 108 20.79 88.83Z" fill="#dfe4ec" transform="translate(4 4)"/>
+  <path d="M53.21 31.17Q64 12 74.79 31.17L107.21 88.83Q118 108 96 108L32 108Q10 108 20.79 88.83Z" fill="#d5dce6" transform="translate(-1.6 -1.6)"/>
+  <path d="M53.21 31.17Q64 12 74.79 31.17L107.21 88.83Q118 108 96 108L32 108Q10 108 20.79 88.83Z" fill="#ffffff"/>
+  <rect x="42" y="76" width="44" height="36" rx="6" fill="#2f4a3a"/>
+  <rect x="46" y="76" width="36" height="4" rx="2" fill="#3e6050"/>
+  <circle cx="54" cy="48" r="1.6" fill="#c8d0dc"/>
+  <circle cx="72" cy="58" r="1.6" fill="#c8d0dc"/>
+  <circle cx="46" cy="66" r="1.6" fill="#c8d0dc"/>
+  <ellipse cx="48" cy="46" rx="5" ry="12" fill="#ffffff" fill-opacity="0.6" transform="rotate(30 48 46)"/>
+</svg>

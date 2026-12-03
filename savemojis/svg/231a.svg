@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="42" y="2" width="44" height="40" rx="10" fill="#323849"/>
+  <rect x="42" y="2" width="41" height="38" rx="10" fill="#4a5266"/>
+  <rect x="42" y="86" width="44" height="40" rx="10" fill="#323849"/>
+  <rect x="42" y="86" width="41" height="38" rx="10" fill="#4a5266"/>
+  <rect x="100" y="58" width="9" height="14" rx="3" fill="#a4b0bf"/>
+  <circle cx="66" cy="66" r="40" fill="#a4b0bf"/>
+  <circle cx="64" cy="63.5" r="37.5" fill="#d7dee8"/>
+  <circle cx="65" cy="64.5" r="32" fill="#dfe7f1"/>
+  <circle cx="64" cy="63.5" r="31.2" fill="#ffffff"/>
+  <circle cx="88.96" cy="63.5" r="2.65" fill="#45516a"/>
+  <circle cx="85.62" cy="75.98" r="1.56" fill="#8792a2"/>
+  <circle cx="76.48" cy="85.12" r="1.56" fill="#8792a2"/>
+  <circle cx="64" cy="88.46" r="2.65" fill="#45516a"/>
+  <circle cx="51.52" cy="85.12" r="1.56" fill="#8792a2"/>
+  <circle cx="42.38" cy="75.98" r="1.56" fill="#8792a2"/>
+  <circle cx="39.04" cy="63.5" r="2.65" fill="#45516a"/>
+  <circle cx="42.38" cy="51.02" r="1.56" fill="#8792a2"/>
+  <circle cx="51.52" cy="41.88" r="1.56" fill="#8792a2"/>
+  <circle cx="64" cy="38.54" r="2.65" fill="#45516a"/>
+  <circle cx="76.48" cy="41.88" r="1.56" fill="#8792a2"/>
+  <circle cx="85.62" cy="51.02" r="1.56" fill="#8792a2"/>
+  <rect x="61.5" y="61" width="19.97" height="4.99" rx="2.5" fill="#2b2f3a" transform="rotate(-145 64 63.5)"/>
+  <rect x="62.28" y="61.78" width="25.9" height="3.43" rx="1.72" fill="#2b2f3a" transform="rotate(-30 64 63.5)"/>
+  <circle cx="64" cy="63.5" r="3.43" fill="#f2445f"/>
+  <ellipse cx="46.8" cy="44" rx="12" ry="5.6" fill="#ffffff" fill-opacity="0.55" transform="rotate(-35 46.8 44)"/>
+</svg>

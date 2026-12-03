@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="14" y="108" width="102" height="6" rx="3" fill="#9aa6b6"/>
+  <path d="M10 104C10 116 18 116 24 116H112C120 116 122 108 116 108Z" fill="#c8d0dc"/>
+  <rect x="30" y="96" width="6" height="14" rx="2" fill="#9aa6b6"/>
+  <rect x="90" y="96" width="6" height="14" rx="2" fill="#9aa6b6"/>
+  <path d="M30 10H70C74 10 76 14 76 18V54C96 58 116 66 116 86C116 94 110 98 102 98H30C24 98 20 94 20 88V20C20 14 24 10 30 10Z" fill="#c8d0dc" transform="translate(3 3)"/>
+  <path d="M30 10H70C74 10 76 14 76 18V54C96 58 116 66 116 86C116 94 110 98 102 98H30C24 98 20 94 20 88V20C20 14 24 10 30 10Z" fill="#d5dce6" transform="translate(-1.6 -1.6)"/>
+  <path d="M30 10H70C74 10 76 14 76 18V54C96 58 116 66 116 86C116 94 110 98 102 98H30C24 98 20 94 20 88V20C20 14 24 10 30 10Z" fill="#ffffff"/>
+  <rect x="20" y="86" width="96" height="12" rx="4" fill="#4fb3f0"/>
+  <rect x="60" y="28" width="24.88" height="4" rx="2" fill="#ff6f9a" transform="rotate(16.7 62 30)"/>
+  <rect x="60" y="40" width="28.93" height="4" rx="2" fill="#ff6f9a" transform="rotate(13.92 62 42)"/>
+  <rect x="60" y="52" width="33.03" height="4" rx="2" fill="#ff6f9a" transform="rotate(11.93 62 54)"/>
+  <rect x="60" y="64" width="37.15" height="4" rx="2" fill="#ff6f9a" transform="rotate(10.43 62 66)"/>
+  <ellipse cx="32" cy="40" rx="4" ry="16" fill="#ffffff" fill-opacity="0.5"/>
+</svg>

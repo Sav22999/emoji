@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="29" cy="33.5" r="15" fill="#d26812"/>
+  <circle cx="26" cy="30" r="15" fill="#f68a28"/>
+  <circle cx="26" cy="30" r="8" fill="#fff6ec"/>
+  <circle cx="105" cy="33.5" r="15" fill="#d26812"/>
+  <circle cx="102" cy="30" r="15" fill="#f68a28"/>
+  <circle cx="102" cy="30" r="8" fill="#fff6ec"/>
+  <g transform="translate(3 3.5)"><ellipse cx="64" cy="70" rx="52" ry="44" fill="#d26812"/></g>
+  <ellipse cx="64" cy="70" rx="52" ry="44" fill="#f68a28"/>
+  <path d="M14 76C20 100 40 114 64 114C88 114 108 100 114 76C98 86 82 80 64 88C46 80 30 86 14 76Z" fill="#fff6ec"/>
+  <ellipse cx="42" cy="52" rx="10" ry="6" fill="#fff6ec" transform="rotate(-10 42 52)"/>
+  <ellipse cx="86" cy="52" rx="10" ry="6" fill="#fff6ec" transform="rotate(10 86 52)"/>
+  <path d="M56 26H72L66 46H62Z" fill="#2f2420"/>
+  <path d="M44 30L52 30L54 40Z" fill="#2f2420"/>
+  <path d="M84 30L76 30L74 40Z" fill="#2f2420"/>
+  <path d="M17 58Q17 56 18.93 56.52L30.07 59.48Q32 60 30.07 60.52L18.93 63.48Q17 64 17 62Z" fill="#2f2420"/>
+  <path d="M17 72Q17 70 18.91 70.59L28.09 73.41Q30 74 28.09 74.59L18.91 77.41Q17 78 17 76Z" fill="#2f2420"/>
+  <path d="M111 58Q111 56 109.07 56.52L97.93 59.48Q96 60 97.93 60.52L109.07 63.48Q111 64 111 62Z" fill="#2f2420"/>
+  <path d="M111 72Q111 70 109.09 70.59L99.91 73.41Q98 74 99.91 74.59L109.09 77.41Q111 78 111 76Z" fill="#2f2420"/>
+  <circle cx="54" cy="90" r="11" fill="#fff6ec"/>
+  <circle cx="74" cy="90" r="11" fill="#fff6ec"/>
+  <ellipse cx="44" cy="62" rx="5.5" ry="7.5" fill="#45290c"/>
+  <circle cx="46.2" cy="58.85" r="2.31" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="84" cy="62" rx="5.5" ry="7.5" fill="#45290c"/>
+  <circle cx="86.2" cy="58.85" r="2.31" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="64" cy="81" rx="9" ry="6.5" fill="#45290c"/>
+  <ellipse cx="61.3" cy="78.72" rx="2.88" ry="1.62" fill="#ffffff" fill-opacity="0.5"/>
+  <path d="M65.68 90.35A7.8 7.8 0 0 1 50.32 90.35A1.8 1.8 0 0 1 53.86 89.73A4.2 4.2 0 0 0 62.14 89.73A1.8 1.8 0 0 1 65.68 90.35Z" fill="#45290c"/>
+  <path d="M77.68 90.35A7.8 7.8 0 0 1 62.32 90.35A1.8 1.8 0 0 1 65.86 89.73A4.2 4.2 0 0 0 74.14 89.73A1.8 1.8 0 0 1 77.68 90.35Z" fill="#45290c"/>
+  <ellipse cx="40" cy="38" rx="11" ry="5" fill="#ffffff" fill-opacity="0.45" transform="rotate(-30 40 38)"/>
+</svg>

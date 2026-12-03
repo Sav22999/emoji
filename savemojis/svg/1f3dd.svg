@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="8" y="9" width="114" height="114" rx="18" fill="#4fb0e6"/>
+  <rect x="5" y="5" width="114" height="114" rx="18" fill="#7fd4fa"/>
+  <circle cx="100" cy="26.5" r="9" fill="#f39a1a"/>
+  <circle cx="98" cy="24" r="9" fill="#ffd23f"/>
+  <ellipse cx="94.58" cy="20.22" rx="3.24" ry="1.8" fill="#ffffff" fill-opacity="0.6" transform="rotate(-35 94.58 20.22)"/>
+  <path d="M5 70H119V101A18 18 0 0 1 101 119H23A18 18 0 0 1 5 101Z" fill="#4fb3f0"/>
+  <path d="M5 96H119V101A18 18 0 0 1 101 119H23A18 18 0 0 1 5 101Z" fill="#2c8fd6"/>
+  <path d="M18 96C26 80 46 76 64 76C82 76 102 80 110 96Z" fill="#f8d78e"/>
+  <path d="M30 96C40 88 54 86 68 86C82 86 94 90 100 96Z" fill="#e0b462" fill-opacity="0.6"/>
+  <path d="M52 84C52 56.0 58 39.199999999999996 66 28L72 32C64 40.32 60 56.0 61 84Z" fill="#a8743f"/>
+  <path d="M69 28Q60.9 14.87 40.81 17.74Q54.9 24.87 69 28Z" fill="#3fae55"/>
+  <path d="M69 28Q68.5 8.74 56 5.48Q62.5 18.74 69 28Z" fill="#3fae55"/>
+  <path d="M69 28Q82 7.88 83 3.75Q76 17.88 69 28Z" fill="#3fae55"/>
+  <path d="M69 28Q89.1 14.87 97.19 17.74Q83.1 24.87 69 28Z" fill="#3fae55"/>
+  <path d="M69 28Q63.72 24.1 46.45 36.21Q57.72 34.1 69 28Z" fill="#3fae55"/>
+  <path d="M69 28Q84.53 25.5 88.05 39Q78.53 35.5 69 28Z" fill="#3fae55"/>
+  <circle cx="66" cy="32" r="4" fill="#8c5a2b"/>
+  <circle cx="72" cy="33" r="4" fill="#8c5a2b"/>
+  <rect x="16" y="104" width="22" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="80" y="108" width="26" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.5"/>
+  <ellipse cx="30" cy="22" rx="14" ry="6" fill="#ffffff" fill-opacity="0.35" transform="rotate(-28 30 22)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="77.44" y="26.1" width="11.76" height="29" rx="2" fill="#8c3a2a"/>
+  <rect x="22" y="58" width="84" height="58" rx="4" fill="#e6cba6"/>
+  <rect x="22" y="58" width="81" height="54.5" rx="3" fill="#fff1dc"/>
+  <path d="M17.92 64Q11.92 64 16.39 60L59.53 21.4Q64 17.4 68.47 21.4L111.61 60Q116.08 64 110.08 64Z" fill="#bb3a2b" transform="translate(3 3.5)"/>
+  <path d="M17.92 64Q11.92 64 16.39 60L59.53 21.4Q64 17.4 68.47 21.4L111.61 60Q116.08 64 110.08 64Z" fill="#e8553f"/>
+  <rect x="53.08" y="84.1" width="21.84" height="28.9" rx="6.55" fill="#6a3d1c"/>
+  <rect x="53.08" y="84.1" width="19.84" height="27.9" rx="6.55" fill="#8c5326"/>
+  <circle cx="68.8" cy="100" r="2" fill="#ffd23f"/>
+  <rect x="28.72" y="69.6" width="18.48" height="16.63" rx="3" fill="#86c9ee"/>
+  <rect x="28.72" y="69.6" width="16.98" height="14.63" rx="3" fill="#c4ebff"/>
+  <path d="M32.42 71.6h4.07l-5.54 11.63h-1.85Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="77.8" y="69.6" width="18.48" height="16.63" rx="3" fill="#86c9ee"/>
+  <rect x="77.8" y="69.6" width="16.98" height="14.63" rx="3" fill="#c4ebff"/>
+  <path d="M81.5 71.6h4.07l-5.54 11.63h-1.85Z" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="6" y="114" width="116" height="8" rx="4" fill="#6fd06a"/>
+</svg>
