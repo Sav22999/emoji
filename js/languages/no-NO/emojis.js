@@ -18304,9 +18304,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Hårete vesen',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

@@ -17935,9 +17935,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Dlakavo stvorenje',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

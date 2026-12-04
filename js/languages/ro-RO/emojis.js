@@ -21766,9 +21766,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Creatură păroasă',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

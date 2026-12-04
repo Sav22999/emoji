@@ -22666,9 +22666,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'كائن مشعر',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

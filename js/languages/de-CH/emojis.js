@@ -19394,9 +19394,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Haariges Wesen',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

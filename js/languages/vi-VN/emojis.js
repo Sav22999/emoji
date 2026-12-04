@@ -17001,9 +17001,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Sinh vật nhiều lông',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

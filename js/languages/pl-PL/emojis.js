@@ -20380,9 +20380,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Włochate stworzenie',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

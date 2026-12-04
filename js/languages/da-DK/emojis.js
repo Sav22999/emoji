@@ -17919,9 +17919,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Behåret væsen',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

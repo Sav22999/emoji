@@ -20871,9 +20871,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Harige skepsel',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

@@ -19428,9 +19428,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'جانور پشمالو',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

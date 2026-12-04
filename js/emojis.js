@@ -1883,7 +1883,7 @@ emojis_language[lang][13] = {
     "🪗": ["Accordion", ":accordion:", "box", "concertina", "instrument", "music", "squeeze", "squeezebox"],
     "🪘": ["Long Drum", ":long_drum:", "beat", "conga", "drum", "instrument", "long", "rhythm"],
     "🪉": ["Harp", ":harp:", "cupid", "instrument", "love", "music", "orchestra"],
-    "🫈": ["Harp", ":harp:", "Music", "Instrument", "bigfoot", "cryptid", "forest", "giant", "hairy", "sasquatch", "woodwose", "yeti"],
+    "🫈": ["Hairy Creature", ":hairy_creature:", "bigfoot", "cryptid", "forest", "giant", "hairy", "sasquatch", "woodwose", "yeti"],
     "🎨": ["Artist Palette", ":artist_palette:", "Art", "Painting", "artist", "artsy", "arty", "colorful", "creative", "entertainment", "museum", "painter", "palette"],
     "🧩": ["Puzzle Piece", ":puzzle_piece:", "Jigsaw Puzzle Piece", ":green:", "clue", "interlocking", "jigsaw", "piece", "puzzle"],
     "🎲": ["Game Die", ":game_die:", "Dice", ":white:", "die", "entertainment", "game"],

@@ -20225,9 +20225,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Criatura peluda',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

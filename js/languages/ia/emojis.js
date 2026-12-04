@@ -12052,10 +12052,8 @@ emojis_language[lang][13] = {
         'orchestra'
     ],
     '🫈': [
-        'Harp',
-        ':harp:',
-        'Music',
-        'Instrument',
+        'Hairy Creature',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

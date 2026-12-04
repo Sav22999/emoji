@@ -18733,9 +18733,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         '毛むくじゃらの生物',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',

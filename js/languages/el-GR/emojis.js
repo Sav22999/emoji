@@ -19727,9 +19727,7 @@ emojis_language[lang][13] = {
     ],
     '🫈': [
         'Τριχωτό πλάσμα',
-        ':harp:',
-        'Music',
-        'Instrument',
+        ':hairy_creature:',
         'bigfoot',
         'cryptid',
         'forest',
