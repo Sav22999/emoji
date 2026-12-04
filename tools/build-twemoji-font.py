@@ -324,7 +324,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('twemoji')
     ap.add_argument('emoji_test', nargs='?')
-    ap.add_argument('-o', '--output', default=os.path.join(os.path.dirname(__file__), '..', 'font', 'twemoji.ttf'))
+    ap.add_argument('-o', '--output', default=os.path.join(os.path.dirname(__file__), '..', 'font', 'twemoji.woff2'))
     ap.add_argument('--version', default='')
     args = ap.parse_args()
 
@@ -472,6 +472,8 @@ def main():
     addOpenTypeFeaturesFromString(fb.font, fea)
 
     out = os.path.abspath(args.output)
+    if out.endswith('.woff2'):
+        fb.font.flavor = 'woff2'          # the add-on ships WOFF2 (needs the brotli module)
     fb.save(out)
     log(f'  saved {out} ({os.path.getsize(out) // 1024} KB)')
     if notes:

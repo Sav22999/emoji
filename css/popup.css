@@ -17,10 +17,10 @@
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 @font-face { font-family: 'savemojis-color'; src: url('../font/savemojis-color.woff2') format('woff2'); font-display: block; }
-@font-face { font-family: 'twemoji'; src: url('../font/twemoji.ttf'); font-display: block; }
-@font-face { font-family: 'notocoloremoji'; src: url('../font/notocoloremoji.ttf'); font-display: block; }
-@font-face { font-family: 'openmoji-color'; src: url('../font/openmojicolor.ttf'); font-display: block; }
-@font-face { font-family: 'openmoji-black'; src: url('../font/openmojiblack.ttf'); font-display: block; }
+@font-face { font-family: 'twemoji'; src: url('../font/twemoji.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'notocoloremoji'; src: url('../font/notocoloremoji.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'openmoji-color'; src: url('../font/openmojicolor.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: 'openmoji-black'; src: url('../font/openmojiblack.woff2') format('woff2'); font-display: block; }
 
 /* ---------- tokens ---------- */
 
