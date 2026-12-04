@@ -95,7 +95,8 @@ function updateTabs() {
         tab.hidden = (id === 'results' && state.tab !== 'results') || (id === 'recent' && !state.mostUsed.length && state.tab !== 'recent');
         const on = id === state.tab;
         tab.setAttribute('aria-selected', on ? 'true' : 'false');
-        tab.tabIndex = on ? 0 : -1;
+        // every tab is in the Tab order: Tab goes through them all, then on to the emojis
+        tab.tabIndex = 0;
     });
     $('edit').hidden = state.tab !== 'recent' || !state.mostUsed.length;
     $('grid').setAttribute('aria-labelledby', 'tab-' + state.tab);
@@ -774,11 +775,15 @@ async function afterOpen() {
     if (review >= 0) review++;
     await storage.set({'opened-addon': c.opened, 'review-addon': review});
 
-    // what's new: once per version, when there are notes for it
-    const notes = typeof window.releaseNotes === 'function' ? window.releaseNotes(platform.version) : '';
-    if (notes && c.releaseNotes !== platform.version) {
-        return showMessage(t('label-release-notes') + ' · Emoji ' + platform.version, notes, [
-            {label: t('button-hide'), primary: true, action: () => storage.set({release_notes: platform.version})},
+    // what's new: once per version, when there are notes for it; a fix release without notes of its own
+    // (4.0.0.1) shows those of its version (4.0), unless they were already seen
+    const notesOf = (v) => (typeof window.releaseNotes === 'function' ? window.releaseNotes(v) : '');
+    let notesVersion = platform.version;
+    if (!notesOf(notesVersion)) notesVersion = platform.version.split('.').slice(0, 2).join('.');
+    const notes = notesOf(notesVersion);
+    if (notes && c.releaseNotes !== notesVersion) {
+        return showMessage(t('label-release-notes') + ' · Emoji ' + notesVersion, notes, [
+            {label: t('button-hide'), primary: true, action: () => storage.set({release_notes: notesVersion})},
         ], true);
     }
     const milestones = [1000, 100000, 1000000, 10000000];
