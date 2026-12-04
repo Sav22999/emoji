@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<style>g{transform-box:view-box}.bolt{transform-origin:68px 70px;animation:zap 1.2s ease-out infinite}@keyframes zap{0%,60%,100%{transform:translate(0,0) scale(1);opacity:1}8%{transform:translate(-2px,1px) scale(1.04)}16%{transform:translate(2px,-1px) scale(1)}24%{transform:translate(0,0)}36%{opacity:1}40%{opacity:.35}44%{opacity:1}48%{opacity:.5}52%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="bolt"><path d="M10-50L-26 6H-2L-12 50L28-12H4L18-50Z" fill="#f09a1a" transform="translate(67 67.5) scale(1.12)" /><path d="M10-50L-26 6H-2L-12 50L28-12H4L18-50Z" fill="#ffd23f" transform="translate(64 64) scale(1.12)" /><ellipse cx="56" cy="38" rx="4" ry="10" fill="#ffffff" fill-opacity="0.5" transform="rotate(30 56 38)" /></g>
+</svg>
