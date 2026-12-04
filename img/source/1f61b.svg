@@ -7,8 +7,9 @@
   <circle cx="46.4" cy="50.04" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
   <ellipse cx="84" cy="54" rx="7" ry="9.5" fill="#45290c"/>
   <circle cx="86.4" cy="50.04" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
-  <rect x="54" y="80" width="20" height="24" rx="10" fill="#c43d55"/>
-  <rect x="55" y="79" width="18" height="22" rx="9" fill="#ec5a6e"/>
-  <rect x="62.7" y="84" width="2.6" height="11" rx="1.3" fill="#c43d55"/>
-  <path d="M82.8 81.01A29.25 29.25 0 0 1 45.2 81.01A3.25 3.25 0 0 1 49.38 76.03A22.75 22.75 0 0 0 78.62 76.03A3.25 3.25 0 0 1 82.8 81.01Z" fill="#45290c"/>
+  <path d="M36 80Q64 82 92 80C90 94 78.0 99 64 99C50.0 99 38 94 36 80Z" fill="#7a3510"/>
+  <path d="M52.6 89.6C51.2 99.2 51.2 103.6 51.2 107.6A14 14 0 0 0 79.2 107.6C79.2 103.6 79.2 99.2 77.8 89.6Z" fill="#c43d55"/>
+  <path d="M51.4 88C50 97.6 50 102 50 106A14 14 0 0 0 78 106C78 102 78 97.6 76.6 88Z" fill="#ec5a6e"/>
+  <rect x="62.7" y="90" width="2.6" height="16" rx="1.3" fill="#c43d55"/>
+  <ellipse cx="57" cy="107.84" rx="2.8" ry="4.48" fill="#ffffff" fill-opacity="0.4" transform="rotate(14 57 107.84)"/>
 </svg>

@@ -85,7 +85,7 @@ Also, you can translate the extension (and the emojis description as well) on [C
 
 See folder <code>screenshots</code> to see screenshots also of the older versions.
 
-<img src="screenshots/4.0.0.3/1.png" width="400px" alt="Emoji 4.0.0.3: search and the smileys"></img> <img src="screenshots/4.0.0.3/2.png" width="400px" alt="Emoji 4.0.0.3 with the dark theme"></img> <img src="screenshots/4.0.0.3/3.png" width="400px" alt="Emoji 4.0.0.3: choosing a skin tone"></img> <img src="screenshots/4.0.0.3/4.png" width="400px" alt="Emoji 4.0.0.3: the settings"></img>
+<img src="screenshots/4.0.0.4/1.png" width="400px" alt="Emoji 4.0.0.4: search and the smileys"></img> <img src="screenshots/4.0.0.4/2.png" width="400px" alt="Emoji 4.0.0.4 with the dark theme"></img> <img src="screenshots/4.0.0.4/3.png" width="400px" alt="Emoji 4.0.0.4: choosing a skin tone"></img> <img src="screenshots/4.0.0.4/4.png" width="400px" alt="Emoji 4.0.0.4: the settings"></img>
 
 ## License
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2FSav22999%2Femoji.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2FSav22999%2Femoji?ref=badge_large)

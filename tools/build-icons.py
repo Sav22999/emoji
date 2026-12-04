@@ -47,13 +47,20 @@ def ringed(color):
 
 
 def mono(color):
-    """The face in one colour: the outline, the eyes, the smile and the tongue."""
-    s = inner(FACE)
-    keep = [l for l in s.splitlines() if 'fill="#45290c"' in l]
-    keep = [re.sub(r'fill="#[0-9a-f]+"', f'fill="{color}"', l.strip()) for l in keep]
+    """The face in one colour: the outline, the eyes, the open mouth and the tongue (a gap between them, the groove
+    cut out of the tongue)."""
+    lines = [l.strip() for l in inner(FACE).splitlines()]
+    d = lambda fill: re.search(r'd="([^"]+)"', next(l for l in lines if l.startswith('<path') and f'fill="{fill}"' in l)).group(1)
+    eyes = [re.sub(r'fill="#[0-9a-f]+"', f'fill="{color}"', l) for l in lines if 'fill="#45290c"' in l]
+    mouth, tongue = d('#7a3510'), d('#ec5a6e')
+    groove = re.search(r'<rect [^>]*fill="#c43d55"/>', inner(FACE)).group(0).replace('fill="#c43d55"', 'fill="#000"')
     ring = (f'<path d="M64 6A58 58 0 1 1 63.99 6ZM64 14A50 50 0 1 0 64.01 14Z" fill="{color}" fill-rule="evenodd"/>')
-    tongue = f'<rect x="55" y="79" width="18" height="22" rx="9" fill="{color}"/>'
-    return svg('\n  '.join([ring] + keep + [tongue]))
+    masks = ('<defs><mask id="gap"><rect width="128" height="128" fill="#fff"/>'
+             f'<path d="{tongue}" fill="#000" stroke="#000" stroke-width="7"/></mask>'
+             f'<mask id="groove"><rect width="128" height="128" fill="#fff"/>{groove}</mask></defs>')
+    face = eyes + [f'<path d="{mouth}" fill="{color}" mask="url(#gap)"/>', f'<path d="{tongue}" fill="{color}" mask="url(#groove)"/>']
+    # a little smaller and higher, so the tongue does not touch the ring
+    return svg('\n  '.join([masks, ring, '<g transform="translate(64 60) scale(.88) translate(-64 -64)">'] + face + ['</g>']))
 
 
 def render(svg_text, out, size):
