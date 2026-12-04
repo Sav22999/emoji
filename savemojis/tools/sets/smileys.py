@@ -511,12 +511,12 @@ FACES = {
     '1f619': lambda: face() + eyes_happy(56) + mouth_kiss(),
     '1f972': lambda: face() + eyes_happy(56) + mouth_small_smile(66, 22) + tear(30, 76, 9),
     # --- tongue
-    '1f60b': lambda: face() + eyes_happy(56) + mouth_tongue(82, 12) + blush(),
-    '1f61b': lambda: face() + eyes_open() + mouth_tongue(82, 0),
-    '1f61c': lambda: face() + eyes_wink() + mouth_tongue(82, 6),
-    '1f92a': lambda: face() + eyes_uneven(52) + rotated(mouth_open_tongue(76, 24, 24), -12),
-    '1f61d': lambda: face() + eyes_laugh() + mouth_open_tongue(74, 26, 28),
-    '1f911': lambda: face() + eyes_dollar() + mouth_open_tongue(74, 24, 26, ('#4cc46e', '#24873f')),
+    '1f60b': lambda: face() + eyes_happy(56) + mouth_lick(82) + blush(),
+    '1f61b': lambda: face() + eyes_open() + mouth_tongue(80),
+    '1f61c': lambda: face() + eyes_wink() + mouth_tongue(80, 6),
+    '1f92a': lambda: face() + eyes_uneven(52) + rotated(mouth_open_tongue(74, 24, 26), -12),
+    '1f61d': lambda: face() + eyes_laugh() + mouth_open_tongue(72, 26, 28),
+    '1f911': lambda: face() + eyes_dollar() + mouth_open_tongue(72, 24, 26, ('#4cc46e', '#24873f'), mark='#1d7a3b'),
     # --- hands
     '1f917': hugging,
     '1f92d': hand_over_mouth,

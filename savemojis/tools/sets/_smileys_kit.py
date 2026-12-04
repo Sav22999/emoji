@@ -219,19 +219,57 @@ def mouth_kiss(y=86, x=66):
     return [band(x - 2, y - 5, 5.5, 6, 250, 470, INK), band(x - 2, y + 5.5, 5.5, 6, 250, 470, INK)]
 
 
-def mouth_tongue(y=82, side=0, wide=26):
-    """A smile with the tongue out (side = offset of the tongue)."""
-    tx = 64 + side
-    return [rect(tx - 10, y - 2, 20, 24, 10, '#c43d55'), rect(tx - 9, y - 3, 18, 22, 9, TONGUE), rect(tx - 1.3, y + 2, 2.6, 11, 1.3, '#c43d55'),
-            band(64, y - wide * .9, wide, 6.5, 50, 130, INK)]
+TONGUE_DARK = '#c43d55'
 
 
-def mouth_open_tongue(y=78, h=24, half=24, tongue=(TONGUE, '#c43d55')):
-    """An open D mouth with the tongue hanging out."""
+def tongue_out(cx, top, w=28, h=32, rotate=0, colors=(TONGUE, TONGUE_DARK), groove=True):
+    """A tongue out of the mouth: flat where it leaves the mouth (top, under the lip), round and a little wider at
+    the tip; a darker edge at the bottom right, the groove in the middle, a light. rotate turns it round its top."""
+    fill, dark = colors
+    r = w / 2
+
+    def shape(dx, dy):
+        l, rr = cx - r * .9 + dx, cx + r * .9 + dx
+        L, R = cx - r + dx, cx + r + dx
+        y0, y1 = top + dy, top + h - r + dy
+        return (f'M{num(l)} {num(y0)}C{num(L)} {num(y0 + h * .3)} {num(L)} {num(y1 - 4)} {num(L)} {num(y1)}'
+                f'A{num(r)} {num(r)} 0 0 0 {num(R)} {num(y1)}C{num(R)} {num(y1 - 4)} {num(R)} {num(y0 + h * .3)} {num(rr)} {num(y0)}Z')
+    parts = [path(shape(1.2, 1.6), dark), path(shape(0, 0), fill)]
+    if groove:
+        parts.append(rect(cx - 1.3, top + 2, 2.6, h * .5, 1.3, dark))
+    parts.append(ellipse(cx - r * .5, top + h * .62, r * .2, r * .32, WHITE, .4, 14))
+    return [g(parts, f'rotate({num(rotate)} {num(cx)} {num(top)})')] if rotate else parts
+
+
+def dollar_mark(x, y, s, fill):
+    """A $ (two arcs and the bar through them), like the eyes of 🤑."""
+    return [band(x, y - s * .82, s, s * .76, 100, 340, fill), band(x, y + s * .82, s, s * .76, 280, 520, fill),
+            rect(x - s * .33, y - s * 2.7, s * .66, s * 5.4, s * .33, fill)]
+
+
+def mouth_tongue(y=80, side=0, half=28, colors=(TONGUE, TONGUE_DARK)):
+    """😛 😜: a wide dark mouth, a big tongue hanging out over the lower lip (side = offset of the tongue)."""
     l, r = 64 - half, 64 + half
-    TONGUE_, DARK = tongue
-    return [path(f'M{l} {y}Q64 {y - 3} {r} {y}C{r - 2} {y + h - 4} {64 + half * .45} {y + h} 64 {y + h}C{64 - half * .45} {y + h} {l + 2} {y + h - 4} {l} {y}Z', MOUTH),
-            rect(52, y + h * .45, 24, 24, 12, DARK), rect(53, y + h * .45 - 1, 22, 23, 11, TONGUE_), rect(62.7, y + h * .6, 2.6, 11, 1.3, DARK)]
+    mouth = path(f'M{l} {y}Q64 {y + 2} {r} {y}C{r - 2} {y + 14} {64 + half * .5} {y + 19} 64 {y + 19}'
+                 f'C{64 - half * .5} {y + 19} {l + 2} {y + 14} {l} {y}Z', MOUTH)
+    return [mouth] + tongue_out(64 + side, y + 8, 28, 32, colors=colors)
+
+
+def mouth_lick(y=82):
+    """😋: a smile, the tongue licking at its right corner."""
+    return tongue_out(80, y - 5, 19, 21, rotate=-40) + [band(64, y - 23.4, 26, 6.5, 50, 130, INK)]
+
+
+def mouth_open_tongue(y=74, h=26, half=26, colors=(TONGUE, TONGUE_DARK), mark=None):
+    """😝 🤪 🤑: the D mouth wide open, a big tongue hanging out of it (mark: the colour of a $ on it)."""
+    l, r = 64 - half, 64 + half
+    mouth = path(f'M{l} {y}Q64 {y - 3} {r} {y}C{r - 2} {y + h - 4} {64 + half * .45} {y + h} 64 {y + h}'
+                 f'C{64 - half * .45} {y + h} {l + 2} {y + h - 4} {l} {y}Z', MOUTH)
+    top = y + h * .42
+    out = [mouth] + tongue_out(64, top, 28, 34, colors=colors, groove=mark is None)
+    if mark:
+        out += dollar_mark(64, top + 19, 4.2, mark)
+    return out
 
 
 def mouth_open_frown(y=84, half=20, h=20):

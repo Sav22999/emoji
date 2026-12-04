@@ -5,8 +5,9 @@
   <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
   <rect x="32" y="42" width="25.24" height="6" rx="3" fill="#45290c" transform="rotate(27.9 35 45)"/><rect x="49" y="51" width="25.24" height="6" rx="3" fill="#45290c" transform="rotate(152.1 52 54)"/>
   <rect x="90" y="42" width="25.24" height="6" rx="3" fill="#45290c" transform="rotate(152.1 93 45)"/><rect x="73" y="51" width="25.24" height="6" rx="3" fill="#45290c" transform="rotate(27.9 76 54)"/>
-  <path d="M36 74Q64 71 92 74C90 96 76.6 100 64 100C51.4 100 38 96 36 74Z" fill="#7a3510"/>
-  <rect x="52" y="85.7" width="24" height="24" rx="12" fill="#c43d55"/>
-  <rect x="53" y="84.7" width="22" height="23" rx="11" fill="#ec5a6e"/>
-  <rect x="62.7" y="89.6" width="2.6" height="11" rx="1.3" fill="#c43d55"/>
+  <path d="M36 72Q64 69 92 72C90 94 76.6 98 64 98C51.4 98 38 94 36 72Z" fill="#7a3510"/>
+  <path d="M52.6 84.52C51.2 94.72 51.2 100.52 51.2 104.52A14 14 0 0 0 79.2 104.52C79.2 100.52 79.2 94.72 77.8 84.52Z" fill="#c43d55"/>
+  <path d="M51.4 82.92C50 93.12 50 98.92 50 102.92A14 14 0 0 0 78 102.92C78 98.92 78 93.12 76.6 82.92Z" fill="#ec5a6e"/>
+  <rect x="62.7" y="84.92" width="2.6" height="17" rx="1.3" fill="#c43d55"/>
+  <ellipse cx="57" cy="104" rx="2.8" ry="4.48" fill="#ffffff" fill-opacity="0.4" transform="rotate(14 57 104)"/>
 </svg>

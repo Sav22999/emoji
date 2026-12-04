@@ -5,9 +5,7 @@
   <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
   <path d="M32.72 51.9A12 12 0 0 1 55.28 51.9A3 3 0 0 1 49.64 53.95A6 6 0 0 0 38.36 53.95A3 3 0 0 1 32.72 51.9Z" fill="#45290c"/>
   <path d="M72.72 51.9A12 12 0 0 1 95.28 51.9A3 3 0 0 1 89.64 53.95A6 6 0 0 0 78.36 53.95A3 3 0 0 1 72.72 51.9Z" fill="#45290c"/>
-  <rect x="66" y="80" width="20" height="24" rx="10" fill="#c43d55"/>
-  <rect x="67" y="79" width="18" height="22" rx="9" fill="#ec5a6e"/>
-  <rect x="74.7" y="84" width="2.6" height="11" rx="1.3" fill="#c43d55"/>
+  <g transform="rotate(-40 80 77)"><path d="M72.65 78.6C71.7 84.9 71.7 86.1 71.7 90.1A9.5 9.5 0 0 0 90.7 90.1C90.7 86.1 90.7 84.9 89.75 78.6Z" fill="#c43d55"/><path d="M71.45 77C70.5 83.3 70.5 84.5 70.5 88.5A9.5 9.5 0 0 0 89.5 88.5C89.5 84.5 89.5 83.3 88.55 77Z" fill="#ec5a6e"/><rect x="78.7" y="79" width="2.6" height="10.5" rx="1.3" fill="#c43d55"/><ellipse cx="75.25" cy="90.02" rx="1.9" ry="3.04" fill="#ffffff" fill-opacity="0.4" transform="rotate(14 75.25 90.02)"/></g>
   <path d="M82.8 81.01A29.25 29.25 0 0 1 45.2 81.01A3.25 3.25 0 0 1 49.38 76.03A22.75 22.75 0 0 0 78.62 76.03A3.25 3.25 0 0 1 82.8 81.01Z" fill="#45290c"/>
   <ellipse cx="30" cy="74" rx="9" ry="5.5" fill="#ff6f7f" fill-opacity="0.45"/>
   <ellipse cx="98" cy="74" rx="9" ry="5.5" fill="#ff6f7f" fill-opacity="0.45"/>
