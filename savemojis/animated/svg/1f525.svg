@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<style>g{transform-box:view-box}.fa{transform-origin:64px 124px;animation:flickA .6s ease-in-out infinite}.fb{transform-origin:64px 124px;animation:flickB .4s ease-in-out infinite}.fc{transform-origin:64px 124px;animation:flickC .3s ease-in-out infinite}@keyframes flickA{0%,100%{transform:scale(1,1) skewX(0)}50%{transform:scale(.97,1.03) skewX(-2deg)}}@keyframes flickB{0%,100%{transform:scale(1,1) skewX(0)}50%{transform:scale(1.04,.95) skewX(3deg)}}@keyframes flickC{0%,100%{transform:scale(1,1) skewX(0)}50%{transform:scale(.92,1.08) skewX(-4deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="fa"><path d="M64 124C34 124 16 104 16 78C16 54 34 42 38 18C50 30 54 42 54 50C60 38 64 22 60 4C84 18 112 44 112 80C112 106 94 124 64 124Z" fill="#f05a2a" /><ellipse cx="36" cy="70" rx="6" ry="12" fill="#ffffff" fill-opacity="0.35" transform="rotate(20 36 70)" /></g>
+<g class="fb"><path d="M64 124C44 124 34 110 34 94C34 78 46 70 50 56C56 66 58 74 58 80C64 72 70 62 70 50C86 62 96 78 96 96C96 112 84 124 64 124Z" fill="#ff9a2e" /></g>
+<g class="fc"><path d="M64 124C54 124 48 116 48 106C48 96 56 90 60 82C64 90 66 94 66 98C70 94 72 90 74 86C80 94 82 100 82 108C82 118 74 124 64 124Z" fill="#ffd84d" /></g>
+</svg>
