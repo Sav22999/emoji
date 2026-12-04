@@ -1991,7 +1991,7 @@ emojis_language[lang][13] = {
     "🪮": ["Hair Pick", ":hair_pick:", "Black culture", "Black pride", ":black:", "Afro", "comb", "groom", "hair", "pick"],
     "🪈": ["Flute", ":flute:", "Plastic flute", "Metal plute", "Bamboo flute", "Musical instrument", ":brown:", "band", "fife", "flautist", "instrument", "marching", "music", "orchestra", "piccolo", "pipe", "recorder", "woodwind"],
     "🪇": ["Maracas", ":maracas:", "cha", "dance", "instrument", "music", "party", "percussion", "rattle", "shake", "shaker"],
-    "🪏": ["Wampum Belt", ":wampum_belt:", "Indigenous people", "Iroquois", "Native Americans", "Wampum", "bury", "dig", "garden", "hole", "plant", "scoop", "shovel", "snow", "spade"],
+    "🪏": ["Shovel", ":shovel:", "bury", "dig", "garden", "hole", "plant", "scoop", "shovel", "snow", "spade"],
     "🧨": ["Firecracker", ":firecracker:", "Party", "dynamite", "explosive", "fire", "fireworks", "light", "pop", "popping", "spark"],
     "🧧": ["Red Envelope", ":red_envelope:", "Gift", "envelope", "good", "hóngbāo", "lai", "luck", "money", "red", "see"],
     "📣": ["Megaphone", ":megaphone:", "Announcement", "cheering", "sound"],

@@ -12836,12 +12836,8 @@ emojis_language[lang][13] = {
         ':maracas:'
     ],
     '🪏': [
-        'Wampum Belt',
-        ':wampum_belt:',
-        'Indigenous people',
-        'Iroquois',
-        'Native Americans',
-        'Wampum',
+        'Shovel',
+        ':shovel:',
         'bury',
         'dig',
         'garden',

@@ -22403,11 +22403,7 @@ emojis_language[lang][13] = {
     ],
     '🪏': [
         'Graaf',
-        ':wampum_belt:',
-        'Indigenous people',
-        'Iroquois',
-        'Native Americans',
-        'Wampum',
+        ':shovel:',
         'bury',
         'dig',
         'garden',

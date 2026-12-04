@@ -19492,11 +19492,7 @@ emojis_language[lang][13] = {
     ],
     '🪏': [
         'מעדר',
-        ':wampum_belt:',
-        'Indigenous people',
-        'Iroquois',
-        'Native Americans',
-        'Wampum',
+        ':shovel:',
         'bury',
         'dig',
         'garden',

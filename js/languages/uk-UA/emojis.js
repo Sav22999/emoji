@@ -21485,11 +21485,7 @@ emojis_language[lang][13] = {
     ],
     '🪏': [
         'Лопата',
-        ':wampum_belt:',
-        'Indigenous people',
-        'Iroquois',
-        'Native Americans',
-        'Wampum',
+        ':shovel:',
         'bury',
         'dig',
         'garden',
