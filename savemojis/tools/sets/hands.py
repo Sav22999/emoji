@@ -61,7 +61,7 @@ def pushing(t, mirror):
 
 def pinched_hand(t):
     marks = [dash(14, 34, 14, 50, 5), dash(8, 40, 8, 46, 5), dash(114, 34, 114, 50, 5), dash(120, 40, 120, 46, 5)]
-    return draw(t, C.pinched(), box=(24, 8, 104, 120)) + marks
+    return draw(t, C.pinched(), S(1.12, 1), box=(24, 8, 104, 120)) + marks
 
 
 def heart_above(cx, cy, s=15):

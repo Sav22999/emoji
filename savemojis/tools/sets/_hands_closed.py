@@ -210,17 +210,23 @@ def at_viewer():
 
 
 def pinched():
-    """🤌 all the fingertips together, pointing up: a bud of fingers, the thumb in front."""
+    """🤌 the palm toward us, the wrist down at the left: the four fingers curl up and the thumb rises from the palm,
+    all the tips bunched together at the top; between thumb and index an open gap."""
     h = Hand()
-    pts = [(-14, 50, .9), (-19, 36), (-28, 22), (-34, 4), (-32, -16), (-24, -34), (-15, -48), (-11, -54, 1.1),
-           (-7, -53.5, .5), (-4.5, -59, 1.1), (0, -61), (3.5, -56.5, .5), (7, -55.5, 1.1), (9.5, -51), (16, -40), (26, -24),
-           (32, -6), (31, 12), (24, 28), (17, 38), (14, 50, .9), (0, 52)]
-    h.body = [smooth(pts)]
-    h.lines([(-7, -53.5), (-14, -30), (-19, -6)], [(3.5, -56.5), (3, -32), (2, -8)], [(9.5, -51), (16, -30), (20, -8)],
-            ends=(.15, .5), w=3)
-    th = finger((-24, 18), (-10, -44), 17, 12.5, -3, at=(.4, .72))
-    h.piece([(-33, 8, .8)] + th + [(-16, 26, .8)], th[2:] + [(-17, 22)])
-    h.shine = (8, -8, 22)
+    pts = [(-26, 66, .8), (-48, 50), (-46, 26), (-36, 6), (-24, -16), (-12, -36), (-3, -52), (4, -60), (9, -66, 1.1),
+           (14, -67), (17, -64, .5), (21, -68, 1.1), (27, -66), (30, -61, .5), (34, -57, 1.1), (38, -38), (41, -16), (40, 8),
+           (33, 30), (18, 48), (2, 60), (-12, 68, .8)]
+    gap = [(7, -46, .5), (15, -32), (17, -12), (10, 0), (0, -4), (-3, -16, .7)]
+    h.body = [smooth(pts), smooth(gap)]
+    h.holes = (1,)
+    # the fingers: the index curls down into the palm, the others behind it, all up to the same tips
+    h.lines([(15, -36), (20, -22), (19, -2), (10, 12)], [(17, -64), (28, -42), (32, -18), (30, 4)],
+            [(30, -61), (35, -44), (37, -24)], ends=(.1, .5), w=2.6)
+    th = finger((-30, 24), (4, -56), 22, 13, 5, at=(.35, .72))
+    h.piece([(-44, 32, .8)] + th + [(-16, 22, .8)], th[3:] + [(-16, 20)], ends=(.1, .4))
+    h.add('nail', ellipse_contour(0, -49, 3.2, 4.6, 38))
+    h.lines([(-34, 46), (-16, 40), (4, 26)], ends=(.5, .5), w=2.2)
+    h.shine = (30, 6, 16)
     return h
 
 

@@ -270,6 +270,20 @@ def mouth_yawn(y=92):
 
 # ---------------------------------------------------------------- extras
 
+def tear_flying(x, y, s, rotate):
+    """A tear thrown off the face: like tear(), with the light turned along with the drop."""
+    a = math.radians(rotate)
+    hx, hy = -s * .25, s * .15
+    lx, ly = hx * math.cos(a) - hy * math.sin(a), hx * math.sin(a) + hy * math.cos(a)
+    return [drop(x + 1, y + 1.5, s, TEAR_SHADE, rotate=rotate), drop(x, y, s, TEAR, rotate=rotate),
+            ellipse(x + lx, y + ly, s * .16, s * .26, WHITE, .65, rotate)]
+
+
+def joy_tears(s=14, y=70, dx=14):
+    """😂 🤣: the tears fly out of the eyes, the round part out over the edge of the face, the point back toward the eye."""
+    return tear_flying(dx, y, s, 52) + tear_flying(127 - dx, y, s, -52)
+
+
 def sweat(x=96, y=30, s=11, rotate=20):
     return tear(x, y, s, rotate)
 
