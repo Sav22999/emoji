@@ -8,10 +8,10 @@
   <path d="M31 70Q64 67 97 70C95 100 78.85 104 64 104C49.15 104 33 100 31 70Z" fill="#7a3510"/>
   <path d="M32.5 70.5Q64 67.5 95.5 70.5Q94.5 79 92.5 81L35.5 81Q33.5 79 32.5 70.5Z" fill="#ffffff"/>
   <ellipse cx="64" cy="97" rx="16.5" ry="6.5" fill="#ec5a6e"/>
-  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(17 67.5) rotate(-30) scale(11)"/>
-  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(16 66) rotate(-30) scale(11)"/>
-  <ellipse cx="13.25" cy="67.65" rx="1.76" ry="2.86" fill="#ffffff" fill-opacity="0.65" transform="rotate(-30 13.25 67.65)"/>
-  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(113 67.5) rotate(30) scale(11)"/>
-  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(112 66) rotate(30) scale(11)"/>
-  <ellipse cx="109.25" cy="67.65" rx="1.76" ry="2.86" fill="#ffffff" fill-opacity="0.65" transform="rotate(30 109.25 67.65)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(15 71.5) rotate(52) scale(14)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(14 70) rotate(52) scale(14)"/>
+  <ellipse cx="10.19" cy="68.53" rx="2.24" ry="3.64" fill="#ffffff" fill-opacity="0.65" transform="rotate(52 10.19 68.53)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(114 71.5) rotate(-52) scale(14)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(113 70) rotate(-52) scale(14)"/>
+  <ellipse cx="112.5" cy="74.05" rx="2.24" ry="3.64" fill="#ffffff" fill-opacity="0.65" transform="rotate(-52 112.5 74.05)"/>
 </svg>
