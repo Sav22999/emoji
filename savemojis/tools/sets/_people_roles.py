@@ -4,8 +4,11 @@ SINGLE maps a key (the emoji code point, or the role code after 🧑/👨/👩) 
 gender is 'n', 'm', 'w' or None (the emoji's own default).
 """
 
+import re
+
 from kit import *  # noqa: F401,F403
 from sets._people_engine import *  # noqa: F401,F403
+from sets._people_hands import sleeve, arm_hand, open_hand, index_up, covering, wrist_at, hand_skin, palm_hand
 
 SINGLE = {}
 
@@ -125,42 +128,49 @@ def _cl(gender, cloth=None):
 @reg('1f64b')
 @gendered
 def raising_hand(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    return bust(tone, gd, face='grin', front=arm([(102, 104), (114, 72), (110, 30)], cl, sk, 14, 0) + hand(110, 24, 10, sk, -90))
+    cl = _cl(gd)
+    return bust(tone, gd, face='grin', front=arm_hand([(102, 104), (114, 72), (110, 44)], cl, tone, open_hand(True), .34, 4))
 
 
 @reg('1f646')
 @gendered
 def gesture_ok(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    arms = (arm([(26, 104), (12, 66), (24, 28), (52, 10)], cl, sk, 13, 8)
-            + arm([(102, 104), (116, 66), (104, 28), (76, 10)], cl, sk, 13, 8))
+    """🙆 the arms make a ring over the head, the fingertips meeting on top."""
+    cl = _cl(gd)
+    h = covering()
+    arms = (arm_hand([(26, 104), (12, 66), (20, 34), (38, 19)], cl, tone, h, .25, 70, True, 13)
+            + arm_hand([(102, 104), (116, 66), (108, 34), (90, 19)], cl, tone, h, .25, -70, False, 13))
     return bust(tone, gd, face='grin', front=arms)
 
 
 @reg('1f645')
 @gendered
 def gesture_no(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    arms = arm([(24, 116), (88, 82)], cl, sk, 14, 9) + arm([(104, 116), (40, 82)], cl, sk, 14, 9)
+    """🙅 the forearms crossed in an X under the chin, the hands open, palms out."""
+    cl = _cl(gd)
+    h = palm_hand(a={'i': -4, 'm': 0, 'r': 4, 'l': 9}, thumb='side')
+    arms = (arm_hand([(24, 128), (82, 96)], cl, tone, h, .27, 34, False)
+            + arm_hand([(104, 128), (46, 96)], cl, tone, h, .27, -34, True))
     return bust(tone, gd, face='frown', front=arms)
 
 
 @reg('1f937')
 @gendered
 def shrugging(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    arms = (arm([(26, 104), (14, 120), (8, 96)], cl, sk, 13, 0) + hand(9, 90, 8, sk, -60)
-            + arm([(102, 104), (114, 120), (120, 96)], cl, sk, 13, 0) + hand(119, 90, 8, sk, 240))
+    """🤷 the elbows bent, both hands open beside the shoulders, palms up."""
+    cl = _cl(gd)
+    h = open_hand(True, 'wide')
+    arms = (arm_hand([(28, 104), (14, 120), (18, 102)], cl, tone, h, .28, -66, True, 13, sy=.62)
+            + arm_hand([(100, 104), (114, 120), (110, 102)], cl, tone, h, .28, 66, False, 13, sy=.62))
     return bust(tone, gd, face='shrug', front=arms)
 
 
 @reg('1f926')
 @gendered
 def facepalm(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    palm = arm([(104, 132), (92, 100), (70, 66)], cl, sk, 14, 0) + sh(
-        lambda c: [ellipse(62, 54, 17, 13, c, rotate=-20)] + [rect(36, 40 + i * 7, 26, 7, 3.5, c, rotate=(-20, 46, 44 + i * 7)) for i in range(3)], sk, 2.5)
+    """🤦 the palm over the eyes and forehead, fingers up to the left, the arm coming up from the right."""
+    cl = _cl(gd)
+    palm = arm_hand([(104, 132), (94, 102), (80, 84)], cl, tone, covering(), .42, -42)
     return bust(tone, gd, face='frown', front=palm)
 
 
@@ -169,15 +179,18 @@ def facepalm(tone, gd):
 def bowing(tone, gd):
     sk, cl = skin_of(tone), _cl(gd)
     hp = head(tone, gd, face='none', mid=eyes('closed', 70) + [ellipse(64, 80, 4, 2.4, INK)])
-    arms = arm([(28, 104), (40, 124), (58, 120)], cl, sk, 13, 8) + arm([(100, 104), (88, 124), (70, 120)], cl, sk, 13, 8)
+    h = covering()
+    arms = (arm_hand([(28, 104), (36, 122)], cl, tone, h, .2, 150, True, 13)
+            + arm_hand([(100, 104), (92, 122)], cl, tone, h, .2, -150, False, 13))
     return bust(tone, gd, head_parts=[g('translate(0 10)', hp)], front=arms)
 
 
 @reg('1f481')
 @gendered
 def tipping_hand(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    tray = arm([(102, 104), (116, 118), (114, 86)], cl, sk, 13, 0) + sh(lambda c: [ellipse(112, 80, 12, 6, c, rotate=-10)], sk, 2.5)
+    """💁 a hand held palm up beside the shoulder, as if carrying a tray."""
+    cl = _cl(gd)
+    tray = arm_hand([(102, 104), (112, 118), (104, 94)], cl, tone, open_hand(False, 'wide'), .27, 56, True, 13, sy=.66)
     return bust(tone, gd, face='smile', front=tray)
 
 
@@ -196,8 +209,9 @@ def frowning(tone, gd):
 @reg('1f9cf')
 @gendered
 def deaf(tone, gd):
-    sk, cl = skin_of(tone), _cl(gd)
-    point = arm([(102, 104), (118, 92), (112, 66)], cl, sk, 13, 9) + sh(lambda c: [seg((110, 64), (100, 58), 6, c)], sk, 2)
+    """🧏 the index finger points at the ear."""
+    cl = _cl(gd)
+    point = arm_hand([(102, 104), (118, 96), (114, 80)], cl, tone, index_up(), .3, -28, True, 13)
     return bust(tone, gd, face='neutral', front=point)
 
 
@@ -341,8 +355,40 @@ def wings(col=('#ffffff', '#c9d0da'), op=None, y=60):
     return sh(f, col)
 
 
-def pointy_ears(sk):
-    return sh(lambda c: [path('M38 52L8 30L34 72Z', c), path('M90 52L120 30L94 72Z', c)], sk)
+def _both(d):
+    """A path of the left side and its mirror on the right (head coordinates, mirrored about x = 64)."""
+    out, xy = [], 0
+    for tok in re.findall(r'[A-Za-z]|-?[\d.]+', d):
+        if tok.isalpha():
+            out.append(tok)
+            xy = 0
+            continue
+        v = float(tok)
+        if xy % 2 == 0:
+            v = 128 - v
+        out.append(num(v))
+        xy += 1
+    return d, ' '.join(out)
+
+
+ELF_EAR = 'M37 72C30 76 24 72 22 64C19 52 12 38 4 20C16 26 28 36 37 46Z'
+ELF_INNER = 'M33 64C29 64 26 58 24 50C22 44 18 38 15 33C22 38 28 44 33 52Z'
+TROLL_EAR = 'M37 48C26 38 10 36 0 42C2 52 10 64 20 72C26 76 33 76 37 70Z'
+TROLL_INNER = 'M33 52C26 46 16 44 8 46C11 54 16 62 23 66C28 69 32 68 33 64Z'
+
+
+def pointed_ears(sk, ear=ELF_EAR, inner=ELF_INNER):
+    """Two ears joined to the sides of the head (drawn behind it): skin with a shade rim and a darker hollow."""
+    l, r = _both(ear)
+    li, ri = _both(inner)
+    hollow = mix_hex(sk[1], '#5a2a10', .18)
+    return sh(lambda c: [path(l, c), path(r, c)], sk) + [path(li, hollow), path(ri, hollow)]
+
+
+def mix_hex(c1, c2, k):
+    p = [int(c1[i:i + 2], 16) for i in (1, 3, 5)]
+    q = [int(c2[i:i + 2], 16) for i in (1, 3, 5)]
+    return '#' + ''.join(f'{round(a + (b - a) * k):02x}' for a, b in zip(p, q))
 
 
 # ---------------------------------------------------------------- clothes (bust coordinates, over the body)
@@ -631,14 +677,14 @@ SINGLE['1fac4'] = pregnant('n')
 @reg('1f931')
 def breast_feeding(t, gender):
     sk = skin_of(t)
-    return bust(t, 'w', cloth='pink', face='serene', front=baby_in_arms(t, 50, 106) + arm([(104, 106), (92, 124), (60, 122)], CLOTH['pink'], sk, 13, 7))
+    return bust(t, 'w', cloth='pink', face='serene', front=baby_in_arms(t, 50, 106) + arm_hand([(104, 106), (94, 122), (72, 120)], CLOTH['pink'], t, covering(), .22, -100, False, 13))
 
 
 @reg('1f37c')
 @role
 def feeding_baby(t, gd):
     sk, cl = skin_of(t), _cl(gd)
-    return bust(t, gd, front=baby_in_arms(t, 46, 106, True) + arm([(104, 106), (94, 124), (62, 122)], cl, sk, 13, 7))
+    return bust(t, gd, front=baby_in_arms(t, 46, 106, True) + arm_hand([(104, 106), (96, 122), (74, 120)], cl, t, covering(), .22, -100, False, 13))
 
 
 # ---------------------------------------------------------------- fantasy
@@ -727,7 +773,7 @@ def merperson(t, gd):
 @role
 def elf(t, gd):
     sk = skin_of(t)
-    return bust(t, gd, cloth='green', ears=False, back=pointy_ears(sk))
+    return bust(t, gd, cloth='green', ears=False, back=pointed_ears(sk))
 
 
 GENIE = ('#5aa7e8', '#3a82c4')
@@ -760,7 +806,7 @@ def troll(t, gender):
     sk = ('#a7b86a', '#7f9046')
     tuft = sh(lambda c: [path('M50 26C46 6 58 0 66 8C70 0 84 4 78 26Z', c)], HAIRC['red'])
     nose = sh(lambda c: [ellipse(64, 66, 9, 8, c)], sk, 2)
-    return bust('', 'n', skin=sk, cloth='brown', collar='round', hair='none', ears=False, back=pointy_ears(sk), face='grin',
+    return bust('', 'n', skin=sk, cloth='brown', collar='round', hair='none', ears=False, back=pointed_ears(sk, TROLL_EAR, TROLL_INNER), face='grin',
                 mid=nose, front=tuft)
 
 
@@ -788,7 +834,9 @@ def hairy_creature(t, gender):
 @role
 def massage(t, gd):
     sk = skin_of(t)
-    hands_ = (arm([(-10, 36), (22, 52)], CLOTH['sky'], sk, 12, 9) + arm([(138, 36), (106, 52)], CLOTH['sky'], sk, 12, 9))
+    h = covering()
+    hands_ = (sleeve([(-10, 30), (12, 46)], CLOTH['sky'], 12) + sleeve([(138, 30), (116, 46)], CLOTH['sky'], 12)
+              + wrist_at(h, (14, 50), .3, 40, True, hand_skin(t)) + wrist_at(h, (114, 50), .3, -40, False, hand_skin(t)))
     return bust(t, gd, face='serene', front=hands_)
 
 

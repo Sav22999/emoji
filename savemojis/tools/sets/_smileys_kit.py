@@ -1,4 +1,5 @@
-"""SavEmojis Color — the face kit extended for the smileys set (eyes, brows, mouths, hands, heads).
+"""SavEmojis Color — the face kit extended for the smileys set (eyes, brows, mouths, heads; the hands are in
+_smileys_hands.py).
 
 Everything follows the look of the kit faces: thick INK features rounded at the ends, eyes with a white light,
 shade rim at the bottom right, glass shine at the top left.
@@ -9,7 +10,6 @@ import math
 from kit import *  # noqa: F401,F403
 
 SHADE_OFF = (2.4, 3)
-HAND = ('#ffd458', '#e8961c')
 SCLERA = '#ffffff'
 BAGS = '#b77ad8'
 GREEN_FACE = ('#a5d65a', '#74ad35')
@@ -330,53 +330,6 @@ def motion_arcs(side, y=64, color=None, opacity=.85):
                 band(64, y, 62, 5, -20, 20, color, opacity), band(64, y, 70, 5, -15, 15, color, opacity * .7)]
     return [band(64, 64, 62, 5, 250, 290, color, opacity), band(64, 64, 70, 5, 255, 285, color, opacity * .7),
             band(64, 64, 62, 5, 70, 110, color, opacity), band(64, 64, 70, 5, 75, 105, color, opacity * .7)]
-
-
-# ---------------------------------------------------------------- hands
-
-def _finger(x, top, w, bottom, angle=0):
-    return (x, top, w, bottom - top, w / 2, angle, x + w / 2, bottom)
-
-
-HAND_SHAPES = {
-    # palm facing the viewer, fingers up; origin at the centre of the palm
-    'flat': [(-15, -6, 30, 28, 12, 0, 0, 0), (-23, -2, 10, 23, 5, -32, -18, 21),
-             _finger(8, -26, 8, 4), _finger(0, -32, 8, 4), _finger(-8, -34, 8, 4), _finger(-16, -30, 8, 4)],
-    'open': [(-15, -6, 30, 28, 12, 0, 0, 0), (-23, -2, 10, 23, 5, -52, -18, 21),
-             _finger(8, -26, 8, 2, 24), _finger(0, -32, 8, 2, 8), _finger(-8, -33, 8, 2, -8), _finger(-16, -28, 8, 2, -22)],
-    'point': [(-15, -8, 30, 30, 12, 0, 0, 0), _finger(-15, -40, 9.5, 0),
-              (-17, -6, 30, 9, 4.5, 0, 0, 0), (-17, 2.5, 30, 9, 4.5, 0, 0, 0), (-16, 11, 28, 9, 4.5, 0, 0, 0)],
-    'fist': [(-16, -10, 32, 32, 13, 0, 0, 0), (-18, -9, 32, 10, 5, 0, 0, 0), (-18, 0, 32, 10, 5, 0, 0, 0),
-             (-17, 9, 30, 10, 5, 0, 0, 0)],
-}
-
-
-def _local(vx, vy, rot, sx, sy):
-    a = math.radians(-rot)
-    x, y = vx * math.cos(a) - vy * math.sin(a), vx * math.sin(a) + vy * math.cos(a)
-    return x / sx, y / sy
-
-
-def hand(kind, x, y, s=1, rot=0, colors=HAND, flip=False):
-    """A hand at (x, y). kind: flat, open, point, fist. flip mirrors it (left / right hand)."""
-    base, shade = colors
-    sx, sy = (-s if flip else s), s
-    T = f'rotate({num(rot)}) scale({num(sx)} {num(sy)})'
-    shapes = HAND_SHAPES[kind]
-
-    def r(sh, fill, dx=0, dy=0):
-        bx, by, w, h, rx, a, ax, ay = sh
-        return rect(bx + dx, by + dy, w, h, rx, fill, rotate=(a, ax + dx, ay + dy) if a else None)
-
-    sil = [r(sh, shade) for sh in shapes]
-    out = [g(sil, f'translate({num(x + 2.4)} {num(y + 3)}) {T}'), g(sil, f'translate({num(x - .9)} {num(y - .9)}) {T}')]
-    lx, ly = _local(1.5, 1.6, rot, sx, sy)
-    body = []
-    for sh in shapes:
-        body += [r(sh, shade, lx, ly), r(sh, base)]
-    out.append(g(body, f'translate({num(x)} {num(y)}) {T}'))
-    out.append(ellipse(x - 6 * s, y - 4 * s, 6 * s, 3 * s, WHITE, .45, -35))
-    return out
 
 
 # ---------------------------------------------------------------- cat head

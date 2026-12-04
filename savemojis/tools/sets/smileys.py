@@ -11,6 +11,7 @@ import math
 
 from kit import *  # noqa: F401,F403
 from sets._smileys_kit import *  # noqa: F401,F403
+from sets._smileys_hands import *  # noqa: F401,F403
 from sets import _smileys_more, _smileys_hearts
 
 
@@ -148,13 +149,6 @@ def vomit():
             circle(46, 110, 4, dark), circle(78, 114, 5, '#a7e36f'), ellipse(58, 98, 3, 8, WHITE, .4)]
 
 
-def tissue():
-    t, sh = '#f4f7fb', '#bcc6d4'
-    d = 'M44 72Q56 66 70 72Q86 66 96 76Q100 90 92 104Q78 110 64 104Q50 108 42 98Q36 84 44 72Z'
-    return [path(d, sh, transform='translate(2.5 3)'), path(d, t), path('M54 78Q66 82 74 76Q72 88 60 90Q56 86 54 78Z', '#dde4ee'),
-            ellipse(52, 76, 6, 2.5, WHITE, .9, -20)]
-
-
 def icicles():
     y, a = 26, math.sqrt(53.5 ** 2 - 34.5 ** 2)
     d = (f'M{num(61 - a)} {y}A53.5 53.5 0 0 1 {num(61 + a)} {y}L96 {y}L92 38L86 {y}L78 {y}L74 42L69 {y}L58 {y}L54 38L50 {y}'
@@ -232,8 +226,99 @@ def distorted():
     return out
 
 
-def peek_hands():
-    return hand('flat', 40, 76, .95, 6, flip=True) + hand('flat', 90, 96, .95, -8)
+# ---------------------------------------------------------------- faces with hands (the hands of the hands set)
+
+def hugging():
+    """🤗 two open hands held up at the bottom corners, palms to us, thumbs towards the face."""
+    h = palm_hand(a={'i': -16, 'm': -4, 'r': 8, 'l': 21}, thumb='out')
+    return (face() + eyes_happy(52) + mouth_smile(62, 22) + blush()
+            + put(h, 26, 99, .5, -20, True) + put(h, 102, 99, .5, 20))
+
+
+def hand_over_mouth():
+    """🤭 the back of a hand over the mouth, fingers to the left, the wrist off at the bottom right."""
+    h = covering()
+    return face() + eyes_happy(52) + blush() + put(h, 94, 98, .5, -70)
+
+
+def open_hand_over_mouth():
+    """🫢 wide eyes, a hand held upright over the mouth (its back to us)."""
+    h = covering()
+    return face() + brows_raised(24) + eyes(50, 7.5, 11) + put(h, 70, 100, .48, -14)
+
+
+def peeking():
+    """🫣 two hands over the face: the left one hides the left eye, the right one has the fingers apart and the
+    right eye peeks between them."""
+    left = covering()
+    right = palm_hand(a={'i': -38, 'm': 8, 'r': 15, 'l': 24}, thumb='tuck', view='back')
+    k, rot = .5, 6
+    gx, gy = -23, -53                               # the gap between index and middle (hand coordinates)
+    M = mat(0, 0, k, rot)
+    dx, dy = at(M, gx, gy)
+    return (face() + eyes(50, 7, 9.5, xs=(84,)) + put(right, 84 - dx, 52 - dy, k, rot)
+            + put(left, 34, 78, k, 2, True))
+
+
+def shushing():
+    """🤫 the index finger upright in front of the pursed lips."""
+    h = palm_hand('i', a={'i': 0}, thumb='across')
+    k = .5
+    tip = BASES['i']
+    return (face() + brows_raised(26) + eyes(52) + [ellipse(64, 88, 10, 8, MOUTH)]
+            + put(h, 64 - tip[0] * k, 70 + 60 * k, k, 0))
+
+
+def thinking():
+    """🤔 the hand under the chin: the index lies up along the chin, the thumb under it."""
+    h = palm_hand('i', a={'i': 4}, thumb='wide')
+    return (face() + brow_raised_one(26) + eyes(52) + [rect(58, 74.75, 28, 6.5, 3.25, INK, rotate=(-10, 72, 78))]
+            + put(h, 40, 106, .42, 16, True))
+
+
+def saluting():
+    """🫡 the hand flat at the brow, fingers together, the arm going off to the right."""
+    h = palm_hand(a={'i': -3, 'm': 0, 'r': 3, 'l': 7}, thumb='side')
+    return face() + eyes(62) + mouth_flat(92, 30) + put(h, 100, 44, .46, -60)
+
+
+def yawning():
+    """🥱 the back of a hand covering the side of the yawning mouth."""
+    h = covering()
+    return face() + brows_sad(30) + eyes_closed(52) + mouth_yawn(90) + put(h, 104, 102, .45, -76)
+
+
+def screaming():
+    """😱 both hands pressed on the cheeks (their backs to us), fingers up."""
+    h = covering()
+    return (face_base(FACE, FEAR) + eyes_wide(46, 11, 0, 4.5) + mouth_scream(86, 12, 18)
+            + put(h, 20, 102, .44, 12, True) + put(h, 108, 102, .44, -12))
+
+
+def sneeze_tissue():
+    """A white paper tissue pressed over the nose and mouth: a soft sheet with a wavy bottom and two creases."""
+    t, sh, fold = '#f7f9fc', '#b4bfcf', '#d9e0ea'
+    d = ('M34 74Q62 64 94 70Q100 86 98 104Q88 112 78 106Q68 114 58 107Q46 114 38 105Q30 90 34 74Z')
+    return [path(d, sh, transform='translate(3 3.5)'), path(d, t),
+            path('M52 72Q50 88 54 108L58 107Q55 88 57 71Z', fold), path('M74 69Q76 86 74 106L78 106Q80 86 79 69Z', fold),
+            ellipse(46, 78, 7, 2.6, WHITE, .95, -12)]
+
+
+def sneeze_spray():
+    """Little drops and puff lines bursting out of the tissue to the left."""
+    out = []
+    for (x0, y0, x1, y1) in ((26, 70, 14, 62), (24, 88, 9, 88), (28, 106, 16, 114)):
+        out.append(segment((x0, y0), (x1, y1), 5, '#7cc3f2'))
+    for x, y, r in ((8, 74, 3.4), (12, 102, 3.2), (5, 95, 2.4), (22, 56, 2.6)):
+        out += [circle(x + .8, y + 1, r, TEAR_SHADE), circle(x, y, r, TEAR)]
+    return out
+
+
+def sneezing():
+    """🤧 eyes squeezed shut, a tissue held to the nose by a hand, the sneeze bursting out."""
+    h = covering()
+    return (face() + brows_sad(26) + eyes_laugh(48) + sneeze_tissue()
+            + put(h, 106, 101, .42, -74) + sneeze_spray())
 
 
 FACES = {
@@ -271,13 +356,13 @@ FACES = {
     '1f61d': lambda: face() + eyes_laugh() + mouth_open_tongue(74, 26, 28),
     '1f911': lambda: face() + eyes_dollar() + mouth_open_tongue(74, 24, 26, ('#4cc46e', '#24873f')),
     # --- hands
-    '1f917': lambda: face() + eyes_happy(54) + mouth_smile(66, 22) + blush() + hand('open', 22, 100, .85, -18, flip=True) + hand('open', 106, 100, .85, 18),
-    '1f92d': lambda: face() + eyes_happy(56) + blush() + hand('flat', 78, 92, .85, -78),
-    '1fae2': lambda: face() + brows_raised(28) + eyes(54, 7.5, 11) + hand('flat', 70, 94, .85, -84),
-    '1fae3': lambda: face() + eyes(50, 7.5, 10.5, xs=(84,)) + peek_hands(),
-    '1f92b': lambda: face() + brows_raised(28) + eyes(54) + [ellipse(66, 88, 8, 9, MOUTH)] + hand('point', 76, 104, .82, 0),
-    '1f914': lambda: face() + brow_raised_one(28) + eyes(54) + mouth_diagonal(84, 28, -10) + hand('point', 40, 110, .82, 18),
-    '1fae1': lambda: face() + eyes(56) + mouth_flat(88, 30) + hand('flat', 100, 32, .85, -76),
+    '1f917': hugging,
+    '1f92d': hand_over_mouth,
+    '1fae2': open_hand_over_mouth,
+    '1fae3': peeking,
+    '1f92b': shushing,
+    '1f914': thinking,
+    '1fae1': saluting,
     # --- neutral / skeptical
     '1f910': lambda: face() + eyes(54) + [rect(28, 80, 72, 12, 6, '#8a95a8'), rect(28, 79, 72, 10, 5, '#c9d1dd')]
              + [rect(32 + i * 8, 81, 5, 6, 1.5, '#8a95a8') for i in range(8)] + [rect(92, 76, 14, 18, 4, '#8a95a8'), rect(94, 78, 10, 14, 3, '#dfe6ee')],
@@ -310,7 +395,7 @@ FACES = {
     '1f915': lambda: face() + eyes(62, 7, 9) + mouth_small_frown(110, 16) + bandage(),
     '1f922': lambda: face(GREEN_FACE) + eyes_sad_closed(56) + mouth_wavy(90, 44, 4, 4) + [ellipse(28, 80, 9, 5, '#5f9a2a', .45), ellipse(100, 80, 9, 5, '#5f9a2a', .45)],
     '1f92e': lambda: face(GREEN_FACE) + eyes_laugh(50) + vomit(),
-    '1f927': lambda: face() + brows_sad(30) + eyes_closed(52) + tissue() + hand('flat', 96, 106, .7, -40),
+    '1f927': sneezing,
     '1f975': lambda: face(HOT_FACE) + eyes(52) + mouth_open_tongue(74, 22, 22) + sweat(16, 40, 10, -15) + sweat(110, 38, 10, 15),
     '1f976': lambda: face(BLUE_FACE) + icicles() + [gloss(40, 30, 19, 10, -32, .55)] + eyes(56) + mouth_teeth(88, 54, 20, grid=True),
     '1f974': lambda: face() + eyes_uneven(52) + rotated(mouth_wavy(90, 40, 4, 4), -8) + blush(),
@@ -343,15 +428,14 @@ FACES = {
     '1f625': lambda: face() + brows_worried(30) + eyes(56) + mouth_small_frown(106, 18) + sweat(100, 30, 11, 15),
     '1f622': lambda: face() + brows_sad() + eyes_open(58, 9) + mouth_frown() + tear(34, 82, 8),
     '1f62d': lambda: face() + eyes_happy(54) + tear_stream(58, 50) + mouth_wail(72, 22, 28),
-    '1f631': lambda: face_base(FACE, FEAR) + eyes_wide(48, 11, 0, 4.5) + mouth_scream(88, 12, 18)
-             + hand('flat', 18, 98, .78, 14, flip=True) + hand('flat', 110, 98, .78, -14),
+    '1f631': screaming,
     '1f616': lambda: face() + eyes_laugh() + mouth_wavy(92, 44, 6, 4),
     '1f623': lambda: face() + eyes_laugh() + mouth_frown(108, 20),
     '1f61e': lambda: face() + brows_sad(34) + eyes_sad_closed(58) + mouth_frown(108, 22),
     '1f613': lambda: face() + brows_sad(34) + eyes_closed(60) + mouth_frown(108, 22) + sweat(100, 28, 11, 15),
     '1f629': lambda: face() + brows_sad(32) + eyes_sad_closed(54) + mouth_wail(74, 22, 28),
     '1f62b': lambda: face() + brows_sad(28) + eyes_laugh(52) + mouth_wail(74, 22, 28),
-    '1f971': lambda: face() + brows_sad(30) + eyes_closed(54) + mouth_yawn() + hand('flat', 92, 104, .72, -66),
+    '1f971': yawning,
     # --- negative
     '1f624': lambda: face() + brows_angry(36) + eyes(58, 7, 8) + mouth_frown(108, 20)
              + puff(22, 100, .8, circles=[(-6, 0, 8), (6, -2, 9), (2, 6, 7)]) + puff(106, 100, .8, circles=[(-6, -2, 9), (6, 0, 8), (-2, 6, 7)]),

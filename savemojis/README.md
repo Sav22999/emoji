@@ -4,7 +4,7 @@ An open-source colour emoji font: soft shapes, a glass shine and a darker rim th
 [SavComponents](https://www.savcomponents.com) Glass, in the family of flat emoji sets, drawn from scratch.
 Made for the Emoji add-on and [emojiaddon.com](https://www.emojiaddon.com).
 
-**Version 1.0 — complete: every emoji of Unicode (Emoji) 18.0**, 3,972 drawings: all the fully-qualified emojis of
+**Version 1.2 — complete: every emoji of Unicode (Emoji) 18.0**, 3,972 drawings: all the fully-qualified emojis of
 `data/emoji-test.txt` with every skin tone and combination, plus the components (skin tones, hair).
 
 ## Files
@@ -39,11 +39,11 @@ Every font file carries three colour formats, and each system or browser draws a
 
 | Format | Read by | Emojis |
 |---|---|---|
-| **COLRv0** | Chrome, Edge, Opera and every Chromium browser, Firefox, Windows 8.1+, Android, Linux | 3,741 |
-| **COLRv1** | Chrome, Edge and Chromium browsers, Firefox 107+, Windows 11, Android 12+, recent Linux | the other 231 (skin-tone variants) |
+| **COLRv0** | Chrome, Edge, Opera and every Chromium browser, Firefox, Windows 8.1+, Android, Linux | 3,830 |
+| **COLRv1** | Chrome, Edge and Chromium browsers, Firefox 107+, Windows 11, Android 12+, recent Linux | the other 168 (skin-tone variants) |
 | **OpenType-SVG** | Safari and the apps of macOS and iOS, Firefox, Adobe apps | all 3,972 |
 
-COLRv0 can hold at most 65,535 colour layers in a whole font: the emojis without a skin tone come first, the last 231
+COLRv0 can hold at most 65,535 colour layers in a whole font: the emojis without a skin tone come first, the last 168
 skin-tone variants use COLRv1 (programs that know only COLRv0 draw their silhouette in one colour). The drawings are
 flat colours with transparency, so all three formats look the same.
 

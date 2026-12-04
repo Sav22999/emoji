@@ -4,6 +4,7 @@ import re
 
 from kit import *  # noqa: F401,F403
 from sets._smileys_kit import *  # noqa: F401,F403
+from sets._smileys_hands import *  # noqa: F401,F403
 
 BONE = ('#f3eee4', '#c8bda9')
 SOCKET = '#3d3346'
@@ -18,7 +19,8 @@ SCREEN = '#2f3a4d'
 GLOW = '#5fe0ff'
 FUR = ('#9c5f34', '#6e3d1b')
 MSKIN = ('#f4c99c', '#d29a64')
-MHAND = ('#e9ad74', '#b5763f')
+MHAND = hand_colors('#e9ad74', '#b5763f')
+PAW = hand_colors('#ffc46e', '#e2841c')
 
 
 # ---------------------------------------------------------------- costume
@@ -184,6 +186,12 @@ def cat(features):
     return cat_head() + features
 
 
+def weary_paws():
+    """🙀 both paws pressed on the cheeks: the hands of the hands set in the cat's fur colour, short fingers."""
+    h = covering(k_len=.78)
+    return put(h, 20, 106, .44, 12, True, PAW) + put(h, 108, 106, .44, -12, PAW)
+
+
 def cat_tears():
     return tear(14, 82, 10, -30) + tear(114, 82, 10, 30)
 
@@ -195,8 +203,7 @@ CATS = {
     '1f63b': lambda: cat(eyes_heart(60) + cat_nose(76) + mouth_grin(84, 104, 20, tongue=False)),
     '1f63c': lambda: cat(eyes_side(64, 1) + cat_nose(76) + [band(58, 64, 32, 6, 38, 104, INK)]),
     '1f63d': lambda: cat(eyes_closed(66) + cat_nose(76) + mouth_kiss(92) + [ellipse(30, 86, 8, 5, BLUSH, .55), ellipse(98, 86, 8, 5, BLUSH, .55)]),
-    '1f640': lambda: cat(eyes_wide(60, 10, 0, 4.5) + cat_nose(78) + mouth_scream(98, 9, 12)
-                         + hand('flat', 18, 104, .7, 12, CAT, flip=True) + hand('flat', 110, 104, .7, -12, CAT)),
+    '1f640': lambda: cat(eyes_wide(60, 10, 0, 4.5) + cat_nose(78) + mouth_scream(98, 9, 12) + weary_paws()),
     '1f63f': lambda: cat(brows_sad(42) + eyes(64, 6.5, 8.5) + cat_nose(76) + mouth_small_frown(104, 14) + tear(40, 84, 8)),
     '1f63e': lambda: cat(brows_angry(44) + eyes(64, 6.5, 7.5) + cat_nose(76) + mouth_small_frown(106, 16)),
 }
@@ -216,13 +223,35 @@ def monkey_head():
     return out
 
 
+def monkey_hand(spread=None):
+    return covering(spread=spread)
+
+
+def see_no_evil():
+    """🙈 the two hands flat over the eyes, fingers pointing at each other."""
+    h = monkey_hand()
+    return (monkey_head() + [band(64, 74, 18, 6, 35, 145, INK)]
+            + put(h, 26, 58, .46, 84, False, MHAND) + put(h, 102, 58, .46, -84, True, MHAND))
+
+
+def hear_no_evil():
+    """🙉 the hands pressed over the ears, fingers up."""
+    h = monkey_hand()
+    return (monkey_head() + eyes(58, 6.5, 8.5) + [ellipse(64, 92, 7, 8, MOUTH)]
+            + put(h, 16, 80, .42, 6, True, MHAND) + put(h, 112, 80, .42, -6, False, MHAND))
+
+
+def speak_no_evil():
+    """🙊 the hands crossed over the mouth, fingers pointing to the sides."""
+    h = monkey_hand()
+    return (monkey_head() + eyes_wide(54, 10, 0, 4.5)
+            + put(h, 34, 92, .44, 82, False, MHAND) + put(h, 94, 96, .44, -82, True, MHAND))
+
+
 MONKEYS = {
-    '1f648': lambda: monkey_head() + [band(64, 74, 18, 6, 35, 145, INK)]
-             + hand('flat', 38, 58, .8, 82, MHAND, flip=True) + hand('flat', 90, 58, .8, -82, MHAND),
-    '1f649': lambda: monkey_head() + eyes(58, 6.5, 8.5) + [ellipse(64, 92, 7, 8, MOUTH)]
-             + hand('flat', 14, 70, .8, 8, MHAND, flip=True) + hand('flat', 114, 70, .8, -8, MHAND),
-    '1f64a': lambda: monkey_head() + eyes_wide(56, 10, 0, 4.5)
-             + hand('flat', 52, 98, .78, 80, MHAND, flip=True) + hand('flat', 78, 96, .78, -80, MHAND),
+    '1f648': see_no_evil,
+    '1f649': hear_no_evil,
+    '1f64a': speak_no_evil,
 }
 
 

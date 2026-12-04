@@ -5,9 +5,11 @@
   <path d="M12 132L12 116C12 98 30 90 46 88L82 88C98 90 116 98 116 116L116 132Z" fill="#a46e3e"/>
   <path d="M53 87C54 94 74 94 75 87Z" fill="#7f9046"/>
   <ellipse cx="30" cy="102" rx="9" ry="4" fill="#ffffff" fill-opacity="0.3" transform="rotate(-25 30 102)"/>
-  <g transform="translate(3.5 3.5)"><path d="M38 52L8 30L34 72Z" fill="#7f9046"/><path d="M90 52L120 30L94 72Z" fill="#7f9046"/></g>
-  <path d="M38 52L8 30L34 72Z" fill="#a7b86a"/>
-  <path d="M90 52L120 30L94 72Z" fill="#a7b86a"/>
+  <g transform="translate(3.5 3.5)"><path d="M37 48C26 38 10 36 0 42C2 52 10 64 20 72C26 76 33 76 37 70Z" fill="#7f9046"/><path d="M 91 48 C 102 38 118 36 128 42 C 126 52 118 64 108 72 C 102 76 95 76 91 70 Z" fill="#7f9046"/></g>
+  <path d="M37 48C26 38 10 36 0 42C2 52 10 64 20 72C26 76 33 76 37 70Z" fill="#a7b86a"/>
+  <path d="M 91 48 C 102 38 118 36 128 42 C 126 52 118 64 108 72 C 102 76 95 76 91 70 Z" fill="#a7b86a"/>
+  <path d="M33 52C26 46 16 44 8 46C11 54 16 62 23 66C28 69 32 68 33 64Z" fill="#787e3c"/>
+  <path d="M 95 52 C 102 46 112 44 120 46 C 117 54 112 62 105 66 C 100 69 96 68 95 64 Z" fill="#787e3c"/>
   <g transform="translate(3.5 3.5)"><circle cx="64" cy="54" r="32" fill="#7f9046"/></g>
   <circle cx="64" cy="54" r="32" fill="#a7b86a"/>
   <ellipse cx="52" cy="58" rx="4.6" ry="6" fill="#45290c"/>

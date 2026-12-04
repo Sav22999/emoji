@@ -2,6 +2,7 @@
 
 from kit import *  # noqa: F401,F403
 from sets._smileys_kit import *  # noqa: F401,F403
+from sets._smileys_hands import *  # noqa: F401,F403
 
 PINK = ('#ff6fa8', '#d6407f')
 HEARTS = {
@@ -183,7 +184,8 @@ def anger():
 def fight_cloud():
     cloud, shade = '#eef1f6', '#a9b3c3'
     circles = [(30, 70, 22), (52, 50, 24), (80, 48, 24), (100, 70, 22), (76, 86, 22), (46, 88, 22), (64, 66, 26)]
-    out = hand('fist', 112, 34, .62, 30) + hand('fist', 18, 104, .6, -150)
+    fist = HC.side_fist('fold', 'right')          # the fist of 🤛, the forearm disappearing into the cloud
+    out = put(fist, 102, 34, .5, -35, True) + put(fist, 26, 98, .5, -35)
     out += [circle(x + 2.5, y + 3, r, shade) for x, y, r in circles] + [circle(x, y, r, cloud) for x, y, r in circles]
     out += [ellipse(44, 40, 9, 4, WHITE, .8, -25)]
     for x, y, r in ((40, 70, 10), (84, 76, 8), (66, 54, 6)):
