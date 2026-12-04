@@ -1137,6 +1137,245 @@ def heart_hands():  # 🫶 the hands in a heart, beating
     return 1.2, body, css
 
 
+# ---------- fifth round ----------
+
+def big_eyes_grin():  # 😃 hopping with a big open grin, a blink
+    d = Drawing('1f603').check(11)
+    body = G('head', d[0:4], G('eyes', d[4:8]), G('mouth', d[8:11]))
+    css = (A('head', 64, 112, 'bob .5s ease-in-out infinite') + A('eyes', 64, 50, 'blink 2s infinite')
+           + A('mouth', 64, 74, 'laugh .5s ease-in-out infinite'))
+    return 2, body, css
+
+
+def no_mouth():  # 😶 speechless: the eyes look from one side to the other, a blink
+    d = Drawing('1f636').check(8)
+    body = G('head', d[0:4], G('eyes', G('lids', d[4:8])))
+    css = (A('head', 64, 116, 'tilt 2.4s ease-in-out infinite') + A('eyes', 64, 56, 'lookaround 2.4s ease-in-out infinite')
+           + A('lids', 64, 56, 'blink 2.4s infinite')
+           + '@keyframes lookaround{0%,15%,90%,100%{transform:translateX(0)}25%,42%{transform:translateX(-3px)}58%,78%{transform:translateX(3px)}}')
+    return 2.4, body, css
+
+
+def dizzy():  # 😵 knocked out: the head wobbles, the X eyes spin
+    d = Drawing('1f635').check(10)
+    body = G('head', d[0:4], G('xl', d[4:6]), G('xr', d[6:8]), G('mouth', d[8:10]))
+    css = (A('head', 64, 64, 'dizzy 2s ease-in-out infinite') + A('xl', 44, 54, 'spin 1s linear infinite')
+           + A('xr', 84, 54, 'spin 1s linear infinite') + A('mouth', 64, 90, 'gasp 1s ease-in-out infinite')
+           + '@keyframes dizzy{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}'
+           + '@keyframes spin{to{transform:rotate(360deg)}}')
+    return 2, body, css
+
+
+def confused():  # 😕 puzzled: the head tilts, the eyes look up, the mouth twists
+    d = Drawing('1f615').check(9)
+    body = G('head', d[0:4], G('eyes', d[4:8]), G('mouth', d[8:9]))
+    css = (A('head', 64, 116, 'puzzled 2.4s ease-in-out infinite') + A('eyes', 64, 54, 'ponder 2.4s ease-in-out infinite')
+           + A('mouth', 64, 89, 'twist 2.4s ease-in-out infinite')
+           + '@keyframes puzzled{0%,15%,90%,100%{transform:rotate(0)}35%,70%{transform:rotate(-5deg)}}'
+           + '@keyframes ponder{0%,15%,90%,100%{transform:translate(0,0)}35%,70%{transform:translate(2px,-2.5px)}}'
+           + '@keyframes twist{0%,15%,90%,100%{transform:rotate(0)}35%,70%{transform:rotate(8deg)}}')
+    return 2.4, body, css
+
+
+def astonished():  # 😲 wow! a jump, the brows fly up, the eyes and the mouth open wide
+    d = Drawing('1f632').check(16)
+    body = G('head', d[0:4], G('brows', d[4:6]), G('el', d[6:10]), G('er', d[10:14]), G('mouth', d[14:16]))
+    css = (A('head', 64, 112, 'wow 1.2s ease-out infinite') + A('brows', 64, 25, 'wowbrow 1.2s ease-out infinite')
+           + A('el', 44, 52, 'woweye 1.2s ease-out infinite') + A('er', 84, 52, 'woweye 1.2s ease-out infinite')
+           + A('mouth', 64, 92, 'wowmouth 1.2s ease-out infinite')
+           + '@keyframes wow{0%,50%,100%{transform:translateY(0)}15%{transform:translateY(-3px)}30%{transform:translateY(.5px)}}'
+           + '@keyframes wowbrow{0%,60%,100%{transform:translateY(0)}15%,40%{transform:translateY(-3px)}}'
+           + '@keyframes woweye{0%,60%,100%{transform:scale(1)}15%,40%{transform:scale(1.12)}}'
+           + '@keyframes wowmouth{0%,60%,100%{transform:scale(1)}15%,40%{transform:scale(1.12,1.2)}}')
+    return 1.2, body, css
+
+
+def anxious():  # 😰 anxious: a nervous tremble, the brows lift, a drop of cold sweat
+    d = Drawing('1f630').check(16)
+    body = G('head', d[0:5], G('brows', d[5:7]), d[7:11], G('mouth', d[11:13])) + G('sweat', d[13:16])
+    css = (A('head', 64, 64, 'tremble .3s ease-in-out infinite') + A('brows', 64, 34, 'lift 1.2s ease-in-out infinite')
+           + A('mouth', 64, 96, 'jitter .3s ease-in-out infinite') + A('sweat', 103, 47, 'sweatdrop 2.4s ease-in infinite'))
+    return 2.4, body, css
+
+
+def weary():  # 😩 ugh: the head rolls from side to side, the mouth wails
+    d = Drawing('1f629').check(10)
+    body = G('head', d[0:4], G('brows', d[4:6]), G('eyes', d[6:8]), G('mouth', d[8:10]))
+    css = (A('head', 64, 116, 'groan 1.2s ease-in-out infinite') + A('brows', 64, 34, 'jitter .3s ease-in-out infinite')
+           + A('eyes', 64, 54, 'squint .6s ease-in-out infinite') + A('mouth', 64, 74, 'wail .6s ease-in-out infinite')
+           + '@keyframes groan{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}'
+           + '@keyframes wail{0%,100%{transform:scale(1,1)}50%{transform:scale(1.04,1.12)}}')
+    return 1.2, body, css
+
+
+def smiling_tear():  # 🥲 smiling through it: a tear rolls down, the smile trembles
+    d = Drawing('1f972').check(10)
+    body = G('head', d[0:4], G('eyes', d[4:6]), G('mouth', d[6:7])) + G('tear', d[7:10])
+    css = (A('head', 64, 116, 'tilt 2s ease-in-out infinite') + A('eyes', 64, 52, 'squint 1s ease-in-out infinite')
+           + A('mouth', 64, 84, 'jitter .25s ease-in-out infinite') + A('tear', 31, 78, 'tearroll 2s ease-in infinite')
+           + '@keyframes tearroll{0%{transform:translate(4px,-12px) scale(.3);opacity:0}20%{opacity:1}'
+           '50%{transform:translate(0,0) scale(1);opacity:1}85%{transform:translate(-1px,9px) scale(.9);opacity:1}100%{transform:translate(-1px,11px) scale(.9);opacity:0}}')
+    return 2, body, css
+
+
+def zipper():  # 🤐 the zipper slides open and shut, the eyes follow it
+    d = Drawing('1f910').check(20)
+    body = G('head', d[0:4], G('eyes', d[4:8]), d[8:18], G('pull', d[18:20]))
+    css = (A('eyes', 64, 54, 'followzip 2.4s ease-in-out infinite') + A('pull', 99, 85, 'zip 2.4s ease-in-out infinite')
+           + '@keyframes zip{0%,15%,95%,100%{transform:translateX(0)}50%,62%{transform:translateX(-58px)}}'
+           + '@keyframes followzip{0%,15%,95%,100%{transform:translateX(0)}50%,62%{transform:translateX(-3px)}}')
+    return 2.4, body, css
+
+
+def angry_face():  # 😠 fuming: the brows press down, a tremble, a grumble
+    d = Drawing('1f620').check(11)
+    body = G('head', d[0:4], G('brows', d[4:6]), d[6:10], G('mouth', d[10:11]))
+    css = (A('head', 64, 64, 'tremble .2s ease-in-out infinite') + A('brows', 64, 42, 'furrow 1.2s ease-in-out infinite')
+           + A('mouth', 64, 91, 'grr 1.2s ease-in-out infinite')
+           + '@keyframes furrow{0%,100%{transform:translateY(0)}50%{transform:translateY(2.5px)}}'
+           + '@keyframes grr{0%,100%{transform:scale(1,1)}50%{transform:scale(1.08,.85)}}')
+    return 1.2, body, css
+
+
+def angry_devil():  # 👿 stomping with rage, the brows press down, a grumble
+    d = Drawing('1f47f').check(15)
+    body = G('devil', d[0:8], G('brows', d[8:10]), d[10:14], G('mouth', d[14:15]))
+    css = (A('devil', 64, 122, 'stomp .6s ease-in-out infinite') + A('brows', 64, 40, 'furrow 1.2s ease-in-out infinite')
+           + A('mouth', 64, 91, 'grr 1.2s ease-in-out infinite')
+           # down, never up: the horns are at the top of the picture
+           + '@keyframes stomp{0%,60%,100%{transform:translateY(0) scale(1,1)}30%{transform:translateY(2px) scale(1.02,.97)}}'
+           + '@keyframes furrow{0%,100%{transform:translateY(0)}50%{transform:translateY(2.5px)}}'
+           + '@keyframes grr{0%,100%{transform:scale(1,1)}50%{transform:scale(1.08,.85)}}')
+    return 1.2, body, css
+
+
+def invader():  # 👾 the pixel alien marches from side to side, step by step, kicking its legs
+    d = Drawing('1f47e').check(35)
+    # the legs are dark and light, drawn apart: the same class twice keeps the order
+    body = G('inv', d[0:13], G('legs', d[13:15]), d[15:28], G('legs', d[28:30]), G('eyes', d[30:35]))
+    css = (A('inv', 66, 66, 'march 1s linear infinite') + A('legs', 66, 98, 'kick 1s linear infinite')
+           + A('eyes', 66, 60, 'blink 2s infinite')
+           + '@keyframes march{0%,49.9%{transform:translateX(-3px)}50%,100%{transform:translateX(3px)}}'
+           + '@keyframes kick{0%,49.9%{transform:scaleX(1)}50%,100%{transform:scaleX(1.25)}}')
+    return 2, body, css
+
+
+def cat_joy():  # 😹 the cat laughs to tears: the head bobs, the tears fly out
+    d = Drawing('1f639').check(26)
+    body = G('head', d[0:14], G('eyes', d[14:16]), d[16:17], G('mouth', d[17:20])) + G('tl', d[20:23]) + G('tr', d[23:26])
+    # a small sway only: the whiskers are at the edges of the picture
+    css = (A('head', 64, 116, 'catlaugh .5s ease-in-out infinite') + A('eyes', 64, 58, 'squint .25s ease-in-out infinite')
+           + A('mouth', 64, 84, 'laugh .25s ease-in-out infinite')
+           + A('tl', 15, 83, 'tl 1s ease-out infinite') + A('tr', 115, 83, 'tr 1s ease-out infinite')
+           + tear('tl', 18, -20, 0) + tear('tr', -18, -20, 0)
+           + '@keyframes catlaugh{0%,50%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-2px) rotate(-1.5deg)}75%{transform:translateY(-2px) rotate(1.5deg)}}')
+    return 1, body, css
+
+
+def speak_no_evil():  # 🙊 the hands pat the mouth shut, the eyes blink
+    d = Drawing('1f64a').check(47)
+    body = G('head', d[0:17], G('eyes', d[17:25])) + G('hl', d[25:36]) + G('hr', d[36:47])
+    css = (A('head', 64, 116, 'bob .6s ease-in-out infinite') + A('eyes', 64, 54, 'blink 2.4s infinite')
+           + A('hl', 36, 100, 'hush .6s ease-in-out infinite') + A('hr', 90, 100, 'hush .6s ease-in-out -.3s infinite')
+           + '@keyframes hush{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}')
+    return 2.4, body, css
+
+
+def cupid():  # 💘 the heart beats, the arrow quivers in it
+    d = Drawing('1f498').check(14)
+    # the arrow goes through the heart: its back part behind, its front part in front, both moving together
+    body = G('arrow', d[0:1]) + G('heart', d[1:5]) + G('arrow', d[5:14])
+    css = (A('heart', 64, 72, 'beat 1.2s ease-out infinite') + A('arrow', 64, 72, 'quiver 1.2s ease-out infinite')
+           + '@keyframes quiver{0%,40%,100%{transform:translate(0,0)}8%{transform:translate(-2px,2px)}16%{transform:translate(1px,-1px)}'
+           '24%{transform:translate(-.5px,.5px)}32%{transform:translate(0,0)}}')
+    return 1.2, body, css
+
+
+def dizzy_star():  # 💫 the star twirls, its trail flickers
+    d = Drawing('1f4ab').check(6)
+    body = G('t1', d[0:1]) + G('t2', d[1:2]) + G('t3', d[2:3]) + G('star', d[3:6])
+    css = (A('star', 91.5, 39, 'twirl 1.2s ease-in-out infinite')
+           + '.t1{animation:trail 1.2s ease-in-out infinite}.t2{animation:trail 1.2s ease-in-out -.3s infinite}'
+           '.t3{animation:trail 1.2s ease-in-out -.6s infinite}'
+           + '@keyframes twirl{0%,100%{transform:rotate(-15deg) scale(1)}50%{transform:rotate(15deg) scale(.9)}}'
+           + '@keyframes trail{0%,100%{opacity:1}50%{opacity:.35}}')
+    return 1.2, body, css
+
+
+def zzz():  # 💤 the Zs float up one after the other
+    d = Drawing('1f4a4').check(6)
+    body = G('z1', d[0:2]) + G('z2', d[2:4]) + G('z3', d[4:6])
+    css = (A('z1', 34, 91, 'zfloat 2.4s ease-in-out infinite') + A('z2', 80, 52, 'zfloat 2.4s ease-in-out -1.6s infinite')
+           + A('z3', 110, 23, 'zfloat 2.4s ease-in-out -.8s infinite')
+           + '@keyframes zfloat{0%{transform:translate(-4px,5px) scale(.6);opacity:0}25%,75%{transform:translate(0,0) scale(1);opacity:1}'
+           '100%{transform:translate(3px,-3px) scale(1);opacity:0}}')
+    return 2.4, body, css
+
+
+def rainbow():  # 🌈 the colours shimmer one after the other, the clouds bob
+    d = Drawing('1f308').check(29)
+    body = (G('b0', d[0:1]) + G('b1', d[1:2]) + G('b2', d[2:3]) + G('b3', d[3:4]) + G('b4', d[4:5]) + G('b5', d[5:6])
+            + G('cl', d[6:17]) + G('cr', d[17:28]) + d[28:29])
+    css = (''.join(f'.b{i}{{animation:band 1.2s ease-in-out{f" -{i * .2:.1f}s" if i else ""} infinite}}' for i in range(6))
+           + A('cl', 22, 97, 'bob 1.2s ease-in-out infinite') + A('cr', 106, 97, 'bob 1.2s ease-in-out -.6s infinite')
+           + '@keyframes band{0%,100%{opacity:1}50%{opacity:.7}}')
+    return 1.2, body, css
+
+
+def sun():  # ☀️ the rays turn slowly, the sun glows
+    d = Drawing('2600').check(13)
+    body = G('rays', d[0:10]) + G('disc', d[10:13])
+    # ten rays: a turn of 36° brings them back where they were, so the loop has no jump
+    css = (A('rays', 64, 64, 'turn 2.4s linear infinite') + A('disc', 64, 64, 'glowdisc 1.2s ease-in-out infinite')
+           + '@keyframes turn{to{transform:rotate(36deg)}}'
+           + '@keyframes glowdisc{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}')
+    return 2.4, body, css
+
+
+def trophy():  # 🏆 the cup is lifted in triumph, the star twinkles, the shine glows
+    d = Drawing('1f3c6').check(11)
+    body = G('cup', d[0:9], G('star', d[9:10]), G('shine', d[10:11]))
+    css = (A('cup', 64, 123, 'triumph 1.2s ease-in-out infinite') + A('star', 64, 40.6, 'starpop 1.2s ease-in-out infinite')
+           + '.shine{animation:glow .6s ease-in-out infinite}'
+           + '@keyframes triumph{0%,50%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(-2deg)}75%{transform:translateY(-3px) rotate(2deg)}}'
+           + '@keyframes starpop{0%,40%,100%{transform:scale(1) rotate(0)}20%{transform:scale(1.3) rotate(20deg)}}')
+    return 1.2, body, css
+
+
+def ok_hand():  # 👌 okay! the hand rocks and nods
+    d = Drawing('1f44c').check(4)
+    body = G('hand', d[0:4])
+    css = (A('hand', 64, 122, 'okay 1.2s ease-in-out infinite')
+           + '@keyframes okay{0%,50%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}')
+    return 1.2, body, css
+
+
+def thumbs_down():  # 👎 boo: the thumb jabs down, twice
+    d = Drawing('1f44e').check(20)
+    body = G('hand', d[0:20])
+    css = (A('hand', 30, 46, 'boo2 1.2s ease-in-out infinite')
+           + '@keyframes boo2{0%,50%,100%{transform:translateY(0) rotate(0)}20%{transform:translateY(1px) rotate(3deg)}'
+           '35%{transform:translateY(0) rotate(0)}65%{transform:translateY(1px) rotate(3deg)}80%{transform:translateY(0) rotate(0)}}')
+    return 1.2, body, css
+
+
+def rocket():  # 🚀 flying: the rocket shakes, the flame flickers
+    d = Drawing('1f680').check(11)
+    body = G('rocket', d[0:4], G('flame', d[4:6]), d[6:11])
+    css = (A('rocket', 64, 64, 'zoom .4s ease-in-out infinite') + A('flame', 42, 87, 'flame .2s ease-in-out infinite')
+           + '@keyframes zoom{0%,100%{transform:translate(0,0)}50%{transform:translate(1.5px,-1.5px)}}'
+           + '@keyframes flame{0%,100%{transform:scale(1)}50%{transform:scale(.75)}}')
+    return .8, body, css
+
+
+def kiss_mark():  # 💋 the lips pucker up for a kiss
+    d = Drawing('1f48b').check(7)
+    body = G('lips', d[0:7])
+    css = (A('lips', 64, 72, 'smooch 1.2s ease-in-out infinite')
+           + '@keyframes smooch{0%,45%,100%{transform:scale(1,1)}15%{transform:scale(.86,1.1)}30%{transform:scale(.93,1.04)}}')
+    return 1.2, body, css
+
+
 ANIMATIONS = {
     '1f602': joy, '1f923': rofl, '1f60d': heart_eyes, '1f970': hearts_around, '1f618': kiss, '1f609': wink,
     '1f61b': tongue, '1f92a': zany, '1f62d': sobbing, '1f979': holding_tears, '1f621': angry, '1f92f': mind_blown,
@@ -1157,6 +1396,11 @@ ANIMATIONS = {
     '1f928': raised_eyebrow, '1f610': neutral, '1f62c': grimacing, '1f925': lying, '1f924': drooling, '1f637': mask,
     '1f912': fever, '1f920': cowboy, '1f62e': open_mouth, '1fae3': peeking, '1fae1': salute, '1f63b': heart_eyes_cat,
     '1f495': two_hearts, '1f4a5': collision, '2b50': star, '26a1': zap, '1f381': gift, '270c': victory, '1faf6': heart_hands,
+    # fifth round
+    '1f603': big_eyes_grin, '1f636': no_mouth, '1f635': dizzy, '1f615': confused, '1f632': astonished, '1f630': anxious,
+    '1f629': weary, '1f972': smiling_tear, '1f910': zipper, '1f620': angry_face, '1f47f': angry_devil, '1f47e': invader,
+    '1f639': cat_joy, '1f64a': speak_no_evil, '1f498': cupid, '1f4ab': dizzy_star, '1f4a4': zzz, '1f308': rainbow,
+    '2600': sun, '1f3c6': trophy, '1f44c': ok_hand, '1f44e': thumbs_down, '1f680': rocket, '1f48b': kiss_mark,
 }
 
 
