@@ -78,21 +78,24 @@ def poo():
 
 
 def clown():
+    """🤡 curly orange hair at both sides (inside the grid), white face, blue diamonds over the eyes, a big red nose
+    and a wide red smile; rosy cheeks."""
     hair = ('#ff6a3d', '#d8462a')
+    puffs = [(18, 40, 12), (11, 58, 13), (14, 77, 12), (24, 30, 9)]
     out = []
-    for sx in (1, -1):
-        for x, y, r in ((14, 44, 14), (8, 64, 14), (14, 84, 14)):
-            cx = 64 + sx * (64 - x) - (sx < 0) * 0
-            out.append(circle(cx + 2, y + 2.5, r, hair[1]))
-            out.append(circle(cx, y, r, hair[0]))
-    out += face(CLOWN)
+    for fill, o in ((hair[1], (2, 2.5)), (hair[0], (0, 0))):
+        for x, y, r in puffs:
+            out += [circle(x + o[0], y + o[1], r, fill), circle(128 - x + o[0], y + o[1], r, fill)]
+    f = face(CLOWN)
     for x in (44, 84):
-        out += [path(rounded_polygon([(x, 30), (x + 8, 52), (x, 76), (x - 8, 52)], 4), '#5b96f0', .9)]
-    out += eyes(52, 6.5, 8.5)
-    out += [path('M26 76Q64 98 102 76Q98 112 64 112Q30 112 26 76Z', '#e8344f'), path('M36 82Q64 96 92 82Q88 104 64 104Q40 104 36 82Z', MOUTH),
-            path('M38 83Q64 96 90 83L88 88Q64 98 40 88Z', WHITE)]
-    out += [circle(66, 70, 12, '#c72a43'), circle(64, 68, 12, '#f2445f'), ellipse(60, 63, 4, 2.5, WHITE, .7, -35)]
-    return out
+        f += [path(rounded_polygon([(x, 32), (x + 8, 52), (x, 74), (x - 8, 52)], 4), '#5b96f0', .9)]
+    f += eyes(52, 6.5, 8.5)
+    f += [ellipse(26, 76, 9, 6, '#ff8fa0', .55), ellipse(102, 76, 9, 6, '#ff8fa0', .55)]
+    f += [path('M24 78Q64 100 104 78Q100 116 64 116Q28 116 24 78Z', '#e8344f'),
+          path('M34 84Q64 98 94 84Q90 108 64 108Q38 108 34 84Z', MOUTH),
+          path('M36 85Q64 98 92 85L90 90Q64 100 38 90Z', WHITE), ellipse(64, 102, 14, 5, '#f46a7f')]
+    f += [circle(66.5, 72.5, 14, '#c72a43'), circle(64, 70, 14, '#f2445f'), ellipse(58.5, 64, 4.6, 2.8, WHITE, .75, -35)]
+    return out + fit(f, .86, 0, 4)
 
 
 def ogre():
@@ -111,16 +114,22 @@ def ogre():
 
 
 def goblin():
-    nose = ('#ff6a55', '#a8241b')
+    """👺 the red tengu mask: thick white brows sloping down to the middle, fierce yellow eyes, the long nose
+    pointing up and out from under the eyes, a white moustache over a mouth with two fangs."""
     out = face(OGRE)
-    out += [path('M18 34Q36 16 58 36L54 44Q38 30 20 42Z', WHITE), path('M110 34Q92 16 70 36L74 44Q90 30 108 42Z', WHITE)]
-    for x in (40, 88):
-        out += [ellipse(x, 52, 9, 7, '#ffd23a'), circle(x, 52.5, 4, INK)]
+    out += [path('M16 36Q34 16 60 34Q62 40 56 44Q38 30 20 44Q12 42 16 36Z', WHITE),
+            path('M112 36Q94 16 68 34Q66 40 72 44Q90 30 108 44Q116 42 112 36Z', WHITE)]
+    for x, s in ((40, 1), (86, -1)):
+        out += [ellipse(x, 54, 10, 7.5, '#ffd23a'), circle(x + 1.5 * s, 55, 4.3, INK), circle(x + 3 * s, 52.5, 1.4, WHITE),
+                path(f'M{x - 11} 49L{x + 11} 49L{x + 11} 46L{x - 11} 46Z', OGRE[0])]
+    nose = ('#ff6a55', '#a8241b')
     for fill, o in ((nose[1], 3), (nose[0], 0)):
-        out += [circle(62 + o, 78 + o, 14, fill), segment((62 + o, 78 + o), (104 + o, 62 + o), 17, fill)]
-    out += [ellipse(92, 63, 8, 3, WHITE, .5, -20), ellipse(56, 72, 4, 2.5, WHITE, .4, -30)]
-    out += [path('M24 100Q42 84 62 94Q66 90 70 94Q86 84 104 100Q86 96 66 104Q44 96 24 100Z', WHITE),
-            band(64, 122, 16, 6, 235, 305, INK)]
+        out += [path(f'M{50 + o} {86 + o}C{48 + o} {74 + o} {62 + o} {70 + o} {78 + o} {66 + o}L{104 + o} {58 + o}'
+                     f'C{116 + o} {55 + o} {120 + o} {68 + o} {108 + o} {72 + o}L{84 + o} {82 + o}C{74 + o} {88 + o} {62 + o} {96 + o} {50 + o} {86 + o}Z', fill)]
+    out += [ellipse(106, 60, 5, 2.2, WHITE, .5, -15), ellipse(56, 78, 4, 2.4, WHITE, .4, -40)]
+    out += [path('M42 104Q64 96 86 104L84 113Q64 106 44 113Z', MOUTH),
+            path('M46 104.5L50 112L54 102.5Z', WHITE), path('M82 104.5L78 112L74 102.5Z', WHITE)]
+    out += [path('M24 98Q40 86 58 94Q64 90 70 94Q88 86 104 98Q88 96 66 101Q42 96 24 98Z', WHITE)]
     return out
 
 

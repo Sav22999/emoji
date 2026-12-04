@@ -71,15 +71,20 @@ def telescope():
 
 
 def satellite_dish():
-    out = sr(56, 82, 14, 30, 4, STEEL) + sr(36, 108, 54, 14, 6, DARK)
-    out += [g(sp('M10 40Q30 96 90 108Q60 70 10 40Z', METAL), 'translate(0 -14)')]
-    out += [path('M10 26Q30 82 90 94Q72 80 50 64Q30 48 10 26Z', '#e8edf3')]
-    out += line([(44, 68), (78, 32)], 4, '#6f7a8a') + [circle(80, 30, 7, '#f2445f')]
-    for r in (10, 18):
-        out.append(band(80, 30, r, 3.5, -80, 10, '#4fb3f0'))
+    """📡 a dish antenna on a stand, turned to the sky: the bowl with its rim, the feed held out in front of it on
+    three struts, waves of signal coming in."""
+    out = [path('M30 106H74L80 120H24Z', '#2f3540'), rect(26, 104, 52, 8, 3, '#4a5260'), rect(46, 72, 12, 36, 4, '#6f7a8a'),
+           rect(46, 72, 5, 36, 2.5, '#9aa5b4')]
+    out += [ellipse(56, 58, 46, 26, '#6f7a8a', rotate=40), ellipse(52.5, 54.5, 46, 26, '#e8edf3', rotate=40),
+            ellipse(55, 57, 38, 20, '#c3ccd9', rotate=40), ellipse(52, 54, 30, 14, '#d5dce6', rotate=40)]
+    tip = (88, 22)
+    for p in ((20, 30), (52, 56), (78, 84)):
+        out.append(thick(p if p != (52, 56) else (54, 58), tip, 3 if p == (52, 56) else 2.2, '#7d899c'))
+    out += [circle(54, 58, 5, '#7d899c'), circle(tip[0], tip[1], 6, '#f2445f'), circle(tip[0] - 1.6, tip[1] - 1.6, 2, WHITE, .6)]
+    for r in (11, 20):
+        out.append(band(tip[0], tip[1], r, 3.6, -60, 30, '#4fb3f0'))
+    out += [gloss(30, 30, 8, 3, 40, .55)]
     return out
-
-
 # ---------------------------------------------------------------- medical
 
 def syringe():

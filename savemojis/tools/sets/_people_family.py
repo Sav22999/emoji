@@ -110,14 +110,19 @@ def hugging():
 
 
 def footprints():
+    """👣 two bare footprints, one ahead of the other: the wide ball of the foot, the narrow arch, the round heel and
+    five toes getting smaller towards the outside."""
     col = ('#8d6e63', '#6d4c41')
-
-    def foot(c):
-        out = [path('M0 0C10 0 14 14 12 28C10 40 4 46-2 44C-10 42-10 30-10 20C-10 8-8 0 0 0Z', c), ellipse(-1, 52, 8, 9, c)]
-        for i, (x, y, r) in enumerate(((-8, -8, 4.2), (0, -11, 4.6), (7, -9, 4), (12, -4, 3.4), (14, 3, 3))):
-            out.append(circle(x, y, r, c))
-        return out
-    return (place(sh(foot, col, 2.5), 40, 54, 1, -10) + place(sh(foot, col, 2.5), 84, 26, 1, 10))
+    sole = 'M0 -22C11 -23 15 -12 12 -2C10 6 7 12 8 21C9 31 4 37 -3 37C-11 37 -13 29 -11 21C-9 12 -14 4 -14 -6C-14 -17 -9 -22 0 -22Z'
+    toes = ((-7.5, -30, 5.6), (1, -33.5, 4.3), (7.5, -32, 3.7), (12.5, -28, 3.2), (15.5, -22.5, 2.8))
+    def foot(cx, cy, rot, mirror, c, off=0):
+        s = -1 if mirror else 1
+        tr = f'translate({cx + off} {cy + off}) rotate({rot}) scale({s} 1)'
+        return [f'<g transform="{tr}">' + path(sole, c) + ''.join(circle(x, y, r, c) for x, y, r in toes) + '</g>']
+    out = []
+    for cx, cy, rot, m in ((42, 74, -12, True), (86, 52, 10, False)):
+        out += foot(cx, cy, rot, m, col[1], 2.5) + foot(cx, cy, rot, m, col[0])
+    return out
 
 
 def fingerprint():

@@ -206,14 +206,25 @@ def trigram(cx, cy, ang, pattern, c):
 
 
 def dragon_wales(c):
-    """Y Ddraig Goch, walking towards the hoist: raised scalloped wing, curled tail with an arrow tip."""
-    pts = [(-33, -14), (-28, -19), (-24, -25), (-22, -18), (-17, -11), (-7, -7), (-13, -27), (-5, -22), (1, -29),
-           (7, -21), (14, -28), (18, -14), (17, -6), (25, -4), (30, -10), (30, -18), (34, -25), (40, -19), (34, -17),
-           (35, -10), (29, 0), (23, 5), (27, 11), (31, 16), (21, 16), (18, 9), (5, 8), (-3, 8), (-4, 15), (0, 17),
-           (-12, 17), (-11, 7), (-15, 3), (-22, 6), (-27, 3), (-20, 0), (-20, -6), (-27, -9), (-33, -10), (-28, -12)]
-    return shape(xf(pts, 53, 44, 1.1), c) + seg(-33 * 1.1 + 53, -11 * 1.1 + 44, 13, 31, 1.2, c)
-
-
+    """Y Ddraig Goch walking towards the hoist: the head with open jaws and the tongue out, a horn, the neck
+    raised, a scalloped wing up over the back, one fore leg lifted, claws, and the tail curling up to an arrow tip."""
+    t = 4.2
+    out = [ellipse(56, 44, 19, 8.5, c, rotate=-4)]
+    out += shape([(36, 48), (29, 32), (25, 24), (31, 19), (40, 30), (48, 40)], c)
+    out += [ellipse(27, 20, 7.5, 5, c, rotate=-18)]
+    out += shape([(23, 15.5), (13, 14.5), (11, 17.5), (21, 20)], c) + shape([(21, 21.5), (12, 23), (13.5, 25.5), (24, 24.5)], c)
+    out += [thick((15, 19.6), (8.5, 20), 1.4, c)] + shape([(6, 20), (9, 18.2), (9, 21.8)], c)
+    out += shape([(25, 15), (30, 7), (31, 16)], c)
+    out += [circle(26, 18, 1.1, WH)]
+    out += shape([(42, 38), (38, 17), (44, 20), (47, 8), (53, 16), (59, 5), (63, 15), (71, 9), (69, 24), (64, 37)], c)
+    out += [qcurve((72, 44), (89, 24), 4, t, c), qcurve((89, 24), (83, 14), 3, t * .8, c)]
+    out += shape([(81.5, 15.5), (84.5, 9), (78, 11)], c)
+    for p0, p1, p2 in (((42, 47), (32, 52), (26, 48)), ((46, 50), (44, 58), (42, 64)), ((66, 50), (70, 57), (66, 64)),
+                       ((72, 47), (80, 54), (82, 63))):
+        out += [thick(p0, p1, t, c), thick(p1, p2, t * .85, c)]
+        out += shape([(p2[0] - 3.5, p2[1] + 1.5), (p2[0] + 3, p2[1] + 1.5), (p2[0] + 3, p2[1] - 1.5)], c) if p2[1] > 55 else \
+            shape([(p2[0] - 4, p2[1] - 2), (p2[0] + 1, p2[1] - 2.5), (p2[0] + 1, p2[1] + 2)], c)
+    return [f'<g transform="matrix(.88 0 0 .88 9.5 9)">' + ''.join(out) + '</g>']
 def cedar(cx, cy, s, c):
     out = []
     for k, (w, y) in enumerate(((.25, -.95), (.5, -.6), (.75, -.25), (1, .12))):

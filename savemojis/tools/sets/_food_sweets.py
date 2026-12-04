@@ -1,5 +1,7 @@
 """SavEmojis Color — sweets, drinks and dishware."""
 
+import math
+
 from sets._food_kit import *  # noqa: F401,F403
 
 CONE = ('#e8a552', '#bd7a30')
@@ -119,16 +121,37 @@ def cupcake():
 
 
 def pie():
-    out = E(64, 78, 58, 36, ('#e8a552', '#b8742e'), 0, 4)
-    out += [ellipse(64, 74, 50, 28, '#a8302a')]
-    for x in (34, 54, 74, 94):
-        out.append(rect(x - 5, 46, 10, 56, 5, '#f2c070', rotate=(14, x, 74)))
-    for y in (58, 74, 90):
-        out.append(rect(18, y - 5, 92, 10, 5, '#f6ca7a'))
-    out += [band(64, 74, 50, 7, 0, 359.5, '#e8a552'), shine(36, 54, 10, 4, -25, .5)]
+    """🥧 a whole cherry pie seen from the side and above: a tin, a golden crimped crust, and a lattice of pastry
+    over the red filling."""
+    cx, cy, rx, ry = 64, 66, 56, 28
+    out = [path('M8 68L16 104Q18 114 30 114H98Q110 114 112 104L120 68Z', '#8792a2'),
+           path('M8 68L15 99Q17 107 28 107H100Q111 107 113 99L120 68Z', '#aeb8c6'), rect(16, 84, 96, 3, 1.5, '#c9d0da')]
+    out += [ellipse(cx, cy + 3, rx + 2, ry + 2, '#b8742e'), ellipse(cx, cy, rx, ry, '#e8a552')]
+    ix, iy = 45, 19
+    out += [ellipse(cx, cy + 1, ix, iy, '#8a1e1e'), ellipse(cx, cy, ix, iy, '#c0302a')]
+    for x, y, r in ((44, 64, 3.5), (58, 74, 3.5), (80, 60, 3.5), (70, 70, 3), (90, 72, 3)):
+        out.append(circle(x, y, r, '#8a1e1e'))
+    strip = '#f6ca7a'
+    for x in (38, 51, 64, 77, 90):
+        h = iy * math.sqrt(max(0, 1 - ((x - cx) / ix) ** 2)) - 1
+        out += [rect(x - 3.5 + 1, cy - h + 1.5, 7, 2 * h, 3.5, '#c98a3e'), rect(x - 3.5, cy - h, 7, 2 * h, 3.5, strip)]
+    for j, y in enumerate((57, 66, 75)):
+        w = ix * math.sqrt(max(0, 1 - ((y - cy) / iy) ** 2)) - 1
+        out += [rect(cx - w + 1, y - 2.5 + 1.5, 2 * w, 5.5, 2.75, '#c98a3e'), rect(cx - w, y - 2.75, 2 * w, 5.5, 2.75, '#f8d48c')]
+    # woven: every other crossing the upright strip passes over again
+    for i, x in enumerate((38, 51, 64, 77, 90)):
+        for j, y in enumerate((57, 66, 75)):
+            if (i + j) % 2 == 0 and abs(x - cx) / ix < .95:
+                out.append(rect(x - 3.5, y - 4.5, 7, 9, 3.5, strip))
+    # crimped edge
+    for i in range(24):
+        a = math.radians(i * 15)
+        x, y = cx + (rx - 4) * math.cos(a), cy + (ry - 2.5) * math.sin(a)
+        out.append(circle(x, y, 4.6, '#f2b866'))
+    out += [gloss(30, 62, 7, 2.5, -20, .55)]
+    # steam
+    out += [qcurve((50, 30), (54, 8), 4, 4, '#d5dce6'), qcurve((74, 30), (78, 10), 4, 4, '#d5dce6')]
     return out
-
-
 def chocolate_bar():
     parts = R(28, 8, 72, 112, 8, CHOC, 4)
     for i in range(2):
@@ -387,12 +410,29 @@ def spoon_shape(x, y, a, s=1):
     return g(parts, f'translate({x} {y}) rotate({a}) scale({s})')
 
 
+def stick(ax, ay, bx, by, wa, wb, c):
+    """a tapered stick from A (wide end) to B (tip), round ends"""
+    L = math.hypot(bx - ax, by - ay); ux, uy = (bx - ax) / L, (by - ay) / L; nx, ny = -uy, ux
+    ra, rb = wa / 2, wb / 2
+    p = lambda x, y, r, s: (x + nx * r * s, y + ny * r * s)
+    a1, a2, b1, b2 = p(ax, ay, ra, 1), p(ax, ay, ra, -1), p(bx, by, rb, 1), p(bx, by, rb, -1)
+    f = lambda q: f'{q[0]:.2f} {q[1]:.2f}'
+    return path(f'M{f(a1)}L{f(b1)}A{rb} {rb} 0 0 0 {f(b2)}L{f(a2)}A{ra} {ra} 0 0 0 {f(a1)}Z', c)
+
+
 def chopsticks():
     out = []
-    for x0, y0, x1, y1 in ((22, 30, 104, 112), (40, 14, 116, 98)):
-        out += [line(x0 + 2, y0 + 2, x1 + 2, y1 + 2, 9, '#8a5224'), line(x0, y0, x1, y1, 9, '#c98a4b'), line(x0, y0, x0 + 18, y0 + 18, 9, '#e8403c')]
+    for (ax, ay, bx, by) in ((96, 10, 20, 104), (116, 26, 30, 114)):
+        L = math.hypot(bx - ax, by - ay); ux, uy = (bx - ax) / L, (by - ay) / L
+        at = lambda t: (ax + ux * L * t, ay + uy * L * t)
+        w = lambda t: 11 - 7 * t
+        out += [stick(ax + 1.5, ay + 1.5, bx + 1.5, by + 1.5, 11, 4, '#a86c34'), stick(ax, ay, bx, by, 11, 4, '#d69a58')]
+        # lacquered handle with a gold ring, the wood grain light on the tapered part
+        h = at(.34); out += [stick(ax, ay, *h, 11, w(.34), '#c22f3f')]
+        r0, r1 = at(.34), at(.39); out += [stick(*r0, *r1, w(.34) + .6, w(.39) + .6, '#ffc83a')]
+        s0, s1 = at(.45), at(.9); out += [line(s0[0] - uy * 1.6, s0[1] + ux * 1.6, s1[0] - uy * .6, s1[1] + ux * .6, 1.6, '#f2c48a')]
+        out += [line(ax + 4 * ux - uy * 2, ay + 4 * uy + ux * 2, h[0] - 4 * ux - uy * 2, h[1] - 4 * uy + ux * 2, 2, '#ff6b6b', )]
     return out
-
 
 def plate_set():
     out = [fork(14, 64, 0, .95), knife(114, 64, 0, .95)]

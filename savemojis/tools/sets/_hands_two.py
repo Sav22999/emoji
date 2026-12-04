@@ -65,19 +65,25 @@ def folded(t):
 
 
 def heart_hands(t):
-    """🫶 the curled fingers make the top of a heart, the thumbs its point."""
-    half = [(.5, 34, .9), (-4, 28), (-12, 21), (-16.5, 17.5, .5), (-17.5, 12.5, 1.1), (-21.5, 8.5, .5), (-20.5, 3, 1.1),
-            (-23, -2, .5), (-21, -7.5, 1.1), (-19, -12.5, .5), (-11, -16.5), (-5, -16), (-1.5, -20, 1.1), (-4.5, -26),
-            (-12, -31.5), (-24, -32.5), (-34, -28), (-42, -18), (-46, -3), (-44, 12), (-38, 26), (-26, 35.5), (-12, 39.5),
-            (-3, 38.5)]
-    h = Hand(half, [(-x, y) + p[2:] for (x, y, *_), p in zip(half, half)])
+    """🫶 two hands make a heart: the curled fingers are its two rounded lobes at the top (their tips meeting in the
+    middle), the thumbs its point at the bottom; through the hole in the middle the background shows."""
+    left = [(64, 101, 0), (52, 102.5), (42, 104.5), (35, 111), (31, 124, 0), (8, 124, 0), (13, 101), (18, 82), (20, 64),
+            (19, 47), (24, 33), (34, 25), (47, 23.5), (58, 30), (64, 43, 0)]
+    right = [(128 - x, y) + p[2:] for (x, y, *_), p in zip(left, left)][::-1]
+    outer = right[:-1] + left[:-1]          # from the top middle round the right hand, the bottom, up the left hand
+    hole = [(64, 54, 0), (57, 43), (47, 41), (41, 50), (43, 63), (53, 77), (64, 90, 0), (75, 77), (85, 63), (87, 50), (81, 41), (71, 43)]
+    h = Hand(outer, hole[::-1])
+    h.holes = (1,)
     for m in (1, -1):
-        h.lines([(-16.5 * m, 17.5), (-22 * m, 19.5), (-27 * m, 20.5)], [(-21.5 * m, 8.5), (-27 * m, 9), (-32 * m, 9)],
-                [(-23 * m, -2), (-28.5 * m, -2.5), (-34 * m, -3.5)], [(-19 * m, -12.5), (-25 * m, -14.5), (-30 * m, -17)],
-                ends=(.6, .1))
-        h.lines([(-37 * m, 29), (-26 * m, 25), (-15 * m, 22)], ends=(.2, .1))
-    h.shine = (-26, -20, 20)
-    return draw(t, h, box=(6, 16, 122, 114))
+        X = lambda x: x if m > 0 else 128 - x
+        # the folds between the curled fingers, around the lobe
+        h.lines([(X(42), 47), (X(30), 41)], [(X(46), 40), (X(38), 30)], [(X(54), 40.5), (X(52), 28)], ends=(.6, .1))
+        # the thumb, along the bottom of the heart
+        h.lines([(X(36), 98), (X(48), 94), (X(60), 95)], ends=(.1, .5))
+    h.lines([(64, 92), (64, 101)], ends=(.5, .5), w=2.4)
+    h.lines([(64, 43), (64, 54)], ends=(.5, .5), w=2.4)
+    h.shine = (30, 40, 18)
+    return render(h, I, skin(t))
 
 
 # ---------------------------------------------------------------- handshake

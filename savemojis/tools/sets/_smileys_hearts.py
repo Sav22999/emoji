@@ -122,12 +122,15 @@ def heart_exclamation():
 
 
 def heart_on_fire():
-    orange, yellow, red = ('#ff8a2a', '#e0601a'), '#ffd23a', '#ff5a3a'
-    out = []
-    for x, y, s, a, c in ((34, 44, 34, -18, red), (94, 44, 34, 18, red), (64, 30, 40, 0, orange[0]),
-                          (44, 50, 24, -12, yellow), (84, 50, 24, 12, yellow), (64, 44, 26, 0, yellow)):
-        out.append(drop(x, y, s, c, rotate=a))
-    out += heart_full(HEART, 62, 80, 42)
+    """❤️‍🔥 a heart in flames: one flame with several tongues rising round it from behind (red outside, then orange,
+    yellow inside), all of it inside the grid."""
+    out = [path('M22 96C8 80 10 56 24 40C24 52 30 58 36 58C32 40 40 22 56 6C54 24 62 34 70 38C70 26 78 18 90 12'
+                'C86 28 92 40 100 46C102 40 106 34 112 30C120 50 122 76 106 96Z', '#e8432e'),
+           path('M30 92C20 78 22 62 30 52C32 62 38 66 44 66C42 50 48 36 60 24C60 38 66 46 74 50C74 40 80 32 88 28'
+                'C86 40 90 50 96 56C98 52 102 48 104 46C110 62 108 80 98 92Z', '#ff8a2a'),
+           path('M40 90C34 80 36 70 42 64C44 70 48 72 52 72C52 62 56 52 64 44C64 54 70 60 76 62C78 56 82 52 86 50'
+                'C88 62 90 76 84 90Z', '#ffd23a')]
+    out += heart_full(HEART, 64, 88, 38)
     return out
 
 

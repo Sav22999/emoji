@@ -2,6 +2,6 @@
   <path d="M-60.0 0C-36.0 -52.0 36.0 -52.0 60.0 0C36.0 52.0 -36.0 52.0 -60.0 0Z" fill="#c8d0dc" transform="translate(64 64) rotate(-35) translate(3 3)"/>
   <path d="M-60.0 0C-36.0 -52.0 36.0 -52.0 60.0 0C36.0 52.0 -36.0 52.0 -60.0 0Z" fill="#d5dce6" transform="translate(64 64) rotate(-35) translate(-1.5 -1.5)"/>
   <path d="M-60.0 0C-36.0 -52.0 36.0 -52.0 60.0 0C36.0 52.0 -36.0 52.0 -60.0 0Z" fill="#f8f6f0" transform="translate(64 64) rotate(-35)"/>
-  <g transform="translate(64 64) rotate(-35)"><rect x="-36" y="-40" width="10" height="80" rx="5" fill="#e8403c"/><rect x="26" y="-40" width="10" height="80" rx="5" fill="#e8403c"/><ellipse cx="0" cy="0" rx="14" ry="30" fill="#2a4ab0"/></g>
+  <g transform="translate(64 64) rotate(-35)"><rect x="-36" y="-25" width="10" height="50" rx="5" fill="#e8403c"/><rect x="26" y="-25" width="10" height="50" rx="5" fill="#e8403c"/><ellipse cx="0" cy="0" rx="14" ry="30" fill="#2a4ab0"/></g>
   <ellipse cx="42" cy="52" rx="5" ry="13" fill="#ffffff" fill-opacity="0.5" transform="rotate(35 42 52)"/>
 </svg>

@@ -3,35 +3,64 @@
   <circle cx="61" cy="60.5" r="53.5" fill="#ffc83a"/>
   <ellipse cx="40" cy="30" rx="19" ry="10" fill="#ffffff" fill-opacity="0.55" transform="rotate(-32 40 30)"/>
   <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
-  <ellipse cx="44" cy="48" rx="7" ry="9.5" fill="#45290c"/>
-  <circle cx="46.38" cy="44.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
-  <ellipse cx="84" cy="48" rx="7" ry="9.5" fill="#45290c"/>
-  <circle cx="86.38" cy="44.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
-  <circle cx="17" cy="89" r="11.25" fill="#b9c4d3"/>
-  <circle cx="32" cy="81.5" r="13.75" fill="#b9c4d3"/>
-  <circle cx="47" cy="89" r="11.25" fill="#b9c4d3"/>
-  <circle cx="32" cy="94" r="11.25" fill="#b9c4d3"/>
-  <circle cx="15" cy="86.5" r="11.25" fill="#eef2f7"/>
-  <circle cx="30" cy="79" r="13.75" fill="#eef2f7"/>
-  <circle cx="45" cy="86.5" r="11.25" fill="#eef2f7"/>
-  <circle cx="30" cy="91.5" r="11.25" fill="#eef2f7"/>
-  <ellipse cx="25" cy="76.5" rx="6.25" ry="3.12" fill="#ffffff" fill-opacity="0.7" transform="rotate(-25 25 76.5)"/>
-  <circle cx="81.8" cy="95.2" r="12.15" fill="#b9c4d3"/>
-  <circle cx="98" cy="87.1" r="14.85" fill="#b9c4d3"/>
-  <circle cx="114.2" cy="95.2" r="12.15" fill="#b9c4d3"/>
-  <circle cx="98" cy="100.6" r="12.15" fill="#b9c4d3"/>
-  <circle cx="79.8" cy="92.7" r="12.15" fill="#eef2f7"/>
-  <circle cx="96" cy="84.6" r="14.85" fill="#eef2f7"/>
-  <circle cx="112.2" cy="92.7" r="12.15" fill="#eef2f7"/>
-  <circle cx="96" cy="98.1" r="12.15" fill="#eef2f7"/>
-  <ellipse cx="90.6" cy="81.9" rx="6.75" ry="3.38" fill="#ffffff" fill-opacity="0.7" transform="rotate(-25 90.6 81.9)"/>
-  <circle cx="49.6" cy="108.9" r="10.8" fill="#b9c4d3"/>
-  <circle cx="64" cy="101.7" r="13.2" fill="#b9c4d3"/>
-  <circle cx="78.4" cy="108.9" r="10.8" fill="#b9c4d3"/>
-  <circle cx="64" cy="113.7" r="10.8" fill="#b9c4d3"/>
-  <circle cx="47.6" cy="106.4" r="10.8" fill="#eef2f7"/>
-  <circle cx="62" cy="99.2" r="13.2" fill="#eef2f7"/>
-  <circle cx="76.4" cy="106.4" r="10.8" fill="#eef2f7"/>
-  <circle cx="62" cy="111.2" r="10.8" fill="#eef2f7"/>
-  <ellipse cx="57.2" cy="96.8" rx="6" ry="3" fill="#ffffff" fill-opacity="0.7" transform="rotate(-25 57.2 96.8)"/>
+  <ellipse cx="44" cy="50" rx="7" ry="9.5" fill="#45290c"/>
+  <circle cx="46.38" cy="46.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
+  <ellipse cx="84" cy="50" rx="7" ry="9.5" fill="#45290c"/>
+  <circle cx="86.38" cy="46.01" r="2.8" fill="#ffffff" fill-opacity="0.95"/>
+  <circle cx="15.6" cy="30.2" r="7.5" fill="#9eadc4"/>
+  <circle cx="25.1" cy="24.2" r="10" fill="#9eadc4"/>
+  <circle cx="35.6" cy="29.7" r="7" fill="#9eadc4"/>
+  <circle cx="25.6" cy="33.7" r="6.5" fill="#9eadc4"/>
+  <circle cx="13" cy="27" r="7.5" fill="#f5f8fc"/>
+  <circle cx="22.5" cy="21" r="10" fill="#f5f8fc"/>
+  <circle cx="33" cy="26.5" r="7" fill="#f5f8fc"/>
+  <circle cx="23" cy="30.5" r="6.5" fill="#f5f8fc"/>
+  <ellipse cx="19.5" cy="17.5" rx="3.8" ry="1.81" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 19.5 17.5)"/>
+  <circle cx="98.6" cy="33.2" r="7" fill="#9eadc4"/>
+  <circle cx="108.6" cy="26.7" r="9.5" fill="#9eadc4"/>
+  <circle cx="118.6" cy="32.7" r="7" fill="#9eadc4"/>
+  <circle cx="108.6" cy="36.2" r="6.5" fill="#9eadc4"/>
+  <circle cx="96" cy="30" r="7" fill="#f5f8fc"/>
+  <circle cx="106" cy="23.5" r="9.5" fill="#f5f8fc"/>
+  <circle cx="116" cy="29.5" r="7" fill="#f5f8fc"/>
+  <circle cx="106" cy="33" r="6.5" fill="#f5f8fc"/>
+  <ellipse cx="103" cy="20" rx="3.6" ry="1.71" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 103 20)"/>
+  <circle cx="16" cy="98.8" r="12" fill="#9eadc4"/>
+  <circle cx="33" cy="88.8" r="15" fill="#9eadc4"/>
+  <circle cx="54" cy="92.8" r="15" fill="#9eadc4"/>
+  <circle cx="75" cy="84.8" r="16.5" fill="#9eadc4"/>
+  <circle cx="97" cy="90.8" r="15" fill="#9eadc4"/>
+  <circle cx="116" cy="98.8" r="11.5" fill="#9eadc4"/>
+  <circle cx="65" cy="98.8" r="12" fill="#9eadc4"/>
+  <circle cx="39" cy="100.8" r="10" fill="#9eadc4"/>
+  <circle cx="101" cy="100.8" r="10" fill="#9eadc4"/>
+  <circle cx="13" cy="95" r="12" fill="#f5f8fc"/>
+  <circle cx="30" cy="85" r="15" fill="#f5f8fc"/>
+  <circle cx="51" cy="89" r="15" fill="#f5f8fc"/>
+  <circle cx="72" cy="81" r="16.5" fill="#f5f8fc"/>
+  <circle cx="94" cy="87" r="15" fill="#f5f8fc"/>
+  <circle cx="113" cy="95" r="11.5" fill="#f5f8fc"/>
+  <circle cx="62" cy="95" r="12" fill="#f5f8fc"/>
+  <circle cx="36" cy="97" r="10" fill="#f5f8fc"/>
+  <circle cx="98" cy="97" r="10" fill="#f5f8fc"/>
+  <ellipse cx="25" cy="77" rx="6" ry="2.86" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 25 77)"/>
+  <ellipse cx="66" cy="72" rx="6.5" ry="3.1" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 66 72)"/>
+  <ellipse cx="90" cy="78.5" rx="5" ry="2.38" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 90 78.5)"/>
+  <circle cx="19.2" cy="106.2" r="12.5" fill="#c3cedf"/>
+  <circle cx="41.2" cy="107.2" r="14" fill="#c3cedf"/>
+  <circle cx="65.2" cy="104.2" r="15.5" fill="#c3cedf"/>
+  <circle cx="89.2" cy="105.2" r="13.5" fill="#c3cedf"/>
+  <circle cx="108.2" cy="106.2" r="9" fill="#c3cedf"/>
+  <circle cx="24" cy="111.8" r="12.5" fill="#9eadc4"/>
+  <circle cx="46" cy="112.8" r="14" fill="#9eadc4"/>
+  <circle cx="70" cy="109.8" r="15.5" fill="#9eadc4"/>
+  <circle cx="94" cy="110.8" r="13.5" fill="#9eadc4"/>
+  <circle cx="113" cy="111.8" r="9" fill="#9eadc4"/>
+  <circle cx="21" cy="108" r="12.5" fill="#f5f8fc"/>
+  <circle cx="43" cy="109" r="14" fill="#f5f8fc"/>
+  <circle cx="67" cy="106" r="15.5" fill="#f5f8fc"/>
+  <circle cx="91" cy="107" r="13.5" fill="#f5f8fc"/>
+  <circle cx="110" cy="108" r="9" fill="#f5f8fc"/>
+  <ellipse cx="39" cy="100" rx="5" ry="2.38" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 39 100)"/>
+  <ellipse cx="63" cy="96.5" rx="5.5" ry="2.62" fill="#ffffff" fill-opacity="0.9" transform="rotate(-22 63 96.5)"/>
 </svg>

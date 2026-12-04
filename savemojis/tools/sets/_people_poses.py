@@ -215,8 +215,9 @@ def man_dancing(t, gd):
 def levitating(t, gd):
     P = {k: (x, y - 8) for k, (x, y) in POSES['stand'].items()}
     collar = lambda k: path('M60 30L64 42L68 30Z', WHITE)
-    return figure(t, 'm', P, cloth='black', pants='black', foot_dir=0, extra_near=[collar],
-                  head_kw={'hat': [g('translate(0 -4)', _fedora_black())]}) + [ellipse(64, 120, 22, 4.5, '#000000', .2)]
+    # smaller and lower, so the top of the hat is not cut
+    return fit(figure(t, 'm', P, cloth='black', pants='black', foot_dir=0, extra_near=[collar],
+                      head_kw={'hat': [g('translate(0 -4)', _fedora_black())]}) + [ellipse(64, 120, 22, 4.5, '#000000', .2)], .86, 0, 5)
 
 
 def _fedora_black():
@@ -268,26 +269,34 @@ def fencing(t, gender):
 
 
 def horse():
-    b = ('#a46e3e', '#7d5129')
+    """A racehorse at full gallop, facing left: the neck stretched forward, the front legs reaching out and the hind
+    legs pushing back, the tail flying."""
+    b = ('#b8763e', '#8c5527')
     mane = '#4a2c16'
-
-    def f(c):
-        return [seg((86, 86), (110, 104), 8, c), seg((84, 86), (100, 110), 8, c), seg((42, 86), (16, 96), 8, c), seg((46, 88), (30, 108), 8, c),
-                ellipse(66, 78, 34, 16, c), path('M36 76L28 48L40 42L52 70Z', c), ellipse(28, 48, 14, 8, c, rotate=30),
-                path('M98 70C112 66 120 76 122 92C114 84 106 80 98 80Z', c)]
-    return sh(f, b) + [path('M30 40L44 44L52 66L46 66Z', mane), path('M34 38L38 28L42 40Z', b[1]), circle(26, 46, 2.5, INK),
-                       ellipse(52, 70, 14, 6, WHITE, .3, -20)]
-
-
+    hoof = '#3a2a1e'
+    far = lambda c: [seg((50, 80), (40, 94), 8.5, c), seg((40, 94), (28, 104), 6.5, c), seg((90, 80), (96, 96), 9, c), seg((96, 96), (84, 108), 6.5, c)]
+    near = lambda c: [seg((46, 78), (30, 84), 9.5, c), seg((30, 84), (12, 80), 7, c), seg((96, 78), (108, 90), 11, c), seg((108, 90), (119, 97), 7, c)]
+    body = lambda c: [ellipse(70, 72, 31, 14.5, c, rotate=-6), path('M38 74C34 62 30 52 24 42L36 34C44 46 52 56 58 64Z', c),
+                      ellipse(28, 38, 9, 8, c), path('M24 32C18 36 12 42 8 50C7 54 10 57 14 56C20 54 28 50 34 44Z', c), ellipse(94, 76, 12, 11, c)]
+    out = sh(far, ('#8c5527', '#6a3e1c'), 2) + [circle(28, 104, 3.6, hoof), circle(84, 108, 3.6, hoof)]
+    out += [path('M98 64C110 60 118 64 124 74C118 72 112 72 106 76C104 72 102 70 98 70Z', mane)]
+    out += sh(lambda c: body(c) + near(c), b)
+    out += [circle(12, 80, 3.8, hoof), circle(119, 97, 3.8, hoof)]
+    # the mane along the neck, the ear, the eye and the nostril
+    out += [path('M33 30C42 38 50 52 58 62L54 64C46 54 38 44 30 36Z', mane), path('M28 32L30 21L37 30Z', b[1]),
+            circle(25, 37, 2.4, INK), ellipse(11, 50, 2, 1.4, '#5a3418', None, -30), ellipse(66, 66, 16, 5, WHITE, .25, -8)]
+    # a number cloth under the saddle
+    out += [path('M62 58H86Q88 72 82 76H64Q60 70 62 58Z', WHITE), rect(68, 62, 10, 9, 2, '#e2483d')]
+    return out
 @reg('1f3c7')
 def horse_racing(t, gender):
-    P = dict(head=(60, 30), s=(66, 44), h=(80, 58), e1=(54, 50), h1=(40, 50), e2=(60, 52), h2=(42, 54),
-             k1=(66, 62), f1=(78, 70), k2=(68, 62), f2=(80, 70))
+    """🏇 a jockey crouched forward on a galloping racehorse."""
+    P = dict(head=(54, 28), s=(62, 42), h=(76, 56), e1=(48, 48), h1=(34, 50), e2=(54, 50), h2=(36, 52),
+             k1=(64, 60), f1=(76, 68), k2=(66, 60), f2=(78, 68))
     rider = figure(t, 'n', P, cloth='yellow', pants='white', head_r=12, arm_t=8, leg_t=9.5, torso_t=18,
                    head_kw={'hair': 'none', 'hat': jockey_cap('red')})
-    reins = [seg((40, 50), (30, 46), 2, '#3a3f4c')]
+    reins = [seg((34, 50), (24, 44), 2, '#3a3f4c')]
     return horse() + reins + rider
-
 
 @reg('26f7')
 def skier(t, gender):

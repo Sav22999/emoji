@@ -1,14 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <ellipse cx="68" cy="82" rx="58" ry="36" fill="#b8742e"/>
-  <ellipse cx="64" cy="78" rx="58" ry="36" fill="#e8a552"/>
-  <ellipse cx="64" cy="74" rx="50" ry="28" fill="#a8302a"/>
-  <rect x="29" y="46" width="10" height="56" rx="5" fill="#f2c070" transform="rotate(14 34 74)"/>
-  <rect x="49" y="46" width="10" height="56" rx="5" fill="#f2c070" transform="rotate(14 54 74)"/>
-  <rect x="69" y="46" width="10" height="56" rx="5" fill="#f2c070" transform="rotate(14 74 74)"/>
-  <rect x="89" y="46" width="10" height="56" rx="5" fill="#f2c070" transform="rotate(14 94 74)"/>
-  <rect x="18" y="53" width="92" height="10" rx="5" fill="#f6ca7a"/>
-  <rect x="18" y="69" width="92" height="10" rx="5" fill="#f6ca7a"/>
-  <rect x="18" y="85" width="92" height="10" rx="5" fill="#f6ca7a"/>
-  <path d="M117.5 74A53.5 53.5 0 1 1 117.5 73.53A3.5 3.5 0 0 1 110.5 73.59A46.5 46.5 0 1 0 110.5 74A3.5 3.5 0 0 1 117.5 74Z" fill="#e8a552"/>
-  <ellipse cx="36" cy="54" rx="10" ry="4" fill="#ffffff" fill-opacity="0.5" transform="rotate(-25 36 54)"/>
+  <path d="M8 68L16 104Q18 114 30 114H98Q110 114 112 104L120 68Z" fill="#8792a2"/>
+  <path d="M8 68L15 99Q17 107 28 107H100Q111 107 113 99L120 68Z" fill="#aeb8c6"/>
+  <rect x="16" y="84" width="96" height="3" rx="1.5" fill="#c9d0da"/>
+  <ellipse cx="64" cy="69" rx="58" ry="30" fill="#b8742e"/>
+  <ellipse cx="64" cy="66" rx="56" ry="28" fill="#e8a552"/>
+  <ellipse cx="64" cy="67" rx="45" ry="19" fill="#8a1e1e"/>
+  <ellipse cx="64" cy="66" rx="45" ry="19" fill="#c0302a"/>
+  <circle cx="44" cy="64" r="3.5" fill="#8a1e1e"/>
+  <circle cx="58" cy="74" r="3.5" fill="#8a1e1e"/>
+  <circle cx="80" cy="60" r="3.5" fill="#8a1e1e"/>
+  <circle cx="70" cy="70" r="3" fill="#8a1e1e"/>
+  <circle cx="90" cy="72" r="3" fill="#8a1e1e"/>
+  <rect x="35.5" y="52.99" width="7" height="29.02" rx="3.5" fill="#c98a3e"/>
+  <rect x="34.5" y="51.49" width="7" height="29.02" rx="3.5" fill="#f6ca7a"/>
+  <rect x="48.5" y="50.31" width="7" height="34.38" rx="3.5" fill="#c98a3e"/>
+  <rect x="47.5" y="48.81" width="7" height="34.38" rx="3.5" fill="#f6ca7a"/>
+  <rect x="61.5" y="49.5" width="7" height="36" rx="3.5" fill="#c98a3e"/>
+  <rect x="60.5" y="48" width="7" height="36" rx="3.5" fill="#f6ca7a"/>
+  <rect x="74.5" y="50.31" width="7" height="34.38" rx="3.5" fill="#c98a3e"/>
+  <rect x="73.5" y="48.81" width="7" height="34.38" rx="3.5" fill="#f6ca7a"/>
+  <rect x="87.5" y="52.99" width="7" height="29.02" rx="3.5" fill="#c98a3e"/>
+  <rect x="86.5" y="51.49" width="7" height="29.02" rx="3.5" fill="#f6ca7a"/>
+  <rect x="26.37" y="56" width="77.26" height="5.5" rx="2.75" fill="#c98a3e"/>
+  <rect x="25.37" y="54.25" width="77.26" height="5.5" rx="2.75" fill="#f8d48c"/>
+  <rect x="21" y="65" width="88" height="5.5" rx="2.75" fill="#c98a3e"/>
+  <rect x="20" y="63.25" width="88" height="5.5" rx="2.75" fill="#f8d48c"/>
+  <rect x="26.37" y="74" width="77.26" height="5.5" rx="2.75" fill="#c98a3e"/>
+  <rect x="25.37" y="72.25" width="77.26" height="5.5" rx="2.75" fill="#f8d48c"/>
+  <rect x="34.5" y="52.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="34.5" y="70.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="47.5" y="61.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="60.5" y="52.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="60.5" y="70.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="73.5" y="61.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="86.5" y="52.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <rect x="86.5" y="70.5" width="7" height="9" rx="3.5" fill="#f6ca7a"/>
+  <circle cx="116" cy="66" r="4.6" fill="#f2b866"/>
+  <circle cx="114.23" cy="72.6" r="4.6" fill="#f2b866"/>
+  <circle cx="109.03" cy="78.75" r="4.6" fill="#f2b866"/>
+  <circle cx="100.77" cy="84.03" r="4.6" fill="#f2b866"/>
+  <circle cx="90" cy="88.08" r="4.6" fill="#f2b866"/>
+  <circle cx="77.46" cy="90.63" r="4.6" fill="#f2b866"/>
+  <circle cx="64" cy="91.5" r="4.6" fill="#f2b866"/>
+  <circle cx="50.54" cy="90.63" r="4.6" fill="#f2b866"/>
+  <circle cx="38" cy="88.08" r="4.6" fill="#f2b866"/>
+  <circle cx="27.23" cy="84.03" r="4.6" fill="#f2b866"/>
+  <circle cx="18.97" cy="78.75" r="4.6" fill="#f2b866"/>
+  <circle cx="13.77" cy="72.6" r="4.6" fill="#f2b866"/>
+  <circle cx="12" cy="66" r="4.6" fill="#f2b866"/>
+  <circle cx="13.77" cy="59.4" r="4.6" fill="#f2b866"/>
+  <circle cx="18.97" cy="53.25" r="4.6" fill="#f2b866"/>
+  <circle cx="27.23" cy="47.97" r="4.6" fill="#f2b866"/>
+  <circle cx="38" cy="43.92" r="4.6" fill="#f2b866"/>
+  <circle cx="50.54" cy="41.37" r="4.6" fill="#f2b866"/>
+  <circle cx="64" cy="40.5" r="4.6" fill="#f2b866"/>
+  <circle cx="77.46" cy="41.37" r="4.6" fill="#f2b866"/>
+  <circle cx="90" cy="43.92" r="4.6" fill="#f2b866"/>
+  <circle cx="100.77" cy="47.97" r="4.6" fill="#f2b866"/>
+  <circle cx="109.03" cy="53.25" r="4.6" fill="#f2b866"/>
+  <circle cx="114.23" cy="59.4" r="4.6" fill="#f2b866"/>
+  <ellipse cx="30" cy="62" rx="7" ry="2.5" fill="#ffffff" fill-opacity="0.55" transform="rotate(-20 30 62)"/>
+  <path d="M51.83 29.18L51.38 28.19L51 27.25L50.68 26.32L50.41 25.41L50.19 24.52L50.02 23.64L49.9 22.77L49.83 21.92L49.81 21.08L49.84 20.26L49.91 19.45L50.03 18.64L50.2 17.85L50.42 17.06L50.68 16.28L51 15.5L51.36 14.73L51.78 13.96L52.25 13.2L52.77 12.44L53.34 11.68L53.97 10.93L54.65 10.18L55.42 9.41L52.58 6.59L51.76 7.42L50.96 8.3L50.21 9.19L49.52 10.1L48.89 11.02L48.32 11.96L47.8 12.92L47.34 13.89L46.94 14.88L46.6 15.88L46.32 16.9L46.1 17.93L45.94 18.97L45.84 20.02L45.81 21.07L45.84 22.14L45.93 23.21L46.08 24.29L46.28 25.37L46.55 26.46L46.88 27.55L47.26 28.65L47.7 29.75L48.17 30.82Z" fill="#d5dce6"/><circle cx="50" cy="30" r="2" fill="#d5dce6"/><circle cx="54" cy="8" r="2" fill="#d5dce6"/>
+  <path d="M75.8 29.14L75.36 28.21L74.99 27.35L74.67 26.5L74.41 25.67L74.19 24.86L74.03 24.06L73.91 23.28L73.84 22.52L73.82 21.77L73.85 21.04L73.92 20.32L74.04 19.61L74.2 18.91L74.41 18.21L74.67 17.53L74.98 16.84L75.33 16.17L75.74 15.49L76.2 14.82L76.71 14.15L77.28 13.49L77.9 12.83L78.57 12.17L79.33 11.49L76.67 8.51L75.84 9.24L75.04 10.03L74.29 10.82L73.6 11.64L72.96 12.48L72.38 13.33L71.85 14.2L71.38 15.09L70.97 16L70.63 16.93L70.34 17.87L70.12 18.82L69.96 19.79L69.86 20.77L69.82 21.76L69.85 22.75L69.94 23.75L70.09 24.76L70.3 25.78L70.57 26.79L70.89 27.81L71.28 28.84L71.72 29.87L72.2 30.86Z" fill="#d5dce6"/><circle cx="74" cy="30" r="2" fill="#d5dce6"/><circle cx="78" cy="10" r="2" fill="#d5dce6"/>
 </svg>

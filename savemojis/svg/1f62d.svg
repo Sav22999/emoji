@@ -5,12 +5,12 @@
   <circle cx="24" cy="50" r="4" fill="#ffffff" fill-opacity="0.4"/>
   <path d="M32.72 49.9A12 12 0 0 1 55.28 49.9A3 3 0 0 1 49.64 51.95A6 6 0 0 0 38.36 51.95A3 3 0 0 1 32.72 49.9Z" fill="#45290c"/>
   <path d="M72.72 49.9A12 12 0 0 1 95.28 49.9A3 3 0 0 1 89.64 51.95A6 6 0 0 0 78.36 51.95A3 3 0 0 1 72.72 49.9Z" fill="#45290c"/>
-  <rect x="39.5" y="59.5" width="12" height="50" rx="6" fill="#2c8fd6"/>
-  <rect x="38" y="58" width="12" height="50" rx="6" fill="#4fb3f0"/>
-  <rect x="41" y="64" width="3" height="30" rx="1.5" fill="#ffffff" fill-opacity="0.6"/>
-  <rect x="79.5" y="59.5" width="12" height="50" rx="6" fill="#2c8fd6"/>
-  <rect x="78" y="58" width="12" height="50" rx="6" fill="#4fb3f0"/>
-  <rect x="81" y="64" width="3" height="30" rx="1.5" fill="#ffffff" fill-opacity="0.6"/>
-  <path d="M50 72Q64 67 78 72Q88 88.8 84 100Q64 104 44 100Q40 88.8 50 72Z" fill="#7a3510"/>
-  <ellipse cx="64" cy="95" rx="13.2" ry="6" fill="#ec5a6e"/>
+  <path d="M33 58C36 70 28 80 32 92C35 102 26 110 28 118L46 118C46 108 39 100 42 90C45 80 41 68 44 58Z" fill="#2c8fd6" transform="translate(1.5 2)"/>
+  <path d="M33 58C36 70 28 80 32 92C35 102 26 110 28 118L46 118C46 108 39 100 42 90C45 80 41 68 44 58Z" fill="#4fb3f0"/>
+  <path d="M37 64C39 72 33 80 36 90" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M95 58C92 70 100 80 96 92C93 102 102 110 100 118L82 118C82 108 89 100 86 90C83 80 87 68 84 58Z" fill="#2c8fd6" transform="translate(1.5 2)"/>
+  <path d="M95 58C92 70 100 80 96 92C93 102 102 110 100 118L82 118C82 108 89 100 86 90C83 80 87 68 84 58Z" fill="#4fb3f0"/>
+  <path d="M91 64C89 72 95 80 92 90" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M52 70Q64 65 76 70Q86 88.0 82 100Q64 104 46 100Q42 88.0 52 70Z" fill="#7a3510"/>
+  <ellipse cx="64" cy="95" rx="12" ry="6" fill="#ec5a6e"/>
 </svg>

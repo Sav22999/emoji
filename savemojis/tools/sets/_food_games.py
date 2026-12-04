@@ -35,15 +35,26 @@ def kite():
 
 
 def water_pistol():
-    out = R(14, 40, 90, 30, 14, ('#5cc24a', '#3e8f33'), 3.5)
-    out += R(96, 46, 22, 14, 5, ('#ff9a2e', '#e0701a'), 2)
-    out += P('M54 64H82L74 116C73 120 70 122 66 122H48C44 122 42 118 44 114Z', ('#5cc24a', '#3e8f33'), 3)
-    out += [band(52, 70, 13, 6, 0, 180, '#ff9a2e')]
-    out += R(30, 18, 36, 26, 10, ('#4fb3f0', '#2c8fd6'), 2.5) + [rect(36, 22, 24, 6, 3, WHITE, .5)]
-    out += [shine(30, 50, 12, 4, -5, .5), circle(118, 54, 3, '#4fb3f0'), circle(124, 46, 2, '#4fb3f0')]
+    """🔫 a toy water gun pointing right: a chunky green body, a see-through tank on top half full of water, a grip
+    raked backwards with finger grooves, a trigger in its guard, an orange nozzle squirting a jet of drops."""
+    G = ('#5cc24a', '#3e8f33')
+    O = ('#ff9a2e', '#e0701a')
+    out = P('M44 66H70L60 114C59 119 55 122 50 122H34C28 122 25 117 27 112Z', G, 3)
+    out += [rect(39, 86, 21, 3.5, 1.75, G[1]), rect(36, 96, 21, 3.5, 1.75, G[1]), rect(33, 106, 20, 3.5, 1.75, G[1])]
+    out += [band(76, 68, 12, 5, 0, 180, O[0]), path('M70 68H76Q78 74 74 78Q72 74 70 72Z', O[1])]
+    out += P('M24 40H96Q104 40 104 48V60Q104 68 96 68H28Q12 68 12 54Q12 40 24 40Z', G, 3.5)
+    out += [rect(18, 60, 80, 4, 2, G[1], .6)]
+    out += R(100, 46, 14, 16, 4, O, 2) + [rect(112, 48, 4, 12, 2, O[1])]
+    # the tank: clear plastic with the water inside
+    out += [rect(34, 14, 40, 30, 10, '#9bd4f5'), rect(32, 12, 40, 30, 10, '#d8f0ff'), path('M32 28H72V32Q72 42 62 42H42Q32 42 32 32Z', '#4fb3f0'),
+            ellipse(52, 28, 20, 2.4, '#7cc6f2'),
+            rect(46, 6, 12, 8, 3, O[0]), rect(38, 16, 6, 10, 3, WHITE, .7)]
+    out += [shine(30, 47, 10, 3.5, -5, .55)]
+    # the jet
+    out += [path('M116 50Q122 50 126 53Q127 56 124 57Q120 57 116 58Z', '#2c8fd6'), path('M116 49Q122 49 126 52Q126 55 123 55Q120 55 116 57Z', '#4fb3f0')]
+    for x, y, r in ((121, 64, 2.6), (124.5, 71, 2.2), (119, 74, 1.8)):
+        out += [circle(x + .6, y + .8, r, '#2c8fd6'), circle(x, y, r, '#4fb3f0')]
     return out
-
-
 def pool_ball():
     out = [circle(68, 68, 56, '#0e1014'), circle(64, 64, 56, '#2a2e38'), circle(64, 60, 26, '#ffffff')]
     out += glyph(8, 64 - 26 * .31, 45, 30, INKY)
@@ -201,17 +212,37 @@ def chess_pawn():
 
 
 def joker():
-    out = R(18, 6, 92, 116, 12, ('#ffffff', '#c8d0dc'), 4)
-    out.insert(1, rect(16.5, 4.5, 92, 116, 12, RIM))
-    out += [path('M30 70C30 46 40 30 52 24C48 40 56 54 64 58C72 54 80 40 76 24C88 30 98 46 98 70Z', '#7b55e0'),
-            path('M30 70C24 52 14 44 8 48C16 54 22 62 30 70Z', '#e8403c'), path('M98 70C104 52 114 44 120 48C112 54 106 62 98 70Z', '#ffc83a'),
-            path('M52 24C48 40 56 54 64 58C72 54 80 40 76 24C70 32 58 32 52 24Z', '#5cc24a')]
-    out += [circle(52, 22, 6, '#ffc83a'), circle(76, 22, 6, '#e8403c'), circle(10, 48, 5, '#ffc83a'), circle(118, 48, 5, '#4fb3f0')]
-    out += [rect(30, 66, 68, 10, 5, '#ffc83a'), ellipse(64, 92, 22, 16, '#ffd84d'), band(64, 90, 10, 4, 30, 150, INK),
-            ellipse(56, 88, 2.5, 3.5, INK), ellipse(72, 88, 2.5, 3.5, INK)]
+    out = [rect(20, 8, 92, 116, 12, '#c8d0dc'), rect(16.5, 4.5, 92, 116, 12, '#e3e8ef'), rect(18, 6, 92, 116, 12, '#ffffff')]
+    star = lambda x, y, r: path(rounded_polygon(star_points(x, y, r, r * .45), 1), '#e8403c')
+    out += [star(31, 19, 6.5), star(97, 109, 6.5)]
+    # ruffled collar under the chin, two rows of points
+    def ruff(y, w, n, c):
+        x0 = 64 - w / 2; step = w / n
+        d = f'M{x0} {y}' + ''.join(f'L{x0 + step * (i + .5):.1f} {y + 12}L{x0 + step * (i + 1):.1f} {y}' for i in range(n)) + 'Z'
+        return path(d, c)
+    out += [path('M44 96Q64 102 84 96L80 104Q64 108 48 104Z', '#5a3fb8'), ruff(94, 56, 5, '#7b55e0'), ruff(96, 40, 4, '#9f7cf0')]
+    # the head
+    out += [circle(64, 74, 22, '#ffd84d'), ellipse(70, 84, 14, 8, '#ffc83a', .55)]
+    out += [ellipse(56, 76, 2.8, 3.8, INK), ellipse(72, 76, 2.8, 3.8, INK), band(64, 82, 9, 4, 25, 155, INK),
+            circle(51, 85, 3.5, '#ff8fa0', .7), circle(77, 85, 3.5, '#ff8fa0', .7), circle(64, 79, 3.2, '#e8403c')]
+    # the hat, pulled down over the head: two floppy points falling to the sides, one standing up
+    left = 'M60 56C54 36 38 26 24 30C17 33 15 44 18 58C24 48 32 44 40 46C44 50 44 56 44 62Z'
+    right = left.replace('M60', 'M68')
+    right = 'M68 56C74 36 90 26 104 30C111 33 113 44 110 58C104 48 96 44 88 46C84 50 84 56 84 62Z'
+    mid = 'M46 58C46 40 54 24 64 14C74 24 82 40 82 58Z'
+    out += [path(left, '#e8403c'), path('M44 62C44 56 44 50 40 46C32 44 24 48 18 58C26 50 34 50 38 54C40 57 41 60 41 62Z', '#b8232b'),
+            path(right, '#4fb3f0'), path('M84 62C84 56 84 50 88 46C96 44 104 48 110 58C102 50 94 50 90 54C88 57 87 60 87 62Z', '#2c8fd6'),
+            path(mid, '#ffc83a'), path('M64 14C70 22 76 34 78 50C72 36 68 26 64 14Z', '#f0a020')]
+    hat = out[-6:]; del out[-6:]
+    # the brim follows the round of the forehead
+    out += [path('M38 66C38 56 50 52 64 52C78 52 90 56 90 66C82 60 74 58 64 58C54 58 46 60 38 66Z', '#5cc24a'),
+            path('M38 66C46 60 54 58 64 58C74 58 82 60 90 66C88 62 80 60 64 60C48 60 40 62 38 66Z', '#3e9a33')]
+    hat += out[-2:]; del out[-2:]
+    out.append(g(hat, 'matrix(.86 0 0 1 8.96 0)'))
+    for x, y in ((24.4, 61), (103.6, 61), (64, 12)):
+        out += [circle(x, y, 6, '#ffd23a'), circle(x + 1.5, y + 1.5, 4.5, '#e0a81a'), circle(x - 1.5, y - 1.5, 2, '#fff3b0')]
+    out.append(gloss(54, 32, 3, 8, 20, .35))
     return out
-
-
 def mahjong():
     out = R(20, 8, 88, 112, 14, ('#fbf6ea', '#d4c8a8'), 4)
     out.insert(1, rect(18.5, 6.5, 88, 112, 14, '#e6dcc4'))
@@ -253,15 +284,21 @@ def framed_picture():
 
 
 def artist_palette():
+    """🎨 a wooden palette with its thumb hole, blobs of paint, and a brush: wooden handle, silver ferrule, a
+    tuft of bristles dipped in red."""
     d = 'M64 8C96 8 122 30 122 60C122 82 104 86 92 82C82 80 76 86 80 96C84 108 76 120 60 120C30 120 6 96 6 64C6 32 32 8 64 8Z'
-    out = P(d, ('#e6b876', '#bd8a48'), 4)
-    for x, y, c in ((36, 40, '#e8403c'), (64, 28, '#ffc83a'), (92, 38, '#4fb3f0'), (28, 70, '#5cc24a'), (46, 96, '#7b55e0')):
-        out += [circle(x, y, 9, c), circle(x - 3, y - 3, 2.5, WHITE, .5)]
-    out += [line(70, 70, 112, 116, 8, '#5a3a1e'), path('M58 60C54 52 62 46 68 52L76 62L70 70Z', '#2a2e38')]
-    out += [shine(30, 24, 10, 4, -35, .4)]
+    hole = 'M34 86A9 7 0 1 0 52 86A9 7 0 1 0 34 86Z'
+    out = [f'<path d="{d}{hole}" fill-rule="evenodd" fill="#bd8a48" transform="translate(4 4)"/>',
+           f'<path d="{d}{hole}" fill-rule="evenodd" fill="#e6b876"/>', band(43, 86, 8, 2.4, 190, 350, '#bd8a48')]
+    for x, y, c, s in ((34, 40, '#e8403c', '#b8232b'), (60, 24, '#ffc83a', '#df9a12'), (88, 30, '#4fb3f0', '#2c8fd6'),
+                       (22, 66, '#5cc24a', '#3e8f33'), (108, 56, '#7b55e0', '#5a3cb0')):
+        out += [ellipse(x + 1.5, y + 2, 9, 8, s), ellipse(x, y, 9, 8, c), ellipse(x - 3, y - 3, 3, 2, WHITE, .55, -30)]
+    # the brush, across the palette
+    out += [thick((118, 122), (84, 84), 9, '#7a4a22'), thick((116, 120), (84, 84), 7, '#a8682a'), thick((112, 116), (92, 94), 2, '#d69a58', .8),
+            thick((86, 86), (76, 75), 10, '#aeb8c6'), thick((85, 85), (77, 76), 4, WHITE, .6),
+            path('M80 70L71 80Q62 76 56 62Q55 58 58 57Q70 60 80 70Z', '#5a3a1e'), path('M68 65L64 70Q59 66 56 62Q55 58 58 57Q64 59 68 65Z', '#e8403c')]
+    out += [gloss(30, 22, 10, 4, -35, .4)]
     return out
-
-
 def thread():
     out = R(30, 6, 68, 14, 5, WOOD, 2.5) + R(30, 108, 68, 14, 5, WOOD, 2.5)
     out += R(36, 18, 56, 92, 10, ('#e8403c', '#b8232b'), 3)

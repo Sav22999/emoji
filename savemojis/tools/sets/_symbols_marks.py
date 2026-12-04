@@ -2,7 +2,7 @@
 
 import math
 
-from kit import WHITE, circle, ellipse, gloss, path, rect, rounded_polygon
+from kit import WHITE, circle, ellipse, gloss, path, rect, rounded_polygon, thick
 from sets._symbols_pen import *  # noqa: F401,F403
 from sets._symbols_signs import densify, polar_pt
 
@@ -171,12 +171,21 @@ def male():
 
 
 def transgender():
-    d = ring_d((64, 66), 21, 5)
-    d += strokes_d([('L', 79, 51, 106, 24), ('L', 90, 22, 106, 22, 106, 38), ('L', 49, 51, 22, 24), ('L', 22, 38, 22, 22, 38, 22),
-                    ('L', 28, 46, 44, 30), ('L', 64, 88, 64, 120), ('L', 52, 106, 76, 106)], 9)
-    return solo(d, PURPLE, 3, (48, 48, 6, 3, -40))
-
-
+    """⚧️ the ring with the arrow of ♂ (up right), the arrow with a crossbar (up left) and the cross of ♀ below;
+    solid arrowheads, the crossbar well apart from the head."""
+    cx, cy = 64, 70
+    d = ring_d((cx, cy), 19, 5)
+    s2 = math.sqrt(2) / 2
+    along = lambda dist, sx: (cx + sx * dist * s2, cy - dist * s2)
+    for sx in (-1, 1):
+        d += capsule_d(along(22, sx), along(58, sx), 4.5)
+        tip = along(74, sx)
+        head = [tip, (tip[0] - sx * 24, tip[1]), (tip[0], tip[1] + 24)]
+        d += rounded_polygon(head if sx < 0 else head[::-1], 2.5)
+    m = along(42, -1)
+    d += capsule_d((m[0] - 9 * s2, m[1] + 9 * s2), (m[0] + 9 * s2, m[1] - 9 * s2), 4.5)
+    d += capsule_d((cx, cy + 22), (cx, 122), 4.5) + capsule_d((cx - 13, 108), (cx + 13, 108), 4.5)
+    return solo(d, PURPLE, 3, (48, 56, 6, 3, -40))
 # ---------------------------------------------------------------- math, punctuation (slate, red)
 
 S = SLATE
@@ -235,14 +244,35 @@ GOLDEN = ('#ffc23a', '#e08a12')
 
 
 def medical():
-    staff = capsule_d((64, 10), (64, 118), 6.5)
-    pts = [(64 + 20 * math.sin(i / 40 * 2.4 * math.pi + .4), 104 - i * 1.75) for i in range(41)]
-    snake = band_d(pts, 5)
-    head = 'M' + pt((pts[-1][0] - 4, pts[-1][1] + 2)) + 'a9 7 0 1 1 14 -6a9 7 0 0 1 -14 6z'
-    return (solo(staff, BROWN, 2.5, (60, 20, 2, 5, 0)) + solo(snake, GREEN, 2.5)
-            + [path(head, GREEN[0]), circle(pts[-1][0] + 6, pts[-1][1] - 6, 1.8, DARK)])
-
-
+    """⚕️ the rod of Asclepius: a wooden staff with a knob, a snake coiled round it; where the coil comes towards
+    us it crosses in front of the staff, where it goes away it passes behind."""
+    staff = capsule_d((64, 16), (64, 120), 6)
+    n = 90
+    turns = 2.75
+    phase = lambda i: i / n * turns * 2 * math.pi + math.pi / 2
+    amp = lambda i: 17 - 3 * i / n
+    pts = [(64 + amp(i) * math.sin(phase(i)), 112 - i * 1.0) for i in range(n + 1)]
+    front = lambda i: math.cos(phase(i)) > 0
+    runs, cur, side = [], [pts[0]], front(0)
+    for i in range(1, n + 1):
+        cur.append(pts[i])
+        if front(i) != side:
+            runs.append((side, cur))
+            cur, side = [pts[i]], front(i)
+    runs.append((side, cur))
+    hx, hy = pts[-1]
+    head = (f'M{f(hx - 4)} {f(hy + 4)}C{f(hx - 6)} {f(hy - 5)} {f(hx + 6)} {f(hy - 10)} {f(hx + 13)} {f(hy - 7)}'
+            f'C{f(hx + 18)} {f(hy - 4)} {f(hx + 15)} {f(hy + 3)} {f(hx + 7)} {f(hy + 4)}C{f(hx + 3)} {f(hy + 5)} {f(hx - 2)} {f(hy + 6)} {f(hx - 4)} {f(hy + 4)}Z')
+    out = []
+    for fr, r in runs:
+        if not fr:
+            out += solo(band_d(r, 5), GREEN, 2.5)
+    out += solo(staff, BROWN, 2.5, (61, 30, 1.8, 7, 0)) + solo(dot_d((64, 13), 8), BROWN, 2.5) + [circle(61, 10, 2.2, WHITE, .4)]
+    for fr, r in runs:
+        if fr:
+            out += solo(band_d(r, 5), GREEN, 2.5)
+    out += [thick((hx + 15, hy - 4), (hx + 21, hy - 2), 1.6, '#e8403c')] + solo(head, GREEN, 2) + [circle(hx + 8, hy - 4, 1.8, DARK)]
+    return out
 def recycling():
     cx, cy, r = 64, 70, 50
     v = [polar_pt(cx, cy, r, a) for a in (-90, 30, 150)]

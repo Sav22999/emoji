@@ -4,7 +4,7 @@ An open-source colour emoji font: soft shapes, a glass shine and a darker rim th
 [SavComponents](https://www.savcomponents.com) Glass, in the family of flat emoji sets, drawn from scratch.
 Made for the Emoji add-on and [emojiaddon.com](https://www.emojiaddon.com).
 
-**Version 1.2 — complete: every emoji of Unicode (Emoji) 18.0**, 3,972 drawings: all the fully-qualified emojis of
+**Version 1.3 — complete: every emoji of Unicode (Emoji) 18.0**, 3,972 drawings: all the fully-qualified emojis of
 `data/emoji-test.txt` with every skin tone and combination, plus the components (skin tones, hair).
 
 ## Files

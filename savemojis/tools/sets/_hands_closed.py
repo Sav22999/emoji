@@ -3,6 +3,8 @@
 Every function returns a Hand in its own coordinates (about page units, centred near 0); hands.py places it.
 """
 
+import math
+
 from kit import *  # noqa: F401,F403
 from sets._hands_engine import *  # noqa: F401,F403
 
@@ -35,9 +37,9 @@ def knuckle_bumps(cols, top_drop=4.5):
 ROWS = ((-21, -27, 14.5), (-6.5, -28, 14.5), (7.5, -26, 13.5), (20.5, -21, 12))
 
 
-def side_fist(thumb='up', wrist='down'):
+def side_fist(thumb='fold', wrist='down'):
     """A fist seen from the thumb side: the curled fingers in four soft rows facing left, the back of the hand on the
-    right. thumb: 'up' (thumbs up, long and thick), 'fold' (lying over the index row, pointing left).
+    right. thumb: 'fold' (lying over the index row, pointing left) or none.
     wrist: 'down' or 'right' (the forearm goes off to the right: a punch)."""
     rows = ROWS
     pts = [(0, 27.5)]
@@ -48,14 +50,7 @@ def side_fist(thumb='up', wrist='down'):
             yb = (y - t / 2 + rows[i - 1][0] + rows[i - 1][2] / 2) / 2
             pts.append((max(x, rows[i - 1][1]) + 11, yb, .45))
     h = Hand()
-    if thumb == 'up':
-        pts += [(-13, -29.5)]
-        th = finger((2.5, -26), (-1, -76), 26, 19, -2.5, at=(.3, .66))
-        pts += th + [(15, -25, .8)]
-        h.add('nail', ellipse_contour(-5, -66, 4.6, 7, -4))
-        h.lines([(-12, -29), (-2, -27.5), (8, -24)], ends=(.6, .2), w=2.8)
-    else:
-        pts += [(-12, -30), (0, -32), (12, -29)]
+    pts += [(-12, -30), (0, -32), (12, -29)]
     pts += [(25, -22)]
     if wrist == 'down':
         pts += [(34, -14), (37.5, 2), (36, 20), (31, 40, .8), (18, 43), (5, 39, .8)]
@@ -71,7 +66,55 @@ def side_fist(thumb='up', wrist='down'):
         f = finger((10, -18), (-27, -19), 17, 14, 1.5, at=(.4, .72))
         h.piece([(15, -10, .8)] + f + [(15, -27.5, .8)], f + [(12, -27.8)], ends=(.1, .2), w=3)
         h.add('nail', ellipse_contour(-19.5, -23.5, 5.4, 3.2, -4))
-    h.shine = (10, -8, 22) if thumb == 'up' else (8, -6, 24)
+    h.shine = (8, -6, 24)
+    return h
+
+
+# ---------------------------------------------------------------- the thumb sign (👍 👎 🫹 🫺)
+
+# the four curled fingers of 👍 stacked on the right of the fist, index on top: (centre y, right end x, thickness)
+THUMB_ROWS = ((-6, 46, 22), (15, 49, 21.5), (35.5, 48, 20.5), (54.5, 42, 18.5))
+CUFF = ('#5c8ee6', '#3f6fc6')   # the blue sleeve, as in 🤝
+
+
+def thumb_sign(shine_low=False):
+    """👍 the hand lying on its side, the wrist on the left in a blue cuff, drawn as a fist seen from the thumb side:
+    the thumb stands up tall from the top, its base and the ball of the palm come down over the ends of the four
+    curled fingers, of which only the short middle part shows on the right, one above the other, each round with a
+    shade below and a dark edge where the one above lies on it. 👎 is the same hand flipped upside down (shine_low:
+    the shine and the shades of the fingers on the other side, to end up right once flipped), 🫹 🫺 turned a quarter."""
+    rows, tip, w0, w1, bend, rxk = THUMB_ROWS, (10, -60), 34, 26, -3, 1.15
+    rolls = []
+    for y, x, t in rows:
+        r = t / 2
+        rx = rxk * r
+        ex = x - rx
+        arc = [(ex + rx * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(-90, 91, 30)]
+        roll = smooth([(-14, y - r * .92)] + arc + [(-14, y + r * .92), (-20, y, 1)])
+        # the shade along the bottom of the finger, round its end
+        low = [(ex + rx * .92 * math.cos(math.radians(a)), y + r * .55 + r * .38 * math.sin(math.radians(a)))
+               for a in range(-20, 91, 22)]
+        sp = [(-14, y + r * .45)] + [(ex + rx * .6, y + r * .4)] + low[1:] + [(-14, y + r * .86)]
+        if shine_low:       # 👎 is this hand flipped upside down: the shade goes to the other side, to end up below
+            sp = [(px, 2 * y - py) for px, py in sp]
+        shade = smooth(sp)
+        rolls.append((roll, shade))
+    top = rows[0][0] - rows[0][2] / 2
+    bot = rows[-1][0] + rows[-1][2] / 2
+    pts = [(-46, bot, 0), (-46, top + 14, 0), (-32, top + 4), (-20, top - 4)]
+    pts += finger((0, top - 4), tip, w0, w1, bend, at=(.3, .66))
+    pts += [(18, top + 4, .9), (17, 20), (12, 40), (4, bot - 3), (-10, bot + 2), (-30, bot + 1)]
+    hand = smooth(pts)
+    h = Hand(*[r for r, _ in rolls], hand)
+    for roll, shade in (rolls if shine_low else reversed(rolls)):
+        h.layers.append(('front', roll))
+        h.layers.append(('deep', shade))
+    h.layers.append(('front', hand))
+    h.lines([(-26, top + 18), (-12, top + 14), (0, top + 7)], ends=(.2, .6), w=2.8)
+    h.shine = (-18, top + 24, 20) if shine_low else (-2, tip[1] + 14, 16)
+    mid = (top + bot) / 2 + 6
+    cuff = smooth([(-57, top + 10, .8), (-42, top + 11, .8), (-40, mid), (-42, bot + 2, .8), (-57, bot + 3, .8), (-59, mid)])
+    h.over.append(([cuff], CUFF, None))
     return h
 
 

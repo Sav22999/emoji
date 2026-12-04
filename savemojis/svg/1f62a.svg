@@ -6,7 +6,7 @@
   <path d="M54.88 58.12A12 12 0 0 1 33.12 58.12A3 3 0 0 1 38.56 55.59A6 6 0 0 0 49.44 55.59A3 3 0 0 1 54.88 58.12Z" fill="#45290c"/>
   <path d="M94.88 58.12A12 12 0 0 1 73.12 58.12A3 3 0 0 1 78.56 55.59A6 6 0 0 0 89.44 55.59A3 3 0 0 1 94.88 58.12Z" fill="#45290c"/>
   <rect x="53" y="90.75" width="22" height="6.5" rx="3.25" fill="#45290c"/>
-  <circle cx="82" cy="80" r="11" fill="#4fb3f0" fill-opacity="0.45"/>
-  <circle cx="85" cy="83" r="8" fill="#2c8fd6" fill-opacity="0.25"/>
-  <ellipse cx="78" cy="75" rx="3.5" ry="2" fill="#ffffff" fill-opacity="0.8" transform="rotate(-35 78 75)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#2c8fd6" transform="translate(87 81.5) rotate(0) scale(12)"/>
+  <path d="M0-1C.22-.62 .7-.12 .7 .3C.7 .72 .38 1 0 1C-.38 1-.7 .72-.7 .3C-.7-.12-.22-.62 0-1Z" fill="#4fb3f0" transform="translate(86 80) rotate(0) scale(12)"/>
+  <ellipse cx="83" cy="81.8" rx="1.92" ry="3.12" fill="#ffffff" fill-opacity="0.65"/>
 </svg>

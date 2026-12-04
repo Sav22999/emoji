@@ -264,11 +264,21 @@ def fedora(col='brown'):
             + [rect(37, 22, 54, 8, 2, '#3a3f4c')])
 
 
-def bearskin():
+def bearskin(hy=64):
+    """The tall black fur cap of a guard, pulled down to the brows: furry tufts, a fringe of fur at the brim, a gold
+    chin strap round the face."""
     k = ('#2b2e36', '#15171c')
-    return sh(lambda c: [rect(30, -8, 68, 56, 30, c)], k) + [gloss(46, 8, 7, 12, -15, .25)]
-
-
+    fur = '#3d424e'
+    bot = hy - 12
+    out = sh(lambda c: [path(f'M34 {bot}V24C34 8 46 2 64 2C82 2 94 8 94 24V{bot}Q64 {bot + 6} 34 {bot}Z', c)], k)
+    out += [circle(38 + 7.5 * i, bot + 1 + (1.6 if i % 2 else 0) - abs(i - 3.4) * .5, 4.2, k[0]) for i in range(8)]
+    tufts = ((44, 14, 12), (58, 9, 4), (74, 10, -6), (86, 18, -14), (50, 26, 8), (66, 23, 0), (80, 30, -10),
+             (42, 38, 10), (58, 40, 4), (72, 42, -4), (86, 44, -12))
+    out += [rect(x - 1.4, y - 5, 2.8, 10, 1.4, fur, rotate=(r, x, y)) for x, y, r in tufts]
+    out += [gloss(44, 16, 5, 11, -10, .2)]
+    strap = [band(64, hy, 32, 3.2, 0, 180, '#d99a1c'), rect(94.4, bot - 4, 3.2, hy - bot + 4, 1.6, '#d99a1c'),
+             rect(30.4, bot - 4, 3.2, hy - bot + 4, 1.6, '#d99a1c')]
+    return out, strap
 def crown(scale=1, y=0, gems=True):
     gd = C('gold')
     pts = [(36, 30), (34, 6), (49, 18), (64, 2), (79, 18), (94, 6), (92, 30)]
@@ -430,11 +440,21 @@ def stethoscope():
     return [band(64, 92, 16, 4, 10, 170, k), seg((80, 94), (84, 112), 4, k), circle(84, 114, 5, '#c9d0da'), circle(84, 114, 2.5, '#9aa3b0')]
 
 
-def wrench(x, y, rot=-20):
-    s = ('#b9c1cc', '#8a93a0')
-    return place(sh(lambda c: [rect(-4, 0, 8, 36, 4, c), band(0, -6, 6, 6, 130, 410, c)], s, 2), x, y, 1, rot)
+def spanner():
+    """A combination spanner standing up: the open jaw on top, the ring at the bottom (as the 🔧 of the objects)."""
+    steel = ('#9aa5b4', '#6f7a8a')
+    return (sh(lambda c: [rect(56, 42, 16, 68, 8, c), path('M38 10L52 24V34H76V24L90 10Q100 30 86 48L74 58H54L42 48Q28 30 38 10Z', c),
+                          circle(64, 110, 14, c)], steel, 2.5)
+            + [circle(64, 110, 6, steel[1]), rect(60, 46, 4, 56, 2, WHITE, .35)])
 
 
+def wrench(t, x=96, y=98, rot=16, s=.6):
+    """A combination spanner held upright in a fist: the open jaw above the hand, the ring end below."""
+    sk = skin_of(t)
+    tool = g(f'translate({x} {y}) rotate({rot}) scale({s}) translate(-64 -72)', spanner())
+    fist = sh(lambda c: [rect(-11, -9, 22, 18, 8, c)], sk, 2)
+    knuckles = [rect(-9, -8 + 6 * i, 4, 3, 1.5, sk[1]) for i in range(3)]
+    return [tool] + [g(f'translate({x} {y}) rotate({rot})', fist + knuckles)]
 def flask(x, y):
     glass = ('#d8f0ff', '#9ccbe8')
     return place(sh(lambda c: [path('M-5-16H5V-4L16 14C18 18 16 20 12 20H-12C-16 20-18 18-16 14L-5-4Z', c)], glass, 2)
@@ -526,7 +546,8 @@ ROLES = {
                                                                circle(82, 106, 2.5, '#ffd84d')], **_hat(straw_hat())),
     '1f373': lambda t, gd: bust(t, gd, cloth='white', collar='none', over_body=[path('M52 88L64 102L76 88Z', '#e2483d')] + buttons((52, 76), (108, 120), '#9aa3b0'),
                                 **_hat(chef_hat())),
-    '1f527': lambda t, gd: bust(t, gd, cloth='denim', over_body=[rect(30, 108, 14, 10, 3, '#e2483d')], front=wrench(108, 92, 25)),
+    '1f527': lambda t, gd: bust(t, gd, cloth='denim', over_body=[rect(26, 108, 14, 12, 3, '#e2483d'), rect(28, 104, 4, 6, 2, '#e2483d')],
+                                front=wrench(t), **_hat(cap('blue', 'navy'))),
     '1f3ed': lambda t, gd: bust(t, gd, cloth='orange', over_body=stripes((112,), '#ffe07a', 5), **_hat(welding_mask())),
     '1f4bc': lambda t, gd: bust(t, gd, cloth='black', collar='none', over_body=[path('M50 88L64 122L78 88Z', WHITE)] + tie() + lapels('#2a2e38')),
     '1f52c': lambda t, gd: bust(t, gd, cloth='white', collar='none', over_body=coat('#7cc6f2'), front=flask(106, 104), **_hat(goggles_up())),
@@ -581,9 +602,12 @@ def detective(t, gd):
 @reg('1f482')
 @role
 def guard(t, gd):
-    return bust(t, gd, cloth='red', collar='none', over_body=buttons((64,), (100, 110, 120)) + [rect(50, 88, 28, 6, 3, '#ffd84d')],
-                hair='none', front=bearskin())
-
+    """💂 a bearskin pulled down to the brows, the gold chin strap round the face, a red tunic with gold buttons,
+    collar and epaulettes."""
+    hat, strap = bearskin()
+    return bust(t, gd, cloth='red', collar='none', heady=10,
+                over_body=buttons((64,), (104, 114, 124)) + [rect(48, 92, 32, 5, 2.5, '#ffd84d'), rect(20, 98, 18, 6, 3, '#ffd84d'), rect(90, 98, 18, 6, 3, '#ffd84d')],
+                hair='none', front=strap + hat)
 
 @reg('1f977')
 def ninja(t, gender):

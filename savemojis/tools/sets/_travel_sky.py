@@ -207,18 +207,28 @@ def storm_cloud():
 
 
 def tornado():
-    out = []
-    rows = [(0, 104), (4, 88), (10, 72), (16, 58), (20, 44), (22, 32), (22, 20)]
-    for i, (dx, w) in enumerate(rows):
-        y = 14 + i * 15
-        cx = 60 + dx
-        col = ('#b8c3d3', '#8d99ab') if i % 2 == 0 else ('#9eaabc', '#76839a')
-        out += [rect(cx - w / 2 + 3, y + 3.5, w, 13, 6.5, col[1]), rect(cx - w / 2, y, w, 13, 6.5, col[0])]
-    out += [gloss(30, 18, 12, 4, -10, .5), circle(104, 104, 4, '#8c6a4a'), circle(34, 112, 3, '#8c6a4a'),
-            rect(100, 82, 8, 5, 2, '#8c6a4a', rotate=(30, 104, 84))]
+    """🌪️ a grey funnel of wind: wide and open at the top, winding down to a thin twisting point on the ground,
+    light swirl bands wrapping round it, dust and bits of debris thrown up at the bottom."""
+    n = 40
+    rows = []
+    for i in range(n + 1):
+        u = i / n
+        y = 20 + u * 84
+        w = 50 * (1 - u) ** 1.3 + 4
+        cx = 64 + 9 * math.sin(u * 3.4) - 4 * u
+        rows.append((cx, y, w))
+    body = 'M' + 'L'.join(f'{num(cx - w)} {num(y)}' for cx, y, w in rows)
+    body += 'L' + 'L'.join(f'{num(cx + w)} {num(y)}' for cx, y, w in reversed(rows)) + 'Z'
+    out = [ellipse(58, 112, 24, 7, '#c9b49a'), circle(42, 108, 7, '#d8c6ae'), circle(76, 108, 6, '#d8c6ae'), circle(58, 106, 8, '#e2d3be')]
+    out += [path(body, '#7d899c', transform='translate(3 3)'), path(body, '#a3aebe')]
+    out += [ellipse(rows[0][0], rows[0][1], rows[0][2], 11, '#c9d1dc'), ellipse(rows[0][0] + 2, rows[0][1] + 2, rows[0][2] - 8, 6, '#8d99ab')]
+    for k, i in enumerate((5, 11, 17, 23, 29, 34)):
+        cx, y, w = rows[i]
+        cx2, y2, w2 = rows[min(i + 3, n)]
+        out.append(qcurve((cx - w + 1.5, y), (cx2 + w2 - 1, y2), 3 + w * .12, 3.6 if w > 10 else 2.6, '#d5dce6'))
+    out += [gloss(34, 30, 4, 9, 20, .35)]
+    out += [rect(96, 92, 7, 4, 1.5, '#8c6a4a', rotate=(30, 99, 94)), circle(26, 98, 2.6, '#8c6a4a'), rect(92, 72, 5, 3, 1, '#8c6a4a', rotate=(-20, 94, 73))]
     return out
-
-
 def fog():
     out = []
     for i, (x0, x1) in enumerate(((22, 106), (8, 92), (30, 120), (14, 98))):
@@ -498,7 +508,7 @@ def drawings():
     out['1f302'] = closed_umbrella()
     out['2602'] = umbrella_symbol()
     out['2614'] = umbrella_rain()
-    out['26f1'] = beach_umbrella()
+    out['26f1'] = fit(beach_umbrella(), .95, 5)        # the canopy was cut on the left
     out['26a1'] = high_voltage()
     out['2744'] = snowflake()
     out['2603'] = snowman(True)

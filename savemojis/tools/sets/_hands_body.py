@@ -217,17 +217,25 @@ def mouth():
 
 
 def biting_lip():
-    top = 'M10 52C24 38 38 26 52 28C58 29 62 34 64 34C66 34 70 29 76 28C90 26 104 38 118 52C96 56 80 52 64 56C48 52 32 56 10 52Z'
-    bottom = 'M14 66C34 72 48 70 64 74C80 70 94 72 114 66C106 92 86 106 64 106C42 106 22 92 14 66Z'
-    teeth = 'M36 52H92C92 66 86 74 78 74C74 74 70 70 64 70C58 70 54 74 50 74C42 74 36 66 36 52Z'
-    return (sp(bottom, LIPS) + [path('M24 56C40 60 88 60 104 56C100 64 28 64 24 56Z', '#8a1e33')] + sp(teeth, IVORY)
-            + [rect(62.5, 54, 3, 14, 1.5, IVORY[1])] + sp(top, LIPS)
-            + [gloss(40, 90, 12, 5, -10, .45), gloss(38, 38, 7, 3.5, -25, .4)])
-
-
+    """🫦 full lips, the upper front teeth biting down into the lower lip a little to one side: the lip is pressed in
+    under them, the corners of the mouth stay closed."""
+    upper = 'M8 58C22 44 36 30 50 32C56 33 60 38 64 38C68 38 72 33 78 32C92 30 106 44 120 58C104 60 92 56 80 58C72 54 56 54 48 58C36 56 24 60 8 58Z'
+    lower = 'M10 60C30 64 40 64 48 62C58 66 76 66 82 62C92 64 104 64 118 60C110 86 90 104 64 104C38 104 18 86 10 60Z'
+    gap = 'M10 59C26 61 38 60 48 58L50 62C38 64 26 63 10 61Z'
+    gap2 = 'M118 59C102 61 92 60 82 58L80 62C92 64 104 63 118 61Z'
+    teeth = 'M44 54C56 52 74 52 84 54L83 66C80 72 74 74 68 72C66 74 62 74 60 72C54 74 48 72 46 66Z'
+    out = sp(lower, LIPS)
+    # the lower lip pressed in where the teeth sink into it
+    out += [path('M40 64C50 80 78 80 88 64C86 76 74 84 64 84C54 84 42 76 40 64Z', '#c22f46'), path('M44 66C54 76 74 76 84 66C80 72 72 76 64 76C56 76 48 72 44 66Z', '#9e2238'),
+            path(gap, '#8a1e33'), path(gap2, '#8a1e33')]
+    out += [path(teeth, IVORY[1], transform='translate(0 1.5)'), path(teeth, IVORY[0]),
+            rect(63, 55, 2.2, 16, 1.1, IVORY[1]), rect(52.5, 56, 1.8, 12, .9, IVORY[1]), rect(73.8, 56, 1.8, 12, .9, IVORY[1])]
+    out += sp(upper, LIPS)
+    out += [gloss(36, 88, 12, 5, -12, .45), gloss(90, 86, 7, 3, 14, .3), gloss(38, 42, 7, 3.2, -25, .4)]
+    return out
 TONED = {
     '1f4aa': biceps,
-    '1f9b5': leg,
+    '1f9b5': lambda t: fit(leg(t), .9, 0, 4),
     '1f9b6': foot,
     '1f442': ear,
     '1f9bb': lambda t: ear(t, aid=True),
@@ -236,7 +244,7 @@ TONED = {
 
 PLAIN = {
     '1f9be': lambda: biceps(metal=True),
-    '1f9bf': mech_leg,
+    '1f9bf': lambda: fit(mech_leg(), .9, 0, 4),
     '1f9e0': brain,
     '1fac0': anatomical_heart,
     '1fac1': lungs,

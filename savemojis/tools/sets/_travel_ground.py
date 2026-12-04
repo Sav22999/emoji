@@ -394,20 +394,32 @@ def traffic_light(horizontal):
 
 
 def stop_sign():
-    def octa(r, cx=64, cy=64):
-        return [polar(cx, cy, r, 22.5 + i * 45) for i in range(8)]
-    out = [rect(60, 96, 8, 32, 3, '#8792a2'),
-           rpoly(octa(58, 67, 67.5), 6, '#c42f38'), rpoly(octa(58), 6, WHITE), rpoly(octa(52), 5, '#f2445f')]
-    # S T O P as thick shapes
-    w = '#ffffff'
-    out += [band(28, 56, 5, 4.2, 100, 360, w), band(28, 70, 5, 4.2, 280, 540, w)]
-    out += [rect(38, 50, 15, 4.2, 2, w), rect(43.4, 50, 4.2, 26, 2, w)]
-    out += [ring(66, 63, 10, 5.8, w)]
-    out += [rect(80, 50, 4.2, 26, 2, w), band(86, 57.5, 5.5, 4.2, -90, 90, w), rect(80, 50, 7, 4.2, 2, w), rect(80, 60.8, 7, 4.2, 2, w)]
+    """🛑 a red octagon with a white border on a short post, STOP in thick white letters centred on it."""
+    octa = lambda r, cx=64, cy=64: [polar(cx, cy, r, 22.5 + i * 45) for i in range(8)]
+    w, t = WHITE, 6.4
+    out = [rect(60, 96, 8, 30, 3, '#8792a2'), rpoly(octa(58, 67, 67.5), 6, '#c42f38'), rpoly(octa(58), 6, w),
+           rpoly(octa(52), 5, '#f2445f')]
+    red = '#f2445f'
+    top, bot, lw, gap = 52.5, 75.5, 16, 4      # the centre lines of the strokes
+    x0 = 64 - (4 * lw + 3 * gap) / 2
+    r = (bot - top) / 4
+    # S: two round bowls meeting in the middle
+    sx = x0 + lw / 2
+    out += [band(sx, top + r, r, t, 90, 330, w), band(sx, bot - r, r, t, -90, 150, w)]
+    # T
+    tx = x0 + lw + gap
+    out += [thick((tx + t / 2 - 1, top), (tx + lw - t / 2 + 1, top), t, w), thick((tx + lw / 2, top), (tx + lw / 2, bot), t, w)]
+    # O: a white stadium with a red one inside
+    ox = tx + lw + gap
+    out += [rect(ox, top - t / 2, lw, bot - top + t, lw / 2, w), rect(ox + t, top + t / 2, lw - 2 * t, bot - top - t, (lw - 2 * t) / 2, red)]
+    # P
+    px = ox + lw + gap + t / 2
+    pr = 6
+    bx = px + lw - t - pr
+    out += [thick((px, top), (px, bot), t, w), thick((px, top), (bx, top), t, w), thick((px, top + 2 * pr), (bx, top + 2 * pr), t, w),
+            band(bx, top + pr, pr, t, -90, 90, w)]
     out += [gloss(42, 28, 14, 5, -25, .4)]
     return out
-
-
 def construction():
     out = [rect(20, 50, 8, 74, 3, '#8792a2'), rect(100, 50, 8, 74, 3, '#8792a2'), rect(12, 116, 24, 8, 4, '#636d7c'),
            rect(92, 116, 24, 8, 4, '#636d7c')]

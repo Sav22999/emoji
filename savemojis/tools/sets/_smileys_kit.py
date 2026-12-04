@@ -323,13 +323,13 @@ def puff(cx, cy, s, base='#eef2f7', shade='#b9c4d3', circles=None):
 
 
 def motion_arcs(side, y=64, color=None, opacity=.85):
-    """Two short arcs beside the face (shaking). side: 'h' (left/right) or 'v' (top/bottom)."""
+    """Two short arcs beside the (shrunk) face, inside the grid (shaking). side: 'h' (left/right) or 'v' (top/bottom)."""
     color = color or FACE[1]
     if side == 'h':
-        return [band(64, y, 62, 5, 160, 200, color, opacity), band(64, y, 70, 5, 165, 195, color, opacity * .7),
-                band(64, y, 62, 5, -20, 20, color, opacity), band(64, y, 70, 5, -15, 15, color, opacity * .7)]
-    return [band(64, 64, 62, 5, 250, 290, color, opacity), band(64, 64, 70, 5, 255, 285, color, opacity * .7),
-            band(64, 64, 62, 5, 70, 110, color, opacity), band(64, 64, 70, 5, 75, 105, color, opacity * .7)]
+        return [band(64, y, 54, 5, 160, 200, color, opacity), band(64, y, 60, 5, 165, 195, color, opacity * .7),
+                band(64, y, 54, 5, -20, 20, color, opacity), band(64, y, 60, 5, -15, 15, color, opacity * .7)]
+    return [band(64, 64, 54, 5, 250, 290, color, opacity), band(64, 64, 60, 5, 255, 285, color, opacity * .7),
+            band(64, 64, 54, 5, 70, 110, color, opacity), band(64, 64, 60, 5, 75, 105, color, opacity * .7)]
 
 
 # ---------------------------------------------------------------- cat head

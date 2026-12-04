@@ -133,6 +133,14 @@ def gloss(cx, cy, rx, ry, rotate=-30, opacity=.5):
     return ellipse(cx, cy, rx, ry, WHITE, opacity, rotate)
 
 
+def fit(parts, k, dx=0, dy=0):
+    """The drawing scaled by k around the centre of the grid and moved by (dx, dy): to bring back inside the grid a
+    drawing that would be cut by its edges."""
+    o = 64 * (1 - k)
+    body = ''.join(p for p in parts if p)
+    return [f'<g transform="matrix({num(k)} 0 0 {num(k)} {num(o + dx)} {num(o + dy)})">{body}</g>']
+
+
 def svg(*parts):
     body = '\n  '.join(p for p in parts if p)
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">\n  {body}\n</svg>\n'
@@ -239,3 +247,43 @@ def sunglasses(y=52):
 def tone_name(base, tone):
     """File name of an emoji with a skin tone: tone_name('1f44d', '1f3fd') -> '1f44d-1f3fd' ('' = default yellow)."""
     return base if not tone else f'{base}-{tone}'
+
+
+def thick(p0, p1, t, fill, opacity=None):
+    """A straight bar of thickness t with round ends, from p0 to p1."""
+    (x0, y0), (x1, y1) = p0, p1
+    length = math.hypot(x1 - x0, y1 - y0)
+    return rect(x0 - t / 2, y0 - t / 2, length + t, t, t / 2, fill, opacity,
+                rotate=(math.degrees(math.atan2(y1 - y0, x1 - x0)), x0, y0))
+
+
+def poly_band(pts, t, fill):
+    """A thick polyline with round ends, through the points pts (drawn as one filled shape)."""
+    left, right = [], []
+    n = len(pts)
+    for i, (x, y) in enumerate(pts):
+        a, b = pts[max(i - 1, 0)], pts[min(i + 1, n - 1)]
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        length = math.hypot(dx, dy)
+        nx, ny = -dy / length * t / 2, dx / length * t / 2
+        left.append((x + nx, y + ny))
+        right.append((x - nx, y - ny))
+    d = 'M' + 'L'.join(f'{num(x)} {num(y)}' for x, y in left + right[::-1]) + 'Z'
+    # the round ends as two discs (an arc in the outline would bulge the wrong way for some directions)
+    return path(d, fill) + circle(*pts[0], t / 2, fill) + circle(*pts[-1], t / 2, fill)
+
+
+def qcurve(p0, p1, bend, t, fill):
+    """A thick curve with round ends from p0 to p1, bulging by about `bend` to the left of p0->p1."""
+    (x0, y0), (x1, y1) = p0, p1
+    length = math.hypot(x1 - x0, y1 - y0)
+    cx = (x0 + x1) / 2 + (y1 - y0) / length * bend * 2
+    cy = (y0 + y1) / 2 - (x1 - x0) / length * bend * 2
+    pts = [((1 - u) ** 2 * x0 + 2 * (1 - u) * u * cx + u * u * x1, (1 - u) ** 2 * y0 + 2 * (1 - u) * u * cy + u * u * y1)
+           for u in (i / 24 for i in range(25))]
+    return poly_band(pts, t, fill)
+
+
+def shaded_path(d, colors, off=3):
+    """A path with its darker copy moved down-right: colors = (base, shade)."""
+    return [path(d, colors[1], transform=f'translate({num(off)} {num(off)})'), path(d, colors[0])]

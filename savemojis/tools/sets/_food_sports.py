@@ -51,13 +51,61 @@ def basketball():
 
 
 def volleyball():
-    out = ball(BALL_WHITE, RIM)
-    for a, c in ((-90, '#4a6fd8'), (30, '#ffc83a'), (150, '#4a6fd8')):
-        out.append(curve(polar(64, 64, 48, a - 50), polar(64, 64, 48, a + 50), -14, 14, c))
-        out.append(curve((64, 64), polar(64, 64, 54, a + 60), 10, 3.5, '#aab4c2'))
-    return out + ball_shine()
+    """🏐 a real volleyball: 18 panels in six groups of three strips (one group per face of a cube blown up into a
+    sphere), each group turned across its neighbours; the middle strip of the groups is blue or yellow as on a match
+    ball. The panels that face us are filled, the seams drawn in grey, the ball shaded on its lower right."""
+    R = 54
+    cx = cy = 64
+    out = [circle(cx + 4, cy + 4, R + 2, '#b8c2d0'), circle(cx, cy, R + 2, '#d5dce6'), circle(cx, cy, R, WHITE)]
+    ax, ay, az = math.radians(28), math.radians(-38), math.radians(12)
 
+    def rot(p):
+        x, y, z = p
+        y, z = y * math.cos(ax) - z * math.sin(ax), y * math.sin(ax) + z * math.cos(ax)
+        x, z = x * math.cos(ay) + z * math.sin(ay), -x * math.sin(ay) + z * math.cos(ay)
+        x, y = x * math.cos(az) - y * math.sin(az), x * math.sin(az) + y * math.cos(az)
+        return x, y, z
 
+    def on_ball(a, s, u, v):
+        b, c = (a + 1) % 3, (a + 2) % 3
+        p = [0, 0, 0]
+        p[a], p[b], p[c] = s, u, v
+        L = math.sqrt(sum(q * q for q in p))
+        return rot([q / L for q in p])
+
+    def screen(p):
+        x, y, z = p
+        if z < 0:                       # behind: pushed out to the rim, so the panel stops at the outline
+            k = 1 / math.hypot(x, y)
+            x, y = x * k, y * k
+        return cx + x * R, cy + y * R
+
+    colours = {0: ('#3d6fd6', '#2c58b8'), 1: ('#ffc83a', '#f0aa1c'), 2: ('#3d6fd6', '#2c58b8')}
+    for a in range(3):
+        for s in (-1, 1):
+            c = colours[(a + (s > 0)) % 3] if (a + (s > 0)) % 3 != 2 else ('#ffc83a', '#f0aa1c')
+            ring = ([(-1 / 3, -1 + i / 10) for i in range(21)] + [(-1 / 3 + i / 15, 1) for i in range(1, 10)]
+                    + [(1 / 3, 1 - i / 10) for i in range(1, 21)] + [(1 / 3 - i / 15, -1) for i in range(1, 10)])
+            pts3 = [on_ball(a, s, u, v) for u, v in ring]
+            if max(p[2] for p in pts3) <= 0:
+                continue
+            d = 'M' + 'L'.join(f'{num(x)} {num(y)}' for x, y in map(screen, pts3)) + 'Z'
+            out.append(path(d, c[0]))
+    seam = '#8f9bad'
+    for a in range(3):
+        for s in (-1, 1):
+            for u in (-1, -1 / 3, 1 / 3, 1):
+                pts = [on_ball(a, s, u, -1 + i / 20) for i in range(41)]
+                run = []
+                for x, y, z in pts + [(0, 0, -1)]:
+                    if z > .03:
+                        run.append((cx + x * R, cy + y * R))
+                    else:
+                        if len(run) > 1:
+                            out.append(poly_band(run, 3, seam))
+                        run = []
+    out += [gloss(40, 32, 13, 7, -35, .55), circle(24, 54, 3.5, WHITE, .4)]
+    return out
 def lens(cx, cy, length, width, a):
     L, W = length / 2, width / 2
     return f'M{-L} 0C{-L * .6} {-W * 1.3} {L * .6} {-W * 1.3} {L} 0C{L * .6} {W * 1.3} {-L * .6} {W * 1.3} {-L} 0Z', f'translate({cx} {cy}) rotate({a})'
@@ -66,7 +114,7 @@ def lens(cx, cy, length, width, a):
 def american_football():
     d, t = lens(64, 64, 124, 70, -35)
     parts = [path(d, '#6a3418', transform=t + ' translate(3 3)'), path(d, '#9a4f24', transform=t)]
-    lace = [rect(-50, -18, 7, 36, 3, WHITE), rect(43, -18, 7, 36, 3, WHITE), rect(-22, -22, 44, 5, 2.5, WHITE)]
+    lace = [rect(-44, -17, 7, 34, 3, WHITE), rect(37, -17, 7, 34, 3, WHITE), rect(-22, -22, 44, 5, 2.5, WHITE)]
     for x in (-15, -5, 5, 15):
         lace.append(rect(x - 2, -28, 4, 16, 2, WHITE))
     parts.append(g(lace, t))
@@ -77,7 +125,7 @@ def american_football():
 def rugby():
     d, t = lens(64, 64, 120, 80, -35)
     parts = [path(d, '#c8d0dc', transform=t + ' translate(3 3)'), path(d, RIM, transform=t + ' translate(-1.5 -1.5)'), path(d, '#f8f6f0', transform=t)]
-    parts.append(g([rect(-36, -40, 10, 80, 5, '#e8403c'), rect(26, -40, 10, 80, 5, '#e8403c'), ellipse(0, 0, 14, 30, '#2a4ab0')], t))
+    parts.append(g([rect(-36, -25, 10, 50, 5, '#e8403c'), rect(26, -25, 10, 50, 5, '#e8403c'), ellipse(0, 0, 14, 30, '#2a4ab0')], t))
     parts.append(shine(42, 52, 5, 13, 35, .5))
     return parts
 

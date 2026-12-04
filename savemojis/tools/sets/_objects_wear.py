@@ -98,21 +98,26 @@ def jeans():
 
 
 def scarf():
+    """🧣 a knitted red scarf: wound round in a loop at the top, the two ends hanging down with yellow stripes and a
+    fringe."""
     c = ('#e9493f', '#b8302a')
-    out = [band(64, 30, 28, 14, 200, 340, c[1])]
-    out += sp('M42 40L60 46L52 108H34Z', c) + sp('M64 44L84 40L98 104L80 110Z', c)
-    out += sband(64, 30, 28, 18, 20, 160, c)
-    for y in (70, 90):
-        out += [path(f'M{38 + (108 - y) * .02:.1f} {y}L56 {y + 2}L55 {y + 8}L36 {y + 8}Z', '#ffd84d'),
-                path(f'M{70 + (y - 40) * .2:.1f} {y - 2}L{86 + (y - 40) * .2:.1f} {y - 6}L{88 + (y - 40) * .2:.1f} {y}L{72 + (y - 40) * .2:.1f} {y + 4}Z', '#ffd84d')]
-    for x in range(35, 53, 5):
-        out.append(rect(x, 108, 3, 10, 1.5, c[1]))
-    for i in range(4):
-        out.append(rect(82 + i * 4.5, 110 - i * 1.5, 3, 10, 1.5, c[1], rotate=(-16, 82 + i * 4.5, 110)))
-    out.append(shine(44, 46, 8, 4, -20, .4))
+    y_ = '#ffd84d'
+    out = [ellipse(64, 30, 30, 16, c[1]), ellipse(64, 30, 18, 7, '#7a1e1a')]
+    left = 'M40 34Q50 42 60 40L58 108H38Z'
+    right = 'M64 40Q74 40 84 34L100 102L82 108Z'
+    out += shaded_path(right, c) + shaded_path(left, c)
+    out += [path('M40 74H59L58.6 82H39.2Z', y_), path('M39.2 90H58.4L58.2 98H38.8Z', y_),
+            path('M70.5 72L91.5 66L93.4 74L72.4 80Z', y_), path('M74.2 88L95.2 82L97.1 90L76.1 96Z', y_)]
+    out += [path('M34 32C34 18 48 12 64 12C80 12 94 18 94 32C94 40 82 46 64 46C46 46 34 40 34 32Z', c[0]),
+            path('M44 30C44 24 52 20 64 20C76 20 84 24 84 30C80 34 72 36 64 36C56 36 48 34 44 30Z', '#7a1e1a', .55),
+            path('M34 32C34 40 46 46 64 46C82 46 94 40 94 32C90 38 80 42 64 42C48 42 38 38 34 32Z', c[1])]
+    for i in range(5):
+        out.append(rect(38.5 + i * 4.2, 107, 3, 11, 1.5, c[1]))
+    for i in range(5):
+        x = 83 + i * 3.6; y = 107 - i * 1.25
+        out.append(rect(x, y, 3, 11, 1.5, c[1], rotate=(-14, x + 1.5, y)))
+    out += [gloss(46, 20, 9, 3, -12, .45), gloss(44, 58, 3, 10, 0, .3)]
     return out
-
-
 def glove(c):
     out = sr(40, 92, 48, 24, 6, (c[1], c[1])) + [rect(40, 92, 48, 8, 4, '#ffffff', .3)]
     for x, y, h in ((40, 26, 40), (52, 16, 46), (64, 18, 44), (76, 28, 36)):
@@ -160,16 +165,24 @@ def kimono():
 
 
 def sari():
-    c = ('#ff6a3d', '#d9472a')
-    out = sp('M48 12H80L84 40H44Z', ('#7b55e0', '#5a3cb0'))
-    out += sp('M42 44H86L102 112Q102 116 98 116H30Q26 116 26 112Z', c)
-    for x in (52, 62, 72, 82):
-        out.append(seg(x - 2, 52, x - 10 + (x - 52) * .5, 112, 3, c[1]))
-    out += sp('M44 10L60 8L100 96Q102 104 96 108L84 112Z', ('#ffb02e', '#e08a1a'))
-    out += [seg(58, 10, 98, 100, 5, '#ffd84d'), rect(26, 108, 76, 8, 3, '#ffd84d'), shine(58, 28, 4, 10, -20, .45)]
+    """🥻 a sari shown as worn: a short-sleeved purple blouse, the green skirt in pleats with a gold hem, and the
+    long end (the pallu) thrown from one shoulder across the body and down the side, edged in gold."""
+    blouse = ('#7b55e0', '#5a3cb0')
+    skirt = ('#22a884', '#14805f')
+    pallu = ('#ff7a45', '#d9572a')
+    gold = '#ffc83a'
+    out = shaded_path('M44 10H84L102 24L96 36L86 32V44H42V32L32 36L26 24Z', blouse)
+    out += shaded_path('M42 44H86L104 112Q104 118 98 118H30Q24 118 24 112Z', skirt)
+    for x0, x1 in ((54, 50), (62, 60), (70, 70)):
+        out.append(thick((x0, 52), (x1, 114), 2.6, skirt[1]))
+    out += [path('M25 108H103L104 112Q104 118 98 118H30Q24 118 24 112Z', gold)]
+    d = 'M40 10L58 10L104 58L106 108Q106 114 100 114L90 114L88 66L38 26Z'
+    out += shaded_path(d, pallu)
+    out += [path('M40 10L46 10L94 62L94 114L90 114L88 66L38 26Z', gold), path('M100 58L104 58L106 108Q106 114 100 114Z', gold)]
+    for x, y in ((62, 30), (72, 42), (82, 54), (97, 74), (98, 92)):
+        out.append(path(f'M{x} {y - 3}L{x + 3} {y}L{x} {y + 3}L{x - 3} {y}Z', gold))
+    out += [gloss(56, 18, 4, 2.5, 0, .5), gloss(36, 70, 3, 12, 14, .3)]
     return out
-
-
 def swimsuit():
     d = 'M38 8H50Q54 34 64 34Q74 34 78 8H90Q88 44 98 70Q86 86 74 100V112Q74 116 70 116H58Q54 116 54 112V100Q42 86 30 70Q40 44 38 8Z'
     out = sp(d, NAVY) + [path('M34 56Q64 70 94 56L96 66Q64 80 32 66Z', '#ffd84d'), shine(42, 30, 3.5, 10, 0, .45)]
@@ -213,18 +226,17 @@ def blouse():
 
 
 def fan():
-    out = [path(arc_path(64, 112, 100, 198, 342), '#b8302a', transform='translate(3 3)')]
-    n = 12
+    """🪭 a folding fan, open over 120 degrees (so it stays inside the grid), the sticks meeting at the pivot."""
+    cx, cy, r, a0, a1, n = 64, 104, 68, 210, 330, 12
+    step = (a1 - a0) / n
+    out = [path(arc_path(cx, cy, r, a0, a1), '#b8302a', transform='translate(3 3)')]
     for i in range(n):
-        a0 = 198 + i * 144 / n
-        a1 = a0 + 144 / n
-        out.append(path(arc_path(64, 112, 100, a0, a1), '#e9493f' if i % 2 else '#f26a5a'))
-    out += [band(64, 112, 82, 10, 200, 340, '#ffd84d'), band(64, 112, 52, 4, 205, 335, '#ffd84d', .7)]
+        out.append(path(arc_path(cx, cy, r, a0 + i * step, a0 + (i + 1) * step), '#e9493f' if i % 2 else '#f26a5a'))
+    out += [band(cx, cy, r * .82, 9, a0 + 2, a1 - 2, '#ffd84d'), band(cx, cy, r * .52, 4, a0 + 6, a1 - 6, '#ffd84d', .7)]
     for i in range(n + 1):
-        a = 198 + i * 144 / n
-        x, y = polar(64, 112, 44, a)
-        out.append(seg(64, 112, x, y, 3.5, '#7a3a1a'))
-    out += [circle(64, 112, 8, '#ffd84d'), circle(64, 112, 3, '#b8302a'), shine(40, 34, 12, 5, -30, .4)]
+        x, y = polar(cx, cy, r * .44, a0 + i * step)
+        out.append(seg(cx, cy, x, y, 3.5, '#7a3a1a'))
+    out += [circle(cx, cy, 8, '#ffd84d'), circle(cx, cy, 3, '#b8302a'), shine(40, 52, 11, 5, -30, .4)]
     return out
 
 

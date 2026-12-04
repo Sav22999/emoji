@@ -279,7 +279,7 @@ BRASS_C = ('#ffcb45', '#e0961c')
 
 def flashlight():
     def b():
-        out = [path('M48 52L8 0H120L80 52Z', '#fff6c0', .6)]
+        out = [path('M48 52L28 19H100L80 52Z', '#fff6c0', .6)]     # the beam ends inside the grid
         out += sr(46, 50, 36, 28, 8, DARK) + [rect(50, 46, 28, 8, 4, '#bfe6ff')]
         out += sr(52, 74, 24, 50, 8, ('#e9493f', '#b8302a')) + [rect(56, 86, 16, 10, 3, DARK[1]),
                                                                 rect(56, 78, 4, 40, 2, WHITE, .35)]
@@ -313,7 +313,7 @@ DRAW = {
     '1f4f1': mobile, '1f4f2': mobile_arrow, '260e': telephone, '1f4de': receiver, '1f4df': pager, '1f4e0': fax,
     '1f50b': lambda: battery(.86, GREEN), '1faab': lambda: battery(.18, RED), '1f50c': plug, '1f4bb': laptop,
     '1f5a5': desktop, '1f5a8': printer, '2328': keyboard, '1f5b1': mouse, '1f5b2': trackball, '1f4bd': minidisc,
-    '1f4be': floppy, '1f4bf': cd, '1f4c0': dvd, '1f9ee': abacus, '1f3a5': movie_camera, '1f39e': film_frames,
+    '1f4be': floppy, '1f4bf': cd, '1f4c0': dvd, '1f9ee': abacus, '1f3a5': movie_camera, '1f39e': lambda: fit(film_frames(), .81, 0, -1.5),
     '1f4fd': projector, '1f3ac': clapper, '1f4fa': tv, '1f4f7': camera, '1f4f8': lambda: camera(True),
     '1f4f9': video_camera, '1f4fc': videocassette, '1f50d': lambda: magnifier(False), '1f50e': lambda: magnifier(True),
     '1f56f': candle, '1f526': flashlight, '1f3ee': lantern, '1fa94': diya,

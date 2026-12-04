@@ -67,11 +67,16 @@ def kiss_heart():
 
 
 def drool():
-    return [drop(85, 98, 7, TEAR_SHADE), drop(84, 96, 7, TEAR), ellipse(82.5, 97, 1.3, 2, WHITE, .7)]
+    """🤤 a stream of drool from the right corner of the mouth (drawn before the mouth, so it comes out from under
+    it), running down to a round drop."""
+    d = 'M83 74C83.5 84 83 92 82 97C79 101 79.5 110.5 87.5 110.5C95.5 110.5 96 101 92 97C89.5 92 88.5 84 88.5 74Z'
+    return [path(d, TEAR_SHADE, transform='translate(1.4 1.8)'), path(d, TEAR),
+            rect(84.2, 82, 1.8, 12, .9, WHITE, .55), ellipse(84.5, 102, 1.8, 3, WHITE, .75, 15)]
 
 
 def snot_bubble():
-    return [circle(82, 80, 11, TEAR, .45), circle(85, 83, 8, TEAR_SHADE, .25), ellipse(78, 75, 3.5, 2, WHITE, .8, -35)]
+    """😪 a big drop hanging under the right eye."""
+    return tear(86, 80, 12)
 
 
 def zzz():
@@ -129,19 +134,25 @@ def mask():
 
 
 def thermometer():
-    return [rect(64, 84, 52, 9, 4.5, '#aeb8c6', rotate=(-28, 64, 88)), rect(64, 82, 52, 9, 4.5, '#eef3f8', rotate=(-28, 64, 86)),
-            rect(70, 84.5, 30, 4, 2, '#f2445f', rotate=(-28, 70, 86.5)), circle(66, 88, 7.5, '#c72a43'), circle(65, 86.5, 7, '#f2445f'),
-            circle(63, 84.5, 2, WHITE, .7)]
+    """A glass thermometer held in the corner of the mouth, sticking out up to the right, the red line high."""
+    rot = (-30, 66, 92)
+    return [rect(66, 89, 50, 10, 5, '#aeb8c6', rotate=rot), rect(65, 87.5, 50, 10, 5, '#eef3f8', rotate=rot),
+            rect(68, 90.5, 36, 4, 2, '#f2445f', rotate=rot)] + [
+            rect(80 + 7 * i, 85, 1.6, 3.4, .8, '#9aa6b6', rotate=rot) for i in range(5)]
 
 
 def bandage():
-    b, sh, tape = '#f4f7fb', '#c3ccd9', '#f2c79a'
-    d = 'M10 44Q60 14 116 30L118 42Q62 28 12 58Z'
-    return [path(d, sh, transform='translate(2 3)'), path(d, b), path('M14 47Q60 20 115 34', b),
-            rect(78, 18, 14, 18, 3, tape, rotate=(14, 85, 27)), rect(80, 21, 10, 3, 1.5, '#d9a774', rotate=(14, 85, 22)),
-            rect(80, 27, 10, 3, 1.5, '#d9a774', rotate=(14, 85, 28)), ellipse(30, 40, 9, 2.5, WHITE, .8, -28)]
-
-
+    """A gauze strip wound diagonally across the forehead, the skin showing above and below it: its ends follow the
+    round of the head, a turn of the wrap shows as a soft line, a spot of blood and a strip of tape."""
+    import math
+    gz, gz_sh, line_c, tape = '#f6f8fb', '#c3ccd9', '#dde3ec', '#f2c79a'
+    P = lambda deg, r=58: f'{num(64 + r * math.cos(math.radians(deg)))} {num(64 - r * math.sin(math.radians(deg)))}'
+    strip = f'M{P(176)}Q54 58 {P(36)}A58 58 0 0 0 {P(72)}Q46 22 {P(142)}A58 58 0 0 0 {P(176)}Z'
+    low = f'M{P(176)}Q54 58 {P(36)}L{P(40)}Q52 52 {P(172)}Z'
+    return [path(strip, gz), path(low, gz_sh), path('M10 52Q52 34 100 26L101 29Q54 37 11 55Z', line_c),
+            ellipse(36, 46, 6, 4.5, '#e8505a', .55, -24), ellipse(35, 45, 3.2, 2.4, '#d63845', .5, -24),
+            rect(80, 13, 13, 22, 3, tape, rotate=(-36, 86, 24)), rect(81.5, 19, 10, 2.6, 1.3, '#d9a774', rotate=(-36, 86, 20)),
+            rect(81.5, 25, 10, 2.6, 1.3, '#d9a774', rotate=(-36, 86, 26)), gloss(28, 36, 8, 3, -34, .8)]
 def vomit():
     green, dark = '#7ccf45', '#4f9b26'
     d = 'M50 84Q64 80 78 84L84 108Q88 120 96 126L32 126Q40 120 44 108Z'
@@ -172,10 +183,47 @@ def exploded_face():
     return [path(d, FACE[1], transform='translate(3 3.5)'), path(d, FACE[0]), ellipse(26, 66, 5, 9, WHITE, .4, 10)]
 
 
+def crack_shape(spine, w0, w1=.4):
+    """A crack along a jagged spine: sharp corners, widest where it starts (at the edge of the face), tapering to a
+    point. Each corner is pushed out along the bisector of its two segments (a mitre), so the sides stay parallel."""
+    n = len(spine)
+    left, right = [], []
+    for i, (x, y) in enumerate(spine[:-1]):
+        w = (w0 + (w1 - w0) * i / (n - 1)) / 2
+        dirs = []
+        for a, b in ((spine[max(i - 1, 0)], spine[i]), (spine[i], spine[i + 1])):
+            L = math.hypot(b[0] - a[0], b[1] - a[1]) or 1
+            dirs.append(((b[0] - a[0]) / L, (b[1] - a[1]) / L))
+        if i == 0:
+            dirs[0] = dirs[1]
+        nx, ny = -(dirs[0][1] + dirs[1][1]), dirs[0][0] + dirs[1][0]
+        L = math.hypot(nx, ny) or 1
+        cos = max(.7, (nx * -dirs[1][1] + ny * dirs[1][0]) / L)
+        nx, ny = nx / L * w / cos, ny / L * w / cos
+        left.append((x + nx, y + ny))
+        right.append((x - nx, y - ny))
+    pts = left + [spine[-1]] + right[::-1]
+    return 'M' + 'L'.join(f'{num(x)} {num(y)}' for x, y in pts) + 'Z'
+
+
+# each crack starts on the rim of the face and runs inwards: (spine, width at the rim, [branches (spine, width)])
+CRACKS = (
+    ([(64, 7.5), (58.5, 15), (66, 21), (60, 28.5), (64, 35)], 5.2, [([(58.5, 15), (51.5, 18.5), (48, 15.5)], 2.6)]),
+    ([(119.5, 74), (108.5, 77.5), (112, 86.5), (100.5, 90.5), (103, 99)], 6, [([(108.5, 77.5), (102.5, 71), (104, 65.5)], 2.8),
+                                                                       ([(112, 86.5), (117.5, 94)], 2.4)]),
+    ([(11, 83.5), (20.5, 86.5), (16.5, 94.5), (26.5, 99), (24.5, 106)], 5, [([(20.5, 86.5), (27, 81.5)], 2.4)]),
+)
+
+
 def cracks():
-    c = '#9a5a10'
-    return (polyline([(22, 22), (34, 34), (28, 44), (40, 52)], 4, c) + polyline([(34, 34), (44, 30)], 3.5, c)
-            + polyline([(110, 78), (98, 82), (102, 94), (92, 100)], 4, c) + polyline([(64, 8), (60, 20), (68, 26)], 3.5, c))
+    """🫫 the face is breaking: dark fissures with a thin light lip under them."""
+    dark, lip = '#8a4a0b', '#ffe6a8'
+    shapes = []
+    for spine, w, branches in CRACKS:
+        shapes.append(crack_shape(spine, w))
+        shapes += [crack_shape(b, bw) for b, bw in branches]
+    d = ''.join(shapes)
+    return [path(d, lip, .6, transform='translate(1.1 1.4)'), path(d, dark)]
 
 
 def symbol_bar():
@@ -192,12 +240,47 @@ def shrink(parts, k=.86):
     return [g(parts, f'matrix({num(k)} 0 0 {num(k)} {num(o)} {num(o)})')]
 
 
+def tilted(parts, deg):
+    """A shaking face: turned a little around the centre (the motion arcs around it stay straight)."""
+    return [g(parts, f'rotate({num(deg)} 64 64)')]
+
+
 def melting():
-    d = ('M8 70A56 56 0 0 1 120 70C120 86 112 92 112 100C112 108 124 108 124 116C124 122 116 123 64 123'
-         'C14 123 4 122 4 116C4 110 16 110 16 102C16 92 8 88 8 70Z')
-    return [path(d, FACE[1]), path(d, FACE[0], transform='translate(-3 -3) scale(1.02 1.0)'),
-            path('M90 112Q94 104 98 112Q98 118 94 118Q90 118 90 112Z', FACE[1]),
-            gloss(40, 34, 18, 9, -32, .55), circle(22, 56, 4, WHITE, .4)]
+    """🫠 the head, a little lower and leaning to one side, flares out at the bottom into a wide, uneven puddle (a lobe
+    running down, a drop on its own); the smiling face tilts with it."""
+    d = ('M3 116C3 110 10 108 17 108C23 108 26 105 26 100C26 95 19 89 19 76C19 50 37 32 59 32'
+         'C82 31 101 47 102 67C103 77 99 86 102 92C104 97 110 98 115 100C121 102 125 106 124 111'
+         'C123 116 116 117 108 117C98 117 92 115 84 117C78 119 76 124 68 124C61 124 60 119 52 119'
+         'C40 119 30 121 18 121C9 121 3 120 3 116Z'
+         'M96 122.5C96 120.5 99 119.5 102 119.5C106 119.5 107 121.5 105 123.5C103 125.5 96 125.5 96 122.5Z')
+    out = [path(d, FACE[1], transform='translate(2.5 2.5)'), path(d, FACE[0]),
+           gloss(41, 48, 14, 7.5, -38, .55), circle(27, 64, 3.4, WHITE, .4), ellipse(12, 112, 3.4, 1.8, WHITE, .45, -8)]
+    face = [ellipse(45, 0, 6.5, 8.5, INK), circle(47.2, -3.6, 2.6, WHITE, .95),
+            ellipse(74, 0, 6.5, 8.5, INK), circle(76.2, -3.6, 2.6, WHITE, .95),
+            band(59.5, 9.5, 20, 6.5, 25, 155, INK)]
+    return out + [g(face, 'translate(1 69) rotate(-16 60 0)')]
+
+
+FOG = ('#f5f8fc', '#9eadc4', '#c3cedf')   # base, shade, rim
+
+def cloud(circles, shines, off=(2.6, 3.2), rim=False):
+    """One cloud: all its circles share one shade, so they merge into a single soft shape. rim: a thin grey-blue edge
+    at the top left, for a cloud lying over another one."""
+    out = [circle(x - 1.8, y - 1.8, r, FOG[2]) for x, y, r in circles] if rim else []
+    out += [circle(x + off[0], y + off[1], r, FOG[1]) for x, y, r in circles]
+    out += [circle(x, y, r, FOG[0]) for x, y, r in circles]
+    return out + [ellipse(x, y, rx, rx / 2.1, WHITE, .9, -22) for x, y, rx in shines]
+
+def face_in_clouds():
+    """😶‍🌫️ a bank of clouds over the lower face (two rows, the front one with a rim), two small clouds at the top."""
+    out = face() + eyes(50)
+    out += cloud([(13, 27, 7.5), (22.5, 21, 10), (33, 26.5, 7), (23, 30.5, 6.5)], [(19.5, 17.5, 3.8)])
+    out += cloud([(96, 30, 7), (106, 23.5, 9.5), (116, 29.5, 7), (106, 33, 6.5)], [(103, 20, 3.6)])
+    back = [(13, 95, 12), (30, 85, 15), (51, 89, 15), (72, 81, 16.5), (94, 87, 15), (113, 95, 11.5), (62, 95, 12), (36, 97, 10), (98, 97, 10)]
+    out += cloud(back, [(25, 77, 6), (66, 72, 6.5), (90, 78.5, 5)], off=(3, 3.8))
+    front = [(21, 108, 12.5), (43, 109, 14), (67, 106, 15.5), (91, 107, 13.5), (110, 108, 9)]
+    out += cloud(front, [(39, 100, 5), (63, 96.5, 5.5)], off=(3, 3.8), rim=True)
+    return out
 
 
 def dotted_face():
@@ -212,21 +295,63 @@ def dotted_face():
 
 
 def distorted():
-    """A face seen in a wavy mirror: the outline and the features shift sideways in waves."""
-    wave = lambda y: 7 * math.sin((y - 8) / 13)
+    """🫪 a face in a fun-house mirror: the outline and the features bent by one strong S-shaped wave, the top
+    pulled one way and the bottom the other; one eye big, one small; a wobbly mouth."""
+    wave = lambda y: 11 * math.sin((y - 10) / 17)
     pts = []
-    for a in range(0, 360, 15):
-        x, y = polar(61, 60.5, 53.5, a)
+    for a in range(0, 360, 12):
+        x, y = polar(61, 60.5, 52, a)
         pts.append((x + wave(y), y))
     out = [path(blob(pts), FACE[1], transform='translate(3.5 3.5)'), path(blob(pts), FACE[0]),
-           gloss(40 + wave(30), 30, 17, 9, -32, .55)]
-    out += [ellipse(44 + wave(50), 50, 8, 11, INK), circle(47 + wave(50), 45, 3.2, WHITE),
-            ellipse(84 + wave(58), 58, 6, 8, INK), circle(86 + wave(58), 55, 2.4, WHITE)]
-    out += polyline([(40 + wave(88), 88), (52 + wave(84), 84), (64 + wave(90), 90), (76 + wave(96), 96), (88 + wave(92), 92)], 6.5, INK)
+           gloss(38 + wave(30), 30, 15, 8, -20, .55)]
+    out += [ellipse(43 + wave(50), 50, 9, 12.5, INK, rotate=10), circle(46.5 + wave(50), 44.5, 3.4, WHITE),
+            ellipse(84 + wave(60), 60, 5.5, 7, INK, rotate=-12), circle(86 + wave(60), 57, 2.2, WHITE)]
+    mp = [(x + wave(y), y) for x, y in ((38, 90), (48, 84), (58, 92), (68, 98), (78, 92), (88, 88))]
+    out += polyline(mp, 6.5, INK)
     return out
 
 
-# ---------------------------------------------------------------- faces with hands (the hands of the hands set)
+def steam(side):
+    """A puff of steam blown out of the nose, down and to one side: three round clouds growing away from the face."""
+    base, shade = '#f5f8fc', '#9eadc4'
+    pts = [(49, 83, 5.5), (37, 90, 8), (21, 100, 11.5)]
+    if side > 0:
+        pts = [(128 - x, y, r) for x, y, r in pts]
+    out = [circle(x + 2, y + 2.5, r, shade) for x, y, r in pts] + [circle(x, y, r, base) for x, y, r in pts]
+    x, y, r = pts[-1]
+    out.append(ellipse(x - r * .35, y - r * .4, r * .4, r * .2, WHITE, .9, -25))
+    return out
+
+
+def huffing():
+    """😤 deep frowning brows, narrowed eyes, a tight frown and two big puffs of steam out of the nose."""
+    out = face()
+    out += [rect(26, 34, 30, 8, 4, INK, rotate=(22, 41, 38)), rect(72, 34, 30, 8, 4, INK, rotate=(-22, 87, 38))]
+    for x in (44, 84):
+        out += [ellipse(x, 58, 7, 7.5, INK), circle(x + 2.2, 55.5, 2.4, WHITE, .95)]
+    out += [path('M34 49L54 54L54 48L34 44Z', FACE[0]), path('M94 49L74 54L74 48L94 44Z', FACE[0])]
+    out += [band(64, 116, 17, 6.5, 235, 305, INK)]
+    out += [ellipse(57, 78, 2.6, 1.8, INK, .55), ellipse(71, 78, 2.6, 1.8, INK, .55)]
+    out += steam(-1) + steam(1)
+    return out
+
+
+def tear_river(x, side):
+    """A stream of tears from the outer corner of an eye down the cheek, widening and wavy, to the chin."""
+    s = side
+    d = (f'M{x - 5 * s} 58C{x - 2 * s} 70 {x - 10 * s} 80 {x - 6 * s} 92C{x - 3 * s} 102 {x - 12 * s} 110 {x - 10 * s} 118'
+         f'L{x + 8 * s} 118C{x + 8 * s} 108 {x + 1 * s} 100 {x + 4 * s} 90C{x + 7 * s} 80 {x + 3 * s} 68 {x + 6 * s} 58Z')
+    hl = f'M{x - 1 * s} 64C{x + 1 * s} 72 {x - 5 * s} 80 {x - 2 * s} 90'
+    return [path(d, TEAR_SHADE, transform='translate(1.5 2)'), path(d, TEAR),
+            f'<path d="{hl}" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>']
+
+
+def loudly_crying():
+    out = face() + eyes_happy(54)
+    out += tear_river(38, 1) + tear_river(90, -1)
+    out += mouth_wail(70, 20, 30)
+    return out
+
 
 def hugging():
     """🤗 two open hands held up at the bottom corners, palms to us, thumbs towards the face."""
@@ -296,29 +421,66 @@ def screaming():
 
 
 def sneeze_tissue():
-    """A white paper tissue pressed over the nose and mouth: a soft sheet with a wavy bottom and two creases."""
-    t, sh, fold = '#f7f9fc', '#b4bfcf', '#d9e0ea'
-    d = ('M34 74Q62 64 94 70Q100 86 98 104Q88 112 78 106Q68 114 58 107Q46 114 38 105Q30 90 34 74Z')
+    """A white paper tissue pinched at the nose: the sheet hangs down to the left in a fan of soft points, with the
+    creases running from the pinch to each point."""
+    t, sh, fold = '#f7f9fc', '#b4bfcf', '#d5dce8'
+    d = ('M60 64Q72 60 82 66Q84 74 78 80Q70 92 66 110Q58 108 52 114Q46 106 38 106Q36 98 26 94'
+         'Q32 86 40 82Q34 78 32 72Q46 70 60 64Z')
     return [path(d, sh, transform='translate(3 3.5)'), path(d, t),
-            path('M52 72Q50 88 54 108L58 107Q55 88 57 71Z', fold), path('M74 69Q76 86 74 106L78 106Q80 86 79 69Z', fold),
-            ellipse(46, 78, 7, 2.6, WHITE, .95, -12)]
-
-
+            path('M66 74Q58 92 56 110L60 109Q61 92 69 76Z', fold), path('M62 74Q50 88 41 104L45 106Q55 90 65 76Z', fold),
+            path('M60 72Q48 80 30 92L33 95Q50 84 62 76Z', fold),
+            path('M62 64Q72 61 80 66Q78 72 70 72Q64 72 62 64Z', '#e8edf4'),
+            ellipse(48, 76, 7, 2.4, WHITE, .95, -20)]
 def sneeze_spray():
     """Little drops and puff lines bursting out of the tissue to the left."""
     out = []
-    for (x0, y0, x1, y1) in ((26, 70, 14, 62), (24, 88, 9, 88), (28, 106, 16, 114)):
+    for (x0, y0, x1, y1) in ((24, 82, 12, 76), (22, 102, 8, 104), (34, 116, 26, 124)):
         out.append(segment((x0, y0), (x1, y1), 5, '#7cc3f2'))
-    for x, y, r in ((8, 74, 3.4), (12, 102, 3.2), (5, 95, 2.4), (22, 56, 2.6)):
+    for x, y, r in ((8, 88, 3.4), (16, 114, 3.2), (6, 98, 2.4)):
         out += [circle(x + .8, y + 1, r, TEAR_SHADE), circle(x, y, r, TEAR)]
+    return out
+def sneezing():
+    """🤧 eyes squeezed shut, a crumpled tissue pinched at the nose by a hand, the sneeze bursting out."""
+    h = covering()
+    return (face() + brows_sad(26) + eyes_laugh(48) + [g(sneeze_tissue(), 'matrix(1.18 0 0 1.18 -12.6 -16.6)')]
+            + put(h, 96, 86, .36, -50) + sneeze_spray())
+
+
+def feverish():
+    """🤒 a thermometer in the corner of the mouth, flushed cheeks, a drop of sweat."""
+    flush = [ellipse(30, 80, 11, 7, '#ff6f6f', .45), ellipse(96, 80, 11, 7, '#ff6f6f', .45)]
+    mouth = [band(58, 104, 14, 5.5, 225, 315, INK)]
+    lip = [ellipse(70, 93.5, 5, 4.2, INK)]
+    return (face()[:3] + flush + brows_sad(30) + eyes(58, 7, 9) + mouth + thermometer() + lip
+            + sweat(108, 44, 9, 20))
+
+
+
+def eyes_heavy(y=60, base=HOT_FACE[0]):
+    """Tired, heavy eyes: the upper lid comes down over half the eye and droops to the outer corner."""
+    out = []
+    for x, s in ((44, 1), (84, -1)):
+        out += [ellipse(x, y, 7.5, 10, INK), circle(x + 2.2, y + 2, 2.6, WHITE, .9),
+                path(f'M{x - 11} {y - 14}H{x + 11}V{y - 4 - 2.5 * s}L{x - 11} {y - 4 + 2.5 * s}Z', base),
+                rect(x - 10.5, y - 6.4, 21, 4.4, 2.2, INK, rotate=(-13.4 * s, x, y - 4.2))]
     return out
 
 
-def sneezing():
-    """🤧 eyes squeezed shut, a tissue held to the nose by a hand, the sneeze bursting out."""
-    h = covering()
-    return (face() + brows_sad(26) + eyes_laugh(48) + sneeze_tissue()
-            + put(h, 106, 101, .42, -74) + sneeze_spray())
+
+def mouth_panting(y=84):
+    """Open mouth panting in the heat, the tongue hanging out over the lower lip."""
+    d = f'M44 {y}Q64 {y - 6} 84 {y}Q84 {y + 22} 64 {y + 22}Q44 {y + 22} 44 {y}Z'
+    t = f'M54 {y + 12}Q64 {y + 6} 74 {y + 12}V{y + 26}Q74 {y + 36} 64 {y + 36}Q54 {y + 36} 54 {y + 26}Z'
+    return [path(d, MOUTH), path(t, '#c43d55', transform='translate(1 1.5)'), path(t, TONGUE),
+            rect(62.8, y + 16, 2.4, 12, 1.2, '#c43d55'), ellipse(58.5, y + 20, 2.2, 4, WHITE, .35)]
+
+
+
+def hot():
+    """🥵 red-hot: tired heavy eyes, worried brows, panting with the tongue out, big drops of sweat."""
+    base, shade = HOT_FACE
+    return (face(HOT_FACE) + brows_sad(34) + eyes_heavy(60) + mouth_panting(84)
+            + sweat(104, 34, 13, 18) + sweat(18, 52, 9, -15) + [ellipse(30, 82, 9, 5.5, '#e83a2a', .45), ellipse(96, 82, 9, 5.5, '#e83a2a', .45)])
 
 
 FACES = {
@@ -333,7 +495,7 @@ FACES = {
     '1f602': lambda: face() + eyes_happy(54) + mouth_grin(70, 104, 33) + tear(16, 66, 11, -30) + tear(112, 66, 11, 30),
     '1f642': lambda: face() + eyes_open() + mouth_small_smile(),
     '1f643': lambda: face() + rotated(eyes_open() + mouth_small_smile(), 180, 62, 62),
-    '1fae0': lambda: melting() + eyes(62, 7, 9) + [band(64, 74, 22, 6.5, 38, 142, INK)],
+    '1fae0': melting,
     '1faeb': lambda: face() + cracks() + brows_worried(30) + eyes(56, 7, 9) + mouth_wavy(90, 40, 4, 4),
     '1f609': lambda: face() + eyes_wink() + mouth_smile(),
     '1f60a': lambda: face() + eyes_happy() + mouth_smile() + blush(),
@@ -371,7 +533,7 @@ FACES = {
     '1f611': lambda: face() + eyes_line(56) + mouth_flat(88, 36),
     '1f636': lambda: face() + eyes(56),
     '1fae5': dotted_face,
-    '1f636-200d-1f32b': lambda: face() + eyes(48) + puff(30, 84, 1.25) + puff(96, 90, 1.35) + puff(62, 104, 1.2),
+    '1f636-200d-1f32b': face_in_clouds,
     '1f60f': lambda: face() + eyes_side(56, 1) + mouth_smirk(),
     '1f612': lambda: face() + eyes_side(56, 1) + rotated(mouth_small_frown(104, 20), 8),
     '1f644': lambda: face() + eyes_roll() + mouth_diagonal(88, 28, -6),
@@ -379,31 +541,32 @@ FACES = {
     '1f62e-200d-1f4a8': lambda: face() + eyes_closed(56) + [ellipse(68, 86, 7, 8, MOUTH)] + puff(100, 96, 1.05, circles=[(-10, 0, 8), (2, -4, 10), (14, 0, 9), (4, 6, 8)]),
     '1f925': lambda: face() + eyes(52) + mouth_smirk(92)
              + [rect(62, 68, 62, 17, 8.5, FACE[1]), rect(60, 65, 62, 16, 8, '#ffd458'), ellipse(108, 69, 6, 2.4, WHITE, .6)],
-    '1fae8': lambda: shrink(face() + eyes_wide(52, 10, 0, 5) + mouth_teeth(88, 40, 18, grid=True)) + motion_arcs('h'),
-    '1f642-200d-2194': lambda: shrink(face() + eyes_open() + mouth_small_smile()) + motion_arcs('h'),
-    '1f642-200d-2195': lambda: shrink(face() + eyes_open() + mouth_small_smile()) + motion_arcs('v'),
+    '1fae8': lambda: tilted(shrink(face() + eyes_wide(52, 10, 0, 5) + mouth_teeth(88, 40, 18, grid=True)), -12) + motion_arcs('h'),
+    '1f642-200d-2194': lambda: tilted(shrink(face() + eyes_open() + mouth_small_smile()), -10) + motion_arcs('h'),
+    '1f642-200d-2195': lambda: tilted(shrink(face() + eyes_open() + mouth_small_smile()), -6) + motion_arcs('v'),
     # --- sleepy
     '1f60c': lambda: face() + eyes_closed(58) + mouth_small_smile(68, 22) + blush(),
     '1f614': lambda: face() + brows_sad(36) + eyes_closed(62) + mouth_small_frown(106, 16),
     '1f62a': lambda: face() + eyes_closed(58) + mouth_flat(94, 22) + snot_bubble(),
-    '1f924': lambda: face() + eyes_closed(56) + mouth_smile(66, 24) + drool(),
+    '1f924': lambda: face() + eyes_happy(56) + brows_raised(30) + drool() + mouth_smile(66, 24),
     '1f634': lambda: face() + eyes_closed(58) + [ellipse(64, 90, 8, 9, MOUTH)] + zzz(),
     '1fae9': lambda: face() + eyes_tired(58) + mouth_wavy(92, 32, 4, 3),
     # --- unwell
     '1f637': lambda: face() + brows_sad(32) + eyes(54) + mask(),
-    '1f912': lambda: face() + brows_sad(32) + eyes(56) + thermometer(),
-    '1f915': lambda: face() + eyes(62, 7, 9) + mouth_small_frown(110, 16) + bandage(),
+    '1f912': feverish,
+    '1f915': lambda: face() + bandage() + eyes(66, 7, 9) + mouth_small_frown(104, 16),
     '1f922': lambda: face(GREEN_FACE) + eyes_sad_closed(56) + mouth_wavy(90, 44, 4, 4) + [ellipse(28, 80, 9, 5, '#5f9a2a', .45), ellipse(100, 80, 9, 5, '#5f9a2a', .45)],
     '1f92e': lambda: face(GREEN_FACE) + eyes_laugh(50) + vomit(),
     '1f927': sneezing,
-    '1f975': lambda: face(HOT_FACE) + eyes(52) + mouth_open_tongue(74, 22, 22) + sweat(16, 40, 10, -15) + sweat(110, 38, 10, 15),
+    '1f975': hot,
     '1f976': lambda: face(BLUE_FACE) + icicles() + [gloss(40, 30, 19, 10, -32, .55)] + eyes(56) + mouth_teeth(88, 54, 20, grid=True),
     '1f974': lambda: face() + eyes_uneven(52) + rotated(mouth_wavy(90, 40, 4, 4), -8) + blush(),
     '1f635': lambda: face() + eyes_x() + mouth_o(90),
     '1f635-200d-1f4ab': lambda: face() + eyes_spiral() + mouth_wavy(90, 36, 4, 3),
     '1f92f': lambda: exploded_face() + eyes_wide(66, 9.5, 0, 4.5) + mouth_o(96) + explosion(),
     # --- hats, glasses
-    '1f920': lambda: face() + eyes(64, 7, 9) + mouth_grin(78, 104, 26) + cowboy_hat(),
+    # the head a little smaller and lower, so all of its top is inside the crown of the hat
+    '1f920': lambda: [g(shrink(face() + eyes(64, 7, 9) + mouth_grin(78, 104, 26), .84), 'translate(0 12)')] + [g(cowboy_hat(), 'translate(0 6)')],
     '1f978': lambda: face() + disguise(),
     '1f913': lambda: face() + eyes(56, 6, 8) + nerd_glasses() + buck_teeth(),
     '1f9d0': lambda: face() + brow_raised_one(26) + eyes(54) + mouth_flat(90, 28) + monocle(),
@@ -427,7 +590,7 @@ FACES = {
     '1f630': lambda: face_base(FACE, FEAR) + brows_worried(30) + eyes(58) + mouth_open_frown(86) + sweat(102, 46, 11, 15),
     '1f625': lambda: face() + brows_worried(30) + eyes(56) + mouth_small_frown(106, 18) + sweat(100, 30, 11, 15),
     '1f622': lambda: face() + brows_sad() + eyes_open(58, 9) + mouth_frown() + tear(34, 82, 8),
-    '1f62d': lambda: face() + eyes_happy(54) + tear_stream(58, 50) + mouth_wail(72, 22, 28),
+    '1f62d': loudly_crying,
     '1f631': screaming,
     '1f616': lambda: face() + eyes_laugh() + mouth_wavy(92, 44, 6, 4),
     '1f623': lambda: face() + eyes_laugh() + mouth_frown(108, 20),
@@ -437,8 +600,7 @@ FACES = {
     '1f62b': lambda: face() + brows_sad(28) + eyes_laugh(52) + mouth_wail(74, 22, 28),
     '1f971': yawning,
     # --- negative
-    '1f624': lambda: face() + brows_angry(36) + eyes(58, 7, 8) + mouth_frown(108, 20)
-             + puff(22, 100, .8, circles=[(-6, 0, 8), (6, -2, 9), (2, 6, 7)]) + puff(106, 100, .8, circles=[(-6, -2, 9), (6, 0, 8), (-2, 6, 7)]),
+    '1f624': huffing,
     '1f621': lambda: face(ANGRY) + brows_angry() + eyes_open(58, 8) + mouth_frown(108, 22),
     '1f620': lambda: face() + brows_angry() + eyes_open(58, 8) + mouth_frown(108, 22),
     '1f92c': lambda: face(RED_FACE) + brows_angry(32) + eyes_open(52, 8) + symbol_bar(),
