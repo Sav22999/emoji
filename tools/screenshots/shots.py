@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 Emoji — screenshots of the popup (1280 × 800, for the stores and the website) and banners, made from the real popup.
+Keep the screenshots of each version in screenshots/<version>/ and the banners in banners/.
 
     python3 tools/screenshots/shots.py [--out DIR]          # default: dist/screenshots/
 

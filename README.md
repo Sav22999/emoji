@@ -72,7 +72,7 @@ The version is set once, in `platform/firefox/manifest.json`.
 | `js/emojis.js`, `js/languages/` | emoji names and keywords (English is the source, the languages come from Crowdin) |
 | `tools/update-emojis.py` | adds new emojis and Unicode CLDR names and keywords to every language |
 | `tools/build-icons.py` | the icons (toolbar, store, the ones to choose in the settings, stickers) from the SavEmojis Color drawings in `img/source/` |
-| `tools/screenshots/shots.py` | screenshots (1280 × 800) and banners made from the real pop-up, into `dist/screenshots/` (copies in `banners/`) |
+| `tools/screenshots/shots.py` | screenshots (1280 × 800) and banners made from the real pop-up, into `dist/screenshots/` (the screenshots are kept in `screenshots/<version>/`, the banners in `banners/`) |
 | `tools/build-twemoji-font.py` | builds `font/twemoji.ttf` from the Twemoji SVG files (see `font/README.md`) |
 
 ## How to contribute
@@ -85,7 +85,7 @@ Also, you can translate the extension (and the emojis description as well) on [C
 
 See folder <code>screenshots</code> to see screenshots also of the older versions.
 
-<img src="screenshots/3.22/1.png" width="400px"></img> <img src="screenshots/3.22/2.png" width="400px"></img> <img src="screenshots/3.22/3.png" width="400px"></img> <img src="screenshots/3.22/4.png" width="400px"></img>
+<img src="screenshots/4.0/1.png" width="400px" alt="Emoji 4.0: search and the smileys"></img> <img src="screenshots/4.0/2.png" width="400px" alt="Emoji 4.0 with the dark theme"></img> <img src="screenshots/4.0/3.png" width="400px" alt="Emoji 4.0: choosing a skin tone"></img> <img src="screenshots/4.0/4.png" width="400px" alt="Emoji 4.0: the settings"></img>
 
 ## License
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2FSav22999%2Femoji.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2FSav22999%2Femoji?ref=badge_large)
