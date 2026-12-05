@@ -21,7 +21,7 @@ Made for the Emoji add-on and [emojiaddon.com](https://www.emojiaddon.com).
 | `tools/draw.py` | Writes `svg/` from the sets, tells what is missing, draws review sheets |
 | `tools/build-font.py` | Builds the fonts from `svg/` |
 | `tools/preview.py` | Writes `preview/index.html` |
-| `animated/svg/`, `animated/webp/`, `animated/gif/` | **SavEmojis Color Animated**: 120 emojis that move (see below) |
+| `animated/svg/`, `animated/webp/`, `animated/gif/` | **SavEmojis Color Animated**: 168 emojis that move (see below) |
 | `tools/animate.py` | Writes `animated/` from `svg/` |
 | `data/emoji-test.txt` | Unicode's list of emojis (Unicode License v3): the coverage and every way of writing an emoji |
 
@@ -63,11 +63,13 @@ On a website:
 
 ## SavEmojis Color Animated
 
-120 of the most used emojis, moving in a short loop: 😀 😃 😁 😄 😆 😂 🤣 😅 🙂 😊 😇 🙃 😉 😌 😋 🥲 😍 🥰 😘 😛 😜 😝 🤪 🤑 🤗 🤭
-🫣 🤫 🤔 🫡 🤐 🤨 😐 😶 😏 😒 🙄 😬 🤥 😔 🤤 😴 😷 🤒 🫠 🤓 🤠 😎 🤩 🥳 😕 🥺
-🥹 😢 😭 😮 😲 😳 😱 😰 😩 😤 😠 😡 🤬 🤯 🥵 🥶 🥴 😵 🤢 🤮 🤧 🥱 😈 👿 💀 🤡
-👻 👽 👾 🤖 💩 😹 😻 🙈 🙊 👀 ❤️ 💔 💕 💖 💘 💋 💯 💥 💫 💤 ✨ ⭐ ⚡ ☀️ 🌈 🔥
-🎉 🎈 🎁 🎂 🏆 🚀 👍 👎 👌 👋 👏 🙌 🙏 ✌️ 🫶 💪.
+168 of the most used emojis, moving in a short loop: 😀 😃 😁 😄 😆 😂 🤣 😅 🙂 😊 ☺️ 😇 🙃 😉 😌 😋 🥲 😍 🥰 😘 😗 😚 😛 😜 😝 🤪
+🤑 🤗 🤭 🫢 🫣 🤫 🤔 🫡 🤐 🤨 😐 😑 😶 🫥 😏 😒 🙄 😬 🫨 🤥 😔 😪 🤤 😴 😷 🤒
+🤕 🫠 🤓 🧐 🥸 🤠 😎 🤩 🥳 😕 🙁 🥺 🥹 😢 😭 😮 😯 😲 😳 😦 😨 😱 😰 😥 😓 😖
+😞 😩 😫 😤 😠 😡 🤬 🤯 🥵 🥶 🥴 😵 🤢 🤮 🤧 🥱 😈 👿 💀 🤡 👻 👽 👾 🤖 💩 😺
+😸 😹 😻 😼 😽 🙀 😿 🙈 🙉 🙊 👀 ❤️ 🧡 💛 💙 💜 💔 💕 💞 💓 💗 💖 💘 💝 💋 💯
+💥 💫 💦 💨 💤 ✨ ⭐ 🌟 ⚡ ☀️ 🌈 ❄️ 🔥 🍀 🎉 🎊 🎈 🎁 🎂 🏆 🎶 💡 🔔 🚀 👍 👎
+👌 🤞 🤘 🤙 👊 👋 👏 🙌 🙏 ✌️ 🫶 💪.
 They are the drawings of `svg/`, not drawn again: `tools/animate.py` splits each one into its parts (head, eyes,
 mouth, tears, tongue, hands…) and moves them with CSS animations, so the animated emoji always matches the still one.
 
