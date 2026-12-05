@@ -107,6 +107,8 @@ settings_strings[lang]["button-website"] = "Website";
 settings_strings[lang]["button-review"] = "Review";
 settings_strings[lang]["button-sure"] = "Are you sure?";
 settings_strings[lang]["label-shortcut-not-available"] = "Change it from the page of the extensions of your browser";
+settings_strings[lang]["label-open-in-sidebar"] = "Open Emoji in the sidebar";
+settings_strings[lang]["label-open-in-sidebar-hint"] = "The toolbar button and the keyboard shortcut open it in the sidebar, which stays open while you browse, instead of the pop-up";
 
 other_strings[lang] = {};
 other_strings[lang]["label-no-most-used-emojis"] = "<span {{properties}}>😬</span> No most used emojis";

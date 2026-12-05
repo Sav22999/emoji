@@ -60,6 +60,18 @@
     "default_title": "Emoji",
     "default_popup": "popup.html"
   },
+  "sidebar_action": {
+    "default_icon": {
+      "16": "img/icon-light-16.png",
+      "24": "img/icon-light-24.png",
+      "48": "img/icon-light-48.png",
+      "96": "img/icon-light-96.png"
+    },
+    "default_title": "Emoji",
+    "default_panel": "popup.html",
+    "open_at_install": false,
+    "browser_style": false
+  },
   "permissions": [
     "storage",
     "activeTab"

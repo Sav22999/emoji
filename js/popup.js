@@ -3,7 +3,7 @@
  */
 
 import {ext, platform, store, storage, openPage, getShortcut, setShortcut, canInsert, hasInsertPermissions,
-    requestInsertPermissions, insertEmoji, environment} from './core/platform.js';
+    requestInsertPermissions, insertEmoji, environment, inSidebar, openSidebar} from './core/platform.js';
 import {loadEmojis, search, render, key, TONES} from './core/emoji-data.js';
 import {loadStrings, t, translatePage, LANGUAGES, languageName, matchLanguage} from './core/strings.js';
 import {loadAll, view, flag, withSize, normalise, defaults, addMostUsed, cleanMostUsed, saveSettings, LIMITS, MIN_ROWS,
@@ -26,6 +26,9 @@ const state = {
 
 /* ---------------------------------------------------------------- start */
 
+// the same page in the sidebar (Firefox): as wide and tall as the sidebar (css: .in-sidebar)
+if (inSidebar) document.documentElement.classList.add('in-sidebar');
+
 init().catch((error) => {
     console.error(error);
     $('status-name').textContent = String(error && error.message || error);
@@ -46,6 +49,7 @@ async function init() {
     buildTabs();
     selectTab(state.mostUsed.length ? 'recent' : 'smileys');
     bind();
+    if (inSidebar) followOtherViews();
     $('search').focus();
 
     afterOpen().catch((error) => console.error(error));
@@ -55,7 +59,7 @@ async function init() {
 function applyLook() {
     const root = document.documentElement;
     root.dataset.theme = state.v.theme;
-    root.className = `font-${state.v.font} size-${state.v.size}`;
+    root.className = `font-${state.v.font} size-${state.v.size}${inSidebar ? ' in-sidebar' : ''}`;
     root.style.setProperty('--columns', state.v.columns);
     root.style.setProperty('--rows', state.v.rows);
 }
@@ -173,7 +177,7 @@ function drawRecent() {
 
 function showResults() {
     const found = search(state.data, state.query) || [];
-    const max = state.v.columns * state.v.rows * 3;
+    const max = inSidebar ? 600 : state.v.columns * state.v.rows * 3;
     draw(found.slice(0, max), currentTitle(), {icon: '😟', text: t('label-no-emojis-found')});
 }
 
@@ -246,7 +250,7 @@ async function pick(button) {
     button.addEventListener('animationend', () => button.classList.remove('copied'), {once: true});
 
     let inserted = null;
-    if (state.v.insert) {
+    if (state.v.insert && !inSidebar) {
         inserted = await insertEmoji(emoji).catch(() => false);
     }
     toast(inserted === false ? t('label-insert-failed') : t('label-copied', {emojis: clipboard}));
@@ -255,7 +259,8 @@ async function pick(button) {
     state.counters.copied++;
     await storage.set({mostUsed: state.mostUsed, 'emojis-copied-since-install': state.counters.copied});
     updateTabs();
-    if (state.v.autoClose) window.close();
+    // the sidebar stays open: "close after copying" is for the pop-up
+    if (state.v.autoClose && !inSidebar) window.close();
 }
 
 /* ---------------------------------------------------------------- the most used: removing */
@@ -401,7 +406,8 @@ function bind() {
         const buttons = [...grid.querySelectorAll('.emoji')];
         const i = buttons.indexOf(document.activeElement);
         if (i < 0) return;
-        const step = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -state.v.columns, ArrowDown: state.v.columns, Home: -i, End: buttons.length - 1 - i}[event.key];
+        const columns = shownColumns();
+        const step = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -columns, ArrowDown: columns, Home: -i, End: buttons.length - 1 - i}[event.key];
         if (step === undefined) return;
         event.preventDefault();
         let j = i + step;
@@ -476,6 +482,33 @@ function bind() {
     $('review').addEventListener('click', () => openPage(store().review));
 }
 
+/** The columns of the grid: those of the settings, or in the sidebar as many as its width holds. */
+function shownColumns() {
+    if (!inSidebar) return state.v.columns;
+    return getComputedStyle($('grid')).gridTemplateColumns.split(' ').filter(Boolean).length || state.v.columns;
+}
+
+/**
+ * The sidebar stays open while the pop-up is used too: what the pop-up changes shows up here (a new most used emoji
+ * at once, other settings by drawing the page again). Its own changes come back the same and are ignored.
+ */
+function followOtherViews() {
+    ext.storage.onChanged.addListener((changes, area) => {
+        if (area !== 'sync') return;
+        if (changes.settings && JSON.stringify(normalise(changes.settings.newValue, uiLanguage)) !== JSON.stringify(state.settings)) {
+            location.reload();
+            return;
+        }
+        if (changes.mostUsed && !state.editing) {
+            const list = cleanMostUsed(changes.mostUsed.newValue);
+            if (JSON.stringify(list) === JSON.stringify(state.mostUsed)) return;
+            state.mostUsed = list;
+            updateTabs();
+            if (state.tab === 'recent') drawRecent();
+        }
+    });
+}
+
 /** A button that asks "Are you sure?" on the first click and acts on the second (no confirm() in pop-ups). */
 function confirmButton(button, action) {
     let armed = false;
@@ -504,6 +537,9 @@ function confirmButton(button, action) {
 /* ---------------------------------------------------------------- settings */
 
 let settingsBuilt = false;
+
+/** index of the icon (extension-icon-<index + 1>.png) → the tile it needs: light for the dark icon, dark for the white one */
+const ICON_TILES = {11: 'light', 12: 'dark'};
 
 async function openSettings() {
     hideTones();
@@ -594,6 +630,8 @@ async function buildSettings() {
         // the last one is the Twemoji face of Emoji 3.x, kept for who prefers it
         b.setAttribute('aria-label', `${t('label-extension-icon')} ${i + 1}${i === ICONS - 1 ? ' (Twemoji)' : ''}`);
         b.title = b.getAttribute('aria-label');
+        // the one-colour icons (12 dark, 13 white, for the toolbar themes) keep a tile they can be seen on, whatever the theme
+        if (ICON_TILES[i]) b.classList.add(`tile-${ICON_TILES[i]}`);
         const img = document.createElement('img');
         img.src = `img/extension-icons/extension-icon-${i + 1}.png`;
         img.alt = '';
@@ -653,6 +691,20 @@ async function buildSettings() {
         e.target.checked = on;
         save({...state.settings, insert_directly_emoji: flag(on)});
     });
+    if (platform.sidebar) {
+        $('row-sidebar').hidden = false;
+        $('set-sidebar').addEventListener('change', async (e) => {
+            const on = e.target.checked;
+            // from the pop-up, switching it on also opens the sidebar (now, while it is the person's click) and closes
+            // the pop-up; in the sidebar itself it changes only what the toolbar button does
+            const open = on && !inSidebar ? openSidebar().catch(() => {}) : null;
+            await save({...state.settings, open_in_sidebar: flag(on)});
+            if (open) {
+                await open;
+                window.close();
+            }
+        });
+    }
     const shortcutChanged = async () => {
         const shortcut = `${modifierSelect.value}+${keySelect.value}`;
         if (await setShortcut(shortcut)) save({...state.settings, keyboard_shortcut: shortcut});
@@ -714,6 +766,7 @@ async function fillSettings() {
     $('set-multi-copy').checked = v.multiCopy;
     $('set-space').checked = v.space;
     $('set-space').disabled = !v.multiCopy;
+    $('set-sidebar').checked = v.sidebar;
     $('set-icon').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.value) === s.extension_icon)));
 
     const insertHere = await canInsert();

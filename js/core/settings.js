@@ -4,7 +4,8 @@
  * The data stay where and as they were (storage.sync, same keys, same encoding), so people keep everything after the
  * update and devices still on 3.x keep syncing with the new version:
  *   settings                     {theme, columns, rows, size, font, auto_close, skin_tone, multi_copy, extension_icon,
- *                                 language, space_emoji, insert_directly_emoji, keyboard_shortcut} (mostly indexes)
+ *                                 language, space_emoji, insert_directly_emoji, keyboard_shortcut,
+ *                                 open_in_sidebar (Firefox: the toolbar button opens the sidebar)} (mostly indexes)
  *   mostUsed                     [{emoji, occurrences, tooltip, last?}]
  *   review-addon, opened-addon, emojis-copied-since-install   numbers
  *   release_notes                the last version whose notes were seen
@@ -33,7 +34,7 @@ const yes = (value) => Number(value) === 0;
 export function defaults(uiLanguage) {
     return {
         theme: 0, columns: 2, rows: 2, size: 2, font: 5, auto_close: 1, skin_tone: 0, multi_copy: 1, extension_icon: 0,
-        language: uiLanguage, space_emoji: 0, insert_directly_emoji: 1, keyboard_shortcut: 'Ctrl+Alt+A',
+        language: uiLanguage, space_emoji: 0, insert_directly_emoji: 1, keyboard_shortcut: 'Ctrl+Alt+A', open_in_sidebar: 1,
     };
 }
 
@@ -62,6 +63,8 @@ export function normalise(stored, uiLanguage) {
         space_emoji: clampInt(s.space_emoji, 0, 1, d.space_emoji),
         insert_directly_emoji: clampInt(s.insert_directly_emoji, 0, 1, d.insert_directly_emoji),
         keyboard_shortcut: typeof s.keyboard_shortcut === 'string' && s.keyboard_shortcut ? s.keyboard_shortcut : d.keyboard_shortcut,
+        // kept on every browser (the settings follow the person through sync), used only where there is a sidebar
+        open_in_sidebar: clampInt(s.open_in_sidebar, 0, 1, d.open_in_sidebar),
     };
 }
 
@@ -82,6 +85,7 @@ export function view(s) {
         space: yes(s.space_emoji),
         insert: yes(s.insert_directly_emoji),
         shortcut: s.keyboard_shortcut,
+        sidebar: yes(s.open_in_sidebar),
     };
 }
 

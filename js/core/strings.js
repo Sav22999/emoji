@@ -20,6 +20,8 @@ const NEW = {
     'button-review': 'Review',
     'button-sure': 'Are you sure?',
     'label-shortcut-not-available': 'Change it from the page of the extensions of your browser',
+    'label-open-in-sidebar': 'Open Emoji in the sidebar',
+    'label-open-in-sidebar-hint': 'The toolbar button and the keyboard shortcut open it in the sidebar, which stays open while you browse, instead of the pop-up',
 };
 
 function loadScript(src) {

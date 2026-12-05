@@ -18,7 +18,27 @@ export const platform = {
     /** the popup can change its own keyboard shortcut (Firefox and Thunderbird) */
     shortcuts: !!ext.commands?.update,
     shortcutCommand: manifest.manifest_version === 3 ? '_execute_action' : '_execute_browser_action',
+    /** the popup can also be shown in the sidebar (Firefox: sidebar_action in its manifest) */
+    sidebar: 'sidebar_action' in manifest && !!globalThis.browser?.sidebarAction,
 };
+
+/**
+ * Whether this page is shown in the sidebar instead of the pop-up (the same popup.html): it stays open, so it is never
+ * closed after an action, and it fills the whole height. "?sidebar" in the address does the same, for trying it out.
+ */
+export const inSidebar = (() => {
+    try {
+        if (new URLSearchParams(location.search).has('sidebar')) return true;
+        return platform.sidebar && !!ext.extension?.getViews?.({type: 'sidebar'})?.includes(globalThis.window);
+    } catch (error) {
+        return false;
+    }
+})();
+
+/** Opens the sidebar: only from what the person has just done (a click), and before anything is awaited. */
+export function openSidebar() {
+    return platform.sidebar ? ext.sidebarAction.open() : Promise.resolve();
+}
 
 const STORES = {
     MFA: {abbr: 'MFA', name: 'Firefox Add-ons', review: 'https://addons.mozilla.org/firefox/addon/emoji-sav/reviews/'},
@@ -55,7 +75,7 @@ export const storage = {
 
 export function openPage(url, closePopup = true) {
     ext.tabs.create({url});
-    if (closePopup) window.close();
+    if (closePopup && !inSidebar) window.close();
 }
 
 /* ---------- keyboard shortcut ---------- */
@@ -91,6 +111,8 @@ async function activeTab() {
 
 /** Whether "insert directly" can work here: a web page, or (Thunderbird) a message being written. */
 export async function canInsert() {
+    // activeTab is given to the pop-up opened by the person, never to the sidebar: there the emoji is only copied
+    if (inSidebar) return false;
     const tab = await activeTab().catch(() => null);
     if (!tab) return false;
     if (platform.thunderbird) return tab.type === 'messageCompose';

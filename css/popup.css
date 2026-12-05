@@ -446,6 +446,9 @@ select {
 .icons button { display: grid; place-items: center; aspect-ratio: 1; padding: 4px; border: 2px solid transparent; border-radius: 12px; background: var(--field); }
 .icons button[aria-pressed="true"] { border-color: var(--yellow); background: rgb(242 176 30 / .18); }
 .icons img { width: 28px; height: 28px; }
+/* the one-colour icons: the dark one always on a light tile, the white one always on a dark tile (both themes, also chosen) */
+.icons button.tile-light, .icons button.tile-light[aria-pressed="true"] { background: #fff8e6; }
+.icons button.tile-dark, .icons button.tile-dark[aria-pressed="true"] { background: #2b1e0b; }
 
 .field {
     width: 100%;
@@ -479,6 +482,25 @@ select {
     box-shadow: var(--shadow-lg);
     animation: rise .16s ease-out;
 }
+
+/* ---------- in the sidebar (Firefox): the same page, as wide and as tall as the sidebar ---------- */
+
+.in-sidebar, .in-sidebar body { height: 100%; }
+.in-sidebar body { width: auto; min-width: 0; max-width: none; }
+.in-sidebar main { display: flex; flex-direction: column; height: 100%; }
+.in-sidebar .panel { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+/* as many columns as the width holds, centred; the rows fill the height */
+.in-sidebar .grid { flex: 1; min-height: 0; height: auto; grid-template-columns: repeat(auto-fill, var(--cell)); justify-content: center; }
+.in-sidebar .tones { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+/* narrow: a label next to a menu or a choice that does not fit moves that control under it; a switch always stays beside it */
+.in-sidebar .row { flex-wrap: wrap; }
+.in-sidebar .row > label, .in-sidebar .row > .label { flex: 1 1 0; min-width: 100px; }
+.in-sidebar .row > .switch, .in-sidebar .row > .segmented, .in-sidebar .row > select, .in-sidebar .row > .tone-choice { margin-left: auto; }
+.in-sidebar .font-choice, .in-sidebar .tone-choice, .in-sidebar .shortcut { flex-wrap: wrap; justify-content: flex-end; max-width: 100%; }
+.in-sidebar .row select { max-width: 100%; }
+.in-sidebar .sheet-body { overflow-x: hidden; }
+@media (max-width: 250px) { .in-sidebar .segmented button { padding: 4px 8px; } }
+.in-sidebar .toast { max-width: calc(100% - 24px); white-space: normal; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
