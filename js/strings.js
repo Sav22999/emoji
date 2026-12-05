@@ -96,6 +96,7 @@ settings_strings[lang]["label-alt-shift-mac"] = "Option ⌥ + Shift ⇧";
 settings_strings[lang]["label-alt-shift-linux"] = "Alt + Shift";
 
 settings_strings[lang]["button-system"] = "System";
+settings_strings[lang]["button-black"] = "Black";
 settings_strings[lang]["button-clear-most-used"] = "Clear the most used emojis";
 settings_strings[lang]["label-skin-tone-hint"] = "Right-click an emoji with the dot to choose its skin tone";
 settings_strings[lang]["label-release-notes"] = "What's new";

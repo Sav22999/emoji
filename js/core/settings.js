@@ -50,7 +50,7 @@ export function normalise(stored, uiLanguage) {
     const size = clampInt(s.size, 0, SIZES.length - 1, d.size);
     const limits = LIMITS[size];
     return {
-        theme: clampInt(s.theme, 0, 2, d.theme),
+        theme: clampInt(s.theme, 0, 3, d.theme),
         size,
         columns: clampInt(s.columns, 0, limits.maxColumns - limits.minColumns, Math.min(d.columns, limits.maxColumns - limits.minColumns)),
         rows: clampInt(s.rows, 0, limits.maxRows - MIN_ROWS, Math.min(d.rows, limits.maxRows - MIN_ROWS)),
@@ -72,7 +72,7 @@ export function normalise(stored, uiLanguage) {
 export function view(s) {
     const limits = LIMITS[s.size];
     return {
-        theme: ['light', 'dark', 'auto'][s.theme],
+        theme: ['light', 'dark', 'auto', 'black'][s.theme],     // 3 came after: kept in the order they were added
         size: SIZES[s.size],
         columns: limits.minColumns + s.columns,
         rows: MIN_ROWS + s.rows,
