@@ -87,5 +87,11 @@ See folder <code>screenshots</code> to see screenshots also of the older version
 
 <img src="screenshots/4.0.0.4/1.png" width="400px" alt="Emoji 4.0.0.4: search and the smileys"></img> <img src="screenshots/4.0.0.4/2.png" width="400px" alt="Emoji 4.0.0.4 with the dark theme"></img> <img src="screenshots/4.0.0.4/3.png" width="400px" alt="Emoji 4.0.0.4: choosing a skin tone"></img> <img src="screenshots/4.0.0.4/4.png" width="400px" alt="Emoji 4.0.0.4: the settings"></img>
 
+## Name and logo
+
+The code is under the Mozilla Public License 2.0, which gives no rights to the name and logo of Emoji. How you can use
+them, and the files to download, are at https://www.emojiaddon.com/logos/. A modified version you publish needs a name
+and a logo of its own. The emojis themselves (SavEmojis Color) keep their own licences.
+
 ## License
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2FSav22999%2Femoji.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2FSav22999%2Femoji?ref=badge_large)
