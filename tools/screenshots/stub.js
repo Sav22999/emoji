@@ -18,7 +18,7 @@
         const keys = Array.isArray(k) ? k : typeof k === 'string' ? [k] : Object.keys(k);
         return Object.fromEntries(keys.filter((x) => x in data).map((x) => [x, data[x]]));
     };
-    const manifest = {manifest_version: 3, version: '4.0.0.7', name: 'Emoji', action: {default_icon: {}}, commands: {_execute_action: {}}};
+    const manifest = {manifest_version: 3, version: '4.0.0.8', name: 'Emoji', action: {default_icon: {}}, commands: {_execute_action: {}}};
     globalThis.chrome = {
         runtime: {getManifest: () => manifest, getPlatformInfo: async () => ({os: 'mac'}), onInstalled: ev(), onStartup: ev(), getURL: (p) => p},
         storage: {onChanged: ev(), sync: {get: async (k) => pick(k), set: async (o) => Object.assign(data, o), clear: async () => {}}},
