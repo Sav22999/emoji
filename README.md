@@ -85,7 +85,7 @@ Also, you can translate the extension (and the emojis description as well) on [C
 
 See folder <code>screenshots</code> to see screenshots also of the older versions.
 
-<img src="screenshots/4.0.0.4/1.png" width="400px" alt="Emoji 4.0.0.4: search and the smileys"></img> <img src="screenshots/4.0.0.4/2.png" width="400px" alt="Emoji 4.0.0.4 with the dark theme"></img> <img src="screenshots/4.0.0.4/3.png" width="400px" alt="Emoji 4.0.0.4: choosing a skin tone"></img> <img src="screenshots/4.0.0.4/4.png" width="400px" alt="Emoji 4.0.0.4: the settings"></img>
+<img src="screenshots/4.1/1.png" width="400px" alt="Emoji 4.1: search and the smileys"></img> <img src="screenshots/4.1/2.png" width="400px" alt="Emoji 4.1 with the dark theme"></img> <img src="screenshots/4.1/3.png" width="400px" alt="Emoji 4.1: choosing a skin tone"></img> <img src="screenshots/4.1/4.png" width="400px" alt="Emoji 4.1: the settings"></img>
 
 ## Name and logo
 

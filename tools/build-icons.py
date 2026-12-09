@@ -21,6 +21,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), '..'))
 IMG = os.path.join(ROOT, 'img')
@@ -46,19 +47,62 @@ def ringed(color):
     return svg(f'<circle cx="64" cy="64" r="63.5" fill="{color}"/>\n  ' + inner(FACE))
 
 
+def parts(name):
+    """The shapes of a 3D drawing with their bounds. The shading, the shine and the glints (a fill-opacity, or a
+    gradient with see-through stops) are marked not solid. Returns [(element, (x0, y0, x1, y1), solid)]."""
+    root = ET.parse(os.path.join(SRC, f'{name}.svg')).getroot()
+    ns = '{http://www.w3.org/2000/svg}'
+    gradients = {g.get('id'): g for g in root.iter() if g.tag in (ns + 'linearGradient', ns + 'radialGradient')}
+
+    def solid(el):
+        if float(el.get('fill-opacity', '1')) < 1:
+            return False
+        ref = re.fullmatch(r'url\(#(.+)\)', el.get('fill', ''))
+        return not ref or all(float(st.get('stop-opacity', '1')) >= 1 for st in gradients[ref.group(1)])
+
+    def box(el):
+        if el.tag == ns + 'path':       # the 3D drawings use absolute M, L, C and Z only: the points bound the shape
+            n = [float(v) for v in re.findall(r'-?[0-9.]+', el.get('d'))]
+            return min(n[0::2]), min(n[1::2]), max(n[0::2]), max(n[1::2])
+        cx, cy = float(el.get('cx')), float(el.get('cy'))
+        rx = float(el.get('rx') or el.get('r')); ry = float(el.get('ry') or el.get('r'))
+        return cx - rx, cy - ry, cx + rx, cy + ry
+
+    return [(el, box(el), solid(el)) for el in root if el.tag in (ns + 'path', ns + 'ellipse', ns + 'circle')]
+
+
 def mono(color):
-    """The face in one colour: the outline, the eyes, the open mouth and the tongue (a gap between them, the groove
-    cut out of the tongue)."""
-    lines = [l.strip() for l in inner(FACE).splitlines()]
-    d = lambda fill: re.search(r'd="([^"]+)"', next(l for l in lines if l.startswith('<path') and f'fill="{fill}"' in l)).group(1)
-    eyes = [re.sub(r'fill="#[0-9a-f]+"', f'fill="{color}"', l) for l in lines if 'fill="#45290c"' in l]
-    mouth, tongue = d('#7a3510'), d('#ec5a6e')
-    groove = re.search(r'<rect [^>]*fill="#c43d55"/>', inner(FACE)).group(0).replace('fill="#c43d55"', 'fill="#000"')
-    ring = (f'<path d="M64 6A58 58 0 1 1 63.99 6ZM64 14A50 50 0 1 0 64.01 14Z" fill="{color}" fill-rule="evenodd"/>')
-    masks = ('<defs><mask id="gap"><rect width="128" height="128" fill="#fff"/>'
-             f'<path d="{tongue}" fill="#000" stroke="#000" stroke-width="7"/></mask>'
-             f'<mask id="groove"><rect width="128" height="128" fill="#fff"/>{groove}</mask></defs>')
-    face = eyes + [f'<path d="{mouth}" fill="{color}" mask="url(#gap)"/>', f'<path d="{tongue}" fill="{color}" mask="url(#groove)"/>']
+    """The face in one colour: the ring, the eyes, the smile and the tongue (a gap between them, the groove cut out
+    of the tongue). The parts are taken from the 3D drawing of 😛 by their shape: the eyes are its solid ellipses (the
+    whites), the smile and the tongue its solid paths under the eyes (the widest and the tallest), the groove the thin
+    see-through path in the tongue."""
+    shapes = parts(FACE)
+    eyes = [b for el, b, ok in shapes if ok and el.tag.endswith('ellipse')]
+    low = [(el, b) for el, b, ok in shapes if ok and el.tag.endswith('path') and b[1] > 64]
+    if len(eyes) != 2 or len(low) != 2:
+        raise SystemExit(f'img/source/{FACE}.svg: expected 2 eyes and a smile and a tongue, found {len(eyes)} and {len(low)}: '
+                         'update mono() in tools/build-icons.py for the new drawing')
+    smile_el, sb = max(low, key=lambda p: p[1][2] - p[1][0])
+    smile = smile_el.get('d')
+    tongue_el, tb = max(low, key=lambda p: p[1][3] - p[1][1])
+    tongue = tongue_el.get('d')
+    grooves = [b for el, b, ok in shapes if not ok and el.tag.endswith('path') and b[2] - b[0] < 5
+               and b[3] - b[1] > 10 and tb[0] < b[0] and b[2] < tb[2] and tb[1] <= b[1]]
+    if len(grooves) != 1:
+        raise SystemExit(f'img/source/{FACE}.svg: the groove of the tongue not found: update mono() in tools/build-icons.py')
+    # the eyes a little bigger than the whites, so they stay open at 16 px
+    eye = ''.join(f'<ellipse cx="{(x0 + x1) / 2:g}" cy="{(y0 + y1) / 2:g}" rx="{(x1 - x0) / 2 + 1:g}" ry="{(y1 - y0) / 2 + 1:g}" '
+                  f'fill="{color}"/>' for x0, y0, x1, y1 in eyes)
+    ring = f'<path d="M64 6A58 58 0 1 1 63.99 6ZM64 14A50 50 0 1 0 64.01 14Z" fill="{color}" fill-rule="evenodd"/>'
+    # the smile is drawn over the tongue with a gap around it; the groove, wider and a little longer than in the drawing,
+    # starts under the gap so that it does not split the tongue
+    gx, y0 = (grooves[0][0] + grooves[0][2]) / 2, sb[3] + 6
+    y1 = max(grooves[0][3], y0 + 10)
+    masks = ('<defs><mask id="tongue"><rect width="128" height="128" fill="#fff"/>'
+             f'<path d="{smile}" fill="#000" stroke="#000" stroke-width="7" stroke-linejoin="round"/>'
+             f'<path d="M{gx:g} {y0:g}V{y1:g}" stroke="#000" stroke-width="2.8" stroke-linecap="round"/></mask></defs>')
+    face = [eye, f'<path d="{smile}" fill="{color}" stroke="{color}" stroke-width="1.5" stroke-linejoin="round"/>',
+            f'<path d="{tongue}" fill="{color}" mask="url(#tongue)"/>']
     # a little smaller and higher, so the tongue does not touch the ring
     return svg('\n  '.join([masks, ring, '<g transform="translate(64 60) scale(.88) translate(-64 -64)">'] + face + ['</g>']))
 

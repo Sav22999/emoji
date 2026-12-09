@@ -37,6 +37,13 @@
     .author { font-family: 'Stack Sans Notch', 'Nunito', sans-serif; font-weight: 500; color: var(--ink); }
     .credit { margin-top: 34px; font-size: 21px; color: var(--soft); }
     .credit .author { font-size: 1.12em; }
+    /* small promotional tile 440 × 280: the face beside the name, big enough to read at its size, no big word */
+    .tile { display: flex; align-items: center; justify-content: center; gap: 26px; height: 100%; padding: 0 30px; }
+    .tile img { width: 132px; height: 132px; filter: drop-shadow(0 10px 18px rgb(120 60 0 / .25)); }
+    .tile .name { font: 700 66px/1 'Fredoka', sans-serif; letter-spacing: -.01em; }
+    .tile .tag { margin-top: 8px; font: 700 19px/1.25 'Nunito', sans-serif; color: var(--soft); }
+    .tile .by { margin-top: 12px; font: 600 15px/1 'Nunito', sans-serif; color: var(--soft); }
+    .tile-page .word { display: none; }
     .wide { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 60px; height: 100%; padding: 0 70px; }
     .wide .popup { transform: scale(.9); transform-origin: left center; }
     .wide h1 { font-size: 52px; }
@@ -57,11 +64,16 @@
     const layout = q.get('layout') || 'shot';
     if (layout === 'shot') {
         main.className = 'shot';
-        const credit = q.get('credit') ? '<div class="credit">Developed by <span class="author">Saverio Morelli</span></div>' : '';
+        const credit = q.get('credit') === '1' ? '<div class="credit">Developed by <span class="author">Saverio Morelli</span></div>' : '';
         main.innerHTML = `<div>${brand}<h1>${esc(q.get('title'))}</h1><p>${esc(q.get('text'))}</p>${credit}</div>${popup}`;
     } else if (layout === 'logo') {
         main.className = 'logo';
         main.innerHTML = '<img src="img/extension-icons/extension-icon-1.png" alt=""><div class="name">Emoji</div><div class="by">by <span class="author">Saverio Morelli</span></div>';
+    } else if (layout === 'tile') {
+        main.className = 'tile';
+        document.body.classList.add('tile-page');
+        main.innerHTML = '<img src="img/extension-icons/extension-icon-1.png" alt=""><div><div class="name">Emoji</div>'
+            + '<div class="tag">Every emoji,<br>one click away</div><div class="by">by <span class="author">Saverio Morelli</span></div></div>';
     } else {
         main.className = 'wide';
         main.innerHTML = `${popup}<div>${brand}<h1>Every emoji,<br>one click away.</h1><p>The free add-on to search and use emojis in your browser.</p><div class="credit">Developed by <span class="author">Saverio Morelli</span></div></div>`;

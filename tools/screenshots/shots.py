@@ -35,7 +35,7 @@ SHOTS = [
 # file name, width, height, layout
 BANNERS = [
     ('banner', 1024, 500, 'logo'),
-    ('small-banner', 440, 280, 'logo'),
+    ('small-banner', 440, 280, 'tile'),
     ('big', 1400, 560, 'popup'),
 ]
 
@@ -50,7 +50,7 @@ def serve(folder):
 
 def shoot(url, out, width, height):
     subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
-                    f'--window-size={width},{height}', '--virtual-time-budget=12000', f'--screenshot={out}', url],
+                    f'--window-size={width},{height}', '--virtual-time-budget=20000', f'--screenshot={out}', url],
                    check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
