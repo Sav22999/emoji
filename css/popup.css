@@ -47,7 +47,7 @@
     --focus: #b07a00;
     --ui: 'Nunito', var(--emoji), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     --display: 'Fredoka', 'Nunito', var(--emoji), system-ui, sans-serif;
-    --emoji: 'savemojis-color';
+    --emoji: 'twemoji';
     --cell: 46px;
     --emoji-size: 28px;
     --columns: 10;

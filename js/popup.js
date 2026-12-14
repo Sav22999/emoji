@@ -593,16 +593,14 @@ async function buildSettings() {
 
     // emoji style: the same emoji drawn with every font, like the skin tones
     const fontBox = $('set-font');
-    // SavEmojis Color first (the default); the others keep their saved number
-    ['savemojis', 'twemoji', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default'].forEach((font) => {
+    // Twemoji first (the default), then SavEmojis Color (made for the add-on); each keeps its saved number
+    ['twemoji', 'savemojis', 'notocoloremoji', 'openmojicolor', 'openmojiblack', 'default'].forEach((font) => {
         const b = document.createElement('button');
         b.type = 'button';
         b.dataset.value = FONTS.indexOf(font);
         b.className = `font-${font}`;
         b.textContent = '😀';
-        // Twemoji was "(Recommended)" in 3.x: the translations still say so, SavEmojis Color is now the recommended one
-        let label = t(`select-${font}-emoji`);
-        if (font === 'twemoji') label = label.replace(/\s*[(（][^)）]*[)）]\s*$/, '');
+        const label = t(`select-${font}-emoji`);
         b.title = label;
         b.setAttribute('aria-label', label);
         fontBox.append(b);

@@ -202,6 +202,12 @@ function releaseNotes(release) {
             release_notes_text += "</ul>";
             release_notes_text += "<p>Discover the new website: <a href='https://www.emojiaddon.com' class='close-popup'>emojiaddon.com</a></p>";
             break;
+        case "4.1.0.1":
+            release_notes_text = "<ul>";
+            release_notes_text += "<li><strong>Twemoji</strong> is the default emoji style again</li>";
+            release_notes_text += "<li>Prefer <strong>SavEmojis Color</strong>? It is still there: choose it in the settings, under “Emoji style”</li>";
+            release_notes_text += "</ul>";
+            break;
     }
     return release_notes_text;
 }
